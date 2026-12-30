@@ -1,0 +1,91 @@
+category: ic
+category_name: IC
+datasheet_note: TI ZHCSEK5A, Chinese version of SNAS650. Pin functions p. 3, order
+  addendum p. 20 and DDC0006A pp. 24–26.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tpl5110
+dimensions_mm:
+  height: 0.95
+  lead_pitch: 0.95
+  length: 2.9
+  width: 2.8
+distributors:
+- key: jlcpcb
+  part_number: C2651358
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2651358
+drawing_handoff:
+  assembly: Review delay resistor and manual override. Check active-low gate polarity
+    and DONE pulse.
+  board_evidence: Rank 120. Both tie pin 6 to VDD for timer mode. Pin 5 EN net on
+    the first board is DRV, not the timer mode input.
+  dimensions: 2.90 × 1.60 mm nominal body, 2.80 mm span. Height range 0.7 to 1.1 mm,
+    0.95 mm pitch.
+  land_pattern: KiCad 2.275 mm row spacing, 1.325 × 0.60 mm lands. Compare legacy
+    2.60 and 2.7502 mm centres with TI 2.7 mm example.
+  marking: ZALX from DDCR row p. 20 and JLC C2651358 view 3. No trace codes.
+  model_reference: KiCad TSOT-23-6, 0.95 mm high. Dot and print position illustrative.
+  orientation: VDD upper left. Turn 90° counterclockwise for VDD at lower left.
+  package_reference: DDC six-pin thin SOT-23. Confirm TPL5110 active-low driver.
+electrical:
+  interval: 100 ms to 7200 s
+  output: Active-low gate driver
+  supply: 1.8 to 5.5 V
+  temperature: -40 to 105 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-6
+  symbol: Timer:TPL5110
+lcsc_search: TPL5110DDCR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPL5110DDCR
+name_proper: Texas Instruments TPL5110DDCR nanopower system timer, TSOT-23-6
+name_readable: Texas Instruments TPL5110DDCR nanopower system timer, TSOT-23-6
+name_readable_override: Texas Instruments TPL5110DDCR nanopower system timer, TSOT-23-6
+name_short: Texas Instruments TPL5110DDCR nanopower system timer, TSOT-23-6
+part_number_jlcpcb: C2651358
+part_number_manufacturer: TPL5110DDCR
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: DELAY/M_DRV
+    number: '3'
+    type: input
+  pin_4:
+    name: DONE
+    number: '4'
+    type: input
+  pin_5:
+    name: DRV
+    number: '5'
+    type: output
+  pin_6:
+    name: EN/ONE_SHOT
+    number: '6'
+    type: input
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPL5110DDCR/C2651358
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tpl5110ddcr
+taxonomy_2: ic
+taxonomy_3: timer
+taxonomy_4: power_gating
+taxonomy_5: tsot_23_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_timer_power_gating_tsot_23_6_texas_instruments_tpl5110ddcr/working.yaml

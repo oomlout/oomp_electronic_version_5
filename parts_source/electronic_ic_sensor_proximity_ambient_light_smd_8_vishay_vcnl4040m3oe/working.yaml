@@ -1,0 +1,102 @@
+category: ic
+category_name: IC
+datasheet_note: Vishay 84274 Rev 2.0 pp. 1–3, 7, 14, 16. Tape and reel MOQ 2500. Exclude
+  -H5 interposer with 3.65 mm height.
+datasheet_url: https://www.vishay.com/docs/84274/vcnl4040.pdf
+dimensions_mm:
+  height: 1.1
+  length: 4.0
+  pitch: 1.075
+  row_spacing: 1.4
+  width: 2.0
+distributors: []
+drawing_handoff:
+  assembly: Join 2 and 5 per p. 7. Check INT pull-up, decoupling, LED current, cover
+    glass clearance and optical isolation. Observe MSL 3.
+  board_evidence: Adafruit U3 exact order field. All eight pads match. 1 grounded,
+    2 and 5 joined, 3 and 4 on 3.3 V. INT to JP1.6 and SDAT/SCLK to translated 3.3
+    V bus.
+  dimensions: Fig. 14. 4 x 2 ±0.1 mm, height 1.10 ±0.05. LED and sensor centres 2.6
+    apart.
+  land_pattern: Fig. 15 eight 0.70 x 0.725 lands at 1.075 pitch on rows 1.40 apart.
+    Fig. 14 top view rotated 180 degrees.
+  marking: P. 1 shows two optical windows and no top lettering. Omit production identifiers.
+  model_reference: Figs. 14–15 and p. 1 photo. Window depths, die detail, metal cutouts
+    and layer split approximate.
+  orientation: Model Fig. 14 rotated CCW 90 degrees, emitter left, sensor right, pin
+    1 top right. Rotate CCW again to align footprint with LED below sensor.
+  package_reference: Standard surface mount optical 8-terminal package, no interposer.
+electrical:
+  emitter: 200 mA pulse
+  interface: I2C 1.8 to 3.6 V
+  moisture: MSL 3
+  range: 0 to 200 mm
+  resolution_bits: 16
+  supply: 2.5 to 3.6 V
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_smd_8_vishay_vcnl4040m3oe
+  symbol: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_smd_8_vishay_vcnl4040m3oe
+lcsc_search: VCNL4040M3OE
+manufacturer: Vishay
+manufacturers:
+- manufacturer: Vishay
+  part_number: VCNL4040M3OE
+name_proper: Vishay VCNL4040 16-bit proximity and ambient light sensor with IR emitter
+name_readable: Vishay VCNL4040 16-bit proximity and ambient light sensor with IR emitter
+name_readable_override: Vishay VCNL4040 16-bit proximity and ambient light sensor
+  with IR emitter
+name_short: Vishay VCNL4040 16-bit proximity and ambient light sensor with IR emitter
+part_number_manufacturer: VCNL4040M3OE
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_2:
+    name: SENSOR_CATHODE
+    number: '2'
+    type: passive
+  pin_3:
+    name: VDD
+    number: '3'
+    type: power_in
+  pin_4:
+    name: LED_ANODE
+    number: '4'
+    type: passive
+  pin_5:
+    name: LED_CATHODE
+    number: '5'
+    type: passive
+  pin_6:
+    name: INT
+    number: '6'
+    type: open_collector
+  pin_7:
+    name: SDAT
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: SCLK
+    number: '8'
+    type: input
+product_url: https://www.vishay.com/en/product/84274/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: vishay
+taxonomy_15: vcnl4040m3oe
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: proximity_ambient_light
+taxonomy_5: smd_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_proximity_ambient_light_smd_8_vishay_vcnl4040m3oe/working.yaml

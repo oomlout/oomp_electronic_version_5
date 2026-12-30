@@ -1,0 +1,87 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SNOSBT0L, LM340 and LM7805. Pinout p. 3, limits and 5 V tests pp.
+  4–6, order and marking p. 23, NDE0003B mechanical drawing p. 28.
+datasheet_url: https://www.ti.com/cn/lit/gpn/lm7800
+dimensions_mm:
+  body_length: 8.64
+  height: 4.57
+  lead_pitch: 2.54
+  length: 28.7
+  mounting_hole_diameter: 3.84
+  width: 10.16
+distributors:
+- key: jlcpcb
+  part_number: C50931
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C50931
+drawing_handoff:
+  assembly: Confirm input headroom, bypass capacitors and thermal path. Check tab
+    isolation before sharing a heatsink.
+  board_evidence: Rank 73. All three use IN, GND, OUT and 1.016 mm drills. Check fit.
+    SparkFun TO-220-ALT has a separate 3.302 mm mounting hole 14.986 mm behind the
+    leads. Keep existing horizontal layout and verify bend allowance. Vertical pattern
+    does not include this hole.
+  dimensions: 10.16 mm wide, 4.57 mm thick. Straight lead projection 13.71 mm. Hole
+    Ø3.78–3.89 mm, centre 2.54–3.05 mm from tab end.
+  land_pattern: KiCad vertical 2.54 mm pitch, 1.10 mm drills. Check 0.94 × 0.56 mm
+    maximum lead cross section and finished hole tolerances.
+  marking: TI tube order p. 23 gives LM340T5 over 7805 P+. Omit factory and date.
+    Text position illustrative.
+  model_reference: Package at rest, dimensioned from NDE0003B with unbent leads. Hole
+    centre to tips 25.91 mm. Mould taper, rear step and index approximate. Do not
+    use this pose to infer mounted height.
+  orientation: Viewed from the marked face with tab above, 1 input left, 2 ground
+    centre, 3 output right. Tab grounded. Display rotated 90° CCW.
+electrical:
+  junction_temperature: 0 to 125 °C
+  load: 5 mA to 1 A at 7.5–20 V in with dissipation limited to 15 W per p. 6
+  output_current: Up to 1.5 A with sufficient heatsinking
+  output_voltage: 5 V nominal
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_THT:TO-220-3_Vertical
+  symbol: Regulator_Linear:LM7805_TO220
+lcsc_search: LM7805CT/NOPB
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LM7805CT/NOPB
+name_proper: Texas Instruments LM7805CT/NOPB fixed 5 V linear regulator, TO-220-3
+name_readable: Texas Instruments LM7805CT/NOPB fixed 5 V linear regulator, TO-220-3
+name_readable_override: Texas Instruments LM7805CT/NOPB fixed 5 V linear regulator,
+  TO-220-3
+name_short: Texas Instruments LM7805CT/NOPB fixed 5 V linear regulator, TO-220-3
+part_number_jlcpcb: C50931
+part_number_manufacturer: LM7805CT/NOPB
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: OUT
+    number: '3'
+    type: power_out
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-LM7805CTNOPB/C50931
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lm7805ct_nopb
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_5: to_220_3
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm7805ct_nopb/working.yaml

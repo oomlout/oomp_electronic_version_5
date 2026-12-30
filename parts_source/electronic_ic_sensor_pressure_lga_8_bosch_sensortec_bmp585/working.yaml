@@ -1,0 +1,110 @@
+category: ic
+category_name: IC
+datasheet_note: Bosch Sensortec BST-BMP585-DS003-02 Rev. 1.2, Fig. 22 and Table 26
+  p. 45, Figs. 28–30 pp. 63–65, Tables 27–28 pp. 66–67. C18184976.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590904947816800256-C18184976.pdf
+dimensions_mm:
+  cap_diameter: 3.05
+  height: 1.86
+  lead_pitch: 1.1
+  length: 3.25
+  width: 3.25
+distributors:
+- key: jlcpcb
+  part_number: C18184976
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C18184976
+drawing_handoff:
+  assembly: Keep port clear and protect gel. Review centre paste aperture on the original
+    board before assembly. Respect MSL 3.
+  board_evidence: Rank 221 Adafruit BMP585 U2, exact Eagle manufacturer field. Original
+    pin 1 at X -1.2192 and Y +1.1. Pad 9 unconnected. Omit this non-electrical pad
+    in new footprint.
+  dimensions: 3.25 mm square and 1.86 mm tall. Cap OD 3.05 mm, waist 2.65 mm, opening
+    2.20 mm. Side contacts on 1.10 mm pitch.
+  land_pattern: Replicate original eight outer board lands at 1.2192 mm offset, 0.6096
+    × 0.8382 mm on sides, transposed at ends. No centre copper or paste. Confirm stencil
+    against Bosch application guidance.
+  marking: C18184976 and Fig. 28 show the top index. Table 27 illustrates XX and KTE
+    on the underside despite lid wording. Table 28 associates KTE with an engineering
+    sample. No confirmed production text. Depict only dot and covered underside patch.
+  model_reference: Section 9.1 outline with stainless stepped cap, recessed pressure
+    gel and dark substrate. Seal and gel profile illustrative. Check Bosch integration
+    guidance for enclosure design.
+  orientation: SCX top left below the gold pin 1 dot. CSB top right.
+  package_reference: Gel-protected LGA. Eight electrical contacts. Position 9 is a
+    solder-resist-covered marking area per Table 26.
+electrical:
+  interface: I²C, SPI or I3C
+  pressure_range: 30 to 125 kPa operating
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_lga_8_bosch_sensortec_bmp585
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_lga_8_bosch_sensortec_bmp585
+lcsc_search: BMP585
+manufacturer: Bosch Sensortec
+manufacturers:
+- manufacturer: Bosch Sensortec
+  part_number: BMP585
+name_proper: Bosch Sensortec BMP585 gel-protected barometric pressure sensor, 8-contact
+  LGA
+name_readable: Bosch Sensortec BMP585 gel-protected barometric pressure sensor, 8-contact
+  LGA
+name_readable_override: Bosch Sensortec BMP585 gel-protected barometric pressure sensor,
+  8-contact LGA
+name_short: Bosch Sensortec BMP585 gel-protected barometric pressure sensor, 8-contact
+  LGA
+part_number_jlcpcb: C18184976
+part_number_manufacturer: BMP585
+pins:
+  pin_1:
+    name: SCX
+    number: '1'
+    type: input
+  pin_2:
+    name: SDX
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: SDO
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: VDDIO
+    number: '4'
+    type: power_in
+  pin_5:
+    name: INT
+    number: '5'
+    type: output
+  pin_6:
+    name: VSS
+    number: '6'
+    type: power_in
+  pin_7:
+    name: CSB
+    number: '7'
+    type: input
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/BoschSensortec-BMP585/C18184976
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: bosch_sensortec
+taxonomy_15: bmp585
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: lga_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_pressure_lga_8_bosch_sensortec_bmp585/working.yaml

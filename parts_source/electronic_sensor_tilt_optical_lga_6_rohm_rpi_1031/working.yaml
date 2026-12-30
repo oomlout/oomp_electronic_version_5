@@ -1,0 +1,99 @@
+category: other
+category_name: Other
+datasheet_note: ROHM RPI-1031 via DigiKey p. 1 dimensions, internal connection diagram,
+  characteristics and Fig. 10. Exact listing image and separate Z1 comparison under
+  queue/301_600/evidence/585/.
+datasheet_url: https://media.digikey.com/pdf/Data%20Sheets/Rohm%20PDFs/RPI-1031.pdf
+dimensions_mm:
+  height: 2.4
+  lead_pitch: 1.4
+  length: 3.9
+  width: 3.9
+distributors: []
+drawing_handoff:
+  assembly: Confirm land tolerances, paste and centroid before placement. Verify LED
+    drive over temperature and logic thresholds on both outputs. Check all four orientations
+    after board rotation.
+  board_evidence: SparkFun Tilt-A-Whirl original EAGLE U1 R90, local pads rotated
+    90°. Array centre offset (+0.045, −0.045) in KiCad local coordinates. S1 and S2
+    have 22 kΩ to ground, 2/5 at 5 V, 3 GND, 6 fed through R3 240 Ω from 5 V.
+  dimensions: ROHM p. 1. Body 3.9 × 3.9 × 2.4. Unspecified tolerances ±0.2. 3.7 overall
+    land span both axes. 1.0 centre gap gives 1.35 × 0.90 contacts on 1.4 pitch.
+  land_pattern: Centred SparkFun U1 copper pattern. 1.35 × 0.85 lands at X ±1.175
+    and Y 0, ±1.40. Each is 0.05 narrower than package metal. No manufacturer paste
+    recommendation identified.
+  marking: ROHM dimensions identify the top rows as calendar stamp and company check.
+    Omit both variable codes. Retain upper-right dot. DigiKey image photo.jpg shows
+    the dot. reference.jpg is Z1 comparison only.
+  model_reference: ROHM p. 1 outline and package thumbnail. Dark body, pale cap. Layer
+    split, colour, index size and underside recess depth illustrative. Internal mechanism
+    omitted.
+  orientation: Manufacturer top view has dot upper RIGHT. Right column top down 1
+    E1, 2 C1, 3 LED K. Left 4 E2, 5 C2, 6 LED A. Underside drawing is flipped vertically.
+  package_reference: ROHM RPI-1031 six-terminal surface mount optical sensor. Original
+    SparkFun order confirmed by value. LGA-6 describes bottom lands. Do not assume
+    RPI-1031Z1 equivalence.
+electrical:
+  emitter: 950 nm LED, 1.3 V typ. at 50 mA. Absolute maximum 50 mA at 25 °C, derate
+    per Fig. 1.
+  outputs: Two independent phototransistors. VCEO 30 V and IC 30 mA maximum each at
+    25 °C.
+  temperature: −25 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_tilt_optical_lga_6_rohm_rpi_1031
+  symbol: OOMP_Custom:electronic_sensor_tilt_optical_lga_6_rohm_rpi_1031
+lcsc_search: RPI-1031
+manufacturer: ROHM
+manufacturers:
+- manufacturer: ROHM
+  part_number: RPI-1031
+name_proper: ROHM RPI-1031 four-direction optical tilt sensor, six bottom lands
+name_readable: ROHM RPI-1031 four-direction optical tilt sensor, six bottom lands
+name_readable_override: ROHM RPI-1031 four-direction optical tilt sensor, six bottom
+  lands
+name_short: ROHM RPI-1031 four-direction optical tilt sensor, six bottom lands
+part_number_manufacturer: RPI-1031
+pins:
+  pin_1:
+    name: E1
+    number: '1'
+    type: passive
+  pin_2:
+    name: C1
+    number: '2'
+    type: passive
+  pin_3:
+    name: K
+    number: '3'
+    type: passive
+  pin_4:
+    name: E2
+    number: '4'
+    type: passive
+  pin_5:
+    name: C2
+    number: '5'
+    type: passive
+  pin_6:
+    name: A
+    number: '6'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/rohm-semiconductor/RPI-1031/1952869
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: rohm
+taxonomy_15: rpi_1031
+taxonomy_2: sensor
+taxonomy_3: tilt
+taxonomy_4: optical
+taxonomy_5: lga_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_tilt_optical_lga_6_rohm_rpi_1031/working.yaml

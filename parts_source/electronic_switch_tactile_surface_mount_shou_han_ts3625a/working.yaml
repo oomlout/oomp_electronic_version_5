@@ -1,0 +1,94 @@
+category: switch
+category_name: Switch
+datasheet_note: SHOU HAN TS3625A via LCSC C398053. Drawing p. 1 and specifications
+  pp. 3–4. Both faces in queue/601_1100/evidence/760/. Original PDF reports a missing
+  xref object 343 in MuPDF. All four pages inspected visually.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/df49305df5afbda5be106c7aff3c94d1.pdf?productCode=C398053
+dimensions_mm:
+  actuator_length: 2.65
+  actuator_width: 1.3
+  body_height: 1.8
+  body_length: 6.05
+  height: 2.5
+  length: 8
+  terminal_width: 0.6
+  width: 3.7
+distributors:
+- key: jlcpcb
+  part_number: C398053
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C398053
+drawing_handoff:
+  assembly: Check extra 0.10 per side against adjacent parts, plunger access, actuation
+    force and GPIO pull-ups at low current. Confirm paste volume on longer source
+    lands.
+  board_evidence: Adafruit EyeSPI Pi Beret SW1/SW2 P$1 ground, P$2 GPIO6/GPIO5 respectively.
+    Existing 2 × 1.5 lands at ±4 cover the candidate land pattern. EAGLE documentation
+    6 × 3.5 and 7.9 lead span. No fitted order identified.
+  dimensions: Body 6.05 ±0.1 × 3.7 ±0.1, 1.8 ±0.1 high. Actuator 2.65 × 1.3, height
+    2.5 ±0.1 overall. Leads span 8 ±0.2 and width 0.60 ±0.05.
+  land_pattern: Page 1 pattern spans 8.6 with 6.4 gap, implying 1.10 long lands centred
+    at ±3.75. Transverse size unspecified. Use board-derived 1.50 width with 0.60
+    lead.
+  marking: Plain white button and unlettered lid per p. 1 and front photo. Mould marks
+    visible beneath sample, permanence unknown. Omit those.
+  model_reference: Black LCP base, white PPA plunger, stepped stainless cover, plated
+    brass gull wings. Bends and underside relief approximate.
+  orientation: Symmetric momentary closure. Assign left contact 1 and right contact
+    2 in top view. Drawing gives no terminal numbers.
+  package_reference: SHOU HAN TS3625A two gull-wing terminals, white rectangular plunger.
+electrical:
+  contact_form: SPST normally open momentary
+  contact_resistance: 200 mΩ maximum
+  mechanical_life: 30000 operations
+  operating_force: 250 ±50 gf
+  operating_temperature: −20 to +70 °C
+  rated_current: 50 mA
+  rated_voltage: 12 V DC
+  travel: 0.20 ±0.10 mm
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_switch_tactile_surface_mount_shou_han_ts3625a
+  symbol: Switch:SW_Push
+lcsc_search: TS3625A
+manufacturer: SHOU HAN
+manufacturers:
+- manufacturer: SHOU HAN
+  part_number: TS3625A
+name_proper: SHOU HAN TS3625A 6.05 × 3.7 mm two-terminal SMT tactile switch, 2.5 mm
+  high
+name_readable: SHOU HAN TS3625A 6.05 × 3.7 mm two-terminal SMT tactile switch, 2.5
+  mm high
+name_readable_override: SHOU HAN TS3625A 6.05 × 3.7 mm two-terminal SMT tactile switch,
+  2.5 mm high
+name_short: SHOU HAN TS3625A 6.05 × 3.7 mm two-terminal SMT tactile switch, 2.5 mm
+  high
+part_number_jlcpcb: C398053
+part_number_manufacturer: TS3625A
+pins:
+  pin_1:
+    name: Contact A
+    number: '1'
+    type: passive
+  pin_2:
+    name: Contact B
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C398053.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: shou_han
+taxonomy_15: ts3625a
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: surface_mount
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_switch_tactile_surface_mount_shou_han_ts3625a/working.yaml

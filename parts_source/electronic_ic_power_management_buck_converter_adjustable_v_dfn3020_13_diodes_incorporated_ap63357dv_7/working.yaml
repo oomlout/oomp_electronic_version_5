@@ -1,0 +1,106 @@
+category: power_management
+category_name: Power management
+datasheet_note: Diodes DS41949 Rev. 3-2 pp. 1 and 3 show nine electrical connections
+  in the 13-position package. P. 27 order and ID, p. 28 outline and suggested lands.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588953266176188416-C2158014.pdf
+dimensions_mm:
+  lead_pitch: 0.45
+  length: 3
+  maximum_height: 0.85
+  width: 2
+distributors:
+- key: jlcpcb
+  part_number: C2158014
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2158014
+drawing_handoff:
+  dimensions: Body 3 × 2 mm. Height up to 0.85 mm. Pitch 0.45 mm.
+  land_pattern: Use six 0.30 × 0.60 mm signal lands at 0.45 pitch, two 1.50 × 0.80
+    mm lands for 1 and 8 and 1.73 × 0.40 mm for 9, matching sample artwork. Vertical
+    extents 2.30 mm.
+  marking: '"J5". Omit trace code.'
+  marking_source: datsheet.pdf p. 27
+  model_reference: Use package drawing. No exact installed model selected.
+  open_questions: Requires custom geometry. Do not use a regular DFN with grounded
+    centre pad.
+  orientation: Top view, pin 1 VIN by index. Pad 8 is ground. Pad 9 in the centre
+    is the switching node. Follow pp. 1 and 3 for numbers, irrespective of the 13
+    callout on the outline.
+  package_reference: DV, V-DFN3020-13 Type A, nine functional lands. The 0.45 mm pitch
+    applies only within the small-pad groups.
+electrical:
+  input_voltage: 3.8 to 32 V
+  mode: PFM/PWM with frequency spread spectrum
+  output_current: 3.5 A
+  switching_frequency: 450 kHz
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: AP63357DV-7
+manufacturer: Diodes Incorporated
+manufacturers:
+- manufacturer: Diodes Incorporated
+  part_number: AP63357DV-7
+name_proper: Diodes Incorporated AP63357DV-7 3.5 A synchronous buck converter
+name_readable: Diodes Incorporated AP63357DV-7 3.5 A synchronous buck converter
+name_readable_override: Diodes Incorporated AP63357DV-7 3.5 A synchronous buck converter
+name_short: Diodes Incorporated AP63357DV-7 3.5 A synchronous buck converter
+part_number_jlcpcb: C2158014
+part_number_manufacturer: AP63357DV-7
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: EN
+    number: '2'
+    type: input
+  pin_3:
+    name: FB
+    number: '3'
+    type: input
+  pin_4:
+    name: COMP
+    number: '4'
+    type: passive
+  pin_5:
+    name: PG
+    number: '5'
+    type: open_collector
+  pin_6:
+    name: BST
+    number: '6'
+    type: passive
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: SW
+    number: '9'
+    type: power_out
+procurement_notes: 3000 per reel.
+product_url: https://jlcpcb.com/partdetail/DiodesIncorporated-AP63357DV7/C2158014
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: diodes_incorporated
+taxonomy_15: ap63357dv_7
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter_adjustable
+taxonomy_5: v_dfn3020_13
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_converter_adjustable_v_dfn3020_13_diodes_incorporated_ap63357dv_7/working.yaml

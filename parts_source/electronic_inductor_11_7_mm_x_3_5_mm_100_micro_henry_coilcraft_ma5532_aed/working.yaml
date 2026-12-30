@@ -1,0 +1,82 @@
+category: inductor
+category_name: Inductor
+datasheet_note: Coilcraft document 1029-1, revised 04/26/22. MA5532-AE with D reel
+  suffix per ordering note 1 and manufacturer listing. Both board libraries omit packaging.
+datasheet_url: https://www.coilcraft.com/getmedia/df53f62b-d229-48dc-aca7-27a25052f1de/ma5532.pdf
+dimensions_mm:
+  height: 2.6
+  inner_terminal_gap: 8.55
+  length: 11.7
+  terminal_width: 0.76
+  width: 3.5
+distributors: []
+drawing_handoff:
+  assembly: Nominal LC resonance about 503 kHz before parasitics. Verify installed
+    antenna tuning and keepout. Signal coil only. Observe maximum three 40 s reflows
+    at 260 °C.
+  board_evidence: NDUC-11334 L1 pad 1 to AS3935 INP pin 3 and pad 2 to GND. Weather
+    Carrier U3 with C8 1 nF and R6 10 kΩ in parallel. Lightning detector U1 with C2
+    1 nF and R7 10 kΩ.
+  dimensions: Maximum envelope 11.70 × 3.50 × 2.60 mm, contact strips 0.76 with inside
+    gap 8.55 mm.
+  land_pattern: P. 1 land pattern 1.30 × 3.20 mm, 8.00 inside gap, pitch 9.30 mm.
+    Both boards use 1.30 × 3.2004 at ±4.65 mm.
+  marking: Coilcraft close-up and document 1029-1 photo show 104 followed by Coilcraft
+    in script on white. Both applied as geometry. Typeface illustrative. XXX on outline
+    is a placeholder.
+  model_reference: Use p. 1 maximum dimensions and manufacturer photo. Bobbin, winding
+    grooves, white label and termination folds approximate. Turn count decorative
+    only.
+  orientation: Top label upright along X. Nonpolar winding. Board convention assigns
+    left terminal 1.
+  package_reference: MA5532-AE RFID transponder coil for AS3935, plastic former, gold
+    over nickel over phosphor bronze contacts. D denotes 13 inch reel.
+electrical:
+  ambient_temperature: −40 to +125 °C
+  antenna_range: 500 kHz to 2 MHz
+  dcr: 6 Ω max
+  inductance: 100 µH ±2% at 2 MHz
+  quality_factor: 30 min at 2 MHz
+  saturation_current: Not specified for this signal coil
+  self_resonance: 34 MHz typical
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_11_7_mm_x_3_5_mm_100_micro_henry_coilcraft_ma5532_aed
+  symbol: Device:L
+lcsc_search: 11_7_mm_x_3_5_mm 100uH
+manufacturer: Coilcraft
+manufacturers:
+- manufacturer: Coilcraft
+  part_number: MA5532-AED
+name_proper: Coilcraft MA5532-AED 100 µH AS3935 transponder coil, 2%
+name_readable: Coilcraft MA5532-AED 100 µH AS3935 transponder coil, 2%
+name_readable_override: Coilcraft MA5532-AED 100 µH AS3935 transponder coil, 2%
+name_short: Coilcraft MA5532-AED 100 µH AS3935 transponder coil, 2%
+part_number_manufacturer: MA5532-AED
+pins:
+  pin_1:
+    name: '~'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '~'
+    number: '2'
+    type: passive
+product_url: https://www.coilcraft.com/en-us/products/rf/rfid-transponders/x-y-axis-transponder-coil-2mhz/ma5532/ma5532-ae/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: coilcraft
+taxonomy_15: ma5532_aed
+taxonomy_2: inductor
+taxonomy_3: 11_7_mm_x_3_5_mm
+taxonomy_4: 100_micro_henry
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_11_7_mm_x_3_5_mm_100_micro_henry_coilcraft_ma5532_aed/working.yaml

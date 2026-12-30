@@ -1,0 +1,213 @@
+category: mcu
+category_name: MCU
+datasheet_note: Infineon 002-00122 Rev. *P 2023-01-23, pin list pp. 15–16, power modes
+  section 4, ordering table p. 47, drawing 001-42168 figure 10 p. 52.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590221126929309696-C2948688.pdf
+dimensions_mm:
+  exposed_pad: 3.5
+  height: 0.55
+  lead_pitch: 0.5
+  length: 5.0
+  maximum_height: 0.6
+  width: 5.0
+distributors:
+- key: jlcpcb
+  part_number: C2948688
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2948688
+drawing_handoff:
+  assembly: Confirm exposed-pad ground connection and stencil. Check VCCD bypass,
+    SWD pins, programming and firmware before substitution. Do not drive VCCD from
+    3.3 V.
+  board_evidence: Rank 53. Four Spectacle U1 pin maps match after rotating pin 1 to
+    bottom left. All have 3.15 mm square grounded EP, 0.2846 × 0.80 lands and 5.00
+    mm row spacing. VDD is 3.3V, VCCD uses a separate net labelled VCC. Verify it
+    is only locally decoupled. The original EP label maps to pad 33.
+  dimensions: 5.00 ±0.10 mm square, 0.55 ±0.05 mm tall. EP 3.50 ±0.10 mm square. Terminals
+    0.25 × 0.40 mm nominal, pitch 0.50 mm.
+  land_pattern: KiCad VQFN 5 × 5 mm, 0.25 × 0.80 mm pads on 4.90 mm row centres. EP
+    3.50 mm square. Check paste coverage before fabrication.
+  marking: CY8C414 / 6LQI-S42 / 2 on three lines at https://rs.jlcpcb.com/smt-static/inner/image/component/8822586601860505600-C2948688-white.jpg.
+    Keep just the last digit of the order on line 3. Omit date, location, trace and
+    logo. Alignment illustrative.
+  model_reference: Figure 10 thin QFN, custom height rather than the thicker generic
+    VQFN model. Index dot and plating illustrative.
+  orientation: Top view. Pin 1 P1.7/VREF under the index at upper left. Number counterclockwise.
+  package_reference: Sawn 32-pin QFN. LQI-S422 industrial temperature option. Pad
+    33 denotes the centre exposed pad.
+electrical:
+  clock: 48 MHz maximum
+  gpio_count: 27
+  memory: 64 KB flash, 8 KB SRAM
+  operating_temperature: −40 to +85 °C
+  supply: 1.8–5.5 V with internal regulator, 1.71–1.89 V when externally regulated
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm
+  symbol: OOMP_Custom:electronic_ic_microcontroller_psoc_4100s_qfn_32_infineon_cy8c4146lqi_s422
+lcsc_search: CY8C4146LQI-S422
+manufacturer: Infineon
+manufacturers:
+- manufacturer: Infineon
+  part_number: CY8C4146LQI-S422
+name_proper: Infineon CY8C4146LQI-S422 PSoC 4100S Cortex-M0+ 64 KB microcontroller,
+  32-pin QFN
+name_readable: Infineon CY8C4146LQI-S422 PSoC 4100S Cortex-M0+ 64 KB microcontroller,
+  32-pin QFN
+name_readable_override: Infineon CY8C4146LQI-S422 PSoC 4100S Cortex-M0+ 64 KB microcontroller,
+  32-pin QFN
+name_short: Infineon CY8C4146LQI-S422 PSoC 4100S Cortex-M0+ 64 KB microcontroller,
+  32-pin QFN
+part_number_jlcpcb: C2948688
+part_number_manufacturer: CY8C4146LQI-S422
+pins:
+  pin_1:
+    name: P1.7/VREF
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: P3.1
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: P3.2/SWDIO
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: P3.3/SWDCLK
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: P4.0
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: P4.1
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: P4.2
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: P4.3
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: P0.0
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: P0.1
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: P0.2
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: P2.0
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: P0.3
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: P0.4
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: P0.5
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: P0.6
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: XRES
+    number: '24'
+    type: input
+  pin_25:
+    name: VCCD
+    number: '25'
+    type: passive
+  pin_26:
+    name: VSSD
+    number: '26'
+    type: power_in
+  pin_27:
+    name: VDD
+    number: '27'
+    type: power_in
+  pin_28:
+    name: VSSA
+    number: '28'
+    type: power_in
+  pin_29:
+    name: P1.0
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: P2.1
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: P1.1
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: P1.2
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: P1.3
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: EP
+    number: '33'
+    type: passive
+  pin_4:
+    name: P2.2
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: P2.3
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: P2.5
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: P2.6
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: P2.7
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: P3.0
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/3334964-CY8C4146LQIS422/C2948688
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: infineon
+taxonomy_15: cy8c4146lqi_s422
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: psoc_4100s
+taxonomy_5: qfn_32
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_psoc_4100s_qfn_32_infineon_cy8c4146lqi_s422/working.yaml

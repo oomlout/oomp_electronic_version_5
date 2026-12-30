@@ -1,0 +1,105 @@
+category: ic
+category_name: IC
+datasheet_note: Worldsemi WS2811 V2.2, pin functions p. 2, electrical conditions p.
+  3 and SOP8 p. 6. JLC C114581.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588879589351837696-C114581.pdf
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  overall_width_across_leads: 6
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C114581
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C114581
+drawing_handoff:
+  assembly: Hold substitution on the 3.3 V board. Verify the installed revision or
+    a guaranteed low-voltage order before use. Do not connect pin 7 or infer 3.3 V
+    operation from the board.
+  board_evidence: Rank 212 Adafruit RP2040 Tester Brains IC1, original lands 1.524
+    × 0.6604 mm at ±2.9734 mm. Legacy SET pad 7 floating, V2.2 calls it NC. Board
+    supplies 3.3 V, below V2.2 electrical conditions.
+  dimensions: 4.7–5.1 × 3.8–4.0 mm body, 5.8–6.2 mm span. Height 1.35–1.75 mm.
+  land_pattern: KiCad SOIC-8 lands 1.95 × 0.60 mm at ±2.475 mm, 1.27 mm pitch.
+  marking: C114581 photograph reads WORLDSEMI over WS2811. Retain those lines, omit
+    numeric trace line. No print guarantee across revisions.
+  model_reference: KiCad narrow SOIC-8, pin index, nominal outline and maximum height.
+  orientation: Pin 1 OUTR upper left. Lower left in reading view.
+  package_reference: Worldsemi V2.2 SOP8, standard 1.27 mm pitch. Exclude MSOP and
+    FSOP.
+electrical:
+  interface: Single wire, 24 bits per pixel
+  output_current: 16 mA typical per channel at 5 V
+  supply_voltage: 4.5 to 5.5 V electrical test conditions
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_driver_rgb_led_sop_8_worldsemi_ws2811
+lcsc_search: WS2811
+manufacturer: Worldsemi
+manufacturers:
+- manufacturer: Worldsemi
+  part_number: WS2811
+name_proper: Worldsemi WS2811 three-channel single-wire RGB constant current LED driver,
+  SOP-8
+name_readable: Worldsemi WS2811 three-channel single-wire RGB constant current LED
+  driver, SOP-8
+name_readable_override: Worldsemi WS2811 three-channel single-wire RGB constant current
+  LED driver, SOP-8
+name_short: Worldsemi WS2811 three-channel single-wire RGB constant current LED driver,
+  SOP-8
+part_number_jlcpcb: C114581
+part_number_manufacturer: WS2811
+pins:
+  pin_1:
+    name: OUTR
+    number: '1'
+    type: output
+  pin_2:
+    name: OUTG
+    number: '2'
+    type: output
+  pin_3:
+    name: OUTB
+    number: '3'
+    type: output
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: DO
+    number: '5'
+    type: output
+  pin_6:
+    name: DIN
+    number: '6'
+    type: input
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/WS2811/C114581
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: worldsemi
+taxonomy_15: ws2811
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: rgb_led
+taxonomy_5: sop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_rgb_led_sop_8_worldsemi_ws2811/working.yaml

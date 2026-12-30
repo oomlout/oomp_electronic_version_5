@@ -1,0 +1,155 @@
+category: ic
+category_name: IC
+datasheet_note: ams AS7265x v1-04 (2018-07-09), pp. 4–6, 8, 14–18, 49–50, 56. Figure
+  67 specifies AS72651-BLGT. SparkFun link is the SEN-15050 board and family sheet,
+  not a bare sensor. LCSC other supplier listing C25468849, check availability.
+datasheet_url: https://cdn.sparkfun.com/assets/c/2/9/0/a/AS7265x_Datasheet.pdf
+dimensions_mm:
+  aperture_diameter: 0.75
+  height: 2.5
+  lead_pitch: 0.65
+  length: 4.7
+  maximum_height: 2.7
+  width: 4.5
+distributors: []
+drawing_handoff:
+  assembly: Hold substitution. Verify hardware revision, firmware and routing against
+    pp. 4–6, not the legacy EAGLE symbol. Check LED currents and optical alignment.
+    AS72651 needs supported programmed SPI flash.
+  board_evidence: SparkFun IC-14127 U1 R270, pins 14/17 at 3.3 V and SPI to AT25SF041.
+    Legacy 1/20 carry SDA_S/SCL_S instead of resets. Pin 9 INT rather than SCL_M,
+    10 open rather than SDA_M, 13 RST-ADDR rather than INT.
+  dimensions: Fig. 61. 4.70 × 4.50 × 2.50 ±0.20 height, 0.75 ±0.05 aperture at X +0.010
+    Y +0.388 mm with Y up.
+  land_pattern: Fig. 62 lands 0.55 radial × 0.40 at X ±2.025 and Y ±1.925 on 0.65
+    pitch. SparkFun uses 1.10 × 0.30 at X ±2.20 and Y +2.20/-2.30. KiCad AMS LGA-20
+    also has longer lands.
+  marking: Fig. 67 specifies AS7265. Print below aperture, pin one upper left per
+    Fig. 61. Omit XXXXX. SEN-15050 shows placement, too small to verify all letters.
+  model_reference: Dark molded cap with recessed optical window and underside triangle.
+    Lens depth, typeface and finishes approximate. Use the AS7265x package, not AS7262
+    terminal dimensions.
+  orientation: Pin 1 upper left, counterclockwise. Pin-one triangle underneath. Top
+    opening toward pins 16–20. Signal directions per Figs. 4–5.
+  package_reference: 20-pin LGA, BLGT tape and reel of 2000. Pin map for firmware
+    11 and later.
+electrical:
+  channels: R–W, 610, 680, 730, 760, 810, 860 nm
+  interface: I²C or UART host, SPI flash and I²C companions
+  led_current: Driver 12.5 to 100 mA, indicator 1 to 8 mA sinks
+  supply_voltage: VDD1 and VDD2 same source, 2.7 to 3.6 V I²C, 2.97 to 3.6 V UART
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_spectral_nir_6_channel_lga_20_ams_osram_as72651_blgt
+  symbol: OOMP_Custom:electronic_ic_sensor_spectral_nir_6_channel_lga_20_ams_osram_as72651_blgt
+lcsc_search: AS72651-BLGT
+manufacturer: ams OSRAM
+manufacturers:
+- manufacturer: ams OSRAM
+  part_number: AS72651-BLGT
+name_proper: ams OSRAM AS72651-BLGT six-channel spectral sensor, AS7265x master
+name_readable: ams OSRAM AS72651-BLGT six-channel spectral sensor, AS7265x master
+name_readable_override: ams OSRAM AS72651-BLGT six-channel spectral sensor, AS7265x
+  master
+name_short: ams OSRAM AS72651-BLGT six-channel spectral sensor, AS7265x master
+part_number_manufacturer: AS72651-BLGT
+pins:
+  pin_1:
+    name: ~{SLV1_RESN}
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: SDA_M
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: RX/SCL_S
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: TX/SDA_S
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: ~{INT}
+    number: '13'
+    type: output
+  pin_14:
+    name: VDD2
+    number: '14'
+    type: power_in
+  pin_15:
+    name: LED_DRV
+    number: '15'
+    type: output
+  pin_16:
+    name: GND
+    number: '16'
+    type: power_in
+  pin_17:
+    name: VDD1
+    number: '17'
+    type: power_in
+  pin_18:
+    name: LED_IND
+    number: '18'
+    type: output
+  pin_19:
+    name: NC
+    number: '19'
+    type: no_connect
+  pin_2:
+    name: ~{RESN}
+    number: '2'
+    type: input
+  pin_20:
+    name: ~{SLV2_RESN}
+    number: '20'
+    type: output
+  pin_3:
+    name: SCK
+    number: '3'
+    type: output
+  pin_4:
+    name: MOSI
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: MISO
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: ~{CSN}
+    number: '6'
+    type: output
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: I2C_ENB
+    number: '8'
+    type: input
+  pin_9:
+    name: SCL_M
+    number: '9'
+    type: output
+product_url: https://www.sparkfun.com/sparkfun-triad-spectroscopy-sensor-as7265x-qwiic.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ams_osram
+taxonomy_15: as72651_blgt
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: spectral_nir_6_channel
+taxonomy_5: lga_20
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_spectral_nir_6_channel_lga_20_ams_osram_as72651_blgt/working.yaml

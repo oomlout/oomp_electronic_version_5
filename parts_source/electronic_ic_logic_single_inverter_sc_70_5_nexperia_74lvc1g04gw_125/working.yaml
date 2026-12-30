@@ -1,0 +1,86 @@
+category: logic
+category_name: Logic
+datasheet_note: Nexperia 74LVC1G04 Rev 18.1 pp. 2–5,9. Product page lists GW,125.
+  Standard LVC, exclude GV and leadless options.
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/74LVC1G04.pdf
+dimensions_mm:
+  body_width: 1.25
+  height: 1.1
+  lead_pitch: 0.65
+  length: 2.1
+  width: 2.0
+distributors: []
+drawing_handoff:
+  assembly: Verify 5 V applications meet 3.5 V VIH. A 3.3 V high alone is insufficient.
+    Check VCCIO, upstream levels and toe clearance before assignment.
+  board_evidence: All three 1 open, 2 A, 3 GND, 4 Y and 5 powered. Pixel shifter input
+    via IC2. Other inputs RESET and STEP_ENABLE. Two 5 V, one VCCIO. Neither IC-10843
+    nor value establishes maker.
+  dimensions: 2.00 x 1.25 nominal body, 2.10 nominal span and 1.10 maximum height.
+  land_pattern: KiCad 1.025 x 0.35 mm on 1.675 row pitch. Source 0.42 x 0.70 on 1.90
+    twice and 0.35 x 1.15 on 1.70 once. Both 0.65 pitch. Rotate 90 degrees.
+  marking: VC fixed code per Table 2 GW. Pin indicator below left via KiCad model.
+    No lot codes.
+  model_reference: KiCad SC-70-5 STEP. Font size approximate.
+  orientation: Marking readable with pin 1 lower left per Table 2. Rotate clockwise
+    for KiCad pin 1 upper left.
+  package_reference: TSSOP5 SOT353-1 SC-88A, MO-203. Three leads on pin 1 side.
+electrical:
+  function: Y = NOT A. Low input drives high output and high input drives low output.
+  input: 0 to 5.5 V. At VCC 2.7 to 3.6 V VIH ≥2.0 V and VIL ≤0.8 V. At 4.5 to 5.5
+    V VIH ≥0.7 VCC and VIL ≤0.3 VCC per table 7 at -40 to +85 C.
+  supply: 1.65 to 5.5 V
+  temperature: -40 to +125 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+  symbol: 74xGxx:74LVC1G04
+lcsc_search: 74LVC1G04GW,125
+manufacturer: Nexperia
+manufacturers:
+- manufacturer: Nexperia
+  part_number: 74LVC1G04GW,125
+name_proper: Nexperia 74LVC1G04GW,125 single inverter, SC-70-5
+name_readable: Nexperia 74LVC1G04GW,125 single inverter, SC-70-5
+name_readable_override: Nexperia 74LVC1G04GW,125 single inverter, SC-70-5
+name_short: Nexperia 74LVC1G04GW,125 single inverter, SC-70-5
+part_number_manufacturer: 74LVC1G04GW,125
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_2:
+    name: A
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: Y
+    number: '4'
+    type: output
+  pin_5:
+    name: VCC
+    number: '5'
+    type: power_in
+product_url: https://www.nexperia.com/product/74LVC1G04GW
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nexperia
+taxonomy_15: 74lvc1g04gw_125
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_inverter
+taxonomy_5: sc_70_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_single_inverter_sc_70_5_nexperia_74lvc1g04gw_125/working.yaml

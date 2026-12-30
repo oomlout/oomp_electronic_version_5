@@ -1,0 +1,87 @@
+category: transistor
+category_name: Transistor
+datasheet_note: Diodes Incorporated DS32014 Rev. 7-2 November 2013. Order, pinout
+  and marking p. 1, ratings p. 2, on-resistance p. 4, drawing and lands p. 7.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586189097253265408-C154761.pdf
+dimensions_mm:
+  height: 1.0
+  lead_pitch: 0.95
+  lead_span: 2.4
+  length: 2.9
+  maximum_height: 1.1
+  width: 1.3
+distributors:
+- key: jlcpcb
+  part_number: C154761
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C154761
+drawing_handoff:
+  assembly: Check source and drain polarity for battery isolation, load current and
+    gate drive. No guaranteed RDS(on) at 3.3 V.
+  board_evidence: Rank 55. Four footprints have 1.90 mm paired pitch. Three have 2.10
+    mm row separation including one on the back, one has 2.20 mm and lacks pin names.
+    The three named maps use G/S/D. Confirm the unnamed symbol.
+  dimensions: 2.90 × 1.30 mm typical body, 2.40 mm lead span and 1.00 mm typical height.
+    Outer lead pitch range 1.78–2.05 mm.
+  land_pattern: KiCad nominal 1.90 mm paired pitch and 1.875 mm row spacing, 1.475
+    × 0.60 lands. Compare p. 7 suggested 0.80 × 0.90 mm on 2.0 mm row spacing.
+  marking: 7P6 per p. 1 and photograph https://rs.jlcpcb.com/smt-static/inner/image/component/8821252454415859712-C154761/C154761-%E7%99%BD.jpg.
+    Turn clockwise to put the two leads at left.
+  model_reference: KiCad SOT-23 adjusted to 2.40 mm typical lead span and 1.00 mm
+    typical height per p. 7. Retain 3.00 mm maximum length and 1.90 mm outer pitch.
+  orientation: Top view with lone lead up. Pin 1 gate lower left, 2 source lower right,
+    3 drain above.
+  package_reference: SOT23 three leads, matte tin, MSL 1. TA tape and reel.
+electrical:
+  drain_current: −1.1 A at 25 °C, −0.8 A at 70 °C, VGS −10 V under the stated board
+    conditions
+  drain_source_voltage: −60 V
+  gate_source_voltage: ±20 V
+  gate_threshold: −1 to −3 V at −250 µA
+  on_resistance: 400 mΩ max at −10 V, −0.9 A. 600 mΩ max at −4.5 V, −0.8 A.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: Transistor_FET:Q_PMOS_GSD
+lcsc_search: ZXMP6A13FTA
+manufacturer: Diodes Incorporated
+manufacturers:
+- manufacturer: Diodes Incorporated
+  part_number: ZXMP6A13FTA
+name_proper: Diodes ZXMP6A13FTA −60 V P-channel MOSFET SOT-23
+name_readable: Diodes ZXMP6A13FTA −60 V P-channel MOSFET SOT-23
+name_readable_override: Diodes ZXMP6A13FTA −60 V P-channel MOSFET SOT-23
+name_short: Diodes ZXMP6A13FTA −60 V P-channel MOSFET SOT-23
+part_number_jlcpcb: C154761
+part_number_manufacturer: ZXMP6A13FTA
+pins:
+  pin_1:
+    name: G
+    number: '1'
+    type: input
+  pin_2:
+    name: S
+    number: '2'
+    type: passive
+  pin_3:
+    name: D
+    number: '3'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/DiodesIncorporated-ZXMP6A13FTA/C154761
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: diodes_incorporated
+taxonomy_15: zxmp6a13fta
+taxonomy_2: transistor
+taxonomy_3: sot_23
+taxonomy_4: mosfet
+taxonomy_5: p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 60_volt
+taxonomy_8: 1_1_amp
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_1_amp_diodes_incorporated_zxmp6a13fta/working.yaml

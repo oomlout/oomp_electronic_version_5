@@ -1,0 +1,103 @@
+category: ic
+category_name: IC
+datasheet_note: Broadcom product page and Avago AV02-1054EN April 2008 via Mouser.
+  Ordering p. 2, dual schematic p. 3, SO-8 p. 4, ratings pp. 7-8.
+datasheet_url: https://www.mouser.com/datasheet/2/678/av02-1054en-1828007.pdf
+dimensions_mm:
+  body_height: 3.175
+  body_width: 3.937
+  height: 3.378
+  length: 5.994
+  pitch: 1.27
+  standoff: 0.203
+  width: 5.08
+distributors: []
+drawing_handoff:
+  assembly: Check source pad overlap, current limiting, pull-ups, bypass and clearance
+    above package. Do not infer safety isolation or purchase suffix from the schematic.
+  board_evidence: Four IC-15070 sites with WT and DIR on pins 1 and 4, outputs 7 and
+    6, 3.3 V on 8. Pins 2, 3 and 5 share ground. No galvanic separation on those boards.
+  dimensions: Nominal body 3.937 x 5.080 x 3.175 mm plus 0.203 standoff, 5.994 lead
+    span.
+  land_pattern: SO-8 recommendation 1.90 x 0.64 lands, outer span 7.49, 1.27 pitch.
+    Source uses 1.20 x 0.60 at 5.60 row centres.
+  marking: P. 4 SO-8 calls for last three digits and date. Exact treatment of L suffix
+    unclear. Dimple only pending photograph. Exclude option V, date and diagram placeholders.
+  model_reference: Tall SO-8 p. 4. Custom mould taper, chamfer, recess and gull wings.
+    Colour and bend radii approximate. Missing legend is provisional.
+  orientation: Top, pin one upper left in KiCad. Rotate clockwise from p. 4. Inputs
+    A1 K1 K2 A2, outputs 7 and 6 respectively.
+  package_reference: RoHS -500E surface mount, 1500 per reel. No option 060. Exact
+    reel suffix selected for catalogue.
+electrical:
+  ctr: 400% minimum at 0.5 mA, 3.3 V supply and 0.4 V output per p. 8 conditions
+  input_current: 20 mA maximum average
+  isolation_test: 3750 Vrms for 1 minute per UL1577. Not a working voltage.
+  operating_temperature: -40 to +85 C
+  supply: 3.3 V or 5 V family
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e
+  symbol: OOMP_Custom:electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e
+lcsc_search: HCPL-073L-500E
+manufacturer: Broadcom
+manufacturers:
+- manufacturer: Broadcom
+  part_number: HCPL-073L-500E
+name_proper: Broadcom HCPL-073L-500E dual low-current 100 kBd optocoupler, SO-8
+name_readable: Broadcom HCPL-073L-500E dual low-current 100 kBd optocoupler, SO-8
+name_readable_override: Broadcom HCPL-073L-500E dual low-current 100 kBd optocoupler,
+  SO-8
+name_short: Broadcom HCPL-073L-500E dual low-current 100 kBd optocoupler, SO-8
+part_number_manufacturer: HCPL-073L-500E
+pins:
+  pin_1:
+    name: A1
+    number: '1'
+    type: passive
+  pin_2:
+    name: K1
+    number: '2'
+    type: passive
+  pin_3:
+    name: K2
+    number: '3'
+    type: passive
+  pin_4:
+    name: A2
+    number: '4'
+    type: passive
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VO2
+    number: '6'
+    type: open_collector
+  pin_7:
+    name: VO1
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+product_url: https://www.broadcom.com/products/optocouplers/industrial-plastic/digital-optocouplers/100kbd/hcpl-073l
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: broadcom
+taxonomy_15: hcpl_073l_500e
+taxonomy_2: ic
+taxonomy_3: optocoupler
+taxonomy_4: dual_high_gain
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e/working.yaml

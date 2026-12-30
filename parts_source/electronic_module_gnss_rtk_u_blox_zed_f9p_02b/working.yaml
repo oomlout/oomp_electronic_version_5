@@ -1,0 +1,306 @@
+category: other
+category_name: Other
+datasheet_note: u-blox ZED-F9P-02B UBX-21023276 R03. Type p. 2, pad assignment pp.
+  10–12, operating limits pp. 13–14, geometry p. 19 and marking fields p. 21. UBX-18010802
+  R13 applies to 02B-00 at p. 2. Layout pp. 96–100. https://docs.sparkfun.com/SparkFun_RTK_EVK/assets/component_documentation/ZED-F9P_IntegrationManual_UBX-18010802.pdf
+datasheet_url: https://cdn.sparkfun.com/assets/f/8/d/6/d/ZED-F9P-02B_DataSheet_UBX-21023276.pdf
+dimensions_mm:
+  ground_pitch: 2.1
+  height: 2.4
+  length: 22.0
+  pitch: 1.1
+  width: 17.0
+distributors:
+- key: jlcpcb
+  part_number: C5240944
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5240944
+drawing_handoff:
+  assembly: Keep receiver clear of noise and heat sources. Surround RF_IN and shield
+    the entire 50 Ω coplanar route with ground vias. Provide ground return vias under
+    the module. Review p. 99 for supply vias. Keep reserved pins open, ground V_USB
+    when USB is unused. No automatic RF keepout.
+  board_evidence: Rank 32. Nine SparkFun layouts. After rotation outer pad centres
+    match nominal. Legacy lands 1.52 × 0.85, inner pads numbered 55–102 all grounded,
+    centres differ up to 0.10 mm. All route SAFEBOOT_N. Check that it remains open
+    in normal use. Facet and RTK EVK link 02B documentation but IC-14209 does not
+    establish the fitted revision.
+  dimensions: 22 × 17 × 2.4 mm nominal. 22.35 × 17.20 × 2.60 mm maximum. Mechanical
+    drawing p. 19.
+  land_pattern: RF_GPS:ublox_ZED. Compared KiCad 04B symbol pin by pin with 02B table
+    10. Outer pads 1.5 × 0.8 mm on 1.1 mm pitch. KiCad row at 7.50 from centre versus
+    nominal 7.45. Review paste against manual p. 98 which suggests 1.55 × 0.75 and
+    1.05 square openings.
+  marking: Type ZED-F9P-02B-00 confirmed on p. 2 and in table 21 p. 21. Layout illustrative.
+    SparkFun photo https://www.sparkfun.com/media/catalog/product/1/5/15136-SparkFun_GPS-RTK2_Board_-_ZED-F9P__Qwiic_-01.jpg
+    is 00B-01 and supports the family label style only. No barcode, lot, date, logo
+    or unit identity.
+  model_reference: Drawing-based visible shield and 102 lands from p. 19. Face label,
+    shield cutouts, colours and layer split illustrative. No KiCad STEP installed
+    for this footprint.
+  orientation: KiCad pad 1 upper left, pin 2 RF_IN immediately below. Display rotated
+    90° counterclockwise, label dot at lower left.
+  package_reference: 54 outer LGA pads and 48 inner ground pads. KiCad consolidates
+    all inner grounds at 55.
+electrical:
+  antenna: 50 Ω RF input on pin 2. VCC_RF output on pin 7, VCC minus 0.1 V, 50 mA.
+  current: Indicative GPS + GLONASS + Galileo + BeiDou acquisition peak 130 mA, tracking
+    85 mA at 25 °C. Budget for external loads separately.
+  firmware: HPG 1.13 on type ZED-F9P-02B-00
+  interfaces: UART1 and I²C with D_SEL high or open. SPI with D_SEL low. UART2 for
+    corrections, USB, time pulse.
+  supply: 2.7–3.6 V VCC, backup 1.65–3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_GPS:ublox_ZED
+  symbol: RF_GPS:ZED-F9P
+lcsc_search: ZED-F9P-02B
+manufacturer: u-blox
+manufacturers:
+- manufacturer: u-blox
+  part_number: ZED-F9P-02B
+name_proper: u-blox ZED-F9P-02B multi-band RTK GNSS receiver module
+name_readable: u-blox ZED-F9P-02B multi-band RTK GNSS receiver module
+name_readable_override: u-blox ZED-F9P-02B multi-band RTK GNSS receiver module
+name_short: u-blox ZED-F9P-02B multi-band RTK GNSS receiver module
+part_number_jlcpcb: C5240944
+part_number_manufacturer: ZED-F9P-02B
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: passive
+  pin_10:
+    name: Reserved
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: Reserved
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: GND
+    number: '12'
+    type: passive
+  pin_13:
+    name: Reserved
+    number: '13'
+    type: no_connect
+  pin_14:
+    name: GND
+    number: '14'
+    type: passive
+  pin_15:
+    name: Reserved
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: Reserved
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: Reserved
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: Reserved
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: GEOFENCE_STAT
+    number: '19'
+    type: output
+  pin_2:
+    name: RF_IN
+    number: '2'
+    type: input
+  pin_20:
+    name: RTK_STAT
+    number: '20'
+    type: output
+  pin_21:
+    name: Reserved
+    number: '21'
+    type: no_connect
+  pin_22:
+    name: Reserved
+    number: '22'
+    type: no_connect
+  pin_23:
+    name: Reserved
+    number: '23'
+    type: no_connect
+  pin_24:
+    name: Reserved
+    number: '24'
+    type: no_connect
+  pin_25:
+    name: Reserved
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: RXD2
+    number: '26'
+    type: input
+  pin_27:
+    name: TXD2
+    number: '27'
+    type: output
+  pin_28:
+    name: Reserved
+    number: '28'
+    type: no_connect
+  pin_29:
+    name: Reserved
+    number: '29'
+    type: no_connect
+  pin_3:
+    name: GND
+    number: '3'
+    type: passive
+  pin_30:
+    name: Reserved
+    number: '30'
+    type: no_connect
+  pin_31:
+    name: Reserved
+    number: '31'
+    type: no_connect
+  pin_32:
+    name: GND
+    number: '32'
+    type: passive
+  pin_33:
+    name: VCC
+    number: '33'
+    type: passive
+  pin_34:
+    name: VCC
+    number: '34'
+    type: power_in
+  pin_35:
+    name: Reserved
+    number: '35'
+    type: no_connect
+  pin_36:
+    name: V_BCKP
+    number: '36'
+    type: power_in
+  pin_37:
+    name: GND
+    number: '37'
+    type: passive
+  pin_38:
+    name: V_USB
+    number: '38'
+    type: power_in
+  pin_39:
+    name: USB_DM
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: ANT_DETECT
+    number: '4'
+    type: input
+  pin_40:
+    name: USB_DP
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: GND
+    number: '41'
+    type: passive
+  pin_42:
+    name: TXD/SPI_MISO
+    number: '42'
+    type: output
+  pin_43:
+    name: RXD/SPI_MOSI
+    number: '43'
+    type: input
+  pin_44:
+    name: SDA/~{SPI_CS}
+    number: '44'
+    type: bidirectional
+  pin_45:
+    name: SCL/SPI_CLK
+    number: '45'
+    type: bidirectional
+  pin_46:
+    name: TX_READY
+    number: '46'
+    type: output
+  pin_47:
+    name: D_SEL
+    number: '47'
+    type: input
+  pin_48:
+    name: GND
+    number: '48'
+    type: power_in
+  pin_49:
+    name: ~{RESET}
+    number: '49'
+    type: input
+  pin_5:
+    name: ANT_OFF
+    number: '5'
+    type: output
+  pin_50:
+    name: ~{SAFEBOOT}
+    number: '50'
+    type: input
+  pin_51:
+    name: EXTINT
+    number: '51'
+    type: input
+  pin_52:
+    name: Reserved
+    number: '52'
+    type: no_connect
+  pin_53:
+    name: TIMEPULSE
+    number: '53'
+    type: output
+  pin_54:
+    name: Reserved
+    number: '54'
+    type: no_connect
+  pin_55:
+    name: GND
+    number: '55'
+    type: passive
+  pin_6:
+    name: ~{ANT_SHORT}
+    number: '6'
+    type: input
+  pin_7:
+    name: VCC_RF
+    number: '7'
+    type: power_out
+  pin_8:
+    name: Reserved
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: Reserved
+    number: '9'
+    type: no_connect
+product_url: https://www.sparkfun.com/sparkfun-rtk-facet.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: u_blox
+taxonomy_15: zed_f9p_02b
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_4: rtk
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_gnss_rtk_u_blox_zed_f9p_02b/working.yaml

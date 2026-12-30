@@ -1,0 +1,182 @@
+category: ic
+category_name: IC
+datasheet_note: TDK InvenSense DS-000189 rev 1.5. Ordering p. 1, pins and exposed
+  pad pp. 19–20, dimensions pp. 84–85, marking p. 86. LCSC C726001 top and underside
+  photographs.
+datasheet_url: https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000189-icm-20948-v1.5.pdf
+dimensions_mm:
+  exposed_pad_length: 1.7
+  exposed_pad_width: 1.54
+  height: 1.0
+  length: 3.0
+  pitch: 0.4
+  terminal_length: 0.3
+  terminal_width: 0.2
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C726001
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C726001
+drawing_handoff:
+  assembly: Hold MicroMod Asset Tracker U13 and Watershed U6 for open FSYNC. Ground
+    pin 11 if unused per table 10. Verify level shifting, REGOUT and supply 0.1 µF
+    capacitors, startup nCS/SCLK, exposed pad clearance and changed stencil before
+    release.
+  board_evidence: Four IC-14247 sites match pinout, 1.8 V VDD and VDDIO, grounded
+    18/20 and unused 19. Original corner lands 0.495 mm long at 1.5525 radial offset,
+    others 0.60 at 1.50, all 0.25 wide. Auto pHAT U7 and Qwiic U2 route FSYNC to level
+    translators.
+  dimensions: Table 24. 3.00 ±0.10 mm square, 1.00 ±0.05 high. Six 0.20 × 0.30 nominal
+    terminals per side at 0.40 pitch. Exposed metal 1.70 × 1.54 mm.
+  land_pattern: Official KiCad InvenSense footprint with centre keepout and 24 lands
+    0.55 × 0.20 at 0.40 pitch. Do not solder the exposed pad per section 4.4. Leave
+    pins 1–6, 14–17 and 19 open. Ground 18 and reserved pin 20.
+  marking: Table 25, Fig. 15 and LCSC photo agree on I2948 with upper-left index.
+    Preserve only the first line. Omit lot and YYWW.
+  model_reference: Reuse the MPU-9250 display geometry after comparison with Fig.
+    14 and Table 24. Exposed metal visible on underside. Edge radii and laser colour
+    illustrative.
+  orientation: Top view pin 1 upper left. Number down left edge, then counterclockwise.
+    Original EAGLE orientations R180 on Asset Tracker, Auto pHAT and Qwiic 9DoF, R0
+    on Watershed. Confirm sensor axes in firmware.
+  package_reference: ICM-20948 with no order suffix. The dagger in the ordering table
+    denotes compliance. QFN-24 with exposed die pad.
+electrical:
+  accelerometer_ranges: ±2, ±4, ±8, ±16 g
+  compass_range: ±4900 µT
+  gyroscope_ranges: ±250, ±500, ±1000, ±2000 °/s
+  interface: SPI to 7 MHz or I²C to 400 kHz
+  io_supply_voltage: 1.71–1.95 V
+  operating_temperature: −40 to +85 °C, compass −30 to +85 °C
+  supply_voltage: 1.71–3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Sensor_Motion:InvenSense_QFN-24_3x3mm_P0.4mm
+  symbol: Sensor_Motion:ICM-20948
+lcsc_search: ICM-20948
+manufacturer: InvenSense
+manufacturers:
+- manufacturer: InvenSense
+  part_number: ICM-20948
+name_proper: InvenSense ICM-20948 nine-axis inertial sensor, 3 mm QFN-24
+name_readable: InvenSense ICM-20948 nine-axis inertial sensor, 3 mm QFN-24
+name_readable_override: InvenSense ICM-20948 nine-axis inertial sensor, 3 mm QFN-24
+name_short: InvenSense ICM-20948 nine-axis inertial sensor, 3 mm QFN-24
+part_number_jlcpcb: C726001
+part_number_manufacturer: ICM-20948
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: REGOUT
+    number: '10'
+    type: passive
+  pin_11:
+    name: FSYNC
+    number: '11'
+    type: input
+  pin_12:
+    name: INT1
+    number: '12'
+    type: output
+  pin_13:
+    name: VDD
+    number: '13'
+    type: power_in
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: NC
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: NC
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: NC
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: GND
+    number: '18'
+    type: power_in
+  pin_19:
+    name: RESV
+    number: '19'
+    type: no_connect
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_20:
+    name: GND
+    number: '20'
+    type: passive
+  pin_21:
+    name: AUX_DA
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: ~{CS}
+    number: '22'
+    type: input
+  pin_23:
+    name: SCL/SCLK
+    number: '23'
+    type: input
+  pin_24:
+    name: SDA/SDI
+    number: '24'
+    type: bidirectional
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: NC
+    number: '6'
+    type: no_connect
+  pin_7:
+    name: AUX_CL
+    number: '7'
+    type: output
+  pin_8:
+    name: VDDIO
+    number: '8'
+    type: power_in
+  pin_9:
+    name: SDO/AD0
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C726001.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: invensense
+taxonomy_15: icm_20948
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: imu_9_axis
+taxonomy_5: qfn_24
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_imu_9_axis_qfn_24_invensense_icm_20948/working.yaml

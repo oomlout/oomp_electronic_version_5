@@ -1,0 +1,101 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SLUSD87A pp. 3, 5, 8, 20 and 24–25. C388174 confirms large reel
+  order and marking. SparkFun specifies LMR14010A without reel size.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/ff4578797b3f875d481b1ef7e2140ba7.pdf?productCode=C388174
+dimensions_mm:
+  height: 0.95
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.1
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C388174
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C388174
+drawing_handoff:
+  assembly: Check load tolerance on 5V_OUT, 5.18 to 5.53 V from reference spread alone.
+    D6 marked 1 A 23 V in design, verify reverse rating and transient margin before
+    applying high VIN.
+  board_evidence: SparkFun Qwiic Quad Relay U1 IC-15089. SHDN floats enabled. C2 100
+    nF CB to SW, L1 15 µH to 5V_OUT. R5 12 kΩ above R6 2 kΩ predicts 5.355 V nominal
+    from 0.765 V reference.
+  dimensions: Body 2.90 × 1.60, span 2.80 ±0.25, pitch 0.95, height 0.70 to 1.10 mm.
+  land_pattern: TI p. 25 example 1.10 × 0.60 at ±1.35, original 1.35 × 0.55 at ±1.3751,
+    KiCad 1.325 × 0.60 at ±1.1375. Check toe allowance.
+  marking: 1N72 per p. 20 and C388174. Text reads with three leads below. Rotate clockwise
+    for KiCad. Omit logo.
+  model_reference: KiCad TSOT-23-6 like TI TPL5110DDCR. Native 0.95 height within
+    limits.
+  orientation: Top view CB upper left, SW upper right. SHDN active low at 4, see Table
+    4-1.
+  package_reference: TI DDC0006A SOT-23-THIN p. 24. No thermal pad. R large reel,
+    T smaller reel.
+electrical:
+  enable: Float or drive high to run. Low disables, rising threshold 1.25 V typical.
+  feedback_reference: 0.765 V typical
+  input_voltage: 4 to 40 V
+  output_current: 1 A
+  switching_frequency: 700 kHz typical
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-6
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_adjustable_tsot_23_6_texas_instruments_lmr14010addcr
+lcsc_search: LMR14010ADDCR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LMR14010ADDCR
+name_proper: Texas Instruments LMR14010ADDCR adjustable 40 V 1 A buck converter, TSOT-23-6
+name_readable: Texas Instruments LMR14010ADDCR adjustable 40 V 1 A buck converter,
+  TSOT-23-6
+name_readable_override: Texas Instruments LMR14010ADDCR adjustable 40 V 1 A buck converter,
+  TSOT-23-6
+name_short: Texas Instruments LMR14010ADDCR adjustable 40 V 1 A buck converter, TSOT-23-6
+part_number_jlcpcb: C388174
+part_number_manufacturer: LMR14010ADDCR
+pins:
+  pin_1:
+    name: CB
+    number: '1'
+    type: input
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: FB
+    number: '3'
+    type: input
+  pin_4:
+    name: ~{SHDN}
+    number: '4'
+    type: input
+  pin_5:
+    name: VIN
+    number: '5'
+    type: power_in
+  pin_6:
+    name: SW
+    number: '6'
+    type: output
+product_url: https://www.lcsc.com/product-detail/C388174.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lmr14010addcr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter_adjustable
+taxonomy_5: tsot_23_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_converter_adjustable_tsot_23_6_texas_instruments_lmr14010addcr/working.yaml

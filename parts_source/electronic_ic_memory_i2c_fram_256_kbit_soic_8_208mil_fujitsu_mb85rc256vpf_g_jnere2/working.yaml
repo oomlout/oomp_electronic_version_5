@@ -1,0 +1,97 @@
+category: memory
+category_name: Memory
+datasheet_note: Fujitsu DS501-00017-3v0-E via Adafruit, MB85RC256VPF-G-JNERE2, pinout
+  p. 2, order p. 21, M08 drawing p. 23 and marking p. 24.
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/043/904/original/MB85RC256V-DS501-00017-3v0-E.pdf?1500009796
+dimensions_mm:
+  height: 2.1
+  lead_pitch: 1.27
+  length: 5.24
+  overall_width_across_leads: 7.8
+  width: 5.3
+distributors: []
+drawing_handoff:
+  assembly: Check the wide package and avoid the adjacent 150 mil SPI pattern. Confirm
+    address straps and WP.
+  board_evidence: Rank 223 Adafruit FRAM U1 specifies PF with 208 mil body. Eight
+    lands 2.20 × 0.60 mm at ±3.315 mm. Pin 7 WP, pins 1–3 addresses. C2061051 listing
+    references the same part.
+  dimensions: 5.24 × 5.30 mm body, span 7.8 mm, maximum height 2.10 mm. Pitch 1.27
+    mm.
+  land_pattern: KiCad 1.625 × 0.65 mm at ±3.5875 mm. Verify heel allowance.
+  marking: Fujitsu p. 24 lower M08 figure shows RC256V. Omit sample lines E21200 and
+    300.
+  model_reference: KiCad wide SOP, adjusted for 5.24 mm length and 2.10 mm height.
+    Pin dimple approximate.
+  orientation: Pin 1 A0 upper left, mould index at lower left in reading view.
+  package_reference: FPT-8P-M08 wide PF tape and reel. Distinct from the narrow PNF.
+electrical:
+  endurance: 10¹² cycles per byte
+  interface: I²C up to 1 MHz
+  memory: 32,768 × 8 bits
+  supply_voltage: 2.7 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_5.3x5.3mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_memory_i2c_fram_256_kbit_soic_8_208mil_fujitsu_mb85rc256vpf_g_jnere2
+lcsc_search: MB85RC256VPF-G-JNERE2
+manufacturer: Fujitsu
+manufacturers:
+- manufacturer: Fujitsu
+  part_number: MB85RC256VPF-G-JNERE2
+name_proper: Fujitsu MB85RC256VPF-G-JNERE2 256 Kbit I²C FRAM, 208 mil SOP-8
+name_readable: Fujitsu MB85RC256VPF-G-JNERE2 256 Kbit I²C FRAM, 208 mil SOP-8
+name_readable_override: Fujitsu MB85RC256VPF-G-JNERE2 256 Kbit I²C FRAM, 208 mil SOP-8
+name_short: Fujitsu MB85RC256VPF-G-JNERE2 256 Kbit I²C FRAM, 208 mil SOP-8
+part_number_manufacturer: MB85RC256VPF-G-JNERE2
+pins:
+  pin_1:
+    name: A0
+    number: '1'
+    type: input
+  pin_2:
+    name: A1
+    number: '2'
+    type: input
+  pin_3:
+    name: A2
+    number: '3'
+    type: input
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SDA
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SCL
+    number: '6'
+    type: input
+  pin_7:
+    name: WP
+    number: '7'
+    type: input
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+product_url: https://learn.adafruit.com/adafruit-i2c-fram-breakout?view=all
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: fujitsu
+taxonomy_15: mb85rc256vpf_g_jnere2
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: i2c_fram_256_kbit
+taxonomy_5: soic_8_208mil
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_i2c_fram_256_kbit_soic_8_208mil_fujitsu_mb85rc256vpf_g_jnere2/working.yaml

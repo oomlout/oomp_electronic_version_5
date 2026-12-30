@@ -1,0 +1,85 @@
+category: other
+category_name: Other
+datasheet_note: Nidec ST-32 family pp. 1-4, sealed top adjust A, tape T. Exact ST-32ETA103
+  listing at Farnell. Resistance code 14 on p. 3.
+datasheet_url: https://www.nidec-components.com/e/catalog/trimmer/st-32.pdf
+dimensions_mm:
+  height: 2.05
+  lead_pitch: 2.1
+  length: 3.4
+  slot_depth: 0.45
+  width: 3.5
+distributors: []
+drawing_handoff:
+  assembly: Redesign only. Swap end assignments, check direction and land size. Rating
+    matches 1/8 W ±20% request. Existing Bourns 3303W-4 is open frame ±25% and TC33X
+    uses different copper.
+  board_evidence: All three RES-09285 layouts use smaller lands at ±0.85. Source end
+    1 is on left, not right. Wiper VREF, N$1 or SET and source end 3 grounded. No
+    original files available.
+  dimensions: ST-32EA p. 4. Body 3.4 square. Lead span 3.5, thickness 2 plus 0.05
+    standoff. Cross slot 1.50 by 1.90 with 0.50 width and 0.45 depth.
+  land_pattern: P. 3 ST-32EA. Wiper at Y -1.65, 1.60 x 1.50. Ends at X ±1.00, Y 1.60,
+    1.20 square.
+  marking: 10 kΩ code 14 per p. 3. One digit at each lower corner per p. 4. Exclude
+    the variable upper factory characters and dot.
+  model_reference: Pp. 1 and 4. Stainless cover, PPS rotor and J hooks. Finishes and
+    digit shapes illustrative.
+  orientation: Looking down, wiper 2 at top. Terminal 3 lower left and 1 lower right.
+    Clockwise travels toward 3.
+  package_reference: Sealed single-turn cermet. J hooks, Sn-Cu finish. Distinct from
+    TC33X and open frame 3303W-4.
+electrical:
+  adjustment: 210° effective
+  power: 125 mW at 70 °C derate to zero at 125 °C
+  resistance: 10 kΩ ±20%, linear
+  temperature: −55 to +125 °C
+  temperature_coefficient: ±100 ppm/°C max
+  voltage: 35.4 V max for 10 kΩ
+  wiper_current: 3.54 mA max for 10 kΩ
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_potentiometer_trimmer_3_mm_10000_ohm_nidec_components_st_32eta103
+  symbol: Device:R_Potentiometer
+lcsc_search: ST-32ETA103
+manufacturer: Nidec Components
+manufacturers:
+- manufacturer: Nidec Components
+  part_number: ST-32ETA103
+name_proper: Nidec ST-32ETA103 10 kΩ sealed top-adjust SMT trimmer, single turn
+name_readable: Nidec ST-32ETA103 10 kΩ sealed top-adjust SMT trimmer, single turn
+name_readable_override: Nidec ST-32ETA103 10 kΩ sealed top-adjust SMT trimmer, single
+  turn
+name_short: Nidec ST-32ETA103 10 kΩ sealed top-adjust SMT trimmer, single turn
+part_number_manufacturer: ST-32ETA103
+pins:
+  pin_1:
+    name: CCW
+    number: '1'
+    type: passive
+  pin_2:
+    name: Wiper
+    number: '2'
+    type: passive
+  pin_3:
+    name: CW
+    number: '3'
+    type: passive
+product_url: https://uk.farnell.com/nidec-copal-electronics/st-32eta103/trimmer-pot-cermet-10k-1turn-smd/dp/2859752
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nidec_components
+taxonomy_15: st_32eta103
+taxonomy_2: potentiometer
+taxonomy_3: trimmer
+taxonomy_4: 3_mm
+taxonomy_5: 10000_ohm
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_potentiometer_trimmer_3_mm_10000_ohm_nidec_components_st_32eta103/working.yaml

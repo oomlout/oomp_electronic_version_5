@@ -1,0 +1,256 @@
+category: other
+category_name: Other
+datasheet_note: TI SWRS126 Nov 2012. Fig. 2 and table 1 pp. 3–4, mechanical outline
+  p. 10, marking and tray order p. 11. Package addendum 2015 NRND.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600677871526420480-C5611772.pdf
+dimensions_mm:
+  height: 2
+  lead_pitch: 1.2
+  length: 16.3
+  width: 13.5
+distributors:
+- key: jlcpcb
+  part_number: C5611772
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5611772
+drawing_handoff:
+  assembly: Link WL_EN1 to WL_EN2. Ground 21. Link 27–28 and 29–30 via 0 ohm. Confirm
+    VIO_HOST, RF keepouts, boot sequence and firmware. Legacy use only.
+  board_evidence: Rank 145. Both legacy footprints place the outer central ground
+    rows at ±2.65 mm, 0.95 mm inboard of Fig. 2. Review copper and paste before use.
+    Pins 5 and 7 have different nets. Verify link and 1.8 V test levels.
+  dimensions: 16.30 × 13.50 × 2.00 mm. Long side vertical for PCB and horizontal for
+    label.
+  land_pattern: Fig. 2. Signal pitch 1.20 mm, six inner grounds centred at x ±2.15,
+    y 0 and ±3.60. Check shield clearance and stencil.
+  marking: TI Fig. 8 CC3000MOD on the shield. Omit logo and YYWWSSF. Adafruit 1469-02
+    shows an alternate regulatory legend. No certification claims.
+  model_reference: Fig. 7 envelope and Fig. 2 lands. Illustrative shield radius, substrate
+    thickness and index. Display rotated counterclockwise from the footprint.
+  orientation: Figure 2 pin 1 below corner 43. Figure 8 rotated for readable text
+    with dot at lower left.
+  package_reference: CC3000MOD 46-land module. Not the 126-ball IC.
+electrical:
+  antenna: 50 ohm, single ended
+  interface: SPI
+  supply_voltage: VBAT_IN 2.7 to 4.8 V
+  temperature: -20 to +70 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_wifi_texas_instruments_cc3000mod
+  symbol: OOMP_Custom:electronic_module_wifi_texas_instruments_cc3000mod
+lcsc_search: CC3000MOD
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: CC3000MOD
+name_proper: Texas Instruments CC3000MOD SimpleLink Wi-Fi module, SPI, 46 lands
+name_readable: Texas Instruments CC3000MOD SimpleLink Wi-Fi module, SPI, 46 lands
+name_readable_override: Texas Instruments CC3000MOD SimpleLink Wi-Fi module, SPI,
+  46 lands
+name_short: Texas Instruments CC3000MOD SimpleLink Wi-Fi module, SPI, 46 lands
+part_number_jlcpcb: C5611772
+part_number_manufacturer: CC3000MOD
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: GND
+    number: '10'
+    type: power_in
+  pin_11:
+    name: GND
+    number: '11'
+    type: power_in
+  pin_12:
+    name: SPI_CS
+    number: '12'
+    type: input
+  pin_13:
+    name: SPI_DOUT
+    number: '13'
+    type: output
+  pin_14:
+    name: SPI_IRQ
+    number: '14'
+    type: output
+  pin_15:
+    name: SPI_DIN
+    number: '15'
+    type: input
+  pin_16:
+    name: GND
+    number: '16'
+    type: power_in
+  pin_17:
+    name: SPI_CLK
+    number: '17'
+    type: input
+  pin_18:
+    name: GND
+    number: '18'
+    type: power_in
+  pin_19:
+    name: VBAT_IN
+    number: '19'
+    type: power_in
+  pin_2:
+    name: Reserved_1
+    number: '2'
+    type: passive
+  pin_20:
+    name: GND
+    number: '20'
+    type: power_in
+  pin_21:
+    name: EXT_32K
+    number: '21'
+    type: passive
+  pin_22:
+    name: GND
+    number: '22'
+    type: power_in
+  pin_23:
+    name: VIO_HOST
+    number: '23'
+    type: power_in
+  pin_24:
+    name: Reserved_3
+    number: '24'
+    type: passive
+  pin_25:
+    name: GND
+    number: '25'
+    type: power_in
+  pin_26:
+    name: VBAT_SW_EN
+    number: '26'
+    type: input
+  pin_27:
+    name: SDA_EEPROM
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: SDA_CC3000
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: SCL_EEPROM
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_30:
+    name: SCL_CC3000
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: GND
+    number: '31'
+    type: power_in
+  pin_32:
+    name: GND
+    number: '32'
+    type: power_in
+  pin_33:
+    name: GND
+    number: '33'
+    type: power_in
+  pin_34:
+    name: GND
+    number: '34'
+    type: power_in
+  pin_35:
+    name: RF_ANT
+    number: '35'
+    type: passive
+  pin_36:
+    name: GND
+    number: '36'
+    type: power_in
+  pin_37:
+    name: GND
+    number: '37'
+    type: power_in
+  pin_38:
+    name: GND
+    number: '38'
+    type: power_in
+  pin_39:
+    name: GND
+    number: '39'
+    type: power_in
+  pin_4:
+    name: Reserved_2
+    number: '4'
+    type: passive
+  pin_40:
+    name: GND
+    number: '40'
+    type: power_in
+  pin_41:
+    name: GND
+    number: '41'
+    type: power_in
+  pin_42:
+    name: GND
+    number: '42'
+    type: power_in
+  pin_43:
+    name: GND
+    number: '43'
+    type: power_in
+  pin_44:
+    name: GND
+    number: '44'
+    type: power_in
+  pin_45:
+    name: GND
+    number: '45'
+    type: power_in
+  pin_46:
+    name: GND
+    number: '46'
+    type: power_in
+  pin_5:
+    name: WL_EN2
+    number: '5'
+    type: input
+  pin_6:
+    name: WL_RS232_TX
+    number: '6'
+    type: output
+  pin_7:
+    name: WL_EN1
+    number: '7'
+    type: input
+  pin_8:
+    name: WL_RS232_RX
+    number: '8'
+    type: input
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-CC3000MOD/C5611772
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: cc3000mod
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_texas_instruments_cc3000mod/working.yaml

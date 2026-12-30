@@ -1,0 +1,85 @@
+category: led
+category_name: LED
+datasheet_note: DS208 dated 20141216, PDF pp. 4–5, 7–8. AS7265X drawings cite DS208.
+  Its 5700 K selection gives this order. No explicit fitted MPN. See also Lumileds
+  AB208 (queue/601_1100/evidence/680/assembly.pdf) pp. 3, 5.
+datasheet_url: https://www.mouser.com/ds/2/602/DS208-541545.pdf
+dimensions_mm:
+  body_length: 2.8
+  height: 0.75
+  length: 3.1
+  overall_length_max: 3.2
+  width: 1.4
+  window_length: 2.48
+  window_width: 1.15
+distributors: []
+drawing_handoff:
+  assembly: Board-specific stencil. For new boards review AB208 Fig. 3 smaller mask
+    openings, single cathode aperture and heat spreading. Verify drive, junction temperature
+    and exact order before production.
+  board_evidence: Both Qwiic AS7265X D2 use SUPER_BRIGHT_SMD_LED_3014, DIO-13728,
+    A on N$6 and C on LED_DRV. Values 5700k and White, 60mA. Both reference Lumileds
+    DS208.
+  dimensions: DS208 Fig. 2. Moulding 2.80 × 1.40 mm, 0.75 ±0.08 mm high. 3.1 lead
+    span before tip detail, 3.20 max overall. Optical centre at package centre.
+  land_pattern: Replicate SparkFun D2 including layer 31. A 1 × 0.8 centred −1.2,
+    K 1.9 × 0.8 centred +0.827. Three 0.60 square paste windows at −1.2, +0.3, +1.3
+    mm.
+  marking: Corner notch only per AB208. No printed legend on DigiKey family photo.
+    Phosphor colour illustrative.
+  model_reference: Use DS208 Fig. 2 and AB208 Fig. 1. Nominalised terminal span, stubs,
+    silicone profile, notch and side relief. No internal die detail.
+  orientation: Top view. AB208 Fig. 1 large heat-spreading terminal at right is K
+    pin 1. Notch at lower right, small pad left is A pin 2.
+  package_reference: LUXEON 3014 white phosphor-converted emitter with copper alloy
+    lead frame and silicone window.
+electrical:
+  colour_temperature_kelvin: 5700
+  cri_min: 80
+  dc_forward_current_max_ma: 100
+  forward_current_test_ma: 60
+  forward_voltage: 2.8 to 3.3 V, 3.1 typical at 60 mA
+  junction_temperature_max_c: 100
+  luminous_flux: 22 lm minimum, 25 lm typical at 60 mA and 25 °C junction
+  msl: 3
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_3014_white_5700_kelvin_lumileds_l130_5780001400001
+  symbol: Device:LED
+lcsc_search: 3014 led
+manufacturer: Lumileds
+manufacturers:
+- manufacturer: Lumileds
+  part_number: L130-5780001400001
+name_proper: Lumileds LUXEON 3014 cool white LED, 5700 K, 80 CRI
+name_readable: Lumileds LUXEON 3014 cool white LED, 5700 K, 80 CRI
+name_readable_override: Lumileds LUXEON 3014 cool white LED, 5700 K, 80 CRI
+name_short: Lumileds LUXEON 3014 cool white LED, 5700 K, 80 CRI
+part_number_manufacturer: L130-5780001400001
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/lumileds/L130-5780001400001/4754502
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: lumileds
+taxonomy_15: l130_5780001400001
+taxonomy_2: led
+taxonomy_3: '3014'
+taxonomy_4: white
+taxonomy_5: 5700_kelvin
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_3014_white_5700_kelvin_lumileds_l130_5780001400001/working.yaml

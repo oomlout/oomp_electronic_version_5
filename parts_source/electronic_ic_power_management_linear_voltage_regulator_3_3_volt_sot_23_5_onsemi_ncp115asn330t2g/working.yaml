@@ -1,0 +1,91 @@
+category: power_management
+category_name: Power management
+datasheet_note: onsemi NCP115/D Rev. 4 pp. 1–2 specifications and pins, p. 16 TSOP-5
+  order and marking, p. 17 case 483.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588914659897958401-C603505.pdf
+dimensions_mm:
+  body_width: 1.5
+  height: 1
+  lead_pitch: 0.95
+  length: 3
+  width: 2.75
+distributors:
+- key: jlcpcb
+  part_number: C603505
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C603505
+drawing_handoff:
+  assembly: Check VBUS maximum and thermal dissipation. Use local ceramic input and
+    output capacitors with at least 1 µF effective on OUT.
+  board_evidence: Rank 131. Both boards tie IN and EN to VBUS, NC4 open and OUT5 to
+    +3V3. Legacy pads 1.56 × 0.65 mm at ±1.35 mm. Base name omits reel option.
+  dimensions: 3 × 1.5 mm body, span 2.5–3.0 mm, height 0.90–1.10 mm, pitch 0.95 mm.
+  land_pattern: KiCad 1.325 × 0.60 mm at ±1.1375 mm. Case 483 example 1 × 0.70 mm
+    at ±1.20 mm. Verify solder fillet.
+  marking: QAK per p. 16 for both T1G and T2G. Use the table to resolve the rounded
+    first letter in JLC C603505. Omit assembly, date and optional-position Pb-free
+    dot.
+  model_reference: KiCad SOT-23-5 scaled to case 483 length 3 mm and height 1 mm.
+    Lead form and index illustrative.
+  orientation: KiCad top view IN upper left. Turn legend 90° from three leads below.
+  package_reference: SN TSOP-5 case 483. A version, normal slew rate.
+electrical:
+  enable: Active high, active discharge when off
+  output_current: 300 mA subject to dropout and thermal limits
+  output_voltage: 3.3 V
+  supply: 1.7–5.5 V input range, allow headroom over VOUT
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_onsemi_ncp115asn330t2g
+lcsc_search: NCP115ASN330T2G
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: NCP115ASN330T2G
+name_proper: onsemi NCP115ASN330T2G 3.3 V 300 mA LDO with active discharge, TSOP-5
+name_readable: onsemi NCP115ASN330T2G 3.3 V 300 mA LDO with active discharge, TSOP-5
+name_readable_override: onsemi NCP115ASN330T2G 3.3 V 300 mA LDO with active discharge,
+  TSOP-5
+name_short: onsemi NCP115ASN330T2G 3.3 V 300 mA LDO with active discharge, TSOP-5
+part_number_jlcpcb: C603505
+part_number_manufacturer: NCP115ASN330T2G
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+product_url: https://jlcpcb.com/partdetail/onsemi-NCP115ASN330T2G/C603505
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: ncp115asn330t2g
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_onsemi_ncp115asn330t2g/working.yaml

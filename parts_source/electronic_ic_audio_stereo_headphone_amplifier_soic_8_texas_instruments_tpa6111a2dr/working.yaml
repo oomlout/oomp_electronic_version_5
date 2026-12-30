@@ -1,0 +1,103 @@
+category: ic
+category_name: IC
+datasheet_note: TI SLOS313C. Pin functions p. 3, operating range p. 4, order addendum
+  p. 20, D0008A pp. 25–27.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tpa6111a2
+dimensions_mm:
+  body_width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  length: 6
+  width: 4.9
+distributors:
+- key: jlcpcb
+  part_number: C497472
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C497472
+drawing_handoff:
+  assembly: Check input and feedback resistors, BYPASS capacitor, supply decoupling
+    and load impedance.
+  board_evidence: Rank 119. Both boards use 3.3 V on pin 8 and ground SHUTDOWN pin
+    5 to enable the device.
+  dimensions: 3.90 × 4.90 mm body with 6 mm overall span and 1.75 mm maximum height,
+    pitch 1.27 mm.
+  land_pattern: KiCad 1.27 mm pitch lands. Check solder overlap with board row spacings
+    5.60 and 5.2324 mm and TI example p. 26.
+  marking: 6111A2 per DR row on p. 20 and JLC C497472 view 3. Omit TI logo and production
+    codes.
+  model_reference: KiCad narrow SOIC-8. Pin-one indicator style and marking position
+    illustrative.
+  orientation: VO1 upper left. Rotate 90° counterclockwise for lead 1 at lower left.
+  package_reference: D narrow SOIC-8 on reel. Exclude DGN exposed-pad package.
+electrical:
+  channels: Two inverting inputs, stereo outputs
+  shutdown: Active high
+  supply: 2.5 to 5.5 V
+  temperature: -40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_audio_stereo_headphone_amplifier_soic_8_texas_instruments_tpa6111a2dr
+lcsc_search: TPA6111A2DR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPA6111A2DR
+name_proper: Texas Instruments TPA6111A2DR stereo headphone amplifier, SOIC-8
+name_readable: Texas Instruments TPA6111A2DR stereo headphone amplifier, SOIC-8
+name_readable_override: Texas Instruments TPA6111A2DR stereo headphone amplifier,
+  SOIC-8
+name_short: Texas Instruments TPA6111A2DR stereo headphone amplifier, SOIC-8
+part_number_jlcpcb: C497472
+part_number_manufacturer: TPA6111A2DR
+pins:
+  pin_1:
+    name: VO1
+    number: '1'
+    type: output
+  pin_2:
+    name: IN1-
+    number: '2'
+    type: input
+  pin_3:
+    name: BYPASS
+    number: '3'
+    type: passive
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SHUTDOWN
+    number: '5'
+    type: input
+  pin_6:
+    name: IN2-
+    number: '6'
+    type: input
+  pin_7:
+    name: VO2
+    number: '7'
+    type: output
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPA6111A2DR/C497472
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tpa6111a2dr
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: stereo_headphone_amplifier
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_audio_stereo_headphone_amplifier_soic_8_texas_instruments_tpa6111a2dr/working.yaml

@@ -1,0 +1,675 @@
+category: other
+category_name: Other
+datasheet_note: AzureWave AW-CU488 Rev G DF standard pp. 1, 10–18, 22–23 via SparkFun.
+  Cover and board AW-CU488 take precedence over inconsistent AW-CU448 overview.
+datasheet_url: https://cdn.sparkfun.com/assets/c/1/6/d/3/AW-CU488_DS_DF_G_STD.pdf
+dimensions_mm:
+  height: 3.15
+  length: 36.0
+  pitch: 1.8
+  width: 18.0
+distributors: []
+drawing_handoff:
+  assembly: Isolate A7. Verify header routing before reuse. Keep metal and copper
+    clear of antenna on all layers, review board edge placement and RF path. Footprint
+    restricts outer layers only.
+  board_evidence: Reject automatic substitution on SparkFun Thing Plus U1 IC-16762.
+    Pin A7 labelled PA28/RREF and routed to J7.5. P. 12 says NC floating with internal
+    USB 12k pulldown. Other 149 terminals agree including 3V3 F1, VBAT_MEAS D2, CHIP_EN
+    K11 and floating B3–B9, H1–2, J1–13.
+  dimensions: 36 x 18 ±0.2, height 3.15 ±0.25, board 1 ±0.1. 10 x 15 contacts 0.75
+    diameter on 1.80 pitch. No I row.
+  land_pattern: P. 22 terminals centred on module. SparkFun U1 translate X +2.00 from
+    source origin. 150 round 0.75 copper pads, 0.635 circular paste including polygon
+    stroke. Outer copper keepout 8.314 x 18 at antenna per EAGLE restrict layers 41
+    and 42.
+  marking: No lettering visible on shield in https://www.sparkfun.com/media/catalog/product/S/p/SparkFun_AzureWave_Thing_Plus_AW-CU488_01.jpg
+    . Omit host silkscreen.
+  model_reference: P. 22 nominal envelope. Shield, antenna, RF socket, colour and
+    plating illustrative, no functional RF geometry.
+  orientation: A1 lower right in top view, antenna left. P. 22 bottom drawing mirrored
+    in X. Photo 01 rotated counterclockwise.
+  package_reference: LGA150 with antenna and external coax connector. 500 units per
+    reel.
+electrical:
+  battery_input: VBAT_MEAS ADC 5 V tolerant
+  supply: 3.0–3.6 V
+  temperature: -20 to +85 C
+  wireless: 802.11a/b/g/n 1T1R and BLE
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_wifi_bluetooth_azurewave_aw_cu488
+  symbol: OOMP_Custom:electronic_module_wifi_bluetooth_azurewave_aw_cu488
+lcsc_search: AW-CU488
+manufacturer: AzureWave
+manufacturers:
+- manufacturer: AzureWave
+  part_number: AW-CU488
+name_proper: AzureWave AW-CU488 dual-band Wi-Fi and Bluetooth LE microcontroller module,
+  LGA150
+name_readable: AzureWave AW-CU488 dual-band Wi-Fi and Bluetooth LE microcontroller
+  module, LGA150
+name_readable_override: AzureWave AW-CU488 dual-band Wi-Fi and Bluetooth LE microcontroller
+  module, LGA150
+name_short: AzureWave AW-CU488 dual-band Wi-Fi and Bluetooth LE microcontroller module,
+  LGA150
+part_number_manufacturer: AW-CU488
+pins:
+  pin_A1:
+    name: GND
+    number: A1
+    type: power_in
+  pin_A10:
+    name: PA18
+    number: A10
+    type: bidirectional
+  pin_A11:
+    name: PA16
+    number: A11
+    type: bidirectional
+  pin_A12:
+    name: PA14
+    number: A12
+    type: bidirectional
+  pin_A13:
+    name: PA12
+    number: A13
+    type: bidirectional
+  pin_A14:
+    name: GND
+    number: A14
+    type: power_in
+  pin_A15:
+    name: GND
+    number: A15
+    type: power_in
+  pin_A2:
+    name: GND
+    number: A2
+    type: power_in
+  pin_A3:
+    name: PB1
+    number: A3
+    type: bidirectional
+  pin_A4:
+    name: PB2
+    number: A4
+    type: bidirectional
+  pin_A5:
+    name: PA25
+    number: A5
+    type: bidirectional
+  pin_A6:
+    name: PA26
+    number: A6
+    type: bidirectional
+  pin_A7:
+    name: NC
+    number: A7
+    type: no_connect
+  pin_A8:
+    name: PA30
+    number: A8
+    type: bidirectional
+  pin_A9:
+    name: PA27
+    number: A9
+    type: bidirectional
+  pin_B1:
+    name: PB3
+    number: B1
+    type: bidirectional
+  pin_B10:
+    name: PA19
+    number: B10
+    type: bidirectional
+  pin_B11:
+    name: PA17
+    number: B11
+    type: bidirectional
+  pin_B12:
+    name: PA15
+    number: B12
+    type: bidirectional
+  pin_B13:
+    name: PA13
+    number: B13
+    type: bidirectional
+  pin_B14:
+    name: GND
+    number: B14
+    type: power_in
+  pin_B15:
+    name: GND
+    number: B15
+    type: power_in
+  pin_B2:
+    name: PB4
+    number: B2
+    type: bidirectional
+  pin_B3:
+    name: NC
+    number: B3
+    type: no_connect
+  pin_B4:
+    name: NC
+    number: B4
+    type: no_connect
+  pin_B5:
+    name: NC
+    number: B5
+    type: no_connect
+  pin_B6:
+    name: NC
+    number: B6
+    type: no_connect
+  pin_B7:
+    name: NC
+    number: B7
+    type: no_connect
+  pin_B8:
+    name: NC
+    number: B8
+    type: no_connect
+  pin_B9:
+    name: NC
+    number: B9
+    type: no_connect
+  pin_C1:
+    name: PB5
+    number: C1
+    type: bidirectional
+  pin_C10:
+    name: GND
+    number: C10
+    type: power_in
+  pin_C11:
+    name: GND
+    number: C11
+    type: power_in
+  pin_C12:
+    name: GND
+    number: C12
+    type: power_in
+  pin_C13:
+    name: GND
+    number: C13
+    type: power_in
+  pin_C14:
+    name: GND
+    number: C14
+    type: power_in
+  pin_C15:
+    name: GND
+    number: C15
+    type: power_in
+  pin_C2:
+    name: PB6
+    number: C2
+    type: bidirectional
+  pin_C3:
+    name: GND
+    number: C3
+    type: power_in
+  pin_C4:
+    name: GND
+    number: C4
+    type: power_in
+  pin_C5:
+    name: GND
+    number: C5
+    type: power_in
+  pin_C6:
+    name: GND
+    number: C6
+    type: power_in
+  pin_C7:
+    name: GND
+    number: C7
+    type: power_in
+  pin_C8:
+    name: GND
+    number: C8
+    type: power_in
+  pin_C9:
+    name: GND
+    number: C9
+    type: power_in
+  pin_D1:
+    name: PB7
+    number: D1
+    type: bidirectional
+  pin_D10:
+    name: GND
+    number: D10
+    type: power_in
+  pin_D11:
+    name: GND
+    number: D11
+    type: power_in
+  pin_D12:
+    name: GND
+    number: D12
+    type: power_in
+  pin_D13:
+    name: GND
+    number: D13
+    type: power_in
+  pin_D14:
+    name: GND
+    number: D14
+    type: power_in
+  pin_D15:
+    name: GND
+    number: D15
+    type: power_in
+  pin_D2:
+    name: VBAT_MEAS
+    number: D2
+    type: input
+  pin_D3:
+    name: GND
+    number: D3
+    type: power_in
+  pin_D4:
+    name: GND
+    number: D4
+    type: power_in
+  pin_D5:
+    name: GND
+    number: D5
+    type: power_in
+  pin_D6:
+    name: GND
+    number: D6
+    type: power_in
+  pin_D7:
+    name: GND
+    number: D7
+    type: power_in
+  pin_D8:
+    name: GND
+    number: D8
+    type: power_in
+  pin_D9:
+    name: GND
+    number: D9
+    type: power_in
+  pin_E1:
+    name: GND
+    number: E1
+    type: power_in
+  pin_E10:
+    name: GND
+    number: E10
+    type: power_in
+  pin_E11:
+    name: GND
+    number: E11
+    type: power_in
+  pin_E12:
+    name: GND
+    number: E12
+    type: power_in
+  pin_E13:
+    name: GND
+    number: E13
+    type: power_in
+  pin_E14:
+    name: GND
+    number: E14
+    type: power_in
+  pin_E15:
+    name: GND
+    number: E15
+    type: power_in
+  pin_E2:
+    name: GND
+    number: E2
+    type: power_in
+  pin_E3:
+    name: GND
+    number: E3
+    type: power_in
+  pin_E4:
+    name: GND
+    number: E4
+    type: power_in
+  pin_E5:
+    name: GND
+    number: E5
+    type: power_in
+  pin_E6:
+    name: GND
+    number: E6
+    type: power_in
+  pin_E7:
+    name: GND
+    number: E7
+    type: power_in
+  pin_E8:
+    name: GND
+    number: E8
+    type: power_in
+  pin_E9:
+    name: GND
+    number: E9
+    type: power_in
+  pin_F1:
+    name: 3V3
+    number: F1
+    type: power_in
+  pin_F10:
+    name: GND
+    number: F10
+    type: power_in
+  pin_F11:
+    name: GND
+    number: F11
+    type: power_in
+  pin_F12:
+    name: GND
+    number: F12
+    type: power_in
+  pin_F13:
+    name: GND
+    number: F13
+    type: power_in
+  pin_F14:
+    name: GND
+    number: F14
+    type: power_in
+  pin_F15:
+    name: GND
+    number: F15
+    type: power_in
+  pin_F2:
+    name: GND
+    number: F2
+    type: power_in
+  pin_F3:
+    name: GND
+    number: F3
+    type: power_in
+  pin_F4:
+    name: GND
+    number: F4
+    type: power_in
+  pin_F5:
+    name: GND
+    number: F5
+    type: power_in
+  pin_F6:
+    name: GND
+    number: F6
+    type: power_in
+  pin_F7:
+    name: GND
+    number: F7
+    type: power_in
+  pin_F8:
+    name: GND
+    number: F8
+    type: power_in
+  pin_F9:
+    name: GND
+    number: F9
+    type: power_in
+  pin_G1:
+    name: GND
+    number: G1
+    type: power_in
+  pin_G10:
+    name: GND
+    number: G10
+    type: power_in
+  pin_G11:
+    name: GND
+    number: G11
+    type: power_in
+  pin_G12:
+    name: GND
+    number: G12
+    type: power_in
+  pin_G13:
+    name: GND
+    number: G13
+    type: power_in
+  pin_G14:
+    name: GND
+    number: G14
+    type: power_in
+  pin_G15:
+    name: GND
+    number: G15
+    type: power_in
+  pin_G2:
+    name: GND
+    number: G2
+    type: power_in
+  pin_G3:
+    name: GND
+    number: G3
+    type: power_in
+  pin_G4:
+    name: GND
+    number: G4
+    type: power_in
+  pin_G5:
+    name: GND
+    number: G5
+    type: power_in
+  pin_G6:
+    name: GND
+    number: G6
+    type: power_in
+  pin_G7:
+    name: GND
+    number: G7
+    type: power_in
+  pin_G8:
+    name: GND
+    number: G8
+    type: power_in
+  pin_G9:
+    name: GND
+    number: G9
+    type: power_in
+  pin_H1:
+    name: NC
+    number: H1
+    type: no_connect
+  pin_H10:
+    name: GND
+    number: H10
+    type: power_in
+  pin_H11:
+    name: GND
+    number: H11
+    type: power_in
+  pin_H12:
+    name: GND
+    number: H12
+    type: power_in
+  pin_H13:
+    name: GND
+    number: H13
+    type: power_in
+  pin_H14:
+    name: GND
+    number: H14
+    type: power_in
+  pin_H15:
+    name: GND
+    number: H15
+    type: power_in
+  pin_H2:
+    name: NC
+    number: H2
+    type: no_connect
+  pin_H3:
+    name: GND
+    number: H3
+    type: power_in
+  pin_H4:
+    name: GND
+    number: H4
+    type: power_in
+  pin_H5:
+    name: GND
+    number: H5
+    type: power_in
+  pin_H6:
+    name: GND
+    number: H6
+    type: power_in
+  pin_H7:
+    name: GND
+    number: H7
+    type: power_in
+  pin_H8:
+    name: GND
+    number: H8
+    type: power_in
+  pin_H9:
+    name: GND
+    number: H9
+    type: power_in
+  pin_J1:
+    name: NC
+    number: J1
+    type: no_connect
+  pin_J10:
+    name: NC
+    number: J10
+    type: no_connect
+  pin_J11:
+    name: NC
+    number: J11
+    type: no_connect
+  pin_J12:
+    name: NC
+    number: J12
+    type: no_connect
+  pin_J13:
+    name: NC
+    number: J13
+    type: no_connect
+  pin_J14:
+    name: GND
+    number: J14
+    type: power_in
+  pin_J15:
+    name: GND
+    number: J15
+    type: power_in
+  pin_J2:
+    name: NC
+    number: J2
+    type: no_connect
+  pin_J3:
+    name: NC
+    number: J3
+    type: no_connect
+  pin_J4:
+    name: NC
+    number: J4
+    type: no_connect
+  pin_J5:
+    name: NC
+    number: J5
+    type: no_connect
+  pin_J6:
+    name: NC
+    number: J6
+    type: no_connect
+  pin_J7:
+    name: NC
+    number: J7
+    type: no_connect
+  pin_J8:
+    name: NC
+    number: J8
+    type: no_connect
+  pin_J9:
+    name: NC
+    number: J9
+    type: no_connect
+  pin_K1:
+    name: PB22
+    number: K1
+    type: bidirectional
+  pin_K10:
+    name: PA2
+    number: K10
+    type: bidirectional
+  pin_K11:
+    name: CHIP_EN
+    number: K11
+    type: input
+  pin_K12:
+    name: PA7
+    number: K12
+    type: bidirectional
+  pin_K13:
+    name: PA8
+    number: K13
+    type: bidirectional
+  pin_K14:
+    name: GND
+    number: K14
+    type: power_in
+  pin_K15:
+    name: GND
+    number: K15
+    type: power_in
+  pin_K2:
+    name: PB23
+    number: K2
+    type: bidirectional
+  pin_K3:
+    name: GND
+    number: K3
+    type: power_in
+  pin_K4:
+    name: GND
+    number: K4
+    type: power_in
+  pin_K5:
+    name: PB26
+    number: K5
+    type: bidirectional
+  pin_K6:
+    name: PB29
+    number: K6
+    type: bidirectional
+  pin_K7:
+    name: PB31
+    number: K7
+    type: bidirectional
+  pin_K8:
+    name: PA0
+    number: K8
+    type: bidirectional
+  pin_K9:
+    name: PA4
+    number: K9
+    type: bidirectional
+product_url: https://www.sparkfun.com/sparkfun-azurewave-thing-plus-aw-cu488.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: azurewave
+taxonomy_15: aw_cu488
+taxonomy_2: module
+taxonomy_3: wifi_bluetooth
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_bluetooth_azurewave_aw_cu488/working.yaml

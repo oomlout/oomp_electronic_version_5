@@ -1,0 +1,97 @@
+category: other
+category_name: Other
+datasheet_note: Tyco Electronics SSRF April 2009 pp. 1–2 via SparkFun Qwiic Dual SSR
+  guide. Order named in guide. See queue/601_1100/evidence/747/ for guide, board and
+  DigiKey 2126937 series reference.
+datasheet_url: https://cdn.sparkfun.com/assets/7/4/5/8/7/SSRF_Data_Sheet_0409.pdf
+dimensions_mm:
+  body_height: 34.3
+  fin_span_reference: 38.1
+  height: 41.9
+  lead_diameter: 1.0
+  length: 43.1
+  tail_length: 7.6
+  width: 22.8
+distributors: []
+drawing_handoff:
+  assembly: Verify ≥3 V across input under load after resistor and driver losses.
+    Only 0.3 V nominal headroom. Review creepage, protection, PCB and terminal limits
+    and thermal derating independently. No board-level 25 A claim.
+  board_evidence: SparkFun Qwiic Dual Solid State Relay K1/K2 COM-15155, 44.45 mm
+    apart. Pins 1/2 to J4/J5 P2/P1 respectively. Pin 3 to 3.3 V, pin 4 through R2/R5
+    47 Ω to Q1/Q2.
+  dimensions: 43.1 × 22.8, height 34.3 max plus 7.6 typical free leads. Drawing labels
+    heatsink 1.6 inch and 38.1 mm inconsistently. Use 38.1 for illustration only.
+  land_pattern: P. 2 inch chain from pin 4 gives 5.08, 17.78, 27.94 mm. Retain EAGLE
+    Ø1.651 drills and Ø2.8194 lands for Ø1 leads. Outline dimensions are reference
+    only.
+  marking: Tyco p. 1 photo confirms SSRF-240D25 on vertical face. Lettering modelled
+    as separate solids. No top print, approvals, logo or batch codes. Series reference
+    has a different artwork layout.
+  model_reference: Black epoxy case with four fins, side profile and spacing approximate.
+    18.3 mm from pin row to fin tips. Use a current mechanical print before release.
+  orientation: Facing fins, 4 3 2 1 from left. PCB top with fins towards negative
+    Y has 1 2 3 4 from left, DC plus on 3. Display shows the fin face.
+  package_reference: SSRF-240D25, ordinary zero-cross version. Suffix R denotes a
+    different trigger.
+electrical:
+  control: 3–15 V DC, 3 V must operate, 1 V release, 15 mA at 5 V
+  current: 0.06–25 A RMS with forced air and heatsink at or below 85 °C. Convection
+    10 A max through 25 °C ambient, derate above per p. 2.
+  isolation: 4000 V RMS input to output
+  load: 12–280 V AC RMS, 47–63 Hz
+  switching: SPST NO paired SCR zero cross
+  temperature: −30 to +80 °C operating
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_relay_solid_state_spst_no_zero_cross_3_to_15_volt_through_hole_te_connectivity_ssrf_240d25
+  symbol: OOMP_Custom:electronic_relay_solid_state_spst_no_zero_cross_3_to_15_volt_through_hole_te_connectivity_ssrf_240d25
+lcsc_search: SSRF-240D25
+manufacturer: TE Connectivity
+manufacturers:
+- manufacturer: TE Connectivity
+  part_number: SSRF-240D25
+name_proper: TE Connectivity SSRF-240D25 zero-cross AC solid state relay, 3–15 V control,
+  integral heatsink
+name_readable: TE Connectivity SSRF-240D25 zero-cross AC solid state relay, 3–15 V
+  control, integral heatsink
+name_readable_override: TE Connectivity SSRF-240D25 zero-cross AC solid state relay,
+  3–15 V control, integral heatsink
+name_short: TE Connectivity SSRF-240D25 zero-cross AC solid state relay, 3–15 V control,
+  integral heatsink
+part_number_manufacturer: SSRF-240D25
+pins:
+  pin_1:
+    name: AC1
+    number: '1'
+    type: passive
+  pin_2:
+    name: AC2
+    number: '2'
+    type: passive
+  pin_3:
+    name: DC+
+    number: '3'
+    type: passive
+  pin_4:
+    name: DC−
+    number: '4'
+    type: passive
+product_url: https://learn.sparkfun.com/tutorials/sparkfun-qwiic-dual-solid-state-relay-hookup-guide/hardware-overview
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: te_connectivity
+taxonomy_15: ssrf_240d25
+taxonomy_2: relay
+taxonomy_3: solid_state
+taxonomy_4: spst_no
+taxonomy_5: zero_cross
+taxonomy_6: 3_to_15_volt
+taxonomy_7: through_hole
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_relay_solid_state_spst_no_zero_cross_3_to_15_volt_through_hole_te_connectivity_ssrf_240d25/working.yaml

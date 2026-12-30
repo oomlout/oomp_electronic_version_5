@@ -1,0 +1,90 @@
+category: power_management
+category_name: Power management
+datasheet_note: onsemi NCP1400A/D Rev. 12 PDF pp. 2–5 and 17, obsolete. SparkFun DEV-11260
+  photo 11260-01 in queue/301_600/evidence/546/photo.jpg.
+datasheet_url: https://www.onsemi.com/pdf/datasheet/ncp1400a-d.pdf
+dimensions_mm:
+  height: 1.0
+  lead_pitch: 0.95
+  length: 3.0
+  maximum_height: 1.1
+  overall_width_across_leads: 2.75
+  width: 1.5
+distributors: []
+drawing_handoff:
+  assembly: Verify actual fitted part and current budget. SparkFun README 150 mA exceeds
+    the IC headline 100 mA. Check input range, inductor saturation, CE startup, diode
+    loss and fuse.
+  board_evidence: LilyPad LiPower U1 NCP1400-5V. CE and OUT to D2 cathode and 100MA
+    PTC, 3 unused, 4 GND, 5 LX to 22 µH L1 and MBRA140 D2 anode. OUT senses and powers
+    control. Confirm A revision.
+  dimensions: 3.0 × 1.5 body. Span 2.5–3.0, height 0.9–1.1. Nominal 0.95 pitch.
+  land_pattern: p. 17 suggests 1 × 0.7 on 2.4 centres. KiCad 1.325 × 0.6 on 2.275.
+    Host 1.20 × 0.55 on 2.60. Check toe and heel against actual leads.
+  marking: PDF pp. 2–3 identify DAD for 5 V. Omit site, year, week and optional dots.
+    DEV-11260 image insufficient for production suffix.
+  model_reference: KiCad TSOT-23-5 scaled in Y and Z. 2.8 span, body width and bevel
+    approximate.
+  orientation: CE pin 1 lower left with mark upright. Rotate text 270 degrees for
+    1 at upper left.
+  package_reference: TSOP-5 SN case 483-02 issue K, 5 V Pb-free tape and reel. Explicitly
+    exclude 3.3 V DAJ.
+electrical:
+  frequency: 180 kHz nominal
+  lifecycle: Obsolete
+  output: 5.0 V fixed
+  output_current: Up to 100 mA subject to input and external components
+  startup: 0.8 V per description, check load and temperature limits
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_boost_converter_5_volt_tsop_5_onsemi_ncp1400asn50t1g
+lcsc_search: NCP1400ASN50T1G
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: NCP1400ASN50T1G
+name_proper: onsemi NCP1400ASN50T1G 5 V micropower boost regulator TSOP-5
+name_readable: onsemi NCP1400ASN50T1G 5 V micropower boost regulator TSOP-5
+name_readable_override: onsemi NCP1400ASN50T1G 5 V micropower boost regulator TSOP-5
+name_short: onsemi NCP1400ASN50T1G 5 V micropower boost regulator TSOP-5
+part_number_manufacturer: NCP1400ASN50T1G
+pins:
+  pin_1:
+    name: CE
+    number: '1'
+    type: input
+  pin_2:
+    name: OUT
+    number: '2'
+    type: power_in
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: LX
+    number: '5'
+    type: open_collector
+product_url: https://www.digikey.com/en/products/detail/onsemi/NCP1400ASN50T1G/920025
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: ncp1400asn50t1g
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_5_volt
+taxonomy_5: tsop_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_boost_converter_5_volt_tsop_5_onsemi_ncp1400asn50t1g/working.yaml

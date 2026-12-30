@@ -1,0 +1,98 @@
+category: led
+category_name: LED
+datasheet_note: Fedy FD-115TRGB-A2 linked by Adafruit 1451. Page 1 package and circuit,
+  page 2 footer dated 2012-05-30. Table also says QL5B0HSKB. Adafruit photos and MiniPOV4
+  parts list saved at queue/601_1100/evidence/671/.
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/FD-115TRGB-A2.pdf
+dimensions_mm:
+  body_height: 5.0
+  height: 10.3
+  lead_length: 5.3
+  length: 7.6
+  lens_radius: 2.5
+  pitch: 5.08
+  width: 7.6
+distributors: []
+drawing_handoff:
+  assembly: Hold for sample diode test. Fedy schematic numbers cathodes without colour
+    names. Confirm colour mapping, 0.9 mm legacy drills, lead stops and exact order
+    given conflicting optical table ID. Align chamfers, never substitute by number.
+  board_evidence: MiniPOV4 guide explicitly lists eight diffused Piranha LEDs. LED1–8
+    all EAGLE 1 blue N$18, 2 red N$16, 3 green N$17, 4 individual anode. Compare Fedy
+    drawing 1 anode, inferred 2 green, 3 red, 4 blue. Guide does not establish exact
+    fitted order.
+  dimensions: 7.6 ±0.2 mm square, 2.5 mm moulding plus R2.5 lens. Overall resin 5
+    ±0.2 mm plus 5.3 ±0.5 leads. Pitch 5.08 ±0.02 mm.
+  land_pattern: Four 1.2 mm plated drills on a 5.08 mm square. Hole and land diameters
+    are design choices. Dot at anode 1, package chamfer is at the opposite end of
+    that side. Do not use clear BL-FL7680RGB pad order.
+  marking: No text visible in Adafruit 1451 product shots or MiniPOV4 guide. Model
+    the chamfer beside pin 4 only.
+  model_reference: Fedy p1 package views with Adafruit white diffused dome, translucent
+    base and stamped leads. Frame cutouts, taper, lead section, shoulder and bevel
+    dimensions illustrative.
+  orientation: Top as drawn. Pin 1 common anode upper left. Chamfer by pin 4 lower
+    left. Cathodes inferred from MiniPOV4 after rotating drawing clockwise 90° into
+    board orientation. Fedy 1/2/3/4 correspond to EAGLE 4/3/2/1.
+  package_reference: FD-115TRGB-A2 white diffused 5 mm Piranha, four straight through-hole
+    leads. Exclude clear Adafruit 315 and addressable LEDs.
+electrical:
+  forward_current_max_ma: 20
+  forward_voltage: R 1.8/2.2, G 3.0/3.3, B 3.0/3.3 V typical/max
+  intensity: 800, 1500, 700 mcd typical R/G/B
+  interface: Discrete common anode RGB, separate current limiting per cathode
+  operating_temperature: −25 to +80 °C
+  peak_current_ma: 100
+  power_max_mw: 150
+  reverse_voltage_max_v: 5
+  viewing_angle_degrees: 90
+  wavelength: 620, 517.5, 460 nm typical R/G/B
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_5_mm_rgb_common_anode_piranha_diffused_fedy_fd_115trgb_a2
+  symbol: Device:LED_AGRB
+lcsc_search: 5mm led
+manufacturer: Shenzhen Fedy Technology
+manufacturers:
+- manufacturer: Shenzhen Fedy Technology
+  part_number: FD-115TRGB-A2
+name_proper: Fedy FD-115TRGB-A2 diffused 5 mm Piranha RGB LED, common anode
+name_readable: Fedy FD-115TRGB-A2 diffused 5 mm Piranha RGB LED, common anode
+name_readable_override: Fedy FD-115TRGB-A2 diffused 5 mm Piranha RGB LED, common anode
+name_short: Fedy FD-115TRGB-A2 diffused 5 mm Piranha RGB LED, common anode
+part_number_manufacturer: FD-115TRGB-A2
+pins:
+  pin_1:
+    name: A
+    number: '1'
+    type: passive
+  pin_2:
+    name: GK
+    number: '2'
+    type: passive
+  pin_3:
+    name: RK
+    number: '3'
+    type: passive
+  pin_4:
+    name: BK
+    number: '4'
+    type: passive
+product_url: https://www.adafruit.com/product/1451
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: fedy
+taxonomy_15: fd_115trgb_a2
+taxonomy_2: led
+taxonomy_3: 5_mm
+taxonomy_4: rgb
+taxonomy_5: common_anode
+taxonomy_6: piranha_diffused
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_5_mm_rgb_common_anode_piranha_diffused_fedy_fd_115trgb_a2/working.yaml

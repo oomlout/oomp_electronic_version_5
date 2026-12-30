@@ -1,0 +1,113 @@
+category: transistor
+category_name: Transistor
+datasheet_note: AOS AON3414 Rev. 1.1 August 2023 pp. 1–2. PO-00034 G package.pdf and
+  PD-02210 A marking.pdf each p. 1, LCSC C177742 photo.jpg. See queue/301_600/evidence/572/.
+datasheet_url: https://www.aosmd.com/sites/default/files/res/datasheets/AON3414.pdf
+dimensions_mm:
+  body_width: 2.3
+  height: 0.8
+  lead_pitch: 0.65
+  length: 2.9
+  maximum_height: 0.9
+  width: 2.8
+distributors:
+- key: jlcpcb
+  part_number: C177742
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C177742
+drawing_handoff:
+  assembly: HOLD ASSEMBLY on the Bonnet. No source or gate overlap when centred. Review
+    placement, paste and copper before using this board. Check VGS relative to source,
+    body diode direction and heat spreading.
+  board_evidence: Adafruit RGB Matrix Bonnet Q1 POWERPAK-1212-8 places 1–3 on 5.0V,
+    4 on N$6, 5-8 common on N$5. Host source and gate lands start at Y 1.475 mm with
+    centres at 1.75. Centred nominal terminals end at 1.40 and maximum span reaches
+    1.45. Host uses a single 2.40 × 2.00 drain land.
+  dimensions: Nominal mould 2.90 × 2.30, overall 2.90 × 2.80, height 0.80 ±0.10, pitch
+    0.65, contacts 0.30 × 0.38 × 0.15 mm. Mould side draft 10 degrees nominal.
+  land_pattern: PO-00034 recommended pattern. Eight separate 0.40 × 0.58 lands on
+    0.65 pitch with 3.00 overall span and 2.42 row spacing. Route 5 through 8 to drain.
+  marking: PD-02210 A specifies 3414 above FAYWLT to the right of the logo, consistent
+    with C177742. Keep 3414 and lower-left dot only. Exclude logo, fab, assembly,
+    date and lot fields.
+  model_reference: PO-00034 nominal outline with eight terminals. Mould draft, edge
+    rounding and index appearance illustrative. No exposed centre drain.
+  orientation: Top view per marking sheet and PO-00034. Index at lower left. Source
+    pins 1–3 and gate 4 along bottom left to right, drains 5–8 along top right to
+    left. Datasheet electrical view rotated by a quarter turn.
+  package_reference: AOS DFN3x3A_8L_NEP_P, PO-00034 G. Eight separate contacts without
+    exposed pad. AON3414 supplied on 3000-piece reel.
+electrical:
+  continuous_drain_current: 10.5 A at 25 °C ambient and 8 A at 70 °C under datasheet
+    PCB and time conditions
+  drain_source_voltage: 30 V maximum
+  gate_source_voltage: ±20 V maximum
+  junction_temperature: −55 to +150 °C
+  on_resistance: 17 mΩ maximum at VGS 10 V, 23 mΩ at 4.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon3414
+  symbol: OOMP_Custom:electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon3414
+lcsc_search: AON3414
+manufacturer: Alpha & Omega Semiconductor
+manufacturers:
+- manufacturer: Alpha & Omega Semiconductor
+  part_number: AON3414
+name_proper: Alpha & Omega Semiconductor AON3414 30 V N-channel MOSFET DFN3x3A-8L
+name_readable: Alpha & Omega Semiconductor AON3414 30 V N-channel MOSFET DFN3x3A-8L
+name_readable_override: Alpha & Omega Semiconductor AON3414 30 V N-channel MOSFET
+  DFN3x3A-8L
+name_short: Alpha & Omega Semiconductor AON3414 30 V N-channel MOSFET DFN3x3A-8L
+part_number_jlcpcb: C177742
+part_number_manufacturer: AON3414
+pins:
+  pin_1:
+    name: S
+    number: '1'
+    type: passive
+  pin_2:
+    name: S
+    number: '2'
+    type: passive
+  pin_3:
+    name: S
+    number: '3'
+    type: passive
+  pin_4:
+    name: G
+    number: '4'
+    type: input
+  pin_5:
+    name: D
+    number: '5'
+    type: passive
+  pin_6:
+    name: D
+    number: '6'
+    type: passive
+  pin_7:
+    name: D
+    number: '7'
+    type: passive
+  pin_8:
+    name: D
+    number: '8'
+    type: passive
+product_url: https://www.aosmd.com/products/mosfets/low-voltage-mosfets-12v-30v/aon3414
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: alpha_and_omega_semiconductor
+taxonomy_15: aon3414
+taxonomy_2: transistor
+taxonomy_3: dfn_3_mm_x_3_mm_8
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon3414/working.yaml

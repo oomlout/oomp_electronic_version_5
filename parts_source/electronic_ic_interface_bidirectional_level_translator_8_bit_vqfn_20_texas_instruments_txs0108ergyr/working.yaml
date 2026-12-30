@@ -1,0 +1,166 @@
+category: ic
+category_name: IC
+datasheet_note: TI SCES642L pp. 1, 3–4, 6, 24, 32 and C90706 photograph. Board identifies
+  TXS0108E. RGY selected by 2+8+2+8 topology. Tape and reel proposed.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/8be9c02798f4a0fe31dd861de84cdaae.pdf?productCode=C90706
+dimensions_mm:
+  exposed_pad_length: 3.05
+  exposed_pad_width: 2.05
+  height: 0.92
+  lead_pitch: 0.5
+  length: 3.5
+  maximum_height: 1.0
+  width: 4.5
+distributors:
+- key: jlcpcb
+  part_number: C90706
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C90706
+drawing_handoff:
+  assembly: Verify exact reel, paste and rail voltages. Use OE pull-down for power-up
+    isolation and check loads and external pull-ups. Keep pin 11 grounded separately.
+  board_evidence: SparkFun 8 Channel Level Shifter TXS0108E U1 IC-14343. A1–8 and
+    B1–8 named one-to-one. 2 VCCA, 19 VCCB, 10 OE, 11 GND. EPAD on GND maps to 21.
+  dimensions: 3.5 × 4.5, 1 maximum height, pitch 0.50 on long sides. Short side pitch
+    1.50. KiCad STEP height 0.92.
+  land_pattern: KiCad 0.60 × 0.24 at ±1.65 and ±2.15. Source rotated gives 0.70 ×
+    0.28 at ±1.80 and ±2.30. Both have 2.05 × 3.05 EP. No detailed RGY land drawing
+    in this revision.
+  marking: YF08E per TI p. 24 and C90706 image. Dot lower left before clockwise rotation.
+    Omit logo and lot information.
+  model_reference: Reuse reviewed RGY20 geometry, checked against KiCad RGY STEP and
+    generic view p. 32. EP shape, ink and offsets illustrative.
+  orientation: Rotate fig. 4-5 clockwise for KiCad. 1 A1 on short upper edge toward
+    left, 2 VCCA on left edge, 20 B1 upper right. EP 21 grounded or open.
+  package_reference: 20-pin RGY VQFN, 3000-piece reel per TI p. 24. Different pad
+    arrangement from RKS.
+electrical:
+  enable: OE low makes both ports high impedance. OE high enables bidirectional translation.
+    VIH ≥0.65 VCCA and VIL ≤0.35 VCCA.
+  levels: See p. 6. Low ≤0.15 V. High ≥local supply minus 0.4 V, tightened to minus
+    0.2 V for A at 1.4–1.95 V.
+  rates: Up to 110 Mbit/s push-pull, 1.2 Mbit/s open-drain
+  supply_voltage: VCCA 1.4–3.6 V, VCCB 1.65–5.5 V, VCCA ≤ VCCB
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:Texas_RGY_R-PVQFN-N20_EP2.05x3.05mm
+  symbol: OOMP_Custom:electronic_ic_interface_bidirectional_level_translator_8_bit_vqfn_20_texas_instruments_txs0108ergyr
+lcsc_search: TXS0108ERGYR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TXS0108ERGYR
+name_proper: Texas Instruments TXS0108ERGYR 8-bit bidirectional level translator,
+  RGY VQFN-20
+name_readable: Texas Instruments TXS0108ERGYR 8-bit bidirectional level translator,
+  RGY VQFN-20
+name_readable_override: Texas Instruments TXS0108ERGYR 8-bit bidirectional level translator,
+  RGY VQFN-20
+name_short: Texas Instruments TXS0108ERGYR 8-bit bidirectional level translator, RGY
+  VQFN-20
+part_number_jlcpcb: C90706
+part_number_manufacturer: TXS0108ERGYR
+pins:
+  pin_1:
+    name: A1
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: OE
+    number: '10'
+    type: input
+  pin_11:
+    name: GND
+    number: '11'
+    type: power_in
+  pin_12:
+    name: B8
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: B7
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: B6
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: B5
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: B4
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: B3
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: B2
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: VCCB
+    number: '19'
+    type: power_in
+  pin_2:
+    name: VCCA
+    number: '2'
+    type: power_in
+  pin_20:
+    name: B1
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: EP
+    number: '21'
+    type: passive
+  pin_3:
+    name: A2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: A3
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: A4
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: A5
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: A6
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: A7
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: A8
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C90706.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: txs0108ergyr
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: bidirectional_level_translator_8_bit
+taxonomy_5: vqfn_20
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_bidirectional_level_translator_8_bit_vqfn_20_texas_instruments_txs0108ergyr/working.yaml

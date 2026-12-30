@@ -1,0 +1,125 @@
+category: ic
+category_name: IC
+datasheet_note: Maxim MAX30105 Rev. 1 pp. 1, 9 and 32–34. F143A5MK+1 OESIP-14, lead-free
+  tape and reel.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX30105.pdf
+dimensions_mm:
+  height: 1.55
+  lead_pitch: 0.8
+  length: 3.3
+  width: 5.6
+distributors: []
+drawing_handoff:
+  assembly: Leave 5–7 externally open per p. 32. Solder NCs for stability. Check I2C
+    and INT pullups, bypass returns, optical clearance and stencil volume.
+  board_evidence: SparkFun SEN-14045 U2 IC-13510. 1/8/14 NC, 2/3 LV bus, 4/12 ground,
+    5–7 open, 9/10 5V, 11 1.8V and 13 active-low INT. Green driver pin 7. Do not substitute
+    MAX30102.
+  dimensions: 3.30 x 5.60 x 1.55 nominal ±0.10 each. 1.97 wide sensor and LED windows,
+    lengths 2.75 and 1.094 at +0.822 and -1.64 in model Y.
+  land_pattern: P. 34 90-0602 E. KiCad and source 0.75 x 0.35 at 2.40 row centres
+    and 0.80 pitch. EAGLE has 14 separate 0.66 x 0.32 cream apertures vs full copper
+    KiCad paste.
+  marking: No visible top lettering in https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/7/7/MAX30105_Close_up.jpg
+    . Retain underside index area only.
+  model_reference: KiCad STEP missing. Drawing-based envelope, windows and underside
+    lands. Approximate optical internals, glass, colours and contacts from SEN-14045
+    close-up.
+  orientation: Pin 1 upper left, large sensor above LEDs from p. 9. Rotate SparkFun
+    close-up counterclockwise.
+  package_reference: 21-1048 D. OLGA 14 optical module with glass.
+electrical:
+  interface: I2C
+  led_supply: 5 V typical application
+  optics: red 660 nm, IR 880 nm, green 527 nm
+  supply: 1.8 V nominal
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OptoDevice:Maxim_OLGA-14_3.3x5.6mm_P0.8mm
+  symbol: OOMP_Custom:electronic_ic_sensor_optical_particle_olga_14_maxim_integrated_max30105efd_plus_t
+lcsc_search: MAX30105EFD+T
+manufacturer: Maxim Integrated
+manufacturers:
+- manufacturer: Maxim Integrated
+  part_number: MAX30105EFD+T
+name_proper: Maxim MAX30105EFD+T optical particle sensor, 14-pin OESIP
+name_readable: Maxim MAX30105EFD+T optical particle sensor, 14-pin OESIP
+name_readable_override: Maxim MAX30105EFD+T optical particle sensor, 14-pin OESIP
+name_short: Maxim MAX30105EFD+T optical particle sensor, 14-pin OESIP
+part_number_manufacturer: MAX30105EFD+T
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: VLED+
+    number: '10'
+    type: power_in
+  pin_11:
+    name: VDD
+    number: '11'
+    type: power_in
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: ~{INT}
+    number: '13'
+    type: open_collector
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: SDA
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: PGND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: R_DRV
+    number: '5'
+    type: passive
+  pin_6:
+    name: IR_DRV
+    number: '6'
+    type: passive
+  pin_7:
+    name: G_DRV
+    number: '7'
+    type: passive
+  pin_8:
+    name: NC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: VLED+
+    number: '9'
+    type: power_in
+product_url: https://www.analog.com/en/products/max30105.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxim_integrated
+taxonomy_15: max30105efd_plus_t
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: optical_particle
+taxonomy_5: olga_14
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_optical_particle_olga_14_maxim_integrated_max30105efd_plus_t/working.yaml

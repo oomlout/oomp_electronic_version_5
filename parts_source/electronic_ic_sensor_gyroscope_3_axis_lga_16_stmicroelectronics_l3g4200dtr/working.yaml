@@ -1,0 +1,131 @@
+category: ic
+category_name: IC
+datasheet_note: ST 17116 Rev 3 preliminary pp. 1, 7–8, 11, 20–21 and 40. SparkFun
+  SEN-10612 photo.jpg and ST Community topic 18070 reference.jpg in queue/301_600/evidence/556/.
+datasheet_url: https://cdn.sparkfun.com/datasheets/Sensors/Gyros/3-Axis/CD00265057.pdf
+dimensions_mm:
+  height: 1.025
+  lead_pitch: 0.65
+  length: 4.0
+  maximum_height: 1.1
+  width: 4.0
+distributors: []
+drawing_handoff:
+  assembly: Tie 8–12 to ground and 15 to VDD. Check PLL parts and select mode and
+    address before use. Confirm stress relief and MEMS layout.
+  board_evidence: SEN-10612 U1. 8–13 ground, 1/15/16 VCC. Pin 14 C3 10 nF to ground
+    plus C4 470 nF in series with R1 10k to ground. 6 INT2, 7 INT1. Packing unconfirmed.
+  dimensions: 4 ±0.15 square, 1.10 max height. 0.65 pitch and 1.95 end-to-end pad
+    centre distance.
+  land_pattern: Stock KiCad 0.55 × 0.40 at ±1.70. SparkFun 1.0 × 0.40 at ±1.85. Both
+    0.65 pitch. Verify pad overlap, paste and MEMS assembly before use.
+  marking: SparkFun README photo 10612-02 shows AGD8. ST Community reply agrees. Omit
+    two variable lines. p. 40 establishes index only.
+  model_reference: KiCad border LGA-16 at 1.025 mm. Terminal shapes, dot and font
+    illustrative.
+  orientation: Pin 1 upper left with writing upright. U1 rotated R90 in EAGLE.
+  package_reference: Tape and reel option for L3G4200D. Exclude DH and L3GD20. Source
+    is preliminary.
+electrical:
+  interface: SPI or I2C
+  io_supply: 1.71 V to VDD+0.1 V
+  range: ±250, ±500 or ±2000 degrees per second
+  supply: 2.4–3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:LGA-16_4x4mm_P0.65mm_LayoutBorder4x4y
+  symbol: OOMP_Custom:electronic_ic_sensor_gyroscope_3_axis_lga_16_stmicroelectronics_l3g4200dtr
+lcsc_search: L3G4200DTR
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: L3G4200DTR
+name_proper: STMicroelectronics L3G4200DTR digital three-axis gyroscope LGA-16
+name_readable: STMicroelectronics L3G4200DTR digital three-axis gyroscope LGA-16
+name_readable_override: STMicroelectronics L3G4200DTR digital three-axis gyroscope
+  LGA-16
+name_short: STMicroelectronics L3G4200DTR digital three-axis gyroscope LGA-16
+part_number_manufacturer: L3G4200DTR
+pins:
+  pin_1:
+    name: VDD_IO
+    number: '1'
+    type: power_in
+  pin_10:
+    name: RES_GND
+    number: '10'
+    type: passive
+  pin_11:
+    name: RES_GND
+    number: '11'
+    type: passive
+  pin_12:
+    name: RES_GND
+    number: '12'
+    type: passive
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: PLLFILT
+    number: '14'
+    type: passive
+  pin_15:
+    name: RES_VDD
+    number: '15'
+    type: passive
+  pin_16:
+    name: VDD
+    number: '16'
+    type: power_in
+  pin_2:
+    name: SCL/SPC
+    number: '2'
+    type: input
+  pin_3:
+    name: SDA/SDI/SDO
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: SDO/SA0
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: ~{CS}
+    number: '5'
+    type: input
+  pin_6:
+    name: DRDY/INT2
+    number: '6'
+    type: output
+  pin_7:
+    name: INT1
+    number: '7'
+    type: output
+  pin_8:
+    name: RES_GND
+    number: '8'
+    type: passive
+  pin_9:
+    name: RES_GND
+    number: '9'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/stmicroelectronics/L3G4200DTR/2529336
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: l3g4200dtr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gyroscope_3_axis
+taxonomy_5: lga_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gyroscope_3_axis_lga_16_stmicroelectronics_l3g4200dtr/working.yaml

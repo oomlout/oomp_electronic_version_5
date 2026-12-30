@@ -1,0 +1,214 @@
+category: other
+category_name: Other
+datasheet_note: Electric Imp imp002 specification pp. 2, 4-5, 8, 10-11, 14 and 17.
+  BOB-12958 fitted unit https://cdn.sparkfun.com//assets/parts/9/8/9/0/12958-01.jpg
+  saved in queue/301_600/evidence/481/photo.jpg.
+datasheet_url: https://developer.electricimp.com/sites/default/files/attachments/hardware/datasheets/imp002_specification.pdf
+dimensions_mm:
+  height: 1.7
+  length: 25.0
+  pcb_thickness: 0.4
+  pitch: 1.7
+  shield_length: 22.36
+  shield_width: 17.72
+  width: 31.0
+distributors: []
+drawing_handoff:
+  assembly: Keep 45 x 18 mm clear of FR4 and copper on every layer, centred across
+    module with south edge 8 mm into antenna end. No exposed copper or vias in 9.4
+    x 9.2 region p. 14. Stitch ground between 1 and 35. Bias VDDA and check LED shunt
+    per p. 5.
+  board_evidence: BOB-12958 U1 IC-12130. VDD 18/33 3.3 V, VDDA 34 through SJ1, Q2
+    and LED nets agree. Stock side lands are 0.5 mm farther out on each side. Review
+    overlap before reuse.
+  dimensions: 25 x 31 mm, 1.70 +0.30/-0.10 high. PCB 0.4 ±0.05. Shield 22.36 x 17.72.
+  land_pattern: P. 14, 3 x 1 mm side lands at pitch 1.7. 24 mm between column centres
+    with 1 mm toe beyond each board edge. Bottom centres at y +15. Only the in-body
+    25 x 8 portion of RF clearance is encoded on outer copper.
+  marking: 'BOB-12958 photo shows electric imp and MODEL: IMP002 on white label. Omit
+    logo, MAC, codes and approval marks. Page 11 establishes shield placement only.'
+  model_reference: Pages 10-11. Substrate and shield, castellation centres, white
+    label. Slot radii, label and shield offsets, colours, antenna and passive details
+    approximate.
+  orientation: Top view, integrated antenna north, pin 1 top left. Text reads towards
+    antenna.
+  package_reference: 35 castellation imp002-s, integrated antenna seen on BOB-12958.
+    Exclude external antenna imp002-c.
+electrical:
+  antenna: Integrated
+  supply: 1.8 to 3.6 V, Wi-Fi needs at least 2.5 V
+  temperature: -20 to +55 C
+  wireless: 2.4 GHz Wi-Fi
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_wifi_electric_imp_imp002_s
+  symbol: OOMP_Custom:electronic_module_wifi_electric_imp_imp002_s
+lcsc_search: imp002-s
+manufacturer: Electric Imp
+manufacturers:
+- manufacturer: Electric Imp
+  part_number: imp002-s
+name_proper: Electric Imp imp002-s Wi-Fi module with integrated antenna
+name_readable: Electric Imp imp002-s Wi-Fi module with integrated antenna
+name_readable_override: Electric Imp imp002-s Wi-Fi module with integrated antenna
+name_short: Electric Imp imp002-s Wi-Fi module with integrated antenna
+part_number_manufacturer: imp002-s
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: PIN_C
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: PIN_D
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: PIN_E
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: PIN_9
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: PIN_1
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: PIN_2
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: GND
+    number: '17'
+    type: power_in
+  pin_18:
+    name: VDD
+    number: '18'
+    type: power_in
+  pin_19:
+    name: PIN_5
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: OPTO_BIAS
+    number: '2'
+    type: output
+  pin_20:
+    name: PIN_6
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: PIN_7
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: PIN_8
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: GND
+    number: '23'
+    type: power_in
+  pin_24:
+    name: GND
+    number: '24'
+    type: power_in
+  pin_25:
+    name: GND
+    number: '25'
+    type: power_in
+  pin_26:
+    name: GND
+    number: '26'
+    type: power_in
+  pin_27:
+    name: GND
+    number: '27'
+    type: power_in
+  pin_28:
+    name: GND
+    number: '28'
+    type: power_in
+  pin_29:
+    name: GND
+    number: '29'
+    type: power_in
+  pin_3:
+    name: LED_GREEN
+    number: '3'
+    type: output
+  pin_30:
+    name: GND
+    number: '30'
+    type: power_in
+  pin_31:
+    name: GND
+    number: '31'
+    type: power_in
+  pin_32:
+    name: GND
+    number: '32'
+    type: power_in
+  pin_33:
+    name: VDD
+    number: '33'
+    type: power_in
+  pin_34:
+    name: VDDA
+    number: '34'
+    type: power_in
+  pin_35:
+    name: GND
+    number: '35'
+    type: power_in
+  pin_4:
+    name: LED_RED
+    number: '4'
+    type: output
+  pin_5:
+    name: POWER_EN
+    number: '5'
+    type: output
+  pin_6:
+    name: OPTO_IN
+    number: '6'
+    type: input
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: PIN_A
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: PIN_B
+    number: '9'
+    type: bidirectional
+product_url: https://www.sparkfun.com/products/12958
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: electric_imp
+taxonomy_15: imp002_s
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_electric_imp_imp002_s/working.yaml

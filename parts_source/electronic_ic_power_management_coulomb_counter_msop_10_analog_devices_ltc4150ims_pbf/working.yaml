@@ -1,0 +1,111 @@
+category: power_management
+category_name: Power management
+datasheet_note: Linear Technology LTC4150 Rev. C via Analog Devices pp. 1–2, 5, 12.
+  SparkFun LTC4150 BoB U1. DigiKey generic package illustration in queue/301_600/evidence/577/.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/4150fc.pdf
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.5
+  length: 3.0
+  overall_width_across_leads: 4.9
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: Connect IN to battery and OUT to load or charger. Verify shunt range and
+    polarity, 4.7 µF bypass and filter. Check SHDN and CLR dividers for higher logic
+    voltage and INT auto-clear jumper.
+  board_evidence: SparkFun LTC4150 BoB U1 MSOP10. 1/8 OUT, 2 IN, 3/4 N$3/N$4, 5 N$9,
+    6 POL, 7 GND, 9 N$1, 10 INT. Pads 0.30 × 1.00 on 4.10 centres span 5.10, short
+    of recommended 5.23. Check joints before use.
+  dimensions: 05-08-1661 Rev E p. 12. Body 3.00 ±0.102 square, 4.90 ±0.152 overall,
+    1.10 maximum height, 0.50 pitch and 0.17–0.27 lead width.
+  land_pattern: KiCad 0.35 × 1.50 lands on 4.20 centres. LTC suggests 0.305 ±0.038
+    × 0.889 ±0.127 on 0.50 pitch, minimum 5.23 overall. Check toe extension on existing
+    copper.
+  marking: LTQW per order table p. 2 for both C and I grades. DigiKey illustration
+    confirms package only. Read with pin 1 lower left by convention. Actual text placement
+    unverified. Omit lot and date.
+  model_reference: KiCad 3 × 3 MSOP-10 STEP at maximum height. No exposed pad.
+  orientation: Top view p. 2. Pin 1 SENSE+ at upper left in KiCad, lower left on SparkFun
+    footprint. INT across from SENSE+.
+  package_reference: 'MS 10-lead plastic MSOP without exposed pad. I grade #PBF selected
+    as an option. Board and top code do not establish grade or packing.'
+electrical:
+  outputs: Open-drain INT and POL with pull-ups up to 9 V. POL low means discharge.
+  sense: ±50 mV full scale at 32.55 Hz/V nominal. Keep both inputs within 60 mV of
+    VDD.
+  supply: 2.7–8.5 V
+  temperature: −40 to 85 °C I grade
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+  symbol: OOMP_Custom:electronic_ic_power_management_coulomb_counter_msop_10_analog_devices_ltc4150ims_pbf
+lcsc_search: LTC4150IMS#PBF
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: LTC4150IMS#PBF
+name_proper: Analog Devices LTC4150IMS#PBF high-side coulomb counter MSOP-10
+name_readable: Analog Devices LTC4150IMS#PBF high-side coulomb counter MSOP-10
+name_readable_override: Analog Devices LTC4150IMS#PBF high-side coulomb counter MSOP-10
+name_short: Analog Devices LTC4150IMS#PBF high-side coulomb counter MSOP-10
+part_number_manufacturer: LTC4150IMS#PBF
+pins:
+  pin_1:
+    name: SENSE+
+    number: '1'
+    type: input
+  pin_10:
+    name: ~{INT}
+    number: '10'
+    type: open_collector
+  pin_2:
+    name: SENSE-
+    number: '2'
+    type: input
+  pin_3:
+    name: CF+
+    number: '3'
+    type: passive
+  pin_4:
+    name: CF-
+    number: '4'
+    type: passive
+  pin_5:
+    name: ~{SHDN}
+    number: '5'
+    type: input
+  pin_6:
+    name: POL
+    number: '6'
+    type: open_collector
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+  pin_9:
+    name: ~{CLR}
+    number: '9'
+    type: input
+product_url: https://www.analog.com/en/products/ltc4150.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: ltc4150ims_pbf
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: coulomb_counter
+taxonomy_5: msop_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_coulomb_counter_msop_10_analog_devices_ltc4150ims_pbf/working.yaml

@@ -1,0 +1,139 @@
+category: mcu
+category_name: MCU
+datasheet_note: NXP MKL02Z32VFG4, KL02P32M48SF0 Rev. 5. Order p. 2, supply p. 7, drawing
+  number p. 36, pins p. 40 and marking table 35 p. 42. Separate 98ASA00525D Rev A,
+  p. 1, https://www.nxp.com/docs/en/package-information/98ASA00525D.pdf
+datasheet_url: https://www.nxp.com/docs/en/data-sheet/KL02P32M48SF0.pdf
+dimensions_mm:
+  exposed_pad: 1.9
+  height: 0.65
+  length: 3.0
+  terminal_pitch: 0.5
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: A blank MKL02 cannot boot these boards. Obtain the correct programmed
+    controller and verify lockable variant, board revision and security configuration
+    before assembly.
+  board_evidence: Rank 96. Both SparkFun MicroMod Teensy U3 layouts use 3.3V_CONTROLLED,
+    ground 2 and 17, PROGRAM10 and SWD14/16. Legacy 0.90 × 0.29 lands, shifted pad
+    13 and smaller 1.6 mm EP. No automatic substitution.
+  dimensions: 3 × 3 × 0.65 mm body, 0.5 mm pitch, 1.8–2.0 mm exposed pad.
+  land_pattern: KiCad QFN-16-1EP, 0.675 × 0.25 mm lands on 3.025 mm rows with 1.9
+    mm EP. Verify stencil and ground connection.
+  marking: M2T5 follows NXP table 35. M qualification, compressed 2T for 16 pins,
+    5 for 32 KB, blank TP. Typography and baseline relative to index illustrative.
+    No trace codes.
+  model_reference: NXP 98ASA00525D p. 1. Midpoint terminals and exposed pad. Rounded
+    tips, underside chamfer and index treatment simplified.
+  orientation: NXP figure 18. Pin 1 VDD top left, 16 PTA2 adjacent at top. EP numbered
+    17 following KiCad.
+  package_reference: SOT1581-2 thermal enhanced HUQFN16, FG suffix. Unprogrammed catalogue
+    device.
+electrical:
+  clock: Up to 48 MHz
+  gpio: '14'
+  memory: 32 KB flash, 4 KB SRAM
+  operating_temperature: -40 to 105 °C
+  supply_voltage: 1.71 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.9x1.9mm
+  symbol: MCU_NXP_Kinetis:MKL02Z32VFG4
+lcsc_search: MKL02Z32VFG4
+manufacturer: NXP
+manufacturers:
+- manufacturer: NXP
+  part_number: MKL02Z32VFG4
+name_proper: NXP Kinetis KL02 MKL02Z32VFG4 32 KB Cortex-M0+, HUQFN-16
+name_readable: NXP Kinetis KL02 MKL02Z32VFG4 32 KB Cortex-M0+, HUQFN-16
+name_readable_override: NXP Kinetis KL02 MKL02Z32VFG4 32 KB Cortex-M0+, HUQFN-16
+name_short: NXP Kinetis KL02 MKL02Z32VFG4 32 KB Cortex-M0+, HUQFN-16
+part_number_manufacturer: MKL02Z32VFG4
+pins:
+  pin_1:
+    name: VDD/VREFH
+    number: '1'
+    type: power_in
+  pin_10:
+    name: PTB2/IRQ_7
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: PTB3/IRQ_10
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: PTB4/IRQ_11
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: PTB5/IRQ_12
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: PTA0/IRQ_0
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: PTA1/IRQ_1/LPTMR0_ALT1
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: PTA2
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: EPAD
+    number: '17'
+    type: power_in
+  pin_2:
+    name: VSS/VREFL
+    number: '2'
+    type: power_in
+  pin_3:
+    name: PTA3
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: PTA4
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: PTA5
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: PTA6
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: PTA7/IRQ_4
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: PTB0/IRQ_5
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: PTB1/IRQ_6
+    number: '9'
+    type: bidirectional
+product_url: https://www.nxp.com/part/MKL02Z32VFG4
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nxp
+taxonomy_15: mkl02z32vfg4
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: kinetis_kl02
+taxonomy_5: huqfn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_kinetis_kl02_huqfn_16_nxp_mkl02z32vfg4/working.yaml

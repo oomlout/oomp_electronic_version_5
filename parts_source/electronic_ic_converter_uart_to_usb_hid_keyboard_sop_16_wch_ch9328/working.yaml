@@ -1,0 +1,136 @@
+category: interface
+category_name: Interface
+datasheet_note: WCH CH9328 V1.6 pp. 1–5. LCSC C82452 reference.jpg and Adafruit 5973
+  photo.jpg saved in queue/301_600/evidence/516/.
+datasheet_url: https://wch-ic.com/download/file?id=224
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 9.9
+  overall_width_across_leads: 6.0
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C82452
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C82452
+drawing_handoff:
+  assembly: Use V1.4+ with integrated oscillator on this board. Check straps at power-up.
+    At 5 V bypass V3 with 0.1 µF. Verify SJ1 load on V3 before using it as an external
+    supply.
+  board_evidence: Adafruit 5973 IC2. 1 reset, 2 open, 3 RX, 4 R2, 5 C2/SJ1, 6/7 D+/D-,
+    8 GND, 9/10 open, 11–14 GP1/0/3/2, 15 +5V, 16 LED3 cathode. Reject pre-V1.4 requiring
+    a crystal.
+  dimensions: WCH confirms 3.9 width and 1.27 pitch. Length, span and height illustrative
+    from KiCad. Confirm drawing before release.
+  land_pattern: 0.60 × 1.95 at 4.95 row centres vs host 0.6604 × 1.524 at 5.588. Check
+    heel and toe.
+  marking: LCSC C82452 shows CH9328 right of logo above trace line. Use fixed text
+    only. Adafruit 5973 top view has no legible code. P. 1 confirms order.
+  model_reference: KiCad SOIC16 generic narrow body. Confirm envelope and oscillator
+    revision separately.
+  orientation: Dot beside pin 1 lower left with long axis horizontal.
+  package_reference: SOP16 150 mil order CH9328. SKINNY is the EAGLE package selection.
+electrical:
+  interface: 12 Mbps full speed USB HID keyboard
+  supply: 3.0–5.3 V
+  temperature: −40 to +85 °C
+  uart: RX only, default 9600 baud
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_converter_uart_to_usb_hid_keyboard_sop_16_wch_ch9328
+lcsc_search: CH9328
+manufacturer: WCH
+manufacturers:
+- manufacturer: WCH
+  part_number: CH9328
+name_proper: WCH CH9328 UART to USB HID keyboard converter SOP-16
+name_readable: WCH CH9328 UART to USB HID keyboard converter SOP-16
+name_readable_override: WCH CH9328 UART to USB HID keyboard converter SOP-16
+name_short: WCH CH9328 UART to USB HID keyboard converter SOP-16
+part_number_jlcpcb: C82452
+part_number_manufacturer: CH9328
+pins:
+  pin_1:
+    name: ~{RSTI}
+    number: '1'
+    type: input
+  pin_10:
+    name: XO
+    number: '10'
+    type: passive
+  pin_11:
+    name: IO2
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IO1
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: IO4
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: IO3
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: VCC
+    number: '15'
+    type: power_in
+  pin_16:
+    name: ~{ACT}
+    number: '16'
+    type: output
+  pin_2:
+    name: TXD
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: RXD
+    number: '3'
+    type: input
+  pin_4:
+    name: T_LED
+    number: '4'
+    type: output
+  pin_5:
+    name: V3
+    number: '5'
+    type: passive
+  pin_6:
+    name: UD+
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: UD-
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: XI
+    number: '9'
+    type: passive
+product_url: https://wch-ic.com/downloads/CH9328DS1_PDF.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wch
+taxonomy_15: ch9328
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: uart_to_usb_hid_keyboard
+taxonomy_5: sop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_uart_to_usb_hid_keyboard_sop_16_wch_ch9328/working.yaml

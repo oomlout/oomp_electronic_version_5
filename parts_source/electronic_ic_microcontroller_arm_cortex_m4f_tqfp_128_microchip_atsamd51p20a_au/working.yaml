@@ -1,0 +1,590 @@
+category: mcu
+category_name: MCU
+datasheet_note: DS60001507N pp.17–19,26,1938,1964–65. Adafruit 4064 confirms ATSAMD51P20,
+  board and LCSC C1337568 photos show -U grade. Use visual Fig.4-5, extracted text
+  transposes 45/46.
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/SAM-D5x-E5x-Family-Data-Sheet-DS60001507.pdf
+dimensions_mm:
+  body_length: 14
+  body_width: 14
+  height: 1.1
+  length: 16
+  maximum_height: 1.2
+  overall_width_across_leads: 16
+  pitch: 0.4
+  width: 16
+distributors:
+- key: jlcpcb
+  part_number: C1337568
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1337568
+drawing_handoff:
+  assembly: Check MSL3 storage, stencil, regulator configuration and bootloader before
+    production. No final packing method inferred from PCB.
+  board_evidence: Rank 980 Adafruit Grand Central M4 Express U$1 all 128 port names
+    and power pins matched by position. 33–36 QSPI, 94/95 USB −/+, 119/120 SWD. L1
+    links VSW to VDDCORE.
+  dimensions: 14 square mould, span 16 square, body thickness 1 ±0.05, standoff 0.05–0.15,
+    lead width 0.13–0.23, length 0.45–0.75.
+  land_pattern: KiCad pads 1.475 × 0.25 at ±7.6625 vs source 1.60 × 0.20 at ±7.6.
+    Same 6.2 end offsets. Rotate KiCad pin one to lower left on bottom for local source.
+  marking: C1337568 shows ATSAMD51P20A over -U, index upper left. Adafruit 4064 older
+    split line. Exclude logos, date, country and lot per p.1938.
+  model_reference: KiCad TQFP-128 0.40 pitch native 16 × 16 × 1.10, nominal height,
+    metal leads, dark mould and recessed index.
+  orientation: Fig.4-5, dot upper left, PA00 first down left side. 45 GND, 46 VDDIO
+    verified visually. 114 RESETN, 115 VDDCORE, 117 VSW.
+  package_reference: 128-lead TQFP MG rev A, matte tin, industrial. No exposed pad.
+    MSL3.
+electrical:
+  core: Arm Cortex-M4F, up to 120 MHz
+  flash: 1 MB
+  sram: 256 KB
+  supply: 1.71 to 3.63 V subject to clock and regulator limits
+  temperature: −40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_QFP:TQFP-128_14x14mm_P0.4mm
+  symbol: OOMP_Custom:electronic_ic_microcontroller_arm_cortex_m4f_tqfp_128_microchip_atsamd51p20a_au
+lcsc_search: ATSAMD51P20A-AU
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: ATSAMD51P20A-AU
+name_proper: Microchip ATSAMD51P20A-AU Cortex-M4F, 1 MB flash, TQFP-128
+name_readable: Microchip ATSAMD51P20A-AU Cortex-M4F, 1 MB flash, TQFP-128
+name_readable_override: Microchip ATSAMD51P20A-AU Cortex-M4F, 1 MB flash, TQFP-128
+name_short: Microchip ATSAMD51P20A-AU Cortex-M4F, 1 MB flash, TQFP-128
+part_number_jlcpcb: C1337568
+part_number_manufacturer: ATSAMD51P20A-AU
+pins:
+  pin_1:
+    name: PA00
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: PA03
+    number: '10'
+    type: bidirectional
+  pin_100:
+    name: PB24
+    number: '100'
+    type: bidirectional
+  pin_101:
+    name: PB25
+    number: '101'
+    type: bidirectional
+  pin_102:
+    name: PB26
+    number: '102'
+    type: bidirectional
+  pin_103:
+    name: PB27
+    number: '103'
+    type: bidirectional
+  pin_104:
+    name: PB28
+    number: '104'
+    type: bidirectional
+  pin_105:
+    name: PB29
+    number: '105'
+    type: bidirectional
+  pin_106:
+    name: GND
+    number: '106'
+    type: power_in
+  pin_107:
+    name: VDDIO
+    number: '107'
+    type: power_in
+  pin_108:
+    name: PC24
+    number: '108'
+    type: bidirectional
+  pin_109:
+    name: PC25
+    number: '109'
+    type: bidirectional
+  pin_11:
+    name: PB04
+    number: '11'
+    type: bidirectional
+  pin_110:
+    name: PC26
+    number: '110'
+    type: bidirectional
+  pin_111:
+    name: PC27
+    number: '111'
+    type: bidirectional
+  pin_112:
+    name: PC28
+    number: '112'
+    type: bidirectional
+  pin_113:
+    name: PA27
+    number: '113'
+    type: bidirectional
+  pin_114:
+    name: ~{RESET}
+    number: '114'
+    type: input
+  pin_115:
+    name: VDDCORE
+    number: '115'
+    type: power_out
+  pin_116:
+    name: GNDIO
+    number: '116'
+    type: power_in
+  pin_117:
+    name: VSW
+    number: '117'
+    type: power_out
+  pin_118:
+    name: VDDIO
+    number: '118'
+    type: power_in
+  pin_119:
+    name: PA30
+    number: '119'
+    type: bidirectional
+  pin_12:
+    name: PB05
+    number: '12'
+    type: bidirectional
+  pin_120:
+    name: PA31
+    number: '120'
+    type: bidirectional
+  pin_121:
+    name: PB30
+    number: '121'
+    type: bidirectional
+  pin_122:
+    name: PB31
+    number: '122'
+    type: bidirectional
+  pin_123:
+    name: PC30
+    number: '123'
+    type: bidirectional
+  pin_124:
+    name: PC31
+    number: '124'
+    type: bidirectional
+  pin_125:
+    name: PB00
+    number: '125'
+    type: bidirectional
+  pin_126:
+    name: PB01
+    number: '126'
+    type: bidirectional
+  pin_127:
+    name: PB02
+    number: '127'
+    type: bidirectional
+  pin_128:
+    name: PB03
+    number: '128'
+    type: bidirectional
+  pin_13:
+    name: PD00
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: GNDANA
+    number: '14'
+    type: power_in
+  pin_15:
+    name: VDDANA
+    number: '15'
+    type: power_in
+  pin_16:
+    name: PD01
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: PB06
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: PB07
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: PB08
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: PA01
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: PB09
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: PA04
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: PA05
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: PA06
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: PA07
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: GNDANA
+    number: '25'
+    type: power_in
+  pin_26:
+    name: VDDANA
+    number: '26'
+    type: power_in
+  pin_27:
+    name: PC04
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: PC05
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: PC06
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: PC00
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: PC07
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: GND
+    number: '31'
+    type: power_in
+  pin_32:
+    name: VDDIOB
+    number: '32'
+    type: power_in
+  pin_33:
+    name: PA08
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: PA09
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: PA10
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: PA11
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: VDDIOB
+    number: '37'
+    type: power_in
+  pin_38:
+    name: GND
+    number: '38'
+    type: power_in
+  pin_39:
+    name: PB10
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: PC01
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: PB11
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: PB12
+    number: '41'
+    type: bidirectional
+  pin_42:
+    name: PB13
+    number: '42'
+    type: bidirectional
+  pin_43:
+    name: PB14
+    number: '43'
+    type: bidirectional
+  pin_44:
+    name: PB15
+    number: '44'
+    type: bidirectional
+  pin_45:
+    name: GND
+    number: '45'
+    type: power_in
+  pin_46:
+    name: VDDIO
+    number: '46'
+    type: power_in
+  pin_47:
+    name: PD08
+    number: '47'
+    type: bidirectional
+  pin_48:
+    name: PD09
+    number: '48'
+    type: bidirectional
+  pin_49:
+    name: PD10
+    number: '49'
+    type: bidirectional
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_50:
+    name: PD11
+    number: '50'
+    type: bidirectional
+  pin_51:
+    name: PD12
+    number: '51'
+    type: bidirectional
+  pin_52:
+    name: PC10
+    number: '52'
+    type: bidirectional
+  pin_53:
+    name: GND
+    number: '53'
+    type: power_in
+  pin_54:
+    name: VDDIO
+    number: '54'
+    type: power_in
+  pin_55:
+    name: PC11
+    number: '55'
+    type: bidirectional
+  pin_56:
+    name: PC12
+    number: '56'
+    type: bidirectional
+  pin_57:
+    name: PC13
+    number: '57'
+    type: bidirectional
+  pin_58:
+    name: PC14
+    number: '58'
+    type: bidirectional
+  pin_59:
+    name: PC15
+    number: '59'
+    type: bidirectional
+  pin_6:
+    name: VDDANA
+    number: '6'
+    type: power_in
+  pin_60:
+    name: PA12
+    number: '60'
+    type: bidirectional
+  pin_61:
+    name: PA13
+    number: '61'
+    type: bidirectional
+  pin_62:
+    name: PA14
+    number: '62'
+    type: bidirectional
+  pin_63:
+    name: PA15
+    number: '63'
+    type: bidirectional
+  pin_64:
+    name: GND
+    number: '64'
+    type: power_in
+  pin_65:
+    name: VDDIO
+    number: '65'
+    type: power_in
+  pin_66:
+    name: PA16
+    number: '66'
+    type: bidirectional
+  pin_67:
+    name: PA17
+    number: '67'
+    type: bidirectional
+  pin_68:
+    name: PA18
+    number: '68'
+    type: bidirectional
+  pin_69:
+    name: PA19
+    number: '69'
+    type: bidirectional
+  pin_7:
+    name: PC02
+    number: '7'
+    type: bidirectional
+  pin_70:
+    name: PC16
+    number: '70'
+    type: bidirectional
+  pin_71:
+    name: PC17
+    number: '71'
+    type: bidirectional
+  pin_72:
+    name: PC18
+    number: '72'
+    type: bidirectional
+  pin_73:
+    name: PC19
+    number: '73'
+    type: bidirectional
+  pin_74:
+    name: PC20
+    number: '74'
+    type: bidirectional
+  pin_75:
+    name: PC21
+    number: '75'
+    type: bidirectional
+  pin_76:
+    name: PC22
+    number: '76'
+    type: bidirectional
+  pin_77:
+    name: PC23
+    number: '77'
+    type: bidirectional
+  pin_78:
+    name: GND
+    number: '78'
+    type: power_in
+  pin_79:
+    name: VDDIO
+    number: '79'
+    type: power_in
+  pin_8:
+    name: PC03
+    number: '8'
+    type: bidirectional
+  pin_80:
+    name: PD20
+    number: '80'
+    type: bidirectional
+  pin_81:
+    name: PD21
+    number: '81'
+    type: bidirectional
+  pin_82:
+    name: PB16
+    number: '82'
+    type: bidirectional
+  pin_83:
+    name: PB17
+    number: '83'
+    type: bidirectional
+  pin_84:
+    name: PB18
+    number: '84'
+    type: bidirectional
+  pin_85:
+    name: PB19
+    number: '85'
+    type: bidirectional
+  pin_86:
+    name: PB20
+    number: '86'
+    type: bidirectional
+  pin_87:
+    name: PB21
+    number: '87'
+    type: bidirectional
+  pin_88:
+    name: PA20
+    number: '88'
+    type: bidirectional
+  pin_89:
+    name: PA21
+    number: '89'
+    type: bidirectional
+  pin_9:
+    name: PA02
+    number: '9'
+    type: bidirectional
+  pin_90:
+    name: GND
+    number: '90'
+    type: power_in
+  pin_91:
+    name: VDDIO
+    number: '91'
+    type: power_in
+  pin_92:
+    name: PA22
+    number: '92'
+    type: bidirectional
+  pin_93:
+    name: PA23
+    number: '93'
+    type: bidirectional
+  pin_94:
+    name: PA24
+    number: '94'
+    type: bidirectional
+  pin_95:
+    name: PA25
+    number: '95'
+    type: bidirectional
+  pin_96:
+    name: GND
+    number: '96'
+    type: power_in
+  pin_97:
+    name: VDDIO
+    number: '97'
+    type: power_in
+  pin_98:
+    name: PB22
+    number: '98'
+    type: bidirectional
+  pin_99:
+    name: PB23
+    number: '99'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C1337568.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: atsamd51p20a_au
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: arm_cortex_m4f
+taxonomy_5: tqfp_128
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_arm_cortex_m4f_tqfp_128_microchip_atsamd51p20a_au/working.yaml

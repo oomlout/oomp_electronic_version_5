@@ -1,0 +1,136 @@
+category: other
+category_name: Other
+datasheet_note: HopeRF RFM95/96/97/98(W) V1.0 preliminary. Pin arrangement pp. 10–11,
+  limits p. 12, dimensions p. 120 and RFM95W-915S2 order p. 121.
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf
+dimensions_mm:
+  height: 1.8
+  length: 16
+  terminal_pitch: 2
+  width: 16
+distributors: []
+drawing_handoff:
+  assembly: Check 3.3 V current headroom, reset, DIO and matched antenna. MISO is
+    data out and MOSI data in on module, per descriptions despite inverted I/O column
+    on p. 11.
+  board_evidence: Rank 160. Both B.Cu patterns match after reversing local Y. Original
+    lands 3.0 × 1.0 at X ±7.5 mm. SparkFun gateway hardware overview and SAMD21 Pro
+    RF guide specify 915 MHz operation. Verify fitted order and region. The module
+    order differs from the chip legend.
+  dimensions: 16 mm square, 1 mm PCB, 1.8 mm nominal overall. Castellations R0.4 at
+    2 mm pitch.
+  land_pattern: KiCad HOPERF_RFM9xW_SMD. 2.95 × 1.27 mm lands at X ±7.525 mm. Match
+    pin 9 to the antenna feed.
+  marking: Both SparkFun close-ups show H over RF96 on the IC, upside down with the
+    antenna at lower right. This identifies a photographed chip marking only. Exclude
+    production lines and crystal text. https://cdn.sparkfun.com/assets/learn_tutorials/8/1/0/Radio_and_LoRa_Jumpers.jpg
+    and https://cdn.sparkfun.com/assets/learn_tutorials/8/2/6/15006-SparkFun_LoRa_Gateway_-_1-Channel__ESP32_bottom_rfm95.jpg
+  model_reference: Board dimensions from p. 120. Populated board illustration based
+    on SparkFun photos, simplified QFN, crystal, passives and exposed gold castellations.
+    No shield.
+  orientation: GND 1 upper left and ANT 9 lower right in top view. Chip dot lower
+    right.
+  package_reference: HopeRF sixteen castellated contacts. Figure on p. 120 shows the
+    PCB and parts on top.
+electrical:
+  frequency: 915 MHz
+  interface: SPI and DIO
+  supply_voltage: 1.8–3.7 V, see §5.4.3 for +20 dBm limits
+  temperature: -20 to +70 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_Module:HOPERF_RFM9xW_SMD
+  symbol: RF_Module:RFM95W-915S2
+lcsc_search: RFM95W-915S2
+manufacturer: HopeRF
+manufacturers:
+- manufacturer: HopeRF
+  part_number: RFM95W-915S2
+name_proper: HopeRF RFM95W-915S2 915 MHz LoRa SPI radio module
+name_readable: HopeRF RFM95W-915S2 915 MHz LoRa SPI radio module
+name_readable_override: HopeRF RFM95W-915S2 915 MHz LoRa SPI radio module
+name_short: HopeRF RFM95W-915S2 915 MHz LoRa SPI radio module
+part_number_manufacturer: RFM95W-915S2
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: GND
+    number: '10'
+    type: power_in
+  pin_11:
+    name: DIO3
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: DIO4
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: 3.3V
+    number: '13'
+    type: power_in
+  pin_14:
+    name: DIO0
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: DIO1
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: DIO2
+    number: '16'
+    type: bidirectional
+  pin_2:
+    name: MISO
+    number: '2'
+    type: output
+  pin_3:
+    name: MOSI
+    number: '3'
+    type: input
+  pin_4:
+    name: SCK
+    number: '4'
+    type: input
+  pin_5:
+    name: NSS
+    number: '5'
+    type: input
+  pin_6:
+    name: RESET
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: DIO5
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: ANT
+    number: '9'
+    type: bidirectional
+product_url: https://learn.sparkfun.com/tutorials/sparkfun-lora-gateway-1-channel-hookup-guide/resources-and-going-further
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: hoperf
+taxonomy_15: rfm95w_915s2
+taxonomy_2: module
+taxonomy_3: lora
+taxonomy_4: 915_mhz
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_lora_915_mhz_hoperf_rfm95w_915s2/working.yaml

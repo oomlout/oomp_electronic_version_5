@@ -1,0 +1,119 @@
+category: ic
+category_name: IC
+datasheet_note: ST DS13812 Rev 8 pp. 3–5, 22–24, 27 and 32. V0DH/1 liner variant selected,
+  packing unconfirmed on board.
+datasheet_url: https://www.st.com/resource/en/datasheet/vl53l4cd.pdf
+dimensions_mm:
+  height: 1.0
+  length: 4.4
+  pitch: 0.8
+  width: 2.4
+distributors: []
+drawing_handoff:
+  assembly: Protect optics, remove liner after assembly, respect exclusion cones Fig.
+    21. Calibrate offset and cover glass crosstalk. Review source stencil and decoupling.
+  board_evidence: SparkFun Qwiic VL53L4CD U1. 1/11 3.3V, 2/3/4/6/12 GND, 5 shutdown,
+    7 interrupt, 8 floating, 9 SDA and 10 SCL. Pin 8 DNC is mandatory.
+  dimensions: 4.40 x 2.40 ±0.05, 1.00 +0.05/-0.10 high. RX and TX centres 3.00 apart.
+  land_pattern: SparkFun IC-16332 U1 rotated 180 degrees. 0.50 x 0.90 at ±1.00, ends
+    1.40 x 0.50 at ±2.05. Stencil 0.50 x 0.60 at ±0.85 and 0.60 x 0.50 at ±1.65. Lands
+    overlap 0.50 square terminals on 0.80 pitch. Library description references older
+    sensor.
+  marking: P. 27 backside only. Silicon and internal tracking codes unspecified. No
+    top lettering.
+  model_reference: Figs. 17–19 cap 8575850 without liner in service. Approximate internal
+    lenses, edge relief and substrate. Alternate cap DM00418317 equally valid. KiCad
+    VL53L1x 4.9 x 2.5 x 1.57 too large.
+  orientation: Fig. 17 rotated 180 degrees. Larger TX aperture near upper left pin
+    1. Bottom view Fig. 19 reflected.
+  package_reference: Optical LGA12 with removable liner. Do not alias V9DH/1 or VL53L1X.
+electrical:
+  emitter: 940 nm
+  interface: I2C up to 1 MHz
+  supply: 2.6–3.5 V
+  temperature: -30 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l4cdv0dh_1
+  symbol: OOMP_Custom:electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l4cdv0dh_1
+lcsc_search: VL53L4CDV0DH/1
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: VL53L4CDV0DH/1
+name_proper: ST VL53L4CDV0DH/1 time-of-flight proximity sensor, optical LGA12 with
+  liner
+name_readable: ST VL53L4CDV0DH/1 time-of-flight proximity sensor, optical LGA12 with
+  liner
+name_readable_override: ST VL53L4CDV0DH/1 time-of-flight proximity sensor, optical
+  LGA12 with liner
+name_short: ST VL53L4CDV0DH/1 time-of-flight proximity sensor, optical LGA12 with
+  liner
+part_number_manufacturer: VL53L4CDV0DH/1
+pins:
+  pin_1:
+    name: AVDDVCSEL
+    number: '1'
+    type: power_in
+  pin_10:
+    name: SCL
+    number: '10'
+    type: input
+  pin_11:
+    name: AVDD
+    number: '11'
+    type: power_in
+  pin_12:
+    name: GND4
+    number: '12'
+    type: power_in
+  pin_2:
+    name: AVSSVCSEL
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: GND2
+    number: '4'
+    type: power_in
+  pin_5:
+    name: XSHUT
+    number: '5'
+    type: input
+  pin_6:
+    name: GND3
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GPIO1
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: DNC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: SDA
+    number: '9'
+    type: bidirectional
+product_url: https://www.st.com/resource/en/datasheet/vl53l4cd.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: vl53l4cdv0dh_1
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight
+taxonomy_5: olga_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l4cdv0dh_1/working.yaml

@@ -1,0 +1,95 @@
+category: other
+category_name: Other
+datasheet_note: Abracon ASFLMB Rev I pp. 1, 6–7, exact order on DigiKey 2624034. L
+  industrial, Y ±10 ppm, standard 15 pF and T reel. Candidate for generic 33 MHz XTAL-11986.
+datasheet_url: https://abracon.com/Oscillators/ASFLMB.pdf
+dimensions_mm:
+  height: 0.85
+  length: 5
+  pad_height: 0.9
+  pad_width: 1.2
+  pitch_x: 2.54
+  pitch_y: 2.1
+  width: 3.2
+distributors: []
+drawing_handoff:
+  assembly: Review 15 pF load, startup and jitter against TPM timing. Check placement
+    on original pads. Use local 10 nF bypass between 4 and 2 per Abracon.
+  board_evidence: SparkFun Crypto Shield U2 33mhz XTAL-11986. STANDBY open, 2 ground,
+    3 TPM_CLK to AT97SC3204T U6.21 and 4 at 3.3 V. Board specifies generic oscillator
+    only.
+  dimensions: 5.0 ±0.10 by 3.2 ±0.10 by 0.85 ±0.05. Underside contacts 1.20 × 0.90
+    on 2.54 × 2.10 centres. Relief on 1.
+  land_pattern: Recommended p. 7 lands 1.20 × 1.10. X ±1.27, Y ±1.15 from 1.20 vertical
+    gap. Original board uses 1.397 × 1.1938 at Y ±1.10. Stock SiT land pattern is
+    also different.
+  marking: Pin 1 dot per p. 7. No exact text verified. DigiKey ASFLMB5 family photo
+    is for construction only. Do not infer a blank production lid.
+  model_reference: Plastic case and four pads with distinctive 1 per p. 7. Subtle
+    edge breaks and dot depth illustrative.
+  orientation: Pin 1 lower left in top view, 2 lower right, 3 upper right, 4 upper
+    left. Bottom drawing flips about X.
+  package_reference: ASFLMB plastic MEMS XO. Four underside pads. See Rev I ordering
+    table p. 6 and drawing p. 7.
+electrical:
+  frequency: 33.000 MHz
+  load_pf: 15
+  operating_temperature: −40 to +85 °C
+  output: LVCMOS
+  stability: ±10 ppm
+  standby: Low disables output to high impedance. High or open enables oscillation.
+  startup_max_ms: 3
+  supply_voltage: 1.8 to 3.3 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_oscillator_5032_surface_mount_4_pin_33_mhz_1_8_to_3_3_volt_lvcmos_abracon_asflmb_33_000mhz_ly_t
+  symbol: OOMP_Custom:electronic_oscillator_5032_surface_mount_4_pin_33_mhz_1_8_to_3_3_volt_lvcmos_abracon_asflmb_33_000mhz_ly_t
+lcsc_search: ASFLMB-33.000MHZ-LY-T
+manufacturer: Abracon
+manufacturers:
+- manufacturer: Abracon
+  part_number: ASFLMB-33.000MHZ-LY-T
+name_proper: Abracon ASFLMB-33.000MHZ-LY-T 33 MHz 5032 LVCMOS MEMS oscillator, ±10
+  ppm
+name_readable: Abracon ASFLMB-33.000MHZ-LY-T 33 MHz 5032 LVCMOS MEMS oscillator, ±10
+  ppm
+name_readable_override: Abracon ASFLMB-33.000MHZ-LY-T 33 MHz 5032 LVCMOS MEMS oscillator,
+  ±10 ppm
+name_short: Abracon ASFLMB-33.000MHZ-LY-T 33 MHz 5032 LVCMOS MEMS oscillator, ±10
+  ppm
+part_number_manufacturer: ASFLMB-33.000MHZ-LY-T
+pins:
+  pin_1:
+    name: STANDBY
+    number: '1'
+    type: input
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: OUT
+    number: '3'
+    type: output
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power_in
+product_url: https://www.digikey.com/en/products/detail/abracon-llc/ASFLMB-33-000MHZ-LY-T/2624034
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: abracon
+taxonomy_15: asflmb_33_000mhz_ly_t
+taxonomy_2: oscillator
+taxonomy_3: '5032'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 33_mhz
+taxonomy_7: 1_8_to_3_3_volt
+taxonomy_8: lvcmos
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_oscillator_5032_surface_mount_4_pin_33_mhz_1_8_to_3_3_volt_lvcmos_abracon_asflmb_33_000mhz_ly_t/working.yaml

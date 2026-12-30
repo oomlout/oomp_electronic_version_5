@@ -1,0 +1,93 @@
+category: controller
+category_name: Controller
+datasheet_note: Microchip EMC2101-ACZL-TR DS20006703A pp. 11, 41–44 and 53. Family
+  PDF obtained from ACZT listing. Order per manufacturer p. 53.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589795114152595456-C622873.pdf
+dimensions_mm:
+  height: 0.95
+  lead_pitch: 0.65
+  length: 4.9
+  width: 3
+distributors: []
+drawing_handoff:
+  assembly: Check FAN output mode and pull-ups before connecting fan drive. Confirm
+    fitted variant, especially EEPROM requirement.
+  board_evidence: Rank 245 Adafruit EMC2101, board text AZCL transposes letters in
+    ACZL. 1.30 × 0.40 mm at ±2.20 mm. Diode, FAN, ALERT/TACH, SDA and SCL agree.
+  dimensions: C04-111-UA, 3 × 3 mm body, 4.9 mm span, 0.65 pitch.
+  land_pattern: p. 44 recommends 1.45 × 0.45 lands at ±2.20, check solder fillets
+    with standard KiCad land pattern.
+  marking: Microchip p. 41 example 2101. Omit additional characters and reverse trace
+    data. Older SMSC lots may differ.
+  model_reference: KiCad MSOP-8. Nominal mould and first line only.
+  orientation: Pin 1 VDD, lower left in marking diagram.
+  package_reference: MSOP-8, base order without -R EEPROM.
+electrical:
+  control: PWM or DAC fan output, remote diode sensing
+  interface: SMBus
+  supply_voltage: 3.0 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_controller_fan_temperature_msop_8_microchip_emc2101_aczl_tr
+lcsc_search: EMC2101-ACZL-TR
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: EMC2101-ACZL-TR
+name_proper: Microchip EMC2101-ACZL-TR SMBus fan controller, MSOP-8
+name_readable: Microchip EMC2101-ACZL-TR SMBus fan controller, MSOP-8
+name_readable_override: Microchip EMC2101-ACZL-TR SMBus fan controller, MSOP-8
+name_short: Microchip EMC2101-ACZL-TR SMBus fan controller, MSOP-8
+part_number_manufacturer: EMC2101-ACZL-TR
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: DP
+    number: '2'
+    type: input
+  pin_3:
+    name: DN
+    number: '3'
+    type: input
+  pin_4:
+    name: FAN
+    number: '4'
+    type: output
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: ~{ALERT}/TACH
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: SDA
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: SCL
+    number: '8'
+    type: input
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/EMC2101-ACZL-TR/3872079
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: emc2101_aczl_tr
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: fan_temperature
+taxonomy_5: msop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_controller_fan_temperature_msop_8_microchip_emc2101_aczl_tr/working.yaml

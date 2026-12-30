@@ -1,0 +1,82 @@
+category: led
+category_name: LED
+datasheet_note: OSRAM LS T77K v1.3 dated 2019-07-22, pp.2–4 and 10–11. Discontinued
+  Q65110A2031. DigiKey 1227994 lists the complete legacy alias and LS T77K-J1L2-1-Z.
+  See guides.json and package screenshot.
+datasheet_url: https://look.ams-osram.com/m/45b61ca7f71b13c0/original/LS-T77K.pdf
+dimensions_mm:
+  aperture: 2.4
+  board_hole: 2.5
+  body_length: 3.2
+  height: 1.9
+  length: 5.2
+  width: 2.8
+distributors: []
+drawing_handoff:
+  assembly: Discontinued. Verify stock, lead polarity, light path through board and
+    drive resistor. Avoid ultrasonic cleaning.
+  board_evidence: Both Adafruit standalone capacitive LED1 positions name this order
+    and connect A to LEDA and K to N$6. EAGLE hole drill 2.50. Ignore converted 3.008
+    pad envelope.
+  dimensions: Body 3.0–3.4 × 2.6–3.0. Span 5.0–5.4. Height 1.7–2.1. Ø2.4 optical aperture.
+    Use midpoints.
+  land_pattern: OSRAM p.11. 1.2 × 2.6 pads at ±2.4. NPTH Ø2.50 per source within 2.4–2.8
+    window. Provide recommended thermal copper.
+  marking: Moulded cathode corner mark on optical side per OSRAM p.10. No fixed text.
+    DigiKey image is a family view.
+  model_reference: Display optical side up as DigiKey, terminals turn up toward viewer.
+    White PLCC, silver reflector and die behind colourless fill. Die, lead bend, bond
+    wire and reflector simplified.
+  orientation: K = 1 at left and A = 2 at right. Look into emission face with K left
+    to see index at upper left per p.10 rotated clockwise. Flip about X for board
+    mounting.
+  package_reference: LS T77K reverse gullwing, Q65110A2031, legacy order. Optical
+    opening faces PCB.
+electrical:
+  dominant_wavelength_nm: 630
+  luminous_intensity_at_2ma: 4.5–18 mcd
+  maximum_forward_current_ma_at_25c: 20
+  operating_temperature: −40 to +100 °C
+  typical_forward_voltage_v_at_2ma: 1.8
+  viewing_angle_deg: 120
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_plcc_2_red_reverse_mount_osram_ls_t77k_j1l2_1_0_2_r18_z
+  symbol: Device:LED
+lcsc_search: plcc_2 led
+manufacturer: OSRAM
+manufacturers:
+- manufacturer: OSRAM
+  part_number: LS T77K-J1L2-1-0-2-R18-Z
+name_proper: OSRAM LS T77K-J1L2-1-0-2-R18-Z red reverse-mount TOPLED, PLCC-2
+name_readable: OSRAM LS T77K-J1L2-1-0-2-R18-Z red reverse-mount TOPLED, PLCC-2
+name_readable_override: OSRAM LS T77K-J1L2-1-0-2-R18-Z red reverse-mount TOPLED, PLCC-2
+name_short: OSRAM LS T77K-J1L2-1-0-2-R18-Z red reverse-mount TOPLED, PLCC-2
+part_number_manufacturer: LS T77K-J1L2-1-0-2-R18-Z
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/ams-osram-ag/LS-T77K-J1L2-1-Z/1227994
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: osram
+taxonomy_15: ls_t77k_j1l2_1_0_2_r18_z
+taxonomy_2: led
+taxonomy_3: plcc_2
+taxonomy_4: red
+taxonomy_5: reverse_mount
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_plcc_2_red_reverse_mount_osram_ls_t77k_j1l2_1_0_2_r18_z/working.yaml

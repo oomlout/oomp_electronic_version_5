@@ -1,0 +1,97 @@
+category: other
+category_name: Other
+datasheet_note: Abracon ASV pp.1–4. Same 15–29.9 MHz current and start-up range as
+  rank 828. E −20 to +70 °C, J ±20 ppm. LCSC C1988904.
+datasheet_url: https://abracon.com/Oscillators/ASV.pdf
+dimensions_mm:
+  height: 1.8
+  length: 7
+  maximum_height: 1.8
+  pitch: 5.08
+  terminal_height: 1.1
+  terminal_width: 1.4
+  width: 5.08
+distributors:
+- key: jlcpcb
+  part_number: C1988904
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1988904
+drawing_handoff:
+  assembly: Hold until centre pad isolation and no paste on NC0/NC1 verified. Check
+    PCM1803A clock ratio, load and local 10 nF bypass.
+  board_evidence: Rank 970 SparkFun PCM1803A breakout U4. 24.576MHz OSCILLATOR SMD6.
+    1 EN and 4 VCC on 3.3V, 2 DGND, 3 N$3 to U3 SCK. Unconnected centre lands. Vendor
+    unknown.
+  dimensions: 7 ±0.2 × 5.08 ±0.2, height 1.8 maximum. Pad width 1.4, height 1.1 and
+    pitch 5.08 per bottom drawing.
+  land_pattern: Official ASV 1.8 × 2 lands at ±2.54 and ±2 vs original ±2.54 and ±2.1.
+    Centre NC0 and NC1 are extra bare pads absent from ASV.
+  marking: C1988904 exact photo with pin 1 lower left shows 24.576 over ASV followed
+    by a variable code. Omit suffix.
+  model_reference: KiCad ASV STEP 7 × 5.08 with 1.84 reduced to 1.80 by removing 0.04
+    from straight ceramic section. Lead finish and seal colour approximate.
+  orientation: Pin 1 at lower left on top, GND lower right, OUT upper right and supply
+    upper left. Ground case via pin 2.
+  package_reference: ASV 7 × 5.08 four-terminal seam-sealed oscillator. Selected order
+    for four active corner pads.
+electrical:
+  duty_cycle: 40 to 60% at half supply
+  frequency: 24.576 MHz
+  load_pf: 15
+  operating_temperature: −20 to +70 °C
+  output: HCMOS, high or open enables, low gives high impedance
+  stability: ±20 ppm
+  startup_max_ms: 4
+  supply_current: 3.6 mA typical, 15 mA maximum
+  supply_voltage: 2.97 to 3.63 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Oscillator:Oscillator_SMD_Abracon_ASV-4Pin_7.0x5.1mm
+  symbol: Oscillator:ASV-xxxMHz
+lcsc_search: ASV-24.576MHZ-EJ-T
+manufacturer: Abracon
+manufacturers:
+- manufacturer: Abracon
+  part_number: ASV-24.576MHZ-EJ-T
+name_proper: Abracon ASV-24.576MHZ-EJ-T 24.576 MHz 3.3 V HCMOS oscillator, ±20 ppm
+name_readable: Abracon ASV-24.576MHZ-EJ-T 24.576 MHz 3.3 V HCMOS oscillator, ±20 ppm
+name_readable_override: Abracon ASV-24.576MHZ-EJ-T 24.576 MHz 3.3 V HCMOS oscillator,
+  ±20 ppm
+name_short: Abracon ASV-24.576MHZ-EJ-T 24.576 MHz 3.3 V HCMOS oscillator, ±20 ppm
+part_number_jlcpcb: C1988904
+part_number_manufacturer: ASV-24.576MHZ-EJ-T
+pins:
+  pin_1:
+    name: EN
+    number: '1'
+    type: input
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: OUT
+    number: '3'
+    type: output
+  pin_4:
+    name: Vdd
+    number: '4'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C1988904.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: abracon
+taxonomy_15: asv_24_576mhz_ej_t
+taxonomy_2: oscillator
+taxonomy_3: '7050'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 24_576_mhz
+taxonomy_7: 3_3_volt
+taxonomy_8: hcmos
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_oscillator_7050_surface_mount_4_pin_24_576_mhz_3_3_volt_hcmos_abracon_asv_24_576mhz_ej_t/working.yaml

@@ -1,0 +1,124 @@
+category: ic
+category_name: IC
+datasheet_note: Vishay 84430 Rev. 1.8 pp. 1–3, 7–8, 15 and 17. Application note 84327
+  pp. 3–4 and LCSC C510773 front image in queue/301_600/evidence/568/. PCB land source
+  is Adafruit VCNL4200 IC1 in the ranked guide.
+datasheet_url: https://www.vishay.com/docs/84430/vcnl4200.pdf
+dimensions_mm:
+  height: 1.8
+  length: 8.0
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C510773
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C510773
+drawing_handoff:
+  assembly: Review the board-derived lands before fabrication. Leave 4 and 7 open.
+    Confirm external PMOS, series resistor and LED pulse supply. Leave optical paths
+    clear and separate emitter and detector windows.
+  board_evidence: Adafruit VCNL4200 IC1 matches both rows. GND 1, LEDK 2, 3.3V 3,
+    LED- 5, LED+ 6, INT 8, SDA 9, SCL 10. Unnamed pads 4 and 7 are NC per p. 2. LEDK
+    is distinct from LED-.
+  dimensions: Nominal 8 × 3 × 1.8 mm per p. 2. Individual contact dimensions and tolerances
+    unresolved. Note 84327 gives optical window clearances, not package land sizes.
+  land_pattern: Adafruit IC1 source land reconstruction. Ten 1.2 mm square pads at
+    1.7 mm pitch, 2.0 mm row centres. Preserve both NC pads. No manufacturer land
+    recommendation verified. Confirm paste and solder mask before production.
+  marking: No fixed lettering visible in the p. 1 product view or C510773 front image.
+    Preserve the triangular detector index from the photo and top-view diagram. No
+    production codes.
+  model_reference: Drawing and photo illustration at the published envelope. Aperture
+    recesses, lens curvature, contact size, triangle and finish are approximate. Large
+    detector on the pin-one side.
+  orientation: P. 1 top view places 1 at upper right by the larger detector and 5
+    at upper left by the emitter. Rotate counterclockwise for the PCB master with
+    1 at upper left.
+  package_reference: VCNL4200 reel of 2500, 10-terminal surface mount. Ordering table
+    p. 2. Do not use VCNL4040.
+electrical:
+  interface: I2C 10–400 kHz, 7-bit address 0x51, 1.8–3.6 V bus
+  ired: 800 mA maximum pulse current under specified conditions, check external driver
+    circuit.
+  range: Proximity to 1.5 m under specified conditions, 12 or 16 bit. Ambient light
+    16 bit.
+  supply: 2.5–3.6 V
+  temperature: −40 to +85 °C
+  wavelength: 940 nm
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_smd_10_vishay_vcnl4200
+  symbol: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_smd_10_vishay_vcnl4200
+lcsc_search: VCNL4200
+manufacturer: Vishay
+manufacturers:
+- manufacturer: Vishay
+  part_number: VCNL4200
+name_proper: Vishay VCNL4200 long-range 940 nm proximity and ambient light sensor
+  SMD-10
+name_readable: Vishay VCNL4200 long-range 940 nm proximity and ambient light sensor
+  SMD-10
+name_readable_override: Vishay VCNL4200 long-range 940 nm proximity and ambient light
+  sensor SMD-10
+name_short: Vishay VCNL4200 long-range 940 nm proximity and ambient light sensor SMD-10
+part_number_jlcpcb: C510773
+part_number_manufacturer: VCNL4200
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: SCLK
+    number: '10'
+    type: input
+  pin_2:
+    name: LED_CATHODE
+    number: '2'
+    type: passive
+  pin_3:
+    name: VDD
+    number: '3'
+    type: power_in
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: LED-
+    number: '5'
+    type: passive
+  pin_6:
+    name: LED+
+    number: '6'
+    type: passive
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: INT
+    number: '8'
+    type: open_collector
+  pin_9:
+    name: SDAT
+    number: '9'
+    type: bidirectional
+product_url: https://www.vishay.com/en/product/84430/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: vishay
+taxonomy_15: vcnl4200
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: proximity_ambient_light
+taxonomy_5: smd_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_proximity_ambient_light_smd_10_vishay_vcnl4200/working.yaml

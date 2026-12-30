@@ -1,0 +1,251 @@
+category: mcu
+category_name: MCU
+datasheet_note: Microchip PIC18F46J50 DS39931D pp. 7, 13, 429, 532, 542–543 and 561.
+  SparkFun WIG-10025 https://cdn.sparkfun.com//assets/parts/4/2/0/5/10025-01.jpg saved
+  at queue/301_600/evidence/504/photo.jpg.
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39931d.pdf
+dimensions_mm:
+  body_side: 10.0
+  height: 1.1
+  lead_pitch: 0.8
+  length: 12.0
+  maximum_height: 1.2
+  width: 12.0
+distributors: []
+drawing_handoff:
+  assembly: Check VCAP capacitor and core regulator, USB rail, ICSP, clock configuration
+    and PPS. Leave NC open. Verify internal oscillator selection before using RA7/RA6
+    as GPIO.
+  board_evidence: IC3 exact MPN, all 44 primary pin assignments match. Use p. 7 for
+    alternate functions, especially 14 KBI0 and 24 RCV. 12/13/33/34 open, 18 MCLR,
+    23 C13 10 uF, 30/31 PRG_SW/MS3, 37 3V3, 42/43 USB D-/D+.
+  dimensions: C04-076B 10 mm square body and 12 mm span. Nominal body 1.0 plus 0.10
+    standoff. 1.20 maximum height.
+  land_pattern: 0.8 pitch no EP. C04-2076A 1.50 × 0.55 at 11.40 row centres. KiCad
+    1.475 × 0.55 at 11.325. EiBotBoard 1.50 × 0.50 at 11.6.
+  marking: P. 532 TQFP example shows 18F46J50 above -I/PT. Omit logo, compliance mark
+    and variable production row.
+  model_reference: KiCad TQFP-44 at 1.10 height. Generic index and lead details. Print
+    position approximate.
+  orientation: Top 1 RC7 upper left, anticlockwise. Pin index below left when reading
+    legend.
+  package_reference: PT 44-lead thin QFP, industrial. Exclude ML QFN, LF and 28-pin
+    parts.
+electrical:
+  clock: Up to 48 MHz
+  memory: 64 KB flash, 3.8 KB data RAM
+  supply: 2.15 to 3.6 V with internal regulator, verify USB limits separately
+  temperature: Industrial -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_QFP:TQFP-44_10x10mm_P0.8mm
+  symbol: OOMP_Custom:electronic_ic_microcontroller_8_bit_pic_64_kb_flash_tqfp_44_microchip_pic18f46j50_i_pt
+lcsc_search: PIC18F46J50-I/PT
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: PIC18F46J50-I/PT
+name_proper: Microchip PIC18F46J50-I/PT 8-bit USB PIC microcontroller with 64 KB flash,
+  TQFP-44
+name_readable: Microchip PIC18F46J50-I/PT 8-bit USB PIC microcontroller with 64 KB
+  flash, TQFP-44
+name_readable_override: Microchip PIC18F46J50-I/PT 8-bit USB PIC microcontroller with
+  64 KB flash, TQFP-44
+name_short: Microchip PIC18F46J50-I/PT 8-bit USB PIC microcontroller with 64 KB flash,
+  TQFP-44
+part_number_manufacturer: PIC18F46J50-I/PT
+pins:
+  pin_1:
+    name: RC7/RP18
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: RB2/RP5
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: RB3/RP6
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: NC
+    number: '12'
+    type: no_connect
+  pin_13:
+    name: NC
+    number: '13'
+    type: no_connect
+  pin_14:
+    name: RB4/RP7
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: RB5/RP8
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: RB6/PGC/RP9
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: RB7/PGD/RP10
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: ~{MCLR}
+    number: '18'
+    type: input
+  pin_19:
+    name: RA0/RP0
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: RD4/RP21
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: RA1/RP1
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: RA2
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: RA3
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: VDDCORE/VCAP
+    number: '23'
+    type: passive
+  pin_24:
+    name: RA5/RP2
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: RE0
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: RE1
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: RE2
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: VDD
+    number: '28'
+    type: power_in
+  pin_29:
+    name: VSS
+    number: '29'
+    type: power_in
+  pin_3:
+    name: RD5/RP22
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: RA7/OSC1
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: RA6/OSC2
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: RC0/RP11
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: NC
+    number: '33'
+    type: no_connect
+  pin_34:
+    name: NC
+    number: '34'
+    type: no_connect
+  pin_35:
+    name: RC1/RP12
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: RC2/RP13
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: VUSB
+    number: '37'
+    type: power_in
+  pin_38:
+    name: RD0
+    number: '38'
+    type: bidirectional
+  pin_39:
+    name: RD1
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: RD6/RP23
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: RD2/RP19
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: RD3/RP20
+    number: '41'
+    type: bidirectional
+  pin_42:
+    name: RC4/D-
+    number: '42'
+    type: bidirectional
+  pin_43:
+    name: RC5/D+
+    number: '43'
+    type: bidirectional
+  pin_44:
+    name: RC6/RP17
+    number: '44'
+    type: bidirectional
+  pin_5:
+    name: RD7/RP24
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: VSS
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: RB0/RP3
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: RB1/RP4
+    number: '9'
+    type: bidirectional
+product_url: https://www.microchip.com/en-us/product/PIC18F46J50
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: pic18f46j50_i_pt
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_pic_64_kb_flash
+taxonomy_5: tqfp_44
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_8_bit_pic_64_kb_flash_tqfp_44_microchip_pic18f46j50_i_pt/working.yaml

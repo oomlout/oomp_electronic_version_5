@@ -1,0 +1,179 @@
+category: ic
+category_name: IC
+datasheet_note: TI DP83825I Rev. C pp. 3–5, 92, 96–98 and LCSC C783599. SparkFun specifies
+  the I datasheet. RMQR 3000-piece reel candidate.
+datasheet_url: https://www.ti.com/lit/gpn/DP83825I
+dimensions_mm:
+  centre_pitch: 0.5
+  exposed_pad: 1.9
+  height: 0.8
+  lead_pitch: 0.4
+  length: 3.0
+  maximum_height: 0.8
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C783599
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C783599
+drawing_handoff:
+  assembly: Confirm 50 MHz follower strap and IO32 clock, RBIAS, PHY address, reset,
+    differential routing and ground/thermal layout. Verify carrier before ordering.
+  board_evidence: SparkFun ESP32-P4 PoE power_and_network U6 IC-25004. 6/19 on 3.3
+    V, DAP GND. 13 MAC_CLK IO32, 12 open. RX pair pins 7/8, TX 10/11. MDC IO22, MDIO
+    IO21.
+  dimensions: Body 3.0 ±0.1 square, height 0.8 max, DAP 1.9 ±0.1 square. Pitch 0.4
+    and 0.5. Centre lead width 0.40, other side contacts 0.20.
+  land_pattern: TI p. 97 and SparkFun 0.45 long side copper centred at ±1.475, width
+    0.20/0.40. KiCad RMQ 0.675 at ±1.5375. Matching corners 0.25 square at ±1.325.
+    Check mask, paste windows and ground vias.
+  marking: 825I at upper left, upright to right of pin 1 dot per C783599 and p. 92.
+    Omit logo and trace lines.
+  model_reference: TI p. 96 nominal terminals and maximum height. KiCad RMQ STEP absent
+    locally. Approximate mold radii, index, EP chamfer and termination finish.
+  orientation: Top pin 1 TX_EN upper left, 6 VDDA3V3 lower left corner. Ground 9,21,25.
+    Custom symbol represents strap inputs with active outputs as bidirectional, pin
+    3 dual function, 10/11 transmit and 20 CRS_DV per TI table 4-1.
+  package_reference: RMQ0024A, TI drawing 4221088/B. NiPdAu finish. 24 perimeter terminals
+    plus grounded 25.
+electrical:
+  analog_supply: 3.0 to 3.6 V
+  bias: 6.49 kΩ ±1% from pin 14 to GND
+  interface: RMII, MDC/MDIO, 10BASE-Te and 100BASE-TX
+  io_supply: 1.62 to 1.98 or 3.0 to 3.6 V
+  reference_clock: 25 MHz leader or 50 MHz follower, ±50 ppm
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:Texas_RMQ0024A_WQFN-24-1EP_3x3mm_P0.4mm_EP1.9x1.9mm
+  symbol: OOMP_Custom:electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr
+lcsc_search: DP83825IRMQR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: DP83825IRMQR
+name_proper: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+name_readable: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+name_readable_override: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+name_short: Texas Instruments DP83825IRMQR 10/100 Ethernet RMII PHY, WQFN-24
+part_number_jlcpcb: C783599
+part_number_manufacturer: DP83825IRMQR
+pins:
+  pin_1:
+    name: TX_EN
+    number: '1'
+    type: input
+  pin_10:
+    name: TD_M
+    number: '10'
+    type: output
+  pin_11:
+    name: TD_P
+    number: '11'
+    type: output
+  pin_12:
+    name: XO
+    number: '12'
+    type: output
+  pin_13:
+    name: XI/50MHzIn
+    number: '13'
+    type: input
+  pin_14:
+    name: RBIAS
+    number: '14'
+    type: passive
+  pin_15:
+    name: MDIO
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: MDC
+    number: '16'
+    type: input
+  pin_17:
+    name: RX_D1
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: RX_D0
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: VDDIO
+    number: '19'
+    type: power_in
+  pin_2:
+    name: 50MHzOut/LED2
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: CRS_DV
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: GND
+    number: '21'
+    type: power_in
+  pin_22:
+    name: RX_ER
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: TX_D0
+    number: '23'
+    type: input
+  pin_24:
+    name: TX_D1
+    number: '24'
+    type: input
+  pin_25:
+    name: GND
+    number: '25'
+    type: power_in
+  pin_3:
+    name: INTR/~{PWRDN}
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: LED0
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: ~{RST}
+    number: '5'
+    type: input
+  pin_6:
+    name: VDDA3V3
+    number: '6'
+    type: power_in
+  pin_7:
+    name: RD_M
+    number: '7'
+    type: input
+  pin_8:
+    name: RD_P
+    number: '8'
+    type: input
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C783599.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: dp83825irmqr
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: ethernet_phy_10_100
+taxonomy_5: wqfn_24
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr/working.yaml

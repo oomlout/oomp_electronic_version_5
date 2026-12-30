@@ -1,0 +1,143 @@
+category: power_management
+category_name: Power management
+datasheet_note: Local TI QFND098T RGT0016C drawing 4222419/E July 2025 pp. 1–3. TI
+  family sheet pp. 6-9, 44 including order table dated 18-Sep-2026 in queue/301_600/evidence/464/family.pdf.
+datasheet_url: https://www.ti.com/lit/ml/qfnd098t/qfnd098t.pdf?ts=1798480524960
+dimensions_mm:
+  exposed_pad: 1.68
+  height: 0.9
+  lead_pitch: 0.5
+  length: 3.0
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: Solder EP to VSS ground plane. Review thermal vias, stencil, charge settings
+    and current-based TS input. Do not float SYSOFF.
+  board_evidence: SparkFun Battery Babysitter U1 IC-13219. TS1, BAT2/3, CE4, EN2/1
+    pins 5/6, PGOOD7, VSS8 and EP, CHG9, OUT10/11, ILIM12, V_USB13, TMR14, SYSOFF15
+    and ISET16 agree. EP mapped to 17. Verify reel.
+  dimensions: 3.00 ±0.10 square, height 0.80–1.00, EP 1.68 ±0.07 square, 0.50 pitch.
+  land_pattern: TI layout 0.60 x 0.24 at ±1.40. Choose KiCad EP 1.68 instead of symbol
+    default 1.60. Lands 0.825 x 0.25 at ±1.4625. Source 0.85 x 0.28 at ±1.475 and
+    1.70 EP.
+  marking: CDU confirmed in TI family.pdf p. 44 BQ24075RGTR, 18-Sep-2026. Local drawing
+    p. 1 supports index only. Omit production codes.
+  model_reference: KiCad QFN16 1.70 EP within tolerance, height scaled to 0.90. Vertical
+    metal detail approximate.
+  orientation: TI Fig. 7-3 pin 1 TS upper left. STEP index at (-1,+1). Legend angle
+    illustrative.
+  package_reference: RGT0016C. RGTR large reel 3000. Exclude 24074 ITERM, 24075T voltage
+    TS and 24079 4.1 V.
+electrical:
+  battery: 1 cell 4.2 V
+  charge: up to 1.5 A
+  finish: NiPdAu
+  moisture: MSL 2
+  ovp: 6.6 V
+  system_output: 5.5 V regulation
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm
+  symbol: Battery_Management:BQ24075RGT
+lcsc_search: BQ24075RGTR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: BQ24075RGTR
+name_proper: Texas Instruments BQ24075RGTR 1.5 A single-cell Li-ion PowerPath charger
+  with SYSOFF, VQFN-16
+name_readable: Texas Instruments BQ24075RGTR 1.5 A single-cell Li-ion PowerPath charger
+  with SYSOFF, VQFN-16
+name_readable_override: Texas Instruments BQ24075RGTR 1.5 A single-cell Li-ion PowerPath
+  charger with SYSOFF, VQFN-16
+name_short: Texas Instruments BQ24075RGTR 1.5 A single-cell Li-ion PowerPath charger
+  with SYSOFF, VQFN-16
+part_number_manufacturer: BQ24075RGTR
+pins:
+  pin_1:
+    name: TS
+    number: '1'
+    type: input
+  pin_10:
+    name: OUT
+    number: '10'
+    type: power_out
+  pin_11:
+    name: OUT
+    number: '11'
+    type: power_out
+  pin_12:
+    name: ILIM
+    number: '12'
+    type: input
+  pin_13:
+    name: IN
+    number: '13'
+    type: power_in
+  pin_14:
+    name: TMR
+    number: '14'
+    type: input
+  pin_15:
+    name: SYSOFF
+    number: '15'
+    type: input
+  pin_16:
+    name: ISET
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: VSS
+    number: '17'
+    type: power_in
+  pin_2:
+    name: BAT
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: BAT
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: ~{CE}
+    number: '4'
+    type: input
+  pin_5:
+    name: EN2
+    number: '5'
+    type: input
+  pin_6:
+    name: EN1
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{PGOOD}
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: VSS
+    number: '8'
+    type: power_in
+  pin_9:
+    name: ~{CHG}
+    number: '9'
+    type: open_collector
+product_url: https://www.ti.com/product/BQ24075
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: bq24075rgtr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: battery_charger
+taxonomy_5: vqfn_16_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_battery_charger_vqfn_16_ep_texas_instruments_bq24075rgtr/working.yaml

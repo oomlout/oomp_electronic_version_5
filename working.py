@@ -47,7 +47,7 @@ def main(**kwargs):
 
 def run(**kwargs):
 
-
+    on_part_complete = kwargs.pop("on_part_complete", None)
     kwargs_2 = copy.deepcopy(kwargs)
     #pop run and generate variables from kwargs
     pop_values = ["run_oomp_populate", "run_oomp", "run_scad", "run_action", "generate_stl", "run_svg"]
@@ -93,11 +93,13 @@ def run(**kwargs):
 
 
     if kwargs.get("run_action", False):
-        from kicad_agents.run_error_report import PartBuildFailures
+        from kicad_agents.run_error_report import CheckpointFailure, PartBuildFailures
         try:
             import working_action
+            if on_part_complete:
+                kwargs_2["on_part_complete"] = on_part_complete
             return working_action.main(**kwargs_2)
-        except PartBuildFailures:
+        except (CheckpointFailure, PartBuildFailures):
             raise  # A summary with the failed IDs has already been written.
         except Exception as error:
             _log_run_error("working_action", error)

@@ -1,0 +1,118 @@
+category: ic
+category_name: IC
+datasheet_note: ST DS13916 Rev 2 July 2023 pp. 1, 4–5, 19 and 34. Prior saved PDF
+  hash verified. Tape and reel. Board copper sizes from Adafruit U1.
+datasheet_url: https://www.st.com/resource/en/datasheet/sths34pf80.pdf
+dimensions_mm:
+  height: 1.455
+  height_max: 1.455
+  length: 3.2
+  pitch: 0.5
+  vent_diameter: 0.1
+  width: 4.2
+  window_side: 1.5
+distributors: []
+drawing_handoff:
+  assembly: No wash or vapor phase. Dry reflow, no side wetting. Protect filter and
+    vent. Check TN0018, aperture clearance and thermal isolation. Confirm obsolete
+    supply.
+  board_evidence: Adafruit 6426 U1 exact manufacturer order. All ten lands and nets
+    agree. Pin 2 RES grounded, 3 high selects I2C, 5 NC open, 6 and 9 at 3.3 V, 7
+    and 8 GND. SCL on 1, SDA on 4, INT on 10.
+  dimensions: Fig. 17 body 3.2 x 4.2 ±0.1, 1.455 maximum height used for envelope.
+    Square filter opening 1.5 ±0.015. Terminals 0.35 x 0.25.
+  land_pattern: Adafruit U1 0.45 x 0.30 pads at 0.50 pitch. Rows 2.55 apart match
+    Fig. 17 centres. Outer edge 0.10 inside body. Check paste, mask and routing per
+    TN0018 before fabrication.
+  marking: Data sheet illustration shows STHS34PF80. Actual lid in https://cdn-shop.adafruit.com/970x728/6426-04.jpg
+    has two short lines. Fixed code unresolved. Omit all lettering.
+  model_reference: Fig. 17 plus https://cdn-shop.adafruit.com/970x728/6426-01.jpg
+    . Aperture upper left. Cover seam, filter depth, underside 0.1 vent position,
+    locator and material finish illustrative.
+  orientation: Fig. 17 bottom pin 1 upper right mirrors to upper left in top view.
+    Fig. 2 bottom is rotated 180 degrees. Window centre 0.35 left and 0.85 above centre
+    in top view.
+  package_reference: OLGA-10L. Optical filter offset. No exposed ground pad. Design
+    for unsealed package.
+electrical:
+  field_of_view: 80°
+  interface: I2C or 3-wire SPI
+  lifecycle: Product page labelled obsolete. Check availability.
+  rate: 0.25–30 Hz or one-shot
+  supply: 1.7 to 3.6 V
+  temperature: -40 to +85 C
+  wavelength: 5 to 20 µm
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr
+  symbol: OOMP_Custom:electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr
+lcsc_search: STHS34PF80TR
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: STHS34PF80TR
+name_proper: ST STHS34PF80 infrared presence and motion sensor, 80° field of view
+name_readable: ST STHS34PF80 infrared presence and motion sensor, 80° field of view
+name_readable_override: ST STHS34PF80 infrared presence and motion sensor, 80° field
+  of view
+name_short: ST STHS34PF80 infrared presence and motion sensor, 80° field of view
+part_number_manufacturer: STHS34PF80TR
+pins:
+  pin_1:
+    name: SCL/SPC
+    number: '1'
+    type: input
+  pin_10:
+    name: INT
+    number: '10'
+    type: output
+  pin_2:
+    name: RES_GND
+    number: '2'
+    type: passive
+  pin_3:
+    name: CS
+    number: '3'
+    type: input
+  pin_4:
+    name: SDA/SDIO
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: VDD
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: VDD
+    number: '9'
+    type: power_in
+product_url: https://www.st.com/en/mems-and-sensors/sths34pf80.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: sths34pf80tr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_presence
+taxonomy_5: olga_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr/working.yaml

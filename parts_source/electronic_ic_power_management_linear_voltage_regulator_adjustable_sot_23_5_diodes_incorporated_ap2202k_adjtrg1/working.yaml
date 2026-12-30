@@ -1,0 +1,89 @@
+category: power_management
+category_name: Power management
+datasheet_note: Diodes DS38214 Rev. 3-2 January 2018 pp. 1–4, 21–23 and 25. Green
+  3000 tape and reel. Review divider inconsistency on p. 2.
+datasheet_url: https://www.mouser.com/datasheet/2/115/AP2202-271458.pdf
+dimensions_mm:
+  body_width: 1.6
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.8
+  width: 2.9
+distributors: []
+drawing_handoff:
+  assembly: Hold board substitution. Verify R6/R7 population and measure output unloaded
+    before connecting target. Check bias headroom, dissipation and output capacitance.
+    Enable high.
+  board_evidence: BLE Mate2 U2 VREG-12189 VIN and EN V_UNREG, GND2, 4 N$3, 5 labelled
+    3.3V. Board and schematic R6 16.2k upper and R7 26.7k lower give 2.01 V by normal
+    1.25 V feedback. P. 2 equation inverts drawn ratio and yields 3.31 V. G1 unconfirmed.
+  dimensions: Body 1.5–1.7 x 2.82–3.0, span 2.65–3.10, height 1.45 maximum.
+  land_pattern: P. 25 lands 1.00 x 0.70 on 2.60 row centres. KiCad 1.325 x 0.60 at
+    2.275. BLE Mate2 1.20 x 0.55 at 2.6002. Pitch 0.95. Check heel.
+  marking: Pp. 21–22 G2C for adjustable G1. No lot details.
+  model_reference: KiCad SOT-23-5 height scaled to upper bound. Index and bends illustrative.
+  orientation: P. 22 three leads below text. Rotate 90 degrees clockwise for three
+    on left. Omit logo.
+  package_reference: K package ADJ. Fixed outputs use BYP on pin 4. E1 is marked E2C.
+electrical:
+  input: 2.5–13.2 V subject to headroom
+  junction_temperature: -40 to +125 C
+  output_current: 150 mA
+  reference: 1.25 V typical per p. 2
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_23_5_diodes_incorporated_ap2202k_adjtrg1
+lcsc_search: AP2202K-ADJTRG1
+manufacturer: Diodes Incorporated
+manufacturers:
+- manufacturer: Diodes Incorporated
+  part_number: AP2202K-ADJTRG1
+name_proper: Diodes Incorporated AP2202K-ADJTRG1 adjustable low-noise linear regulator,
+  150 mA, SOT-23-5
+name_readable: Diodes Incorporated AP2202K-ADJTRG1 adjustable low-noise linear regulator,
+  150 mA, SOT-23-5
+name_readable_override: Diodes Incorporated AP2202K-ADJTRG1 adjustable low-noise linear
+  regulator, 150 mA, SOT-23-5
+name_short: Diodes Incorporated AP2202K-ADJTRG1 adjustable low-noise linear regulator,
+  150 mA, SOT-23-5
+part_number_manufacturer: AP2202K-ADJTRG1
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: ADJ
+    number: '4'
+    type: input
+  pin_5:
+    name: VOUT
+    number: '5'
+    type: power_out
+product_url: https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/AP2202K-ADJTRG1?qs=x6A8l6qLYDCHGTWtscGpkA==
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: diodes_incorporated
+taxonomy_15: ap2202k_adjtrg1
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_adjustable
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_23_5_diodes_incorporated_ap2202k_adjtrg1/working.yaml

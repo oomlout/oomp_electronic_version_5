@@ -1,0 +1,206 @@
+category: ic
+category_name: IC
+datasheet_note: TI TLC5947 SBVS114B pp. 1, 3–5, 23, 36–38. DAP0032C 4223691/A.
+datasheet_url: https://www.ti.com/lit/gpn/TLC5947
+dimensions_mm:
+  exposed_pad_length: 3.45
+  exposed_pad_width: 2.75
+  height: 1.1
+  lead_pitch: 0.65
+  length: 11.0
+  maximum_height: 1.2
+  overall_width_across_leads: 8.1
+  width: 6.1
+distributors: []
+drawing_handoff:
+  assembly: Solder EP to GND. Add board-specific thermal vias per p. 37 and review
+    paste for foil thickness. Verify R1 current and thermal dissipation before driving
+    all channels.
+  board_evidence: Adafruit IC1 matches. GND and EXP grounded, BLANK/SCLK/SIN, OUT0–23
+    go to JP2–9 pins 2/4/6 in sequence. SOUT/XLAT, IREF to 3.3k R1 and VCC match.
+  dimensions: 6.0–6.2 × 10.9–11.1, 7.9–8.3 span. PowerPAD 2.46–3.04 × 3.16–3.74. Height
+    1.2 maximum.
+  land_pattern: DAP0032C 1.50 × 0.45 on 7.50 centres, exposed 3.04 × 3.74 on 5.2 ×
+    11 copper with full opening for 0.125 stencil. Host 1.8 × 0.3, same centres, mask
+    polygon 4.4 × 4.2 plus 0.127 stroke, paste 3.6 × 2.4 before rotation. Stock KiCad
+    mask 4.11 × 4.36 differs.
+  marking: TI p. 23 TLC5947. Omit lot and factory codes.
+  model_reference: KiCad HTSSOP32 display proxy scaled to nominal 8.1 span and illustrative
+    1.1 height. Hidden underside paddle differs. Use DAP0032C for PCB dimensions.
+  orientation: Pin 1 GND upper left in vertical view. Text direction with 1 lower
+    left illustrative.
+  package_reference: DAP 32 with underside PowerPAD. Tube selected, DAPR reel also
+    exists. Exclude RHB QFN.
+electrical:
+  led_supply: Up to 30 V
+  output_current: Up to 30 mA per channel subject to dissipation
+  pwm: 12-bit per channel
+  supply: 3–5.5 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_driver_led_constant_current_24_channel_htssop_32_texas_instruments_tlc5947dap
+  symbol: Driver_LED:TLC5947DAP
+lcsc_search: TLC5947DAP
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TLC5947DAP
+name_proper: Texas Instruments TLC5947DAP 24-channel 12-bit PWM LED current sink HTSSOP-32
+name_readable: Texas Instruments TLC5947DAP 24-channel 12-bit PWM LED current sink
+  HTSSOP-32
+name_readable_override: Texas Instruments TLC5947DAP 24-channel 12-bit PWM LED current
+  sink HTSSOP-32
+name_short: Texas Instruments TLC5947DAP 24-channel 12-bit PWM LED current sink HTSSOP-32
+part_number_manufacturer: TLC5947DAP
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: OUT5
+    number: '10'
+    type: open_collector
+  pin_11:
+    name: OUT6
+    number: '11'
+    type: open_collector
+  pin_12:
+    name: OUT7
+    number: '12'
+    type: open_collector
+  pin_13:
+    name: OUT8
+    number: '13'
+    type: open_collector
+  pin_14:
+    name: OUT9
+    number: '14'
+    type: open_collector
+  pin_15:
+    name: OUT10
+    number: '15'
+    type: open_collector
+  pin_16:
+    name: OUT11
+    number: '16'
+    type: open_collector
+  pin_17:
+    name: OUT12
+    number: '17'
+    type: open_collector
+  pin_18:
+    name: OUT13
+    number: '18'
+    type: open_collector
+  pin_19:
+    name: OUT14
+    number: '19'
+    type: open_collector
+  pin_2:
+    name: BLANK
+    number: '2'
+    type: input
+  pin_20:
+    name: OUT15
+    number: '20'
+    type: open_collector
+  pin_21:
+    name: OUT16
+    number: '21'
+    type: open_collector
+  pin_22:
+    name: OUT17
+    number: '22'
+    type: open_collector
+  pin_23:
+    name: OUT18
+    number: '23'
+    type: open_collector
+  pin_24:
+    name: OUT19
+    number: '24'
+    type: open_collector
+  pin_25:
+    name: OUT20
+    number: '25'
+    type: open_collector
+  pin_26:
+    name: OUT21
+    number: '26'
+    type: open_collector
+  pin_27:
+    name: OUT22
+    number: '27'
+    type: open_collector
+  pin_28:
+    name: OUT23
+    number: '28'
+    type: open_collector
+  pin_29:
+    name: SOUT
+    number: '29'
+    type: output
+  pin_3:
+    name: SCLK
+    number: '3'
+    type: input
+  pin_30:
+    name: XLAT
+    number: '30'
+    type: input
+  pin_31:
+    name: IREF
+    number: '31'
+    type: passive
+  pin_32:
+    name: VCC
+    number: '32'
+    type: power_in
+  pin_33:
+    name: PowerPAD
+    number: '33'
+    type: passive
+  pin_4:
+    name: SIN
+    number: '4'
+    type: input
+  pin_5:
+    name: OUT0
+    number: '5'
+    type: open_collector
+  pin_6:
+    name: OUT1
+    number: '6'
+    type: open_collector
+  pin_7:
+    name: OUT2
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: OUT3
+    number: '8'
+    type: open_collector
+  pin_9:
+    name: OUT4
+    number: '9'
+    type: open_collector
+product_url: https://www.ti.com/product/TLC5947/part-details/TLC5947DAP
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tlc5947dap
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: led_constant_current_24_channel
+taxonomy_5: htssop_32
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_led_constant_current_24_channel_htssop_32_texas_instruments_tlc5947dap/working.yaml

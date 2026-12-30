@@ -1,0 +1,157 @@
+category: amplifier
+category_name: Amplifier
+datasheet_note: TI SLOS524E. RTJ p. 4, limits p. 5, layout p. 35, reel and marking
+  p. 38, RTJ0020D pp. 47–49.
+datasheet_url: https://www.ti.com/lit/ds/symlink/tpa2016d2.pdf?ts=1798457235103
+dimensions_mm:
+  exposed_pad_length: 2.7
+  exposed_pad_width: 2.7
+  height: 0.8
+  lead_pitch: 0.5
+  length: 4.0
+  width: 4.0
+distributors: []
+drawing_handoff:
+  assembly: Solder pad 21. Review ground connection, thermal path, NCs, paste coverage
+    and decoupling. Do not ground bridge outputs.
+  board_evidence: Rank 390. Both match the 20 signals and ground EP. P$21 2.50 and
+    rows ±1.965, review smaller thermal contact and AGND link. Rotated PAD 2.70 and
+    rows ±2.10, review longer lands. 16 and 20 open, SDZ 18 and SDA 19.
+  dimensions: 4.0 ±0.1 square, 0.8 maximum, 2.7 ±0.1 thermal pad, 0.5 pitch.
+  land_pattern: KiCad lands 0.80 × 0.25 centres ±1.95, TI example 0.60 × 0.24 centres
+    ±1.90. 2.70 square exposed pad 21. See p. 49 for stencil.
+  marking: Page 38 RTJR fixed lines TPA above 2016D2. Omit production codes and logo.
+    Location illustrative.
+  model_reference: KiCad WQFN-20 4 × 4 × 0.8 mm EP2.7. Use WQFN STEP explicitly as
+    generic QFN footprint model path is absent locally.
+  orientation: Pin 1 INL+ upper left, pad 21 underneath. Terminals 16 and 20 blank
+    on TI drawing and open on both source boards.
+  package_reference: RTJ0020D WQFN 20 plus thermal pad, NiPdAu, 3000 per reel. Exclude
+    YZH DSBGA.
+electrical:
+  control: I²C optional, SDZ active low shutdown
+  gain: -28 to +30 dB
+  power: Per channel at 5 V, 10% THD+N, 2.8 W into 4 Ω or 1.7 W into 8 Ω
+  supply: 2.5–5.5 V, connect PVDDL, PVDDR and AVDD to same supply
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm
+  symbol: OOMP_Custom:electronic_ic_amplifier_class_d_stereo_wqfn_20_texas_instruments_tpa2016d2rtjr
+lcsc_search: TPA2016D2RTJR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPA2016D2RTJR
+name_proper: Texas Instruments TPA2016D2RTJR stereo class D audio amplifier with AGC,
+  DRC and I²C
+name_readable: Texas Instruments TPA2016D2RTJR stereo class D audio amplifier with
+  AGC, DRC and I²C
+name_readable_override: Texas Instruments TPA2016D2RTJR stereo class D audio amplifier
+  with AGC, DRC and I²C
+name_short: Texas Instruments TPA2016D2RTJR stereo class D audio amplifier with AGC,
+  DRC and I²C
+part_number_manufacturer: TPA2016D2RTJR
+pins:
+  pin_1:
+    name: INL+
+    number: '1'
+    type: input
+  pin_10:
+    name: OUTR+
+    number: '10'
+    type: output
+  pin_11:
+    name: PVDDR
+    number: '11'
+    type: power_in
+  pin_12:
+    name: PVDDR
+    number: '12'
+    type: power_in
+  pin_13:
+    name: AVDD
+    number: '13'
+    type: power_in
+  pin_14:
+    name: INR-
+    number: '14'
+    type: input
+  pin_15:
+    name: INR+
+    number: '15'
+    type: input
+  pin_16:
+    name: NC
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: SCL
+    number: '17'
+    type: input
+  pin_18:
+    name: SDZ
+    number: '18'
+    type: input
+  pin_19:
+    name: SDA
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: INL-
+    number: '2'
+    type: input
+  pin_20:
+    name: NC
+    number: '20'
+    type: no_connect
+  pin_21:
+    name: EP
+    number: '21'
+    type: passive
+  pin_3:
+    name: AGND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: PVDDL
+    number: '4'
+    type: power_in
+  pin_5:
+    name: PVDDL
+    number: '5'
+    type: power_in
+  pin_6:
+    name: OUTL+
+    number: '6'
+    type: output
+  pin_7:
+    name: OUTL-
+    number: '7'
+    type: output
+  pin_8:
+    name: PGND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: OUTR-
+    number: '9'
+    type: output
+product_url: https://www.ti.com/product/TPA2016D2
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tpa2016d2rtjr
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: class_d_stereo
+taxonomy_5: wqfn_20
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_amplifier_class_d_stereo_wqfn_20_texas_instruments_tpa2016d2rtjr/working.yaml

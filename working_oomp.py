@@ -492,6 +492,25 @@ def add_part_build_actions(part, count):
 
 
 
+def add_engineering_action(part, count):
+    """Build reference views for sourced definitions after their CAD is published."""
+    # Legacy component generators may supply default dimensions. Keep their
+    # dedicated drawing path and never use those defaults for envelopes.
+    if not part.get("zcode_part_source"):
+        return count
+    count += 1
+    part[f"oomlout_ai_roboclick_{count}"] = {
+        "actions": [{"command": "run_python",
+                     "file_python": "kicad_agents/engineering_action.py",
+                     "file_output": "data/drawings/manifest.json",
+                     "regenerate_pngs": as_boolean(part.get("regenerate_pngs", False)),
+                     "timeout": "600"}],
+        "description": "Publish supported component drawings and record evidence gaps.",
+        "file_test": "", "retries_until_complete": 0,
+    }
+    return count
+
+
 def add_web_manifest_action(part, count):
     """Append the website manifest as the final, always-run Roboclick action."""
     output_filename = web_manifest_output_filename()
@@ -689,6 +708,7 @@ def create_generic(**kwargs):
         #jinja_template replace
         if not is_project_part and not is_navigation_part:
             count = add_part_build_actions(part, count)
+            count = add_engineering_action(part, count)
             templates = []
             templates.append(
                 {
@@ -700,7 +720,11 @@ def create_generic(**kwargs):
                     "convert_to_png": False,
                     "dict_data_files_exists": {
                         "mat_render_file": "data/display_render/mat.png",
-                        **({"intake_render_file": "data/intake_render/render.png"}
+                        **({"intake_render_file": "data/intake_render/render.png",
+                            "drawing_contact_file": "data/drawings/contact_sheet.png",
+                            "engineering_sheet_file": "data/drawings/a4.pdf",
+                            "pad_map_file": "data/drawings/pad_map.svg",
+                            "pin_schedule_file": "data/drawings/pins.svg"}
                            if part.get("zcode_part_source") else {}),
                     },
                 }

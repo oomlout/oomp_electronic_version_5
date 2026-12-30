@@ -1,0 +1,100 @@
+category: memory
+category_name: Memory
+datasheet_note: Fujitsu DS501-00015-4v0-E, pin details p. 2, MB85RS64VPNF-G-JNERE1
+  order p. 20, drawing p. 21 and marking p. 22.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586197192403402752-C126731.pdf
+dimensions_mm:
+  height: 1.55
+  lead_pitch: 1.27
+  length: 5.05
+  overall_width_across_leads: 6
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C126731
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C126731
+drawing_handoff:
+  assembly: Verify CS, WP and HOLD bias and SPI mode. This variant requires at least
+    3.0 V.
+  board_evidence: Rank 224 Adafruit SPI FRAM U1 specifies 150 mil package. Original
+    2.20 × 0.60 mm lands at ±2.6 mm. CS, SO, WP and HOLD agree with KiCad MB85RS64.
+  dimensions: 5.05 × 3.90 mm, 6.00 mm span, height 1.55 ±0.20 mm. Pitch 1.27 mm.
+  land_pattern: KiCad standard 1.95 × 0.60 mm at ±2.475 mm.
+  marking: Fujitsu p. 22 explicitly illustrates RS64V for the reel order. Omit E11200
+    and 300.
+  model_reference: KiCad SOIC-8 adjusted for 5.05 mm nominal length and 1.55 mm height.
+    Pin dot simplified.
+  orientation: CS pin 1 upper left, index at lower left in reading view.
+  package_reference: FPT-8P-M02 narrow PNF, tape and reel.
+electrical:
+  endurance: 10¹² cycles per byte
+  interface: SPI modes 0 and 3 up to 20 MHz
+  memory: 8192 × 8 bits
+  supply_voltage: 3.0 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: Memory_NVRAM:MB85RS64
+lcsc_search: MB85RS64VPNF-G-JNERE1
+manufacturer: Fujitsu
+manufacturers:
+- manufacturer: Fujitsu
+  part_number: MB85RS64VPNF-G-JNERE1
+name_proper: Fujitsu MB85RS64VPNF-G-JNERE1 64 Kbit SPI FRAM, 150 mil SOP-8
+name_readable: Fujitsu MB85RS64VPNF-G-JNERE1 64 Kbit SPI FRAM, 150 mil SOP-8
+name_readable_override: Fujitsu MB85RS64VPNF-G-JNERE1 64 Kbit SPI FRAM, 150 mil SOP-8
+name_short: Fujitsu MB85RS64VPNF-G-JNERE1 64 Kbit SPI FRAM, 150 mil SOP-8
+part_number_jlcpcb: C126731
+part_number_manufacturer: MB85RS64VPNF-G-JNERE1
+pins:
+  pin_1:
+    name: ~{CS}
+    number: '1'
+    type: input
+  pin_2:
+    name: SO
+    number: '2'
+    type: output
+  pin_3:
+    name: ~{WP}
+    number: '3'
+    type: input
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SI
+    number: '5'
+    type: input
+  pin_6:
+    name: SCK
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{HOLD}
+    number: '7'
+    type: input
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/RAMXEEDFUJITSU-MB85RS64VPNF_GJNERE1/C126731
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: fujitsu
+taxonomy_15: mb85rs64vpnf_g_jnere1
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: spi_fram_64_kbit
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_spi_fram_64_kbit_soic_8_fujitsu_mb85rs64vpnf_g_jnere1/working.yaml

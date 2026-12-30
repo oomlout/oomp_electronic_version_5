@@ -1,0 +1,94 @@
+category: other
+category_name: Other
+datasheet_note: Abracon ASE series revised 2022-02-18 pp. 1–3, 5. L −40 to +85 °C,
+  C ±50 ppm, T 1000 per reel. Exact LCSC C5144844 front and back in queue/601_1100/evidence/676/reference.jpg
+  and pinout.jpg.
+datasheet_url: https://abracon.com/Oscillators/ASEseries.pdf
+dimensions_mm:
+  height: 1.2
+  length: 3.2
+  pad_length: 0.9
+  pad_width: 0.65
+  width: 2.5
+distributors:
+- key: jlcpcb
+  part_number: C5144844
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5144844
+drawing_handoff:
+  assembly: Verify temperature and packaging suffix against purchase record, solder
+    coverage on undersize lands, output load and local 10 nF bypass on pins 2/4.
+  board_evidence: WM8960 breakout and Top pHAT Y1 schematic specifies Abracon 3.3
+    V 24 MHz 50 ppm 15 pF. Both tie EN and Vdd high, pin 2 GND, pin 3 N$11 to R10
+    or codec. Active clock confirmed.
+  dimensions: 3.2 × 2.5 mm, 1.2 maximum height. Pad spacing 2.10 × 1.65 mm.
+  land_pattern: KiCad ASE matches p. 5. Lands 1.30 × 1.10 mm at ±1.05, ±0.825. Board
+    lands 0.90 × 0.65 copy terminal size at matching centres.
+  marking: C5144844 front shows 24.0 above dot and AD2C. Use 24.0 only and pin-one
+    dot position per p. 5. Omit unverified lower code and generic DigiKey ATX-H11.
+  model_reference: Use p. 5 maximum height and C5144844 photos. Stepped silver lid
+    and gold rim over dark notched ceramic. Layer heights indicative.
+  orientation: Top view, dot at bottom left pin 1 EN, then GND lower right, OUT upper
+    right and Vdd upper left.
+  package_reference: ASE 3.3 V active crystal oscillator, 3225 4-SMD, metal lid. Option
+    L-C-T.
+electrical:
+  enable: High or open runs, low stops and sets high impedance
+  frequency: 24 MHz
+  output_load: 15 pF CMOS
+  stability: ±50 ppm
+  startup: 2 ms maximum
+  supply_current: 4.4 mA typical, 13 mA maximum
+  supply_voltage: 3.135 to 3.465 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm
+  symbol: Oscillator:ASE-xxxMHz
+lcsc_search: ASE-24.000MHZ-L-C-T
+manufacturer: Abracon
+manufacturers:
+- manufacturer: Abracon
+  part_number: ASE-24.000MHZ-L-C-T
+name_proper: Abracon ASE-24.000MHZ-L-C-T 24 MHz 3.3 V CMOS oscillator, ±50 ppm
+name_readable: Abracon ASE-24.000MHZ-L-C-T 24 MHz 3.3 V CMOS oscillator, ±50 ppm
+name_readable_override: Abracon ASE-24.000MHZ-L-C-T 24 MHz 3.3 V CMOS oscillator,
+  ±50 ppm
+name_short: Abracon ASE-24.000MHZ-L-C-T 24 MHz 3.3 V CMOS oscillator, ±50 ppm
+part_number_jlcpcb: C5144844
+part_number_manufacturer: ASE-24.000MHZ-L-C-T
+pins:
+  pin_1:
+    name: EN
+    number: '1'
+    type: input
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: OUT
+    number: '3'
+    type: output
+  pin_4:
+    name: Vdd
+    number: '4'
+    type: power_in
+product_url: https://www.digikey.com/en/products/detail/abracon-llc/ASE-24-000MHZ-L-C-T/1236883
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: abracon
+taxonomy_15: ase_24_000mhz_l_c_t
+taxonomy_2: oscillator
+taxonomy_3: '3225'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 24_mhz
+taxonomy_7: 3_3_volt
+taxonomy_8: cmos
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_oscillator_3225_surface_mount_4_pin_24_mhz_3_3_volt_cmos_abracon_ase_24_000mhz_l_c_t/working.yaml

@@ -1,0 +1,85 @@
+category: ic
+category_name: IC
+datasheet_note: SHT4x v6 pp. 1, 14–15 and 19–20 from SparkFun SEN-31536. Selected
+  bare 0x44 option on 2500 reel, Sensirion 3.000.465. Board specifies SHT40 without
+  suffix.
+datasheet_url: https://cdn.sparkfun.com/assets/1/b/a/1/c/SHT4X.pdf
+dimensions_mm:
+  height: 0.54
+  length: 1.5
+  pitch: 0.8
+  port_diameter: 0.6
+  width: 1.5
+distributors: []
+drawing_handoff:
+  assembly: Confirm companion bus 0x44 and bare option before ordering. Protect open
+    cavity from contamination.
+  board_evidence: SparkFun SEN-31536 U3, SDA and SCL to U2 SDA_C and SCL_C. VDD 3.3
+    V, VSS GND.
+  dimensions: 1.5 square × 0.54 mm with central Ø0.6 recess. 0.8 pitch.
+  land_pattern: KiCad matches source at ±0.70, ±0.40 mm with 0.5 × 0.3 lands per fig.
+    17. No centre solder or copper under sensor.
+  marking: Fig. 18 SH40 above opening, AD1 at lower left. Omit second-line tracking
+    characters.
+  model_reference: Drawing model using fig. 15. Cavity depth, inner diameter, edge
+    rounding and colour estimated.
+  orientation: Top left dot at SDA. Pin 3 at lower right.
+  package_reference: Fig. 15 blank DFN with open cavity, no membrane or cover.
+electrical:
+  humidity: 0–100 %RH
+  interface: I²C 0x44
+  supply: 1.08–3.6 V
+  temperature: −40 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad
+  symbol: Sensor_Humidity:SHT4x
+lcsc_search: SHT40-AD1B-R2
+manufacturer: Sensirion
+manufacturers:
+- manufacturer: Sensirion
+  part_number: SHT40-AD1B-R2
+name_proper: Sensirion SHT40-AD1B-R2 digital humidity and temperature sensor, I²C,
+  DFN-4
+name_readable: Sensirion SHT40-AD1B-R2 digital humidity and temperature sensor, I²C,
+  DFN-4
+name_readable_override: Sensirion SHT40-AD1B-R2 digital humidity and temperature sensor,
+  I²C, DFN-4
+name_short: Sensirion SHT40-AD1B-R2 digital humidity and temperature sensor, I²C,
+  DFN-4
+part_number_manufacturer: SHT40-AD1B-R2
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: VDD
+    number: '3'
+    type: power_in
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+product_url: https://www.sparkfun.com/sparkfun-co2-sensor-stcc4-sht40-qwiic.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sensirion
+taxonomy_15: sht40_ad1b_r2
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dfn_4
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_humidity_temperature_dfn_4_sensirion_sht40_ad1b_r2/working.yaml

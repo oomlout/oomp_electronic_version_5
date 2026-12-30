@@ -1,0 +1,133 @@
+category: ic
+category_name: IC
+datasheet_note: TI ZHCS890C. Pins p. 3, addendum p. 41, outline and layout pp. 46–48.
+datasheet_url: https://www.ti.com/cn/lit/gpn/ina3221
+dimensions_mm:
+  height: 0.9
+  lead_pitch: 0.65
+  length: 4
+  width: 4
+distributors:
+- key: jlcpcb
+  part_number: C181255
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C181255
+drawing_handoff:
+  assembly: Check via tenting and solder loss, keep alert pull-ups in range and route
+    Kelvin sense pairs.
+  board_evidence: Rank 273 uses 1.05 × 0.35 at ±2.1 and larger 2.7 mm ground EP with
+    vias. Treat vias as EP connections.
+  dimensions: 4 mm square by 0.9 mm nominal. EP 2.16 ±0.1 mm.
+  land_pattern: KiCad RGV0016A, 2.1 mm EP within paddle range. TI example lands 0.75
+    × 0.305 mm.
+  marking: TI p. 41 specifies INA then 3221. Position illustrative, omit production
+    codes.
+  model_reference: Nominal RGV, approximate metal and index.
+  orientation: IN-3 pin 1 at upper left.
+  package_reference: RGV0016A with grounded or floating EP.
+electrical:
+  bus_voltage: 0 to 26 V
+  interface: I²C / SMBus, 13 bit
+  supply_voltage: 2.7 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:Texas_RGV0016A_VQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm
+  symbol: Power_Management:INA3221
+lcsc_search: INA3221AIRGVR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: INA3221AIRGVR
+name_proper: INA3221AIRGVR three-channel high-side power monitor
+name_readable: INA3221AIRGVR three-channel high-side power monitor
+name_readable_override: INA3221AIRGVR three-channel high-side power monitor
+name_short: INA3221AIRGVR three-channel high-side power monitor
+part_number_jlcpcb: C181255
+part_number_manufacturer: INA3221AIRGVR
+pins:
+  pin_1:
+    name: IN-3
+    number: '1'
+    type: input
+  pin_10:
+    name: PV
+    number: '10'
+    type: open_collector
+  pin_11:
+    name: IN-1
+    number: '11'
+    type: input
+  pin_12:
+    name: IN+1
+    number: '12'
+    type: input
+  pin_13:
+    name: TC
+    number: '13'
+    type: open_collector
+  pin_14:
+    name: IN-2
+    number: '14'
+    type: input
+  pin_15:
+    name: IN+2
+    number: '15'
+    type: input
+  pin_16:
+    name: VPU
+    number: '16'
+    type: power_in
+  pin_17:
+    name: EP
+    number: '17'
+    type: passive
+  pin_2:
+    name: IN+3
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: VS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: A0
+    number: '5'
+    type: input
+  pin_6:
+    name: SCL
+    number: '6'
+    type: input
+  pin_7:
+    name: SDA
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: WARNING
+    number: '8'
+    type: open_collector
+  pin_9:
+    name: CRITICAL
+    number: '9'
+    type: open_collector
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-INA3221AIRGVR/C181255
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: ina3221airgvr
+taxonomy_2: ic
+taxonomy_3: power_monitor
+taxonomy_4: triple_channel
+taxonomy_5: vqfn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_monitor_triple_channel_vqfn_16_texas_instruments_ina3221airgvr/working.yaml

@@ -1,0 +1,115 @@
+category: ic
+category_name: IC
+datasheet_note: ST Doc ID 11932 Rev 3. Order p. 1, pin map and truth table p. 2, geometry
+  and footprint pp. 9–10.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589838694782689280-C2970639.pdf
+dimensions_mm:
+  height: 0.55
+  lead_pitch: 0.4
+  length: 1.4
+  width: 2.2
+distributors:
+- key: jlcpcb
+  part_number: C2970639
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2970639
+drawing_handoff:
+  assembly: Decouple VCC, verify logic levels and signal swing, and check select states
+    during reset.
+  board_evidence: Rank 103. Both 3.3 V legacy UART layouts route processor TX to D1
+    and RX to D2. Legacy P1 to P12 pads are longer at 0.60 mm. Check DFU controls
+    separately, pin 10 differs.
+  dimensions: 1.4 × 2.2 × 0.55 mm nominal, pitch 0.40 mm. Height maximum 0.60 mm.
+  land_pattern: Figure 5. 0.45 × 0.25 lands, outer spans 1.50 × 2.30 mm. Check stencil
+    before manufacture.
+  marking: JLC C2970639 thumbnail 3 shows an index and a legend resembling 856. Final
+    glyph ambiguous and no code in table 1. Show index only pending confirmation.
+  model_reference: ST figures 4 and 5, simplified lead ends and pin dot.
+  orientation: Marked face up, 1S1 at upper left, 1IN on top edge closest to 1S1.
+  package_reference: QFN12L without exposed pad.
+electrical:
+  selection: 1IN and 2IN, 00 isolate, 01 S1, 10 S2, 11 S3
+  supply_voltage: 1.65 to 4.3 V
+  temperature: -40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_interface_dual_sp3t_qfn_12_stmicroelectronics_stg3856qtr
+  symbol: OOMP_Custom:electronic_ic_interface_dual_sp3t_qfn_12_stmicroelectronics_stg3856qtr
+lcsc_search: STG3856QTR
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: STG3856QTR
+name_proper: STMicroelectronics STG3856QTR dual SP3T analog switch, QFN12L
+name_readable: STMicroelectronics STG3856QTR dual SP3T analog switch, QFN12L
+name_readable_override: STMicroelectronics STG3856QTR dual SP3T analog switch, QFN12L
+name_short: STMicroelectronics STG3856QTR dual SP3T analog switch, QFN12L
+part_number_jlcpcb: C2970639
+part_number_manufacturer: STG3856QTR
+pins:
+  pin_1:
+    name: 1S1
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: 2IN
+    number: '10'
+    type: input
+  pin_11:
+    name: VCC
+    number: '11'
+    type: power_in
+  pin_12:
+    name: 1IN
+    number: '12'
+    type: input
+  pin_2:
+    name: 1S2
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: 1S3
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: D1
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: D2
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: 2S3
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: 2S2
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: 2S1
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-STG3856QTR/C2970639
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: stg3856qtr
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: dual_sp3t
+taxonomy_5: qfn_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_dual_sp3t_qfn_12_stmicroelectronics_stg3856qtr/working.yaml

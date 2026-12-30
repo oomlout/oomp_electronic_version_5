@@ -1,0 +1,134 @@
+category: other
+category_name: Other
+datasheet_note: Maxim 19-8453 Rev. 3 June 2020. Dimensions p. 1, power p. 2, pins
+  p. 9, order p. 31. F143A5+1 drawing 21-1048 Rev F https://mds.analog.com/api/public/content/olga_21-1048.pdf
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918858824757248-C2859066.pdf
+dimensions_mm:
+  height: 1.55
+  length: 3.3
+  row_spacing: 2.4
+  terminal_pitch: 0.8
+  width: 5.6
+distributors:
+- key: jlcpcb
+  part_number: C2859066
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2859066
+drawing_handoff:
+  assembly: Keep six NC pads electrically isolated. Bypass LED and analog supplies
+    independently, provide pullups, check optical isolation and cover clearance.
+  board_evidence: Rank 98. Both SparkFun boards have 5 V on 9 and 10, 1.8 V on 11,
+    SCL2, SDA3, INT13, grounds 4 and 12. P1 to P14 correspond to numbers 1 to 14.
+    Legacy centres offset by about 0.01 mm.
+  dimensions: 3.3 × 5.6 × 1.55 mm. Apertures 1.97 × 2.75 and 1.97 × 1.094 mm, offsets
+    0.822 and 1.64 mm on opposite sides of centre.
+  land_pattern: 2.40 mm rows at 0.80 mm pitch. 0.75 × 0.35 mm copper from the two
+    boards and maximum contact size on 21-1048. Check 90-0602 before fabrication.
+  marking: No visible top legend on https://rs.jlcpcb.com/smt-static/inner/image/component/8821985997618151424-C2859066/C2859066-%E7%99%BD.jpg
+    or drawing 21-1048. The MAX30101 label on p. 9 identifies the pin diagram. Show
+    only the underside index.
+  model_reference: 21-1048 nominal package, apertures and contacts. Internal detector,
+    emitter geometry, index finish and glass transmission illustrative.
+  orientation: Pin 1 upper left by the large detector opening, smaller LED window
+    at bottom. Index on underside.
+  package_reference: Lead-free 14-land optical module on tape and reel.
+electrical:
+  interface: I²C
+  led_supply: 3.1 to 5.0 V for red and IR, 4.5 to 5.5 V for green at 25 °C. Use 5
+    V for all three.
+  operating_temperature: -40 to 85 °C
+  supply_voltage: 1.7 to 2.0 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_pulse_oximetry_oesip_14_maxim_max30101efd_t
+  symbol: OOMP_Custom:electronic_sensor_pulse_oximetry_oesip_14_maxim_max30101efd_t
+lcsc_search: MAX30101EFD+T
+manufacturer: Maxim
+manufacturers:
+- manufacturer: Maxim
+  part_number: MAX30101EFD+T
+name_proper: Maxim MAX30101EFD+T optical pulse oximetry and heart rate sensor, red,
+  IR and green LEDs, 14 OESIP
+name_readable: Maxim MAX30101EFD+T optical pulse oximetry and heart rate sensor, red,
+  IR and green LEDs, 14 OESIP
+name_readable_override: Maxim MAX30101EFD+T optical pulse oximetry and heart rate
+  sensor, red, IR and green LEDs, 14 OESIP
+name_short: Maxim MAX30101EFD+T optical pulse oximetry and heart rate sensor, red,
+  IR and green LEDs, 14 OESIP
+part_number_jlcpcb: C2859066
+part_number_manufacturer: MAX30101EFD+T
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: VLED+
+    number: '10'
+    type: power_in
+  pin_11:
+    name: VDD
+    number: '11'
+    type: power_in
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: ~{INT}
+    number: '13'
+    type: open_collector
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: SDA
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: PGND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: NC
+    number: '6'
+    type: no_connect
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: NC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: VLED+
+    number: '9'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/3062841-MAX30101EFDT/C2859066
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxim
+taxonomy_15: max30101efd_t
+taxonomy_2: sensor
+taxonomy_3: pulse_oximetry
+taxonomy_4: oesip_14
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_pulse_oximetry_oesip_14_maxim_max30101efd_t/working.yaml

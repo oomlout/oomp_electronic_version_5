@@ -1,0 +1,119 @@
+category: ic
+category_name: IC
+datasheet_note: TI SLOS369G, pinout and operation pp.3–4, DRBR ordering and marking
+  p.30, DRB0008A pp.36–38. Exact photo LCSC C88033.
+datasheet_url: https://www.ti.com/lit/gpn/TPA2005D1
+dimensions_mm:
+  exposed_pad_length: 1.5
+  exposed_pad_width: 1.75
+  height: 1.0
+  length: 3.0
+  pitch: 0.65
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C88033
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C88033
+drawing_handoff:
+  assembly: Verify thermal path and via treatment. Do not ground either speaker output.
+    Check gain resistors and enable polarity. DRBR selected as active reel order for
+    DRB.
+  board_evidence: Both SparkFun U1s use DRB rotated relative to TI. 10–13 are EP ground
+    extensions. Qwiic MP3 Trigger ties 9 to ground. Mono Audio Amp breakout shows
+    no explicit net on 9 despite grounded extensions. Check actual copper and paste.
+    Pin 2 unused on both.
+  dimensions: Nominal 3 × 3 mm, 1.00 max height. 0.65 pitch. Ground slug 1.50 × 1.75.
+    Tab width 0.23.
+  land_pattern: KiCad Texas_DRB0008A. Eight 0.60 × 0.31 pads at 2.8 row centres per
+    p.37, centre and four spokes all pad 9 with thermal vias. Provide isolated land
+    and trace for 2 per p.3.
+  marking: BIQ per DRBR row on p.30 and C88033 top view. Rotate clockwise from readable
+    dot lower left. Exclude TI, date and assembly codes.
+  model_reference: Drawing p.36 at max height. Approximate exposed copper depth, edge
+    radii and index recess. Exact KiCad DRB0008A STEP absent locally.
+  orientation: Pin 1 upper left, count down left side. 2 NC, 3 and 4 differential
+    inputs, 5 and 8 bridge outputs. Centre and all four side tabs connect to ground
+    per p.3.
+  package_reference: DRB0008A 8-pin VSON with exposed conductive pad 9 and four integral
+    ground tabs, p.36.
+electrical:
+  operating_temperature: −40 to +85 °C
+  output: Differential bridge, mono 1.4 W into 8 ohms at 5 V and 10% THD+N
+  shutdown: active low
+  supply_max_v: 5.5
+  supply_min_v: 2.5
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:Texas_DRB0008A
+  symbol: OOMP_Custom:electronic_ic_audio_mono_class_d_amplifier_vson_8_ep_3x3_texas_instruments_tpa2005d1drbr
+lcsc_search: TPA2005D1DRBR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPA2005D1DRBR
+name_proper: Texas Instruments TPA2005D1DRBR mono filter-free Class D audio amplifier,
+  VSON-8
+name_readable: Texas Instruments TPA2005D1DRBR mono filter-free Class D audio amplifier,
+  VSON-8
+name_readable_override: Texas Instruments TPA2005D1DRBR mono filter-free Class D audio
+  amplifier, VSON-8
+name_short: Texas Instruments TPA2005D1DRBR mono filter-free Class D audio amplifier,
+  VSON-8
+part_number_jlcpcb: C88033
+part_number_manufacturer: TPA2005D1DRBR
+pins:
+  pin_1:
+    name: ~{SHUTDOWN}
+    number: '1'
+    type: input
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: IN+
+    number: '3'
+    type: input
+  pin_4:
+    name: IN-
+    number: '4'
+    type: input
+  pin_5:
+    name: VO+
+    number: '5'
+    type: output
+  pin_6:
+    name: VDD
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VO-
+    number: '8'
+    type: output
+  pin_9:
+    name: EP_GND
+    number: '9'
+    type: power_in
+product_url: https://www.ti.com/product/TPA2005D1
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tpa2005d1drbr
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: mono_class_d_amplifier
+taxonomy_5: vson_8_ep_3x3
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_audio_mono_class_d_amplifier_vson_8_ep_3x3_texas_instruments_tpa2005d1drbr/working.yaml

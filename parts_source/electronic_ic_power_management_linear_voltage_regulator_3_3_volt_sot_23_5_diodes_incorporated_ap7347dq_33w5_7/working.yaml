@@ -1,0 +1,100 @@
+category: power_management
+category_name: Power management
+datasheet_note: Diodes DS42799 Rev 5-2. SOT25 type A1 connection p. 2, operating conditions
+  p. 3, W5-7 order and marking p. 13, outline and PCB pp. 15–16.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589838276959383552-C3746307.pdf
+dimensions_mm:
+  body_width: 1.6
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  width: 2.8
+distributors:
+- key: jlcpcb
+  part_number: C3746307
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C3746307
+drawing_handoff:
+  assembly: Check shared enable default and bus behaviour. Do not float EN. Use local
+    1 µF ceramics on both sides, allow headroom and verify dissipation. Compare p.
+    16 pads 0.70 × 0.90 on 2.50 mm centres.
+  board_evidence: Guide 91. Both VREG-17101 records identify AP7347DQ-33W5-7 as the
+    Eagle device. K-3.3V is the library variant. EN shares I2C_SCL1-PROCESSOR/QWIIC_EN.
+    Output 3.3V_QWIIC. Pin 3 separately controlled, pin 4 open. Confirm order suffix
+    and capacitor values against BOM.
+  dimensions: 2.90 × 1.60 mm nominal mould, 2.80 lead span. Display height set to
+    1.45 mm maximum.
+  land_pattern: KiCad 0.95 pitch, 1.325 × 0.60 pads on 2.275 row centres. Check solder
+    overlap against original 1.20 × 0.70 lands on 2.60 centres.
+  marking: J7MQ per order table PDF p. 13, fixed device identifier only. Omit date
+    and lot. Position and font illustrative.
+  model_reference: KiCad SOT-23-5 STEP with length and height adjusted to the package
+    limit. Mould and lead details illustrative.
+  orientation: KiCad top view. IN upper left, GND middle left, EN lower left, NC lower
+    right and OUT upper right. Rotate 90° counterclockwise for guide pin 1 at bottom
+    left.
+  package_reference: Five-lead SOT-23. No exposed pad. See package drawing in the
+    saved datasheet.
+electrical:
+  enable: Active high
+  input_voltage: 1.7 to 5.5 V, allow dropout above 3.3 V
+  operating_temperature: −40 to +125 °C junction
+  output_current: 500 mA
+  output_discharge: 'Yes'
+  output_voltage: 3.3 V fixed
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_incorporated_ap7347dq_33w5_7
+lcsc_search: AP7347DQ-33W5-7
+manufacturer: Diodes Incorporated
+manufacturers:
+- manufacturer: Diodes Incorporated
+  part_number: AP7347DQ-33W5-7
+name_proper: Diodes Incorporated AP7347DQ-33W5-7 3.3 V 500 mA fixed LDO, SOT-23-5
+name_readable: Diodes Incorporated AP7347DQ-33W5-7 3.3 V 500 mA fixed LDO, SOT-23-5
+name_readable_override: Diodes Incorporated AP7347DQ-33W5-7 3.3 V 500 mA fixed LDO,
+  SOT-23-5
+name_short: Diodes Incorporated AP7347DQ-33W5-7 3.3 V 500 mA fixed LDO, SOT-23-5
+part_number_jlcpcb: C3746307
+part_number_manufacturer: AP7347DQ-33W5-7
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+product_url: https://jlcpcb.com/partdetail/DiodesIncorporated-AP7347DQ_33W57/C3746307
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: diodes_incorporated
+taxonomy_15: ap7347dq_33w5_7
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_incorporated_ap7347dq_33w5_7/working.yaml

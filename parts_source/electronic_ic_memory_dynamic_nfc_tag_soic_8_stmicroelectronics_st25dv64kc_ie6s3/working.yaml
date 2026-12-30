@@ -1,0 +1,107 @@
+category: memory
+category_name: Memory
+datasheet_note: ST DS13519 Rev. 4, 8-lead connections p. 4, SO8N pp. 152–153, order
+  table p. 161. ST25 marking information, SO8N row.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590369832748015616-C3304275.pdf
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  overall_width_across_leads: 6
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C3304275
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C3304275
+drawing_handoff:
+  assembly: Check antenna tuning for 28.5 pF input, open drain pull-up and energy
+    harvesting load. Keep the K and KC versions distinct.
+  board_evidence: Rank 211 SparkFun Qwiic tag U1 uses 1.20 × 0.60 mm at ±2.8 mm. AC0,
+    AC1, VEH and active-low GPO agree with IE pinout.
+  dimensions: 4.9 × 3.9 mm body, nominal span 6 mm, pitch 1.27 mm, maximum height
+    1.75 mm.
+  land_pattern: KiCad lands 1.95 × 0.60 mm at ±2.475 mm. ST Fig. 85 proposes 6.7 mm
+    total span and 3.9 mm gap.
+  marking: ST official SO8N row at https://www.st.com/content/st_com/en/st25-marking-information.html
+    and C3304275 photograph both give DV6DERC. Omit logo and trace data.
+  model_reference: KiCad SOIC-8. Upper type line in reading view. Chamfer and index
+    simplified.
+  orientation: Pin 1 V_EH upper left. Lower left in reading view.
+  package_reference: IE open drain GPO, grade 6, S = narrow SO8, 3 = 28.5 pF.
+electrical:
+  interface: I²C up to 1 MHz and ISO 15693 NFC Type 5
+  memory: 64 Kbit EEPROM
+  supply_voltage: 1.8 to 5.5 V
+  temperature: −40 to +85 °C
+  tuning_capacitance: 28.5 pF
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_memory_dynamic_nfc_tag_soic_8_stmicroelectronics_st25dv64kc_ie6s3
+lcsc_search: ST25DV64KC-IE6S3
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: ST25DV64KC-IE6S3
+name_proper: STMicroelectronics ST25DV64KC-IE6S3 64 Kbit I²C dynamic NFC tag with
+  energy harvesting, SO8N
+name_readable: STMicroelectronics ST25DV64KC-IE6S3 64 Kbit I²C dynamic NFC tag with
+  energy harvesting, SO8N
+name_readable_override: STMicroelectronics ST25DV64KC-IE6S3 64 Kbit I²C dynamic NFC
+  tag with energy harvesting, SO8N
+name_short: STMicroelectronics ST25DV64KC-IE6S3 64 Kbit I²C dynamic NFC tag with energy
+  harvesting, SO8N
+part_number_jlcpcb: C3304275
+part_number_manufacturer: ST25DV64KC-IE6S3
+pins:
+  pin_1:
+    name: V_EH
+    number: '1'
+    type: power_out
+  pin_2:
+    name: AC0
+    number: '2'
+    type: passive
+  pin_3:
+    name: AC1
+    number: '3'
+    type: passive
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SDA
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SCL
+    number: '6'
+    type: input
+  pin_7:
+    name: GPO
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-ST25DV64KCIE6S3/C3304275
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: st25dv64kc_ie6s3
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: dynamic_nfc_tag
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_dynamic_nfc_tag_soic_8_stmicroelectronics_st25dv64kc_ie6s3/working.yaml

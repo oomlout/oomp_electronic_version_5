@@ -1,0 +1,175 @@
+category: mcu
+category_name: MCU
+datasheet_note: Atmel 42363H SAM D11 PDF pp. 1–2, 6, 10, 904. https://www.lcsc.com/product-detail/C2053596.html
+  exact order photo queue/301_600/evidence/521/photo.jpg.
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/Atmel-42363-SAM-D11_Datasheet.pdf
+dimensions_mm:
+  exposed_pad_side: 2.6
+  height: 0.85
+  lead_pitch: 0.5
+  length: 4.0
+  maximum_height: 0.9
+  width: 4.0
+distributors:
+- key: jlcpcb
+  part_number: C2053596
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2053596
+drawing_handoff:
+  assembly: Confirm EP net and stencil, shared SWD and RGB LED loading, USB rail limits
+    and crystal load capacitors.
+  board_evidence: LilyMini ProtoSnap U1 QFN24. Viewed from component side. 1 and 5/6/11/12
+    sew taps, 4 button, 7/8 crystal, 17 green, 18 reset, 19/20 red and blue shared
+    with SWD, 21/22 USB DM/DP, 23 ground, 24 VDD. Other GPIO open. Grade unspecified.
+    EP has no electrical assignment in pinout.
+  dimensions: 4 × 4 mm, 0.80–0.90 high, 2.45–2.75 exposed pad.
+  land_pattern: Pitch 0.50. KiCad 0.825 × 0.25 at ±1.9375 vs bottom-side SparkFun
+    0.90 × 0.30 at ±2.05. Pin 25 maps 2.10 square unassigned EP with no paste layer.
+    Review vs nominal 2.60 paddle.
+  marking: LCSC C2053596 photo shows Atmel above SAMD11U, dot at upper left. Plain
+    text approximation. Omit trace and origin lines. PDF p. 6 confirms the order,
+    not the print.
+  model_reference: KiCad QFN-24 with 2.6 EP resized to 0.85 mm high. Typography and
+    lead ends illustrative.
+  orientation: Pin 1 upper left. PA02 starts the left edge.
+  package_reference: MUT QFN-24 tape and reel. Exclude WLCSP20 UUT, SOIC20 and non-USB
+    SAM D10.
+electrical:
+  core: Arm Cortex-M0+ up to 48 MHz
+  memory: 16 KB flash and 4 KB SRAM
+  supply: 1.62 to 3.63 V subject to clock limits
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm
+  symbol: OOMP_Custom:electronic_ic_microcontroller_32_bit_arm_cortex_m0_plus_16_kb_flash_qfn_24_microchip_atsamd11d14a_mut
+lcsc_search: ATSAMD11D14A-MUT
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: ATSAMD11D14A-MUT
+name_proper: Microchip ATSAMD11D14A-MUT SAM D11 Arm Cortex-M0+ 16 KB flash QFN-24
+name_readable: Microchip ATSAMD11D14A-MUT SAM D11 Arm Cortex-M0+ 16 KB flash QFN-24
+name_readable_override: Microchip ATSAMD11D14A-MUT SAM D11 Arm Cortex-M0+ 16 KB flash
+  QFN-24
+name_short: Microchip ATSAMD11D14A-MUT SAM D11 Arm Cortex-M0+ 16 KB flash QFN-24
+part_number_jlcpcb: C2053596
+part_number_manufacturer: ATSAMD11D14A-MUT
+pins:
+  pin_1:
+    name: PA02
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: PA11
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: PA14
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: PA15
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: PA16
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: PA17
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: PA22
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: PA23
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: PA27
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: PA28/~{RESET}
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: PA30/SWCLK
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: PA03
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: PA31/SWDIO
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: PA24/USB_DM
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: PA25/USB_DP
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: GND
+    number: '23'
+    type: power_in
+  pin_24:
+    name: VDD
+    number: '24'
+    type: power_in
+  pin_25:
+    name: EP
+    number: '25'
+    type: passive
+  pin_3:
+    name: PA04
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: PA05
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: PA06
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: PA07
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: PA08/XIN
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: PA09/XOUT
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: PA10
+    number: '9'
+    type: bidirectional
+product_url: https://www.microchip.com/en-us/product/ATSAMD11D14
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: atsamd11d14a_mut
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 32_bit_arm_cortex_m0_plus_16_kb_flash
+taxonomy_5: qfn_24
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_32_bit_arm_cortex_m0_plus_16_kb_flash_qfn_24_microchip_atsamd11d14a_mut/working.yaml

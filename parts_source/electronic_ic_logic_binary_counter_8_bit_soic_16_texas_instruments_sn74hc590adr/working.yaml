@@ -1,0 +1,136 @@
+category: logic
+category_name: Logic
+datasheet_note: TI SCLS039F pinout and conditions pp. 1–4. Addendum p. 11, order SN74HC590ADR,
+  D package. JLC C2652997 top photo.
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/sn74hc590a.pdf
+dimensions_mm:
+  body_width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  length: 6
+  width: 9.9
+distributors:
+- key: jlcpcb
+  part_number: C2652997
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2652997
+drawing_handoff:
+  assembly: Check clock timing. With shared clocks, the registered outputs lag the
+    counter by one clock.
+  board_evidence: Rank 209 SparkFun Magnetic Imaging Tile U104 uses 1.20 × 0.60 mm
+    lands at ±2.8 mm. CCLK and RCLK tied together. CCKEN and OE tied low.
+  dimensions: 3.9 × 9.9 mm body, 6 mm span, 1.27 mm pitch, 1.75 mm maximum.
+  land_pattern: KiCad 1.95 × 0.60 mm lands at ±2.475 mm.
+  marking: TI p. 11 and C2652997 agree on HC590A. Lower line only. Exclude factory
+    and lot characters.
+  model_reference: KiCad narrow SOIC-16, indexed face with gull-wing contacts.
+  orientation: Pin 1 Q1 upper left. Q0 on pin 15. Photo dot at lower left in reading
+    view.
+  package_reference: TI narrow D SOIC-16, 150 mil.
+electrical:
+  function: 8-bit synchronous counter, separate register clock, asynchronous counter
+    clear
+  logic_family: HC
+  supply_voltage: 2 to 6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: 74xx:74HC590A
+lcsc_search: SN74HC590ADR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: SN74HC590ADR
+name_proper: Texas Instruments SN74HC590ADR 8-bit binary counter with registered tri-state
+  outputs, SOIC-16
+name_readable: Texas Instruments SN74HC590ADR 8-bit binary counter with registered
+  tri-state outputs, SOIC-16
+name_readable_override: Texas Instruments SN74HC590ADR 8-bit binary counter with registered
+  tri-state outputs, SOIC-16
+name_short: Texas Instruments SN74HC590ADR 8-bit binary counter with registered tri-state
+  outputs, SOIC-16
+part_number_jlcpcb: C2652997
+part_number_manufacturer: SN74HC590ADR
+pins:
+  pin_1:
+    name: Q1
+    number: '1'
+    type: output
+  pin_10:
+    name: ~{CCLR}
+    number: '10'
+    type: input
+  pin_11:
+    name: CCLK
+    number: '11'
+    type: input
+  pin_12:
+    name: ~{CCKEN}
+    number: '12'
+    type: input
+  pin_13:
+    name: RCLK
+    number: '13'
+    type: input
+  pin_14:
+    name: ~{OE}
+    number: '14'
+    type: input
+  pin_15:
+    name: Q0
+    number: '15'
+    type: output
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power_in
+  pin_2:
+    name: Q2
+    number: '2'
+    type: output
+  pin_3:
+    name: Q3
+    number: '3'
+    type: output
+  pin_4:
+    name: Q4
+    number: '4'
+    type: output
+  pin_5:
+    name: Q5
+    number: '5'
+    type: output
+  pin_6:
+    name: Q6
+    number: '6'
+    type: output
+  pin_7:
+    name: Q7
+    number: '7'
+    type: output
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: ~{RCO}
+    number: '9'
+    type: output
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-SN74HC590ADR/C2652997
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: sn74hc590adr
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: binary_counter_8_bit
+taxonomy_5: soic_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_binary_counter_8_bit_soic_16_texas_instruments_sn74hc590adr/working.yaml

@@ -1,0 +1,97 @@
+category: power_management
+category_name: Power management
+datasheet_note: ST DocID17285 Rev 6 September 2016. Pin table p. 4, electrical p.
+  7, outline and footprint pp. 12–13, order and marking table 7 p. 15.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586199115650764800-C136154.pdf
+dimensions_mm:
+  body_width: 1.6
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.95
+  maximum_height: 1.45
+  width: 2.8
+distributors:
+- key: jlcpcb
+  part_number: C136154
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C136154
+drawing_handoff:
+  assembly: Fit local 1 µF input and output ceramics. Confirm backup rail requirements,
+    dropout at minimum battery voltage and reverse current.
+  board_evidence: Guide 69. Three V_BATT sources drive V_BKCP or ZED_BACKUP. Check
+    battery minimum voltage as the output may fall out of regulation. Pin 3 tied to
+    input and pin 4 open. Confirm order suffix and capacitor values against BOM.
+  dimensions: 2.95 × 1.60 mm nominal mould, 2.80 lead span. Display height set to
+    1.45 mm maximum.
+  land_pattern: KiCad 0.95 pitch, 1.325 × 0.60 pads on 2.275 row centres. Check solder
+    overlap against original 1.20 × 0.55 lands on 2.60 centres.
+  marking: 1533 per order table PDF p. 15, fixed device identifier only. Omit date
+    and lot. Position and font illustrative.
+  model_reference: KiCad SOT-23-5 STEP with length and height adjusted to the package
+    limit. Mould and lead details illustrative.
+  orientation: KiCad top view. IN upper left, GND middle left, EN lower left, NC lower
+    right and OUT upper right. Rotate 90° counterclockwise for guide pin 1 at bottom
+    left.
+  package_reference: Five-lead SOT-23. No exposed pad. See package drawing in the
+    saved datasheet.
+electrical:
+  enable: Active high
+  input_voltage: 1.5 to 5.5 V, allow dropout above 3.3 V
+  operating_temperature: −40 to +125 °C
+  output_current: 150 mA
+  output_voltage: 3.3 V fixed
+  quiescent_current: 1 µA typical at no load
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_stmicroelectronics_stlq015m33r
+lcsc_search: STLQ015M33R
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: STLQ015M33R
+name_proper: STMicroelectronics STLQ015M33R 3.3 V 150 mA fixed LDO, SOT-23-5
+name_readable: STMicroelectronics STLQ015M33R 3.3 V 150 mA fixed LDO, SOT-23-5
+name_readable_override: STMicroelectronics STLQ015M33R 3.3 V 150 mA fixed LDO, SOT-23-5
+name_short: STMicroelectronics STLQ015M33R 3.3 V 150 mA fixed LDO, SOT-23-5
+part_number_jlcpcb: C136154
+part_number_manufacturer: STLQ015M33R
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-STLQ015M33R/C136154
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: stlq015m33r
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_stmicroelectronics_stlq015m33r/working.yaml

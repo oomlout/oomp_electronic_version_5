@@ -1,0 +1,134 @@
+category: ic
+category_name: IC
+datasheet_note: ST DocID022116 Rev 2 pp. 7–10, Fig. 21 p. 42, JLCPCB C116866 photo.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881954854326273-C116866.pdf
+dimensions_mm:
+  height: 1
+  lead_pitch: 0.65
+  length: 4
+  width: 4
+distributors:
+- key: jlcpcb
+  part_number: C116866
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C116866
+drawing_handoff:
+  assembly: Connect reserved pins 8–12 to ground, 15 to VDD, and 14 to ground via
+    a ceramic capacitor retaining at least 1 nF at 11 V. Do not fit to these boards
+    until pin 15 is resolved.
+  board_evidence: Rank 158. HOLD both Adafruit 9-DOF and 10-DOF U1 placements. Both
+    original Eagle files explicitly connect P$15 to GND. ST Table 2 requires VDD there.
+    Legacy L3G4200D_LGA16L pads are 1.2 × 0.3 mm. Confirm populated device and revise
+    PCB before use.
+  dimensions: 4.00 ±0.15 mm square, 1 mm nominal height, 0.65 mm pitch.
+  land_pattern: KiCad LGA-16 LayoutBorder4x4y, 0.55 × 0.40 mm, centre span 3.4 mm.
+    Compare ST TN0018 before fabrication.
+  marking: C116866 top photograph shows AGD2 alongside the upper-left dot. Omit the
+    two trace lines. Fig. 21 confirms index.
+  model_reference: Nominal 16-contact moulded package from Fig. 21. Face lettering
+    from product image.
+  orientation: Pin 1 VDDIO upper left. Follow ST axes in Fig. 1.
+  package_reference: ST 8125097_A, LGA-16.
+electrical:
+  full_scale: ±250, ±500 or ±2000 °/s
+  interface: I²C and SPI
+  logic_voltage: 1.71 V to VDD + 0.1 V
+  supply_voltage: 2.4 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:LGA-16_4x4mm_P0.65mm_LayoutBorder4x4y
+  symbol: Sensor_Motion:L3GD20
+lcsc_search: L3GD20TR
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: L3GD20TR
+name_proper: ST L3GD20TR three-axis digital gyroscope, LGA-16
+name_readable: ST L3GD20TR three-axis digital gyroscope, LGA-16
+name_readable_override: ST L3GD20TR three-axis digital gyroscope, LGA-16
+name_short: ST L3GD20TR three-axis digital gyroscope, LGA-16
+part_number_jlcpcb: C116866
+part_number_manufacturer: L3GD20TR
+pins:
+  pin_1:
+    name: VDDIO
+    number: '1'
+    type: power_in
+  pin_10:
+    name: RES(GND)
+    number: '10'
+    type: passive
+  pin_11:
+    name: RES(GND)
+    number: '11'
+    type: passive
+  pin_12:
+    name: RES(GND)
+    number: '12'
+    type: passive
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: RES(CAP)
+    number: '14'
+    type: passive
+  pin_15:
+    name: RES(VDD)
+    number: '15'
+    type: passive
+  pin_16:
+    name: VDD
+    number: '16'
+    type: power_in
+  pin_2:
+    name: SCL/SPC
+    number: '2'
+    type: input
+  pin_3:
+    name: SDA/SDI/SDO
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: SDO/SA0
+    number: '4'
+    type: output
+  pin_5:
+    name: CS
+    number: '5'
+    type: input
+  pin_6:
+    name: DRDY/INT2
+    number: '6'
+    type: output
+  pin_7:
+    name: INT1
+    number: '7'
+    type: output
+  pin_8:
+    name: RES(GND)
+    number: '8'
+    type: passive
+  pin_9:
+    name: RES(GND)
+    number: '9'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-L3GD20TR/C116866
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: l3gd20tr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gyroscope
+taxonomy_5: lga_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gyroscope_lga_16_stmicroelectronics_l3gd20tr/working.yaml

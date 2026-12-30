@@ -1,0 +1,98 @@
+category: power_management
+category_name: Power management
+datasheet_note: onsemi MC34063A/D Rev. 27 pp. 1–2, 12 and 15.
+datasheet_url: https://www.onsemi.com/pdf/datasheet/mc34063a-d.pdf
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  maximum_height: 1.75
+  overall_width_across_leads: 6.0
+  width: 3.9
+distributors: []
+drawing_handoff:
+  assembly: Review current sense, feedback ratio, catch diode and power loop. Do not
+    infer output rating from switch limit.
+  board_evidence: Color LCD Shield U1 MC34063SMD. Binary EAGLE board. Normalized 2/4
+    GND, 6 5V, 1 SWC, 3 TC, 5 COMP, 7 SEN, 8 DVR. Verify original assembly supplier
+    and revision.
+  dimensions: Body 4.8–5.0 × 3.8–4.0, height 1.35–1.75, span 5.8–6.2.
+  land_pattern: Pitch 1.27. KiCad 1.95 × 0.60 at 4.95 centres vs rotated board 2.2098
+    × 0.6096 at 5.2324. Check toe and mask.
+  marking: P. 1 upper SOIC diagram 3x063 with x=4. Use 34063, omit variable fields
+    and optional Pb-free symbol.
+  model_reference: KiCad SOIC-8 at maximum height. Pin index, typeface and finish
+    illustrative.
+  orientation: SwC pin 1 lower left with code horizontal. Rotate to match KiCad pad
+    1 upper left.
+  package_reference: D suffix SOIC-8 case 751-07, R2G Pb-free reel. No paddle. DIP-8
+    AP1G catalogue record incompatible.
+electrical:
+  input: 3 to 40 V
+  switch_current: 1.5 A maximum switch current, load current depends on circuit
+  topologies: Buck, boost, inverting
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: Regulator_Switching:MC34063AD
+lcsc_search: MC34063ADR2G
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: MC34063ADR2G
+name_proper: onsemi MC34063ADR2G buck, boost or inverting converter SOIC-8
+name_readable: onsemi MC34063ADR2G buck, boost or inverting converter SOIC-8
+name_readable_override: onsemi MC34063ADR2G buck, boost or inverting converter SOIC-8
+name_short: onsemi MC34063ADR2G buck, boost or inverting converter SOIC-8
+part_number_manufacturer: MC34063ADR2G
+pins:
+  pin_1:
+    name: SwC
+    number: '1'
+    type: passive
+  pin_2:
+    name: SwE
+    number: '2'
+    type: passive
+  pin_3:
+    name: TC
+    number: '3'
+    type: passive
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: Vfb
+    number: '5'
+    type: input
+  pin_6:
+    name: Vin
+    number: '6'
+    type: power_in
+  pin_7:
+    name: Ipk
+    number: '7'
+    type: input
+  pin_8:
+    name: DC
+    number: '8'
+    type: passive
+product_url: https://www.onsemi.com/products/power-management/dc-dc-power-conversion/converters/mc34063a
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: mc34063adr2g
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: dc_dc_converter
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_dc_dc_converter_soic_8_onsemi_mc34063adr2g/working.yaml

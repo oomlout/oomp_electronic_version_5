@@ -1,0 +1,88 @@
+category: power_management
+category_name: Power management
+datasheet_note: Richtek DS9193-16 pp. 1–2 ordering and B pin assignment, p. 12 package.
+  Three EAGLE layouts checked. OLED and ADXL377 output net 3.3V.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586172348257218560-C15651.pdf
+dimensions_mm:
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.295
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C15651
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C15651
+drawing_handoff:
+  dimensions: Body 2.9 × 1.6 mm. Height up to 1.295 mm. Pitch 0.95 mm. Typical lead
+    span 2.8 mm.
+  land_pattern: Nominal 2.60 mm pad rows on sample boards.
+  model_reference: Package_TO_SOT_SMD:SOT-23-5
+  open_questions: Third available layout uses VDD. Two other EAGLE files unavailable.
+    Check those voltages before assignment.
+  orientation: VIN 1, ground 2, active-high enable 3, bypass 4, output 5.
+  package_reference: B SOT-23-5.
+electrical:
+  input_voltage: 2.5 to 5.5 V, allow dropout margin
+  output_current: 300 mA subject to thermal limits
+  output_voltage: 3.3 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: Regulator_Linear:SPX3819M5-L-3-3
+kicad_symbol_metadata:
+  Datasheet: https://github.com/oomlout/oomp_electronic_version_5/blob/main/parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9193_33gb/data/datasheet.pdf
+  Description: Richtek RT9193-33GB 3.3 V regulator
+lcsc_search: RT9193-33GB
+manufacturer: Richtek
+manufacturers:
+- manufacturer: Richtek
+  part_number: RT9193-33GB
+name_proper: Richtek RT9193-33GB 3.3 V regulator
+name_readable: Richtek RT9193-33GB 3.3 V regulator
+name_readable_override: Richtek RT9193-33GB 3.3 V regulator
+name_short: Richtek RT9193-33GB 3.3 V regulator
+part_number_jlcpcb: C15651
+part_number_manufacturer: RT9193-33GB
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: BP
+    number: '4'
+    type: input
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+procurement_notes: 33GB based on two explicit 3.3 V nets. SPX3819 master represents
+  pin geometry only.
+product_url: https://jlcpcb.com/partdetail/RichtekTech-RT919333GB/C15651
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: richtek
+taxonomy_15: rt9193_33gb
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9193_33gb/working.yaml

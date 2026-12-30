@@ -1,0 +1,91 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI TPS6104x ZHCSMS0L, Chinese edition of SLVS413. Pins p. 3, order
+  addendum p. 22, DBV0005A pp. 29–31.
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/tps61040.pdf
+dimensions_mm:
+  body_width: 1.6
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.9
+  width: 2.8
+distributors:
+- key: jlcpcb
+  part_number: C7722
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C7722
+drawing_handoff:
+  assembly: Check feedback divider and diode reverse voltage. Minimize switching loop.
+    Keep EN defined.
+  board_evidence: Rank 110. GP8403 U3 ties EN to VIN. The boost board U1 controls
+    EN separately. Both have GND 2 and FB 3.
+  dimensions: Body 2.9 × 1.60, span 2.80, maximum height 1.45 mm. Pitch 0.95 mm.
+  land_pattern: KiCad 0.95 mm pitch with 2.275 mm row spacing. Check solder overlap
+    with 2.60 mm legacy row spacing.
+  marking: PDF page 22 DBVR row PHOI. O and I are letters. No lot, date or logo. Placement
+    illustrative.
+  model_reference: KiCad SOT-23-5 with height scaled to DBV limit. Representative
+    mould, dot and leads.
+  orientation: Pin 1 SW upper left. Rotate 90° counterclockwise for SW at lower left
+    as on the two boards.
+  package_reference: DBV 5-pin SOT-23. Exclude DDC thin variant and DRV WSON.
+electrical:
+  enable: Active high
+  input_voltage: 1.8 to 6 V
+  output_voltage: Adjustable to 28 V
+  switch_current: 400 mA nominal limit, not output current
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: Regulator_Switching:TPS61040DBV
+lcsc_search: TPS61040DBVR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS61040DBVR
+name_proper: Texas Instruments TPS61040DBVR adjustable boost converter, SOT-23-5
+name_readable: Texas Instruments TPS61040DBVR adjustable boost converter, SOT-23-5
+name_readable_override: Texas Instruments TPS61040DBVR adjustable boost converter,
+  SOT-23-5
+name_short: Texas Instruments TPS61040DBVR adjustable boost converter, SOT-23-5
+part_number_jlcpcb: C7722
+part_number_manufacturer: TPS61040DBVR
+pins:
+  pin_1:
+    name: SW
+    number: '1'
+    type: passive
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: FB
+    number: '3'
+    type: input
+  pin_4:
+    name: EN
+    number: '4'
+    type: input
+  pin_5:
+    name: VIN
+    number: '5'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS61040DBVR/C7722
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps61040dbvr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps61040dbvr/working.yaml

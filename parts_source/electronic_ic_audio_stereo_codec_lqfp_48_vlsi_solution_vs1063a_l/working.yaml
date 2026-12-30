@@ -1,0 +1,266 @@
+category: ic
+category_name: IC
+datasheet_note: VLSI Solution VS1063a v1.33 pp. 9, 12–16 and LCSC C486306. Board calls
+  VS1063 without package suffix.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/586c919f72711e31e902e021acf56dec.pdf?productCode=C486306
+dimensions_mm:
+  body_length: 7.0
+  body_width: 7.0
+  height: 1.5
+  length: 9.0
+  overall_width_across_leads: 9.0
+  pitch: 0.5
+  width: 9.0
+distributors:
+- key: jlcpcb
+  part_number: C486306
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C486306
+drawing_handoff:
+  assembly: Hold for RX 26 left open instead of tied to IOVDD when unused. Check SPI
+    boot straps. Never ground GBUF.
+  board_evidence: SparkFun MP3 Trigger U7 IC-10870 Q1 12.288 MHz. CVDD from U5 1.8V,
+    IOVDD/AVDD and XTEST 3.3V. GBUF to SJ4/R10. Actual I²S functions on 11/12, not
+    source GPIO0/1 names.
+  dimensions: 7 × 7 body, 9 × 9 span, 1.5 high per nominal KiCad geometry. Check exact
+    outline separately.
+  land_pattern: KiCad 1.475 × 0.3 at 4.1625 vs source 1.143 × 0.254 at 4.25, both
+    0.5 pitch.
+  marking: Fig. 2 and C486306 photo show VS1063A under logo, upper left dot. Omit
+    tracking lines and mould numeral.
+  model_reference: KiCad LQFP48 matches package and pitch. Height and lead span estimates.
+  orientation: KiCad pin 1 MICP upper left. Source rotated 90° CCW.
+  package_reference: LQFP-48 per p. 12.
+electrical:
+  analog: AVDD 2.6–3.6 V at REF 1.23 V, 3.3–3.6 V at REF 1.65 V
+  clock: XTALI 12–13 MHz
+  core: CVDD 1.7–1.85 V
+  interface: SPI SCI/SDI, UART, I²S alternate functions
+  io: IOVDD 1.8–3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_QFP:LQFP-48_7x7mm_P0.5mm
+  symbol: OOMP_Custom:electronic_ic_audio_stereo_codec_lqfp_48_vlsi_solution_vs1063a_l
+lcsc_search: VS1063A-L
+manufacturer: VLSI Solution
+manufacturers:
+- manufacturer: VLSI Solution
+  part_number: VS1063A-L
+name_proper: VLSI Solution VS1063A-L stereo audio encoder, decoder and codec
+name_readable: VLSI Solution VS1063A-L stereo audio encoder, decoder and codec
+name_readable_override: VLSI Solution VS1063A-L stereo audio encoder, decoder and
+  codec
+name_short: VLSI Solution VS1063A-L stereo audio encoder, decoder and codec
+part_number_jlcpcb: C486306
+part_number_manufacturer: VS1063A-L
+pins:
+  pin_1:
+    name: MICP/LINE1
+    number: '1'
+    type: input
+  pin_10:
+    name: GPIO3/SDATA
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: GPIO6/I2S_SCLK
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: GPIO7/I2S_SDATA
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: XDCS/BSYNC
+    number: '13'
+    type: input
+  pin_14:
+    name: IOVDD1
+    number: '14'
+    type: power_in
+  pin_15:
+    name: VCO
+    number: '15'
+    type: output
+  pin_16:
+    name: DGND1
+    number: '16'
+    type: power_in
+  pin_17:
+    name: XTALO
+    number: '17'
+    type: output
+  pin_18:
+    name: XTALI
+    number: '18'
+    type: input
+  pin_19:
+    name: IOVDD2
+    number: '19'
+    type: power_in
+  pin_2:
+    name: MICN
+    number: '2'
+    type: input
+  pin_20:
+    name: DGND2
+    number: '20'
+    type: power_in
+  pin_21:
+    name: DGND3
+    number: '21'
+    type: power_in
+  pin_22:
+    name: DGND4
+    number: '22'
+    type: power_in
+  pin_23:
+    name: XCS
+    number: '23'
+    type: input
+  pin_24:
+    name: CVDD2
+    number: '24'
+    type: power_in
+  pin_25:
+    name: GPIO5/I2S_MCLK
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: RX
+    number: '26'
+    type: input
+  pin_27:
+    name: TX
+    number: '27'
+    type: output
+  pin_28:
+    name: SCLK
+    number: '28'
+    type: input
+  pin_29:
+    name: SI
+    number: '29'
+    type: input
+  pin_3:
+    name: XRESET
+    number: '3'
+    type: input
+  pin_30:
+    name: SO
+    number: '30'
+    type: tri_state
+  pin_31:
+    name: CVDD3
+    number: '31'
+    type: power_in
+  pin_32:
+    name: XTEST
+    number: '32'
+    type: input
+  pin_33:
+    name: GPIO0
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: GPIO1
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: GND
+    number: '35'
+    type: power_in
+  pin_36:
+    name: GPIO4/I2S_LROUT
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: AGND0
+    number: '37'
+    type: power_in
+  pin_38:
+    name: AVDD0
+    number: '38'
+    type: power_in
+  pin_39:
+    name: RIGHT
+    number: '39'
+    type: output
+  pin_4:
+    name: DGND0
+    number: '4'
+    type: power_in
+  pin_40:
+    name: AGND1
+    number: '40'
+    type: power_in
+  pin_41:
+    name: AGND2
+    number: '41'
+    type: power_in
+  pin_42:
+    name: GBUF
+    number: '42'
+    type: output
+  pin_43:
+    name: AVDD1
+    number: '43'
+    type: power_in
+  pin_44:
+    name: RCAP
+    number: '44'
+    type: passive
+  pin_45:
+    name: AVDD2
+    number: '45'
+    type: power_in
+  pin_46:
+    name: LEFT
+    number: '46'
+    type: output
+  pin_47:
+    name: AGND3
+    number: '47'
+    type: power_in
+  pin_48:
+    name: LINE2
+    number: '48'
+    type: input
+  pin_5:
+    name: CVDD0
+    number: '5'
+    type: power_in
+  pin_6:
+    name: IOVDD0
+    number: '6'
+    type: power_in
+  pin_7:
+    name: CVDD1
+    number: '7'
+    type: power_in
+  pin_8:
+    name: DREQ
+    number: '8'
+    type: output
+  pin_9:
+    name: GPIO2/DCLK
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C486306.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: vlsi_solution
+taxonomy_15: vs1063a_l
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: stereo_codec
+taxonomy_5: lqfp_48
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_audio_stereo_codec_lqfp_48_vlsi_solution_vs1063a_l/working.yaml

@@ -1,0 +1,193 @@
+category: ic
+category_name: IC
+datasheet_note: TI SLVS865J, pins pp. 3–4, marking PDF p. 25, PowerPAD PWP0028C package,
+  PCB example and stencil pp. 30–32.
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/drv8811.pdf
+dimensions_mm:
+  body_width: 4.4
+  height: 1.2
+  lead_pitch: 0.65
+  length: 6.4
+  width: 9.7
+distributors:
+- key: jlcpcb
+  part_number: C133174
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C133174
+drawing_handoff:
+  assembly: Ground PowerPAD. Connect both motor rails together. Review bypass, sense
+    resistors, decay timing, via tenting and stencil with assembler.
+  board_evidence: Rank 170. X, Y and Z use three identical layouts with 28 contacts
+    plus split GND features consolidated as 29. Source 0.36 × 1.19 mm pads in rows
+    5.94 mm apart. Preserve board thermal routing.
+  dimensions: 6.4 mm overall lead span, 4.4 × 9.7 mm body. Height 1.2 mm max. Exposed
+    pad 2.4–3.1 × 4.48–5.18 mm.
+  land_pattern: TI PDF pp. 31–32. 3.40 × 9.70 mm ground copper with 3.10 × 5.18 mm
+    mask and stencil openings for 0.125 mm stencil. Board designer to add thermal
+    vias per p. 31.
+  marking: DRV8811 per TI addendum and C133174 photograph. Upper right position. Omit
+    logo and trace lines.
+  model_reference: Drawing-based formed gull wings and midpoint exposed pad with top
+    left recess. Bend radii illustrative.
+  orientation: ISENA 1 upper left. Read with pin 1 at lower left.
+  package_reference: TI PWP0028C PowerPAD. Do not substitute other 28-lead exposed
+    pad variants.
+electrical:
+  interface: STEP, DIR and microstep inputs up to 1/8 step
+  logic_voltage: 3 to 5 V
+  motor_voltage: 8 to 38 V
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_driver_stepper_motor_htssop_28_texas_instruments_drv8811pwpr
+  symbol: OOMP_Custom:electronic_ic_driver_stepper_motor_htssop_28_texas_instruments_drv8811pwpr
+lcsc_search: DRV8811PWPR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: DRV8811PWPR
+name_proper: Texas Instruments DRV8811PWPR microstepping bipolar stepper motor driver,
+  HTSSOP-28
+name_readable: Texas Instruments DRV8811PWPR microstepping bipolar stepper motor driver,
+  HTSSOP-28
+name_readable_override: Texas Instruments DRV8811PWPR microstepping bipolar stepper
+  motor driver, HTSSOP-28
+name_short: Texas Instruments DRV8811PWPR microstepping bipolar stepper motor driver,
+  HTSSOP-28
+part_number_jlcpcb: C133174
+part_number_manufacturer: DRV8811PWPR
+pins:
+  pin_1:
+    name: ISENA
+    number: '1'
+    type: input
+  pin_10:
+    name: VCC
+    number: '10'
+    type: power_in
+  pin_11:
+    name: BOUT1
+    number: '11'
+    type: output
+  pin_12:
+    name: USM1
+    number: '12'
+    type: input
+  pin_13:
+    name: USM0
+    number: '13'
+    type: input
+  pin_14:
+    name: ISENB
+    number: '14'
+    type: input
+  pin_15:
+    name: VMB
+    number: '15'
+    type: power_in
+  pin_16:
+    name: SRn
+    number: '16'
+    type: input
+  pin_17:
+    name: RESETn
+    number: '17'
+    type: input
+  pin_18:
+    name: BOUT2
+    number: '18'
+    type: output
+  pin_19:
+    name: STEP
+    number: '19'
+    type: input
+  pin_2:
+    name: HOMEn
+    number: '2'
+    type: output
+  pin_20:
+    name: VGD
+    number: '20'
+    type: power_out
+  pin_21:
+    name: GND
+    number: '21'
+    type: power_in
+  pin_22:
+    name: VCP
+    number: '22'
+    type: power_out
+  pin_23:
+    name: CP1
+    number: '23'
+    type: passive
+  pin_24:
+    name: CP2
+    number: '24'
+    type: passive
+  pin_25:
+    name: AOUT2
+    number: '25'
+    type: output
+  pin_26:
+    name: ENABLEn
+    number: '26'
+    type: input
+  pin_27:
+    name: SLEEPn
+    number: '27'
+    type: input
+  pin_28:
+    name: VMA
+    number: '28'
+    type: power_in
+  pin_29:
+    name: GND
+    number: '29'
+    type: power_in
+  pin_3:
+    name: DIR
+    number: '3'
+    type: input
+  pin_4:
+    name: AOUT1
+    number: '4'
+    type: output
+  pin_5:
+    name: DECAY
+    number: '5'
+    type: input
+  pin_6:
+    name: RCA
+    number: '6'
+    type: input
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VREF
+    number: '8'
+    type: input
+  pin_9:
+    name: RCB
+    number: '9'
+    type: input
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-DRV8811PWPR/C133174
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: drv8811pwpr
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: stepper_motor
+taxonomy_5: htssop_28
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_stepper_motor_htssop_28_texas_instruments_drv8811pwpr/working.yaml

@@ -1,0 +1,88 @@
+category: switch
+category_name: Switch
+datasheet_note: Kailh CPG1511F01S04-1 drawing Rev B, PDF p. 1. KH-PS1706-10 Rev B
+  ratings p. 4, force p. 11. Use the Kailh drawing linked by Adafruit 4952. Ignore
+  the separate Cherry Silent Red PDF.
+datasheet_url: https://cdn-shop.adafruit.com/product-files/4952/4952_CPG1511F01S04-1-BOX_Red.pdf
+dimensions_mm:
+  above_pcb: 15.0
+  centre_post_diameter: 3.85
+  centre_post_height: 1.4
+  height: 18.3
+  length: 15.6
+  stem_span: 4.0
+  terminal_length: 3.3
+  width: 13.95
+distributors: []
+drawing_handoff:
+  board_evidence: Rank 35. https://learn.adafruit.com/desk-calculator-with-circuitpython/overview
+    links the KiCad design and Adafruit 4952, 10 switches per pack. Both calculator2
+    alternatives have 20 switches with matching pad numbers, drills and post, plus
+    two unused Ø1.70 mm alignment holes. Confirm plate support and option. SW_Push
+    alone cannot identify a colour. Two packs for one build.
+  dimensions: 1U spacing 19.05 mm. Drawing p. 1 gives 15.60 × 13.95 envelope. 11.20
+    + 3.80 mm unpressed plus longest 3.30 mm terminal. Stem 4 mm cross with 1.30 and
+    1.10 mm arms.
+  land_pattern: Use plate style electrically. KiCad has the specified two 1.50 mm
+    drills and centre Ø4.00 mm at high limit of Ø3.90 +0.10/−0.00. Verify key pitch
+    and plate cutout separately.
+  marking: Moulded Kailh on clear lid opposite LED opening per p. 1 and https://cdn-shop.adafruit.com/970x728/4952-03.jpg.
+    Simulate pale relief on the clear cover. Omit tooling marks and part number.
+  model_reference: Approximation from p. 1 and Adafruit top and underside https://cdn-shop.adafruit.com/970x728/4952-02.jpg.
+    White base, clear cover, red shrouded cross. Photo and red drawing title take
+    precedence over inconsistent green slider materials row. Housing slope, latch,
+    internal details and lettering relief illustrative.
+  orientation: Top PCB view, contact 1 at (+2.54, −5.08), 2 at (−3.81, −2.54) relative
+    to boss. Display rotated clockwise with LED opening left and logo right.
+  package_reference: Single Kailh BOX red linear switch, two through-hole contacts
+    and one central boss. No keycap or hot-swap socket.
+electrical:
+  force: 45 ±10 gf, return ≥15 gf
+  function: Normally open, momentary, non-polarised SPST
+  life: 80 million cycles minimum per drawing p. 1. IP56 excludes terminals.
+  rating: 2 V DC minimum, 12 V AC/DC maximum. 10 µA DC minimum, 10 mA AC/DC maximum.
+  resistance: 200 mΩ maximum contact resistance
+  travel: 1.8 ±0.3 mm operation, 3.6 ±0.3 mm total
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Button_Switch_Keyboard:SW_Cherry_MX_1.00u_Plate
+  symbol: Switch:SW_Push
+lcsc_search: CPG1511F01S04-1
+manufacturer: Kailh
+manufacturers:
+- manufacturer: Kailh
+  part_number: CPG1511F01S04-1
+name_proper: Kailh BOX Red linear keyboard switch, MX compatible, 1U
+name_readable: Kailh BOX Red linear keyboard switch, MX compatible, 1U
+name_readable_override: Kailh BOX Red linear keyboard switch, MX compatible, 1U
+name_short: Kailh BOX Red linear keyboard switch, MX compatible, 1U
+part_number_manufacturer: CPG1511F01S04-1
+pins:
+  pin_1:
+    name: NO contact 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: NO contact 2
+    number: '2'
+    type: passive
+procurement_notes: Adafruit 4952, linear red ten-pack. This record represents one
+  switch.
+product_url: https://www.adafruit.com/product/4952
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: kailh
+taxonomy_15: cpg1511f01s04_1
+taxonomy_2: switch
+taxonomy_3: keyboard
+taxonomy_4: mx_compatible
+taxonomy_5: linear_red
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_switch_keyboard_mx_compatible_linear_red_kailh_cpg1511f01s04_1/working.yaml

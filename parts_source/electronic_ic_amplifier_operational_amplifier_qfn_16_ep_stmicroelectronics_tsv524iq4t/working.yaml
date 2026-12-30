@@ -1,0 +1,141 @@
+category: amplifier
+category_name: Amplifier
+datasheet_note: ST DS8862 Rev 4 pp. 1-2, 24-26. TSV524IQ4T non-A QFN16. SparkFun source
+  TSV524.
+datasheet_url: https://www.st.com/resource/en/datasheet/tsv521.pdf
+dimensions_mm:
+  exposed_pad_length: 1.66
+  exposed_pad_width: 1.66
+  height: 0.95
+  lead_pitch: 0.5
+  length: 3.0
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: EP may connect to VCC- or float. Check battery range against 2.7 to 5.5
+    V, input and ADC limits and stencil.
+  board_evidence: MicroMod Artemis U2 IC-15092. ADC0 and ADC1 to 1 and 12, divided
+    voltages to 4 and 9. Feedback 15/16, 5/6, 7/8, 13/14. V_BATT on 2, 11 GND. Pins
+    3,10 NC. EP unconnected explicitly allowed p. 2.
+  dimensions: P. 25 3 x 3 x 0.95, height 0.90–1.00. Paddle 1.56–1.76 square. Terminal
+    pitch 0.5.
+  land_pattern: Fig. 37 recommends 0.65 x 0.30, EP 1.75. KiCad 0.825 x 0.25, EP 1.70.
+    Source reuses MLX90393 0.9 x 0.29 with 1.6 EP and slight outer-pad offsets. Check
+    stencil.
+  marking: Table 12 p. 26 K1G for TSV524IQ4T. A part uses K1K. Omit variable codes.
+  model_reference: KiCad QFN 3 x 3 EP 1.7 within tolerance, vertical scale to nominal
+    0.95. Wettable flank and dot profile illustrative.
+  orientation: P. 2 top view, pin 1 IN1+ at upper left. Legend angle illustrative.
+  package_reference: Wettable flank QFN16 3 x 3 plus exposed paddle. No TSSOP14 or
+    offset-grade A substitution.
+electrical:
+  bandwidth: 1.15 MHz typical GBW at 5 V
+  channels: 4
+  packaging: Tape and reel
+  supply: 2.7 to 5.5 V
+  temperature: -40 to +125 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+  symbol: Amplifier_Operational:TSV524xIQ4T
+lcsc_search: TSV524IQ4T
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: TSV524IQ4T
+name_proper: STMicroelectronics TSV524IQ4T low-power quad rail-to-rail operational
+  amplifier, QFN-16
+name_readable: STMicroelectronics TSV524IQ4T low-power quad rail-to-rail operational
+  amplifier, QFN-16
+name_readable_override: STMicroelectronics TSV524IQ4T low-power quad rail-to-rail
+  operational amplifier, QFN-16
+name_short: STMicroelectronics TSV524IQ4T low-power quad rail-to-rail operational
+  amplifier, QFN-16
+part_number_manufacturer: TSV524IQ4T
+pins:
+  pin_1:
+    name: IN1+
+    number: '1'
+    type: input
+  pin_10:
+    name: NC
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: VCC-
+    number: '11'
+    type: power_in
+  pin_12:
+    name: IN4+
+    number: '12'
+    type: input
+  pin_13:
+    name: IN4-
+    number: '13'
+    type: input
+  pin_14:
+    name: OUT4
+    number: '14'
+    type: output
+  pin_15:
+    name: OUT1
+    number: '15'
+    type: output
+  pin_16:
+    name: IN1-
+    number: '16'
+    type: input
+  pin_17:
+    name: EP
+    number: '17'
+    type: passive
+  pin_2:
+    name: VCC+
+    number: '2'
+    type: power_in
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: IN2+
+    number: '4'
+    type: input
+  pin_5:
+    name: IN2-
+    number: '5'
+    type: input
+  pin_6:
+    name: OUT2
+    number: '6'
+    type: output
+  pin_7:
+    name: OUT3
+    number: '7'
+    type: output
+  pin_8:
+    name: IN3-
+    number: '8'
+    type: input
+  pin_9:
+    name: IN3+
+    number: '9'
+    type: input
+product_url: https://www.st.com/en/amplifiers-and-comparators/tsv524.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: tsv524iq4t
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: operational_amplifier
+taxonomy_5: qfn_16_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_amplifier_operational_amplifier_qfn_16_ep_stmicroelectronics_tsv524iq4t/working.yaml

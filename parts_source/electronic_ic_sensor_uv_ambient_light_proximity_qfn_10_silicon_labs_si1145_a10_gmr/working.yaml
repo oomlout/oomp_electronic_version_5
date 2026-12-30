@@ -1,0 +1,112 @@
+category: ic
+category_name: IC
+datasheet_note: Silicon Labs Si1145/46/47 Rev. 1.41. Table 1, pins and ordering pp.
+  60–61, Figs. 19–21 and Tables 17–18 pp. 62–65.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8604397617803501568-C20540972.pdf
+dimensions_mm:
+  height: 0.65
+  lead_pitch: 0.5
+  length: 2
+  width: 2
+distributors:
+- key: jlcpcb
+  part_number: C20540972
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C20540972
+drawing_handoff:
+  assembly: EOL. Leave 5 and 10 open. Tie 6 and 7 directly to VDD for Si1145. Check
+    unused LED1 and INT high at power-up.
+  board_evidence: Rank 161. Both patterns use the same centres with 0.26 mm lands.
+    Both tie 6 and 7 to 3.3 V and omit 5 and 10. LED1 used only on one.
+  dimensions: 2 mm square. Height 0.55–0.75 mm. Contact 0.25 × 0.35 mm nominal.
+  land_pattern: Fig. 21. NSMD 0.30 × 0.80 mm, opposed centres 1.90 mm. Do not apply
+    the apparent 60 mm mask typo in Table 18. Review mask expansion with fabricator.
+  marking: Top view of the optical die in Fig. 19 shows no text. Use the leadframe
+    index. No verified lot legend.
+  model_reference: Optical cutaway with nominal case, die, photodiodes and illustrative
+    gold wire paths. No optically accurate encapsulation.
+  orientation: SDA upper left. The pin 1 indication on the clear package is near the
+    bottom edge on the right in Fig. 19.
+  package_reference: Clear QFN-10 with four lands at each side and one at each end.
+electrical:
+  interface: I²C 0x60, open drain interrupt, one LED sink
+  supply_voltage: 1.71 to 3.6 V
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_uv_ambient_light_proximity_qfn_10_silicon_labs_si1145_a10_gmr
+  symbol: OOMP_Custom:electronic_ic_sensor_uv_ambient_light_proximity_qfn_10_silicon_labs_si1145_a10_gmr
+lcsc_search: SI1145-A10-GMR
+manufacturer: Silicon Labs
+manufacturers:
+- manufacturer: Silicon Labs
+  part_number: SI1145-A10-GMR
+name_proper: Silicon Labs Si1145-A10-GMR UV index, ambient light and proximity sensor,
+  QFN-10
+name_readable: Silicon Labs Si1145-A10-GMR UV index, ambient light and proximity sensor,
+  QFN-10
+name_readable_override: Silicon Labs Si1145-A10-GMR UV index, ambient light and proximity
+  sensor, QFN-10
+name_short: Silicon Labs Si1145-A10-GMR UV index, ambient light and proximity sensor,
+  QFN-10
+part_number_jlcpcb: C20540972
+part_number_manufacturer: SI1145-A10-GMR
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: DNC
+    number: '10'
+    type: no_connect
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: VDD
+    number: '3'
+    type: power_in
+  pin_4:
+    name: INT
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: DNC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: CVDD
+    number: '6'
+    type: power_in
+  pin_7:
+    name: CVDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: LED1
+    number: '9'
+    type: open_collector
+product_url: https://jlcpcb.com/partdetail/21880205-SI1145_A10GMR/C20540972
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: silicon_labs
+taxonomy_15: si1145_a10_gmr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: uv_ambient_light_proximity
+taxonomy_5: qfn_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_uv_ambient_light_proximity_qfn_10_silicon_labs_si1145_a10_gmr/working.yaml

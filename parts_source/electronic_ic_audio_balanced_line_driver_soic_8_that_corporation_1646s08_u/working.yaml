@@ -1,0 +1,95 @@
+category: ic
+category_name: IC
+datasheet_note: THAT 600078 Rev. 07 pp. 1–3 and 10–11. 1646S08-U SO8 only.
+datasheet_url: https://thatcorp.com/datashts/THAT_1606-1646_Datasheet.pdf
+dimensions_mm:
+  body_width: 3.9
+  height: 1.65
+  lead_pitch: 1.27
+  length: 6.0
+  width: 4.9
+distributors: []
+drawing_handoff:
+  assembly: Review dual rails and sense capacitor polarity. Check SO-8 dissipation
+    with long cables and low impedance loads per p. 10.
+  board_evidence: SparkFun THAT 1646 breakout IC1 IC-13473. C4 minus 1 plus 2, C3
+    minus 8 plus 7, negative via L1 and positive via L2. 3 grounded, 4 from J1.4,
+    5 VNEG and 6 VCC. Packing unspecified.
+  dimensions: Fig. 9 body 3.81–3.99 x 4.78–5.00, span 5.84–6.20 and height 1.52–1.73.
+  land_pattern: KiCad 1.95 x 0.60 at 4.95 spacing vs rotated source SO08 2.2098 x
+    0.6096 at 5.2324. Both 1.27 pitch.
+  marking: SparkFun https://www.sparkfun.com/media/catalog/product/1/4/14003-02.jpg
+    shows 1646. Omit logo and second line. PDF p. 10 establishes order.
+  model_reference: KiCad narrow SOIC-8 height adjusted to 1.65. Index style approximate.
+  orientation: Read with pin 1 lower left. Photo upside down. Rotate code clockwise
+    for upper left STEP index.
+  package_reference: 1646S08-U. Exclude 1606, wide SO and plastic DIP.
+electrical:
+  gain: 6 dB typical balanced at 100 kohm per output, 5.3 dB at 600 ohm
+  supply: ±4 to ±18 V
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_audio_balanced_line_driver_soic_8_that_corporation_1646s08_u
+lcsc_search: 1646S08-U
+manufacturer: THAT Corporation
+manufacturers:
+- manufacturer: THAT Corporation
+  part_number: 1646S08-U
+name_proper: THAT 1646S08-U OutSmarts balanced line driver, SOIC-8
+name_readable: THAT 1646S08-U OutSmarts balanced line driver, SOIC-8
+name_readable_override: THAT 1646S08-U OutSmarts balanced line driver, SOIC-8
+name_short: THAT 1646S08-U OutSmarts balanced line driver, SOIC-8
+part_number_manufacturer: 1646S08-U
+pins:
+  pin_1:
+    name: OUT-
+    number: '1'
+    type: output
+  pin_2:
+    name: SNS-
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: IN
+    number: '4'
+    type: input
+  pin_5:
+    name: VEE
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VCC
+    number: '6'
+    type: power_in
+  pin_7:
+    name: SNS+
+    number: '7'
+    type: input
+  pin_8:
+    name: OUT+
+    number: '8'
+    type: output
+product_url: https://thatcorp.com/that-1606-1646-balanced-line-driver-ics/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: that_corporation
+taxonomy_15: 1646s08_u
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: balanced_line_driver
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_audio_balanced_line_driver_soic_8_that_corporation_1646s08_u/working.yaml

@@ -1,0 +1,100 @@
+category: ic
+category_name: IC
+datasheet_note: EPCOS preliminary v1.5 pp. 1–2, 5–6, 9–10. SparkFun T5403 guide links
+  T5400 sheet matching Eagle U1 and its exact asymmetric pad pattern. No claim that
+  T5403 is interchangeable.
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/2/0/5/T5400_1.pdf
+dimensions_mm:
+  height: 0.67
+  inlet_diameter: 0.1
+  length: 2.78
+  pitch: 0.71
+  width: 2.23
+distributors: []
+drawing_handoff:
+  assembly: HOLD for assembly. Board sold as T5403. Verify actual silicon, source
+    availability and firmware before use. No immersion cleaning.
+  board_evidence: SparkFun SEN-12039 IC-11772 U1 T5400. JP1 exposes SEL and EOC and
+    both bus modes. R3 pulls reset/select to VCC.
+  dimensions: 2.78 × 2.23 × 0.67 mm typical. Ø0.1 underside port between columns 3
+    and 4.
+  land_pattern: SparkFun source and p. 2 coincide, pads 0.42 × 0.55 except 1 length
+    0.8 shifted inward 0.125 mm. Keep air access underneath.
+  marking: EPCOS and T5400 illustrated on p. 2, tracking row omitted. SparkFun photo
+    does not resolve text. Actual print not confirmed.
+  model_reference: Parametric p. 2. Port X estimated +0.54, cap split, dot size and
+    colour approximate.
+  orientation: Top view pin 1 lower left, uniquely extended VDD pad. Mirror bottom
+    drawing vertically.
+  package_reference: T5400 B39000T5400P810 per p. 10. Ceramic bottom inlet.
+electrical:
+  interface: SEL high for I²C, low for SPI
+  pressure: 300–1100 hPa
+  supply: 1.7–3.6 V including ripple
+  temperature: −30 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_barometric_lga_8_epcos_b39000t5400p810
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_barometric_lga_8_epcos_b39000t5400p810
+lcsc_search: B39000T5400P810
+manufacturer: EPCOS
+manufacturers:
+- manufacturer: EPCOS
+  part_number: B39000T5400P810
+name_proper: EPCOS T5400 digital barometric pressure sensor, 300–1100 hPa, LGA-8
+name_readable: EPCOS T5400 digital barometric pressure sensor, 300–1100 hPa, LGA-8
+name_readable_override: EPCOS T5400 digital barometric pressure sensor, 300–1100 hPa,
+  LGA-8
+name_short: EPCOS T5400 digital barometric pressure sensor, 300–1100 hPa, LGA-8
+part_number_manufacturer: B39000T5400P810
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: SEL
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: EOC
+    number: '4'
+    type: output
+  pin_5:
+    name: ~{RST}/~{SS}
+    number: '5'
+    type: input
+  pin_6:
+    name: MISO
+    number: '6'
+    type: tri_state
+  pin_7:
+    name: SDA/MOSI
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: SCL/SCLK
+    number: '8'
+    type: input
+product_url: https://learn.sparkfun.com/tutorials/t5403-barometric-pressure-sensor-hookup-guide/all
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: epcos
+taxonomy_15: b39000t5400p810
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure_barometric
+taxonomy_5: lga_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_pressure_barometric_lga_8_epcos_b39000t5400p810/working.yaml

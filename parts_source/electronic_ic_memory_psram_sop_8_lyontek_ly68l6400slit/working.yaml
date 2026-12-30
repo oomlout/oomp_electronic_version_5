@@ -1,0 +1,106 @@
+category: memory
+category_name: Memory
+datasheet_note: Lyontek LY68L6400 Rev. 1.2 pp. 3–7. JLCPCB C261881 product image captured
+  at queue/301_600/evidence/544/product.jpg.
+datasheet_url: https://www.lyontek.com.tw/pdf/ddr/LY68L6400-1.2.pdf
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  maximum_height: 1.75
+  overall_width_across_leads: 6.0
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C261881
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C261881
+drawing_handoff:
+  assembly: Verify supply ramp, 150 µs wait and reset sequence before first transaction.
+    Check CS high timing, page crossings, bypass and logic voltage.
+  board_evidence: Adafruit Pico DVI Pmod QSPI PSRAM U1 PCB only. 1 CS, 2 SD1, 3 SD2,
+    4 GND, 5 SD0, 6 SCK, 7 SD3, 8 +3V3. No source schematic to verify. Confirm sourcing
+    and fitted carrier.
+  dimensions: MS-012 AA body 4.9 × 3.9, overall 6.0 and 1.75 max height.
+  land_pattern: Board library ID matches KiCad with 1.27 pitch. Older host pads 1.55
+    × 0.60 on 5.40 centres. Current KiCad 1.95 × 0.60 on 4.95. Check heel.
+  marking: p. 3 SOP Lyontek above LY68L6400. JLCPCB C261881 image corroborates. Omit
+    production row and DFN-only VMQX.
+  model_reference: KiCad SOIC-8 at max height, approximate engraving and mould index.
+  orientation: CE pin 1 lower left with text upright. Rotate 270 degrees to place
+    1 upper left in KiCad.
+  package_reference: SOP 150 mil industrial reel SLIT. SLI tube uses the same package.
+    No exposed pad. Exclude DFN and LY68S.
+electrical:
+  clock: 133 MHz max within page, 84 MHz max crossing pages subject to tCEM
+  interface: SPI or QPI SDR
+  organization: 8M × 8 bits, self-refresh, 1024 byte pages
+  supply: 2.7–3.6 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_memory_psram_sop_8_lyontek_ly68l6400slit
+lcsc_search: LY68L6400SLIT
+manufacturer: Lyontek
+manufacturers:
+- manufacturer: Lyontek
+  part_number: LY68L6400SLIT
+name_proper: Lyontek LY68L6400SLIT 64 Mbit SPI and QPI pseudo-static RAM SOP-8
+name_readable: Lyontek LY68L6400SLIT 64 Mbit SPI and QPI pseudo-static RAM SOP-8
+name_readable_override: Lyontek LY68L6400SLIT 64 Mbit SPI and QPI pseudo-static RAM
+  SOP-8
+name_short: Lyontek LY68L6400SLIT 64 Mbit SPI and QPI pseudo-static RAM SOP-8
+part_number_jlcpcb: C261881
+part_number_manufacturer: LY68L6400SLIT
+pins:
+  pin_1:
+    name: ~{CE}
+    number: '1'
+    type: input
+  pin_2:
+    name: SO/SIO1
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: SIO2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SI/SIO0
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SCLK
+    number: '6'
+    type: input
+  pin_7:
+    name: SIO3
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/Lyontek_inc-LY68L6400SLIT/C261881
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: lyontek
+taxonomy_15: ly68l6400slit
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: psram
+taxonomy_5: sop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_psram_sop_8_lyontek_ly68l6400slit/working.yaml

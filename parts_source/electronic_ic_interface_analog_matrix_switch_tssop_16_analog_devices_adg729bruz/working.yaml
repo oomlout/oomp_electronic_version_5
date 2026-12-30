@@ -1,0 +1,132 @@
+category: ic
+category_name: IC
+datasheet_note: Analog Devices ADG728/ADG729 Rev. C, ADG729 functional diagram and
+  RU-16 outline/order p. 13. C657611 photograph.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589801872569118720-C657611.pdf
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.65
+  length: 5
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  width: 4.4
+distributors:
+- key: jlcpcb
+  part_number: C657611
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C657611
+drawing_handoff:
+  assembly: Check solder toe on shorter source lands. ADG728 has different common
+    and control pins. Confirm address straps and pull-ups.
+  board_evidence: Rank 220 Adafruit matrix switch X2 has 0.9906 × 0.3048 mm lands
+    at ±2.9178 mm. SCL and SDA on 1 and 3, DA and DB on 8 and 9, A0 on 16.
+  dimensions: 5 × 4.4 mm body, 6.4 mm span, 0.65 mm pitch, 1.2 mm maximum height.
+  land_pattern: KiCad 1.475 × 0.40 mm at ±2.8625 mm.
+  marking: C657611 sample shows ADG729 over BRUZ. Omit logo and trace line.
+  model_reference: KiCad TSSOP-16, simplified pin index and lettering.
+  orientation: Pin 1 SCL upper left. Pin indicator at lower left in reading view.
+  package_reference: RU-16, industrial grade -40 to +85 °C.
+electrical:
+  channels: Two banks of four switches, common DA and DB
+  interface: I²C, two hardware address inputs
+  on_resistance: 2.5 Ω typical
+  supply_voltage: 3 V and 5 V specified
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+  symbol: Analog_Switch:ADG729
+lcsc_search: ADG729BRUZ
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: ADG729BRUZ
+name_proper: Analog Devices ADG729BRUZ dual 4-channel I²C matrix switch, TSSOP-16
+name_readable: Analog Devices ADG729BRUZ dual 4-channel I²C matrix switch, TSSOP-16
+name_readable_override: Analog Devices ADG729BRUZ dual 4-channel I²C matrix switch,
+  TSSOP-16
+name_short: Analog Devices ADG729BRUZ dual 4-channel I²C matrix switch, TSSOP-16
+part_number_jlcpcb: C657611
+part_number_manufacturer: ADG729BRUZ
+pins:
+  pin_1:
+    name: SCL
+    number: '1'
+    type: input
+  pin_10:
+    name: S4B
+    number: '10'
+    type: passive
+  pin_11:
+    name: S3B
+    number: '11'
+    type: passive
+  pin_12:
+    name: S2B
+    number: '12'
+    type: passive
+  pin_13:
+    name: S1B
+    number: '13'
+    type: passive
+  pin_14:
+    name: VDD
+    number: '14'
+    type: power_in
+  pin_15:
+    name: GND
+    number: '15'
+    type: power_in
+  pin_16:
+    name: A0
+    number: '16'
+    type: input
+  pin_2:
+    name: A1
+    number: '2'
+    type: input
+  pin_3:
+    name: SDA
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: S1A
+    number: '4'
+    type: passive
+  pin_5:
+    name: S2A
+    number: '5'
+    type: passive
+  pin_6:
+    name: S3A
+    number: '6'
+    type: passive
+  pin_7:
+    name: S4A
+    number: '7'
+    type: passive
+  pin_8:
+    name: DA
+    number: '8'
+    type: passive
+  pin_9:
+    name: DB
+    number: '9'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/AnalogDevices-ADG729BRUZ/C657611
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: adg729bruz
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: analog_matrix_switch
+taxonomy_5: tssop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_analog_matrix_switch_tssop_16_analog_devices_adg729bruz/working.yaml

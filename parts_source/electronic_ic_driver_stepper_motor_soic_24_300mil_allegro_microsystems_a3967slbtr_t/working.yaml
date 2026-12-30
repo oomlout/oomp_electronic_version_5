@@ -1,0 +1,168 @@
+category: ic
+category_name: IC
+datasheet_note: Allegro A3967 pp. 1–3, 14–15. SparkFun ROB-12779 EasyDriver image
+  12779-01 in queue/301_600/evidence/551/photo.jpg.
+datasheet_url: https://www.allegromicro.com/-/media/files/datasheets/a3967-datasheet.pdf
+dimensions_mm:
+  height: 2.54
+  lead_pitch: 1.27
+  length: 15.3
+  maximum_height: 2.64
+  overall_width_across_leads: 10.31
+  width: 7.5
+distributors: []
+drawing_handoff:
+  assembly: Connect all four internally fused grounds to heat spreading copper. Check
+    both current sense resistors, VREF and thermal load before full-current operation.
+  board_evidence: SparkFun EasyDriver IC1. V+ to 5 and 20, VCC to 14, 6/7/18/19 grounded,
+    8/17 sense. Motor 1 on 16/21 and 2 on 9/4. 15 ENABLE is active low.
+  dimensions: 15.20–15.40 × 7.40–7.60, height 2.44–2.64 and lead span 10.11–10.51.
+  land_pattern: Allegro p. 15 2.20 × 0.65 on 9.60 centres. Host 2.20 × 0.60 on 9.20
+    centres. KiCad 2.05 × 0.60 on 9.30 centres. Check toe and copper around thermal
+    pins.
+  marking: SparkFun 12779-01 shows A3967SLBT on row one as per branding format p.
+    15. Omit logo, date and lot.
+  model_reference: KiCad SOIC-24W at maximum length, nominal Z. Index and lettering
+    approximate.
+  orientation: Pin 1 lower left with horizontal printed line. Notch at left in photo.
+    Vertical KiCad footprint pin 1 upper left.
+  package_reference: LB 24-pin SOIC. Current selection guide specifies SLBTR-T reel
+    for schematic A3967SLB.
+electrical:
+  current: ±750 mA continuous maximum, thermally limited
+  logic_supply: 3.0–5.5 V
+  microstepping: Full to 1/8 step
+  motor_supply: 4.75–30 V
+  temperature: −20 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_driver_stepper_motor_soic_24_300mil_allegro_microsystems_a3967slbtr_t
+lcsc_search: A3967SLBTR-T
+manufacturer: Allegro MicroSystems
+manufacturers:
+- manufacturer: Allegro MicroSystems
+  part_number: A3967SLBTR-T
+name_proper: Allegro A3967SLBTR-T microstepping bipolar stepper motor driver wide
+  SOIC-24
+name_readable: Allegro A3967SLBTR-T microstepping bipolar stepper motor driver wide
+  SOIC-24
+name_readable_override: Allegro A3967SLBTR-T microstepping bipolar stepper motor driver
+  wide SOIC-24
+name_short: Allegro A3967SLBTR-T microstepping bipolar stepper motor driver wide SOIC-24
+part_number_manufacturer: A3967SLBTR-T
+pins:
+  pin_1:
+    name: REF
+    number: '1'
+    type: input
+  pin_10:
+    name: STEP
+    number: '10'
+    type: input
+  pin_11:
+    name: DIR
+    number: '11'
+    type: input
+  pin_12:
+    name: MS1
+    number: '12'
+    type: input
+  pin_13:
+    name: MS2
+    number: '13'
+    type: input
+  pin_14:
+    name: VCC
+    number: '14'
+    type: power_in
+  pin_15:
+    name: ~{ENABLE}
+    number: '15'
+    type: input
+  pin_16:
+    name: OUT1A
+    number: '16'
+    type: output
+  pin_17:
+    name: SENSE1
+    number: '17'
+    type: passive
+  pin_18:
+    name: GND
+    number: '18'
+    type: power_in
+  pin_19:
+    name: GND
+    number: '19'
+    type: power_in
+  pin_2:
+    name: RC2
+    number: '2'
+    type: passive
+  pin_20:
+    name: VBB1
+    number: '20'
+    type: power_in
+  pin_21:
+    name: OUT1B
+    number: '21'
+    type: output
+  pin_22:
+    name: ~{RESET}
+    number: '22'
+    type: input
+  pin_23:
+    name: RC1
+    number: '23'
+    type: passive
+  pin_24:
+    name: PFD
+    number: '24'
+    type: input
+  pin_3:
+    name: ~{SLEEP}
+    number: '3'
+    type: input
+  pin_4:
+    name: OUT2B
+    number: '4'
+    type: output
+  pin_5:
+    name: VBB2
+    number: '5'
+    type: power_in
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: SENSE2
+    number: '8'
+    type: passive
+  pin_9:
+    name: OUT2A
+    number: '9'
+    type: output
+product_url: https://www.allegromicro.com/en/Products/Motor-Drivers/Brush-DC-Motor-Drivers/A3967
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: allegro_microsystems
+taxonomy_15: a3967slbtr_t
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: stepper_motor
+taxonomy_5: soic_24_300mil
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_stepper_motor_soic_24_300mil_allegro_microsystems_a3967slbtr_t/working.yaml

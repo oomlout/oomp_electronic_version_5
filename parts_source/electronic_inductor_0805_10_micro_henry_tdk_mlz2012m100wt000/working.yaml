@@ -1,0 +1,76 @@
+category: inductor
+category_name: Inductor
+datasheet_note: TDK MLZ2012 type 20250528 p. 2 W order and current criteria, p. 11
+  thick body and land pattern. TDK exact page and differing distributor Isat in queue/601_1100/evidence/842/guides.json.
+datasheet_url: https://product.tdk.com/en/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_decoupling_mlz2012_en.pdf
+dimensions_mm:
+  height: 1.25
+  length: 2.0
+  maximum_height: 1.45
+  termination_length: 0.5
+  width: 1.25
+distributors: []
+drawing_handoff:
+  assembly: Verify peak boost current under pulsed sensor load and at startup. Use
+    TDK 150 mA Isat criterion over DigiKey 200 mA. The 350 mA thermal figure cannot
+    establish adequate inductance.
+  board_evidence: SparkFun Qwiic CO2 Sensor XENSIV PAS L1 NDUC-19198 PN MLZ2012M100WT000.
+    Pin 1 to 3.3 V and AP3012 U2.5. Pin 2 to U2.1 and D1 anode in the 12 V boost circuit.
+  dimensions: 2.00 ±0.20 × 1.25 ±0.20 × 1.25 ±0.20 mm. End length 0.50 ±0.30.
+  land_pattern: TDK p. 11 lands 0.80 × 1.20 with 1.00 gap match SparkFun. Use these
+    in place of wider generic KiCad 0805 pads.
+  marking: TDK p. 11 and DigiKey MLZ2012 series photo show no printing. Leave body
+    plain.
+  model_reference: Dark ferrite body with full silver end caps from series photo.
+    Rounding and finish illustrative.
+  orientation: Nonpolar two-terminal inductor. Number left to right in component view.
+  package_reference: MLZ2012 large current W variant. Use t=1.25 mm drawing and the
+    10 µH W row.
+electrical:
+  dc_resistance: 470 mΩ typical, 611 mΩ maximum
+  inductance: 10 µH at 2 MHz, 0.1 mA
+  operating_temperature: −55 to +125 °C
+  saturation_current: 150 mA maximum at 50% inductance reduction per TDK
+  temperature_rise_current: 350 mA typical at 20 °C rise, ambient ≤105 °C
+  tolerance: ±20%
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_0805_10_micro_henry_tdk_mlz2012m100wt000
+  symbol: Device:L
+lcsc_search: 0805 10uH
+manufacturer: TDK
+manufacturers:
+- manufacturer: TDK
+  part_number: MLZ2012M100WT000
+name_proper: TDK MLZ2012M100WT000 10 µH ±20% 0805 multilayer inductor
+name_readable: TDK MLZ2012M100WT000 10 µH ±20% 0805 multilayer inductor
+name_readable_override: TDK MLZ2012M100WT000 10 µH ±20% 0805 multilayer inductor
+name_short: TDK MLZ2012M100WT000 10 µH ±20% 0805 multilayer inductor
+part_number_manufacturer: MLZ2012M100WT000
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/tdk/MLZ2012M100WT000/2465153
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: tdk
+taxonomy_15: mlz2012m100wt000
+taxonomy_2: inductor
+taxonomy_3: 0805
+taxonomy_4: 10_micro_henry
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_0805_10_micro_henry_tdk_mlz2012m100wt000/working.yaml

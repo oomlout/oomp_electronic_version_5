@@ -1,0 +1,123 @@
+category: ic
+category_name: IC
+datasheet_note: Honeywell HMC5883L pinout and drawings pp. 3–5, HMC5883L-T cut tape
+  p. 20. Distributor module page used only to locate the original sheet.
+datasheet_url: https://makerselectronics.com/wp-content/uploads/2019/09/HMC5883L_3-Axis_Digital_Compass_IC.pdf
+dimensions_mm:
+  height: 0.9
+  lead_pitch: 0.5
+  length: 3
+  width: 3
+distributors: []
+drawing_handoff:
+  assembly: Check reservoir and set/reset capacitors. Keep ferrous hardware and current
+    loops away.
+  board_evidence: Rank 258 HMC5883L-T. S1 tied to 3.3 V as required for VDDIO. Verify
+    original silicon, avoid QMC substitutes.
+  dimensions: 3 × 3 × 0.9 mm.
+  land_pattern: Honeywell p. 5, 0.45 × 0.30 on 0.5 pitch.
+  marking: P. 4 confirms index only. No verified fixed legend, omit text.
+  model_reference: Simplified LPCC with nominal contacts.
+  orientation: SCL upper left. Positive X down and Y right in Honeywell top view.
+  package_reference: Honeywell LPCC.
+electrical:
+  interface: I²C
+  io_voltage: 1.71 V to VDD
+  supply_voltage: 2.16 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_magnetometer_lpcc_16_honeywell_hmc5883l_t
+  symbol: OOMP_Custom:electronic_ic_sensor_magnetometer_lpcc_16_honeywell_hmc5883l_t
+lcsc_search: HMC5883L-T
+manufacturer: Honeywell
+manufacturers:
+- manufacturer: Honeywell
+  part_number: HMC5883L-T
+name_proper: Honeywell HMC5883L-T three-axis digital compass, LPCC-16
+name_readable: Honeywell HMC5883L-T three-axis digital compass, LPCC-16
+name_readable_override: Honeywell HMC5883L-T three-axis digital compass, LPCC-16
+name_short: Honeywell HMC5883L-T three-axis digital compass, LPCC-16
+part_number_manufacturer: HMC5883L-T
+pins:
+  pin_1:
+    name: SCL
+    number: '1'
+    type: input
+  pin_10:
+    name: C1
+    number: '10'
+    type: passive
+  pin_11:
+    name: GND
+    number: '11'
+    type: power_in
+  pin_12:
+    name: SETC
+    number: '12'
+    type: passive
+  pin_13:
+    name: VDDIO
+    number: '13'
+    type: power_in
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: DRDY
+    number: '15'
+    type: output
+  pin_16:
+    name: SDA
+    number: '16'
+    type: bidirectional
+  pin_2:
+    name: VDD
+    number: '2'
+    type: power_in
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: S1
+    number: '4'
+    type: power_in
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: NC
+    number: '6'
+    type: no_connect
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: SETP
+    number: '8'
+    type: passive
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://makerselectronics.com/product/hmc5883l-compass-module/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: honeywell
+taxonomy_15: hmc5883l_t
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: magnetometer
+taxonomy_5: lpcc_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_magnetometer_lpcc_16_honeywell_hmc5883l_t/working.yaml

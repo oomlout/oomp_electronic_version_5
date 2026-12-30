@@ -1,0 +1,94 @@
+category: led
+category_name: LED
+datasheet_note: OPSCO SK6812MINI-B-012 B/1 pp. 4–9, LCSC C5183448 and exact Adafruit
+  MPN. MINI-B is a top-emitting part. MINI-E has external leads and WS2812B-Mini is
+  a different order.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/548befcadb2d78c7835f9363d2f11b5b.pdf?productCode=C5183448
+dimensions_mm:
+  height: 1.1
+  length: 3.7
+  maximum_height: 1.2
+  width: 3.5
+distributors:
+- key: jlcpcb
+  part_number: C5183448
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5183448
+drawing_handoff:
+  assembly: Source 3.3 V is below the 3.7 V minimum. Do not assume guaranteed operation.
+    Review supply, data thresholds, local bypass and protection resistors. Check actual
+    placement rotation before assembly.
+  board_evidence: Adafruit Newxie Nine LED1 C5183448. Rotate 180° from datasheet top
+    view for source. 1 NEOPIXEL, 2 3.3V, 3 open and 4 GND. Source has different full-pad
+    widths and 0.85 heights.
+  dimensions: 3.70 × 3.50 × 1.10, general tolerance ±0.10. Asymmetric underside terminals.
+  land_pattern: P. 5 top view 4.30 × 2.60 array. Upper pads 1.50 × 1.30 and 2.20 ×
+    1.20. Lower pads 2.40 × 0.80 and 1.30 × 0.90. Horizontal split 0.60. Vertical
+    separation per side 0.50.
+  marking: Black rim with chamfer beside DIN. No legend visible on top or underside
+    in exact C5183448 photographs.
+  model_reference: Outline p. 4 and both photos. Lens finish, recessed dice, chamfer
+    size and terminal contours illustrative.
+  orientation: Top view p. 4, clipped black corner at bottom right 1 DIN. Upper right
+    2 VDD, upper left 3 DOUT, lower left 4 GND.
+  package_reference: OPSCO B/1 SAP 10201T6812A35009A0 pp. 4–5. Black PPA surface.
+electrical:
+  input: At 5 V, VIH ≥0.65 VDD and VIL ≤0.30 VDD
+  led_current: 12 mA typical per channel at VDD 5 V and VDS 1 V
+  protocol: 800 kbit/s, 24-bit GRB high bit first, low reset >200 µs
+  supply_voltage: 3.7 to 5.5 V, 5 V typical
+  temperature: −40 to +80 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_b_012
+  symbol: OOMP_Custom:electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_b_012
+lcsc_search: 3535 led
+manufacturer: OPSCO Optoelectronics
+manufacturers:
+- manufacturer: OPSCO Optoelectronics
+  part_number: SK6812MINI-B-012
+name_proper: OPSCO SK6812MINI-B-012 black-face 12 mA addressable RGB LED, 3.7 × 3.5
+  mm
+name_readable: OPSCO SK6812MINI-B-012 black-face 12 mA addressable RGB LED, 3.7 ×
+  3.5 mm
+name_readable_override: OPSCO SK6812MINI-B-012 black-face 12 mA addressable RGB LED,
+  3.7 × 3.5 mm
+name_short: OPSCO SK6812MINI-B-012 black-face 12 mA addressable RGB LED, 3.7 × 3.5
+  mm
+part_number_jlcpcb: C5183448
+part_number_manufacturer: SK6812MINI-B-012
+pins:
+  pin_1:
+    name: DIN
+    number: '1'
+    type: input
+  pin_2:
+    name: VDD
+    number: '2'
+    type: power_in
+  pin_3:
+    name: DOUT
+    number: '3'
+    type: output
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C5183448.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: opsco_optoelectronics
+taxonomy_15: sk6812mini_b_012
+taxonomy_2: led
+taxonomy_3: '3535'
+taxonomy_4: rgb
+taxonomy_5: sk6812
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_b_012/working.yaml

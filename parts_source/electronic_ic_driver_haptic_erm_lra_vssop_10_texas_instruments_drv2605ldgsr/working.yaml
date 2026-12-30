@@ -1,0 +1,111 @@
+category: ic
+category_name: IC
+datasheet_note: TI ZHCSDF3D March 2018. PDF p. 5 DGS pin table, p. 65 order and top
+  code, pp. 69–71 DGS0010A outline and PCB.
+datasheet_url: https://www.ti.com/cn/lit/gpn/drv2605l
+dimensions_mm:
+  body_width: 3
+  height: 1.1
+  lead_pitch: 0.5
+  length: 3
+  width: 4.9
+distributors:
+- key: jlcpcb
+  part_number: C527464
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C527464
+drawing_handoff:
+  assembly: Decouple REG and VDD separately with 1 µF each. Tie 6 to VDD or leave
+    it open. Configure actuator type and drive limits.
+  board_evidence: Rank 136. Both connect EN and optional pin 6 to VDD10, REG on 1,
+    outputs 7 and 9. Confirm VIN and VCC remain within range.
+  dimensions: 3 × 3 mm body, span 4.75–5.05 mm, height 1.10 mm maximum. Pitch 0.50
+    mm.
+  land_pattern: KiCad pads 1.50 × 0.35 mm at ±2.10 mm. Compare original 1.45 × 0.28
+    at ±2.20 mm for mask clearance.
+  marking: 05L with leading zero per TI order row. JLC C527464 photo shows additional
+    production text. Omit variable fields.
+  model_reference: KiCad MSOP-10 with the DGS envelope, illustrated at maximum height.
+    Text placement approximate.
+  orientation: REG pin 1 upper left. Legend turned clockwise from pin 1 at lower left.
+  package_reference: TI DGS0010A VSSOP-10. Reel suffix R.
+electrical:
+  actuator: ERM or LRA, differential drive
+  interface: I²C plus IN/TRIG
+  supply: 2 to 5.2 V
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+  symbol: Driver:DRV2605LDGS
+lcsc_search: DRV2605LDGSR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: DRV2605LDGSR
+name_proper: Texas Instruments DRV2605LDGSR ERM and LRA haptic driver, VSSOP-10
+name_readable: Texas Instruments DRV2605LDGSR ERM and LRA haptic driver, VSSOP-10
+name_readable_override: Texas Instruments DRV2605LDGSR ERM and LRA haptic driver,
+  VSSOP-10
+name_short: Texas Instruments DRV2605LDGSR ERM and LRA haptic driver, VSSOP-10
+part_number_jlcpcb: C527464
+part_number_manufacturer: DRV2605LDGSR
+pins:
+  pin_1:
+    name: REG
+    number: '1'
+    type: passive
+  pin_10:
+    name: VDD
+    number: '10'
+    type: power_in
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: SDA
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: IN/TRIG
+    number: '4'
+    type: input
+  pin_5:
+    name: EN
+    number: '5'
+    type: input
+  pin_6:
+    name: VDD/NC
+    number: '6'
+    type: power_in
+  pin_7:
+    name: OUT+
+    number: '7'
+    type: output
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: OUT-
+    number: '9'
+    type: output
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-DRV2605LDGSR/C527464
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: drv2605ldgsr
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: haptic_erm_lra
+taxonomy_5: vssop_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_haptic_erm_lra_vssop_10_texas_instruments_drv2605ldgsr/working.yaml

@@ -1,0 +1,109 @@
+category: ic
+category_name: IC
+datasheet_note: ST VL53L0X DS11555 Rev. 6 pp. 1 and 4 pinout, pp. 25–27 drawing, p.
+  34 exact with-liner order.
+datasheet_url: https://www.st.com/resource/en/datasheet/vl53l0x.pdf
+dimensions_mm:
+  lead_pitch: 0.8
+  length: 4.4
+  maximum_height: 1.05
+  width: 2.4
+distributors: []
+drawing_handoff:
+  dimensions: Body 4.4 × 2.4 mm. Height up to 1.05 mm. Pitch 0.8 mm.
+  land_pattern: Twelve 0.50 mm square lands with corner locations as Fig. 22. Check
+    optical clearance.
+  marking: Omit top text. Backside marking only. Leave optical face clear.
+  marking_source: datsheet.pdf p. 29
+  model_reference: Sensor_Distance:ST_VL53L1x
+  open_questions: The KiCad master references a shared VL53L1x footprint. Verify against
+    ST drawing before fabrication.
+  orientation: Pin 1 AVDDVCSEL, 8 do not connect. Check axis and optical windows.
+  package_reference: Optical LGA12 with liner.
+electrical:
+  interface: I²C
+  range: Up to 2 m subject to conditions
+  supply_voltage: 2.6 to 3.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Sensor_Distance:ST_VL53L1x
+  symbol: Sensor_Distance:VL53L0CXV0DH1
+lcsc_search: VL53L0CXV0DH/1
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: VL53L0CXV0DH/1
+name_proper: STMicroelectronics VL53L0CXV0DH/1 VL53L0X optical ranging module
+name_readable: STMicroelectronics VL53L0CXV0DH/1 VL53L0X optical ranging module
+name_readable_override: STMicroelectronics VL53L0CXV0DH/1 VL53L0X optical ranging
+  module
+name_short: STMicroelectronics VL53L0CXV0DH/1 VL53L0X optical ranging module
+part_number_manufacturer: VL53L0CXV0DH/1
+pins:
+  pin_1:
+    name: AVDDVCSEL
+    number: '1'
+    type: power_in
+  pin_10:
+    name: SCL
+    number: '10'
+    type: input
+  pin_11:
+    name: AVDD
+    number: '11'
+    type: power_in
+  pin_12:
+    name: GND
+    number: '12'
+    type: passive
+  pin_2:
+    name: AVSSVCSEL
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: GND
+    number: '4'
+    type: passive
+  pin_5:
+    name: XSHUT
+    number: '5'
+    type: input
+  pin_6:
+    name: GND
+    number: '6'
+    type: passive
+  pin_7:
+    name: GPIO1
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: DNC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: SDA
+    number: '9'
+    type: bidirectional
+procurement_notes: With-liner version. Remove protective liner before use.
+product_url: https://www.st.com/en/imaging-and-photonics/vl53l0x.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: vl53l0cxv0dh_1
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight_distance
+taxonomy_5: lga_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_time_of_flight_distance_lga_12_stmicroelectronics_vl53l0cxv0dh_1/working.yaml

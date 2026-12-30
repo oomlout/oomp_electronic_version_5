@@ -1,0 +1,94 @@
+category: transistor
+category_name: Transistor
+datasheet_note: Nexperia NX1029X 28 December 2022. Tables 1–4 pp. 1–2, SOT666 Figs.
+  30–31 pp. 15–16. JLCPCB C489243 photograph.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590909783413104640-C489243.pdf
+dimensions_mm:
+  body_width: 1.2
+  height: 0.55
+  lead_pitch: 0.5
+  length: 1.6
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C489243
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C489243
+drawing_handoff:
+  assembly: Check enable polarity, low-voltage gate drive and body diode directions
+    before fitting.
+  board_evidence: Rank 191 exact order overrides generic SOT563 value. Project N source
+    GND and P source VBAT. N drain 6 and P gate 5 tied together. Verify solder overlap
+    on original pattern.
+  dimensions: 1.6 × 1.2 mm body, 1.6 mm lead span, 0.55 mm height and 0.5 mm pitch.
+  land_pattern: KiCad SOT-666 agrees with Fig. 31 staggered pad widths. Check stencil
+    and copper vs legacy uniform 0.56 × 0.32 mm lands.
+  marking: AD per Table 4 and C489243 photo. Pin 1 dot per Fig. 30.
+  model_reference: Drawing-based flat leads and mould with index, since the two-colour
+    STEP lacks a distinct dot. Taper and lead embedment approximated.
+  orientation: Index at lower left when reading AD. Rotate clockwise to put pin 1
+    upper left.
+  package_reference: Nexperia SOT666, 6 flat leads. Source 1 is N, source 4 is P.
+electrical:
+  gate_voltage: ±20 V maximum
+  n_channel: 60 V, 330 mA at VGS = 10 V and 25 °C under stated PCB conditions
+  p_channel: −50 V, −170 mA at VGS = −10 V and 25 °C under stated PCB conditions
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-666
+  symbol: OOMP_Custom:electronic_transistor_sot_666_mosfet_dual_n_p_channel_enhancement_mode_60_volt_50_volt_nexperia_nx1029x_115
+lcsc_search: NX1029X,115
+manufacturer: Nexperia
+manufacturers:
+- manufacturer: Nexperia
+  part_number: NX1029X,115
+name_proper: Nexperia NX1029X,115 complementary N/P-channel MOSFET pair, SOT666
+name_readable: Nexperia NX1029X,115 complementary N/P-channel MOSFET pair, SOT666
+name_readable_override: Nexperia NX1029X,115 complementary N/P-channel MOSFET pair,
+  SOT666
+name_short: Nexperia NX1029X,115 complementary N/P-channel MOSFET pair, SOT666
+part_number_jlcpcb: C489243
+part_number_manufacturer: NX1029X,115
+pins:
+  pin_1:
+    name: S1
+    number: '1'
+    type: passive
+  pin_2:
+    name: G1
+    number: '2'
+    type: input
+  pin_3:
+    name: D2
+    number: '3'
+    type: passive
+  pin_4:
+    name: S2
+    number: '4'
+    type: passive
+  pin_5:
+    name: G2
+    number: '5'
+    type: input
+  pin_6:
+    name: D1
+    number: '6'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/Nexperia-NX1029X115/C489243
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nexperia
+taxonomy_15: nx1029x_115
+taxonomy_2: transistor
+taxonomy_3: sot_666
+taxonomy_4: mosfet
+taxonomy_5: dual_n_p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 60_volt_50_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_sot_666_mosfet_dual_n_p_channel_enhancement_mode_60_volt_50_volt_nexperia_nx1029x_115/working.yaml

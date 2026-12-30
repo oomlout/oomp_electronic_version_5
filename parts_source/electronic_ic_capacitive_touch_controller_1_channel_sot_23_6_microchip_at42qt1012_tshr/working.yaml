@@ -1,0 +1,90 @@
+category: ic
+category_name: IC
+datasheet_note: Microchip DS40001948A pp. 1–2, 5–6, 26, 28.
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/40001948A.pdf
+dimensions_mm:
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors: []
+drawing_handoff:
+  assembly: Pin 6 is TIME for programmable auto-off, not SYNC. Check timing network
+    and polarity. Keep high impedance sense traces short and clear of switching nets.
+  board_evidence: Adafruit AT42QT1012 breakout U1. Pins 1 OUT, 2 GND, 3/4 sense pair,
+    5 VDD. Pin 6 is TIME for programmable auto-off, not SYNC. Check timing network
+    and polarity. TSHR selected from §5.8.
+  dimensions: Body 2.8–3.0 × 1.5–1.75, lead span 2.6–3.0. Model uses 1.45 maximum
+    height.
+  land_pattern: KiCad pads 1.325 × 0.60 on 2.275 row centres vs Adafruit 1.2 × 0.55
+    on 2.6. Same 0.95 pitch. Review solder toe.
+  marking: Section 5.7.1 shows 1012. Omit alternate sample legend, trace and date
+    fields.
+  model_reference: KiCad SOT-23-6 scaled to maximum height. Ink position and index
+    illustrative.
+  orientation: OUT pin 1 lower left with code horizontal. KiCad pad 1 upper left.
+  package_reference: TSHR six leads, 6ST1 B. Exclude eight pad MAH package.
+electrical:
+  function: Single key QTouch toggle touch
+  mode_input: TIME
+  supply: 1.8 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+  symbol: Sensor_Touch:AT42QT1012-T
+lcsc_search: AT42QT1012-TSHR
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: AT42QT1012-TSHR
+name_proper: Microchip AT42QT1012-TSHR single key toggle touch controller SOT-23-6
+name_readable: Microchip AT42QT1012-TSHR single key toggle touch controller SOT-23-6
+name_readable_override: Microchip AT42QT1012-TSHR single key toggle touch controller
+  SOT-23-6
+name_short: Microchip AT42QT1012-TSHR single key toggle touch controller SOT-23-6
+part_number_manufacturer: AT42QT1012-TSHR
+pins:
+  pin_1:
+    name: OUT
+    number: '1'
+    type: output
+  pin_2:
+    name: VSS
+    number: '2'
+    type: power_in
+  pin_3:
+    name: SNSK
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: SNS
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: TIME
+    number: '6'
+    type: input
+product_url: https://www.microchip.com/en-us/product/AT42QT1012
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: at42qt1012_tshr
+taxonomy_2: ic
+taxonomy_3: capacitive_touch_controller
+taxonomy_4: 1_channel
+taxonomy_5: sot_23_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_capacitive_touch_controller_1_channel_sot_23_6_microchip_at42qt1012_tshr/working.yaml

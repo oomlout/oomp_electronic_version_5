@@ -1,0 +1,124 @@
+category: power_management
+category_name: Power management
+datasheet_note: Microchip DS22005B. Specifications pp. 1–4, pin functions p. 11, fixed
+  legend p. 23, C04-063B p. 24, AMI selection p. 29. T denotes tape and reel.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883609881358336-C340160.pdf
+dimensions_mm:
+  exposed_pad_length: 2.35
+  exposed_pad_width: 1.58
+  height: 0.9
+  length: 3.0
+  pitch: 0.5
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C340160
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C340160
+drawing_handoff:
+  assembly: Bypass VDD and VBAT with at least 1 µF each. Connect exposed pad to VSS.
+    Check THERM divider and PROG resistor. An open PROG disables charging.
+  board_evidence: Rank 41. All six have paired supply and battery contacts. Two Adafruit
+    layouts have a 2.35 × 1.58 centre land named GND but no recorded net. Trace that
+    connection before assignment. Four SparkFun layouts have grounded 1.70 × 2.50
+    lands. Check orientation, layer, AMI option and thermal design separately.
+  dimensions: 3 × 3 mm, 0.80 to 1.00 mm high, 0.50 mm pitch. Terminals 0.25 × 0.40
+    mm nominal. Centre pad 1.58 × 2.35 mm nominal.
+  land_pattern: KiCad 0.825 × 0.25 mm signal pads on 2.875 mm rows. EP 11 connects
+    to VSS.
+  marking: AAAA first line on p. 23, also visible in the C340160 photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821379302386012160-C340160/C340160-%E7%99%BD.jpg.
+    Omit YYWW and NNN. Character size and dot illustrative.
+  model_reference: Nominal MF drawing, p. 24. Use the exact exposed pad dimensions.
+    KiCad STEP variants with different centre pads are unsuitable.
+  orientation: Rotate the p. 23 top view clockwise so pin 1 moves from lower left
+    to upper left. Pins 1 through 5 then descend the left edge.
+  package_reference: MF 10-lead DFN with exposed pad. Pin 7 is PG, not the MCP73834
+    timer input.
+electrical:
+  charge_current: Up to 1 A subject to thermal regulation. Set via PROG resistor.
+  input_voltage: 4.50 to 6 V
+  option: AMI, 10% preconditioning, threshold 71.5%, termination 7.5%, recharge 96.5%,
+    timer 0 h
+  regulation: 4.20 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.58x2.35mm
+  symbol: Battery_Management:MCP73833-xxx-MF
+lcsc_search: MCP73833T-AMI/MF
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: MCP73833T-AMI/MF
+name_proper: Microchip MCP73833T-AMI/MF single-cell 4.20 V Li-ion charger with power-good
+  output
+name_readable: Microchip MCP73833T-AMI/MF single-cell 4.20 V Li-ion charger with power-good
+  output
+name_readable_override: Microchip MCP73833T-AMI/MF single-cell 4.20 V Li-ion charger
+  with power-good output
+name_short: Microchip MCP73833T-AMI/MF single-cell 4.20 V Li-ion charger with power-good
+  output
+part_number_jlcpcb: C340160
+part_number_manufacturer: MCP73833T-AMI/MF
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VBAT
+    number: '10'
+    type: passive
+  pin_11:
+    name: EP (VSS)
+    number: '11'
+    type: power_in
+  pin_2:
+    name: VDD
+    number: '2'
+    type: passive
+  pin_3:
+    name: STAT1
+    number: '3'
+    type: open_collector
+  pin_4:
+    name: STAT2
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: VSS
+    number: '5'
+    type: power_in
+  pin_6:
+    name: PROG
+    number: '6'
+    type: input
+  pin_7:
+    name: PG (active low)
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: THERM
+    number: '8'
+    type: passive
+  pin_9:
+    name: VBAT
+    number: '9'
+    type: power_out
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP73833T_AMIMF/C340160
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mcp73833t_ami_mf
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: battery_charger_ic
+taxonomy_5: dfn_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_battery_charger_ic_dfn_10_microchip_mcp73833t_ami_mf/working.yaml

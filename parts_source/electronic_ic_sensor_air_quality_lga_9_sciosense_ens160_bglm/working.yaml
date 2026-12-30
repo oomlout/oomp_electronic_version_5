@@ -1,0 +1,100 @@
+category: ic
+category_name: IC
+datasheet_note: ScioSense ENS160 SC-001224-DS-9 v1.3 pp. 5, 7, 40 and 41. BGLM material
+  ID 507870026.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590342720821620736-C3659288.pdf
+dimensions_mm:
+  lead_pitch: 1.05
+  length: 3
+  maximum_height: 0.9
+  width: 3
+distributors:
+- key: jlcpcb
+  part_number: C3659288
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C3659288
+drawing_handoff:
+  dimensions: Body 3 × 3 mm. Height up to 0.9 mm. Pitch 1.05 mm.
+  land_pattern: 3 × 3 layout, 0.70 mm nominal terminals. Keep the sensing area clear.
+  marking: '"160". Figure 19. Keep sensor aperture clear.'
+  marking_source: datsheet.pdf p. 41
+  model_reference: Use package drawing. No exact installed model selected.
+  open_questions: Verify orientation of the 3 × 3 land array before releasing a footprint.
+  orientation: Pin 1 MOSI and SDA. Centre pad 9 and pad 8 to VSS.
+  package_reference: Nine lands, 0.83 mm nominal height.
+electrical:
+  i2c_addresses: 0x52 or 0x53
+  interface: I²C or SPI
+  interface_supply_voltage: 1.71 to 3.6 V
+  supply_voltage: 1.719 to 1.98 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: ENS160-BGLM
+manufacturer: ScioSense
+manufacturers:
+- manufacturer: ScioSense
+  part_number: ENS160-BGLM
+name_proper: ScioSense ENS160-BGLM digital metal oxide gas sensor
+name_readable: ScioSense ENS160-BGLM digital metal oxide gas sensor
+name_readable_override: ScioSense ENS160-BGLM digital metal oxide gas sensor
+name_short: ScioSense ENS160-BGLM digital metal oxide gas sensor
+part_number_jlcpcb: C3659288
+part_number_manufacturer: ENS160-BGLM
+pins:
+  pin_1:
+    name: MOSI/SDA
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: SCLK/SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: MISO/ADDR
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power_in
+  pin_5:
+    name: VDDIO
+    number: '5'
+    type: power_in
+  pin_6:
+    name: INTn
+    number: '6'
+    type: output
+  pin_7:
+    name: CSn
+    number: '7'
+    type: input
+  pin_8:
+    name: VSS
+    number: '8'
+    type: power_in
+  pin_9:
+    name: VSS
+    number: '9'
+    type: power_in
+procurement_notes: BGLM is the 500 piece reel. Verify sensor warmup and humidity compensation.
+product_url: https://jlcpcb.com/partdetail/Sciosense-ENS160BGLM/C3659288
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sciosense
+taxonomy_15: ens160_bglm
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: air_quality
+taxonomy_5: lga_9
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_air_quality_lga_9_sciosense_ens160_bglm/working.yaml

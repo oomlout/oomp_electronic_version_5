@@ -1,0 +1,104 @@
+category: ic
+category_name: IC
+datasheet_note: TI SCPS221G pp. 5, 7, 25, 32–34. 10-Nov-2025 option addendum DCUR
+  3000 large reel. Package finish NiPdAu or Sn per lot.
+datasheet_url: https://www.ti.com/lit/ds/symlink/tca9406.pdf?ts=1798449497021
+dimensions_mm:
+  body_width: 2.3
+  height: 0.85
+  height_max: 0.9
+  lead_pitch: 0.5
+  length: 3.1
+  width: 2.0
+distributors: []
+drawing_handoff:
+  assembly: Keep VCCA at or below VCCB. Board enables through 1.8 V. Verify IOREF
+    and attached Qwiic voltage limits, pull-ups, bypass and rise times.
+  board_evidence: LTE Cat M1 shield U4 IC-14098. 1/8 SDA/SCL Qwiic, 4/5 cellular,
+    3/6 1.8 V, 7 IOREF, 2 ground. 0.75 x 0.25 lands at 3.30 spacing. Reel unconfirmed.
+  dimensions: Body 2.30 x 2.00 mm, 3.00–3.20 span, height 0.60–0.90. STEP height 0.85.
+  land_pattern: DCU0008A p. 33 example 0.85 x 0.30 at 3.10 row spacing. KiCad 1.25
+    x 0.35 at 2.80 spacing. Check paste and bridging.
+  marking: P. 25 lists (F9, NF9R) and NZ below. Use the NF9R fragment only. Line association
+    of NZ is unclear. Confirm lot before matching a physical device.
+  model_reference: KiCad DCU-sized VSSOP-8. Index dot and lead bends illustrative.
+  orientation: Index top left in pin view. Rotate lettering 270 degrees as illustrative
+    VSSOP alignment.
+  package_reference: DCU0008A VSSOP, exclude DCT and YZP. PCA9306DCUR has different
+    pin positions.
+electrical:
+  enable: Active high, referenced to VCCA
+  interface: 1 MHz I2C or SMBus
+  moisture: MSL 1
+  temperature: -40 to +85 C
+  vcca: 1.65–3.6 V
+  vccb: 2.3–5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+  symbol: Interface:TCA9406DC
+lcsc_search: TCA9406DCUR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TCA9406DCUR
+name_proper: Texas Instruments TCA9406DCUR bidirectional two-bit I2C and SMBus level
+  translator, VSSOP-8
+name_readable: Texas Instruments TCA9406DCUR bidirectional two-bit I2C and SMBus level
+  translator, VSSOP-8
+name_readable_override: Texas Instruments TCA9406DCUR bidirectional two-bit I2C and
+  SMBus level translator, VSSOP-8
+name_short: Texas Instruments TCA9406DCUR bidirectional two-bit I2C and SMBus level
+  translator, VSSOP-8
+part_number_manufacturer: TCA9406DCUR
+pins:
+  pin_1:
+    name: SDA_B
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: VCCA
+    number: '3'
+    type: power_in
+  pin_4:
+    name: SDA_A
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SCL_A
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: OE
+    number: '6'
+    type: input
+  pin_7:
+    name: VCCB
+    number: '7'
+    type: power_in
+  pin_8:
+    name: SCL_B
+    number: '8'
+    type: bidirectional
+product_url: https://www.ti.com/product/TCA9406/part-details/TCA9406DCUR
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tca9406dcur
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: bidirectional_i2c_level_translator
+taxonomy_5: vssop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_tca9406dcur/working.yaml

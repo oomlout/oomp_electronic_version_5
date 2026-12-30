@@ -1,0 +1,101 @@
+category: power_management
+category_name: Power management
+datasheet_note: Micrel M9999-032307 March 2007 pp. 1-4, 9-12. Pb-free 3.3 V MSOP-8
+  line p. 2.
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/mic5216.pdf
+dimensions_mm:
+  body_width: 3.0
+  height: 1.02
+  lead_pitch: 0.65
+  length: 4.9
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: Tie pins 5-8 to ground with adequate heatsinking. Check load transient,
+    output capacitor ESR and thermal limits. 500 mA is a peak rating.
+  board_evidence: SparkFun IOIO-OTG U3 IC-09527. 5 V at EN and IN, output 3.3 V, flag
+    open and 5-8 ground. Confirm lead finish and packing.
+  dimensions: 3.0 x 3.0 mm body, lead span 4.90 and height 1.02 nominal.
+  land_pattern: KiCad 1.625 x 0.4 at row spacing 4.225. IOIO uses 1.1 x 0.4 at 4.50.
+    Review solder and thermal copper.
+  marking: P. 2 leaves both MSOP marking fields blank. LH33 applies only to SOT-23-5.
+    SparkFun POWER.jpg lacks legible text. Keep pin 1 index only until verified.
+  model_reference: KiCad MSOP-8 scaled to nominal 1.02 height. Pin index shape approximate.
+  orientation: Rotate top view p. 12 clockwise 90 degrees for pin 1 upper left.
+  package_reference: MSOP-8 MM only. Pins 5 to 8 grounded. No exposed pad.
+electrical:
+  current: 500 mA peak subject to thermal limits
+  enable: Active high
+  flag: Active low open collector
+  input_voltage: 2.5 to 12 V operating range, allow dropout above output
+  junction_temperature: -40 to +125 C
+  output_voltage: 3.3 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_msop_8_microchip_mic5216_3_3ymm
+lcsc_search: MIC5216-3.3YMM
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: MIC5216-3.3YMM
+name_proper: Microchip MIC5216-3.3YMM 3.3 V fixed low-dropout regulator with error
+  flag, MSOP-8
+name_readable: Microchip MIC5216-3.3YMM 3.3 V fixed low-dropout regulator with error
+  flag, MSOP-8
+name_readable_override: Microchip MIC5216-3.3YMM 3.3 V fixed low-dropout regulator
+  with error flag, MSOP-8
+name_short: Microchip MIC5216-3.3YMM 3.3 V fixed low-dropout regulator with error
+  flag, MSOP-8
+part_number_manufacturer: MIC5216-3.3YMM
+pins:
+  pin_1:
+    name: EN
+    number: '1'
+    type: input
+  pin_2:
+    name: IN
+    number: '2'
+    type: power_in
+  pin_3:
+    name: OUT
+    number: '3'
+    type: power_out
+  pin_4:
+    name: ~{FLG}
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+product_url: https://www.digikey.com/en/products/detail/microchip-technology/MIC5216-3-3YMM/1030522
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mic5216_3_3ymm
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: msop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_msop_8_microchip_mic5216_3_3ymm/working.yaml

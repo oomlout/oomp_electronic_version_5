@@ -1,0 +1,109 @@
+category: led
+category_name: LED
+datasheet_note: Cree CLD-CT1352.004 pp. 2, 4, 7, 10 via LCSC C620411, exact listing
+  photo. Alternative only. Legacy device description specifies incompatible CLV6A,
+  see queue/601_1100/evidence/724/excluded/.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/aed9ad9a9adaf22881808b5fcf22200c.pdf?productCode=C620411
+dimensions_mm:
+  body_length: 3.4
+  foot_length: 0.75
+  height: 2.8
+  lead_pitch: 1.0
+  lead_thickness: 0.2
+  lead_width: 0.6
+  length: 3.5
+  width: 3.4
+distributors:
+- key: jlcpcb
+  part_number: C620411
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C620411
+drawing_handoff:
+  assembly: Alternate only. Check lead tolerances, resistor currents and optical output
+    on a test assembly. Do not replace original footprints automatically. Observe
+    MSL 5a per p.10.
+  board_evidence: AirLift FeatherWing D3 and Shield D1 have identical BGR cathode
+    and RGB anode mapping. EAGLE refers to CLV6A-FKB-CK1P1G1BB7R3R3 with 5.5 span
+    and 1.8 pitch despite a 3.5 outline and 1.1 pitch. CLX6F outer leads offset 0.10
+    on existing boards, nominal width overlap 0.55.
+  dimensions: Page 7. 3.4 square, span 3.5, height 2.8, lead step 1.6, pitch 1.00,
+    blade 0.60, thickness 0.20, foot 0.75.
+  land_pattern: Derived lands, no manufacturer stencil provided. Use source 1.60 ×
+    0.70 copper and 2.966 row centres, align contacts to Cree 1.00 pitch. Verify stencil
+    and toe allowance.
+  marking: No visible print on C620411 photo. Pin 1 corner bevel in geometry per drawing.
+  model_reference: Dark top, white base and diffuse rounded square lens per C620411.
+    Lead bends, taper and lens radius illustrative. Separate reference image is a
+    CLX6A comparison only.
+  orientation: Top view with clipped pin 1 corner upper left. Blue cathode 1 anode
+    6, green 2 and 5, red 3 and 4. Rotate 90° CCW to source layout.
+  package_reference: CLX6F-FKC, six J leads and three separate dies. Candidate chosen
+    by drawing and circuit, exact fitted part unresolved.
+electrical:
+  forward_voltage: R 2.1 V typical at 15 mA, G 2.7 and B 3.0 V typical at 10 mA
+  interface: Independent RGB pairs, external current control per die
+  max_forward_current: Single colour at 25 °C only. R 50 mA, G 35 mA, B 35 mA.
+  operating_temperature: −40 to +85 °C
+  wavelength: R 619–624 nm, G 520–540 nm, B 460–480 nm
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_3535_rgb_independent_cree_led_clx6f_fkc_ck1n1d1bb7d3d3
+  symbol: OOMP_Custom:electronic_led_3535_rgb_independent_cree_led_clx6f_fkc_ck1n1d1bb7d3d3
+lcsc_search: 3535 led
+manufacturer: Cree LED
+manufacturers:
+- manufacturer: Cree LED
+  part_number: CLX6F-FKC-CK1N1D1BB7D3D3
+name_proper: Cree CLX6F-FKC-CK1N1D1BB7D3D3 3535 PLCC6 discrete RGB LED with independent
+  channels
+name_readable: Cree CLX6F-FKC-CK1N1D1BB7D3D3 3535 PLCC6 discrete RGB LED with independent
+  channels
+name_readable_override: Cree CLX6F-FKC-CK1N1D1BB7D3D3 3535 PLCC6 discrete RGB LED
+  with independent channels
+name_short: Cree CLX6F-FKC-CK1N1D1BB7D3D3 3535 PLCC6 discrete RGB LED with independent
+  channels
+part_number_jlcpcb: C620411
+part_number_manufacturer: CLX6F-FKC-CK1N1D1BB7D3D3
+pins:
+  pin_1:
+    name: BK
+    number: '1'
+    type: passive
+  pin_2:
+    name: GK
+    number: '2'
+    type: passive
+  pin_3:
+    name: RK
+    number: '3'
+    type: passive
+  pin_4:
+    name: RA
+    number: '4'
+    type: passive
+  pin_5:
+    name: GA
+    number: '5'
+    type: passive
+  pin_6:
+    name: BA
+    number: '6'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C620411.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: cree_led
+taxonomy_15: clx6f_fkc_ck1n1d1bb7d3d3
+taxonomy_2: led
+taxonomy_3: '3535'
+taxonomy_4: rgb
+taxonomy_5: independent
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_3535_rgb_independent_cree_led_clx6f_fkc_ck1n1d1bb7d3d3/working.yaml

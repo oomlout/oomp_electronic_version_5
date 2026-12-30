@@ -1,0 +1,97 @@
+category: transistor
+category_name: Transistor
+datasheet_note: onsemi FDMA1024NZ Oct 2017 Rev 2, device code and pinout p. 1, electrical
+  limits pp. 1–2 and MKT-UMLP6T drawing p. 7.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588927866448437248-C890891.pdf
+dimensions_mm:
+  height: 0.75
+  lead_pitch: 0.65
+  length: 2
+  width: 2
+distributors:
+- key: jlcpcb
+  part_number: C890891
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C890891
+drawing_handoff:
+  assembly: Verify both drain islands and the two independent gate drives. Check dissipation
+    with both channels on.
+  board_evidence: Rank 166. Rotate 180° vs Mini FET shield Q1–Q4. S1 and S2 grounded.
+    Eagle D1/D1_2 are both pin 6, D2/D2_2 both pin 3. No shared drain.
+  dimensions: 2.00 mm square, 0.75 ±0.05 mm high. Six 0.33 × 0.275 mm terminals at
+    0.65 mm pitch.
+  land_pattern: Page 7 land diagram. Six 0.42 mm square lands, opposed centres 1.83
+    mm. Two 0.80 × 1.00 mm drain islands, each shares its pin number with the associated
+    drain terminal.
+  marking: 024 per p. 1. C890891 photograph shows dot lower left and small code toward
+    the right. Exclude variable lines.
+  model_reference: Nominal drawing-based MicroFET. Drain cut-ins, edge contacts and
+    light index. Recess profile and finish illustrative.
+  orientation: Top view pin 1 S1 lower left. Left large drain connects to pin 6 D1
+    at upper left. Right large drain connects to pin 3 D2 at lower right.
+  package_reference: MicroFET 2×2, six peripheral contacts and two exposed drain contacts.
+electrical:
+  continuous_drain_current: 5 A per note 1a test board
+  drain_source_voltage: 20 V
+  gate_source_voltage: ±8 V
+  junction_temperature: -55 to +150 °C
+  on_resistance: 54 mΩ max at 4.5 V, 82 mΩ at 1.8 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_transistor_microfet_2_mm_x_2_mm_6_mosfet_dual_n_channel_enhancement_mode_20_volt_onsemi_fdma1024nz
+  symbol: OOMP_Custom:electronic_transistor_microfet_2_mm_x_2_mm_6_mosfet_dual_n_channel_enhancement_mode_20_volt_onsemi_fdma1024nz
+lcsc_search: FDMA1024NZ
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: FDMA1024NZ
+name_proper: onsemi FDMA1024NZ dual 20 V N-channel MOSFET, MicroFET 2 × 2 mm
+name_readable: onsemi FDMA1024NZ dual 20 V N-channel MOSFET, MicroFET 2 × 2 mm
+name_readable_override: onsemi FDMA1024NZ dual 20 V N-channel MOSFET, MicroFET 2 ×
+  2 mm
+name_short: onsemi FDMA1024NZ dual 20 V N-channel MOSFET, MicroFET 2 × 2 mm
+part_number_jlcpcb: C890891
+part_number_manufacturer: FDMA1024NZ
+pins:
+  pin_1:
+    name: S1
+    number: '1'
+    type: passive
+  pin_2:
+    name: G1
+    number: '2'
+    type: input
+  pin_3:
+    name: D2
+    number: '3'
+    type: passive
+  pin_4:
+    name: S2
+    number: '4'
+    type: passive
+  pin_5:
+    name: G2
+    number: '5'
+    type: input
+  pin_6:
+    name: D1
+    number: '6'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/onsemi-FDMA1024NZ/C890891
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: fdma1024nz
+taxonomy_2: transistor
+taxonomy_3: microfet_2_mm_x_2_mm_6
+taxonomy_4: mosfet
+taxonomy_5: dual_n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 20_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_microfet_2_mm_x_2_mm_6_mosfet_dual_n_channel_enhancement_mode_20_volt_onsemi_fdma1024nz/working.yaml

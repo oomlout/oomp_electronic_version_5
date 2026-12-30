@@ -1,0 +1,105 @@
+category: ic
+category_name: IC
+datasheet_note: TI INA237, pins p. 3, DGS order p. 36.
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/ina237.pdf
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.5
+  length: 4.9
+  width: 3
+distributors:
+- key: jlcpcb
+  part_number: C2864837
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2864837
+drawing_handoff:
+  assembly: Use a Kelvin connection to the external shunt and check its power rating.
+  board_evidence: Rank 296. Original 4.226 mm land row spacing and 0.25 mm widths.
+    A1 then A0 with IN+ last.
+  dimensions: 3 × 3 mm body, 0.5 mm pitch. Display span 4.9 mm and height 1.1 mm.
+  land_pattern: DGS10, 0.5 mm pitch MSOP equivalent.
+  marking: TI p. 36 fixes 237I. Orientation follows the usual DGS pin 1 lower-left
+    reading convention, photo C2864837 is indistinct.
+  model_reference: KiCad MSOP-10_3x3mm_P0.5mm nominal envelope. Index detail and placement
+    of any lettering illustrative.
+  orientation: A1 at pin 1 by the index. Count counterclockwise in top view.
+  package_reference: MSOP-10_3x3mm_P0.5mm. DGS10, 0.5 mm pitch MSOP equivalent.
+electrical:
+  common_mode: -0.3 to +85 V
+  interface: I²C, 16-bit ADC
+  supply_voltage: 2.7 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+  symbol: Sensor_Energy:INA237
+lcsc_search: INA237AIDGSR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: INA237AIDGSR
+name_proper: Texas Instruments INA237AIDGSR 85 V digital power monitor, VSSOP-10
+name_readable: Texas Instruments INA237AIDGSR 85 V digital power monitor, VSSOP-10
+name_readable_override: Texas Instruments INA237AIDGSR 85 V digital power monitor,
+  VSSOP-10
+name_short: Texas Instruments INA237AIDGSR 85 V digital power monitor, VSSOP-10
+part_number_jlcpcb: C2864837
+part_number_manufacturer: INA237AIDGSR
+pins:
+  pin_1:
+    name: A1
+    number: '1'
+    type: input
+  pin_10:
+    name: IN+
+    number: '10'
+    type: input
+  pin_2:
+    name: A0
+    number: '2'
+    type: input
+  pin_3:
+    name: ALERT
+    number: '3'
+    type: open_collector
+  pin_4:
+    name: SDA
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SCL
+    number: '5'
+    type: input
+  pin_6:
+    name: VS
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VBUS
+    number: '8'
+    type: input
+  pin_9:
+    name: IN-
+    number: '9'
+    type: input
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-INA237AIDGSR/C2864837
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: ina237aidgsr
+taxonomy_2: ic
+taxonomy_3: power_monitor
+taxonomy_4: external_shunt
+taxonomy_5: vssop_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_monitor_external_shunt_vssop_10_texas_instruments_ina237aidgsr/working.yaml

@@ -1,0 +1,81 @@
+category: inductor
+category_name: Inductor
+datasheet_note: Sumida CR75 pp. 1–3 via DigiKey. Page 2 stamp and electrical data,
+  p. 3 C carrier tape. The SparkFun 1 A variant does not establish this order.
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/977/CR75_Series.pdf
+dimensions_mm:
+  height: 5.0
+  length: 7.8
+  maximum_height: 5.5
+  maximum_length: 8.1
+  maximum_width: 7.3
+  terminal_width: 4.7
+  width: 7.0
+distributors: []
+drawing_handoff:
+  assembly: Hold board assignment. Rating 850 mA falls short of the 1 A variant label.
+    Verify fitted order, original lands, peak ripple current, JP4 setting, heat rise
+    and saturation margin.
+  board_evidence: Sunny Buddy L1 R90 NDUC-09739, 68UH-1A. P$1 SW from LT3652 pin 12
+    and P$2 SENSE to pin 10 and R1 0.22 Ω. JP4 allows sense adjustment.
+  dimensions: 7.8 ±0.3 by 7.0 ±0.3 by 5.0 ±0.5 mm. Contact span 4.7. Maximum envelope
+    8.1 × 7.3 × 5.5.
+  land_pattern: KiCad 3.00 × 5.50 centres ±2.50, overall 8.00 gap 2.00 per p. 1. Review
+    corner radii. Source board 1.75 × 4.70 centres 0 and 6.05, overall 7.80 gap 4.30.
+    Recenter at 3.025 before rotation and check solder area.
+  marking: Stamp 680K per p. 2. Ink, offset and orientation illustrative. DigiKey
+    series image shows winding construction only.
+  model_reference: Nominal outline, open wound drum. Winding turns, notches, ferrite
+    thicknesses and terminal folds illustrative. KiCad STEP absent locally.
+  orientation: Nonpolar. Rotate p. 1 by 90 degrees to put lands to left and right
+    for KiCad.
+  package_reference: Sumida CR75 SMD unshielded coil. Outline and land pattern p.
+    1.
+electrical:
+  dc_resistance: 0.28 Ω maximum at 20 °C
+  inductance: 68 µH ±10% at 2.52 MHz
+  rated_current: 0.85 A at 20 °C, lower of 10% inductance loss or 40 °C rise. No separate
+    saturation rating given.
+  self_resonant_frequency: 11 MHz typical
+  temperature: −40 to +100 °C including self-heating
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Inductor_SMD:L_Sumida_CR75
+  symbol: Device:L
+lcsc_search: cr75 68uH
+manufacturer: Sumida
+manufacturers:
+- manufacturer: Sumida
+  part_number: CR75NP-680KC
+name_proper: Sumida CR75NP-680KC 68 µH 850 mA unshielded power inductor
+name_readable: Sumida CR75NP-680KC 68 µH 850 mA unshielded power inductor
+name_readable_override: Sumida CR75NP-680KC 68 µH 850 mA unshielded power inductor
+name_short: Sumida CR75NP-680KC 68 µH 850 mA unshielded power inductor
+part_number_manufacturer: CR75NP-680KC
+pins:
+  pin_1:
+    name: L1
+    number: '1'
+    type: passive
+  pin_2:
+    name: L2
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/sumida-america-inc/CR75NP-680KC/1059630
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sumida
+taxonomy_15: cr75np_680kc
+taxonomy_2: inductor
+taxonomy_3: cr75
+taxonomy_4: surface_mount
+taxonomy_5: 68_micro_henry
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_cr75_surface_mount_68_micro_henry_sumida_cr75np_680kc/working.yaml

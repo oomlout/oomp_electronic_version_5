@@ -1,0 +1,136 @@
+category: ic
+category_name: IC
+datasheet_note: FTDI FT_000566 v1.4 via Mouser pp. 1–2, 7–8, 16 and 37–38. QFN tape
+  and reel 5000 selected. DigiKey 768-1130-2-ND from source, distributor page challenge
+  prevents independent SKU check.
+datasheet_url: https://www.mouser.com/datasheet/2/163/DS_FT230X-5395.pdf
+dimensions_mm:
+  exposed_pad: 2.1
+  height: 0.75
+  lead_pitch: 0.65
+  length: 4.0
+  width: 4.0
+distributors: []
+drawing_handoff:
+  assembly: Ground EP17. Review bypass, USB routing, CBUS configuration and reset
+    pulse from RTS. Recheck board mask and paste. 3V3OUT must be driven with 3V3 when
+    VCC is 3.3V.
+  board_evidence: MicroMod SNO IC1 IC-15930. 1/8/10 tied to 3.3V per p. 7. 2 RX, 3/13
+    ground, 6/7 USB +/-, 11 RXLED, 15 TX. 4/5/9/12/14 open. DTR is RTS# pin 16 to
+    C7. Reject automatic board match because TAB has no net, p. 7 requires GND.
+  dimensions: Fig. 9.3 4.0 square, height 0.70–0.80, paddle 2.00–2.15 square. 0.65
+    pitch.
+  land_pattern: KiCad 0.85 x 0.30 at ±1.95 and 2.10 EP. Source 0.70 x 0.35 at ±1.725
+    with 1.00 TAB and custom mask. Not interchangeable without layout review.
+  marking: P. 38 Fig. 9.4 FT230XQ below centre. Exclude logo, lot, date and revision.
+  model_reference: KiCad QFN16 4x4 0.75 high. EP 2.10. Index style approximate.
+  orientation: Pin 1 VCCIO upper left. STEP dot at (-1.4,+1.4). Figure 9.4 read horizontally.
+  package_reference: QFN-16 WQFN 4x4. Exclude tray FT230XQ-T, SSOP and full-handshake
+    FT231X.
+electrical:
+  io: 1.8–3.3 V nominal
+  serial: up to 3 Mbaud
+  supply: 3.3 or 5 V nominal
+  temperature: -40 to +85 C
+  usb: USB 2.0 full speed
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm
+  symbol: Interface_USB:FT230XQ
+lcsc_search: FT230XQ-R
+manufacturer: FTDI
+manufacturers:
+- manufacturer: FTDI
+  part_number: FT230XQ-R
+name_proper: FTDI FT230XQ-R USB to basic UART bridge, 3 Mbaud, QFN-16
+name_readable: FTDI FT230XQ-R USB to basic UART bridge, 3 Mbaud, QFN-16
+name_readable_override: FTDI FT230XQ-R USB to basic UART bridge, 3 Mbaud, QFN-16
+name_short: FTDI FT230XQ-R USB to basic UART bridge, 3 Mbaud, QFN-16
+part_number_manufacturer: FT230XQ-R
+pins:
+  pin_1:
+    name: VCCIO
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VCC
+    number: '10'
+    type: power_in
+  pin_11:
+    name: CBUS1
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: CBUS0
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: CBUS3
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: TXD
+    number: '15'
+    type: output
+  pin_16:
+    name: ~{RTS}
+    number: '16'
+    type: output
+  pin_17:
+    name: GND
+    number: '17'
+    type: power_in
+  pin_2:
+    name: RXD
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: ~{CTS}
+    number: '4'
+    type: input
+  pin_5:
+    name: CBUS2
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: USBDP
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: USBDM
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: 3V3OUT
+    number: '8'
+    type: power_out
+  pin_9:
+    name: ~{RESET}
+    number: '9'
+    type: input
+product_url: https://www.digikey.com/en/products/detail/ftdi-future-technology-devices-international-ltd/FT230XQ-R/3029142
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ftdi
+taxonomy_15: ft230xq_r
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_to_uart
+taxonomy_5: qfn_16_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_usb_to_uart_qfn_16_ep_ftdi_ft230xq_r/working.yaml

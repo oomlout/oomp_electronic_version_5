@@ -1,0 +1,139 @@
+category: ic
+category_name: IC
+datasheet_note: NXP PCA9546A Rev. 6 pp.1–5, 18 and 24. Ordering option and marking
+  p.2, distributor C149507.
+datasheet_url: https://www.nxp.com/docs/en/data-sheet/PCA9546A.pdf
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.65
+  length: 5.0
+  maximum_height: 1.1
+  overall_width_across_leads: 6.4
+  width: 4.4
+distributors:
+- key: jlcpcb
+  part_number: C149507
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C149507
+drawing_handoff:
+  assembly: Proposed NXP order for XCA9546A PW sites. Check VCCIO ≥2.3 V, bus pull-ups
+    on each segment, address straps and reset level before substitution.
+  board_evidence: Adafruit breakout U2 VCC and STEMMA QT U3 VCCIO both match all 16
+    functions including reset and A2 at 13. Input bus INPUTSCL/SDA or SCL_IO/SDA_IO
+    on 14/15. Four downstream SD/SC pairs on 4–7 and 9–12.
+  dimensions: Body 4.4 × 5 nominal, pitch 0.65, lead span 6.4 ±0.2, maximum height
+    1.1.
+  land_pattern: KiCad 1.475 × 0.4 lands on 5.725 rows. Compare NXP reflow pattern
+    p.24 before production. EAGLE uses 0.3048 × 0.9906 on 5.8356 rows at same pitch.
+  marking: PA9546A from Table 1 and C149507 first line. Rotate clockwise with package.
+    Omit production codes.
+  model_reference: KiCad TSSOP16 STEP as reviewed for Nexperia shift register. Typeface
+    and placement approximate.
+  orientation: Pin 1 A0 lower left as drawn p.18. Rotate clockwise to KiCad pad 1
+    at upper left. No exposed pad.
+  package_reference: NXP SOT403-1 TSSOP16. PCA9546APW,118 reel, tables 1 and 2.
+electrical:
+  function: Bidirectional switches. Any combination of four channels. Power-up or
+    active low reset deselects all channels.
+  i2c_address: 0x70 to 0x77 selected by A2:A0
+  i2c_clock_max_khz: 400
+  supply_voltage: 2.3 to 5.5 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_interface_4_channel_i2c_switch_tssop_16_nxp_pca9546apw_118
+lcsc_search: PCA9546APW,118
+manufacturer: NXP
+manufacturers:
+- manufacturer: NXP
+  part_number: PCA9546APW,118
+name_proper: NXP PCA9546APW,118 four-channel I²C switch with reset, TSSOP-16
+name_readable: NXP PCA9546APW,118 four-channel I²C switch with reset, TSSOP-16
+name_readable_override: NXP PCA9546APW,118 four-channel I²C switch with reset, TSSOP-16
+name_short: NXP PCA9546APW,118 four-channel I²C switch with reset, TSSOP-16
+part_number_jlcpcb: C149507
+part_number_manufacturer: PCA9546APW,118
+pins:
+  pin_1:
+    name: A0
+    number: '1'
+    type: input
+  pin_10:
+    name: SC2
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: SD3
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: SC3
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: A2
+    number: '13'
+    type: input
+  pin_14:
+    name: SCL
+    number: '14'
+    type: input
+  pin_15:
+    name: SDA
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: VDD
+    number: '16'
+    type: power_in
+  pin_2:
+    name: A1
+    number: '2'
+    type: input
+  pin_3:
+    name: ~{RESET}
+    number: '3'
+    type: input
+  pin_4:
+    name: SD0
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SC0
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SD1
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: SC1
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VSS
+    number: '8'
+    type: power_in
+  pin_9:
+    name: SD2
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C149507.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nxp
+taxonomy_15: pca9546apw_118
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: 4_channel_i2c_switch
+taxonomy_5: tssop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_4_channel_i2c_switch_tssop_16_nxp_pca9546apw_118/working.yaml

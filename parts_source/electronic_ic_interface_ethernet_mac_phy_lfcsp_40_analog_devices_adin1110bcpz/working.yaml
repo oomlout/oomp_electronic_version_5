@@ -1,0 +1,250 @@
+category: ic
+category_name: IC
+datasheet_note: Analog Devices ADIN1110 Rev C pp. 9–11 Table 8 and p. 108 Fig. 33.
+  BCPZ order per C7453646. Board photo identifies ADIN1110 only. CCPZ is a different
+  temperature grade.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adin1110.pdf
+dimensions_mm:
+  exposed_pad_length: 3.5
+  exposed_pad_width: 3.5
+  height: 0.75
+  length: 6.0
+  maximum_height: 0.8
+  pitch: 0.5
+  standoff: 0.02
+  terminal_length: 0.4
+  terminal_width: 0.25
+  width: 6.0
+distributors:
+- key: jlcpcb
+  part_number: C7453646
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C7453646
+drawing_handoff:
+  assembly: Confirm B versus C temperature grade and packing before assignment. Verify
+    straps, line termination, reset and EP grounding.
+  board_evidence: SparkFun MicroMod single pair Ethernet COM-19038 U1 IC-16335 R180.
+    Pads 1–40 match by number, EP net GND. 3.3 V analog and I/O rails. R24 and R10
+    pull 25 and 26 up via 1.5 kΩ. TEST2 and DNC open. Y1 25 MHz C5/C6 10 pF. C18 0.1
+    µF on 19, C19 1 µF on 20. Pin 23 feeds 24 at 1.1 V with C11 0.68 µF and C15 0.1
+    µF.
+  dimensions: 6.00 ±0.10 square × 0.75 ±0.05 mm. EP 3.50 ±0.10 square. Leads 0.25
+    × 0.40 on 0.50 pitch, 0.203 thick ref.
+  land_pattern: KiCad 0.85 × 0.25 at ±2.95 and EP 3.50. EAGLE 0.80 × 0.2846 at ±3.00
+    and EP 3.60. Ground EP and check 4 × 4 thermal via array and paste.
+  marking: SparkFun COM-19038 U1 rotated 180 degrees. Only ADIN over 1110 legible
+    with confidence. Omit grade, suffix and production codes.
+  model_reference: Use CP-40-29 Fig. 33 for geometry. Matching KiCad VQFN footprint
+    has no local STEP.
+  orientation: SDI 1 upper left. Ten pins per side counterclockwise. Ground EP 41.
+    Pin 31 low allows 1.0/2.4 Vpp, high 1.0 only. Pin 33 low enters software powerdown
+    after reset.
+  package_reference: CP-40-29 LFCSP-40 with exposed pad. Table 8 and Fig. 33.
+electrical:
+  avdd: 1.8 to 3.3 V, use 3.3 V for 2.4 Vpp
+  interface: SPI, 10BASE-T1L
+  reset: Hold low for more than 10 µs
+  temperature: −40 to +85 °C
+  test: Pull TEST1 up to VDDIO via 1.5 kΩ. Leave TEST2 and all DNC open.
+  vddio: 1.8, 2.5 or 3.3 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:VQFN-40-1EP_6x6mm_P0.5mm_EP3.5x3.5mm
+  symbol: OOMP_Custom:electronic_ic_interface_ethernet_mac_phy_lfcsp_40_analog_devices_adin1110bcpz
+lcsc_search: ADIN1110BCPZ
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: ADIN1110BCPZ
+name_proper: Analog Devices ADIN1110BCPZ single-pair 10BASE-T1L Ethernet MAC-PHY,
+  LFCSP-40
+name_readable: Analog Devices ADIN1110BCPZ single-pair 10BASE-T1L Ethernet MAC-PHY,
+  LFCSP-40
+name_readable_override: Analog Devices ADIN1110BCPZ single-pair 10BASE-T1L Ethernet
+  MAC-PHY, LFCSP-40
+name_short: Analog Devices ADIN1110BCPZ single-pair 10BASE-T1L Ethernet MAC-PHY, LFCSP-40
+part_number_jlcpcb: C7453646
+part_number_manufacturer: ADIN1110BCPZ
+pins:
+  pin_1:
+    name: SDI
+    number: '1'
+    type: input
+  pin_10:
+    name: DNC
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: DNC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: TXN
+    number: '12'
+    type: output
+  pin_13:
+    name: RXN
+    number: '13'
+    type: input
+  pin_14:
+    name: RXP
+    number: '14'
+    type: input
+  pin_15:
+    name: TXP
+    number: '15'
+    type: output
+  pin_16:
+    name: AVDD_H
+    number: '16'
+    type: power_in
+  pin_17:
+    name: AVDD_H
+    number: '17'
+    type: power_in
+  pin_18:
+    name: DNC
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: CEXT_2
+    number: '19'
+    type: passive
+  pin_2:
+    name: SDO/SPI_CFG0
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: CEXT_3
+    number: '20'
+    type: passive
+  pin_21:
+    name: DNC
+    number: '21'
+    type: no_connect
+  pin_22:
+    name: AVDD_L
+    number: '22'
+    type: power_in
+  pin_23:
+    name: DLDO_1P1
+    number: '23'
+    type: power_out
+  pin_24:
+    name: DVDD_1P1
+    number: '24'
+    type: power_in
+  pin_25:
+    name: ~{INT}
+    number: '25'
+    type: open_collector
+  pin_26:
+    name: TEST1
+    number: '26'
+    type: input
+  pin_27:
+    name: TEST2
+    number: '27'
+    type: no_connect
+  pin_28:
+    name: DNC
+    number: '28'
+    type: no_connect
+  pin_29:
+    name: ~{CS}
+    number: '29'
+    type: input
+  pin_3:
+    name: LED_0
+    number: '3'
+    type: output
+  pin_30:
+    name: TS_TIMER/MS_SEL
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: ~{TX2P4_EN}
+    number: '31'
+    type: input
+  pin_32:
+    name: DNC
+    number: '32'
+    type: no_connect
+  pin_33:
+    name: ~{SWPD_EN}
+    number: '33'
+    type: input
+  pin_34:
+    name: DNC
+    number: '34'
+    type: no_connect
+  pin_35:
+    name: VDDIO
+    number: '35'
+    type: power_in
+  pin_36:
+    name: DNC
+    number: '36'
+    type: no_connect
+  pin_37:
+    name: SPI_CFG1
+    number: '37'
+    type: input
+  pin_38:
+    name: SCLK
+    number: '38'
+    type: input
+  pin_39:
+    name: DNC
+    number: '39'
+    type: no_connect
+  pin_4:
+    name: LINK_ST
+    number: '4'
+    type: output
+  pin_40:
+    name: TS_CAPT
+    number: '40'
+    type: input
+  pin_41:
+    name: GND
+    number: '41'
+    type: power_in
+  pin_5:
+    name: ~{RESET}
+    number: '5'
+    type: input
+  pin_6:
+    name: LED_1
+    number: '6'
+    type: output
+  pin_7:
+    name: CLK25_REF
+    number: '7'
+    type: output
+  pin_8:
+    name: XTAL_I/CLK_IN
+    number: '8'
+    type: input
+  pin_9:
+    name: XTAL_O
+    number: '9'
+    type: output
+product_url: https://www.lcsc.com/product-detail/C7453646.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: adin1110bcpz
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: ethernet_mac_phy
+taxonomy_5: lfcsp_40
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_ethernet_mac_phy_lfcsp_40_analog_devices_adin1110bcpz/working.yaml

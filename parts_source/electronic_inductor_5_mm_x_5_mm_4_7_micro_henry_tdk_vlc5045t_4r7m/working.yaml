@@ -1,0 +1,86 @@
+category: inductor
+category_name: Inductor
+datasheet_note: TDK e531_vlc5045 20090308 p. 1 exact 4R7M row. Use TDK maximum resistance
+  and lower current limit. https://www.digikey.co.uk/en/products/detail/tdk/VLC5045T-4R7M/2465283
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588947874998992896-C307826.pdf
+dimensions_mm:
+  height: 4.5
+  length: 5.0
+  maximum_height: 4.5
+  maximum_length: 5.3
+  maximum_width: 5.2
+  width: 5.0
+distributors:
+- key: jlcpcb
+  part_number: C307826
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C307826
+- key: digikey
+  part_number: 445-6526-1-ND
+  title: DigiKey
+  url: https://www.digikey.com/en/products/result?keywords=445-6526-1-ND
+drawing_handoff:
+  assembly: Obsolete per DigiKey. Confirm sourcing before build. Source lands 2.54
+    × 5.0 at ±2.096 vs TDK ±1.6. Check end coverage, startup, hot RMS and saturation
+    limits.
+  board_evidence: Rank 963 Adafruit Qualia driver L2 marked 4.7uH (445-6526-1-ND).
+    P$1 to U2 SW, P$2 VFB output. DigiKey 2465283 alias 445-6526-1 confirms order.
+  dimensions: X 5.0 +0.3/−0.1, Y 5.0 ±0.2, maximum height 4.5. Round drum with edge
+    contacts.
+  land_pattern: TDK p. 1. Outer extent ±2.65 from 3.9 centres of 1.4 strips. Gap 1.1,
+    length 5, inner straight 3.8. Approximate 0.70 × 0.60 corner cuts by 0.65 chamfers.
+  marking: C307826 front photo clearly shows 4R7 in white under white sector. Orientation
+    as TDK p. 1 family illustration.
+  model_reference: Reuse VLC5045T-6R8M family geometry. White sector, lettering and
+    metal tabs approximate.
+  orientation: Nonpolar, terminal 1 to left. Photo shows white sector above value.
+  package_reference: TDK shielded wound VLC5045. Suffix M ±20%.
+electrical:
+  dc_resistance: 28 mΩ typical, 34 mΩ maximum
+  inductance: 4.7 µH ±20% at 100 kHz
+  rated_current: 3.3 A at 30% inductance drop, 3.2 A typical at 40 °C rise. Use lower
+    limit.
+  temperature: −40 to +105 °C including self-heating
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_5_mm_x_5_mm_4_7_micro_henry_tdk_vlc5045t_4r7m
+  symbol: Device:L
+lcsc_search: 5_mm_x_5_mm 4.7uH
+manufacturer: TDK
+manufacturers:
+- manufacturer: TDK
+  part_number: VLC5045T-4R7M
+name_proper: TDK VLC5045T-4R7M 4.7 µH shielded power inductor, 5 × 5 mm
+name_readable: TDK VLC5045T-4R7M 4.7 µH shielded power inductor, 5 × 5 mm
+name_readable_override: TDK VLC5045T-4R7M 4.7 µH shielded power inductor, 5 × 5 mm
+name_short: TDK VLC5045T-4R7M 4.7 µH shielded power inductor, 5 × 5 mm
+part_number_digikey: 445-6526-1-ND
+part_number_jlcpcb: C307826
+part_number_manufacturer: VLC5045T-4R7M
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C307826.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: tdk
+taxonomy_15: vlc5045t_4r7m
+taxonomy_2: inductor
+taxonomy_3: 5_mm_x_5_mm
+taxonomy_4: 4_7_micro_henry
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_5_mm_x_5_mm_4_7_micro_henry_tdk_vlc5045t_4r7m/working.yaml

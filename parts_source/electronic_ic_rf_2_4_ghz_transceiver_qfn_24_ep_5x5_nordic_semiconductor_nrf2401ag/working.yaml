@@ -1,0 +1,174 @@
+category: ic
+category_name: IC
+datasheet_note: Nordic nRF2401A Rev 1.0 Dec 2004 pp.1–5, 33–35. Lead-free NRF2401AG
+  per Table 2 and SparkFun WRL-00152 and WRL-00153 board photos.
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/523/NRF2401A_Rev1.0_12-23-04.pdf
+dimensions_mm:
+  exposed_pad_max: 3.67
+  exposed_pad_min: 3.47
+  exposed_pad_nominal: 3.57
+  height: 0.9
+  length: 5.0
+  maximum_height: 0.9
+  pitch: 0.65
+  width: 5.0
+distributors: []
+drawing_handoff:
+  assembly: Check paddle grounding and stencil separately before migrating either
+    board. Review RF ground vias, matching network, crystal load, supply and availability
+    of legacy parts.
+  board_evidence: SparkFun chip and trace antenna U1s agree on all numbered leads.
+    CLK2, DR2 and DOUT2 unused. PWR_UP tied high. EAGLE MLP-24 uses 0.6096 × 0.3048
+    copper at ±2.4008 and ground on 1 mm square pad 0.
+  dimensions: 5 × 5 mm, 0.65 pitch, 0.80–0.90 high, 3.57 ±0.10 exposed die attach.
+    Leads 0.3 × 0.4 typical.
+  land_pattern: Official pad 1 at −2.4375,−1.625, lands 0.825 × 0.25, segmented paste
+    on 3.6 square pad 25. Nordic Table 3 does not assign a net to the paddle.
+  marking: WRL-00152 and WRL-00153 photos show NRF over 2401AG with index upper left.
+    Omit separate B and final trace line.
+  model_reference: Fig.3 at 0.90 max, 3.57 pad. KiCad STEP lacks face colours. Corner
+    profile and letter placement approximate.
+  orientation: Follow Fig.2 top view, CE upper left, count down left. DVDD decoupling
+    output, separate VSS_PA. EP extra pad 25, passive pending layout review.
+  package_reference: Nordic NRF2401AG matt tin green punch QFN24 per Fig.3, Table
+    2.
+electrical:
+  interface: 3-wire synchronous, active-high CS for configuration
+  iref_resistor_kohm: 22
+  radio: 2.4 GHz GFSK, up to 1 Mb/s, 0 dBm maximum output
+  supply_max_v: 3.6
+  supply_min_v: 1.9
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_5x5mm_P0.65mm_EP3.6x3.6mm
+  symbol: OOMP_Custom:electronic_ic_rf_2_4_ghz_transceiver_qfn_24_ep_5x5_nordic_semiconductor_nrf2401ag
+lcsc_search: NRF2401AG
+manufacturer: Nordic Semiconductor
+manufacturers:
+- manufacturer: Nordic Semiconductor
+  part_number: NRF2401AG
+name_proper: Nordic Semiconductor nRF2401AG 2.4 GHz GFSK transceiver, QFN-24
+name_readable: Nordic Semiconductor nRF2401AG 2.4 GHz GFSK transceiver, QFN-24
+name_readable_override: Nordic Semiconductor nRF2401AG 2.4 GHz GFSK transceiver, QFN-24
+name_short: Nordic Semiconductor nRF2401AG 2.4 GHz GFSK transceiver, QFN-24
+part_number_manufacturer: NRF2401AG
+pins:
+  pin_1:
+    name: CE
+    number: '1'
+    type: input
+  pin_10:
+    name: VSS
+    number: '10'
+    type: power_in
+  pin_11:
+    name: XC2
+    number: '11'
+    type: output
+  pin_12:
+    name: XC1
+    number: '12'
+    type: input
+  pin_13:
+    name: VDD_PA
+    number: '13'
+    type: power_out
+  pin_14:
+    name: ANT1
+    number: '14'
+    type: passive
+  pin_15:
+    name: ANT2
+    number: '15'
+    type: passive
+  pin_16:
+    name: VSS_PA
+    number: '16'
+    type: power_in
+  pin_17:
+    name: VDD
+    number: '17'
+    type: power_in
+  pin_18:
+    name: VSS
+    number: '18'
+    type: power_in
+  pin_19:
+    name: IREF
+    number: '19'
+    type: input
+  pin_2:
+    name: DR2
+    number: '2'
+    type: output
+  pin_20:
+    name: VSS
+    number: '20'
+    type: power_in
+  pin_21:
+    name: VDD
+    number: '21'
+    type: power_in
+  pin_22:
+    name: VSS
+    number: '22'
+    type: power_in
+  pin_23:
+    name: PWR_UP
+    number: '23'
+    type: input
+  pin_24:
+    name: VDD
+    number: '24'
+    type: power_in
+  pin_25:
+    name: EP
+    number: '25'
+    type: passive
+  pin_3:
+    name: CLK2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: DOUT2
+    number: '4'
+    type: output
+  pin_5:
+    name: CS
+    number: '5'
+    type: input
+  pin_6:
+    name: DR1
+    number: '6'
+    type: output
+  pin_7:
+    name: CLK1
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: DATA
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: DVDD
+    number: '9'
+    type: power_out
+product_url: https://www.digikey.com/en/products/detail/nordic-semiconductor-asa/NRF2401AG/4691772
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nordic_semiconductor
+taxonomy_15: nrf2401ag
+taxonomy_2: ic
+taxonomy_3: rf
+taxonomy_4: 2_4_ghz_transceiver
+taxonomy_5: qfn_24_ep_5x5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_rf_2_4_ghz_transceiver_qfn_24_ep_5x5_nordic_semiconductor_nrf2401ag/working.yaml

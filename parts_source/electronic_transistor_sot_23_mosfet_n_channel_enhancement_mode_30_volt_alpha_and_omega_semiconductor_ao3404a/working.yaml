@@ -1,0 +1,78 @@
+category: transistor
+category_name: Transistor
+datasheet_note: AO3404A Rev 5.1 July 2023 pp. 1–2. See separate AOS PD-00661 C and
+  PO-00001 N in queue/301_600/evidence/405 for marking and package.
+datasheet_url: https://www.aosmd.com/sites/default/files/res/datasheets/AO3404A.pdf
+dimensions_mm:
+  body_width: 1.6
+  height: 1.1
+  lead_pitch: 0.95
+  length: 2.8
+  width: 2.9
+distributors: []
+drawing_handoff:
+  assembly: Check thermal area and VIN current limiting before fitting. Check gate
+    drive, source-drain direction and turn-on state.
+  board_evidence: SparkFun Q3 TRAN-12988 explicitly AO3404A. G N$12, S GND, D VIN.
+    Source 0.8 x 0.9 on 2.1 row pitch. Pin order agrees after rotation.
+  dimensions: PO-00001 N p. 1 nominal mould length 2.9 and width 1.6. Span 2.8. Height
+    0.85–1.25, 1.1 for display.
+  land_pattern: PO-00001 N recommends 0.8 square on 2.4 row pitch. KiCad 1.475 x 0.6
+    on 1.875. Both 0.95 pin pitch. Review stencil.
+  marking: X4 per PD-00661 C p. 1, queue/301_600/evidence/405/marking.pdf. Rotate
+    clockwise with the part. Omit year/week, assembly site and lot.
+  model_reference: KiCad SOT-23, scaled to nominal span and length. Gate and source
+    left. Text centred for illustration.
+  orientation: Data sheet top view G then S below, D above. Turn clockwise for KiCad
+    G top left, S lower left, D right.
+  package_reference: AOS SOT23. Exclude AO3404AL despite same fixed code.
+electrical:
+  continuous_drain_current: 5.8 A at 25 C, 10 V gate, under datasheet conditions
+  drain_source_voltage: 30 V
+  gate_source_voltage: ±20 V
+  on_resistance: 25 mΩ max at 10 V, 35 mΩ max at 4.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: Transistor_FET:Q_NMOS_GSD
+lcsc_search: AO3404A
+manufacturer: Alpha & Omega Semiconductor
+manufacturers:
+- manufacturer: Alpha & Omega Semiconductor
+  part_number: AO3404A
+name_proper: Alpha & Omega AO3404A 30 V N-channel MOSFET, SOT-23
+name_readable: Alpha & Omega AO3404A 30 V N-channel MOSFET, SOT-23
+name_readable_override: Alpha & Omega AO3404A 30 V N-channel MOSFET, SOT-23
+name_short: Alpha & Omega AO3404A 30 V N-channel MOSFET, SOT-23
+part_number_manufacturer: AO3404A
+pins:
+  pin_1:
+    name: G
+    number: '1'
+    type: input
+  pin_2:
+    name: S
+    number: '2'
+    type: passive
+  pin_3:
+    name: D
+    number: '3'
+    type: passive
+product_url: https://www.aosmd.com/products/mosfets/low-voltage-mosfets-12v-30v/ao3404a
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: alpha_and_omega_semiconductor
+taxonomy_15: ao3404a
+taxonomy_2: transistor
+taxonomy_3: sot_23
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_ao3404a/working.yaml

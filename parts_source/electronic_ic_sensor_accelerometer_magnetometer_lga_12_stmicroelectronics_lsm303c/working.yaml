@@ -1,0 +1,119 @@
+category: ic
+category_name: IC
+datasheet_note: ST DocID024975 Rev 2 June 2014 pp. 1, 9-10, 50-51, tables 1, 2, 93
+  and figure 15.
+datasheet_url: https://www.st.com/resource/en/datasheet/lsm303c.pdf
+dimensions_mm:
+  height: 1
+  land_length: 0.275
+  land_width: 0.25
+  lead_pitch: 0.5
+  length: 2
+  width: 2
+distributors: []
+drawing_handoff:
+  assembly: Check orientation against both sensor frames. Fit 100 nF at pin 5. Keep
+    magnetic material clear and review CS levels for interface selection.
+  board_evidence: SparkFun IC-12557 matches all 12 contacts including C1 on 5 and
+    grounds 6 and 8. Source 1.50 mm row spacing differs by 0.025 mm. Packing unknown.
+  dimensions: 2 x 2 mm body, height 1.00 mm maximum. 0.5 pitch, 0.275 x 0.25 contacts.
+  land_pattern: KiCad 0.375 x 0.35 lands on 1.525 mm opposing centres. Check wetting,
+    mask and stencil against ST guidance.
+  marking: Index only. BOB-13303 photo 13303-01.jpg in queue/301_600/evidence/469/photo.jpg
+    shows print but no confirmed fixed code. Omit all text pending evidence.
+  model_reference: KiCad LGA-12 2 x 2 at 0.5 pitch. Scale Z from 1.025 to 1.00 mm
+    for maximum envelope.
+  orientation: Top view index at pin 1 SCL/SPC. Figure 2 pin mapping is bottom view.
+    Use separate top-view axis diagrams.
+  package_reference: ST 8487209_A LGA-12. LSM303C tray per table 1.
+electrical:
+  interface: I2C or 3-wire SPI
+  packaging: Tray
+  sensing: 16-bit, ±2/4/8 g and ±16 gauss
+  supply: 1.9 to 3.6 V
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:LGA-12_2x2mm_P0.5mm
+  symbol: Sensor_Motion:LSM303C
+lcsc_search: LSM303C
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: LSM303C
+name_proper: STMicroelectronics LSM303C three-axis accelerometer and three-axis magnetometer,
+  LGA-12
+name_readable: STMicroelectronics LSM303C three-axis accelerometer and three-axis
+  magnetometer, LGA-12
+name_readable_override: STMicroelectronics LSM303C three-axis accelerometer and three-axis
+  magnetometer, LGA-12
+name_short: STMicroelectronics LSM303C three-axis accelerometer and three-axis magnetometer,
+  LGA-12
+part_number_manufacturer: LSM303C
+pins:
+  pin_1:
+    name: SCL/SPC
+    number: '1'
+    type: input
+  pin_10:
+    name: VDDIO
+    number: '10'
+    type: power_in
+  pin_11:
+    name: DRDY_MAG
+    number: '11'
+    type: output
+  pin_12:
+    name: INT_XL
+    number: '12'
+    type: output
+  pin_2:
+    name: CS_XL
+    number: '2'
+    type: input
+  pin_3:
+    name: CS_MAG
+    number: '3'
+    type: input
+  pin_4:
+    name: SDA/SDI/SDO
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: C1
+    number: '5'
+    type: passive
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: INT_MAG
+    number: '7'
+    type: output
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: VDD
+    number: '9'
+    type: power_in
+product_url: https://www.st.com/en/mems-and-sensors/lsm303c.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: lsm303c
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer_magnetometer
+taxonomy_5: lga_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_accelerometer_magnetometer_lga_12_stmicroelectronics_lsm303c/working.yaml

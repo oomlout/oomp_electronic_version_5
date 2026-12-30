@@ -1,0 +1,123 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI ZHCSFB9B, Chinese edition of SLVSC58. Order, connections and marking
+  pp. 3, 34. RNM0015A outline, board layout and stencil pp. 38–40.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps63070
+dimensions_mm:
+  height: 0.9
+  lead_pitch: 0.5
+  length: 2.5
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C109322
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C109322
+drawing_handoff:
+  assembly: Keep switching paths short and respect L1/L2 ordering. Decouple VAUX without
+    external load. Confirm PS/SYNC state, FB divider, grounding and thermal layout.
+  board_evidence: Rank 111. Both boards combine 7/8 and 12/13 and use the same 13
+    pad positions. Review legacy FB2 and VSEL strapped low. Enable pin 14 is active
+    high despite active-low label on a historical net.
+  dimensions: 2.50 × 3.00 mm, height 0.8 to 1.0 mm and 0.50 mm pitch.
+  land_pattern: TI pp. 39–40. Pins 7 and 8 share land 78, pins 12 and 13 share 1213.
+    Use 0.05 mm copper overhang on mask-defined 7 through 13, split paste on L1, L2
+    and PGND. Check square corner approximation, mask web and stencil with fab.
+  marking: TI table 5 and order addendum p. 34 specify 3070 for the adjustable device
+    without discharge. Font and placement illustrative.
+  model_reference: TI RNM0015A nominal outline with paired VIN and VOUT metal and
+    three long power terminals. End radii simplified.
+  orientation: Pin 1 PS/SYNC upper left and pin 15 VSEL above it. L1 above L2.
+  package_reference: RNM 15 terminals with two common power pairs, 13 continuous lands.
+electrical:
+  input_voltage: 2 to 16 V
+  junction_temperature: -40 to 125 °C
+  output_voltage: 2.5 to 9 V adjustable
+  switch_current: 3.6 A typical, not load rating
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_boost_converter_vqfn_hr_15_texas_instruments_tps63070rnmr
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_boost_converter_vqfn_hr_15_texas_instruments_tps63070rnmr
+lcsc_search: TPS63070RNMR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS63070RNMR
+name_proper: Texas Instruments TPS63070RNMR adjustable buck-boost converter, VQFN-HR-15
+name_readable: Texas Instruments TPS63070RNMR adjustable buck-boost converter, VQFN-HR-15
+name_readable_override: Texas Instruments TPS63070RNMR adjustable buck-boost converter,
+  VQFN-HR-15
+name_short: Texas Instruments TPS63070RNMR adjustable buck-boost converter, VQFN-HR-15
+part_number_jlcpcb: C109322
+part_number_manufacturer: TPS63070RNMR
+pins:
+  pin_1:
+    name: PS/SYNC
+    number: '1'
+    type: input
+  pin_10:
+    name: PGND
+    number: '10'
+    type: power_in
+  pin_11:
+    name: L1
+    number: '11'
+    type: passive
+  pin_1213:
+    name: VIN
+    number: '1213'
+    type: power_in
+  pin_14:
+    name: EN
+    number: '14'
+    type: input
+  pin_15:
+    name: VSEL
+    number: '15'
+    type: input
+  pin_2:
+    name: PG
+    number: '2'
+    type: open_collector
+  pin_3:
+    name: VAUX
+    number: '3'
+    type: power_out
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: FB
+    number: '5'
+    type: input
+  pin_6:
+    name: FB2
+    number: '6'
+    type: open_collector
+  pin_78:
+    name: VOUT
+    number: '78'
+    type: power_out
+  pin_9:
+    name: L2
+    number: '9'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS63070RNMR/C109322
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps63070rnmr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_boost_converter
+taxonomy_5: vqfn_hr_15
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_boost_converter_vqfn_hr_15_texas_instruments_tps63070rnmr/working.yaml

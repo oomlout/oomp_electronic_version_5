@@ -1,0 +1,127 @@
+category: ic
+category_name: IC
+datasheet_note: Atmel 9596C pp. 2, 4, 6, 22, 24, 26 and 28. Adafruit 1362 https://cdn-shop.adafruit.com/970x728/1362-10.jpg
+  saved as queue/301_600/evidence/505/photo.jpg.
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-9596-AT42-QTouch-BSW-AT42QT1070_Datasheet.pdf
+dimensions_mm:
+  body_width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  length: 6.0
+  width: 8.7
+distributors: []
+drawing_handoff:
+  assembly: Set MODE before power-up. Check pull-ups, LED current, bypass and sensor
+    routing. Use guard behaviour on KEY0.
+  board_evidence: Adafruit IC1 standalone. 1, 2 and 4 high, 14 ground. 3 guard output,
+    5–8 outputs 4–1 sink LEDs. 9–13 via R5–R1 to keys 4–0. Guard is not a fifth independent
+    key.
+  dimensions: 14S1 mould 3.80–4.00 × 8.55–8.75, overall span 5.80–6.20. Height 1.35–1.75.
+    Pitch 1.27 mm.
+  land_pattern: 0.60 × 1.95 at 4.95 row centres vs Adafruit 0.60 × 2.20 at 5.20. Same
+    pitch, rotated. No EP.
+  marking: P. 26 allows two legends. Adafruit 1362-10 shows ATMEL above QT1070 1R5.
+    Retain this observed revision. Omit origin, trace and date fields.
+  model_reference: KiCad SOIC-14, maximum height. Dot, lead bends and print positions
+    illustrative.
+  orientation: Top with pin 1 at lower left of readable mark. Rotate to match KiCad
+    index.
+  package_reference: SSU SOIC 14S1 150 mil. Exclude 20-pin VQFN.
+electrical:
+  channels: Up to seven I2C keys or four standalone keys plus fixed guard
+  load: 1 to 30 pF per key
+  supply: 1.8 to 5.5 V
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+  symbol: Sensor_Touch:AT42QT1070-S
+lcsc_search: AT42QT1070-SSU
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: AT42QT1070-SSU
+name_proper: Microchip Atmel AT42QT1070-SSU 7-channel QTouch capacitive touch controller,
+  SOIC-14
+name_readable: Microchip Atmel AT42QT1070-SSU 7-channel QTouch capacitive touch controller,
+  SOIC-14
+name_readable_override: Microchip Atmel AT42QT1070-SSU 7-channel QTouch capacitive
+  touch controller, SOIC-14
+name_short: Microchip Atmel AT42QT1070-SSU 7-channel QTouch capacitive touch controller,
+  SOIC-14
+part_number_manufacturer: AT42QT1070-SSU
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_10:
+    name: KEY3
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: KEY2
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: KEY1
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: KEY0
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: VSS
+    number: '14'
+    type: power_in
+  pin_2:
+    name: MODE
+    number: '2'
+    type: input
+  pin_3:
+    name: SDA/OUT0
+    number: '3'
+    type: open_collector
+  pin_4:
+    name: ~{RESET}
+    number: '4'
+    type: input
+  pin_5:
+    name: ~{CHANGE}/OUT4
+    number: '5'
+    type: open_collector
+  pin_6:
+    name: SCL/OUT3
+    number: '6'
+    type: open_collector
+  pin_7:
+    name: OUT2/KEY6
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: OUT1/KEY5
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: KEY4
+    number: '9'
+    type: bidirectional
+product_url: https://www.microchip.com/en-us/product/AT42QT1070
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: at42qt1070_ssu
+taxonomy_2: ic
+taxonomy_3: capacitive_touch_controller
+taxonomy_4: 7_channel
+taxonomy_5: soic_14
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_capacitive_touch_controller_7_channel_soic_14_microchip_at42qt1070_ssu/working.yaml

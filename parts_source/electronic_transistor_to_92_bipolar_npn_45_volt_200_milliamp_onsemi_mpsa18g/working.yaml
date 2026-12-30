@@ -1,0 +1,82 @@
+category: transistor
+category_name: Transistor
+datasheet_note: onsemi MPSA18/D Rev. 4 pp. 2 and 6. MPSA18G straight lead bulk in
+  the family sheet hosted with the bent lead order.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590907450675572736-C20416493.pdf
+dimensions_mm:
+  body_height: 4.8
+  height: 17.5
+  lead_length: 12.7
+  lead_pitch: 1.27
+  length: 4.8
+  width: 3.7
+distributors: []
+drawing_handoff:
+  assembly: Support leads when bending. Verify clearances and transistor voltage at
+    each node before populating the high-voltage circuit.
+  board_evidence: Rank 185 SparkFun Geiger Counter Q2 and Q4 specify MPSA18 with EBC
+    assignment. Manufacturer and supply form unspecified. Selected onsemi bulk order
+    requires lead forming.
+  dimensions: Nominal 4.8 × 3.7 × 4.8 mm body with minimum 12.7 mm leads. Drawing
+    controls limits.
+  land_pattern: Staggered Q2 and Q4 pattern from SparkFun. 0.8128 mm finished holes
+    vs 0.731 mm maximum lead diagonal. Base offset 1.905 mm behind E and C.
+  marking: Fixed MPS over A18 on the flat front per p. 2. Solid lettering on the model.
+    Omit AYWW and variable microdots. Top blank.
+  model_reference: Round-back TO-92 body, straight leads before forming and front-face
+    letters. Case contour, ink and edge breaks illustrative.
+  orientation: Flat face forward, leads downward, E B C from left. Base bends away
+    from lettering.
+  package_reference: TO-92 Case 29-11 style 1, straight leads. Form the centre lead
+    for the staggered board.
+electrical:
+  collector_current: 200 mA continuous maximum
+  power: 625 mW at 25 °C ambient, derate 5 mW/°C
+  vcbo: 45 V
+  vceo: 45 V
+  vebo: 6.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_transistor_to_92_bipolar_npn_45_volt_200_milliamp_onsemi_mpsa18g
+  symbol: Transistor_BJT:Q_NPN_EBC
+lcsc_search: MPSA18G
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: MPSA18G
+name_proper: onsemi MPSA18G low-noise NPN transistor, TO-92 straight leads
+name_readable: onsemi MPSA18G low-noise NPN transistor, TO-92 straight leads
+name_readable_override: onsemi MPSA18G low-noise NPN transistor, TO-92 straight leads
+name_short: onsemi MPSA18G low-noise NPN transistor, TO-92 straight leads
+part_number_manufacturer: MPSA18G
+pins:
+  pin_1:
+    name: E
+    number: '1'
+    type: passive
+  pin_2:
+    name: B
+    number: '2'
+    type: passive
+  pin_3:
+    name: C
+    number: '3'
+    type: passive
+product_url: https://www.mouser.lu/en/ProductDetail/onsemi/MPSA18G
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: mpsa18g
+taxonomy_2: transistor
+taxonomy_3: to_92
+taxonomy_4: bipolar
+taxonomy_5: npn
+taxonomy_6: 45_volt
+taxonomy_7: 200_milliamp
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_to_92_bipolar_npn_45_volt_200_milliamp_onsemi_mpsa18g/working.yaml

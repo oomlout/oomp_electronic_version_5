@@ -1,0 +1,140 @@
+category: ic
+category_name: IC
+datasheet_note: Freescale MMA8451Q Rev. 8 via Adafruit pp. 1, 5, 17 and 48–50. AN4077
+  Rev. 2 p. 7 and LCSC C118083 photo in queue/301_600/evidence/584/.
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/Freescale_MMA8451QR1.pdf
+dimensions_mm:
+  height: 1.0
+  lead_pitch: 0.5
+  length: 3.0
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C118083
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C118083
+drawing_handoff:
+  assembly: Check overlap and stencil before assembly. Pin 3 must float. Check BYP
+    0.1 µF, pullups and SA0. Reflow, no top traces under body. Review 5 mm stress
+    exclusion around lands per AN4077.
+  board_evidence: Adafruit MMA8451 breakout U1, original ACCEL_MMA845X. VDD and VDDIO
+    3.3 V, BYP N$1, 3 open, 4/6 SCL/SDA 3.3 V, 7 SA0, 9/11 INT2/INT1, 5/10/12 ground.
+    Original pads 0.65 × 0.25 at 1.2165 offset, smaller than AN4077.
+  dimensions: QFN-16 case 2077-02, pp. 48–50. 3 × 3 mm, height 0.9–1.0, pitch 0.50.
+    5/3/5/3 terminal arrangement without centre pad.
+  land_pattern: AN4077 Rev. 2 p. 7 Figs. 5–6. NSMD 0.80 × 0.30 at 1.275 offset, 0.175
+    toe. Stencil 0.77 × 0.27. Mask expansion 0.113 each side joins adjacent openings.
+    Review web with fabricator.
+  marking: LCSC C118083 front photo.jpg shows 8451 in the middle row with index below
+    left when reading. Omit both trace rows. Outline p. 48 establishes pin 1 quadrant.
+  model_reference: Case 2077-02 model at 1 mm. Terminal length 0.467 mm, width 0.24,
+    inset 0.10. Simplified terminal ends, painted dot per product photo. KiCad ST
+    LGA has shorter contacts.
+  orientation: Top view pin 1 VDDIO upper left, pin 5 lower left. Check axes in Fig.
+    2. Bottom view M-M on p. 48 is reflected.
+  package_reference: MMA8451QR1 tape and reel p. 1. NXP lists this order as no longer
+    manufactured. Historical BOM specifies MMA8451 only.
+electrical:
+  interface: I²C up to 400 kHz, SA0 selects the low address bit
+  io_supply: 1.62 to 3.6 V
+  range: Selectable ±2, ±4 or ±8 g. Low noise mode limits dynamic range to 4 g.
+  supply_voltage: 1.95 to 3.6 V
+  temperature: −40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_accelerometer_qfn_16_nxp_mma8451qr1
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_qfn_16_nxp_mma8451qr1
+lcsc_search: MMA8451QR1
+manufacturer: NXP
+manufacturers:
+- manufacturer: NXP
+  part_number: MMA8451QR1
+name_proper: NXP MMA8451QR1 three-axis 14-bit digital accelerometer QFN-16
+name_readable: NXP MMA8451QR1 three-axis 14-bit digital accelerometer QFN-16
+name_readable_override: NXP MMA8451QR1 three-axis 14-bit digital accelerometer QFN-16
+name_short: NXP MMA8451QR1 three-axis 14-bit digital accelerometer QFN-16
+part_number_jlcpcb: C118083
+part_number_manufacturer: MMA8451QR1
+pins:
+  pin_1:
+    name: VDDIO
+    number: '1'
+    type: power_in
+  pin_10:
+    name: GND
+    number: '10'
+    type: power_in
+  pin_11:
+    name: INT1
+    number: '11'
+    type: output
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: NC
+    number: '13'
+    type: passive
+  pin_14:
+    name: VDD
+    number: '14'
+    type: power_in
+  pin_15:
+    name: NC
+    number: '15'
+    type: passive
+  pin_16:
+    name: NC
+    number: '16'
+    type: passive
+  pin_2:
+    name: BYP
+    number: '2'
+    type: passive
+  pin_3:
+    name: DNC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: SCL
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: SDA
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: SA0
+    number: '7'
+    type: input
+  pin_8:
+    name: NC
+    number: '8'
+    type: passive
+  pin_9:
+    name: INT2
+    number: '9'
+    type: output
+product_url: https://www.lcsc.com/product-detail/C118083.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nxp
+taxonomy_15: mma8451qr1
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: qfn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_accelerometer_qfn_16_nxp_mma8451qr1/working.yaml

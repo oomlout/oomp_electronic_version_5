@@ -1,0 +1,134 @@
+category: ic
+category_name: IC
+datasheet_note: Analog Devices MAX32664 pp. 7, 12–13 and 31. Version A. Maxim outline
+  21-100241 Rev A and AN1891 tables 1–2 saved in queue/301_600/evidence/424/.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX32664.pdf
+dimensions_mm:
+  ball_diameter: 0.22
+  ball_height: 0.18
+  height: 0.64
+  length: 1.572
+  pitch: 0.35
+  width: 1.554
+distributors: []
+drawing_handoff:
+  assembly: Verify firmware A, reset conditioning, optional accelerometer, boot MFIO
+    and I2C pull-up rails. VCORE bypass only. Leave C1 D3 D4 disconnected. Check 4
+    mil stencil and fanout with assembler.
+  board_evidence: SparkFun U2 source 1–16 map to A1 A2 A3 A4 B4 C4 D4 D3 D2 D1 C1
+    B1 B2 B3 C3 C2. Every centre matches after (+0.007,-0.007). U1 MAX30101, Y1 32.768
+    kHz, 1.8 V, two 1 uF capacitors. C1 D3 D4 correctly open. C3 accelerometer input
+    unused.
+  dimensions: 21-100241 Rev A. E 1.572, D 1.554 ±0.025, height 0.64 ±0.05. Original
+    1.544 text incorrect. Nominal bumps 0.22 diameter, height 0.18.
+  land_pattern: AN1891 tables 1–2, NSMD 0.20 diameter at 0.35 pitch, 0.20 stencil.
+    Check 0.035 radial mask clearance with fabricator.
+  marking: Plus locator shown on p. 12 and 21-100241. AAAA on outline is an orientation
+    example only. Actual legend unresolved. Show locator only.
+  model_reference: 21-100241 Rev A. Truncated solder bumps. Black finish option and
+    locator size illustrative.
+  orientation: Top view plus at upper left A1, A4 upper right. Rows A to D down.
+  package_reference: W161K1+1 WLP 16. Exclude versions B/C/D and TQFN. Source does
+    not distinguish tape packing.
+electrical:
+  clock: 32.768 kHz crystal
+  interface: I2C host and sensor links, version A for MAX30101
+  supply: 1.71 to 3.63 V, 1.8 V nominal
+  temperature: -40 to +105 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus
+  symbol: OOMP_Custom:electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus
+lcsc_search: MAX32664GWEA+
+manufacturer: Maxim Integrated
+manufacturers:
+- manufacturer: Maxim Integrated
+  part_number: MAX32664GWEA+
+name_proper: Maxim MAX32664A biometric sensor hub for MAX30101, WLP16
+name_readable: Maxim MAX32664A biometric sensor hub for MAX30101, WLP16
+name_readable_override: Maxim MAX32664A biometric sensor hub for MAX30101, WLP16
+name_short: Maxim MAX32664A biometric sensor hub for MAX30101, WLP16
+part_number_manufacturer: MAX32664GWEA+
+pins:
+  pin_A1:
+    name: 32KOUT
+    number: A1
+    type: output
+  pin_A2:
+    name: 32KIN
+    number: A2
+    type: input
+  pin_A3:
+    name: VDD
+    number: A3
+    type: power_in
+  pin_A4:
+    name: VCORE
+    number: A4
+    type: power_out
+  pin_B1:
+    name: RSTN
+    number: B1
+    type: input
+  pin_B2:
+    name: VSS
+    number: B2
+    type: power_in
+  pin_B3:
+    name: SENSOR_SDA
+    number: B3
+    type: bidirectional
+  pin_B4:
+    name: SENSOR_SCL
+    number: B4
+    type: output
+  pin_C1:
+    name: DNC
+    number: C1
+    type: no_connect
+  pin_C2:
+    name: MFIO
+    number: C2
+    type: bidirectional
+  pin_C3:
+    name: ACCEL_INT
+    number: C3
+    type: input
+  pin_C4:
+    name: HR_INT
+    number: C4
+    type: input
+  pin_D1:
+    name: SLAVE_SCL
+    number: D1
+    type: input
+  pin_D2:
+    name: SLAVE_SDA
+    number: D2
+    type: bidirectional
+  pin_D3:
+    name: DNC
+    number: D3
+    type: no_connect
+  pin_D4:
+    name: DNC
+    number: D4
+    type: no_connect
+product_url: https://www.digikey.com/en/products/detail/analog-devices-inc-maxim-integrated/MAX32664GWEA/9115326
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxim_integrated
+taxonomy_15: max32664gwea_plus
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: hub_biometric
+taxonomy_5: wlp_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus/working.yaml

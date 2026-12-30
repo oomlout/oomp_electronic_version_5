@@ -1,0 +1,132 @@
+category: ic
+category_name: IC
+datasheet_note: ADI ADuM4160 Rev. E pp. 1, 5, 7, 9, 14. RW-16 drawing 03-27-2007-B
+  and Adafruit 2107-11 in queue/301_600/evidence/552/package.pdf and photo.jpg.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adum4160.pdf
+dimensions_mm:
+  height: 2.5
+  lead_pitch: 1.27
+  length: 10.3
+  maximum_height: 2.65
+  overall_width_across_leads: 10.3
+  width: 7.5
+distributors: []
+drawing_handoff:
+  assembly: Keep grounds isolated. Verify barrier spacing on every layer and bypass
+    both domains. Strap both sides for the same speed. No board isolation rating implied.
+  board_evidence: Adafruit 2107 U1. Separate VCC/GND and AVCC/AGND supplies. PDEN
+    linked VDD1, PIN linked VDD2, SPU and SPD speed straps. UD−/+ pins 6/7 and DD+/−
+    pins 10/11.
+  dimensions: Length 10.10–10.50 and width 7.40–7.60. Overall span 10.00–10.65. Height
+    2.35–2.65.
+  land_pattern: KiCad 2.05 × 0.60 at 9.30 row centres vs host 2.032 × 0.6604 at 10.0584.
+    Inner copper gap drops from 8.0264 to 7.25 mm. Requalify creepage and clearance
+    before use.
+  marking: Adafruit 2107-11 shows ADUM4160 over BRWZ. Omit brand graphic, certification,
+    date and lot. ADI p. 14 identifies order.
+  model_reference: KiCad wide SOIC-16 resized to 2.50 mm high. Dimple and font approximate.
+  orientation: Pin 1 VBUS1 lower left with text upright, upper left in vertical footprint.
+  package_reference: RW-16 confirmed by BRWZ print. Tube selected. Reel shares print.
+    Exclude increased creepage RI-16-2.
+electrical:
+  data_rate: 1.5 or 12 Mbit/s
+  supply: 4.5–5.5 V at VBUS or tie to VDD for 3.3 V supply per side
+  temperature: −40 to +105 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+  symbol: Interface_USB:ADUM4160
+lcsc_search: ADuM4160BRWZ
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: ADuM4160BRWZ
+name_proper: Analog Devices ADuM4160BRWZ low and full speed USB isolator wide SOIC-16
+name_readable: Analog Devices ADuM4160BRWZ low and full speed USB isolator wide SOIC-16
+name_readable_override: Analog Devices ADuM4160BRWZ low and full speed USB isolator
+  wide SOIC-16
+name_short: Analog Devices ADuM4160BRWZ low and full speed USB isolator wide SOIC-16
+part_number_manufacturer: ADuM4160BRWZ
+pins:
+  pin_1:
+    name: VBUS1
+    number: '1'
+    type: power_in
+  pin_10:
+    name: DD+
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: DD-
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: PIN
+    number: '12'
+    type: input
+  pin_13:
+    name: SPD
+    number: '13'
+    type: input
+  pin_14:
+    name: VDD2
+    number: '14'
+    type: passive
+  pin_15:
+    name: GND2
+    number: '15'
+    type: power_in
+  pin_16:
+    name: VBUS2
+    number: '16'
+    type: power_in
+  pin_2:
+    name: GND1
+    number: '2'
+    type: power_in
+  pin_3:
+    name: VDD1
+    number: '3'
+    type: passive
+  pin_4:
+    name: PDEN
+    number: '4'
+    type: input
+  pin_5:
+    name: SPU
+    number: '5'
+    type: input
+  pin_6:
+    name: UD-
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: UD+
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: GND1
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GND2
+    number: '9'
+    type: power_in
+product_url: https://www.analog.com/en/products/adum4160.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: adum4160brwz
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_isolator
+taxonomy_5: soic_16_wide
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_usb_isolator_soic_16_wide_analog_devices_adum4160brwz/working.yaml

@@ -111,6 +111,17 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 {% endif %}
 
 {% endif %}
+{% if p.drawing_contact_file | default('') %}
+## Engineering drawings
+
+{% if p.engineering_sheet_file | default('') %}
+[![{{ p.name_short }} A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · {% endif %}[All views](data/drawings/contact_sheet.png){% if p.pin_schedule_file | default('') %} · [Pin schedule](data/drawings/pins.svg){% endif %}{% if p.pad_map_file | default('') %} · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv){% endif %} · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+{% endif %}
 {% if p.mechanical_drawing is defined %}
 ## Mechanical drawing
 

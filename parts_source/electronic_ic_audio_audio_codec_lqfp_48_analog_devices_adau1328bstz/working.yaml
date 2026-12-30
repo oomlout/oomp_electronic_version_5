@@ -1,0 +1,257 @@
+category: ic
+category_name: IC
+datasheet_note: Analog Devices ADAU1328 Rev. B pp. 1, 9–10, 13 and 31, ST-48 RoHS
+  order. Channel count follows title and ordering guide. P. 13 stereo wording is ambiguous.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ADAU1328.pdf
+dimensions_mm:
+  body_width: 7.0
+  height: 1.5
+  lead_pitch: 0.5
+  length: 9.0
+  width: 9.0
+distributors: []
+drawing_handoff:
+  assembly: Review analog routing and ADC input selection. Bypass FILTR and CM to
+    AGND. Return LF filter to AVDD. Check shared TDM clock directions.
+  board_evidence: Tsunami Qwiic U7 IC-16007. All 48 pads agree with schematic and
+    Table 9. MCLK2, TDMO16, TDMI20, shared BCLK17/21 and LRCK18/22, SPI and eight
+    analog outputs. 41/42 and 45/46 floating. Confirm ADC configuration. Reel unspecified.
+  dimensions: 6.8–7.2 square, 8.8–9.2 span, 1.60 maximum height. Model 1.50.
+  land_pattern: KiCad 1.475 x 0.30 on 8.325 spacing vs board 1.143 x 0.254 on 8.50.
+    Both 0.50 pitch. Review solder clearance.
+  marking: No marking guide. Lettering visible but unresolved at https://www.sparkfun.com/tsunami-super-wav-trigger-qwiic.html
+    WIG-18159 image 02. Suppress text pending evidence.
+  model_reference: KiCad LQFP-48 nominal body and lead form. Index illustrative.
+  orientation: Pin 1 upper left, counterclockwise from top, Fig. 2.
+  package_reference: ST-48 MS-026-BBC. Fig. 33.
+electrical:
+  control: SPI
+  sample_rate: 8 to 192 kHz
+  supply: 3.3 V analog and digital
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_QFP:LQFP-48_7x7mm_P0.5mm
+  symbol: OOMP_Custom:electronic_ic_audio_audio_codec_lqfp_48_analog_devices_adau1328bstz
+lcsc_search: ADAU1328BSTZ
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: ADAU1328BSTZ
+name_proper: Analog Devices ADAU1328BSTZ 24-bit 2 ADC 8 DAC audio codec, LQFP-48
+name_readable: Analog Devices ADAU1328BSTZ 24-bit 2 ADC 8 DAC audio codec, LQFP-48
+name_readable_override: Analog Devices ADAU1328BSTZ 24-bit 2 ADC 8 DAC audio codec,
+  LQFP-48
+name_short: Analog Devices ADAU1328BSTZ 24-bit 2 ADC 8 DAC audio codec, LQFP-48
+part_number_manufacturer: ADAU1328BSTZ
+pins:
+  pin_1:
+    name: AGND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: ~{PD/RST}
+    number: '10'
+    type: input
+  pin_11:
+    name: DSDATA4
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: DGND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: DVDD
+    number: '13'
+    type: power_in
+  pin_14:
+    name: DSDATA3
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: DSDATA2
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: DSDATA1
+    number: '16'
+    type: input
+  pin_17:
+    name: DBCLK
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: DLRCLK
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: ASDATA2
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: MCLKI/XI
+    number: '2'
+    type: input
+  pin_20:
+    name: ASDATA1
+    number: '20'
+    type: output
+  pin_21:
+    name: ABCLK
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: ALRCLK
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: CIN/ADR0
+    number: '23'
+    type: input
+  pin_24:
+    name: COUT/SDA
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: DGND
+    number: '25'
+    type: power_in
+  pin_26:
+    name: CCLK/SCL
+    number: '26'
+    type: input
+  pin_27:
+    name: CLATCH/ADR1
+    number: '27'
+    type: input
+  pin_28:
+    name: OL1
+    number: '28'
+    type: output
+  pin_29:
+    name: OR1
+    number: '29'
+    type: output
+  pin_3:
+    name: MCLKO/XO
+    number: '3'
+    type: output
+  pin_30:
+    name: OL2
+    number: '30'
+    type: output
+  pin_31:
+    name: OR2
+    number: '31'
+    type: output
+  pin_32:
+    name: AGND
+    number: '32'
+    type: power_in
+  pin_33:
+    name: AVDD
+    number: '33'
+    type: power_in
+  pin_34:
+    name: AGND
+    number: '34'
+    type: power_in
+  pin_35:
+    name: FILTR
+    number: '35'
+    type: output
+  pin_36:
+    name: AGND
+    number: '36'
+    type: power_in
+  pin_37:
+    name: AVDD
+    number: '37'
+    type: power_in
+  pin_38:
+    name: CM
+    number: '38'
+    type: output
+  pin_39:
+    name: ADC1LP
+    number: '39'
+    type: input
+  pin_4:
+    name: AGND
+    number: '4'
+    type: power_in
+  pin_40:
+    name: ADC1LN
+    number: '40'
+    type: input
+  pin_41:
+    name: ADC1RP
+    number: '41'
+    type: input
+  pin_42:
+    name: ADC1RN
+    number: '42'
+    type: input
+  pin_43:
+    name: ADC2LP
+    number: '43'
+    type: input
+  pin_44:
+    name: ADC2LN
+    number: '44'
+    type: input
+  pin_45:
+    name: ADC2RP
+    number: '45'
+    type: input
+  pin_46:
+    name: ADC2RN
+    number: '46'
+    type: input
+  pin_47:
+    name: LF
+    number: '47'
+    type: output
+  pin_48:
+    name: AVDD
+    number: '48'
+    type: power_in
+  pin_5:
+    name: AVDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: OL3
+    number: '6'
+    type: output
+  pin_7:
+    name: OR3
+    number: '7'
+    type: output
+  pin_8:
+    name: OL4
+    number: '8'
+    type: output
+  pin_9:
+    name: OR4
+    number: '9'
+    type: output
+product_url: https://www.analog.com/en/products/adau1328.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: adau1328bstz
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: audio_codec
+taxonomy_5: lqfp_48
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_audio_audio_codec_lqfp_48_analog_devices_adau1328bstz/working.yaml

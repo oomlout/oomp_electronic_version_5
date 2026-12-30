@@ -1,0 +1,127 @@
+category: ic
+category_name: IC
+datasheet_note: Diodes DS41667 Rev. 4-2 pp. 1–6, 8–9. Adafruit guide PAM8904E.pdf
+  identical SHA256. Photo 5791-05 archived in queue/301_600/evidence/547/photo.jpg.
+datasheet_url: https://www.diodes.com/datasheet/download/PAM8904E.pdf
+dimensions_mm:
+  exposed_pad: 0.9
+  height: 0.75
+  lead_pitch: 0.4
+  length: 2.0
+  maximum_height: 0.8
+  width: 2.0
+distributors: []
+drawing_handoff:
+  assembly: Verify MT ground permission, package height and differential polarity
+    before release. Observe board warning against 3× at 4 V or above. Never ground
+    either drive output.
+  board_evidence: Adafruit X1 EN1/2 to SW1, DIN SIGNAL, CN1/CP1 C1, CN2/CP2 C2, VOUT
+    C4, VIN/GND agree. 6 VO2 positive and 7 VO1 negative per p. 2, host labels reversed.
+    No automatic substitution.
+  dimensions: 2.0 ±0.05 square, 0.75 ±0.05 height, 0.9 ±0.05 square paddle. Package
+    not 3 mm.
+  land_pattern: p. 9 Type US 0.50 × 0.25 on 1.80 centres, 1.00 centre. Proposed 64%
+    paste. Board 0.50 × 0.20 on 1.90 centres, grounded MT. No EP assignment on p.
+    2. Keep passive 13 pending confirmation.
+  marking: p. 6 BM shared by both 2 mm options. Omit variable YWX. Photo supports
+    index but not text. Rules and typeface approximate.
+  model_reference: Type US p. 8 nominal. Contact contours, underside index and laser
+    mark finish illustrative.
+  orientation: Top view EN1 upper left per p. 1, BM horizontal. Source R90 puts index
+    bottom left as in 5791-05.
+  package_reference: GPR W-QFN Type US selected for 1.0 square centre and 0.50 land
+    length. GPR-T Type UX is thinner with different lands. Verify actual order.
+electrical:
+  charge_pump: 100 kHz, 1×/2×/3×, VOUT absolute maximum 13.5 V
+  load: Up to 47 nF
+  supply: 1.5–5.5 V, below 4.5 V for 3× per note 5
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr
+  symbol: OOMP_Custom:electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr
+lcsc_search: PAM8904EGPR
+manufacturer: Diodes Incorporated
+manufacturers:
+- manufacturer: Diodes Incorporated
+  part_number: PAM8904EGPR
+name_proper: Diodes Incorporated PAM8904EGPR piezo sounder driver with charge pump
+  W-QFN2020-12
+name_readable: Diodes Incorporated PAM8904EGPR piezo sounder driver with charge pump
+  W-QFN2020-12
+name_readable_override: Diodes Incorporated PAM8904EGPR piezo sounder driver with
+  charge pump W-QFN2020-12
+name_short: Diodes Incorporated PAM8904EGPR piezo sounder driver with charge pump
+  W-QFN2020-12
+part_number_manufacturer: PAM8904EGPR
+pins:
+  pin_1:
+    name: EN1
+    number: '1'
+    type: input
+  pin_10:
+    name: VOUT
+    number: '10'
+    type: power_out
+  pin_11:
+    name: CP2
+    number: '11'
+    type: passive
+  pin_12:
+    name: VIN
+    number: '12'
+    type: power_in
+  pin_13:
+    name: EP
+    number: '13'
+    type: passive
+  pin_2:
+    name: EN2
+    number: '2'
+    type: input
+  pin_3:
+    name: DIN
+    number: '3'
+    type: input
+  pin_4:
+    name: CN1
+    number: '4'
+    type: passive
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VO2
+    number: '6'
+    type: output
+  pin_7:
+    name: VO1
+    number: '7'
+    type: output
+  pin_8:
+    name: CN2
+    number: '8'
+    type: passive
+  pin_9:
+    name: CP1
+    number: '9'
+    type: passive
+product_url: https://www.diodes.com/part/view/PAM8904E
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: diodes_incorporated
+taxonomy_15: pam8904egpr
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: piezo_sounder
+taxonomy_5: wqfn_12_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_piezo_sounder_wqfn_12_ep_diodes_incorporated_pam8904egpr/working.yaml

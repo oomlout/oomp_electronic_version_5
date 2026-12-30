@@ -4,28 +4,38 @@ datasheet_note: C&K AYZ series. Ratings on J–46. J–47 (p. 2) top figure cove
   contact table, board holes and top-actuated slider. J–48 covers reel packaging.
 datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600765671676792832-C19412894.pdf
 dimensions_mm:
+  actuator_projection: 1.0
   body_height: 1.5
-  height: 2.5
+  body_width: 3.5
+  height: 3.0
+  installed_height: 2.5
   lead_pitch: 2.5
   length: 7.2
+  locator_diameter: 0.8
+  locator_pitch: 3.0
+  locator_projection: 0.5
   terminal_span: 6
-  width: 3.5
+  width: 6.0
 distributors:
 - key: jlcpcb
   part_number: C19412894
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/C19412894
 drawing_handoff:
+  assembly: Check both poles, slider access, hole registration and state before applying
+    power. Observe 100 mA and 12 V DC maxima.
   board_evidence: Both AYZ0202 and SWITCH_DPDT_SMD_AYZ0202 use this pitch and pattern
     in the available EAGLE examples.
-  dimensions: Body 7.2 × 3.5 mm. 1.5 mm case height plus 1.0 mm slider projection. Six leads
-    at 2.5 mm pitch. Slider moves parallel to the long axis. Travel is not explicitly
-    dimensioned.
+  dimensions: Body 7.2 × 3.5 mm. 1.5 mm case height plus 1.0 mm slider projection.
+    Six leads at 2.5 mm pitch. Slider moves parallel to the long axis. Travel is not
+    explicitly dimensioned.
   land_pattern: Six 1.0 × 1.15 mm lands at X = −2.5, 0, 2.5 and Y = ±2.825 mm. Two
     0.85 mm non-plated holes at X = ±1.5, Y = 0 mm. Outer span 6.8 mm and inner gap
     4.5 mm.
-  open_questions: No matching installed KiCad footprint or model identified. Create
-    and check a dedicated pattern before PCB use.
+  marking: No legible case text on AYZ0202AGRL DigiKey photo or C&K p. 2. Show white
+    slider and metal detents. No inferred codes.
+  model_reference: 7.2 × 6 × 3 overall including tips and pegs. Metal retainer, white
+    slider, black housing. Detents, folds, stops and lever offset illustrative.
   orientation: Top view with terminals 1–3 above and 4–6 below. Position 1 connects
     1–2 and 4–5. Position 2 connects 2–3 and 5–6.
   package_reference: AYZ0202AGRL, two positions, top actuation. See C&K J–47.
@@ -40,7 +50,7 @@ electrical:
 kicad:
   allow_project_fallback: false
   hand_solder: ''
-  machine_solder: ''
+  machine_solder: OOMP_Custom:electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl
   symbol: Switch:SW_DPDT_x2
 lcsc_search: AYZ0202AGRL
 manufacturer: C&K
@@ -86,14 +96,14 @@ taxonomy_10: ''
 taxonomy_11: ''
 taxonomy_12: ''
 taxonomy_13: ''
-taxonomy_14: ''
-taxonomy_15: ''
+taxonomy_14: ck
+taxonomy_15: ayz0202agrl
 taxonomy_2: switch
 taxonomy_3: slide
 taxonomy_4: surface_mount
 taxonomy_5: dpdt
-taxonomy_6: ck
-taxonomy_7: ayz0202agrl
+taxonomy_6: ''
+taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
 zcode_part_source: config/zcode_part_details/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl/working.yaml

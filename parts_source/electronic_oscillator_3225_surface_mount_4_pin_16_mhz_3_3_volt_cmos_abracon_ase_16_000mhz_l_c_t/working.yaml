@@ -1,0 +1,97 @@
+category: other
+category_name: Other
+datasheet_note: Abracon ASE series 2022-02-18 pp.1–3,5. L −40 to +85 °C, C ±50 ppm,
+  T reel. DigiKey alias ASE-16.000MHZ-LC-T matches LCSC C17413141. DigiKey out of
+  stock at review.
+datasheet_url: https://abracon.com/Oscillators/ASEseries.pdf
+dimensions_mm:
+  height: 1.2
+  length: 3.2
+  pad_length: 0.9
+  pad_width: 0.65
+  width: 2.5
+distributors:
+- key: jlcpcb
+  part_number: C17413141
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C17413141
+- key: digikey
+  part_number: 535-ASE-16.000MHZ-LC-TTR-ND
+  title: DigiKey
+  url: https://www.digikey.com/en/products/result?keywords=535-ASE-16.000MHZ-LC-TTR-ND
+drawing_handoff:
+  assembly: Check stock, 10 nF bypass across 2/4, camera load and SJ2 clock selection
+    before fitting.
+  board_evidence: Rank 968 Adafruit PiCowbell Camera OSC1, 1 and 4 on 3.3V, 2 GND,
+    3 INT_XCLK to SJ2.3. Original 16MHz 3.3V Oscillator.
+  dimensions: 3.2 × 2.5, 1.2 maximum. Pin centres 2.1 × 1.65.
+  land_pattern: KiCad p.5 lands 1.30 × 1.10 at ±1.05, ±0.825. Board lands 1.4 × 1.2
+    at ±1.1, ±0.8 with compatible orientation.
+  marking: Pin 1 dot per p.5. DigiKey illustration is generic. C17413141 placeholder.
+    No confirmed 16 MHz top print, do not copy 24 MHz sibling.
+  model_reference: Use reviewed ASE 3225 geometry with approximate lid, ceramic and
+    rim finishes. Omit unverified text.
+  orientation: Dot bottom left EN, GND lower right, OUT upper right, Vdd upper left.
+  package_reference: ASE 3.3 V active oscillator. Generic board selection. Not a passive
+    crystal.
+electrical:
+  enable: High or open runs, low disables to high impedance
+  frequency: 16 MHz
+  output_load: 15 pF CMOS
+  stability: ±50 ppm
+  startup: 2 ms maximum
+  supply_current: 2.5 mA typical, 7 mA maximum
+  supply_voltage: 3.135 to 3.465 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm
+  symbol: Oscillator:ASE-xxxMHz
+lcsc_search: ASE-16.000MHZ-L-C-T
+manufacturer: Abracon
+manufacturers:
+- manufacturer: Abracon
+  part_number: ASE-16.000MHZ-L-C-T
+name_proper: Abracon ASE-16.000MHZ-L-C-T 16 MHz 3.3 V CMOS oscillator, ±50 ppm
+name_readable: Abracon ASE-16.000MHZ-L-C-T 16 MHz 3.3 V CMOS oscillator, ±50 ppm
+name_readable_override: Abracon ASE-16.000MHZ-L-C-T 16 MHz 3.3 V CMOS oscillator,
+  ±50 ppm
+name_short: Abracon ASE-16.000MHZ-L-C-T 16 MHz 3.3 V CMOS oscillator, ±50 ppm
+part_number_digikey: 535-ASE-16.000MHZ-LC-TTR-ND
+part_number_jlcpcb: C17413141
+part_number_manufacturer: ASE-16.000MHZ-L-C-T
+pins:
+  pin_1:
+    name: EN
+    number: '1'
+    type: input
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: OUT
+    number: '3'
+    type: output
+  pin_4:
+    name: Vdd
+    number: '4'
+    type: power_in
+product_url: https://www.digikey.co.uk/en/products/detail/abracon-llc/ASE-16-000MHZ-L-C-T/15995942
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: abracon
+taxonomy_15: ase_16_000mhz_l_c_t
+taxonomy_2: oscillator
+taxonomy_3: '3225'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 16_mhz
+taxonomy_7: 3_3_volt
+taxonomy_8: cmos
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_oscillator_3225_surface_mount_4_pin_16_mhz_3_3_volt_cmos_abracon_ase_16_000mhz_l_c_t/working.yaml

@@ -1,0 +1,267 @@
+category: interface
+category_name: Interface
+datasheet_note: FTDI FT_000288 v1.82. Tables pp. 9–11 and QFN top and bottom views
+  Fig. 8.1 p. 59.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588881669013319680-C82158.pdf
+dimensions_mm:
+  exposed_pad: 6.2
+  height: 0.9
+  lead_pitch: 0.5
+  length: 8
+  width: 8
+distributors:
+- key: jlcpcb
+  part_number: C82158
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C82158
+drawing_handoff:
+  assembly: Decouple VCCA and VCORE individually. VCCD is an output for 5 V VREGIN
+    and an input for 3.3 V VREGIN. Filter VPHY and VPLL.
+  board_evidence: Rank 152. Both Eagle boards ground THERMAL and TEST. Original 1.00
+    × 0.23 mm lands at 7.80 mm row span. Check VCC rail and EEPROM options.
+  dimensions: 8 mm square, 0.90 ±0.10 mm high. Centre metal 6.20 ±0.05 mm.
+  land_pattern: KiCad QFN-48, EP 6.20 mm, 0.95 × 0.25 mm contacts. Connect EP to GND
+    as directed under Fig. 8.1.
+  marking: Fig. 8.1 shows FT232HQ with dot lower left. Rotate the name clockwise with
+    the dot. Omit stylized logo, lot and date/revision.
+  model_reference: Fig. 8.1, simplified terminals, ground paddle and dot. Fixed part
+    number only.
+  orientation: Top view normalized to pin 1 upper left. DM 6, DP 7.
+  package_reference: FTDI QFN-48 with exposed ground connection numbered 49. KiCad
+    FT232H symbol omits this connection.
+electrical:
+  interface: USB 2.0 Hi-Speed, MPSSE, UART and FIFO
+  vccio: 3.3 V
+  vregin: 3.3 or 5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-48-1EP_8x8mm_P0.5mm_EP6.2x6.2mm
+  symbol: OOMP_Custom:electronic_ic_converter_usb_to_serial_converter_qfn_48_ftdi_ft232hq_reel
+lcsc_search: FT232HQ-REEL
+manufacturer: FTDI
+manufacturers:
+- manufacturer: FTDI
+  part_number: FT232HQ-REEL
+name_proper: FTDI FT232HQ-REEL USB 2.0 Hi-Speed to UART, FIFO and MPSSE bridge, QFN-48
+name_readable: FTDI FT232HQ-REEL USB 2.0 Hi-Speed to UART, FIFO and MPSSE bridge,
+  QFN-48
+name_readable_override: FTDI FT232HQ-REEL USB 2.0 Hi-Speed to UART, FIFO and MPSSE
+  bridge, QFN-48
+name_short: FTDI FT232HQ-REEL USB 2.0 Hi-Speed to UART, FIFO and MPSSE bridge, QFN-48
+part_number_jlcpcb: C82158
+part_number_manufacturer: FT232HQ-REEL
+pins:
+  pin_1:
+    name: OSCI
+    number: '1'
+    type: input
+  pin_10:
+    name: GND
+    number: '10'
+    type: power_in
+  pin_11:
+    name: GND
+    number: '11'
+    type: power_in
+  pin_12:
+    name: VCCIO
+    number: '12'
+    type: power_in
+  pin_13:
+    name: ADBUS0
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: ADBUS1
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: ADBUS2
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: ADBUS3
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: ADBUS4
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: ADBUS5
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: ADBUS6
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: OSCO
+    number: '2'
+    type: output
+  pin_20:
+    name: ADBUS7
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: ACBUS0
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: GND
+    number: '22'
+    type: power_in
+  pin_23:
+    name: GND
+    number: '23'
+    type: power_in
+  pin_24:
+    name: VCCIO
+    number: '24'
+    type: power_in
+  pin_25:
+    name: ACBUS1
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: ACBUS2
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: ACBUS3
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: ACBUS4
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: ACBUS5
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: VPHY
+    number: '3'
+    type: power_in
+  pin_30:
+    name: ACBUS6
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: ACBUS7
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: ACBUS8
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: ACBUS9
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: RESET#
+    number: '34'
+    type: input
+  pin_35:
+    name: GND
+    number: '35'
+    type: power_in
+  pin_36:
+    name: GND
+    number: '36'
+    type: power_in
+  pin_37:
+    name: VCCA
+    number: '37'
+    type: power_out
+  pin_38:
+    name: VCORE
+    number: '38'
+    type: power_out
+  pin_39:
+    name: VCCD
+    number: '39'
+    type: passive
+  pin_4:
+    name: AGND
+    number: '4'
+    type: power_in
+  pin_40:
+    name: VREGIN
+    number: '40'
+    type: power_in
+  pin_41:
+    name: AGND
+    number: '41'
+    type: power_in
+  pin_42:
+    name: TEST
+    number: '42'
+    type: input
+  pin_43:
+    name: EEDATA
+    number: '43'
+    type: bidirectional
+  pin_44:
+    name: EECLK
+    number: '44'
+    type: output
+  pin_45:
+    name: EECS
+    number: '45'
+    type: output
+  pin_46:
+    name: VCCIO
+    number: '46'
+    type: power_in
+  pin_47:
+    name: GND
+    number: '47'
+    type: power_in
+  pin_48:
+    name: GND
+    number: '48'
+    type: power_in
+  pin_49:
+    name: EP
+    number: '49'
+    type: power_in
+  pin_5:
+    name: REF
+    number: '5'
+    type: passive
+  pin_6:
+    name: DM
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: DP
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VPLL
+    number: '8'
+    type: power_in
+  pin_9:
+    name: AGND
+    number: '9'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/FTDI-FT232HQREEL/C82158
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ftdi
+taxonomy_15: ft232hq_reel
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: usb_to_serial_converter
+taxonomy_5: qfn_48
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_usb_to_serial_converter_qfn_48_ftdi_ft232hq_reel/working.yaml

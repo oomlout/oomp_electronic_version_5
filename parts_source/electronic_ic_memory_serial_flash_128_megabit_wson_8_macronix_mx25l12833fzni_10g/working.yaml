@@ -1,0 +1,110 @@
+category: memory
+category_name: Memory
+datasheet_note: Macronix PM2517 Rev 1.1 pp. 4, 6, 84–85, 88. ZN identifies 6 × 5 mm
+  WSON. The unnumbered metal pad under the device is represented by local pad 9.
+datasheet_url: https://www.mxic.com.tw/Lists/Datasheet/Attachments/9273/MX25L12833F,%203V,%20128Mb,%20v1.1.pdf
+dimensions_mm:
+  exposed_pad_length: 3.4
+  exposed_pad_width: 4.0
+  height: 0.75
+  lead_length: 0.6
+  lead_width: 0.4
+  length: 6.0
+  maximum_height: 0.8
+  pitch: 1.27
+  width: 5.0
+distributors: []
+drawing_handoff:
+  assembly: Check mirrored orientation, routing clearance and paste before adopting
+    EP. Leave EP floating or tie only to GND. Avoid traces and vias under EP per p.
+    88.
+  board_evidence: SparkFun Thing Plus RA6M5 U5 MR180 IC-21738. PN omits package suffix.
+    EAGLE device description specifies MX25L12833FZNI-10G. Pins 1–8 QCS active low,
+    QIO1, QIO2, GND, QIO0, QSPCLK, QIO3, 3.3 V.
+  dimensions: 6.00 ±0.10 × 5.00 ±0.10 × 0.70–0.80 mm. EP 3.40 ±0.05 × 4.00 ±0.05.
+    1.27 pitch. Leads 0.60 ±0.05 × 0.35–0.48.
+  land_pattern: KiCad WSON 6 × 5 with 0.775 × 0.50 lands at X ±2.6625 and EP 9. Source
+    has 0.85 × 0.50 lands at X ±2.775 without EP.
+  marking: Laser index per p. 88 only. Distributor underside image is representative.
+    Top legend and variable production markings unresolved.
+  model_reference: Custom display from p. 88 at midpoint height. Index size, edge
+    radii, plating finish and chamfer illustrative.
+  orientation: Top view with laser index at upper left by CS. Left row 1 through 4
+    down, right row 5 through 8 up. EP indexed corner beneath pin 1.
+  package_reference: Macronix ZN WSON-8 with exposed metal pad, PM2517 p. 88. Distinct
+    from the larger Z2 package.
+electrical:
+  capacity: 128 Mbit (16 MiB)
+  interface: SPI modes 0 and 3, dual and quad I/O, QPI
+  operating_temperature: −40 to +85 °C
+  speed_grade: 104 MHz (-10)
+  supply_voltage: 2.7–3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm
+  symbol: OOMP_Custom:electronic_ic_memory_serial_flash_128_megabit_wson_8_macronix_mx25l12833fzni_10g
+lcsc_search: MX25L12833FZNI-10G
+manufacturer: Macronix
+manufacturers:
+- manufacturer: Macronix
+  part_number: MX25L12833FZNI-10G
+name_proper: Macronix MX25L12833FZNI-10G 128 Mbit serial NOR flash
+name_readable: Macronix MX25L12833FZNI-10G 128 Mbit serial NOR flash
+name_readable_override: Macronix MX25L12833FZNI-10G 128 Mbit serial NOR flash
+name_short: Macronix MX25L12833FZNI-10G 128 Mbit serial NOR flash
+part_number_manufacturer: MX25L12833FZNI-10G
+pins:
+  pin_1:
+    name: ~{CS}
+    number: '1'
+    type: input
+  pin_2:
+    name: SO/SIO1
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: ~{WP}/SIO2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SI/SIO0
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SCLK
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{RESET}/SIO3
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+  pin_9:
+    name: EP
+    number: '9'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/macronix/MX25L12833FZNI-10G/9808865
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: macronix
+taxonomy_15: mx25l12833fzni_10g
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_128_megabit
+taxonomy_5: wson_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_serial_flash_128_megabit_wson_8_macronix_mx25l12833fzni_10g/working.yaml

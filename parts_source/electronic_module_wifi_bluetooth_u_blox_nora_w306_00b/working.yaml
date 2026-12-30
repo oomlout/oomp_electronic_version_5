@@ -1,0 +1,411 @@
+category: other
+category_name: Other
+datasheet_note: u-blox UBX-22021117 R05 pp. 2, 15–20, 26–27, 33. Companion UBX-22021119
+  R04 pp. 7, 24–27 saved to evidence/860/integration.pdf via SparkFun WRL-21637.
+datasheet_url: https://docs.sparkfun.com/SparkFun_Thing_Plus_NORA-W306/assets/component_documentation/NORA-W30_DataSheet_UBX-22021117.pdf
+dimensions_mm:
+  antenna_pitch: 1.5
+  height: 1.9
+  land_side: 0.6
+  length: 14.3
+  maximum_height: 2.0
+  origin_to_body_centre_x: 0.9
+  pcb_thickness: 0.47
+  primary_pitch: 1.1
+  width: 10.4
+distributors: []
+drawing_handoff:
+  assembly: Place centrally on PCB edge. Review Fig. 7 nominal 8 × 3.54 ground cutout
+    against stepped Fig. 8 (X 4.70, 7.10, 7.90 and |Y| 4.10, 3.00). Apply manually
+    across board layers, preserve L/M grounds. Allow 10 mm clearance to metal and
+    casing. Check boot straps and supply transients.
+  board_evidence: Thing Plus U1 IC-17585 R90. All 82 positions and nets checked. Three
+    3.3V and 19 grounds including six L/M grounds. A5/A6 log, H2/J2 SWD, J3 reset,
+    C1/C2 SDA/SCL, F8/F9/G8/G9 SPI0.
+  dimensions: Fig. 5. 14.30 (+0.35/−0.20) × 10.40 ±0.20 × 1.90 ±0.10. PCB 0.47 ±0.05,
+    label 8 × 8.
+  land_pattern: Fig. 3 and integration Fig. 8. 82 square 0.6 lands. Inner rows offset
+    ±0.55. NSMD +0.05 proposal, 1:1 paste and 100–120 µm typical stencil. Stepped
+    RF keepout requires board layout.
+  marking: WRL-21637 photograph shows NORA-W306 along right side of label, reading
+    upward with antenna at right. Red dot near A1. Exclude revision, production fields,
+    MAC, logo and data matrix.
+  model_reference: Figs. 5 and 9 with SparkFun photo. Shield tabs, label placement,
+    mask colour, antenna and chip passives representative only.
+  orientation: Top Fig. 2 antenna right. A1 VSS lower left. F column X=0. No I column.
+    Leave K9 open on W306 per integration Table 1 and board. Table 6 ANT references
+    W361, inconsistent with ordering table.
+  package_reference: Table 24 NORA-W306-00B with integral trace. W301 uses external
+    antenna.
+electrical:
+  antenna: Integral PCB trace
+  boot: Review A5 UART_DL, B1 SPS_SEL and H2 BL_EN at reset
+  processor: Realtek RTL8720DF open CPU
+  radio: 2.4 and 5 GHz 802.11a/b/g/n Wi-Fi and Bluetooth LE 5.3
+  supply_voltage: 3.0–3.6 V nominal 3.3 V on A7, A8, B7
+  temperature: −40 to +105 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_wifi_bluetooth_u_blox_nora_w306_00b
+  symbol: OOMP_Custom:electronic_module_wifi_bluetooth_u_blox_nora_w306_00b
+lcsc_search: NORA-W306-00B
+manufacturer: u-blox
+manufacturers:
+- manufacturer: u-blox
+  part_number: NORA-W306-00B
+name_proper: u-blox NORA-W306-00B RTL8720DF dual-band Wi-Fi and Bluetooth LE module
+  with PCB antenna
+name_readable: u-blox NORA-W306-00B RTL8720DF dual-band Wi-Fi and Bluetooth LE module
+  with PCB antenna
+name_readable_override: u-blox NORA-W306-00B RTL8720DF dual-band Wi-Fi and Bluetooth
+  LE module with PCB antenna
+name_short: u-blox NORA-W306-00B RTL8720DF dual-band Wi-Fi and Bluetooth LE module
+  with PCB antenna
+part_number_manufacturer: NORA-W306-00B
+pins:
+  pin_A1:
+    name: VSS
+    number: A1
+    type: power_in
+  pin_A2:
+    name: NC
+    number: A2
+    type: no_connect
+  pin_A3:
+    name: NC
+    number: A3
+    type: no_connect
+  pin_A4:
+    name: NC
+    number: A4
+    type: no_connect
+  pin_A5:
+    name: PA7/UART_LOG_TXD/UART_DL
+    number: A5
+    type: bidirectional
+  pin_A6:
+    name: PA8/UART_LOG_RXD
+    number: A6
+    type: bidirectional
+  pin_A7:
+    name: VDD
+    number: A7
+    type: power_in
+  pin_A8:
+    name: VDD
+    number: A8
+    type: power_in
+  pin_A9:
+    name: VSS
+    number: A9
+    type: power_in
+  pin_B1:
+    name: PA30/SPS_SEL
+    number: B1
+    type: bidirectional
+  pin_B2:
+    name: VSS
+    number: B2
+    type: power_in
+  pin_B3:
+    name: PA28
+    number: B3
+    type: bidirectional
+  pin_B4:
+    name: NC
+    number: B4
+    type: no_connect
+  pin_B5:
+    name: NC
+    number: B5
+    type: no_connect
+  pin_B6:
+    name: NC
+    number: B6
+    type: no_connect
+  pin_B7:
+    name: VDD
+    number: B7
+    type: power_in
+  pin_B8:
+    name: VSS
+    number: B8
+    type: power_in
+  pin_B9:
+    name: NC
+    number: B9
+    type: no_connect
+  pin_C1:
+    name: PA26/SDA/HSDP
+    number: C1
+    type: bidirectional
+  pin_C2:
+    name: PA25/SCL/HSDM
+    number: C2
+    type: bidirectional
+  pin_C4:
+    name: NC
+    number: C4
+    type: no_connect
+  pin_C5:
+    name: NC
+    number: C5
+    type: no_connect
+  pin_C6:
+    name: NC
+    number: C6
+    type: no_connect
+  pin_C8:
+    name: PB23/EXT_32K
+    number: C8
+    type: bidirectional
+  pin_C9:
+    name: NC
+    number: C9
+    type: no_connect
+  pin_D1:
+    name: NC
+    number: D1
+    type: no_connect
+  pin_D2:
+    name: NC
+    number: D2
+    type: no_connect
+  pin_D3:
+    name: NC
+    number: D3
+    type: no_connect
+  pin_D7:
+    name: NC
+    number: D7
+    type: no_connect
+  pin_D8:
+    name: PB1/LP_UART_TXD
+    number: D8
+    type: bidirectional
+  pin_D9:
+    name: NC
+    number: D9
+    type: no_connect
+  pin_E1:
+    name: NC
+    number: E1
+    type: no_connect
+  pin_E2:
+    name: NC
+    number: E2
+    type: no_connect
+  pin_E3:
+    name: NC
+    number: E3
+    type: no_connect
+  pin_E4:
+    name: VSS
+    number: E4
+    type: power_in
+  pin_E5:
+    name: VSS
+    number: E5
+    type: power_in
+  pin_E7:
+    name: NC
+    number: E7
+    type: no_connect
+  pin_E8:
+    name: PB2/LP_UART_RXD
+    number: E8
+    type: bidirectional
+  pin_E9:
+    name: PB22
+    number: E9
+    type: bidirectional
+  pin_F1:
+    name: NC
+    number: F1
+    type: no_connect
+  pin_F2:
+    name: NC
+    number: F2
+    type: no_connect
+  pin_F3:
+    name: NC
+    number: F3
+    type: no_connect
+  pin_F4:
+    name: VSS
+    number: F4
+    type: power_in
+  pin_F5:
+    name: VSS
+    number: F5
+    type: power_in
+  pin_F7:
+    name: NC
+    number: F7
+    type: no_connect
+  pin_F8:
+    name: PB21/SPI0_CS
+    number: F8
+    type: bidirectional
+  pin_F9:
+    name: PB20/SPI0_CLK
+    number: F9
+    type: bidirectional
+  pin_G1:
+    name: NC
+    number: G1
+    type: no_connect
+  pin_G2:
+    name: NC
+    number: G2
+    type: no_connect
+  pin_G3:
+    name: NC
+    number: G3
+    type: no_connect
+  pin_G4:
+    name: NC
+    number: G4
+    type: no_connect
+  pin_G5:
+    name: NC
+    number: G5
+    type: no_connect
+  pin_G7:
+    name: NC
+    number: G7
+    type: no_connect
+  pin_G8:
+    name: PB19/SPI0_MISO
+    number: G8
+    type: bidirectional
+  pin_G9:
+    name: PB18/SPI0_MOSI
+    number: G9
+    type: bidirectional
+  pin_H1:
+    name: NC
+    number: H1
+    type: no_connect
+  pin_H2:
+    name: PA27/SWD_DATA/BL_EN
+    number: H2
+    type: bidirectional
+  pin_H3:
+    name: NC
+    number: H3
+    type: no_connect
+  pin_H7:
+    name: NC
+    number: H7
+    type: no_connect
+  pin_H8:
+    name: PA15/SPI1_CS
+    number: H8
+    type: bidirectional
+  pin_H9:
+    name: PA14/SPI1_CLK
+    number: H9
+    type: bidirectional
+  pin_J1:
+    name: NC
+    number: J1
+    type: no_connect
+  pin_J2:
+    name: PB3/SWD_CLK
+    number: J2
+    type: bidirectional
+  pin_J3:
+    name: ~{RESET}
+    number: J3
+    type: input
+  pin_J4:
+    name: NC
+    number: J4
+    type: no_connect
+  pin_J5:
+    name: NC
+    number: J5
+    type: no_connect
+  pin_J7:
+    name: NC
+    number: J7
+    type: no_connect
+  pin_J8:
+    name: PA13/SPI1_MISO
+    number: J8
+    type: bidirectional
+  pin_J9:
+    name: PA12/SPI1_MOSI
+    number: J9
+    type: bidirectional
+  pin_K1:
+    name: NC
+    number: K1
+    type: no_connect
+  pin_K2:
+    name: VSS
+    number: K2
+    type: power_in
+  pin_K3:
+    name: VSS
+    number: K3
+    type: power_in
+  pin_K5:
+    name: VSS
+    number: K5
+    type: power_in
+  pin_K7:
+    name: VSS
+    number: K7
+    type: power_in
+  pin_K8:
+    name: VSS
+    number: K8
+    type: power_in
+  pin_K9:
+    name: NC
+    number: K9
+    type: no_connect
+  pin_L1:
+    name: VSS
+    number: L1
+    type: power_in
+  pin_L9:
+    name: VSS
+    number: L9
+    type: power_in
+  pin_M1:
+    name: VSS
+    number: M1
+    type: power_in
+  pin_M2:
+    name: VSS
+    number: M2
+    type: power_in
+  pin_M8:
+    name: VSS
+    number: M8
+    type: power_in
+  pin_M9:
+    name: VSS
+    number: M9
+    type: power_in
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-nora-w306.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: u_blox
+taxonomy_15: nora_w306_00b
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: bluetooth
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_bluetooth_u_blox_nora_w306_00b/working.yaml

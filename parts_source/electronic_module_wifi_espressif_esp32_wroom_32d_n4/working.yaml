@@ -1,0 +1,242 @@
+category: other
+category_name: Other
+datasheet_note: Espressif ESP32-WROOM-32D and ESP32-WROOM-32U v2.8 pp. 3, 8–10, 26,
+  36, 40. Table 1 covers the standard 4 MB 32D. LCSC C473012 identifies the N4 order.
+  Saved photo at queue/601_1100/evidence/606/photo.jpg.
+datasheet_url: https://documentation.espressif.com/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf
+dimensions_mm:
+  antenna_length: 6.19
+  height: 3.1
+  length: 18
+  pcb_thickness: 0.8
+  pitch: 1.27
+  shield_length: 15.8
+  shield_width: 17.6
+  width: 25.5
+distributors:
+- key: jlcpcb
+  part_number: C473012
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C473012
+drawing_handoff:
+  assembly: Hold assembly for stocked order, flash size and shield verification. Review
+    pad and stencil variants, board face, antenna clearance, EN timing and boot straps.
+  board_evidence: 10 SparkFun IC-15676 sites. Five standard and two DFM_PASTE with
+    18 mm row spacing, three NARROW at 16.476 mm. All have nine 1.33 mm ground squares.
+    Pins 1, 15, 38 and centre grounded, 2 on 3V3, 17–22 and 32 open. Board strings
+    do not establish flash size.
+  dimensions: Fig. 8 gives 18 × 25.5 × 3.10 mm ±0.15, PCB 0.80, antenna region 6.19,
+    shield 15.80 × 17.60 and 3.60 square underside pad.
+  land_pattern: Fig. 11 and KiCad 14+10+14 lands 1.50 × 0.90 on 1.27 pitch. Rows 17.50
+    apart. KiCad pad 39 includes a common 3.8 square, nine 0.90 lands at 1.4 pitch
+    and vias. Review stencil and antenna keepout.
+  marking: C473012 front photo shows ESP32-WROOM-32D upright below the brand. Omit
+    branding, approvals, QR and variable codes. No memory suffix on the shield.
+  model_reference: No exact KiCad STEP installed. Fig. 8 shield, carrier, underside
+    ground and castellations. Approximate antenna trace under dark solder mask, plating
+    and corner radii. Display only.
+  orientation: Antenna up. Pin 1 is the upper left castellation. The small shield
+    hole is near the lower left. Keep pins 17–22 for internal flash and pin 32 open.
+  package_reference: 32D PCB antenna, 38 edge contacts and underside ground. Match
+    the D suffix. Other memory options and the shorter coax version require separate
+    review.
+electrical:
+  chip: ESP32-D0WD up to 240 MHz, 4 MB SPI flash
+  lifecycle: Not recommended for new designs
+  radio: 2.4 GHz 802.11 b/g/n, Bluetooth Classic and LE, integrated PCB antenna
+  supply: 3.0–3.6 V, nominal 3.3 V, external supply capable of at least 500 mA
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_Module:ESP32-WROOM-32D
+  symbol: RF_Module:ESP32-WROOM-32D
+lcsc_search: ESP32-WROOM-32D-N4
+manufacturer: Espressif
+manufacturers:
+- manufacturer: Espressif
+  part_number: ESP32-WROOM-32D-N4
+name_proper: Espressif ESP32-WROOM-32D-N4 Wi-Fi and Bluetooth module, 4 MB flash,
+  PCB antenna
+name_readable: Espressif ESP32-WROOM-32D-N4 Wi-Fi and Bluetooth module, 4 MB flash,
+  PCB antenna
+name_readable_override: Espressif ESP32-WROOM-32D-N4 Wi-Fi and Bluetooth module, 4
+  MB flash, PCB antenna
+name_short: Espressif ESP32-WROOM-32D-N4 Wi-Fi and Bluetooth module, 4 MB flash, PCB
+  antenna
+part_number_jlcpcb: C473012
+part_number_manufacturer: ESP32-WROOM-32D-N4
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: IO25
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: IO26
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IO27
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: IO14
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: IO12
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: GND
+    number: '15'
+    type: passive
+  pin_16:
+    name: IO13
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: SHD/SD2
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: SWP/SD3
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: SCS/CMD
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: VDD
+    number: '2'
+    type: power_in
+  pin_20:
+    name: SCK/CLK
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: SDO/SD0
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: SDI/SD1
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: IO15
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: IO2
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: IO0
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: IO4
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: IO16
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: IO17
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: IO5
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_30:
+    name: IO18
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: IO19
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: NC
+    number: '32'
+    type: no_connect
+  pin_33:
+    name: IO21
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: RXD0/IO3
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: TXD0/IO1
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: IO22
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: IO23
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: GND
+    number: '38'
+    type: passive
+  pin_39:
+    name: GND
+    number: '39'
+    type: passive
+  pin_4:
+    name: SENSOR_VP
+    number: '4'
+    type: input
+  pin_5:
+    name: SENSOR_VN
+    number: '5'
+    type: input
+  pin_6:
+    name: IO34
+    number: '6'
+    type: input
+  pin_7:
+    name: IO35
+    number: '7'
+    type: input
+  pin_8:
+    name: IO32
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: IO33
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C473012.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: espressif
+taxonomy_15: esp32_wroom_32d_n4
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_espressif_esp32_wroom_32d_n4/working.yaml

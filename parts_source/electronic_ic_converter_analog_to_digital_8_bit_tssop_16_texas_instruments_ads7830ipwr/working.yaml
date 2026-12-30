@@ -1,0 +1,133 @@
+category: interface
+category_name: Interface
+datasheet_note: TI SBAS302C pp. 1–6, 20 and 24–26. Adafruit 5836 photo https://cdn-shop.adafruit.com/970x728/5836-01.jpg
+  in queue/301_600/evidence/522/photo.jpg.
+datasheet_url: https://www.ti.com/lit/ds/symlink/ads7830.pdf
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.65
+  length: 5.0
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  width: 4.4
+distributors: []
+drawing_handoff:
+  assembly: Check COM and REF jumpers before enabling internal reference. Do not drive
+    REF externally with internal reference active. Confirm pull-ups and address.
+  board_evidence: Adafruit 5836 IC1. 1–8 board A0–A7 analog, 9 GND, 10 C1 and SJ1,
+    11 COM via SJ4, 12/13 digital ADDR0/1, 14/15 SCL/SDA, 16 AVDD. Reel unconfirmed.
+  dimensions: Body 5.0 × 4.4 ±0.1, 6.4 ±0.2 lead span. Height 1.2 maximum.
+  land_pattern: TI example 1.5 × 0.45 at 5.8 row centres. KiCad 1.475 × 0.40 at 5.725
+    vs shorter Adafruit 0.9906 × 0.3048 at 5.8356. Check toe and mask.
+  marking: TI addendum p. 20 ADS above 7830I. Faint Adafruit image supports orientation.
+    Omit trace and logo.
+  model_reference: KiCad TSSOP-16 1.1 mm high within PW outline. Index and typeface
+    approximate.
+  orientation: Pin 1 CH0 at lower left for readable text. KiCad vertical with 1 upper
+    left.
+  package_reference: TI PW0016A. Large reel selected. IPWT uses same package. KiCad
+    stores this ADC in Analog_DAC.
+electrical:
+  inputs: 8 single-ended or 4 differential
+  reference: 2.5 V internal or external
+  sample_rate: 70 kSPS
+  supply: Specified performance 2.7–3.6 V or 4.75–5.25 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+  symbol: Analog_DAC:ADS7830
+lcsc_search: ADS7830IPWR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: ADS7830IPWR
+name_proper: Texas Instruments ADS7830IPWR 8-channel 8-bit I2C SAR ADC TSSOP-16
+name_readable: Texas Instruments ADS7830IPWR 8-channel 8-bit I2C SAR ADC TSSOP-16
+name_readable_override: Texas Instruments ADS7830IPWR 8-channel 8-bit I2C SAR ADC
+  TSSOP-16
+name_short: Texas Instruments ADS7830IPWR 8-channel 8-bit I2C SAR ADC TSSOP-16
+part_number_manufacturer: ADS7830IPWR
+pins:
+  pin_1:
+    name: CH0
+    number: '1'
+    type: input
+  pin_10:
+    name: REFin/REFout
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: COM
+    number: '11'
+    type: input
+  pin_12:
+    name: A0
+    number: '12'
+    type: input
+  pin_13:
+    name: A1
+    number: '13'
+    type: input
+  pin_14:
+    name: SCL
+    number: '14'
+    type: input
+  pin_15:
+    name: SDA
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: VDD
+    number: '16'
+    type: power_in
+  pin_2:
+    name: CH1
+    number: '2'
+    type: input
+  pin_3:
+    name: CH2
+    number: '3'
+    type: input
+  pin_4:
+    name: CH3
+    number: '4'
+    type: input
+  pin_5:
+    name: CH4
+    number: '5'
+    type: input
+  pin_6:
+    name: CH5
+    number: '6'
+    type: input
+  pin_7:
+    name: CH6
+    number: '7'
+    type: input
+  pin_8:
+    name: CH7
+    number: '8'
+    type: input
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://www.ti.com/product/ADS7830/part-details/ADS7830IPWR
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: ads7830ipwr
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: analog_to_digital_8_bit
+taxonomy_5: tssop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_analog_to_digital_8_bit_tssop_16_texas_instruments_ads7830ipwr/working.yaml

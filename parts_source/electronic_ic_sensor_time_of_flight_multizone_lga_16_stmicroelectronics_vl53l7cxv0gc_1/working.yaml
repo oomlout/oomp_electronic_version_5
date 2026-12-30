@@ -1,0 +1,152 @@
+category: ic
+category_name: IC
+datasheet_note: ST DS13865 Rev 8 pp. 1, 6–8, 27–29, 31, 35. ST AN5853 Rev 3 p. 4 and
+  LCSC C5270520 photo in queue/301_600/evidence/569/. Board land source is the Adafruit
+  Rev B X1 guide entry.
+datasheet_url: https://www.st.com/resource/en/datasheet/vl53l7cx.pdf?download=true
+dimensions_mm:
+  height: 1.6
+  lead_pitch: 0.75
+  length: 6.4
+  width: 3.03
+distributors:
+- key: jlcpcb
+  part_number: C5270520
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5270520
+drawing_handoff:
+  assembly: Ground B4 with thermal vias to a plane per AN5853. Verify 47 kΩ pull-ups
+    on C2, INT and LPn, pull-down on A1 and bus pull-ups. Leave C5 open. Remove liner
+    and check optical clearance, laser safety and L7 firmware.
+  board_evidence: Adafruit VL53L7CX Rev B X1 has value VL53L7CX but VL53L5C library
+    name. A1 reset, A3 INT, A5 LPn, C2 RSVD, C3 SDA, C4 SCL. A4, B1, B7 at 3.3 V,
+    A2/A6/A7/B4/C1/C6/C7 grounded and C5 open per Table 3. Host uses 2.20 mm row separation,
+    B1/B7 at ±2.70 and narrower B4 at 2.30 × 1.20. Confirm overlap, pull resistors
+    and thermal performance.
+  dimensions: Fig. 21 body 6.400 ±0.030 × 3.030 ±0.060 × 1.600 ±0.050 mm. Fig. 22
+    substrate 6.2 × 2.83. Optical centres 4.0 mm apart. Check Fig. 24 exclusion zones.
+  land_pattern: Top-side land template with nominal 0.50 squares, outer row separation
+    2.10 mm and B pins at ±2.65. B4 copper 3.70 × 1.20, larger than module 2.316 ×
+    1.20, following the proportions in AN5853 Fig. 3. Thermal via design and paste
+    pattern require board review.
+  marking: Figs. 21 and 26 show the fixed L7 anti-mixing mark. Omit the 2D code, unspecified
+    underside silicon ID and tracking codes. Photo shows the temporary liner.
+  model_reference: Uncovered module. Same substrate and terminal pattern as rank 113.
+    Distinct L7 cap, height and legend. Window contours, inserts, finish and type
+    are illustrative.
+  orientation: Top view A1 lower right at the small round mark. L7 lower left. The
+    square at C7 upper left is a code location.
+  package_reference: Optical LGA16 plus grounded B4 thermal pad. Table 26 specifies
+    the V0GC/1 reel with liner, confirmed by C5270520. V9GC/1 is supplied without
+    a liner. Board value alone does not indicate packing.
+electrical:
+  interface: I2C, active high interface reset
+  optics: 940 nm emitter, 90° diagonal field of view, 4 × 4 or 8 × 8 zones
+  range: Up to 350 cm depending on target, ambient and mode
+  supply: AVDD 2.8 or 3.3 V, IOVDD 1.8, 2.8 or 3.3 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l7cxv0gc_1
+  symbol: OOMP_Custom:electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l7cxv0gc_1
+lcsc_search: VL53L7CXV0GC/1
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: VL53L7CXV0GC/1
+name_proper: STMicroelectronics VL53L7CXV0GC/1 90° multizone time-of-flight sensor
+  optical LGA-16 with liner
+name_readable: STMicroelectronics VL53L7CXV0GC/1 90° multizone time-of-flight sensor
+  optical LGA-16 with liner
+name_readable_override: STMicroelectronics VL53L7CXV0GC/1 90° multizone time-of-flight
+  sensor optical LGA-16 with liner
+name_short: STMicroelectronics VL53L7CXV0GC/1 90° multizone time-of-flight sensor
+  optical LGA-16 with liner
+part_number_jlcpcb: C5270520
+part_number_manufacturer: VL53L7CXV0GC/1
+pins:
+  pin_A1:
+    name: I2C_RST
+    number: A1
+    type: input
+  pin_A2:
+    name: RSVD4
+    number: A2
+    type: power_in
+  pin_A3:
+    name: INT
+    number: A3
+    type: bidirectional
+  pin_A4:
+    name: IOVDD
+    number: A4
+    type: power_in
+  pin_A5:
+    name: LPn
+    number: A5
+    type: input
+  pin_A6:
+    name: RSVD1
+    number: A6
+    type: power_in
+  pin_A7:
+    name: RSVD2
+    number: A7
+    type: power_in
+  pin_B1:
+    name: AVDD
+    number: B1
+    type: power_in
+  pin_B4:
+    name: THERMALPAD
+    number: B4
+    type: power_in
+  pin_B7:
+    name: AVDD
+    number: B7
+    type: power_in
+  pin_C1:
+    name: GND
+    number: C1
+    type: power_in
+  pin_C2:
+    name: RSVD6
+    number: C2
+    type: bidirectional
+  pin_C3:
+    name: SDA
+    number: C3
+    type: bidirectional
+  pin_C4:
+    name: SCL
+    number: C4
+    type: input
+  pin_C5:
+    name: RSVD5
+    number: C5
+    type: no_connect
+  pin_C6:
+    name: RSVD3
+    number: C6
+    type: power_in
+  pin_C7:
+    name: GND
+    number: C7
+    type: power_in
+product_url: https://www.st.com/en/imaging-and-photonics-solutions/vl53l7cx.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: vl53l7cxv0gc_1
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight_multizone
+taxonomy_5: lga_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l7cxv0gc_1/working.yaml

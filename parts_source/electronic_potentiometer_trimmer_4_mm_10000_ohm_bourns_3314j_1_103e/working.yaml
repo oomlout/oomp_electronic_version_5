@@ -1,0 +1,96 @@
+category: other
+category_name: Other
+datasheet_note: Bourns 3314 Rev 07/24 pp. 1–2, 4, 6. J hooks, -1 single slot, E embossed
+  tape 500 per 7 inch reel. Exclude cross slot -2, reverse markings and gull wing.
+datasheet_url: https://www.bourns.com/docs/Product-Datasheets/3314.pdf
+dimensions_mm:
+  body_width: 4.5
+  height: 2.55
+  lead_pitch: 2.35
+  length: 4.5
+  slot_depth: 0.51
+  width: 5.0
+distributors:
+- key: jlcpcb
+  part_number: C36376
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C36376
+drawing_handoff:
+  assembly: Check land overlap, clearance for adjustment, tolerance and the direction
+    of increasing current or contrast on each board. Verify safe motor current before
+    energising. Single-slot E order is a candidate.
+  board_evidence: Six Adafruit RTRIM3314J sites. Original EAGLE files all have pad
+    1 lower right, pad 3 lower left and wiper 2 above. End centres ±1.20 instead of
+    ±1.15, wiper Y −1.90 instead of −2.00. Pin 3 grounded on A4988 and two LCD sites,
+    pin 1 grounded on audio, STSPIN220 and TMC2209.
+  dimensions: 4.5 mm square housing, 5.0 over J leads, 2.55 tall. Terminal widths
+    0.80 and 1.30. Adjustment slot 2.45 x 0.51 x 0.51.
+  land_pattern: P. 1 pads centred at (1.15,2), (0,-2), (-1.15,2). Ends 1.30 x 2, wiper
+    2 square. KiCad Potentiometer_Bourns_3314J_Vertical swaps ends after 180 degree
+    rotation. Use custom.
+  marking: Bourns p. 2 marking specification and p. 6 resistance table confirm 103
+    at 10 kΩ. LCSC C36376 adjustment-side photo shows 103 lower left with wiper above.
+    Exclude brand graphic and changing date characters.
+  model_reference: Drawing pp. 1–2. Single slot with circular recesses. KiCad 3314J
+    STEP confirms 4.5 x 5 and single slot, its wiper is at bottom. Formed leads, lid
+    clips, materials and index marks illustrative. Light housing and cream rotor from
+    C36376 photos.
+  orientation: P. 1 top view. Wiper 2 at top, 3 lower left, 1 lower right. Clockwise
+    moves toward 3 per p. 4.
+  package_reference: 3314J-1 standard top marking. MSL 1.
+electrical:
+  adjustment: 210° electrical, 240° mechanical
+  power: 0.25 W at 70 °C derate to zero at 125 °C
+  resistance_ohm: 10000
+  temperature: −55 to +125 °C
+  temperature_coefficient: ±100 ppm/°C
+  tolerance: ±20%
+  voltage: 300 V family ceiling subject to power rating. At 10 kΩ nominal and 0.25
+    W the full-track limit is 50 V.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_potentiometer_trimmer_4_mm_10000_ohm_bourns_3314j_1_103e
+  symbol: Device:R_Potentiometer
+lcsc_search: 3314J-1-103E
+manufacturer: Bourns
+manufacturers:
+- manufacturer: Bourns
+  part_number: 3314J-1-103E
+name_proper: Bourns 3314J-1-103E 10 kΩ single-turn cermet trimmer, top adjustment
+name_readable: Bourns 3314J-1-103E 10 kΩ single-turn cermet trimmer, top adjustment
+name_readable_override: Bourns 3314J-1-103E 10 kΩ single-turn cermet trimmer, top
+  adjustment
+name_short: Bourns 3314J-1-103E 10 kΩ single-turn cermet trimmer, top adjustment
+part_number_jlcpcb: C36376
+part_number_manufacturer: 3314J-1-103E
+pins:
+  pin_1:
+    name: CCW
+    number: '1'
+    type: passive
+  pin_2:
+    name: Wiper
+    number: '2'
+    type: passive
+  pin_3:
+    name: CW
+    number: '3'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C36376.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: bourns
+taxonomy_15: 3314j_1_103e
+taxonomy_2: potentiometer
+taxonomy_3: trimmer
+taxonomy_4: 4_mm
+taxonomy_5: 10000_ohm
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_potentiometer_trimmer_4_mm_10000_ohm_bourns_3314j_1_103e/working.yaml

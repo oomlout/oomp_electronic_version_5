@@ -1,0 +1,117 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI ZHCSHV0C rev. C. Variant p. 3, pins p. 4, limits p. 5, exact order
+  and marking PDF p. 40, DSG0008A outline and example layouts PDF pp. 46–48.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps2595
+dimensions_mm:
+  exposed_pad_length: 0.9
+  exposed_pad_width: 1.6
+  height: 0.75
+  lead_pitch: 0.5
+  length: 2.0
+  maximum_height: 0.8
+  width: 2.0
+distributors:
+- key: jlcpcb
+  part_number: C2653844
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2653844
+drawing_handoff:
+  assembly: Tie 8 and exposed 9 to GND. Do not float EN/OVLO. Check dVdt slew capacitance,
+    fault pull-up, ILM resistor, copper and thermal derating.
+  board_evidence: Guide 63. Four WSON layouts match pad sizes and row positions. Map
+    PAD to 9 GND. Pins 3/4 VIN, 5 on 5.0V, 2 active low TPSEN. Confirm actual VIN,
+    fault pull-up and ILM resistor. This part limits current and does not regulate
+    output to 5 V.
+  dimensions: 2 × 2 mm nominal. Height 0.70–0.80 mm. 0.50 pitch, 0.90 × 1.60 exposed
+    pad.
+  land_pattern: TI PDF pp. 47–48. 0.50 × 0.25 lands on 1.90 row centres. EP 0.90 ×
+    1.60 with two 0.90 × 0.70 paste openings at ±0.45. Verify thermal vias and stencil.
+  marking: ES73 for TPS259573DSGR in TI packaging addendum PDF p. 40. No date or production
+    codes. Position, orientation and index treatment illustrative.
+  model_reference: TI 4218900/E nominal body, terminals and underside slug. Simplified
+    terminal ends, index and mould draft.
+  orientation: Top view, dVdt pin 1 at upper left and pins 1–4 down the left side.
+  package_reference: DSG0008A WSON with grounded pad 9. R is the 3000-unit reel.
+electrical:
+  continuous_current: 4 A through 125 °C junction, 5 A through 105 °C subject to thermal
+    and PCB limits
+  current_limit_resistor: 487 to 5000 Ω
+  enable: Active low, programmable overvoltage lockout
+  input_voltage: 2.7 to 18 V
+  junction_temperature: −40 to +125 °C
+  protection: Adjustable current limit, auto-retry, open-drain fault
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_efuse_wson_8_texas_instruments_tps259573dsgr
+  symbol: OOMP_Custom:electronic_ic_power_management_efuse_wson_8_texas_instruments_tps259573dsgr
+lcsc_search: TPS259573DSGR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS259573DSGR
+name_proper: Texas Instruments TPS259573DSGR active-low eFuse with adjustable overvoltage
+  lockout, WSON-8
+name_readable: Texas Instruments TPS259573DSGR active-low eFuse with adjustable overvoltage
+  lockout, WSON-8
+name_readable_override: Texas Instruments TPS259573DSGR active-low eFuse with adjustable
+  overvoltage lockout, WSON-8
+name_short: Texas Instruments TPS259573DSGR active-low eFuse with adjustable overvoltage
+  lockout, WSON-8
+part_number_jlcpcb: C2653844
+part_number_manufacturer: TPS259573DSGR
+pins:
+  pin_1:
+    name: dVdt
+    number: '1'
+    type: passive
+  pin_2:
+    name: ~{EN}/OVLO
+    number: '2'
+    type: input
+  pin_3:
+    name: IN
+    number: '3'
+    type: power_in
+  pin_4:
+    name: IN
+    number: '4'
+    type: power_in
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+  pin_6:
+    name: ~{FLT}
+    number: '6'
+    type: open_collector
+  pin_7:
+    name: ILM
+    number: '7'
+    type: passive
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GND
+    number: '9'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS259573DSGR/C2653844
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps259573dsgr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: efuse
+taxonomy_5: wson_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_efuse_wson_8_texas_instruments_tps259573dsgr/working.yaml

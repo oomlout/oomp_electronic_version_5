@@ -1,0 +1,116 @@
+category: interface
+category_name: Interface
+datasheet_note: Microchip DS22187E pp. 1, 21–22, 59–61 and 65. LCSC C108207 front
+  in queue/301_600/evidence/580/.
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22187E.pdf
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.5
+  length: 3.0
+  overall_width_across_leads: 4.9
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C108207
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C108207
+drawing_handoff:
+  assembly: Bypass VDD with 0.1 µF close to pin 1. Verify bus pull-ups, LDAC state,
+    EEPROM address and analog output loading. Pull RDY/BSY up when used despite generic
+    output type in KiCad.
+  board_evidence: Adafruit MCP4728 IC1 MSOP10. 1 VCC, 2 SCL, 3 SDA, 4 LDAC, 5 RDY,
+    6–9 VOUTA–D, 10 GND. Lands 0.25 × 1.00 on 4.2262 centres narrower and shorter
+    than recommended. Check solder coverage.
+  dimensions: Microchip C04-021B p. 60. MSOP-10, 3 × 3 body, 4.90 lead span, 1.10
+    maximum height, 0.50 pitch, 0.15–0.33 wide leads.
+  land_pattern: Microchip p. 61 shows 0.30 × 1.40 contacts on 4.40 centres. KiCad
+    0.35 × 1.50 on 4.20 centres. Same pitch.
+  marking: 4728UN confirmed by p. 59 and C108207. Top line with pin-one dot lower
+    left. Exclude YWWNNN and logo.
+  model_reference: KiCad MSOP-10 STEP at maximum height. No exposed pad.
+  orientation: Pin 1 VDD lower left on p. 60 and board, upper left in KiCad. Pin 10
+    VSS opposite pin 1.
+  package_reference: MCP4728-E/UN default address option per p. 65. T packing has
+    same marking. Explicit A0 and other factory address variants use other codes.
+    Board does not prove packing.
+electrical:
+  interface: I²C with EEPROM address bits default 000 (7-bit address 0x60). RDY/BSY
+    open-drain.
+  outputs: Four buffered 12-bit outputs. Internal 2.048 V reference with gain 1 or
+    2 or VDD reference. Allow output headroom.
+  supply: 2.7–5.5 V
+  temperature: −40 to 125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+  symbol: Analog_DAC:MCP4728
+lcsc_search: MCP4728-E/UN
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: MCP4728-E/UN
+name_proper: Microchip MCP4728-E/UN quad 12-bit DAC with EEPROM MSOP-10
+name_readable: Microchip MCP4728-E/UN quad 12-bit DAC with EEPROM MSOP-10
+name_readable_override: Microchip MCP4728-E/UN quad 12-bit DAC with EEPROM MSOP-10
+name_short: Microchip MCP4728-E/UN quad 12-bit DAC with EEPROM MSOP-10
+part_number_jlcpcb: C108207
+part_number_manufacturer: MCP4728-E/UN
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VSS
+    number: '10'
+    type: power_in
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: SDA
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: ~{LDAC}
+    number: '4'
+    type: input
+  pin_5:
+    name: RDY/~{BSY}
+    number: '5'
+    type: output
+  pin_6:
+    name: VOUTA
+    number: '6'
+    type: output
+  pin_7:
+    name: VOUTB
+    number: '7'
+    type: output
+  pin_8:
+    name: VOUTC
+    number: '8'
+    type: output
+  pin_9:
+    name: VOUTD
+    number: '9'
+    type: output
+product_url: https://www.microchip.com/en-us/product/MCP4728
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mcp4728_e_un
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: digital_to_analog_quad
+taxonomy_5: msop_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_digital_to_analog_quad_msop_10_microchip_mcp4728_e_un/working.yaml

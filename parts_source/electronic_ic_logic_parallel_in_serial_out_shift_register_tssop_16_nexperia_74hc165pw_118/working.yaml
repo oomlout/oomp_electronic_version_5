@@ -1,0 +1,145 @@
+category: logic
+category_name: Logic
+datasheet_note: Nexperia 74HC_HCT165 rev 8 pp. 2–5 and 14. LCSC C80696 exact HC order
+  and photograph. Select HC for 3.3 V. HCT requires 4.5–5.5 V.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/581a3a30f07ab5fec4b563321f834e05.pdf?productCode=C80696
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.65
+  length: 5.0
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  width: 4.4
+distributors:
+- key: jlcpcb
+  part_number: C80696
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C80696
+drawing_handoff:
+  assembly: Manufacturer and HC subfamily proposed for generic 74*165. Check logic
+    levels, button pull resistors and timing against the board firmware. Verify reel
+    and fit before use.
+  board_evidence: PyBadge and PyGamer IC1 PL BUTTON_LATCH, CP BUTTON_CLK, Q7 BUTTON_OUT,
+    pin 7 open, DS and CE grounded, +3V3 supply. D4–7 BUTTON4–7. D0–3 BUTTON0–3 on
+    PyBadge and grounded on PyGamer. Verified missing names by pad number.
+  dimensions: 4.4 × 5.0 body, pitch 0.65, span 6.4 ±0.2, maximum height 1.20. Display
+    height 1.10.
+  land_pattern: Official footprint pad 1 at −2.8625,−2.275, 1.475 × 0.4. Both boards
+    use 0.3048 × 0.9906 lands on 5.8356 rows in original orientation. Pitch and numbering
+    agree.
+  marking: C80696 reads HC165 with dimple at lower left. Omit all remaining trace
+    lines. First line shifts to the right after clockwise rotation.
+  model_reference: Verified TSSOP-16 KiCad geometry as for 74HC595PW. Marking typeface
+    and offset approximate.
+  orientation: Pin 1 PL lower left in p.14, rotate clockwise into KiCad. Pin 9 Q7
+    is true output. CE and PL active low.
+  package_reference: SOT403-1 PW TSSOP16 per fig.12. Order suffix 118 selected by
+    listing.
+electrical:
+  function: PL low loads D0–D7 asynchronously. PL high and CE low shift from DS toward
+    Q7 on rising CP. Q7 presents D7 after load. Pin 7 is complementary.
+  logic_family: HC CMOS
+  supply_voltage: 2 to 6 V
+  temperature: −40 to +125 °C
+  thresholds: Table 6 at 4.5 V specifies VIH ≥3.15 V and VIL ≤1.35 V. Use rail-referenced
+    CMOS signals at 3.3 V.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+  symbol: 74xx:74HC165
+lcsc_search: 74HC165PW,118
+manufacturer: Nexperia
+manufacturers:
+- manufacturer: Nexperia
+  part_number: 74HC165PW,118
+name_proper: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register, TSSOP-16
+name_readable: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register,
+  TSSOP-16
+name_readable_override: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift
+  register, TSSOP-16
+name_short: Nexperia 74HC165PW,118 8-bit parallel-in serial-out shift register, TSSOP-16
+part_number_jlcpcb: C80696
+part_number_manufacturer: 74HC165PW,118
+pins:
+  pin_1:
+    name: ~{PL}
+    number: '1'
+    type: input
+  pin_10:
+    name: DS
+    number: '10'
+    type: input
+  pin_11:
+    name: D0
+    number: '11'
+    type: input
+  pin_12:
+    name: D1
+    number: '12'
+    type: input
+  pin_13:
+    name: D2
+    number: '13'
+    type: input
+  pin_14:
+    name: D3
+    number: '14'
+    type: input
+  pin_15:
+    name: ~{CE}
+    number: '15'
+    type: input
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power_in
+  pin_2:
+    name: CP
+    number: '2'
+    type: input
+  pin_3:
+    name: D4
+    number: '3'
+    type: input
+  pin_4:
+    name: D5
+    number: '4'
+    type: input
+  pin_5:
+    name: D6
+    number: '5'
+    type: input
+  pin_6:
+    name: D7
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{Q7}
+    number: '7'
+    type: output
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: Q7
+    number: '9'
+    type: output
+product_url: https://www.lcsc.com/product-detail/C80696.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nexperia
+taxonomy_15: 74hc165pw_118
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: parallel_in_serial_out_shift_register
+taxonomy_5: tssop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_parallel_in_serial_out_shift_register_tssop_16_nexperia_74hc165pw_118/working.yaml

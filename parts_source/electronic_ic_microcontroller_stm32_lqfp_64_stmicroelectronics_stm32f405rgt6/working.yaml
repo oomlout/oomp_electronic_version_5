@@ -1,0 +1,334 @@
+category: mcu
+category_name: MCU
+datasheet_note: ST DocID022152 Rev 4 June 2013. LQFP64 pin map p. 39, pin functions
+  table 7, supply and VCAP pp. 77–79, outline pp. 160–161, order p. 170.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579708251065683968-C15742.pdf
+dimensions_mm:
+  body_length: 10.0
+  body_width: 10.0
+  height: 1.5
+  lead_pitch: 0.5
+  length: 12.0
+  maximum_height: 1.6
+  width: 12.0
+distributors:
+- key: jlcpcb
+  part_number: C15742
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C15742
+drawing_handoff:
+  assembly: Check VCAP_1 and VCAP_2 stabilisation capacitors, analog supply filtering,
+    VBAT, boot straps, bypassing, clock and SWD access.
+  board_evidence: Guide 67. All 64 names agree after normalising VCAP suffix separators
+    and alternate functions. Generic STM32F405R at 5.70 offsets has no density confirmation.
+    Two RGT6 layouts use 0.22 × 1 lands, pin 1 lower left. One leaves VBAT open. Review
+    backup supply.
+  dimensions: 10 mm square mould, 12 mm overall, 0.50 pitch. Maximum height 1.60 mm.
+  land_pattern: KiCad 1.55 × 0.30 at 5.675 offsets. ST figure 78 uses 1.20 × 0.30
+    at 5.75 offsets. Check heel and toe overlap.
+  marking: STM32F405 above RGT6 from C15742 photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821090541933289472-C15742-%25E7%2599%25BD.jpg.
+    Preserve line break. Omit branding, production and revision codes. PDF p. 39 is
+    pin orientation evidence only.
+  model_reference: KiCad 10 × 10 LQFP-64. 12 mm total span and 1.5 mm height, generic
+    mould detail and centred legends.
+  orientation: KiCad top view with VBAT pin 1 upper left. The small index is lower
+    left with text upright. Rotate text clockwise 90° for the model.
+  package_reference: R 64 pins, G 1 MiB flash, T LQFP, 6 industrial. No EP.
+electrical:
+  cpu: Arm Cortex-M4 with FPU up to 168 MHz
+  flash: 1024 KiB
+  operating_temperature: −40 to +85 °C ambient
+  sram: 192 KiB including 64 KiB CCM, plus 4 KiB backup
+  supply_voltage: 1.8 to 3.6 V with internal reset active, check voltage scaling and
+    peripheral restrictions
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_QFP:LQFP-64_10x10mm_P0.5mm
+  symbol: MCU_ST_STM32F4:STM32F405RGTx
+lcsc_search: STM32F405RGT6
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: STM32F405RGT6
+name_proper: ST STM32F405RGT6 Arm Cortex-M4F microcontroller, 1 MB flash, LQFP-64
+name_readable: ST STM32F405RGT6 Arm Cortex-M4F microcontroller, 1 MB flash, LQFP-64
+name_readable_override: ST STM32F405RGT6 Arm Cortex-M4F microcontroller, 1 MB flash,
+  LQFP-64
+name_short: ST STM32F405RGT6 Arm Cortex-M4F microcontroller, 1 MB flash, LQFP-64
+part_number_jlcpcb: C15742
+part_number_manufacturer: STM32F405RGT6
+pins:
+  pin_1:
+    name: VBAT
+    number: '1'
+    type: power_in
+  pin_10:
+    name: PC2
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: PC3
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: VSSA
+    number: '12'
+    type: power_in
+  pin_13:
+    name: VDDA
+    number: '13'
+    type: power_in
+  pin_14:
+    name: PA0
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: PA1
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: PA2
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: PA3
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: VSS
+    number: '18'
+    type: power_in
+  pin_19:
+    name: VDD
+    number: '19'
+    type: power_in
+  pin_2:
+    name: PC13
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: PA4
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: PA5
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: PA6
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: PA7
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: PC4
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: PC5
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: PB0
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: PB1
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: PB2
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: PB10
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: PC14
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: PB11
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: VCAP_1
+    number: '31'
+    type: passive
+  pin_32:
+    name: VDD
+    number: '32'
+    type: power_in
+  pin_33:
+    name: PB12
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: PB13
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: PB14
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: PB15
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: PC6
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: PC7
+    number: '38'
+    type: bidirectional
+  pin_39:
+    name: PC8
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: PC15
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: PC9
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: PA8
+    number: '41'
+    type: bidirectional
+  pin_42:
+    name: PA9
+    number: '42'
+    type: bidirectional
+  pin_43:
+    name: PA10
+    number: '43'
+    type: bidirectional
+  pin_44:
+    name: PA11
+    number: '44'
+    type: bidirectional
+  pin_45:
+    name: PA12
+    number: '45'
+    type: bidirectional
+  pin_46:
+    name: PA13
+    number: '46'
+    type: bidirectional
+  pin_47:
+    name: VCAP_2
+    number: '47'
+    type: passive
+  pin_48:
+    name: VDD
+    number: '48'
+    type: power_in
+  pin_49:
+    name: PA14
+    number: '49'
+    type: bidirectional
+  pin_5:
+    name: PH0
+    number: '5'
+    type: bidirectional
+  pin_50:
+    name: PA15
+    number: '50'
+    type: bidirectional
+  pin_51:
+    name: PC10
+    number: '51'
+    type: bidirectional
+  pin_52:
+    name: PC11
+    number: '52'
+    type: bidirectional
+  pin_53:
+    name: PC12
+    number: '53'
+    type: bidirectional
+  pin_54:
+    name: PD2
+    number: '54'
+    type: bidirectional
+  pin_55:
+    name: PB3
+    number: '55'
+    type: bidirectional
+  pin_56:
+    name: PB4
+    number: '56'
+    type: bidirectional
+  pin_57:
+    name: PB5
+    number: '57'
+    type: bidirectional
+  pin_58:
+    name: PB6
+    number: '58'
+    type: bidirectional
+  pin_59:
+    name: PB7
+    number: '59'
+    type: bidirectional
+  pin_6:
+    name: PH1
+    number: '6'
+    type: bidirectional
+  pin_60:
+    name: BOOT0
+    number: '60'
+    type: input
+  pin_61:
+    name: PB8
+    number: '61'
+    type: bidirectional
+  pin_62:
+    name: PB9
+    number: '62'
+    type: bidirectional
+  pin_63:
+    name: VSS
+    number: '63'
+    type: power_in
+  pin_64:
+    name: VDD
+    number: '64'
+    type: power_in
+  pin_7:
+    name: NRST
+    number: '7'
+    type: input
+  pin_8:
+    name: PC0
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: PC1
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-STM32F405RGT6/C15742
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: stm32f405rgt6
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: stm32
+taxonomy_5: lqfp_64
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_stm32_lqfp_64_stmicroelectronics_stm32f405rgt6/working.yaml

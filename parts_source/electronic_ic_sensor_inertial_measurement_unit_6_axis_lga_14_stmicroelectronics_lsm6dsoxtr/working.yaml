@@ -1,0 +1,137 @@
+category: ic
+category_name: IC
+datasheet_note: ST DS12814 Rev 3, ordering and ranges p. 1, pinout and modes pp. 7–9,
+  electrical table 3 p. 13, package figure 28 p. 175. Fixed S4 from ST technical moderator
+  as cited in marking.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588904583804018688-C481766.pdf
+dimensions_mm:
+  height: 0.83
+  length: 3.0
+  maximum_height: 0.86
+  terminal_pitch: 0.5
+  width: 2.5
+distributors:
+- key: jlcpcb
+  part_number: C481766
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C481766
+drawing_handoff:
+  assembly: Place a 100 nF filter at each supply. For Mode 1 tie SDx and SCx to VDDIO
+    or GND, leave OCS_Aux open, SDO_Aux high or open. Check CS strap and SA0 address.
+  board_evidence: Rank 42. Six 3.3 V rail pairs. Four layouts match nominal centres,
+    two use 0.45 mm pads at X ±1.175. Two have open CS and one with CS high has both
+    SDx and SCx open. Verify interface and external strapping against table 1 before
+    assigning.
+  dimensions: 3.00 × 2.50 ±0.10 mm, 0.83 typical and 0.86 mm maximum height. 0.475
+    × 0.25 mm terminals inset 0.10 mm.
+  land_pattern: KiCad 0.625 × 0.35 lands. Signal centres match ST nominal terminal
+    positions. Verify mask and paste.
+  marking: S4 confirmed by ST technical moderator Peter Bensch, 25 February 2026,
+    https://community.st.com/mems-sensors-48/help-with-top-marking-code-for-lsm6dsoxtr-163185.
+    JLC C481766 photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821924900256727040-C481766/C481766-%E7%99%BD.jpg
+    supports top-left dot but text alignment and size are illustrative. Omit matrix
+    and YWW date.
+  model_reference: Figure 28 nominal geometry, including pin-one terminal bevel. Layer
+    split and finishes illustrative.
+  orientation: Top view p. 175 with pin 1 upper left, four contacts down the left
+    side. Use p. 7 for axis directions.
+  package_reference: LGA-14L, 3 mm along X. TR selects tape and reel.
+electrical:
+  interface: I²C or I3C with CS high, SPI with CS low
+  operating_temperature: −40 to +85 °C
+  range: ±2/4/8/16 g and ±125/250/500/1000/2000 degrees per second
+  supply: 1.71 to 3.6 V VDD, 1.62 to 3.6 V VDDIO
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y
+  symbol: OOMP_Custom:electronic_ic_sensor_inertial_measurement_unit_6_axis_lga_14_stmicroelectronics_lsm6dsoxtr
+lcsc_search: LSM6DSOXTR
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: LSM6DSOXTR
+name_proper: ST LSM6DSOXTR six-axis accelerometer and gyroscope with machine learning
+  core, LGA-14L
+name_readable: ST LSM6DSOXTR six-axis accelerometer and gyroscope with machine learning
+  core, LGA-14L
+name_readable_override: ST LSM6DSOXTR six-axis accelerometer and gyroscope with machine
+  learning core, LGA-14L
+name_short: ST LSM6DSOXTR six-axis accelerometer and gyroscope with machine learning
+  core, LGA-14L
+part_number_jlcpcb: C481766
+part_number_manufacturer: LSM6DSOXTR
+pins:
+  pin_1:
+    name: SDO/SA0
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: OCS_Aux
+    number: '10'
+    type: input
+  pin_11:
+    name: SDO_Aux
+    number: '11'
+    type: output
+  pin_12:
+    name: CS
+    number: '12'
+    type: input
+  pin_13:
+    name: SCL/SPC
+    number: '13'
+    type: input
+  pin_14:
+    name: SDA/SDI/SDO
+    number: '14'
+    type: bidirectional
+  pin_2:
+    name: SDx
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: SCx
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: INT1
+    number: '4'
+    type: output
+  pin_5:
+    name: VDDIO
+    number: '5'
+    type: power_in
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+  pin_9:
+    name: INT2/DEN
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-LSM6DSOXTR/C481766
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: lsm6dsoxtr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: inertial_measurement_unit_6_axis
+taxonomy_5: lga_14
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_inertial_measurement_unit_6_axis_lga_14_stmicroelectronics_lsm6dsoxtr/working.yaml

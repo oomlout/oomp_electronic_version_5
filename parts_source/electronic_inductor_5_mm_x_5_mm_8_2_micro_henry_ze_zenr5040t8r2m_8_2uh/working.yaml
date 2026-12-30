@@ -1,0 +1,84 @@
+category: inductor
+category_name: Inductor
+datasheet_note: Dongguan Zengyi ZENR5040 rev A dated 2023-10-10 pp.3–4. PDF p.3 reports
+  missing objects but Fig.2 and dimension table are legible. LCSC C42428068 photo.
+  reference and source_photo document rejected APV C7427138 lacking verified DCR.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/ff1c52ffa4fa7eb7cdc81a09c2eba1f6.pdf?productCode=C42428068
+dimensions_mm:
+  height: 4
+  length: 5
+  maximum_height: 4
+  terminal_length: 1.25
+  terminal_width: 4
+  width: 5
+distributors:
+- key: jlcpcb
+  part_number: C42428068
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C42428068
+drawing_handoff:
+  assembly: Hold for converter identity and peak ripple vs 2.7 A saturation. Check
+    RMS, DCR effect, thermals and paste on wider lands.
+  board_evidence: Rank 971 Adafruit Sparkle Motion WLED Friend L1 8.2uH / 2A / 150mOhm.
+    1 SW to U$10 and C12. 2 to 3.3V. Device TPS54302 but schematic value TPS54202.
+  dimensions: 5 ±0.3 square, 4 maximum. Underside gap 2.5 ±0.2 and electrode width
+    4 ±0.2.
+  land_pattern: Official KiCad APV footprint used only for exact p.3 lands 1.4 × 4.2
+    at ±1.85 with gap 2.3. Original 1.8 × 4.0 at ±1.8.
+  marking: C42428068 photo shows 8R2 upright between left and right terminals per
+    rotated Fig.2. Dot printing approximated.
+  model_reference: Use ZE stepped flanges and notched shoulders from photo and p.3.
+    APV STEP is a different single fused solid. Estimate flange thickness, radii and
+    resin.
+  orientation: Rotate p.3 pattern a quarter turn for pad 1 left and 2 right. Nonpolar,
+    winding start not identified visually.
+  package_reference: ZE magnetic resin shielded ferrite, nonpolar. Board specifies
+    value and format only.
+electrical:
+  dc_resistance: 48 mΩ typical, 62 mΩ maximum
+  inductance: 8.2 µH ±20% at 100 kHz
+  rated_current: 2.3 A
+  saturation_current: 2.7 A
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Inductor_SMD:L_APV_ANR5040
+  symbol: Device:L
+lcsc_search: 5_mm_x_5_mm 8.2uH
+manufacturer: ZE
+manufacturers:
+- manufacturer: ZE
+  part_number: ZENR5040T8R2M-8.2uH
+name_proper: ZE ZENR5040T8R2M-8.2uH 8.2 µH shielded power inductor, 5 × 5 mm
+name_readable: ZE ZENR5040T8R2M-8.2uH 8.2 µH shielded power inductor, 5 × 5 mm
+name_readable_override: ZE ZENR5040T8R2M-8.2uH 8.2 µH shielded power inductor, 5 ×
+  5 mm
+name_short: ZE ZENR5040T8R2M-8.2uH 8.2 µH shielded power inductor, 5 × 5 mm
+part_number_jlcpcb: C42428068
+part_number_manufacturer: ZENR5040T8R2M-8.2uH
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C42428068.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ze
+taxonomy_15: zenr5040t8r2m_8_2uh
+taxonomy_2: inductor
+taxonomy_3: 5_mm_x_5_mm
+taxonomy_4: 8_2_micro_henry
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_5_mm_x_5_mm_8_2_micro_henry_ze_zenr5040t8r2m_8_2uh/working.yaml

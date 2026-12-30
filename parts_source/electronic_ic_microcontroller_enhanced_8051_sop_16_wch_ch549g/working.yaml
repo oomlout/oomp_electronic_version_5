@@ -1,0 +1,139 @@
+category: mcu
+category_name: MCU
+datasheet_note: WCH CH549 V1H pp. 1-5, 85-86 and 89 section 18.3. CH549G SOP16. JLCPCB
+  C7463184 listing and magnified sample in queue/301_600/evidence/480/product.jpg
+  and photo.jpg.
+datasheet_url: https://www.wch-ic.com/download/file?id=262
+dimensions_mm:
+  body_width: 3.9
+  height: 1.8
+  lead_pitch: 1.27
+  length: 6.0
+  width: 10.0
+distributors:
+- key: jlcpcb
+  part_number: C7463184
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C7463184
+drawing_handoff:
+  assembly: Reject the board stock code C111292. Check installed processor, 5 V supply
+    and V33 capacitor before use. V33 must not power external loads. Verify PD firmware
+    and CC protection.
+  board_evidence: CH549 Type C Power Delivery U2 uses CH549G pin map including P1.1,
+    P2.2 and P2.4 on 1,10,11. 12 DP, 13 DM, 14 GND, 15 +5V, 16 C2 only. Conflicting
+    source C111292 identifies CH552G. Do not apply as an alias or substitution.
+  dimensions: P. 89 body 3.9 x 10, span 6.0, height 1.8, lead width 0.45 mm.
+  land_pattern: 0.60 x 1.95 on 4.95 spacing in KiCad. Source 0.6604 x 1.524 on 5.6388.
+    1.27 pitch both. Check heel and courtyard.
+  marking: JLCPCB C7463184 sample photo.jpg shows CH549G after WCH logo. Retain fixed
+    code only. Omit logo and trace line. P. 89 establishes package orientation.
+  model_reference: KiCad SOIC-16 body 9.9 rather than 10 mm to retain lead pitch.
+    Height scaled to WCH side view. Lettering size and relief approximate.
+  orientation: Pin 1 upper left. Rotate JLCPCB overhead sample clockwise for dot at
+    upper left and legend along right side.
+  package_reference: WCH G order 150 mil SOP16. Exclude CH548G and CH552G despite
+    common pitch.
+electrical:
+  bypass: 0.1 uF on VDD and on V33 at 5 V
+  interface: USB host/device, Type-C CC and PD, UART and SPI
+  memory: 64 KB flash, 256 bytes iRAM plus 2 KB xRAM
+  supply: 3.7 to 6.5 V with V33 bypassed only, or V33 tied to VDD at 3.0 to 3.6 V
+    with USB enabled
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch549g
+lcsc_search: CH549G
+manufacturer: WCH
+manufacturers:
+- manufacturer: WCH
+  part_number: CH549G
+name_proper: WCH CH549G enhanced 8051 USB microcontroller, SOP-16
+name_readable: WCH CH549G enhanced 8051 USB microcontroller, SOP-16
+name_readable_override: WCH CH549G enhanced 8051 USB microcontroller, SOP-16
+name_short: WCH CH549G enhanced 8051 USB microcontroller, SOP-16
+part_number_jlcpcb: C7463184
+part_number_manufacturer: CH549G
+pins:
+  pin_1:
+    name: P1.1
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: P2.2/PWM3/INT0
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: P2.4/PWM1/T2/CAP1
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: P5.1/DP
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: P5.0/DM
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: GND
+    number: '14'
+    type: power_in
+  pin_15:
+    name: VDD
+    number: '15'
+    type: power_in
+  pin_16:
+    name: V33
+    number: '16'
+    type: passive
+  pin_2:
+    name: P1.4/UCC1
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: P1.5/UCC2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: P1.6/VBUS
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: P1.7
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: P5.7/RST
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: P3.0/RXD
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: P3.1/TXD
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: P3.4/T0
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH549G/C7463184
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wch
+taxonomy_15: ch549g
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: enhanced_8051
+taxonomy_5: sop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch549g/working.yaml

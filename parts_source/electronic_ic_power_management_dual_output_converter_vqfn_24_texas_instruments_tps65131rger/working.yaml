@@ -1,0 +1,173 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI TPS6513x, RGER order and marking PDF p. 31, RGE0024B outline and
+  example layout pp. 37–39. C87663 view 3.
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/tps65130.pdf
+dimensions_mm:
+  exposed_pad: 2.45
+  height: 0.9
+  lead_pitch: 0.5
+  length: 4
+  maximum_height: 1
+  width: 4
+distributors:
+- key: jlcpcb
+  part_number: C87663
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C87663
+drawing_handoff:
+  assembly: Check EP coverage and grounding with the smaller board pad. Review feedback,
+    compensation and inductor currents independently on each rail.
+  board_evidence: Rank 218 Adafruit split-rail U1, 12 and 20 open, enables tied, nominal
+    ±12 V. Original 0.84 × 0.26 mm at ±1.935 mm and 2.1 mm square grounded EP.
+  dimensions: 4 mm square, 1 mm max, 0.5 mm pitch, 2.45 mm exposed square.
+  land_pattern: KiCad 0.775 × 0.25 mm at ±1.9875 mm, EP 2.45 mm. TI example 0.6 ×
+    0.25 mm at ±1.90 mm. Review paste and thermal vias.
+  marking: TI package addendum and C87663 view 3 confirm TPS6 over 5131 with index
+    at upper left. Exclude TI logo and variable lines.
+  model_reference: RGE0024B drawing, 0.90 mm display height. Centred square thermal
+    metal, simplified side exposure.
+  orientation: Pin 1 INP at upper left, dot above the lettering.
+  package_reference: RGE0024B, 24 perimeter pads and ground pad 25.
+electrical:
+  input_voltage: 2.7 to 5.5 V
+  output_voltage: Adjustable up to +15 V and down to -15 V
+  switch_current_limit: 2 A option
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm
+  symbol: Regulator_Switching:TPS65131RGE
+lcsc_search: TPS65131RGER
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS65131RGER
+name_proper: Texas Instruments TPS65131RGER dual positive and negative rail DC-DC
+  converter, VQFN-24
+name_readable: Texas Instruments TPS65131RGER dual positive and negative rail DC-DC
+  converter, VQFN-24
+name_readable_override: Texas Instruments TPS65131RGER dual positive and negative
+  rail DC-DC converter, VQFN-24
+name_short: Texas Instruments TPS65131RGER dual positive and negative rail DC-DC converter,
+  VQFN-24
+part_number_jlcpcb: C87663
+part_number_manufacturer: TPS65131RGER
+pins:
+  pin_1:
+    name: INP
+    number: '1'
+    type: input
+  pin_10:
+    name: ENN
+    number: '10'
+    type: input
+  pin_11:
+    name: PSN
+    number: '11'
+    type: input
+  pin_12:
+    name: NC
+    number: '12'
+    type: no_connect
+  pin_13:
+    name: OUTN
+    number: '13'
+    type: output
+  pin_14:
+    name: OUTN
+    number: '14'
+    type: passive
+  pin_15:
+    name: VNEG
+    number: '15'
+    type: input
+  pin_16:
+    name: FBN
+    number: '16'
+    type: input
+  pin_17:
+    name: VREF
+    number: '17'
+    type: output
+  pin_18:
+    name: CN
+    number: '18'
+    type: passive
+  pin_19:
+    name: AGND
+    number: '19'
+    type: power_in
+  pin_2:
+    name: PGND
+    number: '2'
+    type: power_in
+  pin_20:
+    name: NC
+    number: '20'
+    type: no_connect
+  pin_21:
+    name: CP
+    number: '21'
+    type: passive
+  pin_22:
+    name: FBP
+    number: '22'
+    type: input
+  pin_23:
+    name: VPOS
+    number: '23'
+    type: input
+  pin_24:
+    name: INP
+    number: '24'
+    type: input
+  pin_25:
+    name: EP
+    number: '25'
+    type: passive
+  pin_3:
+    name: PGND
+    number: '3'
+    type: passive
+  pin_4:
+    name: VIN
+    number: '4'
+    type: power_in
+  pin_5:
+    name: INN
+    number: '5'
+    type: input
+  pin_6:
+    name: INN
+    number: '6'
+    type: input
+  pin_7:
+    name: BSW
+    number: '7'
+    type: output
+  pin_8:
+    name: ENP
+    number: '8'
+    type: input
+  pin_9:
+    name: PSP
+    number: '9'
+    type: input
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS65131RGER/C87663
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps65131rger
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: dual_output_converter
+taxonomy_5: vqfn_24
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_dual_output_converter_vqfn_24_texas_instruments_tps65131rger/working.yaml

@@ -1,0 +1,109 @@
+category: ic
+category_name: IC
+datasheet_note: Sensirion STCC4 D1 June 2025 pp.3–5 and 15–17. Table 12 lists 3.000.976,
+  1500-piece reel. Current manufacturer PDF replaces legacy board URL.
+datasheet_url: https://sensirion.com/media/documents/6AED4B15/69295E41/CD_DS_STCC4_D1.pdf
+dimensions_mm:
+  height: 1.17
+  lead_pitch: 1.15
+  length: 3.0
+  maximum_height: 1.32
+  membrane_length: 1.6
+  membrane_width: 1.6
+  width: 4.0
+distributors: []
+drawing_handoff:
+  assembly: Keep membrane dry, intact and unobstructed. Use final IR or convection
+    reflow, no vapour phase or subsequent board wash. Verify ADDR, power-up, ripple
+    and compensation sensor wiring. Unused SHT4x bus pads must float.
+  board_evidence: Adafruit X1 drives SHT41 X2 via pins 2 and 8. SparkFun U2 drives
+    SHT40 U3 on matching nets, verified on PCB with schematic audit unchecked. Both
+    power 6 and 7 at 3.3 V. SparkFun matches recommended centres. Adafruit uses 0.80
+    lands shifted 0.025 outwards.
+  dimensions: 3 × 4 × 1.17 nominal. Substrate 0.23 and cap 0.85 reference. 1.6 square
+    membrane centred 0.50 toward pins 3–5. Bottom terminals 0.65 square.
+  land_pattern: Fig.4 NSMD 0.85 square lands, 2.05 row separation and 3.05 for 4/8.
+    Pin 1 upper-left corner clipped 0.26 at 45°. Tune mask for process.
+  marking: Use filled circle followed by STCC4 from Fig.5. Exclude batch line. Sensirion
+    oblique illustration shows membrane but does not resolve laser text.
+  model_reference: Display model per Fig.3. Approximate rolled rim, membrane thickness,
+    base colours and laser contrast. Preserve 1.17 nominal height.
+  orientation: SCL at upper left by dot, SDA_C and ADDR below, VSS bottom centre.
+    SCL_C at top centre. Keep sensing surface exposed.
+  package_reference: Metal cap LGA with protected opening. Fig.3 package and Fig.4
+    lands p.15.
+electrical:
+  accuracy: ±(100 ppm + 10% of reading) from 400 to 5000 ppm in continuous mode with
+    SHT4x compensation under Table 1 conditions
+  continuous_current_typ_ua: 950
+  i2c_address: 0x64 ADDR low, 0x65 ADDR high
+  logic: VDDIO 1.8 V to VDD applied at power-up
+  output_range_ppm: 380–32000
+  peak_current_max_ma: 4.2
+  supply_max_v: 5.5
+  supply_min_v: 2.7
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3
+lcsc_search: STCC4-D-R3
+manufacturer: Sensirion
+manufacturers:
+- manufacturer: Sensirion
+  part_number: STCC4-D-R3
+name_proper: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+name_readable: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+name_readable_override: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+name_short: Sensirion STCC4-D-R3 I²C CO₂ sensor, metal-cap LGA-8
+part_number_manufacturer: STCC4-D-R3
+pins:
+  pin_1:
+    name: SCL
+    number: '1'
+    type: input
+  pin_2:
+    name: SDA_C
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: ADDR
+    number: '3'
+    type: input
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SDA
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: VDDIO
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: SCL_C
+    number: '8'
+    type: output
+product_url: https://sensirion.com/products/catalog/STCC4
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sensirion
+taxonomy_15: stcc4_d_r3
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_carbon_dioxide
+taxonomy_5: lga_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gas_carbon_dioxide_lga_8_sensirion_stcc4_d_r3/working.yaml

@@ -1,0 +1,83 @@
+category: other
+category_name: Other
+datasheet_note: Everlight DPT-0000247 Rev 6 pp. 1–3. PT26-21C/TR8 drawing and header
+  control over inconsistent B in prose. Adafruit badge photos in queue/301_600/evidence/523.
+datasheet_url: https://everlightamericas.com/datasheets/DPT-0000247.pdf
+dimensions_mm:
+  board_hole_diameter: 2.5
+  height: 1.9
+  length: 3.2
+  lens_diameter: 1.6
+  substrate_thickness: 0.3
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C73930
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C73930
+drawing_handoff:
+  assembly: Review aperture and reflow versus p. 2 and badge stencil. Avoid lens obstruction.
+    Response peaks in IR and requires calibration for lux.
+  board_evidence: BLM badge U2 ALS-PT26-21C has 1 LIGHT, 2 +3V3. Board uses Ø2.4 with
+    overlapping 1.5 × 1.6 lands and no automatic paste. Confirm populated order before
+    linking.
+  dimensions: 3.2 × 1.6 × 1.9 overall, ±0.1 unless specified. Lens diameter 1.6. Carrier
+    thickness 0.30.
+  land_pattern: P. 2 Ø2.5 NPTH. Pads 0.75 × 1.6 moved outward 0.10 each from ±1.625
+    for 0.10 nominal hole clearance. Confirm pad overlap and drill tolerances with
+    fabricator.
+  marking: P. 2 collector mark and source_photo.png support green rear tab pointing
+    toward 2. No lettering.
+  model_reference: Lens profile, green ink edges, wrap thickness and finishes illustrative.
+    pinout.png confirms sensor window.
+  orientation: Seen from solder side, emitter 1 left and collector 2 right. Dome faces
+    down through unplated hole.
+  package_reference: Two-terminal reverse mount with clear dome. C73930 listing category
+    is misleading. Check ordered suffix before assembly.
+electrical:
+  absolute_limits: VCEO 30 V, VECO 5 V, IC 20 mA, 75 mW
+  peak_response: 940 nm
+  photocurrent: 0.3 mA min, 2.6 mA typ at VCE 5 V and 1 mW/cm²
+  temperature: −25 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_ambient_light_phototransistor_reverse_mount_everlight_pt26_21c_tr8
+  symbol: OOMP_Custom:electronic_sensor_ambient_light_phototransistor_reverse_mount_everlight_pt26_21c_tr8
+lcsc_search: PT26-21C/TR8
+manufacturer: Everlight
+manufacturers:
+- manufacturer: Everlight
+  part_number: PT26-21C/TR8
+name_proper: Everlight PT26-21C/TR8 reverse mount phototransistor
+name_readable: Everlight PT26-21C/TR8 reverse mount phototransistor
+name_readable_override: Everlight PT26-21C/TR8 reverse mount phototransistor
+name_short: Everlight PT26-21C/TR8 reverse mount phototransistor
+part_number_jlcpcb: C73930
+part_number_manufacturer: PT26-21C/TR8
+pins:
+  pin_1:
+    name: E
+    number: '1'
+    type: passive
+  pin_2:
+    name: C
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C73930.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: everlight
+taxonomy_15: pt26_21c_tr8
+taxonomy_2: sensor
+taxonomy_3: ambient_light
+taxonomy_4: phototransistor
+taxonomy_5: reverse_mount
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_ambient_light_phototransistor_reverse_mount_everlight_pt26_21c_tr8/working.yaml

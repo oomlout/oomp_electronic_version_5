@@ -1,0 +1,104 @@
+category: other
+category_name: Other
+datasheet_note: Knowles SPK0415HM4H-B Revision E pp. 2–3, 6–10. Adafruit 5217 https://cdn-shop.adafruit.com/970x728/5217-11.jpg
+  saved under queue/301_600/evidence/510/photo.jpg.
+datasheet_url: https://www.knowles.com/docs/default-source/model-downloads/spk0415hm4h-b.pdf?Status=Master&sfvrsn=0
+dimensions_mm:
+  height: 1.06
+  length: 3.0
+  port_diameter: 0.65
+  port_offset: 0.58
+  width: 4.0
+distributors: []
+drawing_handoff:
+  assembly: Connect every GND, keep sound aperture clear, vacuum only within pick
+    area. Check clock and low select strap.
+  board_evidence: Adafruit EyeLights driver IC1 symbol SPK0415HM4H. 1 3V3, 2 grounded
+    low, 3 MICC, 4 MICD, 5–8 GND agree. Check actual microphone marking and PDM clock
+    before substitution.
+  dimensions: 4.00 × 3.00 × 1.06 mm all ±0.10, X across short side. Port Ø0.65 ±0.05,
+    centred 1.42 from short edge.
+  land_pattern: P. 8 example lands. Signal centres at ±0.425, ±0.675 vs ±0.425, ±0.625
+    on host. Ground sides 2.30 and ends 1.30 vs 2.20 and 1.20. No PCB acoustic drill.
+    Confirm stencil before fabrication.
+  marking: P. 9 defines S for production, omit job numbers and sample letters. Photo
+    of 5217 appears to show a different code and is not evidence for the exact fitted
+    MPN.
+  model_reference: Drawing-based metal lid and all eight pads. Illustrative warm metal
+    from Adafruit 5217. Cavity depth, pad thickness and print position approximate.
+  orientation: PCB view p. 8 pin 1 lower right and top acoustic opening towards upper
+    edge. Rotate 90° counterclockwise for tape view p. 9 with opening on left and
+    pin 1 upper right.
+  package_reference: Knowles 8-pad top-port package. Reel suffix -7 per p. 9. Distinct
+    from SPH0641 bottom port and SPH0645 I2S.
+electrical:
+  clock: 1.0–3.25 MHz at 40–60% duty cycle
+  interface: PDM
+  sensitivity: -26 dBFS typical at 94 dB SPL and 1 kHz
+  signal_to_noise: 61 dBA typical
+  supply: 1.6–3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b
+  symbol: OOMP_Custom:electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b
+lcsc_search: SPK0415HM4H-B
+manufacturer: Knowles
+manufacturers:
+- manufacturer: Knowles
+  part_number: SPK0415HM4H-B
+name_proper: Knowles SPK0415HM4H-B top-port PDM MEMS microphone, LGA-8
+name_readable: Knowles SPK0415HM4H-B top-port PDM MEMS microphone, LGA-8
+name_readable_override: Knowles SPK0415HM4H-B top-port PDM MEMS microphone, LGA-8
+name_short: Knowles SPK0415HM4H-B top-port PDM MEMS microphone, LGA-8
+part_number_manufacturer: SPK0415HM4H-B
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: SELECT
+    number: '2'
+    type: input
+  pin_3:
+    name: CLOCK
+    number: '3'
+    type: input
+  pin_4:
+    name: DATA
+    number: '4'
+    type: output
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: GND
+    number: '6'
+    type: passive
+  pin_7:
+    name: GND
+    number: '7'
+    type: passive
+  pin_8:
+    name: GND
+    number: '8'
+    type: passive
+product_url: https://www.knowles.com/docs/default-source/model-downloads/spk0415hm4h-b.pdf?Status=Master&sfvrsn=0
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: knowles
+taxonomy_15: spk0415hm4h_b
+taxonomy_2: sensor
+taxonomy_3: microphone
+taxonomy_4: digital_pdm_top_port
+taxonomy_5: lga_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b/working.yaml

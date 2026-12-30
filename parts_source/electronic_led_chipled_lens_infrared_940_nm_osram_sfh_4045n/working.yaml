@@ -1,0 +1,85 @@
+category: led
+category_name: LED
+datasheet_note: OSRAM SFH 4045N v1.6 2021-09-30, Q65111A3903 pp. 1–3. C63062-A489-A2-02
+  p. 7, solder pads p. 8. Exact DigiKey listing.
+datasheet_url: https://look.ams-osram.com/m/3487c4f0468433d9/original/SFH-4045N.pdf
+dimensions_mm:
+  carrier_depth: 1.1
+  die_side: 0.2
+  height: 1.2
+  land_pitch: 2.7
+  length: 3.0
+  maximum_height: 1.3
+  width: 2.65
+distributors: []
+drawing_handoff:
+  assembly: Check outward beam clearance and polarity after rotation, current limiting
+    including external resistor option, pulse duty, thermal derating and IR eye safety.
+  board_evidence: SparkFun Roshamglo D6 DIO-13574 SFH4045N R180 matches pad geometry.
+    N$5 cathode to Q1 pad 3. N$14 anode via R6 1.5k to 3.3 V, J1 R_Ext across R6.
+    Original lens faces local negative EAGLE Y.
+  dimensions: 3.00 × 2.65 × 1.20 mm including lens, each ±0.10. Carrier depth 1.10
+    ±0.10. Pad origin at carrier centre.
+  land_pattern: P. 8 two 0.90 × 1.40 lands, 1.80 gap and centres 2.70 apart. Include
+    full lens in envelope. Solder recommendation 120–150 µm.
+  marking: P. 7 identifies cathode marking. Show contrasting rear stripe toward 1.
+    No printed text. Colour and stripe finish illustrative.
+  model_reference: P. 7 and DigiKey product photo. Lens curvature, plated terminal
+    details and internal die representative. No optical simulation.
+  orientation: Front facing viewer. Left 1 cathode, right 2 anode. Lens toward +Y
+    on KiCad top view. PCB side identified by terminal scallops.
+  package_reference: Chip LED Lens SMD sidelooker, clear epoxy. Exact N suffix, Q65111A3903.
+electrical:
+  centroid_wavelength_nm: 940
+  forward_current: 70 mA maximum at 25 °C, derate per p. 6
+  forward_voltage: 1.50 V typical, 1.75 V maximum at 70 mA, 20 ms
+  half_angle_degrees: 9
+  peak_wavelength_nm: 950
+  pulse_limit: 700 mA maximum for ≤100 µs, duty ≤0.005
+  radiant_intensity: 90 mW/sr typical at 70 mA for 20 ms
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_chipled_lens_infrared_940_nm_osram_sfh_4045n
+  symbol: Device:LED
+lcsc_search: chipled_lens led
+manufacturer: ams OSRAM
+manufacturers:
+- manufacturer: ams OSRAM
+  part_number: SFH 4045N
+name_proper: ams OSRAM SFH 4045N Chip LED Lens side-looking infrared emitter, 940
+  nm, ±9°
+name_readable: ams OSRAM SFH 4045N Chip LED Lens side-looking infrared emitter, 940
+  nm, ±9°
+name_readable_override: ams OSRAM SFH 4045N Chip LED Lens side-looking infrared emitter,
+  940 nm, ±9°
+name_short: ams OSRAM SFH 4045N Chip LED Lens side-looking infrared emitter, 940 nm,
+  ±9°
+part_number_manufacturer: SFH 4045N
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/ams-osram-ag/SFH-4045N/4360733
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: osram
+taxonomy_15: sfh_4045n
+taxonomy_2: led
+taxonomy_3: chipled_lens
+taxonomy_4: infrared
+taxonomy_5: 940_nm
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_chipled_lens_infrared_940_nm_osram_sfh_4045n/working.yaml

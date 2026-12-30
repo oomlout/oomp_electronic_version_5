@@ -1,0 +1,125 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SLUSBH1C pp. 3–5, 21, 25–27. 10-Nov-2025 order table. DRZR large
+  reel 3000.
+datasheet_url: https://www.ti.com/lit/ds/symlink/bq27441-g1.pdf
+dimensions_mm:
+  exposed_pad_length: 2.45
+  exposed_pad_width: 1.95
+  height: 0.92
+  lead_pitch: 0.4
+  length: 4.0
+  width: 2.5
+distributors: []
+drawing_handoff:
+  assembly: Kelvin route R11. VDD5 internal regulator output only. Review JP13, TS
+    sharing, pullups, BAT bypass and fill, plug or tent vias under paste. Verify CHEM_ID.
+  board_evidence: https://www.sparkfun.com/sparkfun-battery-babysitter-lipo-battery-manager.html
+    confirms G1A. U2 SDA/SCL, GND3, 4/9/11 open, C4 0.47u on 5, BAT6 and SRP8 on battery
+    side of R11 10mOhm, SRN7 charger side, BIN10 TS, GPOUT12. Confirm assembly and
+    reel.
+  dimensions: 4.00 x 2.50 x 0.80–1.00 mm with 0.40 pitch. STEP 0.92.
+  land_pattern: KiCad per p. 26, 0.60 x 0.20 pads 3.80 apart. Ground 13 main 2.45
+    x 1.95 plus four tabs and five vias. Source 0.85 x 0.20 at 3.95, 1.95 square EP
+    plus four tabs grounded. Review stencil and vias.
+  marking: Package option table p. 21 BQ27 over 441A only. No production codes.
+  model_reference: KiCad S-PDSO-N12. Pin dot and exposed terminal profiles illustrative.
+  orientation: SDA pin 1 upper left. Two lines upright for display. Check ink orientation
+    on lot.
+  package_reference: DRZ0012A. G1B 4.30–4.35 V is incompatible with G1A chemistry.
+electrical:
+  cell: LiCoO2 4.2 V maximum charge, CHEM_ID 0x0128, DM_CODE 0x48
+  finish: NiPdAu
+  moisture: MSL 2
+  pullup_voltage: 1.62–3.6 V
+  sense: High side 10 mOhm 1%
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SON:Texas_S-PDSO-N12
+  symbol: Battery_Management:BQ27441DRZR-G1A
+lcsc_search: BQ27441DRZR-G1A
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: BQ27441DRZR-G1A
+name_proper: Texas Instruments BQ27441DRZR-G1A single-cell 4.2 V Li-ion fuel gauge,
+  VSON-12
+name_readable: Texas Instruments BQ27441DRZR-G1A single-cell 4.2 V Li-ion fuel gauge,
+  VSON-12
+name_readable_override: Texas Instruments BQ27441DRZR-G1A single-cell 4.2 V Li-ion
+  fuel gauge, VSON-12
+name_short: Texas Instruments BQ27441DRZR-G1A single-cell 4.2 V Li-ion fuel gauge,
+  VSON-12
+part_number_manufacturer: BQ27441DRZR-G1A
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: BIN
+    number: '10'
+    type: input
+  pin_11:
+    name: NC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: GPOUT
+    number: '12'
+    type: output
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_2:
+    name: SCL
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: VSS
+    number: '3'
+    type: power_in
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_out
+  pin_6:
+    name: BAT
+    number: '6'
+    type: power_in
+  pin_7:
+    name: SRN
+    number: '7'
+    type: input
+  pin_8:
+    name: SRP
+    number: '8'
+    type: input
+  pin_9:
+    name: NC
+    number: '9'
+    type: no_connect
+product_url: https://www.ti.com/product/BQ27441-G1
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: bq27441drzr_g1a
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: battery_fuel_gauge
+taxonomy_5: vson_12_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_battery_fuel_gauge_vson_12_ep_texas_instruments_bq27441drzr_g1a/working.yaml

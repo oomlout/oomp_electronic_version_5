@@ -1,0 +1,85 @@
+category: controller
+category_name: Controller
+datasheet_note: Atmel 8740H July 2014, ATSHA204. Pins p. 2, drawing 3TS1 p. 69, obsolete
+  single-wire order and marking policy p. 72.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590902793538514944-C5877802.pdf
+dimensions_mm:
+  body_width: 1.3
+  height: 1
+  length: 2.9
+  maximum_height: 1.12
+  outer_pitch: 1.9
+  width: 2.5
+distributors:
+- key: jlcpcb
+  part_number: C5877802
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5877802
+drawing_handoff:
+  assembly: Check the single-wire pull-up, bypass and provisioning status independently
+    before use. Keep this historical order distinct from ATSHA204A.
+  board_evidence: Rank 135. SparkFun Electric Imp breakout U3 and shield U4 have a
+    single data line, 3.3 V on 2 and ground on 3. Guide includes TSU. Tape suffix
+    selected per obsolete ordering row.
+  dimensions: 2.90 × 1.30 mm nominal mould, 2.10–2.64 mm span, height 0.89–1.12 mm,
+    pin spacing 1.90 mm.
+  land_pattern: KiCad SOT-23 1.90 mm outer pitch. Check lead overlap against legacy
+    0.8 × 0.9 mm lands with rows 2 mm apart.
+  marking: Page 72 specifies manufacturing lot number only. Suppress variable text.
+    Production parts carry a lot code.
+  model_reference: KiCad SOT-23 scaled to 2.90 mm mould length and 1.00 mm height.
+    Index and lead bends illustrative.
+  orientation: SDA 1 upper left, VCC 2 lower left, GND 3 opposite. Check top view
+    before assembly.
+  package_reference: Obsolete 3TS1 single-wire variant. Exact -TSU-T order in table
+    12.
+electrical:
+  interface: Single-wire SDA
+  supply: 2.0 to 5.5 V
+  temperature: -40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: OOMP_Custom:electronic_ic_controller_authentication_single_wire_sot_23_3_atmel_atsha204_tsu_t
+lcsc_search: ATSHA204-TSU-T
+manufacturer: Atmel
+manufacturers:
+- manufacturer: Atmel
+  part_number: ATSHA204-TSU-T
+name_proper: Atmel ATSHA204-TSU-T single-wire authentication device, SOT-23-3
+name_readable: Atmel ATSHA204-TSU-T single-wire authentication device, SOT-23-3
+name_readable_override: Atmel ATSHA204-TSU-T single-wire authentication device, SOT-23-3
+name_short: Atmel ATSHA204-TSU-T single-wire authentication device, SOT-23-3
+part_number_jlcpcb: C5877802
+part_number_manufacturer: ATSHA204-TSU-T
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: VCC
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-ATSHA204_TSUT/C5877802
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: atmel
+taxonomy_15: atsha204_tsu_t
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: authentication_single_wire
+taxonomy_5: sot_23_3
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_controller_authentication_single_wire_sot_23_3_atmel_atsha204_tsu_t/working.yaml

@@ -1,0 +1,160 @@
+category: mcu
+category_name: MCU
+datasheet_note: Microchip package drawing C04-21496A and land pattern C04-23496A saved
+  here. DS40002204A pp. 16, 566, 576 in queue/301_600/evidence/421/family.pdf. ATtiny1614/1616/1617
+  §4.3 https://onlinedocs.microchip.com/oxy/GUID-9175774B-9B45-45D7-A62D-28F07E411073-en-US-4/GUID-B1B200C2-C0D0-4D0D-89AF-E156FEC10A33.html
+  and §38.1 https://onlinedocs.microchip.com/oxy/GUID-9175774B-9B45-45D7-A62D-28F07E411073-en-US-4/GUID-4A7F32AD-E9D5-4A3B-B291-07C4FD60A5E6.html
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/20%20Lead%20VQFN%203x3x0_9mm_1_7EP%20U2B%20C04-21496a.pdf
+dimensions_mm:
+  exposed_pad_length: 1.7
+  exposed_pad_width: 1.7
+  height: 0.85
+  lead_length: 0.4
+  lead_pitch: 0.4
+  lead_width: 0.2
+  length: 3.0
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: Check clock grade, bus voltage and firmware addressing, stencil clearance
+    and ground pad fit. Tented or filled thermal vias if used.
+  board_evidence: Adafruit 5766 NeoDriver X1. Verify all ports against §4.3. PA2 to
+    R2, PA5–7 to A0–2, PB1/PB0 SDA/SCL, PA0 UPDI, PA1 ACT. 3 and PAD grounded, 4 at
+    5 V. Ignore inherited ATtiny8x6 alternate names. No grade or reel in source.
+  dimensions: 3 × 3, 0.80–0.90 height, 0.035 nominal standoff. 0.20 × 0.40 leads on
+    0.40 pitch. EP 1.60–1.80 square.
+  land_pattern: C04-23496A centres 3.00, lands 0.20 × 0.80, EP up to 1.8. KiCad centres
+    2.90, lands 0.20 × 0.80, EP 1.70. Original centres 2.80, 0.20 × 0.70 and EP 1.60.
+    Review corner clearances.
+  marking: T1616 first line on Adafruit 5766 X1 https://cdn-shop.adafruit.com/970x728/5766-04.jpg
+    . Omit subsequent grade and trace fields. Index dot per C04-21496A.
+  model_reference: C04-21496A pp. 1–2 nominal display model. KiCad VQFN STEP absent.
+    Use 0.04 mm step and A4 0.125 mm. Corner terminations simplified. Lettering approximate.
+  orientation: Pin one PA2 upper left. Adafruit X1 is R270 with index upper right.
+    Rotate board photo counterclockwise to read.
+  package_reference: 20-pin VQFN U2B per KiCad drawing. MNR 20 MHz grade, exclude
+    MFR and 20-pin SOIC. Ground centre per §4.3.
+electrical:
+  core: AVR 8-bit up to 20 MHz
+  flash_kb: 16
+  sram_kb: 2
+  supply: 1.8–5.5 V, observe clock versus voltage limits
+  temperature: -40 to +105 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm
+  symbol: MCU_Microchip_ATtiny:ATtiny1616-M
+lcsc_search: ATtiny1616-MNR
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: ATtiny1616-MNR
+name_proper: Microchip ATtiny1616-MNR 8-bit AVR microcontroller, 16 KB, VQFN-20
+name_readable: Microchip ATtiny1616-MNR 8-bit AVR microcontroller, 16 KB, VQFN-20
+name_readable_override: Microchip ATtiny1616-MNR 8-bit AVR microcontroller, 16 KB,
+  VQFN-20
+name_short: Microchip ATtiny1616-MNR 8-bit AVR microcontroller, 16 KB, VQFN-20
+part_number_manufacturer: ATtiny1616-MNR
+pins:
+  pin_1:
+    name: PA2
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: PB4
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: PB3
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: PB2
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: PB1
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: PB0
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: PC0
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: PC1
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: PC2
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: PC3
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: ~{RESET}/PA0
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: PA3
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: PA1
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: GND
+    number: '21'
+    type: passive
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: VCC
+    number: '4'
+    type: power_in
+  pin_5:
+    name: PA4
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: PA5
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: PA6
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: PA7
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: PB5
+    number: '9'
+    type: bidirectional
+product_url: https://www.microchip.com/en-us/product/ATtiny1616
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: attiny1616_mnr
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_avr_16_kb_flash
+taxonomy_5: vqfn_20
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_8_bit_avr_16_kb_flash_vqfn_20_microchip_attiny1616_mnr/working.yaml

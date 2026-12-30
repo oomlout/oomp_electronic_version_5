@@ -1,0 +1,136 @@
+category: logic
+category_name: Logic
+datasheet_note: Texas Instruments SDLS006. Pinout p. 1, conditions p. 3, ordering
+  and marking p. 6, D mechanical data p. 12. DR active, 2500/reel, NiPdAu. D obsolete.
+datasheet_url: https://www.ti.com/lit/ds/symlink/sn54ls595.pdf?ts=1798456204202
+dimensions_mm:
+  body_width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  length: 6.0
+  width: 9.9
+distributors: []
+drawing_handoff:
+  assembly: Candidate only. Confirm supply, family, load and input levels before mapping.
+    Exclude HC, AHC, HCT, open collector 596 and DIP.
+  board_evidence: Rank 326. Nine 74595DLS sites match logical roles including 9 to
+    14 cascade, 8 ground, 16 VCC. Eagle SCL at 10 means clear. No manufacturer or
+    BOM confirms LS versus HC/HCT.
+  dimensions: Body 9.80–10.00 × 3.80–4.00 mm, lead span 5.80–6.20, height 1.75 max.
+    1.27 mm pitch.
+  land_pattern: KiCad 1.95 × 0.60 mm on 4.95 row centres. Source has 6.1468 or 5.60
+    mm rows. Verify solder overlap on both.
+  marking: TI ordering addendum p. 6 lists LS595 for DR. Omit variable codes. Illustrative
+    alignment along the long axis.
+  model_reference: KiCad narrow SOIC-16 with upper left pin indicator. Orientation
+    and type size illustrative.
+  orientation: Pin 1 QB top left in KiCad, pin 16 VCC top right. Pin 11 shift, pin
+    12 latch, pin 13 active low enable.
+  package_reference: D narrow SOIC, 16 pins, JEDEC MS-012. Not N DIP or W flat pack.
+electrical:
+  clock: 20 MHz maximum shift clock
+  interface: LS TTL, VIH 2 V minimum, VIL 0.8 V maximum
+  outputs: Three-state QA through QH, serial QH prime
+  supply: 4.75 to 5.25 V
+  temperature: 0 to 70 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: 74xx:74LS595
+lcsc_search: SN74LS595DR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: SN74LS595DR
+name_proper: Texas Instruments SN74LS595DR octal LS serial-in parallel-out shift register
+  with three-state latched outputs
+name_readable: Texas Instruments SN74LS595DR octal LS serial-in parallel-out shift
+  register with three-state latched outputs
+name_readable_override: Texas Instruments SN74LS595DR octal LS serial-in parallel-out
+  shift register with three-state latched outputs
+name_short: Texas Instruments SN74LS595DR octal LS serial-in parallel-out shift register
+  with three-state latched outputs
+part_number_manufacturer: SN74LS595DR
+pins:
+  pin_1:
+    name: QB
+    number: '1'
+    type: tri_state
+  pin_10:
+    name: ~SRCLR
+    number: '10'
+    type: input
+  pin_11:
+    name: SRCK
+    number: '11'
+    type: input
+  pin_12:
+    name: RCK
+    number: '12'
+    type: input
+  pin_13:
+    name: ~G
+    number: '13'
+    type: input
+  pin_14:
+    name: SER
+    number: '14'
+    type: input
+  pin_15:
+    name: QA
+    number: '15'
+    type: tri_state
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power_in
+  pin_2:
+    name: QC
+    number: '2'
+    type: tri_state
+  pin_3:
+    name: QD
+    number: '3'
+    type: tri_state
+  pin_4:
+    name: QE
+    number: '4'
+    type: tri_state
+  pin_5:
+    name: QF
+    number: '5'
+    type: tri_state
+  pin_6:
+    name: QG
+    number: '6'
+    type: tri_state
+  pin_7:
+    name: QH
+    number: '7'
+    type: tri_state
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: QH_prime
+    number: '9'
+    type: output
+product_url: https://www.ti.com/product/SN74LS595/part-details/SN74LS595DR
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: sn74ls595dr
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: serial_in_parallel_out_shift_register
+taxonomy_5: soic_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_serial_in_parallel_out_shift_register_soic_16_texas_instruments_sn74ls595dr/working.yaml

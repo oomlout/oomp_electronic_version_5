@@ -1,0 +1,90 @@
+category: power_management
+category_name: Power management
+datasheet_note: Microchip MCP1824/MCP1824S DS20002070B pp. 1–2, 17, 24–27, 37. OT
+  Rev H, fixed 3.3 V.
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1824-Data-Sheet-DS20002070.pdf
+dimensions_mm:
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors: []
+drawing_handoff:
+  assembly: Allow input headroom. Provide 1 uF minimum effective output capacitance.
+    Pull up open-drain PWRGD if used. Verify dissipation at maximum input voltage.
+  board_evidence: Sharp Memory Display U2 exact MPN. 1 and 3 VIN, 2 ground, 4 unused
+    PWRGD, 5 3.3V. C4 input, C3 and C5 output. No EP.
+  dimensions: 2.90 × 1.60 moulding, 2.80 span, 1.45 maximum height. C04-091-OT.
+  land_pattern: 0.95 pitch. Microchip C04-2091-OT 1.10 × 0.60 at 2.80 row centres.
+    Adafruit 1.20 × 0.55 at 2.6002 vs KiCad 1.325 × 0.60 at 2.275. Confirm toe fillets.
+  marking: P. 24 exact US prefix. Omit variable NN trace characters. UL25 illustrates
+    another voltage.
+  model_reference: KiCad SOT-23-5 with height scaled to 1.45 mm. Lead bends and print
+    placement illustrative.
+  orientation: Pin 1 lower left with three leads down and readable code.
+  package_reference: OT 5-lead SOT-23 fixed. Exclude ADJ with feedback at 4 and three-pin
+    MCP1824S.
+electrical:
+  dropout: 200 mV typical at 300 mA
+  input: 2.1 to 6.0 V device range. Allow dropout above 3.3 V.
+  output: 3.3 V fixed, 300 mA subject to thermal limits
+  power_good: Open drain, 92 percent typical threshold
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mcp1824t_3302e_ot
+lcsc_search: MCP1824T-3302E/OT
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: MCP1824T-3302E/OT
+name_proper: Microchip MCP1824T-3302E/OT fixed 3.3 V 300 mA low-dropout regulator
+  with power good
+name_readable: Microchip MCP1824T-3302E/OT fixed 3.3 V 300 mA low-dropout regulator
+  with power good
+name_readable_override: Microchip MCP1824T-3302E/OT fixed 3.3 V 300 mA low-dropout
+  regulator with power good
+name_short: Microchip MCP1824T-3302E/OT fixed 3.3 V 300 mA low-dropout regulator with
+  power good
+part_number_manufacturer: MCP1824T-3302E/OT
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: ~{SHDN}
+    number: '3'
+    type: input
+  pin_4:
+    name: PWRGD
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: VOUT
+    number: '5'
+    type: power_out
+product_url: https://www.microchip.com/en-us/product/MCP1824
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mcp1824t_3302e_ot
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mcp1824t_3302e_ot/working.yaml

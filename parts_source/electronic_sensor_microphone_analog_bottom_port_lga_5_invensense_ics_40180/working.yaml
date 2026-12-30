@@ -1,0 +1,102 @@
+category: other
+category_name: Other
+datasheet_note: InvenSense DS-000021 Rev 1.2 via SparkFun BOB-18011. Specifications
+  pp. 3–4, pin table p. 6, application p. 8, copper and stencil p. 10, package and
+  marking p. 12. Ignore stale ADMP401 description in EAGLE.
+datasheet_url: https://cdn.sparkfun.com/assets/8/e/7/e/b/DS-000021-v1.22.pdf
+dimensions_mm:
+  acoustic_port_diameter: 0.25
+  cap_height: 0.75
+  cap_length: 3.2
+  cap_width: 2.35
+  height: 0.98
+  length: 3.5
+  maximum_height: 1.08
+  pcb_aperture_maximum: 1.0
+  pcb_aperture_minimum: 0.5
+  port_offset_x: 0.71
+  width: 2.65
+distributors: []
+drawing_handoff:
+  assembly: Use 1.5–3.63 V at the mic and verify amplifier supply limits. Check port
+    alignment, stencil, acoustic seal and solder mask. Prevent flux, vacuum nozzle
+    or wash from entering port.
+  board_evidence: SparkFun BOB-18011 U2 R270 IC-15819. EAGLE origin at port. Translate
+    X +0.71 for centred body. GND pad 3 is a polygon ring with a small anchor. Pads
+    2 and 4 GND. Pin 1 via C1 4.7 µF to amplifier, 5 VCC with C4 0.1 µF. Original
+    paste arcs differ from Fig. 12.
+  dimensions: 3.50 × 2.65 × 0.98 mm ±0.10. Cap 3.20 × 2.35 ±0.04. Substrate incl.
+    pads 0.23. Inlet Ø0.25 ±0.05 at X +0.71.
+  land_pattern: Figs. 11–12. Copper 0.522 × 0.725 with 0.422 × 0.625 paste. Ring OD
+    1.625 ID 1.025. Paste ID 1.125 with 0.10 gaps on both axes. Clear Ø0.90 NPTH per
+    board within 0.5–1 recommended.
+  marking: Fig. 14 rotated 180 degrees to put pin 1 dot lower left. Print only 180.
+    Omit YYXXX date and lot. BOB-18011 image supports silver finish only.
+  model_reference: Figs. 13–14. Approximate cap radii, index, engraving, underside
+    finish and cavity depth. Port through substrate only.
+  orientation: Fig. 2 rotated clockwise, terminal side down. OUTPUT 1 lower left,
+    VDD 5 upper left, GND 2 and 4 beside them. Ground ring 3 at right. Do not mirror
+    bottom drawing into copper.
+  package_reference: ICS-40180 LGA_CAV 5-terminal microphone, Figs. 11–14. Bottom
+    sound inlet.
+electrical:
+  output: Analog, 350 Ω, DC offset 0.7 V
+  overload_point: 124 dB SPL at 10% THD
+  sensitivity: −38 ±1 dBV at 1 kHz and 94 dB SPL
+  signal_to_noise: 65 dBA
+  supply_current: 210 µA typical at 3.3 V
+  supply_voltage: 1.5 to 3.63 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_5_invensense_ics_40180
+  symbol: OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_5_invensense_ics_40180
+lcsc_search: ICS-40180
+manufacturer: InvenSense
+manufacturers:
+- manufacturer: InvenSense
+  part_number: ICS-40180
+name_proper: InvenSense ICS-40180 analog MEMS microphone, bottom port LGA-5
+name_readable: InvenSense ICS-40180 analog MEMS microphone, bottom port LGA-5
+name_readable_override: InvenSense ICS-40180 analog MEMS microphone, bottom port LGA-5
+name_short: InvenSense ICS-40180 analog MEMS microphone, bottom port LGA-5
+part_number_manufacturer: ICS-40180
+pins:
+  pin_1:
+    name: OUTPUT
+    number: '1'
+    type: output
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+product_url: https://www.sparkfun.com/sparkfun-analog-mems-microphone-breakout-ics-40180.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: invensense
+taxonomy_15: ics_40180
+taxonomy_2: sensor
+taxonomy_3: microphone
+taxonomy_4: analog_bottom_port
+taxonomy_5: lga_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_microphone_analog_bottom_port_lga_5_invensense_ics_40180/working.yaml

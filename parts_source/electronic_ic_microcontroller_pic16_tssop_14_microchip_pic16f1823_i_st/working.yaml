@@ -1,0 +1,132 @@
+category: mcu
+category_name: MCU
+datasheet_note: Microchip DS40001413E. Allocation p. 5, supply limits p. 325, ST marking
+  p. 394, outline pp. 410–411, footprint p. 412, ordering p. 420.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883666449666048-C194076.pdf
+dimensions_mm:
+  height: 1.2
+  lead_pitch: 0.65
+  lead_span: 6.4
+  length: 5.0
+  width: 4.4
+distributors:
+- key: jlcpcb
+  part_number: C194076
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C194076
+drawing_handoff:
+  assembly: Program the correct board firmware and configuration words. Verify UART
+    direction at both ends and protect ICSP access to RA0, RA1 and MCLR.
+  board_evidence: Rank 90. Both SparkFun IC-11992 placements are on B.Cu with 0.3048
+    × 0.9906 lands on 5.8356 rows. Mirror for bottom. RC1 and RC0 are SDA and SCL,
+    while UART_TX is at RX5 and UART_RX at TX6. Net names appear host-relative. Confirm
+    APFCON selection and firmware.
+  dimensions: Body 4.9–5.1 × 4.3–4.5 mm. 6.40 mm lead span, 1.20 maximum height and
+    0.65 mm pitch.
+  land_pattern: Microchip p. 412 rows 5.90 mm apart with 1.45 × 0.45 lands versus
+    KiCad 5.75 mm and 1.55 × 0.40.
+  marking: Microchip p. 394 gives F1823EST for extended grade. Exact industrial sample
+    https://rs.jlcpcb.com/smt-static/inner/image/component/8821383637925216256-C194076/C194076-%E7%99%BD.jpg
+    reads F1823IST. Omit logo, date and trace lines.
+  model_reference: KiCad TSSOP-14 at maximum height, 6.40 × 5.00 mm overall. Pin index
+    and ink illustrative.
+  orientation: VDD1 upper left and VSS14 upper right. Rotate printed code clockwise
+    90° from leads-below photograph.
+  package_reference: ST plastic TSSOP, industrial F grade device. Do not substitute
+    LF or the 16-pad QFN pinout.
+electrical:
+  memory: 2K flash words, 128 B RAM, 256 B EEPROM
+  peripherals: EUSART, SPI or I²C, eight 10-bit ADC channels
+  supply_voltage: 1.8 to 5.5 V up to 16 MHz, 2.5 to 5.5 V up to 32 MHz
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_microcontroller_pic16_tssop_14_microchip_pic16f1823_i_st
+lcsc_search: PIC16F1823-I/ST
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: PIC16F1823-I/ST
+name_proper: Microchip PIC16F1823-I/ST 8-bit flash microcontroller, industrial TSSOP-14
+name_readable: Microchip PIC16F1823-I/ST 8-bit flash microcontroller, industrial TSSOP-14
+name_readable_override: Microchip PIC16F1823-I/ST 8-bit flash microcontroller, industrial
+  TSSOP-14
+name_short: Microchip PIC16F1823-I/ST 8-bit flash microcontroller, industrial TSSOP-14
+part_number_jlcpcb: C194076
+part_number_manufacturer: PIC16F1823-I/ST
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_10:
+    name: RC0/SCL
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: RA2
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: RA1/ICSPCLK
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: RA0/ICSPDAT/DACOUT
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: VSS
+    number: '14'
+    type: power_in
+  pin_2:
+    name: RA5/OSC1
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: RA4/OSC2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: RA3/MCLR/VPP
+    number: '4'
+    type: input
+  pin_5:
+    name: RC5/RX
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: RC4/TX
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: RC3
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: RC2
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: RC1/SDA
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-PIC16F1823_IST/C194076
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: pic16f1823_i_st
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: pic16
+taxonomy_5: tssop_14
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_pic16_tssop_14_microchip_pic16f1823_i_st/working.yaml

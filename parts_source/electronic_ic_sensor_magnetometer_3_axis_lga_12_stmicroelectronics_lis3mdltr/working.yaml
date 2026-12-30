@@ -1,0 +1,126 @@
+category: ic
+category_name: IC
+datasheet_note: ST DocID024204 Rev 6, order on p. 1, pins p. 7, ranges and electrical
+  pp. 8–9, application p. 14, VFLGA-12 package and index p. 31. Fixed text from ST
+  Community as cited in the marking note.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886854057791488-C478483.pdf
+dimensions_mm:
+  height: 0.985
+  lead_pitch: 0.5
+  length: 2.0
+  maximum_height: 1.0
+  width: 2.0
+distributors:
+- key: jlcpcb
+  part_number: C478483
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C478483
+drawing_handoff:
+  assembly: Fit 100 nF between pin 4 and ground plus 100 nF ceramic and 1 µF nearby
+    at Vdd per p. 14. Keep away from magnets and high-current traces.
+  board_evidence: Rank 36. Eight matching 12-pin maps, 3.3 V both rails, pins 2, 3
+    and 12 grounded. Six have CS high, two route CS_M or CS_3V. The CLUE IC3 source
+    reports F.Cu alone for pads. Check separate mask and paste openings. Legacy 0.275
+    × 0.250 pads are smaller than KiCad.
+  dimensions: Typical height 0.785 + 0.200 mm. Maximum 1.00 mm. Terminal 0.275 × 0.250,
+    pitch 0.50 mm.
+  land_pattern: KiCad 0.375 × 0.35 lands on 0.5 pitch. Package terminal size is not
+    a PCB stencil recommendation. Check paste and mask process.
+  marking: M, D, L vertically down the left per Peter Bensch, accepted answer https://community.st.com/mems-sensors-48/lis3mdltr-part-marking-126320.
+    Figure 12 p. 31 fixes pin 1. Photo https://assets.lcsc.com/images/lcsc/900x900/20230703_STMicroelectronics-LIS3MDLTR_C478483_blank.jpg
+    shows several lines but is insufficient to transcribe production characters. Omit
+    those.
+  model_reference: Table 42 and figure 12. Use drawing geometry as generic STEP measures
+    1.025 mm high, above the 1.00 mm limit. Colours, finish, dot and code size illustrative.
+  orientation: Top view. Pin 1 top left, 2 below it. Orient sensor axes using figure
+    5 p. 14. Pins 2 and 12 reserved, tie to GND.
+  package_reference: 2 × 2 mm VFLGA-12, tape and reel. LIS3MDLTR is the order specified
+    in table 1.
+electrical:
+  interface: I²C with CS high and SA1 address strap, or 3-wire / 4-wire SPI with CS
+    low.
+  range: ±4, ±8, ±12 or ±16 gauss, 16 bit
+  supply: 1.9–3.6 V Vdd, 1.71 V to Vdd + 0.1 V Vdd_IO. Apply supplies together.
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:LGA-12_2x2mm_P0.5mm
+  symbol: Sensor_Magnetic:LIS3MDL
+lcsc_search: LIS3MDLTR
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: LIS3MDLTR
+name_proper: ST LIS3MDL three-axis digital magnetometer, LGA-12
+name_readable: ST LIS3MDL three-axis digital magnetometer, LGA-12
+name_readable_override: ST LIS3MDL three-axis digital magnetometer, LGA-12
+name_short: ST LIS3MDL three-axis digital magnetometer, LGA-12
+part_number_jlcpcb: C478483
+part_number_manufacturer: LIS3MDLTR
+pins:
+  pin_1:
+    name: SCL/SPC
+    number: '1'
+    type: input
+  pin_10:
+    name: CS
+    number: '10'
+    type: input
+  pin_11:
+    name: SDA/SDI/SDO
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: Reserved (GND)
+    number: '12'
+    type: passive
+  pin_2:
+    name: Reserved (GND)
+    number: '2'
+    type: passive
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: C1
+    number: '4'
+    type: power_out
+  pin_5:
+    name: Vdd
+    number: '5'
+    type: power_in
+  pin_6:
+    name: Vdd_IO
+    number: '6'
+    type: power_in
+  pin_7:
+    name: INT
+    number: '7'
+    type: output
+  pin_8:
+    name: DRDY
+    number: '8'
+    type: output
+  pin_9:
+    name: SDO/SA1
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-LIS3MDLTR/C478483
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: lis3mdltr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: magnetometer_3_axis
+taxonomy_5: lga_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_magnetometer_3_axis_lga_12_stmicroelectronics_lis3mdltr/working.yaml

@@ -1,0 +1,109 @@
+category: ic
+category_name: IC
+datasheet_note: Sensirion SHT3x-DIS Feb 2019 v6. Supply p. 6, pins p. 8, marking and
+  dimensions pp. 16–18.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586192474855919616-C77361.pdf
+dimensions_mm:
+  height: 0.9
+  lead_pitch: 0.5
+  length: 2.5
+  width: 2.5
+distributors:
+- key: jlcpcb
+  part_number: C77361
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C77361
+drawing_handoff:
+  assembly: Tie R to VSS. If unused, float ALERT and float nRESET or pull it up via
+    at least 2 kΩ. Keep cavity clean.
+  board_evidence: Rank 162. Both boards strap ADDR and R low, THERMAL is VSS (9).
+    Eagle 0.60 × 0.25 mm lands at X ±1.15 mm. Review second board direct 3.3 V connection
+    to nRESET against p. 8.
+  dimensions: 2.5 mm square, 0.9 mm nominal. Centre contact 1.1 × 1.8 mm. Max cavity
+    envelope 1.5 mm.
+  land_pattern: KiCad Sensirion DFN-8, 0.55 × 0.25 mm lands, 2.35 mm row span. Inspect
+    chamfer and stencil offsets against Fig. 15 before manufacture.
+  marking: §5.1 Fig. 13. SHT30 followed by DI at the start of line two. Omit year
+    and tracking characters.
+  model_reference: Open moulding and inset sensor. Port depth, die appearance and
+    ink tone illustrative. Two text regions avoid the port.
+  orientation: Top view. Dot and pin 1 SDA at upper left.
+  package_reference: Fig. 14. DFN-8, chamfered central VSS die pad.
+electrical:
+  humidity: 0–100 %RH
+  interface: I²C 0x44 or 0x45
+  supply_voltage: 2.15 to 5.5 V
+  temperature: -40 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm
+  symbol: Sensor_Humidity:SHT30-DIS
+lcsc_search: SHT30-DIS-B2.5KS
+manufacturer: Sensirion
+manufacturers:
+- manufacturer: Sensirion
+  part_number: SHT30-DIS-B2.5KS
+name_proper: Sensirion SHT30-DIS-B2.5KS digital relative humidity and temperature
+  sensor
+name_readable: Sensirion SHT30-DIS-B2.5KS digital relative humidity and temperature
+  sensor
+name_readable_override: Sensirion SHT30-DIS-B2.5KS digital relative humidity and temperature
+  sensor
+name_short: Sensirion SHT30-DIS-B2.5KS digital relative humidity and temperature sensor
+part_number_jlcpcb: C77361
+part_number_manufacturer: SHT30-DIS-B2.5KS
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: ADDR
+    number: '2'
+    type: input
+  pin_3:
+    name: ALERT
+    number: '3'
+    type: output
+  pin_4:
+    name: SCL
+    number: '4'
+    type: input
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: nRESET
+    number: '6'
+    type: input
+  pin_7:
+    name: R
+    number: '7'
+    type: passive
+  pin_8:
+    name: VSS
+    number: '8'
+    type: power_in
+  pin_9:
+    name: VSS
+    number: '9'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/Sensirion-SHT30_DIS_B25KS/C77361
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sensirion
+taxonomy_15: sht30_dis_b2_5ks
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dfn_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_humidity_temperature_dfn_8_sensirion_sht30_dis_b2_5ks/working.yaml

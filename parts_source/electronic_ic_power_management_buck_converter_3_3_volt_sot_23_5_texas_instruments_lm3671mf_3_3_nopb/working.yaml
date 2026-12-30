@@ -1,0 +1,91 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI LM3671 ZHCSF16S Rev. S, fixed output circuit p. 1, package addendum
+  PDF p. 25, DBV0005A p. 32. C201586.
+datasheet_url: https://www.ti.com/cn/lit/gpn/lm3671
+dimensions_mm:
+  body_width: 1.6
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.8
+  width: 2.9
+distributors:
+- key: jlcpcb
+  part_number: C201586
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C201586
+drawing_handoff:
+  assembly: Use active high EN. Confirm voltage headroom for the fixed output and
+    switching loop layout.
+  board_evidence: Rank 232 Adafruit buck converter footprint 1.20 × 0.55 mm at ±1.3001
+    mm. FB on 3.3 V output, pin 5 feeds inductor.
+  dimensions: 2.9 × 1.6 mm body, 2.8 mm overall span, 1.45 mm maximum height, pitch
+    0.95 mm.
+  land_pattern: KiCad 1.325 × 0.60 mm pads at ±1.1375 mm.
+  marking: SJEB in ordering table confirmed by C201586 view 3. No variable codes.
+  model_reference: KiCad SOT-23-5 scaled to 1.45 mm maximum height.
+  orientation: Pin 1 VIN upper left. Three leads below the lettering in reading view.
+  package_reference: DBV0005A SOT-23, fixed-output version.
+electrical:
+  input_voltage: 2.7 to 5.5 V, allow headroom for 3.3 V
+  output_current: 600 mA maximum
+  output_voltage: 3.3 V fixed
+  switching_frequency: 2 MHz typical
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_3_3_volt_sot_23_5_texas_instruments_lm3671mf_3_3_nopb
+lcsc_search: LM3671MF-3.3/NOPB
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LM3671MF-3.3/NOPB
+name_proper: Texas Instruments LM3671MF-3.3/NOPB 3.3 V 600 mA synchronous buck converter,
+  SOT-23-5
+name_readable: Texas Instruments LM3671MF-3.3/NOPB 3.3 V 600 mA synchronous buck converter,
+  SOT-23-5
+name_readable_override: Texas Instruments LM3671MF-3.3/NOPB 3.3 V 600 mA synchronous
+  buck converter, SOT-23-5
+name_short: Texas Instruments LM3671MF-3.3/NOPB 3.3 V 600 mA synchronous buck converter,
+  SOT-23-5
+part_number_jlcpcb: C201586
+part_number_manufacturer: LM3671MF-3.3/NOPB
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: FB
+    number: '4'
+    type: input
+  pin_5:
+    name: SW
+    number: '5'
+    type: output
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-LM3671MF_3_3NOPB/C201586
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lm3671mf_3_3_nopb
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_converter_3_3_volt_sot_23_5_texas_instruments_lm3671mf_3_3_nopb/working.yaml

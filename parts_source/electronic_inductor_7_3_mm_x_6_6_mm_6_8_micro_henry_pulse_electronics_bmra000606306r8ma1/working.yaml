@@ -1,0 +1,84 @@
+category: inductor
+category_name: Inductor
+datasheet_note: YAGEO Pulse BMRA00060630 series pp. 2–4 and 8, exact row p. 3. Both
+  SparkFun KiCad board files point to this order in the inductor Datasheet property.
+datasheet_url: https://yageogroup.com/content/datasheet/asset/file/DATASHEET_BMRA00060630_SERIES
+dimensions_mm:
+  height: 3.0
+  length: 6.95
+  length_max: 7.3
+  terminal_width: 3.0
+  terminal_wrap: 1.6
+  width: 6.6
+distributors: []
+drawing_handoff:
+  assembly: Both existing layouts keep 3.70 gap but use 1.85 wide pads on 5.55 centres,
+    reducing outer reach by 0.50 each. Check fillets, hot saturation margin, self-heating
+    and actual voltage across L at maximum input.
+  board_evidence: NDUC-17223. L3 to VDD and L2 to 5V. Both pad 1 nets include C22,
+    AP63357DV-7 SW 9 and NC 7 on U5/U4. Diodes DS41949 rev 3-2 p. 3 explicitly permits
+    tying 7 to another pin.
+  dimensions: B 6.95 ±0.35 × A 6.60 ±0.2 mm. Height C 3.0 max, terminal D 3.0 ±0.3,
+    wrap F 1.6 ±0.5 mm.
+  land_pattern: Pulse §12 p. 8 recommends 8.40 outside span and 3.70 gap giving 2.35
+    × 3.50 pads on 6.05 pitch. No pin-one marker on a nonpolar pair.
+  marking: Pulse p. 3 table §7 explicitly gives 6R8. Use §4 orientation. Distributor
+    photo is BMRA000404121R0MA1, a smaller 1R0 example, finish reference only.
+  model_reference: Use p. 3 nominal plan and maximum height. Follow §8 magnetic powder
+    body and two copper based folded terminals. Corner radius, terminal thickness
+    and surface finish illustrative.
+  orientation: Top marking upright with terminations left and right. Nonpolar component.
+    Assign left pad 1, right pad 2 as in both layouts.
+  package_reference: Pulse BMRA00060630 shielded metal powder moulded inductor. Source
+    package name uses maximum length.
+electrical:
+  dcr: 54 mΩ typical, 60 mΩ max
+  inductance: 6.8 µH ±20% at 100 kHz, 0.5 V
+  operating_temperature: −55 to +125 °C including self-heating
+  rms_current: 4.5 A typical for 40 °C rise from 25 °C
+  saturation_current: 8 A typical at 30% inductance drop
+  voltage: 30 V DC absolute maximum
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_7_3_mm_x_6_6_mm_6_8_micro_henry_pulse_electronics_bmra000606306r8ma1
+  symbol: Device:L
+lcsc_search: 7_3_mm_x_6_6_mm 6.8uH
+manufacturer: Pulse Electronics
+manufacturers:
+- manufacturer: Pulse Electronics
+  part_number: BMRA000606306R8MA1
+name_proper: Pulse BMRA000606306R8MA1 6.8 µH shielded moulded power inductor, 4.5
+  A
+name_readable: Pulse BMRA000606306R8MA1 6.8 µH shielded moulded power inductor, 4.5
+  A
+name_readable_override: Pulse BMRA000606306R8MA1 6.8 µH shielded moulded power inductor,
+  4.5 A
+name_short: Pulse BMRA000606306R8MA1 6.8 µH shielded moulded power inductor, 4.5 A
+part_number_manufacturer: BMRA000606306R8MA1
+pins:
+  pin_1:
+    name: '~'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '~'
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/pulse-electronics/BMRA000606306R8MA1/12141069
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: pulse_electronics
+taxonomy_15: bmra000606306r8ma1
+taxonomy_2: inductor
+taxonomy_3: 7_3_mm_x_6_6_mm
+taxonomy_4: 6_8_micro_henry
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_7_3_mm_x_6_6_mm_6_8_micro_henry_pulse_electronics_bmra000606306r8ma1/working.yaml

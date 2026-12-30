@@ -1,0 +1,117 @@
+category: ic
+category_name: IC
+datasheet_note: Renesas DA7280 Rev 3.2, 2 March 2022, pp. 10–12, 77–80. Table 77 QFN
+  6000 per reel. Packing unspecified by SparkFun. Exclude WLCSP.
+datasheet_url: https://cdn.sparkfun.com/assets/3/1/6/9/b/DA7280_haptic_driver_datasheet_COM-29759.pdf
+dimensions_mm:
+  height: 0.78
+  lead_length: 0.5
+  lead_width: 0.3
+  length: 3
+  pitch: 0.65
+  width: 3
+distributors: []
+drawing_handoff:
+  assembly: Review stencil and end fillets. Place 100 nF close to 4 and 6. Provide
+    low impedance ground via and nIRQ pull-up to VDDIO. Check actuator impedance.
+  board_evidence: Qwiic U1 confirmed original hash. Corrected centre by 0.02, 0.03.
+    P1–3 GPIs, 4 VDD, 5/8 N$5/N$6, 6/7 GND, 9 VDDIO, 10 SDA, 11 SCL, 12 active low
+    INT.
+  dimensions: 3.0 square, typical 0.78 high (0.72–0.84). Terminal 0.25–0.35 wide and
+    0.40–0.60 long.
+  land_pattern: SparkFun IC-15534 design, not a manufacturer recommendation. 0.25
+    × 0.50 at 0.65 pitch and 2.60 between rows. Narrow relative to 0.30 nominal terminals.
+    Review fillets.
+  marking: Pin 1 dot from figure 40. No verified fixed alphanumeric code.
+  model_reference: Figure 40 nominal envelope, schematic contact plating, dot and
+    mould fillet. No equivalent installed QFN with correct pitch and no EP.
+  orientation: Top view fig. 3. Pin one upper left GPI_2. Counterclockwise, 4 VDD
+    lower left, 12 nIRQ on top.
+  package_reference: QFN12 MSL3. Fig. 40 shows no central exposed land. Connect ground
+    pins 6 and 7 separately.
+electrical:
+  actuator: 4 to 50 Ω, resonance tracking 50 to 300 Hz
+  interface: I2C, PWM and three trigger inputs
+  supply: VDD 2.8–5.5 V, VDDIO 1.35–5.5 V. Keep VDDIO ≤ VDD unless all GPIs grounded.
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_driver_haptic_qfn_12_renesas_da7280_00fv2
+  symbol: OOMP_Custom:electronic_ic_driver_haptic_qfn_12_renesas_da7280_00fv2
+lcsc_search: DA7280-00FV2
+manufacturer: Renesas
+manufacturers:
+- manufacturer: Renesas
+  part_number: DA7280-00FV2
+name_proper: Renesas DA7280-00FV2 LRA and ERM haptic driver, QFN-12
+name_readable: Renesas DA7280-00FV2 LRA and ERM haptic driver, QFN-12
+name_readable_override: Renesas DA7280-00FV2 LRA and ERM haptic driver, QFN-12
+name_short: Renesas DA7280-00FV2 LRA and ERM haptic driver, QFN-12
+part_number_manufacturer: DA7280-00FV2
+pins:
+  pin_1:
+    name: GPI_2
+    number: '1'
+    type: input
+  pin_10:
+    name: SDA
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: SCL
+    number: '11'
+    type: input
+  pin_12:
+    name: ~{IRQ}
+    number: '12'
+    type: open_collector
+  pin_2:
+    name: GPI_1
+    number: '2'
+    type: input
+  pin_3:
+    name: GPI_0/PWM
+    number: '3'
+    type: input
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power_in
+  pin_5:
+    name: OUTP
+    number: '5'
+    type: output
+  pin_6:
+    name: GND_1
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND_2
+    number: '7'
+    type: power_in
+  pin_8:
+    name: OUTN
+    number: '8'
+    type: output
+  pin_9:
+    name: VDDIO
+    number: '9'
+    type: power_in
+product_url: https://www.renesas.com/en/products/da7280/part-details/da7280-00fv2
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: renesas
+taxonomy_15: da7280_00fv2
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: haptic
+taxonomy_5: qfn_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_haptic_qfn_12_renesas_da7280_00fv2/working.yaml

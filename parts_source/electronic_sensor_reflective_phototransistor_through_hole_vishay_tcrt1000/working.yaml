@@ -1,0 +1,98 @@
+category: other
+category_name: Other
+datasheet_note: Vishay 83752 pp. 1–2 and 5, upper drawing 6.544-5162.01-4. TCRT1000
+  bulk with straight leads. Exclude bent TCRT1010 and TCRT5000.
+datasheet_url: https://www.vishay.com/docs/83752/tcrt1000.pdf
+dimensions_mm:
+  body_depth: 2.5
+  body_height: 4.0
+  body_length: 7.0
+  drill: 0.8
+  height: 2.5
+  inner_span: 2.54
+  lead_thickness: 0.3
+  lead_width: 0.5
+  length: 7.0
+  outer_span: 5.08
+  width: 16.0
+distributors: []
+drawing_handoff:
+  assembly: Use corrected pitch. Verify actual lead fit, stop height, face direction,
+    target gap and LED resistor dissipation. Solder 2 mm from case at 260 C for at
+    most 5 s.
+  board_evidence: Adafruit OP1 LEDA through R2 100 ohm, LEDC and EMIT grounded, COL
+    to SIGNAL and R4. Outer holes match. Inner ±1.17 off by 0.10 each. Original 0.60
+    drills leave insufficient nominal clearance for this offset. Rework before use.
+  dimensions: Body 7 x 4 x 2.5, overall 16 including full leads. Display laid on back.
+    Aperture centres 2.54 apart and 1.8 from top.
+  land_pattern: Lead positions ±2.54 and ±1.27. Chosen 0.8 finished holes and 1.10
+    x 1.95 lands for 0.50 x 0.30 leads, 0.583 diagonal. Verify annulus, drill and
+    standoff with assembler.
+  marking: Vishay p. 1 depicts the optical face with two dark windows and no legend.
+    Do not print electrode labels or part number.
+  model_reference: P. 5 straight leads. Windows, stop tab contours, radii, lead depth
+    and finish approximate. Body and uncut lead envelope nominal.
+  orientation: Face toward viewer with leads down, left to right A K E C. With upright
+    leads into board, sensing face points toward positive KiCad Y.
+  package_reference: Unformed straight four-lead sensor with stops at 6.1 from top.
+    Assign 1–4 locally to A K E C in drawing order.
+electrical:
+  detector: VCEO 32 V, IC 50 mA absolute maxima
+  dissipation: 270 mW total max at 25 C
+  emitter: 950 nm, 100 mA absolute maximum, reverse 5 V max
+  peak_distance: 1 mm
+  range: 0.2–4 mm at over 20% relative output
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000
+  symbol: OOMP_Custom:electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000
+lcsc_search: TCRT1000
+manufacturer: Vishay
+manufacturers:
+- manufacturer: Vishay
+  part_number: TCRT1000
+name_proper: Vishay TCRT1000 950 nm reflective sensor with phototransistor and straight
+  leads
+name_readable: Vishay TCRT1000 950 nm reflective sensor with phototransistor and straight
+  leads
+name_readable_override: Vishay TCRT1000 950 nm reflective sensor with phototransistor
+  and straight leads
+name_short: Vishay TCRT1000 950 nm reflective sensor with phototransistor and straight
+  leads
+part_number_manufacturer: TCRT1000
+pins:
+  pin_1:
+    name: ANODE
+    number: '1'
+    type: passive
+  pin_2:
+    name: CATHODE
+    number: '2'
+    type: passive
+  pin_3:
+    name: EMITTER
+    number: '3'
+    type: passive
+  pin_4:
+    name: COLLECTOR
+    number: '4'
+    type: passive
+product_url: https://www.vishay.com/en/product/83752/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: vishay
+taxonomy_15: tcrt1000
+taxonomy_2: sensor
+taxonomy_3: reflective
+taxonomy_4: phototransistor
+taxonomy_5: through_hole
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000/working.yaml

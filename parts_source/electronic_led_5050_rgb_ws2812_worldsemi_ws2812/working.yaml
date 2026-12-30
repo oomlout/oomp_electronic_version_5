@@ -1,0 +1,99 @@
+category: led
+category_name: LED
+datasheet_note: Worldsemi WS2812 Intelligent control LED integrated light source.
+  Original six-lead outline and terminal functions PDF p. 2, electrical conditions
+  p. 3, timing and GRB order pp. 4–5. Adafruit 1379 hosts the drawing but may supply
+  newer four-pin alternatives.
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/WS2812.pdf
+dimensions_mm:
+  lead_span: 5.4
+  length: 5.0
+  model_height: 1.85
+  terminal_pitch: 1.6
+  width: 5.0
+distributors: []
+drawing_handoff:
+  assembly: Confirm the fitted six-terminal part, supply isolation and cascade direction.
+    Current Adafruit inventory is not an exact-order guarantee.
+  board_evidence: Rank 19. All 53 six-pad layouts map DO to 1, DI to 2, VDD to 3,
+    NC to 4, LEDVDD to 5 and VSS to 6. NC is open, VSS grounded. Verify the single
+    N$8 controller supply. Legacy pads are 2.0 × 1.1 mm on 4.0 mm rows at 1.7 mm pitch,
+    so review solder coverage. The source name WS28115050 is ambiguous.
+  dimensions: Body 5.0 mm square, 5.4 mm terminal span. Three 1.0 mm terminals per
+    side on 1.60 mm centres. The drawing omits height. Use the 1.85 mm KiCad estimate
+    for display only.
+  land_pattern: KiCad 1.5 × 1.0 mm pads with 3.4 mm inner gap, 4.90 mm centre spacing
+    and 1.60 mm pitch per p. 2.
+  marking: The top outline shows the pin 1 chamfer. No printed part code shown. Omit
+    pin numbers, RGB labels and internal drawing annotations.
+  model_reference: KiCad six-terminal 5050 STEP. Use the recessed disk as an unlit
+    lens. White housing, neutral resin and silver terminals are illustrative. Internal
+    wires are absent.
+  orientation: Pin 1 at the chamfered lower right in the p. 2 top view. Rotate 180°
+    to KiCad pad 1 at upper left. NC is opposite DOUT.
+  package_reference: Original six-contact WS2812 with separate LED and control supplies.
+    Exclude four-contact WS2812B, bare WS2811 controller and SK6812 substitutes.
+electrical:
+  function: Integrated RGB driver and LED, control supply pin 3 and LED supply pin
+    5
+  input: VIH ≥0.7 VDD and VIL ≤0.3 VDD
+  protocol: 800 kbit/s single wire, 24 bits GRB MSB first, reset low over 50 µs
+  supply: 4.5–5.5 V electrical test range on p. 3. Use 5 V nominal. Do not use the
+    absolute maximum table as a supply recommendation.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm
+  symbol: LED:WS2812
+lcsc_search: 5050 led
+manufacturer: Worldsemi
+manufacturers:
+- manufacturer: Worldsemi
+  part_number: WS2812
+name_proper: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+name_readable: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+name_readable_override: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+name_short: Worldsemi WS2812 5050 RGB addressable LED with six terminals
+part_number_manufacturer: WS2812
+pins:
+  pin_1:
+    name: DOUT
+    number: '1'
+    type: output
+  pin_2:
+    name: DIN
+    number: '2'
+    type: input
+  pin_3:
+    name: VCC
+    number: '3'
+    type: power_in
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VSS
+    number: '6'
+    type: power_in
+product_url: https://www.adafruit.com/product/1379
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: worldsemi
+taxonomy_15: ws2812
+taxonomy_2: led
+taxonomy_3: '5050'
+taxonomy_4: rgb
+taxonomy_5: ws2812
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_5050_rgb_ws2812_worldsemi_ws2812/working.yaml

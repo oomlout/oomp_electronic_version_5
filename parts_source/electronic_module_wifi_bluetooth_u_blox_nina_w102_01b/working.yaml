@@ -1,0 +1,268 @@
+category: other
+category_name: Other
+datasheet_note: u-blox UBX-17065507 R17 pp. 2, 15-19, 21, 28, 48-49. Professional
+  grade NINA-W102-01B. Type -01B-00. Do not substitute W101 or W106.
+datasheet_url: https://content.u-blox.com/sites/default/files/NINA-W10_DataSheet_UBX-17065507.pdf
+dimensions_mm:
+  ground_pitch: 1.15
+  height: 3.8
+  inner_pitch: 1.1
+  length: 14.0
+  pitch: 1.0
+  width: 10.0
+distributors: []
+drawing_handoff:
+  assembly: Confirm module revision, ESP firmware, UART direction, boot straps, board
+    edge clearance, keepouts and stencil. Leave 11,15,33 open. 13 open or grounded
+    only.
+  board_evidence: Airlift Bitsy U5 and PyPortal Pynt U3. 3.3 V on 9 and 10, 11/13/15/33
+    open, all 12 centre grounds connected. SPI MISO 1 and MOSI 31 require AirLift
+    firmware routing. UART and LED nets vary. Source model alone omits revision.
+  dimensions: Fig. 7. 14 x 10 x 3.8 nominal. Allow +0.4 height tolerance and up to
+    0.6 PIFA overhang.
+  land_pattern: Top view from Figs. 2 and 7. Copper matches module contacts. All 36
+    numbered lands match both boards. Ground array shifted 0.02 mm from Eagle to use
+    dimension L. Check stencil and impose antenna keepout on all layers manually.
+  marking: Table 24 model name NINA-W102 on 7.5 square label with red dot at pin 1.
+    Approximate placement. Omit serial matrix, version, date and logo.
+  model_reference: Fig. 7. Nominal contact map and folded PIFA envelope. Shield radius,
+    label thickness, antenna slots and bends illustrative.
+  orientation: PCB antenna down and pin 1 upper left. Display rotated counterclockwise,
+    PIFA right and pin 1 lower left.
+  package_reference: 36 numbered LGA terminals plus 12 ground lands G1-G12 numbered
+    locally. Module pads named by ESP32 GPIO to match Eagle.
+electrical:
+  lifecycle: NRND
+  platform: ESP32-D0WDQ6-V3, 16 Mbit flash
+  protocol: 2.4 GHz Wi-Fi and Bluetooth
+  supply: VCC and VCC_IO 3.0 to 3.6 V at -20 to +85 C or 3.0 to 3.45 V at -40 to +85
+    C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_wifi_bluetooth_u_blox_nina_w102_01b
+  symbol: OOMP_Custom:electronic_module_wifi_bluetooth_u_blox_nina_w102_01b
+lcsc_search: NINA-W102-01B
+manufacturer: u-blox
+manufacturers:
+- manufacturer: u-blox
+  part_number: NINA-W102-01B
+name_proper: u-blox NINA-W102-01B Wi-Fi and Bluetooth Open CPU module with integral
+  PIFA
+name_readable: u-blox NINA-W102-01B Wi-Fi and Bluetooth Open CPU module with integral
+  PIFA
+name_readable_override: u-blox NINA-W102-01B Wi-Fi and Bluetooth Open CPU module with
+  integral PIFA
+name_short: u-blox NINA-W102-01B Wi-Fi and Bluetooth Open CPU module with integral
+  PIFA
+part_number_manufacturer: NINA-W102-01B
+pins:
+  pin_1:
+    name: IO23
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: VCC
+    number: '10'
+    type: power_in
+  pin_11:
+    name: RSVD
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: NC_OR_GND
+    number: '13'
+    type: passive
+  pin_14:
+    name: GND
+    number: '14'
+    type: power_in
+  pin_15:
+    name: RSVD
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: IO25
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: IO26
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: IO27
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: RESET_N
+    number: '19'
+    type: input
+  pin_2:
+    name: GPI34
+    number: '2'
+    type: input
+  pin_20:
+    name: IO22
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: IO19
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: IO1/TX
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: IO3/RX
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: IO4
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: IO2
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: GND
+    number: '26'
+    type: power_in
+  pin_27:
+    name: IO0/SYS_BOOT
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: IO5
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: IO18
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: GPI39
+    number: '3'
+    type: input
+  pin_30:
+    name: GND
+    number: '30'
+    type: power_in
+  pin_31:
+    name: IO14
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: IO15
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: RSVD
+    number: '33'
+    type: no_connect
+  pin_34:
+    name: GPI35
+    number: '34'
+    type: input
+  pin_35:
+    name: IO13
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: IO12
+    number: '36'
+    type: bidirectional
+  pin_4:
+    name: GPI36
+    number: '4'
+    type: input
+  pin_5:
+    name: IO32
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: IO33/LPO_IN
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: IO21
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: VCC_IO
+    number: '9'
+    type: power_in
+  pin_G1:
+    name: GND
+    number: G1
+    type: power_in
+  pin_G10:
+    name: GND
+    number: G10
+    type: power_in
+  pin_G11:
+    name: GND
+    number: G11
+    type: power_in
+  pin_G12:
+    name: GND
+    number: G12
+    type: power_in
+  pin_G2:
+    name: GND
+    number: G2
+    type: power_in
+  pin_G3:
+    name: GND
+    number: G3
+    type: power_in
+  pin_G4:
+    name: GND
+    number: G4
+    type: power_in
+  pin_G5:
+    name: GND
+    number: G5
+    type: power_in
+  pin_G6:
+    name: GND
+    number: G6
+    type: power_in
+  pin_G7:
+    name: GND
+    number: G7
+    type: power_in
+  pin_G8:
+    name: GND
+    number: G8
+    type: power_in
+  pin_G9:
+    name: GND
+    number: G9
+    type: power_in
+product_url: https://www.u-blox.com/en/product/nina-w10-series-open-cpu
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: u_blox
+taxonomy_15: nina_w102_01b
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: bluetooth
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_bluetooth_u_blox_nina_w102_01b/working.yaml

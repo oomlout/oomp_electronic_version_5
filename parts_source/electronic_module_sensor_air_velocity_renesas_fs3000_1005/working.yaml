@@ -1,0 +1,115 @@
+category: other
+category_name: Other
+datasheet_note: Renesas R36DS0009EU0100 pp. 3–6, 8, 11–12. Exact low-range build SEN-18377
+  per SparkFun upstream README. Same board also supports SEN-18768. SparkFun bare
+  module SEN-29758.
+datasheet_url: https://cdn.sparkfun.com/assets/c/9/f/8/3/REN_FS3000_DST_20220531.pdf
+dimensions_mm:
+  height: 4.0
+  length: 9.0
+  opening_width: 6.0
+  pitch: 1.27
+  width: 8.0
+distributors: []
+drawing_handoff:
+  assembly: Hold for confirmation of SEN-18377 vs SEN-18768 and firmware transfer
+    curve. Check end pad paste, capacitor values, direction and duct clearance.
+  board_evidence: SparkFun U1 IC-16078 uses C3 between 8 and 9, C4 to VCM and C2 on
+    VREG. Both 1005 and 1015 legends exist on PCB.
+  dimensions: 9 × 8 × 4 overall, 7.8 × 8 × 1.6 substrate. 7.6 cover depth.
+  land_pattern: SparkFun rectangular end lands 2 × 1.59 instead of p. 11 rounded inner
+    corners. Keep these electrically isolated as 11/12. Pitch 1.27 and 2.1 long ground
+    match.
+  marking: SparkFun SEN-29758 photo, p. 11 index. Down triangle followed by 1005 above
+    central dimple. Omit lower numeric code.
+  model_reference: Based on p. 11 with estimated wall thickness, dimple and simplified
+    internal duct and sensor.
+  orientation: Pin 1 top left. Flow from 1/10 edge toward 5/6 edge following triangle.
+  package_reference: Surface mount module with two open ends and ten signal lands
+    plus two mechanical lands.
+electrical:
+  interface: I²C 0x28, 100/400 kHz
+  range: 0–7.23 m/s, 409–3686 counts, 12 bit
+  supply: Regulated 3.3 V
+  temperature: −20 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_sensor_air_velocity_renesas_fs3000_1005
+  symbol: OOMP_Custom:electronic_module_sensor_air_velocity_renesas_fs3000_1005
+lcsc_search: FS3000-1005
+manufacturer: Renesas
+manufacturers:
+- manufacturer: Renesas
+  part_number: FS3000-1005
+name_proper: Renesas FS3000-1005 0–7.23 m/s I²C air velocity module
+name_readable: Renesas FS3000-1005 0–7.23 m/s I²C air velocity module
+name_readable_override: Renesas FS3000-1005 0–7.23 m/s I²C air velocity module
+name_short: Renesas FS3000-1005 0–7.23 m/s I²C air velocity module
+part_number_manufacturer: FS3000-1005
+pins:
+  pin_1:
+    name: VREG
+    number: '1'
+    type: input
+  pin_10:
+    name: VCM
+    number: '10'
+    type: output
+  pin_11:
+    name: NC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: NC
+    number: '12'
+    type: no_connect
+  pin_2:
+    name: VIN
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: SDA
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: SCL
+    number: '7'
+    type: input
+  pin_8:
+    name: TP1
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: TP2
+    number: '9'
+    type: bidirectional
+product_url: https://www.sparkfun.com/renesas-fs3000-1005-air-velocity-module-smd.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: renesas
+taxonomy_15: fs3000_1005
+taxonomy_2: module
+taxonomy_3: sensor
+taxonomy_4: air_velocity
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_sensor_air_velocity_renesas_fs3000_1005/working.yaml

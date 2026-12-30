@@ -61,6 +61,14 @@ Start with the [most used parts needing work](report/part_priorities.md) or filt
 
 Run `python action_make_all.py` in the repository’s Python environment. It builds the components, packages the combined KiCad libraries once, refreshes catalogue navigation and regenerates the helper documentation. Dedicated [studio renders](kicad_agents/DISPLAY_RENDER_AGENT.md) remain a separate workflow.
 
+**Build without 3D and sync to GitHub.** Double-click [action_make_all_no_render.bat](action_make_all_no_render.bat). It keeps labels, engineering drawings, 2D KiCad previews, part pages and shared indexes. It leaves existing render files in place and skips Blender, OpenSCAD and KiCad 3D exports. Source models can still be collected. Run [action_render_missing.bat](action_render_missing.bat) separately to queue supported missing studio and mat views in `queue/gpu_renders/`. A regular Make All can rebuild deferred KiCad 3D previews.
+
+The no-render launcher calls [action_commit_in_stages.ps1](action_commit_in_stages.ps1) every **250 completed parts**, including parts that completed with a CAD review. The last sync includes the remainder, navigation, shared KiCad libraries, updated helper documentation and drawing coverage. It pushes the current branch to `origin`, including any unpushed commits. Checkpoints select generated files for completed parts, including `parts_source/<id>/working.yaml`. Existing unstaged edits to those outputs can be included. Unrelated staged files stay staged. A sync failure stops the run.
+
+For a local build without Git operations, run `action_make_all_no_render.bat --sync-every 0`. Single-part runs such as `action_make_all_no_render.bat --part electronic_resistor_0603_10000_ohm` also stay local.
+
+For YAML intake parts, Make All also builds [engineering drawings](kicad_agents/ENGINEERING_DRAWINGS.md) from the recorded measurements, pin lists and published KiCad footprints. Find the print sheet, pad coordinates and previews in each part’s `data/drawings/` folder. Open `report/drawing_coverage.csv` after a run to find missing views. Run `python -m kicad_agents.drawing_audit` to refresh that inventory alone.
+
 Look in `logs/action_make_all/` for the console log and matching `.summary.json` with stage results, CAD reviews and failed IDs. A component failure stops the shared updates. A later failure identifies the affected stage and leaves earlier completed work in place. See `report/errors_during_run.txt` for diagnostics.
 
 <details>

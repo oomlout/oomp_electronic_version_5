@@ -1,0 +1,99 @@
+category: ic
+category_name: IC
+datasheet_note: Sensirion SGP30 v0.92 April 2019 pp. 5–6 electrical and pins, pp.
+  13–14 figures 11–13.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886857249656832-C514454.pdf
+dimensions_mm:
+  aperture_diameter: 1.6
+  height: 0.9
+  lead_pitch: 0.8
+  length: 2.45
+  width: 2.45
+distributors:
+- key: jlcpcb
+  part_number: C514454
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C514454
+drawing_handoff:
+  assembly: Ground 2, 4 and EP. Use the specified filter on VDD and protect the opening
+    from wash and coating. Do not connect to a true 3.3 V rail.
+  board_evidence: Rank 125. SparkFun uses 1.8 V. Adafruit pin 5 net labelled 3.3V
+    is U1 pad 5 output (MCP-1.8V), feeding SENSOR_VDD through R1. Verify the fitted
+    regulator. P$7 or DIEPAD maps to 7. Legacy exposed lands 1.05 × 1.50 and 0.6096
+    × 0.3048 mm are smaller.
+  dimensions: 2.45 × 2.45 × 0.9 mm nominal. Pitch 0.80 mm.
+  land_pattern: NSMD. Opposing row centres 2.5 mm, contacts 0.55 × 0.40 mm. EP 1.25
+    × 1.70 mm with 0.30 mm chamfer and 1.05 × 1.50 mm stencil. Figure 13 shifts signal
+    paste 0.10 mm outwards.
+  marking: Figure 11, S and GP above 3 and 0, no tracking line. JLC C514454 photograph
+    confirms keyed port.
+  model_reference: Nominal envelope and lands. Aperture depth, surface finish and
+    legend placement illustrative. No internal die geometry.
+  orientation: Keyhole points toward pin 1 at upper left.
+  package_reference: SGP30-2.5k 6 contacts plus exposed pad
+electrical:
+  interface: I²C
+  signal: TVOC and equivalent CO₂ derived from gas signals
+  supply: 1.62 to 1.98 V for VDD and VDDH, 2.16 V absolute maximum
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp30_2_5k
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp30_2_5k
+lcsc_search: SGP30-2.5k
+manufacturer: Sensirion
+manufacturers:
+- manufacturer: Sensirion
+  part_number: SGP30-2.5k
+name_proper: Sensirion SGP30-2.5k air quality sensor, TVOC and CO₂ equivalent
+name_readable: Sensirion SGP30-2.5k air quality sensor, TVOC and CO₂ equivalent
+name_readable_override: Sensirion SGP30-2.5k air quality sensor, TVOC and CO₂ equivalent
+name_short: Sensirion SGP30-2.5k air quality sensor, TVOC and CO₂ equivalent
+part_number_jlcpcb: C514454
+part_number_manufacturer: SGP30-2.5k
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: VSS
+    number: '2'
+    type: power_in
+  pin_3:
+    name: SDA
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: R
+    number: '4'
+    type: passive
+  pin_5:
+    name: VDDH
+    number: '5'
+    type: power_in
+  pin_6:
+    name: SCL
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: EP
+    number: '7'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/Sensirion-SGP30_25k/C514454
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sensirion
+taxonomy_15: sgp30_2_5k
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_voc
+taxonomy_5: dfn_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp30_2_5k/working.yaml

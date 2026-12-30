@@ -1,0 +1,102 @@
+category: ic
+category_name: IC
+datasheet_note: Lite-On MOC306X series PDF pp. 2–3 S surface mount option and marking,
+  pp. 5–6 ratings, p. 11 recommended lands. DigiKey 3199531 photograph under queue/601_1100/evidence/624/
+  is representative.
+datasheet_url: https://optoelectronics.liteon.com/upload/download/ds70-2001-026/moc306x%20series%20201606.pdf
+dimensions_mm:
+  body_height: 3.5
+  body_width: 6.5
+  height: 3.85
+  length: 10.16
+  pitch: 2.54
+  standoff: 0.35
+  width: 7.3
+distributors: []
+drawing_handoff:
+  assembly: Verify exact maker, pin 5 isolation, LED current margin, zero-cross load
+    and solder fillets. Recheck actual creepage and clearance including traces, board
+    surfaces and enclosure for each application. Isolation test voltage is not a working
+    voltage.
+  board_evidence: EL Escudo Dos and EL Sequencer have eight sites each. DIP8SMD actually
+    has six leads with 3 and 5 open on every site. EL_A–H on 1. Original 1.524 × 1.27
+    pads on 9.144 rows before clockwise rotation. Opposing pad gap 7.874 mm there.
+  dimensions: 7.3 ±0.5 by 6.5 ±0.5 mould, 3.5 ±0.5 thick, standoff 0.35 ±0.25. 10.16
+    ±0.3 across feet. 1.2 wide by 1.0 long feet.
+  land_pattern: Page 11 rotated clockwise. Six 1.30 × 1.50 lands at 2.54 pitch on
+    9.00 row centres. Nominal opposing land gap 7.70 mm. No missing physical leads.
+  marking: Section 2.3 fixes MOC306 and rank box 3 for the 5 mA order. Omit year,
+    week, factory, L logo and optional VDE. DigiKey photo shows dot and Y only. Do
+    not reproduce factory letter.
+  model_reference: Lite-On p. 3 S drawing, black case and tin finish per representative
+    package photo. Simplified shoulders, bends and printed index.
+  orientation: Clockwise 90° from PDF p. 3 §2.3. Pin 1 upper left with dot. Pin 2
+    cathode, 3 no connect, 4 and 6 main terminals, 5 substrate.
+  package_reference: MOC3063S surface mount single-channel driver, distinct from M
+    wide lead and TA reel suffixes. Lead 5 substrate must remain open.
+electrical:
+  forward_voltage: 1.2 V typical, 1.4 V maximum at 20 mA
+  isolation_test: 5000 V RMS for one minute
+  off_state_voltage: 600 V peak
+  operating_temperature: −40 to +110 °C
+  output_current: 100 mA RMS absolute maximum
+  trigger_current: 5 mA maximum at 3 V main terminal voltage, 25 °C
+  zero_cross: Inhibit voltage 5 V typical, 20 V maximum at rated trigger current
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_optocoupler_zero_cross_triac_driver_smdip_6_lite_on_moc3063s
+  symbol: OOMP_Custom:electronic_ic_optocoupler_zero_cross_triac_driver_smdip_6_lite_on_moc3063s
+lcsc_search: MOC3063S
+manufacturer: Lite-On
+manufacturers:
+- manufacturer: Lite-On
+  part_number: MOC3063S
+name_proper: Lite-On MOC3063S 600 V zero-cross optotriac driver, 5 mA trigger, SMDIP-6
+name_readable: Lite-On MOC3063S 600 V zero-cross optotriac driver, 5 mA trigger, SMDIP-6
+name_readable_override: Lite-On MOC3063S 600 V zero-cross optotriac driver, 5 mA trigger,
+  SMDIP-6
+name_short: Lite-On MOC3063S 600 V zero-cross optotriac driver, 5 mA trigger, SMDIP-6
+part_number_manufacturer: MOC3063S
+pins:
+  pin_1:
+    name: A
+    number: '1'
+    type: passive
+  pin_2:
+    name: K
+    number: '2'
+    type: passive
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: MAIN4
+    number: '4'
+    type: passive
+  pin_5:
+    name: SUBSTRATE
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: MAIN6
+    number: '6'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/liteon/MOC3063S/3199531
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: lite_on
+taxonomy_15: moc3063s
+taxonomy_2: ic
+taxonomy_3: optocoupler
+taxonomy_4: zero_cross_triac_driver
+taxonomy_5: smdip_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_optocoupler_zero_cross_triac_driver_smdip_6_lite_on_moc3063s/working.yaml

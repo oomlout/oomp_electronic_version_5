@@ -1,0 +1,95 @@
+category: other
+category_name: Other
+datasheet_note: Knowles SPH0645LM4H-B Rev B pp. 2, 8–11 via Adafruit 3421. Board photo
+  https://cdn-shop.adafruit.com/970x728/3421-06.jpg saved at queue/301_600/evidence/509/photo.jpg.
+datasheet_url: https://cdn-shop.adafruit.com/product-files/3421/i2S+Datasheet.PDF
+dimensions_mm:
+  height: 0.98
+  length: 2.65
+  port_diameter: 0.325
+  port_offset: 0.71
+  width: 3.5
+distributors: []
+drawing_handoff:
+  assembly: Keep underside sound path free. Check stencil segments, select strap and
+    local 0.1 uF decoupling. Avoid washing and direct vacuum on port.
+  board_evidence: Adafruit 3421 IC1 six signal positions match I2S despite SPK0415
+    filename. WS/SELECT/GND/BCLK/VDD/DATA on 1–6, data via N$1. Verify host rail,
+    I2S timing and port clearance.
+  dimensions: 3.50 × 2.65 × 0.98 mm all ±0.10. Local X along 2.65 mm. Port Ø0.325
+    ±0.05 below centre at y = -0.71 in model coordinates.
+  land_pattern: Example p. 9 mirrored to PCB. KiCad 0.60 × 0.522, 0.822 row spacing,
+    0.50 NPTH inside GND ring. Board 0.60 × 0.525, 0.85 spacing, 1.025 plated GND
+    drill in 1.625 land. Confirm acoustic seal and paste before assembly.
+  marking: Rev B p. 10 production S only, confirmed by Adafruit 3421 photo. Suppress
+    eight job digits. Exclude sample letters E and P.
+  model_reference: KiCad sensor STEP verifies external bounds and index. Drawing model
+    adds five bottom lands, ground annulus and metallic finish. Plating thickness,
+    cap detail, index diameter and print location approximate.
+  orientation: Lid up, WS pin 1 upper left by dot, DATA centre top, VDD upper right.
+    Read marking with dot at lower left. Mirror once on Adafruit back copper.
+  package_reference: Rev B six-pad bottom port. Suffix 8 for 5900 per reel. Exclude
+    five-pad PDM microphones and SPK0415 in filename.
+electrical:
+  clock: 2.048–4.096 MHz
+  interface: I2S
+  sensitivity: -26 dBFS typical at 94 dB SPL, 1 kHz
+  supply: 1.62–3.6 V
+  temperature: 0 to +45 °C guaranteed, functional -40 to +100 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm
+  symbol: Sensor_Audio:SPH0645LM4H
+lcsc_search: SPH0645LM4H-B
+manufacturer: Knowles
+manufacturers:
+- manufacturer: Knowles
+  part_number: SPH0645LM4H-B
+name_proper: Knowles SPH0645LM4H-B bottom-port I2S MEMS microphone, LGA-6
+name_readable: Knowles SPH0645LM4H-B bottom-port I2S MEMS microphone, LGA-6
+name_readable_override: Knowles SPH0645LM4H-B bottom-port I2S MEMS microphone, LGA-6
+name_short: Knowles SPH0645LM4H-B bottom-port I2S MEMS microphone, LGA-6
+part_number_manufacturer: SPH0645LM4H-B
+pins:
+  pin_1:
+    name: WS
+    number: '1'
+    type: passive
+  pin_2:
+    name: SELECT
+    number: '2'
+    type: passive
+  pin_3:
+    name: GND
+    number: '3'
+    type: passive
+  pin_4:
+    name: BCLK
+    number: '4'
+    type: passive
+  pin_5:
+    name: VDD
+    number: '5'
+    type: passive
+  pin_6:
+    name: DATA
+    number: '6'
+    type: passive
+product_url: https://www.adafruit.com/product/3421
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: knowles
+taxonomy_15: sph0645lm4h_b
+taxonomy_2: sensor
+taxonomy_3: microphone
+taxonomy_4: digital_i2s_bottom_port
+taxonomy_5: lga_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_microphone_digital_i2s_bottom_port_lga_6_knowles_sph0645lm4h_b/working.yaml

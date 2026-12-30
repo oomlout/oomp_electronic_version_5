@@ -1,0 +1,137 @@
+category: interface
+category_name: Interface
+datasheet_note: Nuvoton NAU7802 Rev 1.7, pin table p. 6, 150 mil SOP p. 38, order
+  code p. 40. JLC and SparkFun publicly link the identical PDF carrying a Nuvoton
+  Confidential footer. Check distribution rights before publication.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8600500252612964352-C6704663.pdf
+dimensions_mm:
+  body_width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  length: 6
+  width: 9.9
+distributors:
+- key: jlcpcb
+  part_number: C6704663
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C6704663
+drawing_handoff:
+  assembly: Check AVDD source selection before applying external power. Decouple VBG
+    and keep bridge leads away from digital clocks.
+  board_evidence: Rank 116. Both use AVDD as REFP, ground pins 7–9 and leave crystal
+    pins open. SCL/SDA correspond to SCLK/SDIO.
+  dimensions: Body 9.8–10 × 3.8–4 mm. Span 5.8–6.2 mm, height 1.35–1.75 mm, pitch
+    1.27 mm.
+  land_pattern: KiCad 1.27 mm pitch. Compare solder fillets with historical 5.20 mm
+    row centres and 1.651 mm long lands.
+  marking: Adafruit product 4538 top view https://cdn-shop.adafruit.com/970x728/4538-16.jpg
+    shows NAU7802SGI. Omit Nuvoton logo and variable lower line. PDF p. 38 confirms
+    index only.
+  model_reference: KiCad narrow SOIC-16 within Nuvoton SOP envelope. Mould and print
+    layout illustrative.
+  orientation: Pin 1 REFP upper left. Turn 90° counterclockwise for the dot below
+    the first letter.
+  package_reference: SGI 150 mil SOP. TR from the JLC order, excluded from the face.
+electrical:
+  gain: Programmable 1 to 128
+  interface: Two-wire serial
+  supply: DVDD 2.7 to 5.5 V
+  temperature: -40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_converter_adc_24_bit_dual_channel_sop_16_nuvoton_nau7802sgi_tr
+lcsc_search: NAU7802SGI TR
+manufacturer: Nuvoton
+manufacturers:
+- manufacturer: Nuvoton
+  part_number: NAU7802SGI TR
+name_proper: Nuvoton NAU7802SGI TR dual-channel 24-bit bridge ADC, SOP-16
+name_readable: Nuvoton NAU7802SGI TR dual-channel 24-bit bridge ADC, SOP-16
+name_readable_override: Nuvoton NAU7802SGI TR dual-channel 24-bit bridge ADC, SOP-16
+name_short: Nuvoton NAU7802SGI TR dual-channel 24-bit bridge ADC, SOP-16
+part_number_jlcpcb: C6704663
+part_number_manufacturer: NAU7802SGI TR
+pins:
+  pin_1:
+    name: REFP
+    number: '1'
+    type: input
+  pin_10:
+    name: XIN
+    number: '10'
+    type: input
+  pin_11:
+    name: XOUT
+    number: '11'
+    type: output
+  pin_12:
+    name: DRDY
+    number: '12'
+    type: output
+  pin_13:
+    name: SCLK
+    number: '13'
+    type: input
+  pin_14:
+    name: SDIO
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: DVDD
+    number: '15'
+    type: power_in
+  pin_16:
+    name: AVDD/LDO
+    number: '16'
+    type: passive
+  pin_2:
+    name: VIN1N
+    number: '2'
+    type: input
+  pin_3:
+    name: VIN1P
+    number: '3'
+    type: input
+  pin_4:
+    name: VIN2N
+    number: '4'
+    type: input
+  pin_5:
+    name: VIN2P
+    number: '5'
+    type: input
+  pin_6:
+    name: VBG
+    number: '6'
+    type: output
+  pin_7:
+    name: REFN
+    number: '7'
+    type: input
+  pin_8:
+    name: AVSS
+    number: '8'
+    type: power_in
+  pin_9:
+    name: DVSS
+    number: '9'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/NuvotonTech-NAU7802SGITR/C6704663
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nuvoton
+taxonomy_15: nau7802sgi_tr
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: adc_24_bit_dual_channel
+taxonomy_5: sop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_adc_24_bit_dual_channel_sop_16_nuvoton_nau7802sgi_tr/working.yaml

@@ -1,0 +1,113 @@
+category: ic
+category_name: IC
+datasheet_note: Linear Technology / Analog Devices LTC4316 4316fa pp. 1–2, 5 and 13.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/4316fa.pdf
+dimensions_mm:
+  exposed_pad_length: 2.38
+  exposed_pad_width: 1.65
+  height: 0.75
+  lead_pitch: 0.5
+  length: 3.0
+  maximum_height: 0.8
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: EP11 ground or open. Check pull-ups on both buses and READY if used. Rising
+    ENABLE resamples divider values. Confirm grade before procurement.
+  board_evidence: Adafruit 5914 X1 marked LT4316_DD in EAGLE. README confirms LTC4316.
+    All nets agree. Legacy ~EN symbol polarity misleading. ENABLE high runs translator,
+    low disconnects both buses. EP11 grounded.
+  dimensions: 3 ±0.10 square, 0.75 ±0.05 height, pitch 0.5, 1.65 × 2.38 exposed pad.
+  land_pattern: KiCad pads 0.85 × 0.25 on 2.90 centres. Drawing 0.70 × 0.25 on 2.85
+    centres. Compare toe and stencil. Ground paddle 1.65 × 2.38 matches drawing. Host
+    0.80 × 0.25 on 3.0 centres with 1.58 × 2.35 centre.
+  marking: LGSW per p. 2 for both DD grades. Grade on shipping label only. Omit variable
+    codes.
+  model_reference: Drawing-based DD with chamfered ground paddle and rounded lead
+    ends. Top dot, finish, type and alignment illustrative.
+  orientation: Pin 1 upper left in top view. Host has pin 1 at lower left before component
+    rotation.
+  package_reference: DD drawing 05-08-1699 Rev C. Industrial lead-free option selected.
+    Board confirms DD family only.
+electrical:
+  configuration: XORH and XORL resistor dividers
+  interface: I2C, Fast Mode I2C or SMBus
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm
+  symbol: Interface_Expansion:LTC4316xDD
+lcsc_search: LTC4316IDD#PBF
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: LTC4316IDD#PBF
+name_proper: Analog Devices LTC4316IDD#PBF single I2C address translator DFN-10
+name_readable: Analog Devices LTC4316IDD#PBF single I2C address translator DFN-10
+name_readable_override: Analog Devices LTC4316IDD#PBF single I2C address translator
+  DFN-10
+name_short: Analog Devices LTC4316IDD#PBF single I2C address translator DFN-10
+part_number_manufacturer: LTC4316IDD#PBF
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: SCLIN
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: EP
+    number: '11'
+    type: passive
+  pin_2:
+    name: XORH
+    number: '2'
+    type: input
+  pin_3:
+    name: XORL
+    number: '3'
+    type: input
+  pin_4:
+    name: VCC
+    number: '4'
+    type: power_in
+  pin_5:
+    name: ENABLE
+    number: '5'
+    type: input
+  pin_6:
+    name: READY
+    number: '6'
+    type: open_collector
+  pin_7:
+    name: SDAIN
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: SDAOUT
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: SCLOUT
+    number: '9'
+    type: bidirectional
+product_url: https://www.analog.com/en/products/ltc4316.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: ltc4316idd_pbf
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: i2c_address_translator
+taxonomy_5: dfn_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_i2c_address_translator_dfn_10_analog_devices_ltc4316idd_pbf/working.yaml

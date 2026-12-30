@@ -1,0 +1,861 @@
+category: mcu
+category_name: MCU
+datasheet_note: NXP IMXRT1060CEC Rev. 4 April 2024. DVJ6B p. 7, dimensions fig. 53
+  p. 91, table 83 pp. 92–99, table 84 pp. 100–101. Exclude the RT1060X 225-ball sheets.
+datasheet_url: https://eu.mouser.com/datasheet/3/118/1/IMXRT1060CEC.pdf
+dimensions_mm:
+  ball_diameter: 0.3
+  height: 1.43
+  lead_pitch: 0.65
+  length: 10.0
+  width: 10.0
+distributors:
+- key: jlcpcb
+  part_number: C3216699
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C3216699
+drawing_handoff:
+  assembly: Review the actual boot controller and firmware, memory, sequencing, USB
+    supplies and ball escape. Do not treat a bare MCU as a programmed module.
+  board_evidence: Rank 93, both SparkFun MicroMod Teensy IC-14904 designs. All 196
+    positions match. Of 130 named signals per design, E6 NVCC_EMP means NVCC_EMC,
+    N14 VDD_ADC means VDDA_ADC_3P3, K6 is TEST_MODE and K9 NGND_KEL0. The latter two
+    are called VSS and grounded on both. Verify Kelvin routing. TEST_MODE may be grounded.
+  dimensions: 10 mm square, 1.43 mm maximum height, ball diameter 0.25–0.35 mm on
+    14 × 14 grid at 0.65 pitch.
+  land_pattern: Guide-derived 0.234 mm circular copper on 0.65 mm centres at ±4.225
+    mm extremes. Confirm NSMD clearance and paste with fabricator and NXP before release.
+  marking: Exact front photo https://rs.jlcpcb.com/smt-static/inner/image/component/8822113016020467712-C3216699-white.jpg
+    reads MIMXRT1062 over DVJ6B. Omit manufacturer graphic, mask and trace. Centre
+    both lines for display. Fig. 53 shows A1 only.
+  model_reference: Fig. 53 maximum package envelope and nominal balls with 0.20 mm
+    seating height. Substrate thickness, edge fillets and dot illustrative.
+  orientation: A1 dot upper left in top view. Ball map rows ABCDEFGHJKLMNP. Use DCDC_IN_Q
+    per table 83 for K4 despite double underscore in table 84.
+  package_reference: DVJ 10 mm variant only. B revision is a catalogue choice. Confirm
+    production revision on each module.
+electrical:
+  dcdc_input: 3.0 to 3.6 V
+  junction_temperature: 0 to 95 °C
+  power: Multiple supply domains. Follow NXP section 4 for voltage and sequencing
+    on each rail.
+  processor: Arm Cortex-M7 up to 600 MHz, 1 MB on-chip RAM, external boot storage
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_microcontroller_imx_rt1062_mapbga_196_nxp_mimxrt1062dvj6b
+  symbol: OOMP_Custom:electronic_ic_microcontroller_imx_rt1062_mapbga_196_nxp_mimxrt1062dvj6b
+lcsc_search: MIMXRT1062DVJ6B
+manufacturer: NXP
+manufacturers:
+- manufacturer: NXP
+  part_number: MIMXRT1062DVJ6B
+name_proper: NXP i.MX RT1062 MIMXRT1062DVJ6B Cortex-M7, 600 MHz, 10 mm MAPBGA-196
+name_readable: NXP i.MX RT1062 MIMXRT1062DVJ6B Cortex-M7, 600 MHz, 10 mm MAPBGA-196
+name_readable_override: NXP i.MX RT1062 MIMXRT1062DVJ6B Cortex-M7, 600 MHz, 10 mm
+  MAPBGA-196
+name_short: NXP i.MX RT1062 MIMXRT1062DVJ6B Cortex-M7, 600 MHz, 10 mm MAPBGA-196
+part_number_jlcpcb: C3216699
+part_number_manufacturer: MIMXRT1062DVJ6B
+pins:
+  pin_A1:
+    name: VSS
+    number: A1
+    type: power_in
+  pin_A10:
+    name: GPIO_B0_11
+    number: A10
+    type: bidirectional
+  pin_A11:
+    name: GPIO_B1_00
+    number: A11
+    type: bidirectional
+  pin_A12:
+    name: GPIO_B1_08
+    number: A12
+    type: bidirectional
+  pin_A13:
+    name: GPIO_B1_09
+    number: A13
+    type: bidirectional
+  pin_A14:
+    name: VSS
+    number: A14
+    type: power_in
+  pin_A2:
+    name: GPIO_EMC_27
+    number: A2
+    type: bidirectional
+  pin_A3:
+    name: GPIO_EMC_20
+    number: A3
+    type: bidirectional
+  pin_A4:
+    name: GPIO_EMC_17
+    number: A4
+    type: bidirectional
+  pin_A5:
+    name: GPIO_EMC_16
+    number: A5
+    type: bidirectional
+  pin_A6:
+    name: GPIO_EMC_13
+    number: A6
+    type: bidirectional
+  pin_A7:
+    name: GPIO_EMC_40
+    number: A7
+    type: bidirectional
+  pin_A8:
+    name: GPIO_B0_06
+    number: A8
+    type: bidirectional
+  pin_A9:
+    name: GPIO_B0_07
+    number: A9
+    type: bidirectional
+  pin_B1:
+    name: GPIO_EMC_15
+    number: B1
+    type: bidirectional
+  pin_B10:
+    name: VSS
+    number: B10
+    type: power_in
+  pin_B11:
+    name: GPIO_B1_01
+    number: B11
+    type: bidirectional
+  pin_B12:
+    name: GPIO_B1_07
+    number: B12
+    type: bidirectional
+  pin_B13:
+    name: GPIO_B1_10
+    number: B13
+    type: bidirectional
+  pin_B14:
+    name: GPIO_B1_15
+    number: B14
+    type: bidirectional
+  pin_B2:
+    name: GPIO_EMC_18
+    number: B2
+    type: bidirectional
+  pin_B3:
+    name: GPIO_EMC_26
+    number: B3
+    type: bidirectional
+  pin_B4:
+    name: GPIO_EMC_19
+    number: B4
+    type: bidirectional
+  pin_B5:
+    name: VSS
+    number: B5
+    type: power_in
+  pin_B6:
+    name: GPIO_EMC_14
+    number: B6
+    type: bidirectional
+  pin_B7:
+    name: GPIO_EMC_39
+    number: B7
+    type: bidirectional
+  pin_B8:
+    name: GPIO_B0_05
+    number: B8
+    type: bidirectional
+  pin_B9:
+    name: GPIO_B0_08
+    number: B9
+    type: bidirectional
+  pin_C1:
+    name: GPIO_EMC_21
+    number: C1
+    type: bidirectional
+  pin_C10:
+    name: GPIO_B0_12
+    number: C10
+    type: bidirectional
+  pin_C11:
+    name: GPIO_B1_02
+    number: C11
+    type: bidirectional
+  pin_C12:
+    name: GPIO_B1_06
+    number: C12
+    type: bidirectional
+  pin_C13:
+    name: GPIO_B1_11
+    number: C13
+    type: bidirectional
+  pin_C14:
+    name: GPIO_B1_14
+    number: C14
+    type: bidirectional
+  pin_C2:
+    name: GPIO_EMC_09
+    number: C2
+    type: bidirectional
+  pin_C3:
+    name: GPIO_EMC_36
+    number: C3
+    type: bidirectional
+  pin_C4:
+    name: GPIO_EMC_33
+    number: C4
+    type: bidirectional
+  pin_C5:
+    name: GPIO_EMC_31
+    number: C5
+    type: bidirectional
+  pin_C6:
+    name: GPIO_EMC_30
+    number: C6
+    type: bidirectional
+  pin_C7:
+    name: GPIO_EMC_41
+    number: C7
+    type: bidirectional
+  pin_C8:
+    name: GPIO_B0_04
+    number: C8
+    type: bidirectional
+  pin_C9:
+    name: GPIO_B0_09
+    number: C9
+    type: bidirectional
+  pin_D1:
+    name: GPIO_EMC_28
+    number: D1
+    type: bidirectional
+  pin_D10:
+    name: GPIO_B0_13
+    number: D10
+    type: bidirectional
+  pin_D11:
+    name: GPIO_B1_03
+    number: D11
+    type: bidirectional
+  pin_D12:
+    name: GPIO_B1_05
+    number: D12
+    type: bidirectional
+  pin_D13:
+    name: GPIO_B1_12
+    number: D13
+    type: bidirectional
+  pin_D14:
+    name: GPIO_B1_13
+    number: D14
+    type: bidirectional
+  pin_D2:
+    name: GPIO_EMC_25
+    number: D2
+    type: bidirectional
+  pin_D3:
+    name: GPIO_EMC_24
+    number: D3
+    type: bidirectional
+  pin_D4:
+    name: GPIO_EMC_34
+    number: D4
+    type: bidirectional
+  pin_D5:
+    name: GPIO_EMC_32
+    number: D5
+    type: bidirectional
+  pin_D6:
+    name: GPIO_EMC_38
+    number: D6
+    type: bidirectional
+  pin_D7:
+    name: GPIO_B0_00
+    number: D7
+    type: bidirectional
+  pin_D8:
+    name: GPIO_B0_03
+    number: D8
+    type: bidirectional
+  pin_D9:
+    name: GPIO_B0_10
+    number: D9
+    type: bidirectional
+  pin_E1:
+    name: GPIO_EMC_29
+    number: E1
+    type: bidirectional
+  pin_E10:
+    name: GPIO_B0_14
+    number: E10
+    type: bidirectional
+  pin_E11:
+    name: GPIO_B0_15
+    number: E11
+    type: bidirectional
+  pin_E12:
+    name: GPIO_B1_04
+    number: E12
+    type: bidirectional
+  pin_E13:
+    name: VSS
+    number: E13
+    type: power_in
+  pin_E14:
+    name: GPIO_AD_B0_06
+    number: E14
+    type: bidirectional
+  pin_E2:
+    name: VSS
+    number: E2
+    type: power_in
+  pin_E3:
+    name: GPIO_EMC_00
+    number: E3
+    type: bidirectional
+  pin_E4:
+    name: GPIO_EMC_37
+    number: E4
+    type: bidirectional
+  pin_E5:
+    name: GPIO_EMC_35
+    number: E5
+    type: bidirectional
+  pin_E6:
+    name: NVCC_EMC
+    number: E6
+    type: power_in
+  pin_E7:
+    name: GPIO_B0_01
+    number: E7
+    type: bidirectional
+  pin_E8:
+    name: GPIO_B0_02
+    number: E8
+    type: bidirectional
+  pin_E9:
+    name: NVCC_GPIO
+    number: E9
+    type: power_in
+  pin_F1:
+    name: GPIO_EMC_22
+    number: F1
+    type: bidirectional
+  pin_F10:
+    name: NVCC_GPIO
+    number: F10
+    type: power_in
+  pin_F11:
+    name: GPIO_AD_B0_04
+    number: F11
+    type: bidirectional
+  pin_F12:
+    name: GPIO_AD_B0_07
+    number: F12
+    type: bidirectional
+  pin_F13:
+    name: GPIO_AD_B0_08
+    number: F13
+    type: bidirectional
+  pin_F14:
+    name: GPIO_AD_B0_09
+    number: F14
+    type: bidirectional
+  pin_F2:
+    name: GPIO_EMC_04
+    number: F2
+    type: bidirectional
+  pin_F3:
+    name: GPIO_EMC_01
+    number: F3
+    type: bidirectional
+  pin_F4:
+    name: GPIO_EMC_02
+    number: F4
+    type: bidirectional
+  pin_F5:
+    name: NVCC_EMC
+    number: F5
+    type: power_in
+  pin_F6:
+    name: VDD_SOC_IN
+    number: F6
+    type: power_in
+  pin_F7:
+    name: VDD_SOC_IN
+    number: F7
+    type: power_in
+  pin_F8:
+    name: VDD_SOC_IN
+    number: F8
+    type: power_in
+  pin_F9:
+    name: VDD_SOC_IN
+    number: F9
+    type: power_in
+  pin_G1:
+    name: GPIO_EMC_10
+    number: G1
+    type: bidirectional
+  pin_G10:
+    name: GPIO_AD_B0_11
+    number: G10
+    type: bidirectional
+  pin_G11:
+    name: GPIO_AD_B0_03
+    number: G11
+    type: bidirectional
+  pin_G12:
+    name: GPIO_AD_B1_14
+    number: G12
+    type: bidirectional
+  pin_G13:
+    name: GPIO_AD_B0_10
+    number: G13
+    type: bidirectional
+  pin_G14:
+    name: GPIO_AD_B0_05
+    number: G14
+    type: bidirectional
+  pin_G2:
+    name: GPIO_EMC_23
+    number: G2
+    type: bidirectional
+  pin_G3:
+    name: GPIO_EMC_11
+    number: G3
+    type: bidirectional
+  pin_G4:
+    name: GPIO_EMC_03
+    number: G4
+    type: bidirectional
+  pin_G5:
+    name: GPIO_EMC_05
+    number: G5
+    type: bidirectional
+  pin_G6:
+    name: VDD_SOC_IN
+    number: G6
+    type: power_in
+  pin_G7:
+    name: VSS
+    number: G7
+    type: power_in
+  pin_G8:
+    name: VSS
+    number: G8
+    type: power_in
+  pin_G9:
+    name: VDD_SOC_IN
+    number: G9
+    type: power_in
+  pin_H1:
+    name: GPIO_EMC_12
+    number: H1
+    type: bidirectional
+  pin_H10:
+    name: GPIO_AD_B0_01
+    number: H10
+    type: bidirectional
+  pin_H11:
+    name: GPIO_AD_B1_13
+    number: H11
+    type: bidirectional
+  pin_H12:
+    name: GPIO_AD_B1_12
+    number: H12
+    type: bidirectional
+  pin_H13:
+    name: GPIO_AD_B1_08
+    number: H13
+    type: bidirectional
+  pin_H14:
+    name: GPIO_AD_B0_14
+    number: H14
+    type: bidirectional
+  pin_H2:
+    name: GPIO_SD_B0_04
+    number: H2
+    type: bidirectional
+  pin_H3:
+    name: GPIO_EMC_08
+    number: H3
+    type: bidirectional
+  pin_H4:
+    name: GPIO_EMC_07
+    number: H4
+    type: bidirectional
+  pin_H5:
+    name: GPIO_EMC_06
+    number: H5
+    type: bidirectional
+  pin_H6:
+    name: VDD_SOC_IN
+    number: H6
+    type: power_in
+  pin_H7:
+    name: VSS
+    number: H7
+    type: power_in
+  pin_H8:
+    name: VSS
+    number: H8
+    type: power_in
+  pin_H9:
+    name: VDD_SOC_IN
+    number: H9
+    type: power_in
+  pin_J1:
+    name: GPIO_SD_B0_02
+    number: J1
+    type: bidirectional
+  pin_J10:
+    name: NVCC_GPIO
+    number: J10
+    type: power_in
+  pin_J11:
+    name: GPIO_AD_B1_00
+    number: J11
+    type: bidirectional
+  pin_J12:
+    name: GPIO_AD_B1_06
+    number: J12
+    type: bidirectional
+  pin_J13:
+    name: GPIO_AD_B1_11
+    number: J13
+    type: bidirectional
+  pin_J14:
+    name: GPIO_AD_B1_15
+    number: J14
+    type: bidirectional
+  pin_J2:
+    name: GPIO_SD_B0_05
+    number: J2
+    type: bidirectional
+  pin_J3:
+    name: GPIO_SD_B0_01
+    number: J3
+    type: bidirectional
+  pin_J4:
+    name: GPIO_SD_B0_00
+    number: J4
+    type: bidirectional
+  pin_J5:
+    name: DCDC_SENSE
+    number: J5
+    type: input
+  pin_J6:
+    name: NVCC_SD0
+    number: J6
+    type: power_in
+  pin_J7:
+    name: VSS
+    number: J7
+    type: power_in
+  pin_J8:
+    name: VSS
+    number: J8
+    type: power_in
+  pin_J9:
+    name: VDD_SOC_IN
+    number: J9
+    type: power_in
+  pin_K1:
+    name: GPIO_SD_B0_03
+    number: K1
+    type: bidirectional
+  pin_K10:
+    name: GPIO_AD_B1_07
+    number: K10
+    type: bidirectional
+  pin_K11:
+    name: GPIO_AD_B1_01
+    number: K11
+    type: bidirectional
+  pin_K12:
+    name: GPIO_AD_B1_05
+    number: K12
+    type: bidirectional
+  pin_K13:
+    name: VSS
+    number: K13
+    type: power_in
+  pin_K14:
+    name: GPIO_AD_B0_12
+    number: K14
+    type: bidirectional
+  pin_K2:
+    name: VSS
+    number: K2
+    type: power_in
+  pin_K3:
+    name: DCDC_PSWITCH
+    number: K3
+    type: input
+  pin_K4:
+    name: DCDC_IN_Q
+    number: K4
+    type: power_in
+  pin_K5:
+    name: NVCC_SD1
+    number: K5
+    type: power_in
+  pin_K6:
+    name: TEST_MODE
+    number: K6
+    type: input
+  pin_K7:
+    name: PMIC_ON_REQ
+    number: K7
+    type: output
+  pin_K8:
+    name: VDD_USB_CAP
+    number: K8
+    type: passive
+  pin_K9:
+    name: NGND_KEL0
+    number: K9
+    type: passive
+  pin_L1:
+    name: DCDC_IN
+    number: L1
+    type: power_in
+  pin_L10:
+    name: GPIO_AD_B0_15
+    number: L10
+    type: bidirectional
+  pin_L11:
+    name: GPIO_AD_B1_02
+    number: L11
+    type: bidirectional
+  pin_L12:
+    name: GPIO_AD_B1_04
+    number: L12
+    type: bidirectional
+  pin_L13:
+    name: GPIO_AD_B1_10
+    number: L13
+    type: bidirectional
+  pin_L14:
+    name: GPIO_AD_B0_13
+    number: L14
+    type: bidirectional
+  pin_L2:
+    name: DCDC_IN
+    number: L2
+    type: power_in
+  pin_L3:
+    name: GPIO_SD_B1_06
+    number: L3
+    type: bidirectional
+  pin_L4:
+    name: GPIO_SD_B1_07
+    number: L4
+    type: bidirectional
+  pin_L5:
+    name: GPIO_SD_B1_00
+    number: L5
+    type: bidirectional
+  pin_L6:
+    name: WAKEUP
+    number: L6
+    type: passive
+  pin_L7:
+    name: PMIC_STBY_REQ
+    number: L7
+    type: output
+  pin_L8:
+    name: USB_OTG1_DP
+    number: L8
+    type: bidirectional
+  pin_L9:
+    name: VSS
+    number: L9
+    type: power_in
+  pin_M1:
+    name: DCDC_LP
+    number: M1
+    type: passive
+  pin_M10:
+    name: VDD_SNVS_CAP
+    number: M10
+    type: passive
+  pin_M11:
+    name: GPIO_AD_B0_02
+    number: M11
+    type: bidirectional
+  pin_M12:
+    name: GPIO_AD_B1_03
+    number: M12
+    type: bidirectional
+  pin_M13:
+    name: GPIO_AD_B1_09
+    number: M13
+    type: bidirectional
+  pin_M14:
+    name: GPIO_AD_B0_00
+    number: M14
+    type: bidirectional
+  pin_M2:
+    name: DCDC_LP
+    number: M2
+    type: passive
+  pin_M3:
+    name: GPIO_SD_B1_02
+    number: M3
+    type: bidirectional
+  pin_M4:
+    name: GPIO_SD_B1_03
+    number: M4
+    type: bidirectional
+  pin_M5:
+    name: GPIO_SD_B1_01
+    number: M5
+    type: bidirectional
+  pin_M6:
+    name: ONOFF
+    number: M6
+    type: input
+  pin_M7:
+    name: POR_B
+    number: M7
+    type: input
+  pin_M8:
+    name: USB_OTG1_DN
+    number: M8
+    type: bidirectional
+  pin_M9:
+    name: VDD_SNVS_IN
+    number: M9
+    type: power_in
+  pin_N1:
+    name: DCDC_GND
+    number: N1
+    type: power_in
+  pin_N10:
+    name: GPANAIO
+    number: N10
+    type: passive
+  pin_N11:
+    name: XTALO
+    number: N11
+    type: output
+  pin_N12:
+    name: USB_OTG1_CHD_B
+    number: N12
+    type: output
+  pin_N13:
+    name: CCM_CLK1_P
+    number: N13
+    type: input
+  pin_N14:
+    name: VDDA_ADC_3P3
+    number: N14
+    type: power_in
+  pin_N2:
+    name: DCDC_GND
+    number: N2
+    type: power_in
+  pin_N3:
+    name: GPIO_SD_B1_05
+    number: N3
+    type: bidirectional
+  pin_N4:
+    name: GPIO_SD_B1_09
+    number: N4
+    type: bidirectional
+  pin_N5:
+    name: VSS
+    number: N5
+    type: power_in
+  pin_N6:
+    name: USB_OTG1_VBUS
+    number: N6
+    type: power_in
+  pin_N7:
+    name: USB_OTG2_DN
+    number: N7
+    type: bidirectional
+  pin_N8:
+    name: VSS
+    number: N8
+    type: power_in
+  pin_N9:
+    name: RTC_XTALI
+    number: N9
+    type: input
+  pin_P1:
+    name: VSS
+    number: P1
+    type: power_in
+  pin_P10:
+    name: NVCC_PLL
+    number: P10
+    type: power_in
+  pin_P11:
+    name: XTALI
+    number: P11
+    type: input
+  pin_P12:
+    name: VDD_HIGH_IN
+    number: P12
+    type: power_in
+  pin_P13:
+    name: CCM_CLK1_N
+    number: P13
+    type: input
+  pin_P14:
+    name: VSS
+    number: P14
+    type: power_in
+  pin_P2:
+    name: GPIO_SD_B1_04
+    number: P2
+    type: bidirectional
+  pin_P3:
+    name: GPIO_SD_B1_08
+    number: P3
+    type: bidirectional
+  pin_P4:
+    name: GPIO_SD_B1_10
+    number: P4
+    type: bidirectional
+  pin_P5:
+    name: GPIO_SD_B1_11
+    number: P5
+    type: bidirectional
+  pin_P6:
+    name: USB_OTG2_VBUS
+    number: P6
+    type: power_in
+  pin_P7:
+    name: USB_OTG2_DP
+    number: P7
+    type: bidirectional
+  pin_P8:
+    name: VDD_HIGH_CAP
+    number: P8
+    type: passive
+  pin_P9:
+    name: RTC_XTALO
+    number: P9
+    type: output
+product_url: https://eu.mouser.com/en/ProductDetail/NXP-Semiconductors/MIMXRT1062DVJ6B
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nxp
+taxonomy_15: mimxrt1062dvj6b
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: imx_rt1062
+taxonomy_5: mapbga_196
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_imx_rt1062_mapbga_196_nxp_mimxrt1062dvj6b/working.yaml

@@ -1,0 +1,235 @@
+category: other
+category_name: Other
+datasheet_note: SparkFun ESP32ThingV1a graphical sheet in queue/601_1100/evidence/933/graphical.pdf
+  and esp32-thing v10 p. 1 schematic J1 and J2. Original ESP32 Thing EAGLE working.brd
+  in the SparkFun ESP32 Thing project gives outline, PCB legends and positions. Manufacturer
+  listing confirms 4 MB flash and FT231X.
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/5/0/7/esp32-thing-schematic.pdf
+dimensions_mm:
+  board_drill: 1.016
+  header_pitch: 2.54
+  height: 6.6
+  lead_span: 48.26
+  length: 25.4
+  pcb_length: 58.928
+  row_spacing: 22.86
+  width: 59.928
+distributors: []
+drawing_handoff:
+  assembly: HOLD assembly. Verify populated Y2 on GPIO32/33 against CTRL5/4, GPIO5
+    LED and boot straps, 3.3 V feedback limits. Avoid backfeeding host USB via jumper
+    and 5 V. Check socket height, header fit, antenna clearance and revision.
+  board_evidence: Rank 933. SparkFun ESP32 Power Control Shield B1 explicitly DEV-13907.
+    All 40 agree with J1/J2. VUSB 39 on 5V, 36 on 3.3V. FB2/4/6 use GPIO34/39/36.
+    GPIO25/18/23/33/32/19 control outputs. GPIO5 common D1.
+  dimensions: PCB 25.40 × 58.928 mm, corners 0.635. PCB thickness 1.6, USB lip projection
+    1 and assembled 6.6 mm height estimated. Add header stack.
+  land_pattern: B1 drill Ø1.016, annuli Ø1.8796, 2.54 pitch on 22.86 centres. Allow
+    space for cables. Antenna keepout across every layer beyond last header pair requires
+    manual review.
+  marking: White ESP32 Thing upright by antenna per front photo and EAGLE layer 21.
+    Omit logo artwork, small component legends and variable codes.
+  model_reference: Board placement from SparkFun EAGLE. Connector shells, buttons,
+    IC details and passive population simplified.
+  orientation: Top view, USB below and antenna above. Shield B1 pads 1–20 are J1.1–20
+    from lower left, 21–40 are J2.20–1 from upper right.
+  package_reference: Original red Thing with micro USB, two 20-way rows, trace antenna
+    and JST. Excludes Thing Plus and loose headers.
+electrical:
+  controller: ESP32 up to 240 MHz, 4 MB SPI flash, FT231X USB serial.
+  gpio: GPIO34–39 input only. GPIO0 button, GPIO5 LED. Check crystal on GPIO32/33.
+  power: 5 V USB raw input or single-cell LiPo, integral charger. 3.3 V logic.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_development_board_esp32_thing_sparkfun_dev_13907
+  symbol: OOMP_Custom:electronic_module_development_board_esp32_thing_sparkfun_dev_13907
+lcsc_search: DEV-13907
+manufacturer: SparkFun
+manufacturers:
+- manufacturer: SparkFun
+  part_number: DEV-13907
+name_proper: SparkFun DEV-13907 ESP32 Thing WiFi and Bluetooth development board
+name_readable: SparkFun DEV-13907 ESP32 Thing WiFi and Bluetooth development board
+name_readable_override: SparkFun DEV-13907 ESP32 Thing WiFi and Bluetooth development
+  board
+name_short: SparkFun DEV-13907 ESP32 Thing WiFi and Bluetooth development board
+part_number_manufacturer: DEV-13907
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: GPIO27
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: GPIO26
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: GPIO25
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: GPIO35
+    number: '13'
+    type: input
+  pin_14:
+    name: GPIO34
+    number: '14'
+    type: input
+  pin_15:
+    name: GPIO33/XN
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: GPIO32/XP
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: GPIO39
+    number: '17'
+    type: input
+  pin_18:
+    name: GPIO38
+    number: '18'
+    type: input
+  pin_19:
+    name: GPIO37
+    number: '19'
+    type: input
+  pin_2:
+    name: VUSB
+    number: '2'
+    type: passive
+  pin_20:
+    name: GPIO36
+    number: '20'
+    type: input
+  pin_21:
+    name: GND
+    number: '21'
+    type: power_in
+  pin_22:
+    name: GPIO21
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: TX0
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: RX0
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: GPIO22
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: GPIO19
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: GPIO23
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: GPIO18
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: GPIO5
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: VBAT
+    number: '3'
+    type: passive
+  pin_30:
+    name: GPIO15
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: GPIO2
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: GPIO0
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: GPIO4
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: GPIO17
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: GPIO16
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: 3V3
+    number: '36'
+    type: passive
+  pin_37:
+    name: GND
+    number: '37'
+    type: power_in
+  pin_38:
+    name: VBAT
+    number: '38'
+    type: passive
+  pin_39:
+    name: VUSB
+    number: '39'
+    type: passive
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_40:
+    name: GND
+    number: '40'
+    type: power_in
+  pin_5:
+    name: 3V3
+    number: '5'
+    type: passive
+  pin_6:
+    name: CHIP_PU
+    number: '6'
+    type: input
+  pin_7:
+    name: GPIO13
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: GPIO12
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: GPIO14
+    number: '9'
+    type: bidirectional
+product_url: https://www.sparkfun.com/sparkfun-esp32-thing.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sparkfun
+taxonomy_15: dev_13907
+taxonomy_2: module
+taxonomy_3: development_board
+taxonomy_4: esp32
+taxonomy_5: thing
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_development_board_esp32_thing_sparkfun_dev_13907/working.yaml

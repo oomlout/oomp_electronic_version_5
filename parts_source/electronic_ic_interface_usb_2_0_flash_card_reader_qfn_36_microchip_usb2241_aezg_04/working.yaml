@@ -1,0 +1,231 @@
+category: ic
+category_name: IC
+datasheet_note: Microchip DS00001979A pp. 8, 11, 15–16, 32, 37–38, 41. Family reference
+  lists -05 and -06 examples. Older -04 confirmed on SparkFun photograph and indexed
+  as USB2241-AEZG-04 at https://gr.mouser.com/ProductDetail/Microchip-Technology/USB2241-AEZG-04?qs=ydWXD%2B8LvLBUqK8EUNCrCw==
+  . SMSC data brief rev 2.1 p. 2 https://ww1.microchip.com/downloads/en/DeviceDoc/224xdb.pdf
+  uses USB2241-AEZG-XX. Check revision-specific exceptions.
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/00001979A.pdf
+dimensions_mm:
+  exposed_pad_length: 4.1
+  exposed_pad_width: 4.1
+  height: 0.85
+  lead_length: 0.6
+  lead_pitch: 0.5
+  lead_width: 0.25
+  length: 6.0
+  width: 6.0
+distributors: []
+drawing_handoff:
+  assembly: Hold pending -04 specific evidence for pin 29 and bypass. Check R25, C3/C4,
+    EEPROM configuration, plugged ground via array and stencil. No automatic assignment.
+  board_evidence: SparkFun 19217 IC1 IC-16527. 1 activity, USB 2/3, data 4/5/23/25,
+    CLK 9, CMD 11, CD 26. Open 7/8/10/20/24. SDA/SCK to U6 27/31, CRD_PWR 21 test
+    point, 28 GND, WP 30 R29 low, crystal 32/33, 35 R16 12k. 6/14/22/36 SDIO_VDD,
+    reset RC. NC 12/15/16/17/19 open. Fig 4-2 NC 29 has 10k R25 pull-down on board.
+    C3/C4 2.2 uF vs 1 uF p. 16. 5 ground vias under 4 mm EP, original leads 0.25 ×
+    0.80 at 2.75 radius.
+  dimensions: 6 mm square, 0.85 nominal height, 0.50 pitch, 4.10 EP, 0.02 standoff.
+    Drawing 36QFN-4106-6x6.
+  land_pattern: P. 38. 4.70 inner copper gap, 0.28 × 0.90 lands. 4.80 paste gap, 0.23
+    × 0.82. Option 2 plugged vias, 16 proposed 0.75 windows on 1.0 pitch. Place 3
+    × 3 ground vias on board per p. 16.
+  marking: USB2241-04 per SparkFun 19217 photograph https://cdn.sparkfun.com/assets/learn_tutorials/2/2/5/5/19217-SparkFun_Thing_Plus_Dual-Port_Logging_Shield-USB2241-1.jpg
+    . Omit SMSC logo, compliance, country and trace lines.
+  model_reference: Nominal QFN from p. 37. Custom geometry for 4.10 mm pad, mould
+    fillet and terminal side exposure illustrative.
+  orientation: Top view fig 4-2 rotated clockwise 90° to put 1 LED upper left. Dot
+    lower left when text reads horizontally.
+  package_reference: AEZG QFN-36 plus ground 37. Legacy commercial tray order. Packing
+    not proven by photograph.
+electrical:
+  bias: 12.0 kΩ ±1% to VSS
+  clock: 24 MHz
+  interface: USB 2.0 high-speed mass storage, SD/MMC and MS. No xD.
+  supply: 3.0–3.6 V
+  temperature: 0 to +70 °C commercial
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_interface_usb_2_0_flash_card_reader_qfn_36_microchip_usb2241_aezg_04
+  symbol: OOMP_Custom:electronic_ic_interface_usb_2_0_flash_card_reader_qfn_36_microchip_usb2241_aezg_04
+lcsc_search: USB2241-AEZG-04
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: USB2241-AEZG-04
+name_proper: Microchip SMSC USB2241-AEZG-04 USB 2.0 SD/MMC and Memory Stick controller,
+  QFN-36
+name_readable: Microchip SMSC USB2241-AEZG-04 USB 2.0 SD/MMC and Memory Stick controller,
+  QFN-36
+name_readable_override: Microchip SMSC USB2241-AEZG-04 USB 2.0 SD/MMC and Memory Stick
+  controller, QFN-36
+name_short: Microchip SMSC USB2241-AEZG-04 USB 2.0 SD/MMC and Memory Stick controller,
+  QFN-36
+part_number_manufacturer: USB2241-AEZG-04
+pins:
+  pin_1:
+    name: LED
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: SD_D5/MS_D1
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: SD_CMD/MS_D0
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: NC
+    number: '12'
+    type: no_connect
+  pin_13:
+    name: VDD18
+    number: '13'
+    type: passive
+  pin_14:
+    name: VDD33
+    number: '14'
+    type: power_in
+  pin_15:
+    name: NC
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: NC
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: NC
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: ~{RESET}
+    number: '18'
+    type: input
+  pin_19:
+    name: NC
+    number: '19'
+    type: no_connect
+  pin_2:
+    name: USB+
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: SD_D4/MS_D2
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: CRD_PWR
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: VDD33
+    number: '22'
+    type: power_in
+  pin_23:
+    name: SD_D3/MS_D3
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: MS_INS
+    number: '24'
+    type: input
+  pin_25:
+    name: SD_D2
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: ~{SD_CD}
+    number: '26'
+    type: input
+  pin_27:
+    name: RXD/SDA
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: TEST
+    number: '28'
+    type: input
+  pin_29:
+    name: NC
+    number: '29'
+    type: no_connect
+  pin_3:
+    name: USB-
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: SD_WP/MS_SCLK
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: TXD/SCK/MS_SKT_SEL
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: XTAL2
+    number: '32'
+    type: output
+  pin_33:
+    name: XTAL1/CLKIN
+    number: '33'
+    type: input
+  pin_34:
+    name: VDD18PLL
+    number: '34'
+    type: passive
+  pin_35:
+    name: RBIAS
+    number: '35'
+    type: passive
+  pin_36:
+    name: VDDA33
+    number: '36'
+    type: power_in
+  pin_37:
+    name: VSS
+    number: '37'
+    type: power_in
+  pin_4:
+    name: SD_D1/MS_D5
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SD_D0/MS_D4
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: VDD33
+    number: '6'
+    type: power_in
+  pin_7:
+    name: SD_D7/MS_D6
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: SD_D6/MS_D7
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: SD_CLK/MS_BS
+    number: '9'
+    type: output
+product_url: https://www.microchip.com/en-us/product/USB2241
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: usb2241_aezg_04
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_2_0_flash_card_reader
+taxonomy_5: qfn_36
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_usb_2_0_flash_card_reader_qfn_36_microchip_usb2241_aezg_04/working.yaml

@@ -1,0 +1,89 @@
+category: switch
+category_name: Switch
+datasheet_note: CTS Series 209/210 Rev E pp. 1–3. 209 gold, 2 positions, LP flush,
+  S bottom seal, T top tape. Blank shipping state ON, auto-insertable. DigiKey 117896.
+datasheet_url: https://www.ctscorp.com/Files/DataSheets/Switches/DIP-Switches/CTS-Switches-DIP-209-210-Series-Datasheet.pdf
+dimensions_mm:
+  height: 7.78
+  installed_height_max: 4.58
+  length: 6.55
+  pitch: 2.54
+  row_pitch: 7.62
+  terminal_length: 3.2
+  width: 6.7
+distributors: []
+drawing_handoff:
+  assembly: Check setting before power and verify switch logic. Confirm top tape removal
+    and adequate land clearance.
+  board_evidence: All three Stepoko sites explicitly name 209-2LPST. After quarter
+    turn all holes agree. 3 and 4 on 5V, 1 and 2 individual. No original pin names.
+  dimensions: 6.55 ±0.30 x 6.70 ±0.25 mm moulding. 4.58 max seated plus 3.2 terminals.
+    Use 7.62 PCB row spacing with preformed leads.
+  land_pattern: Page 3 four 0.8 drills on 2.54 by 7.62. Source 1.4096 diameter and
+    library 1.60. Pin functions 1–4 and 2–3.
+  marking: ON, CTS and position numbers per series p. 3. Two-position arrangement
+    inferred. Omit date code. No tape in display.
+  model_reference: KiCad CTS-referenced STEP. Illustrate installed switch with short
+    tails, 6.64 width within tolerance and 6.0 total height including 2.0 below board.
+    Not a full lead length model.
+  orientation: Readable ON at top. 1 and 2 below sliders from left, 4 and 3 above.
+    Rotate clockwise to KiCad pin 1 upper left.
+  package_reference: 209-2LPST only. No F or D suffix. Exclude 210 flash gold and
+    piano mechanism.
+electrical:
+  actuation: 2000 cycles at 100 mA 20 V DC or 0.1 mA 5 V DC
+  contacts: Two independent SPST, gold plated beryllium copper
+  initial_contact_resistance: 25 milliohms max
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Button_Switch_THT:SW_DIP_SPSTx02_Slide_6.7x6.64mm_W7.62mm_P2.54mm_LowProfile
+  symbol: Switch:SW_DIP_x02
+lcsc_search: 209-2LPST
+manufacturer: CTS
+manufacturers:
+- manufacturer: CTS
+  part_number: 209-2LPST
+name_proper: CTS 209-2LPST two-position low-profile SPST DIP switch with top tape
+  seal
+name_readable: CTS 209-2LPST two-position low-profile SPST DIP switch with top tape
+  seal
+name_readable_override: CTS 209-2LPST two-position low-profile SPST DIP switch with
+  top tape seal
+name_short: CTS 209-2LPST two-position low-profile SPST DIP switch with top tape seal
+part_number_manufacturer: 209-2LPST
+pins:
+  pin_1:
+    name: SW1_A
+    number: '1'
+    type: passive
+  pin_2:
+    name: SW2_A
+    number: '2'
+    type: passive
+  pin_3:
+    name: SW2_B
+    number: '3'
+    type: passive
+  pin_4:
+    name: SW1_B
+    number: '4'
+    type: passive
+product_url: https://www.ctscorp.com/Product-Series/209.htm
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: cts
+taxonomy_15: 209_2lpst
+taxonomy_2: switch
+taxonomy_3: dip
+taxonomy_4: through_hole
+taxonomy_5: 2_position
+taxonomy_6: low_profile
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_switch_dip_through_hole_2_position_low_profile_cts_209_2lpst/working.yaml

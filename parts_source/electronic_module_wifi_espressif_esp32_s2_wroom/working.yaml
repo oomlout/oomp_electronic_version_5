@@ -1,0 +1,247 @@
+category: other
+category_name: Other
+datasheet_note: Espressif ESP32-S2-WROOM & WROOM-I v1.5 pp. 3, 9–11, 14, 23, 25. Table
+  1 EOL PCB antenna variant. Only 4 MB. SparkFun 17743 upstream document.
+datasheet_url: https://documentation.espressif.com/esp32-s2-wroom_esp32-s2-wroom-i_datasheet_en.pdf
+dimensions_mm:
+  castellation_diameter: 0.55
+  height: 3.3
+  length: 18.0
+  pcb_thickness: 0.8
+  pitch: 1.5
+  width: 31.0
+distributors: []
+drawing_handoff:
+  assembly: EOL. Verify sourcing, EN timing, straps GPIO0/45/46, thermal vias and
+    paste. Place antenna over board edge or set all-layer antenna clearance per Espressif
+    design guidance. Footprint only excludes front copper.
+  board_evidence: U1 on SparkFun 17743 matches GPIO and USB, strapping, power and
+    UART. GNDEP0–8 map to ground 43. Rotated original uses 16.49 row spacing, 1.1
+    ground squares and displaced array. Source library description incorrectly says
+    ESP-WROOM-32D. Redesign only.
+  dimensions: Fig. 8, 18 x 31 ±0.2 mm, height 3.3 ±0.15. PCB 0.8. Cover 15.84 x 22.9.
+  land_pattern: Fig. 10, 42 lands 0.9 x 1.5 at 1.5 pitch. Rows 17.5 apart. Nine 1
+    mm ground squares at 1.5 pitch. Top copper exclusion across 6.22 mm antenna section.
+    WROVER footprint uses solid exposed pad and different alignment.
+  marking: ESP32-S2-WROOM per https://cdn.sparkfun.com//assets/parts/1/6/8/6/2/17743-SparkFun_Thing_Plus_-_ESP32-S2_WROOM-01.jpg
+    . Omit lot, logo, approval marks and matrix.
+  model_reference: Fig. 8 stepped lid, antenna, plated castellations and ground array.
+    Trace profile, RF passives, finish and lettering placement approximate. No installed
+    S2 WROOM STEP.
+  orientation: Antenna up, pin 1 upper left below antenna, EN on 41. Exposed ground
+    left of centre in top view.
+  package_reference: PCB antenna, 42 edge contacts. Number 43 assigned locally for
+    nine exposed grounds. Exclude WROOM-I and WROVER.
+electrical:
+  flash: 4 MB external SPI
+  lifecycle: End of life
+  radio: 2.4 GHz 802.11 b/g/n PCB antenna
+  supply: 3.0–3.6 V, supply capacity at least 500 mA
+  temperature: -40 to +85 C
+  usb: GPIO19 D- and GPIO20 D+
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_wifi_espressif_esp32_s2_wroom
+  symbol: OOMP_Custom:electronic_module_wifi_espressif_esp32_s2_wroom
+lcsc_search: ESP32-S2-WROOM
+manufacturer: Espressif
+manufacturers:
+- manufacturer: Espressif
+  part_number: ESP32-S2-WROOM
+name_proper: Espressif ESP32-S2-WROOM 4 MB Wi-Fi module with PCB antenna (EOL)
+name_readable: Espressif ESP32-S2-WROOM 4 MB Wi-Fi module with PCB antenna (EOL)
+name_readable_override: Espressif ESP32-S2-WROOM 4 MB Wi-Fi module with PCB antenna
+  (EOL)
+name_short: Espressif ESP32-S2-WROOM 4 MB Wi-Fi module with PCB antenna (EOL)
+part_number_manufacturer: ESP32-S2-WROOM
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: IO7
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: IO8
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IO9
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: IO10
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: IO11
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: IO12
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: IO13
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: IO14
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: IO15
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: IO16
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: 3V3
+    number: '2'
+    type: power_in
+  pin_20:
+    name: IO17
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: IO18
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: IO19
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: IO20
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: IO21
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: IO26
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: GND
+    number: '26'
+    type: power_in
+  pin_27:
+    name: IO33
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: IO34
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: IO35
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: IO0
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: IO36
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: IO37
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: IO38
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: IO39
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: IO40
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: IO41
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: IO42
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: TXD0/IO43
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: RXD0/IO44
+    number: '38'
+    type: bidirectional
+  pin_39:
+    name: IO45
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: IO1
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: IO46
+    number: '40'
+    type: input
+  pin_41:
+    name: EN
+    number: '41'
+    type: input
+  pin_42:
+    name: GND
+    number: '42'
+    type: power_in
+  pin_43:
+    name: GND
+    number: '43'
+    type: power_in
+  pin_5:
+    name: IO2
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: IO3
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: IO4
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: IO5
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: IO6
+    number: '9'
+    type: bidirectional
+product_url: https://www.sparkfun.com/products/17743
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: espressif
+taxonomy_15: esp32_s2_wroom
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_espressif_esp32_s2_wroom/working.yaml

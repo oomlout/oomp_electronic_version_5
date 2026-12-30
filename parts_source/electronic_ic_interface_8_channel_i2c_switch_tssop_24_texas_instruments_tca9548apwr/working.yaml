@@ -1,0 +1,172 @@
+category: ic
+category_name: IC
+datasheet_note: TI SCPS207H pp. 1, 3, 28, 36–38. SparkFun BOB-16784 v1.1 specifies
+  TCA9548A despite legacy EAGLE PCA9548A and TSSOP28 names. C130026 reel candidate.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/aef9a1a9388d3f8e3356035cea2036c7.pdf?productCode=C130026
+dimensions_mm:
+  height: 0.97
+  lead_pitch: 0.65
+  length: 7.8
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  width: 4.4
+distributors:
+- key: jlcpcb
+  part_number: C130026
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C130026
+drawing_handoff:
+  assembly: Verify actual fitted IC and carrier before substitution. Check total pull-ups
+    and bus capacitance for simultaneous channels. Address straps default to 0x70.
+  board_evidence: SparkFun Qwiic Mux U2 IC-13948. Board v11 and J2/J3 sharing 22/23
+    identify pass-through BOB-16784, whose product page specifies TCA9548A. EAGLE
+    PCA9548A and TSSOP28 labels conflict with revision and 24 physical pads. 24 on
+    3.3 V, R22 pulls 3 high, R19–21 address low.
+  dimensions: 7.8 × 4.4 ±0.1 body, span 6.4 ±0.2. Height 1.2 max, pitch 0.65.
+  land_pattern: TI 1.50 × 0.45 at ±2.90, KiCad 1.475 × 0.40 at ±2.8625 and SparkFun
+    1.00 × 0.30 at ±3.00. EAGLE pin 1 offset 0.005 mm along Y. Check toe and paste.
+  marking: PW548A per p. 28 and C130026. Rotate clockwise from pin one lower left.
+    Omit logo and two variable lines.
+  model_reference: KiCad TSSOP-24 nominal at 0.97 mm. Index and typeface approximate.
+  orientation: Top fig. 4-1. 1 A0 upper left, 24 VCC upper right. 12 GND. Table 4-1
+    specifies bidirectional SCL and SC0–7, unlike KiCad TCA9548APWR ERC directions.
+    Use custom symbol.
+  package_reference: PW0024A 24-pin TSSOP. PWR reel 2000. Avoid RGE pin map.
+electrical:
+  address: 0x70 through 0x77, seven-bit
+  clock: Up to 400 kHz
+  operating_temperature: −40 to +85 °C
+  power_up: All channels off
+  supply_voltage: 1.65 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr
+lcsc_search: TCA9548APWR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TCA9548APWR
+name_proper: Texas Instruments TCA9548APWR eight-channel I²C switch with reset, TSSOP-24
+name_readable: Texas Instruments TCA9548APWR eight-channel I²C switch with reset,
+  TSSOP-24
+name_readable_override: Texas Instruments TCA9548APWR eight-channel I²C switch with
+  reset, TSSOP-24
+name_short: Texas Instruments TCA9548APWR eight-channel I²C switch with reset, TSSOP-24
+part_number_jlcpcb: C130026
+part_number_manufacturer: TCA9548APWR
+pins:
+  pin_1:
+    name: A0
+    number: '1'
+    type: input
+  pin_10:
+    name: SD3
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: SC3
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: SD4
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: SC4
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: SD5
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: SC5
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: SD6
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: SC6
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: SD7
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: A1
+    number: '2'
+    type: input
+  pin_20:
+    name: SC7
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: A2
+    number: '21'
+    type: input
+  pin_22:
+    name: SCL
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: SDA
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: VCC
+    number: '24'
+    type: power_in
+  pin_3:
+    name: ~{RESET}
+    number: '3'
+    type: input
+  pin_4:
+    name: SD0
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SC0
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SD1
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: SC1
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: SD2
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: SC2
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C130026.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tca9548apwr
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: 8_channel_i2c_switch
+taxonomy_5: tssop_24
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_8_channel_i2c_switch_tssop_24_texas_instruments_tca9548apwr/working.yaml

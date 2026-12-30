@@ -1,0 +1,109 @@
+category: other
+category_name: Other
+datasheet_note: CD-PA1010D V.03 pp. 10–14. Adafruit 4415 photo https://cdn-shop.adafruit.com/970x728/4415-11.jpg
+  in queue/301_600/evidence/527/photo.jpg.
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/084/295/original/CD_PA1010D_Datasheet_v.03.pdf?1573833002
+dimensions_mm:
+  antenna_height: 4.0
+  board_hole_diameter: 3.0
+  height: 6.8
+  hole_offset_toward_top: 0.5
+  length: 10.0
+  pcb_thickness: 0.6
+  width: 10.0
+distributors: []
+drawing_handoff:
+  assembly: Keep all traces and vias clear of antenna feed, verify ground and sky
+    clearance. Check supply ripple, backup source and wake bias.
+  board_evidence: Adafruit Mini GPS X1 1/2 SDA/SCL, 3 1PPS, 4 TXO, 5 RXI_3V, 6 reset,
+    7 GND, 8 WAKEUP, 9 VBACKUP, 10 3.3V. All ten pads and hole match.
+  dimensions: 10 × 10, 6.8 overall with 0.3 bottom feed projection. Package tolerance
+    ±0.2. Pad layout ±0.1.
+  land_pattern: X1 copper 1.20 × 0.80 at ±4.75 on y −3.85, −2.25, 0.65, 2.25, 3.85.
+    P. 11 shows castellation widths. Ø3 NPTH at (0,−0.5) clears Ø1.2 feed.
+  marking: Adafruit 4415 image rotated 180 degrees gives PA1010D below feed and black
+    dot by SDA as on p. 12. Omit logo and serial.
+  model_reference: Stack per p. 10 with offset per p. 11. Castellations, feed fillet,
+    ink and ceramic finishes illustrative.
+  orientation: Top view pin 1 SDA upper left. Offset feed 4.5 from top. Board X1 rotated
+    180 degrees.
+  package_reference: CDTop PA1010D as listed by manufacturer and printed on module.
+    CD- prefix on data sheet. Exclude complete breakout.
+electrical:
+  backup: 2.0–4.3 V
+  interface: UART, I2C slave, 2.8 V CMOS 1PPS
+  receiver: MT3333 GPS, GLONASS, Galileo
+  supply: 3.0–4.3 V, typical 3.3 V, ripple below 50 mVpp
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_gnss_cdtop_pa1010d
+  symbol: OOMP_Custom:electronic_module_gnss_cdtop_pa1010d
+lcsc_search: PA1010D
+manufacturer: CDTop Technology
+manufacturers:
+- manufacturer: CDTop Technology
+  part_number: PA1010D
+name_proper: CDTop PA1010D GNSS receiver with integrated patch antenna
+name_readable: CDTop PA1010D GNSS receiver with integrated patch antenna
+name_readable_override: CDTop PA1010D GNSS receiver with integrated patch antenna
+name_short: CDTop PA1010D GNSS receiver with integrated patch antenna
+part_number_manufacturer: PA1010D
+pins:
+  pin_1:
+    name: I2C_SDA
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: VCC
+    number: '10'
+    type: power_in
+  pin_2:
+    name: I2C_SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: 1PPS
+    number: '3'
+    type: output
+  pin_4:
+    name: TX
+    number: '4'
+    type: output
+  pin_5:
+    name: RX
+    number: '5'
+    type: input
+  pin_6:
+    name: ~{RESET}
+    number: '6'
+    type: input
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: WAKE-UP
+    number: '8'
+    type: input
+  pin_9:
+    name: VBACKUP
+    number: '9'
+    type: power_in
+product_url: https://www.cdtop-tech.com/products/pa1010d
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: cdtop
+taxonomy_15: pa1010d
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_gnss_cdtop_pa1010d/working.yaml

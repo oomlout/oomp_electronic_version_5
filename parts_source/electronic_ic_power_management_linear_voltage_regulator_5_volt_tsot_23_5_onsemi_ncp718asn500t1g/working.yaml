@@ -1,0 +1,95 @@
+category: power_management
+category_name: Power management
+datasheet_note: onsemi NCP718/D Rev. 11 September 2023 pp. 1–3, order and code p.
+  7, case 419AE-01 p. 8.
+datasheet_url: https://www.onsemi.com/pdf/datasheet/ncp718-d.pdf
+dimensions_mm:
+  body_width: 1.6
+  height: 0.92
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.0
+  width: 2.8
+distributors: []
+drawing_handoff:
+  assembly: 24 V is both operating and absolute maximum. Verify actual rail, transients
+    and protection. At 24 to 5 V even 50 mA dissipates about 0.95 W. Review SOA and
+    thermal design before use. Check 1 µF bypass.
+  board_evidence: Adafruit Sparkle Motion WLED Friend U2 exact value. 1 and 3 on +24V,
+    2 ground, 4 open allowed and 5 on +5V. No fitted device confirmation.
+  dimensions: 2.90 by 1.60 body, 2.80 overall span. Nominal 0.87 plus 0.05 standoff,
+    max 1.0 mm.
+  land_pattern: KiCad 1.325 by 0.60 on 2.275 row pitch. U2 rotated, 1.2 by 0.55 on
+    2.6002. Both 0.95 lead spacing.
+  marking: GAK per p. 7 A series 500 row, oriented per p. 1. Omit variable AYW assembly,
+    date and dot.
+  model_reference: KiCad SOT-23-5 with thin body height correction. Lead thickness,
+    pin index and text placement illustrative.
+  orientation: Pin 1 IN bottom left in p. 1 marking view. Rotate clockwise to put
+    IN at upper left in KiCad.
+  package_reference: SN thin SOT-23-5 case 419AE. A with active discharge. Exclude
+    B without discharge, ADJ and MT WDFN.
+electrical:
+  dropout: 250 mV typical at 300 mA, 5 V TSOT
+  enable: Active high. Active output discharge on disable.
+  input_voltage: 2.5–24 V family, allow dropout above 5 V. Absolute maximum 24 V.
+  output_current: 300 mA subject to SOA, junction temperature and input voltage
+  output_voltage: 5.0 V fixed
+  quiescent_current: 4 µA typical
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: Regulator_Linear:NCP718xSN500
+lcsc_search: NCP718ASN500T1G
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: NCP718ASN500T1G
+name_proper: onsemi NCP718ASN500T1G 5 V low quiescent current LDO with active output
+  discharge, TSOT-23-5
+name_readable: onsemi NCP718ASN500T1G 5 V low quiescent current LDO with active output
+  discharge, TSOT-23-5
+name_readable_override: onsemi NCP718ASN500T1G 5 V low quiescent current LDO with
+  active output discharge, TSOT-23-5
+name_short: onsemi NCP718ASN500T1G 5 V low quiescent current LDO with active output
+  discharge, TSOT-23-5
+part_number_manufacturer: NCP718ASN500T1G
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+product_url: https://www.onsemi.com/products/standard-products/ldo-voltage-regulators/ncp718
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: ncp718asn500t1g
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_5: tsot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_tsot_23_5_onsemi_ncp718asn500t1g/working.yaml

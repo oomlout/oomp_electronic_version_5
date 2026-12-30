@@ -1,0 +1,110 @@
+category: ic
+category_name: IC
+datasheet_note: onsemi FSUSB30-D rev. 2 August 2024, Fairchild ordering p. 2, MSOP
+  diagram p. 3, operating conditions p. 4, Fig. 18 PDF p. 16. Discontinued.
+datasheet_url: https://www.onsemi.com/pub/Collateral/FSUSB30-D.PDF
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.5
+  length: 3.0
+  maximum_height: 1.1
+  overall_width_across_leads: 4.9
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: Discontinued. Verify stock before reuse, check paste differences and bottom-side
+    transform, ensure defined select and differential pair integrity.
+  board_evidence: SparkFun MicroMod RP2040 U2 IC-15569 FSUSB30MUX_MSOP10, MR270 bottom.
+    Pin 1 USB_MUX_SIG, 2/8 host, 3/7 USB, 4/6 RP, 5/9 ground, 10 3.3V.
+  dimensions: Body 3 × 3 ±0.10, span 4.90, lead pitch 0.50. Display height at 1.10
+    maximum.
+  land_pattern: Fig. 18 shows 4.40 row spacing and 1.40 min × 0.30 lands. KiCad 4.20,
+    1.50 × 0.35. EAGLE 4.50, 1.00 × 0.30 on 0.50 pitch with separate mask/paste.
+  marking: Ordering table specifies FSUSB30. DigiKey MUA10A illustration confirms
+    dimple only. Letter orientation assumed from Fig. 18, no lot data.
+  model_reference: KiCad MSOP-10 as for CH340E, conventional clockwise lettering.
+    Exact typography unconfirmed.
+  orientation: MSOP pin map on p. 3. S upper left and VCC upper right. Rotate Fig.
+    18 clockwise for KiCad pin one. No exposed pad.
+  package_reference: MUA10A MO-187 MSOP, order MUX. Exclude UMX and L10X with different
+    pad assignments.
+electrical:
+  data_rate: 480 Mbps
+  function: OE high disconnects. With OE low, S low routes D± to HSD1± and S high
+    to HSD2±.
+  lifecycle: Discontinued
+  supply_voltage: 3.0–4.3 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+  symbol: OOMP_Custom:electronic_ic_interface_usb_switch_msop_10_onsemi_fsusb30mux
+lcsc_search: FSUSB30MUX
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: FSUSB30MUX
+name_proper: onsemi FSUSB30MUX two-port high-speed USB 2.0 switch, MSOP-10
+name_readable: onsemi FSUSB30MUX two-port high-speed USB 2.0 switch, MSOP-10
+name_readable_override: onsemi FSUSB30MUX two-port high-speed USB 2.0 switch, MSOP-10
+name_short: onsemi FSUSB30MUX two-port high-speed USB 2.0 switch, MSOP-10
+part_number_manufacturer: FSUSB30MUX
+pins:
+  pin_1:
+    name: S
+    number: '1'
+    type: input
+  pin_10:
+    name: VCC
+    number: '10'
+    type: power_in
+  pin_2:
+    name: HSD1+
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: HSD2+
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: D+
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: D-
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: HSD2-
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: HSD1-
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: ~{OE}
+    number: '9'
+    type: input
+product_url: https://www.digikey.com/en/products/detail/onsemi/FSUSB30MUX/1245063
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: fsusb30mux
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_switch
+taxonomy_5: msop_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_usb_switch_msop_10_onsemi_fsusb30mux/working.yaml

@@ -1,0 +1,267 @@
+category: ic
+category_name: IC
+datasheet_note: A111 v2.9 pp. 5, 7–10, 22–23, 31–33. Reel option selected vs TY tray.
+  SparkFun SEN-16826.
+datasheet_url: https://www.mouser.com/datasheet/2/1126/A111_datasheet-2933990.pdf?googsrc=ai-uk
+dimensions_mm:
+  ball_diameter: 0.3
+  height: 0.88
+  length: 5.2
+  pitch: 0.5
+  width: 5.5
+distributors: []
+drawing_handoff:
+  assembly: Review uninterrupted top ground plane and enclosure radar window per section
+    9. MSL 3, maximum two reflows.
+  board_evidence: SparkFun U1 IC-14498, J1 tied to 1.8 V with J9/K9. H10/J10 at Y1.
+    SPI, ENABLE and INTERRUPT via U4.
+  dimensions: 5.20 × 5.50 × 0.88 nominal. Ø0.30 balls at 0.50 pitch.
+  land_pattern: All 50 Ø0.30 mm round source lands checked against top map. A9 is
+    CTRL, validly tied to ground on this board.
+  marking: Page 5 shows lower-case acconeer logo clockwise in board orientation. Illustrative
+    plain lettering. No XX product code or YYYY lot inferred from placeholders or
+    board photo.
+  model_reference: Figures 11.2–4, 0.23 ball exposure within mechanical table range.
+    Folded antenna silhouettes and colours approximate.
+  orientation: Top view A at top, 1 left. Triangle at missing A1, nearest pads A2
+    and B1 both NC.
+  package_reference: Acconeer fcCSP50, 10 × 10 partially populated ball matrix, table
+    4.1.
+electrical:
+  carrier: 60 GHz
+  interface: SPI with mandatory interrupt
+  supply: 1.71–1.89 V on VIO rails, VIO_1 and VIO_2 must not exceed VIO_3
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_radar_60_ghz_fccsp_50_acconeer_a111_001_t_r
+  symbol: OOMP_Custom:electronic_ic_sensor_radar_60_ghz_fccsp_50_acconeer_a111_001_t_r
+lcsc_search: A111-001-T&R
+manufacturer: Acconeer
+manufacturers:
+- manufacturer: Acconeer
+  part_number: A111-001-T&R
+name_proper: Acconeer A111-001-T&R 60 GHz pulsed coherent radar, fcCSP-50
+name_readable: Acconeer A111-001-T&R 60 GHz pulsed coherent radar, fcCSP-50
+name_readable_override: Acconeer A111-001-T&R 60 GHz pulsed coherent radar, fcCSP-50
+name_short: Acconeer A111-001-T&R 60 GHz pulsed coherent radar, fcCSP-50
+part_number_manufacturer: A111-001-T&R
+pins:
+  pin_A2:
+    name: NC
+    number: A2
+    type: no_connect
+  pin_A3:
+    name: GND
+    number: A3
+    type: power_in
+  pin_A4:
+    name: GND
+    number: A4
+    type: power_in
+  pin_A5:
+    name: GND
+    number: A5
+    type: power_in
+  pin_A6:
+    name: GND
+    number: A6
+    type: power_in
+  pin_A7:
+    name: GND
+    number: A7
+    type: power_in
+  pin_A8:
+    name: GND
+    number: A8
+    type: power_in
+  pin_A9:
+    name: CTRL
+    number: A9
+    type: bidirectional
+  pin_B1:
+    name: NC
+    number: B1
+    type: no_connect
+  pin_B10:
+    name: GND
+    number: B10
+    type: power_in
+  pin_B2:
+    name: GND
+    number: B2
+    type: power_in
+  pin_B9:
+    name: GND
+    number: B9
+    type: power_in
+  pin_C1:
+    name: GND
+    number: C1
+    type: power_in
+  pin_C10:
+    name: GND
+    number: C10
+    type: power_in
+  pin_C2:
+    name: VIO_1a
+    number: C2
+    type: power_in
+  pin_C9:
+    name: VIO_2a
+    number: C9
+    type: power_in
+  pin_D1:
+    name: VIO_1b
+    number: D1
+    type: power_in
+  pin_D10:
+    name: VIO_2b
+    number: D10
+    type: power_in
+  pin_D2:
+    name: GND
+    number: D2
+    type: power_in
+  pin_D9:
+    name: GND
+    number: D9
+    type: power_in
+  pin_E1:
+    name: GND
+    number: E1
+    type: power_in
+  pin_E10:
+    name: GND
+    number: E10
+    type: power_in
+  pin_E2:
+    name: GND
+    number: E2
+    type: power_in
+  pin_E9:
+    name: GND
+    number: E9
+    type: power_in
+  pin_F1:
+    name: GND
+    number: F1
+    type: power_in
+  pin_F10:
+    name: ENABLE
+    number: F10
+    type: input
+  pin_F2:
+    name: GND
+    number: F2
+    type: power_in
+  pin_F9:
+    name: GND
+    number: F9
+    type: power_in
+  pin_G1:
+    name: GND
+    number: G1
+    type: power_in
+  pin_G10:
+    name: GND
+    number: G10
+    type: power_in
+  pin_H1:
+    name: GND
+    number: H1
+    type: power_in
+  pin_H10:
+    name: XOUT
+    number: H10
+    type: output
+  pin_H2:
+    name: GND
+    number: H2
+    type: power_in
+  pin_H9:
+    name: GND
+    number: H9
+    type: power_in
+  pin_J1:
+    name: VBIAS
+    number: J1
+    type: power_in
+  pin_J10:
+    name: XIN
+    number: J10
+    type: input
+  pin_J2:
+    name: ~{SPI_SS}
+    number: J2
+    type: input
+  pin_J3:
+    name: GND
+    number: J3
+    type: power_in
+  pin_J5:
+    name: GND
+    number: J5
+    type: power_in
+  pin_J6:
+    name: GND
+    number: J6
+    type: power_in
+  pin_J8:
+    name: GND
+    number: J8
+    type: power_in
+  pin_J9:
+    name: VIO_3a
+    number: J9
+    type: power_in
+  pin_K2:
+    name: SPI_CLK
+    number: K2
+    type: input
+  pin_K3:
+    name: SPI_MISO
+    number: K3
+    type: output
+  pin_K4:
+    name: GND
+    number: K4
+    type: power_in
+  pin_K5:
+    name: GND
+    number: K5
+    type: power_in
+  pin_K6:
+    name: SPI_MOSI
+    number: K6
+    type: input
+  pin_K7:
+    name: GND
+    number: K7
+    type: power_in
+  pin_K8:
+    name: INTERRUPT
+    number: K8
+    type: output
+  pin_K9:
+    name: VIO_3b
+    number: K9
+    type: power_in
+product_url: https://www.sparkfun.com/sparkfun-pulsed-radar-breakout-a111.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: acconeer
+taxonomy_15: a111_001_t_r
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: radar_60_ghz
+taxonomy_5: fccsp_50
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_radar_60_ghz_fccsp_50_acconeer_a111_001_t_r/working.yaml

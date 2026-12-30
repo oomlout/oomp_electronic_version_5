@@ -1,0 +1,107 @@
+category: ic
+category_name: IC
+datasheet_note: Bosch BST-BMP580-DS004-02, pins p. 46, Figs. 24–26 and Tables 29–30
+  pp. 67–69. Confidential footer, check redistribution rights.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590916537744646144-C22391138.pdf
+dimensions_mm:
+  height: 0.8
+  length: 2
+  port_diameter: 0.25
+  width: 2
+distributors:
+- key: jlcpcb
+  part_number: C22391138
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C22391138
+drawing_handoff:
+  assembly: Protect opening against debris and coatings. Connect all grounds.
+  board_evidence: Rank 288 breakout uses BMP388 footprint name. Rotating board land
+    pattern puts pin 1 at left. Check small variations in contact offset. Confirm
+    actual sensor revision.
+  dimensions: 2 × 2 × 0.8 mm, offset top port.
+  land_pattern: Fig. 25 mirrored to top, 0.5 mm pitch. Follow Bosch p. 68 using contact
+    sizes as lands.
+  marking: Table 29 mass production code A. Omit C/P supply identifier and variable
+    trace line. Retain lid dot.
+  model_reference: Metal lid over substrate. Recess and port interior illustrative.
+  orientation: VDDIO at upper left side in Fig. 24 orientation. Pressure opening at
+    top right.
+  package_reference: Bosch metal-lid LGA.
+electrical:
+  interface: I²C, SPI or I3C
+  pressure_range: 30 to 125 kPa
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_lga_10_bosch_sensortec_bmp580
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_lga_10_bosch_sensortec_bmp580
+lcsc_search: BMP580
+manufacturer: Bosch Sensortec
+manufacturers:
+- manufacturer: Bosch Sensortec
+  part_number: BMP580
+name_proper: Bosch Sensortec BMP580 absolute pressure sensor, 10-pin LGA
+name_readable: Bosch Sensortec BMP580 absolute pressure sensor, 10-pin LGA
+name_readable_override: Bosch Sensortec BMP580 absolute pressure sensor, 10-pin LGA
+name_short: Bosch Sensortec BMP580 absolute pressure sensor, 10-pin LGA
+part_number_jlcpcb: C22391138
+part_number_manufacturer: BMP580
+pins:
+  pin_1:
+    name: VDDIO
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VDD
+    number: '10'
+    type: power_in
+  pin_2:
+    name: SCK
+    number: '2'
+    type: input
+  pin_3:
+    name: VSS
+    number: '3'
+    type: power_in
+  pin_4:
+    name: SDI
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SDO
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: CSB
+    number: '6'
+    type: input
+  pin_7:
+    name: INT
+    number: '7'
+    type: output
+  pin_8:
+    name: VSS
+    number: '8'
+    type: power_in
+  pin_9:
+    name: VSS
+    number: '9'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/BoschSensortec-BMP580/C22391138
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: bosch_sensortec
+taxonomy_15: bmp580
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: lga_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_pressure_lga_10_bosch_sensortec_bmp580/working.yaml

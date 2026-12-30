@@ -1,0 +1,107 @@
+category: memory
+category_name: Memory
+datasheet_note: Macronix PM2164 Rev 1.6. Pinout p. 8, ZUIL0 order pp. 84–85, exposed
+  metal p. 89. Shared sheet obtained from ZUIH1 listing.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588909019608465408-C152591.pdf
+dimensions_mm:
+  height: 0.55
+  lead_pitch: 0.5
+  length: 2
+  width: 3
+distributors: []
+drawing_handoff:
+  assembly: Keep vias and tracks out from underneath centre strip. Ground or float
+    only. Confirm RESET bias and SPI mode.
+  board_evidence: Rank 195 order and reset function agree. EPAD grounded as permitted.
+    Pin 7 left open on original. WP tied high, so review before using quad mode.
+  dimensions: 2 × 3 × 0.55 mm with narrow 1.6 × 0.2 mm exposed strip and 0.5 mm pitch.
+  land_pattern: Use project pad pattern and check against p. 89. 0.25 × 0.40 mm peripheral
+    lands. Engineering choice of 70% paste on the centre strip. Verify stencil release
+    and pad tolerances.
+  marking: Pin-one corner per p. 89. Legend unresolved. C152591 shows R80X on a different
+    option. Do not transfer its text or production line to ZUIL0. Macronix PCN P-2508-0002
+    p. 2 lists this order and identifies X as an assembly vendor code. Omit all such
+    codes. https://www.mouser.com/PCN/Macronix_P_2508_0002_MXA.pdf
+  model_reference: Nominal USON outline and recessed terminals. Chamfer and corner
+    dot illustrative.
+  orientation: Pin 1 CS# lower left per p. 89. Board footprint rotated 180 degrees.
+  package_reference: ZUIL0 2 × 3 mm USON, RESET# version. Exclude ZUIH1 HOLD#.
+electrical:
+  capacity: 8 Mbit
+  default_mode: Ultra low power, hardware reset
+  interface: Single, dual and quad SPI
+  supply_voltage: 1.65 to 3.6 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_memory_serial_flash_8_megabit_uson_8_macronix_mx25r8035fzuil0
+  symbol: OOMP_Custom:electronic_ic_memory_serial_flash_8_megabit_uson_8_macronix_mx25r8035fzuil0
+lcsc_search: MX25R8035FZUIL0
+manufacturer: Macronix
+manufacturers:
+- manufacturer: Macronix
+  part_number: MX25R8035FZUIL0
+name_proper: Macronix MX25R8035FZUIL0 ultra-low-power 8 Mbit serial flash with RESET,
+  USON-8
+name_readable: Macronix MX25R8035FZUIL0 ultra-low-power 8 Mbit serial flash with RESET,
+  USON-8
+name_readable_override: Macronix MX25R8035FZUIL0 ultra-low-power 8 Mbit serial flash
+  with RESET, USON-8
+name_short: Macronix MX25R8035FZUIL0 ultra-low-power 8 Mbit serial flash with RESET,
+  USON-8
+part_number_manufacturer: MX25R8035FZUIL0
+pins:
+  pin_1:
+    name: ~CS
+    number: '1'
+    type: input
+  pin_2:
+    name: SO/IO1
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: ~WP/IO2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SI/IO0
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SCLK
+    number: '6'
+    type: input
+  pin_7:
+    name: ~RESET/IO3
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GND
+    number: '9'
+    type: passive
+product_url: https://www.digikey.co.uk/en/products/detail/macronix/MX25R8035FZUIL0/8572963
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: macronix
+taxonomy_15: mx25r8035fzuil0
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_8_megabit
+taxonomy_5: uson_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_serial_flash_8_megabit_uson_8_macronix_mx25r8035fzuil0/working.yaml

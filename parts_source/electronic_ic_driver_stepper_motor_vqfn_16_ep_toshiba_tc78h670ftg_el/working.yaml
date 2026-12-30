@@ -1,0 +1,157 @@
+category: ic
+category_name: IC
+datasheet_note: Toshiba 2021-02-09 pp. 2–3, 31 and 38. Also checked Rev.1.1.A 2026-04-07
+  pp. 2–3, 31, 33 and 40 in queue evidence. C6331347 confirms ,EL order and H670.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/50cfdad0d9127b8a7aacf72dbfc6859d.pdf?productCode=C6331347
+dimensions_mm:
+  exposed_pad_length: 1.7
+  exposed_pad_width: 1.7
+  height: 0.785
+  lead_length: 0.4
+  lead_pitch: 0.5
+  lead_width: 0.25
+  length: 3.0
+  maximum_height: 0.9
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C6331347
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C6331347
+drawing_handoff:
+  assembly: Assembly hold. Toshiba p. 2 requests grounded corner pads but neither
+    Fig. 22 nor rear photo identifies extra lands. Confirm with Toshiba. Never ground
+    numbered signal corners. Verify thermal copper, stencil and VREF. Nominal divider
+    at maximum is 1.813 V unloaded, just over 1.8 V.
+  board_evidence: ProDriver U1 IC-15170. Rotate local board pattern counterclockwise
+    90° to compare. Pins 2,4,9,17 ground. VM at 3 with C2/C3. J7/J8 4–1 map to 5–8.
+    R12 holds standby low. VR1 10 kΩ wiper sets VREF via R6 8.2 kΩ from 3.3 V. OSCMBP
+    selects R2 47 kΩ, R3 DNP.
+  dimensions: 3 × 3, 0.90 maximum height, 0.50 pitch, 0.40 × 0.25 terminals and 1.70
+    typical square exposed pad.
+  land_pattern: Select 1.70 square EP instead of symbol default 1.80. KiCad pad 1
+    at −1.4625,−0.75, 0.825 × 0.25. SparkFun lands 0.85 × 0.255 near ±1.50, EP 1.30
+    square. Source package description refers to unrelated MLX90393.
+  marking: H670 and pin dot per exact C6331347 front photo. Omit variable lower line.
+    Rotate clockwise from photo with dot at lower left.
+  model_reference: Use KiCad QFN with 1.70 exposed pad and 0.785 model height. Rear
+    chamfer, lettering and edge terminals illustrative.
+  orientation: Pin 1 upper left on left edge. 5–8 along bottom A+, A−, B−, B+. 17
+    is the grounded thermal pad. Preserve mode aliases on pins 1 and 14–16.
+  package_reference: P-VQFN16-0303-0.50-001. Use top view p. 2 and underside drawing
+    p. 38. Rev.1.1.A Fig. 22 agrees.
+electrical:
+  logic: High 1.5 to 5.5 V, low 0 to 0.7 V. STBY low selects standby. EN and error
+    flag share pin 13.
+  motor_current: 1.1 A typical, 2.0 A maximum in operating table subject to thermal
+    limits
+  reference: VREF 0 to 1.8 V. Peak setting 1.1 A/V per rev 1.1.A section 12. Account
+    for mode and torque scaling.
+  supply_voltage: VM 2.5 to 16 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+  symbol: Driver_Motor:TC78H670FTG
+lcsc_search: TC78H670FTG,EL
+manufacturer: Toshiba
+manufacturers:
+- manufacturer: Toshiba
+  part_number: TC78H670FTG,EL
+name_proper: Toshiba TC78H670FTG,EL bipolar stepping motor driver, VQFN-16 with exposed
+  pad
+name_readable: Toshiba TC78H670FTG,EL bipolar stepping motor driver, VQFN-16 with
+  exposed pad
+name_readable_override: Toshiba TC78H670FTG,EL bipolar stepping motor driver, VQFN-16
+  with exposed pad
+name_short: Toshiba TC78H670FTG,EL bipolar stepping motor driver, VQFN-16 with exposed
+  pad
+part_number_jlcpcb: C6331347
+part_number_manufacturer: TC78H670FTG,EL
+pins:
+  pin_1:
+    name: MODE3/CW-CCW
+    number: '1'
+    type: input
+  pin_10:
+    name: VREF
+    number: '10'
+    type: input
+  pin_11:
+    name: OSCM
+    number: '11'
+    type: input
+  pin_12:
+    name: ~{STBY}
+    number: '12'
+    type: input
+  pin_13:
+    name: EN/~{ERR}
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: MODE0/UP-DW/S_DATA
+    number: '14'
+    type: input
+  pin_15:
+    name: MODE1/SET_EN/LATCH
+    number: '15'
+    type: input
+  pin_16:
+    name: MODE2/CLK/S_CLK
+    number: '16'
+    type: input
+  pin_17:
+    name: GND_PAD
+    number: '17'
+    type: power_in
+  pin_2:
+    name: AGND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: VM
+    number: '3'
+    type: power_in
+  pin_4:
+    name: PGND_A
+    number: '4'
+    type: power_in
+  pin_5:
+    name: OUT_A+
+    number: '5'
+    type: output
+  pin_6:
+    name: OUT_A-
+    number: '6'
+    type: output
+  pin_7:
+    name: OUT_B-
+    number: '7'
+    type: output
+  pin_8:
+    name: OUT_B+
+    number: '8'
+    type: output
+  pin_9:
+    name: PGND_B
+    number: '9'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C6331347.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: toshiba
+taxonomy_15: tc78h670ftg_el
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: stepper_motor
+taxonomy_5: vqfn_16_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_stepper_motor_vqfn_16_ep_toshiba_tc78h670ftg_el/working.yaml

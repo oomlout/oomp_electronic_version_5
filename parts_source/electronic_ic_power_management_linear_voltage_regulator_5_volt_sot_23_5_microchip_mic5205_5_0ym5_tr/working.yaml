@@ -1,0 +1,98 @@
+category: power_management
+category_name: Power management
+datasheet_note: Microchip DS20005785A pp. 3, 9–10, 13–14 and 17. LCSC C70431 exact-order
+  photograph. Standard TR orientation selected for both fixed 5 V sites.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/e8b924844fed43d5b84b5c03ee983085.pdf?productCode=C70431
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.3
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C70431
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C70431
+drawing_handoff:
+  assembly: Bus Pirate operates near dropout as a switched rail. Loaded SW5V0 may
+    be below 5 V. Check heat, input bypass and output ESR. At least 1 µF with BYP
+    open, avoid ultra-low ESR per §4.4.
+  board_evidence: VREG-00823. Bus Pirate U4 from 5V to SW5V0 via VREGEN shared with
+    U2, C8 10 µF plus R8 0.27 Ω to ground. TLC5940 breakout U2 ties IN and EN to VCC,
+    5V output to C1 10 µF and C3 100 nF. Both pin 4 open.
+  dimensions: Drawing SOT23-5LD-PL-1 p. 14. Body 2.9 × 1.6 nominal, 2.8 lead span,
+    height 1.1 ±0.2, pitch 0.95.
+  land_pattern: Microchip suggests 0.66 × 1.02 at 2.60 row spacing. KiCad stock pads
+    0.60 × 1.325 at 2.275. EAGLE 0.55 × 1.20 on 2.6002. Remap by pin number after
+    rotation.
+  marking: C70431 photo shows KB50 with two leads down. Keep KB50 only. Page 13 gives
+    a KB33 example and defines the variable NNN trace field.
+  model_reference: KiCad SOT-23-5 STEP matches nominal body length and overall span.
+    Scale only Z from 1.55 to nominal 1.10 mm for display.
+  orientation: Read KB50 with three leads up and pin 1 IN upper right, matching p.
+    14. Rotate 90° CCW for KiCad pad 1 upper left. Fixed pin 4 BYP may float.
+  package_reference: M5 5 lead SOT-23, no exposed pad. Fixed 5 V version, TR standard
+    3000 per reel.
+electrical:
+  dropout: 165 mV typical at 150 mA, 350 mV max over temperature
+  enable: High enables, low or open shuts down
+  input_voltage: 2.5–16 V family operating range, provide dropout margin above 5 V
+  junction_temperature: −40 to +125 °C
+  output_current: 150 mA subject to package dissipation
+  output_voltage: 5 V fixed
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: Regulator_Linear:MIC5205-5.0YM5
+lcsc_search: MIC5205-5.0YM5-TR
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: MIC5205-5.0YM5-TR
+name_proper: Microchip MIC5205-5.0YM5-TR 5 V 150 mA low-noise LDO, SOT-23-5
+name_readable: Microchip MIC5205-5.0YM5-TR 5 V 150 mA low-noise LDO, SOT-23-5
+name_readable_override: Microchip MIC5205-5.0YM5-TR 5 V 150 mA low-noise LDO, SOT-23-5
+name_short: Microchip MIC5205-5.0YM5-TR 5 V 150 mA low-noise LDO, SOT-23-5
+part_number_jlcpcb: C70431
+part_number_manufacturer: MIC5205-5.0YM5-TR
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: BP
+    number: '4'
+    type: input
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+product_url: https://www.lcsc.com/product-detail/C70431.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mic5205_5_0ym5_tr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5205_5_0ym5_tr/working.yaml

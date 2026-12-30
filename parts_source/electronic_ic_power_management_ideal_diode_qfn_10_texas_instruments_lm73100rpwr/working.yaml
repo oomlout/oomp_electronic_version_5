@@ -1,0 +1,109 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI LM73100 Chinese edition with English pin table p. 3, marking p.
+  46, RPW0010A package, land pattern and stencil pp. 49–51.
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/lm7310.pdf
+dimensions_mm:
+  height: 1
+  lead_pitch: 0.45
+  length: 2
+  width: 2
+distributors:
+- key: jlcpcb
+  part_number: C3210761
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C3210761
+drawing_handoff:
+  assembly: Before fabrication apply p. 51 split power paste and adjusted outer apertures.
+    Default paste follows copper. Verify thermal relief, current path and DNC isolation.
+  board_evidence: Rank 204 Adafruit U1 nets agree. Board uses simple corner rectangles,
+    narrower 0.28 mm power lands and 0.225 mm inner signal widths. Do not substitute
+    that layout for TI copper.
+  dimensions: 2 × 2 mm, 1 mm maximum. Side pitch 0.45 mm at centre, then 0.475 mm.
+  land_pattern: TI p. 50, L-shaped corner lands. 0.30 × 2.40 mm power lands on 0.5
+    mm centres. Square corners. Stencil requires separate review.
+  marking: TI package addendum p. 46 gives 2AEH. Alignment illustrative. No lot characters.
+  model_reference: RPW0010A at maximum height. Corner returns, wide power rails and
+    inset index. Lead radii and pin chamfer simplified.
+  orientation: Index upper left by EN. IN left of OUT. Leave pin 10 disconnected.
+  package_reference: TI RPW0010A, two central full-length power contacts.
+electrical:
+  current: 5.5 A subject to thermal limits
+  input_voltage: 2.7 to 23 V
+  on_resistance: 28.4 mΩ typical
+  power_good: Open drain
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_ideal_diode_qfn_10_texas_instruments_lm73100rpwr
+  symbol: OOMP_Custom:electronic_ic_power_management_ideal_diode_qfn_10_texas_instruments_lm73100rpwr
+lcsc_search: LM73100RPWR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LM73100RPWR
+name_proper: Texas Instruments LM73100RPWR 23 V 5.5 A protected ideal diode, QFN-10
+name_readable: Texas Instruments LM73100RPWR 23 V 5.5 A protected ideal diode, QFN-10
+name_readable_override: Texas Instruments LM73100RPWR 23 V 5.5 A protected ideal diode,
+  QFN-10
+name_short: Texas Instruments LM73100RPWR 23 V 5.5 A protected ideal diode, QFN-10
+part_number_jlcpcb: C3210761
+part_number_manufacturer: LM73100RPWR
+pins:
+  pin_1:
+    name: EN/UVLO
+    number: '1'
+    type: input
+  pin_10:
+    name: DNC
+    number: '10'
+    type: no_connect
+  pin_2:
+    name: OVLO
+    number: '2'
+    type: input
+  pin_3:
+    name: PG
+    number: '3'
+    type: open_collector
+  pin_4:
+    name: PGTH
+    number: '4'
+    type: input
+  pin_5:
+    name: IN
+    number: '5'
+    type: power_in
+  pin_6:
+    name: OUT
+    number: '6'
+    type: power_out
+  pin_7:
+    name: DVDT
+    number: '7'
+    type: output
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: IMON
+    number: '9'
+    type: output
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-LM73100RPWR/C3210761
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lm73100rpwr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: ideal_diode
+taxonomy_5: qfn_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_ideal_diode_qfn_10_texas_instruments_lm73100rpwr/working.yaml

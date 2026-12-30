@@ -1,0 +1,128 @@
+category: interface
+category_name: Interface
+datasheet_note: TI SBAS496B, PW pin configuration and addendum p. 48.
+datasheet_url: https://www.ti.com/cn/lit/gpn/dac7578
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.65
+  length: 6.4
+  width: 5
+distributors:
+- key: jlcpcb
+  part_number: C1554686
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1554686
+drawing_handoff:
+  assembly: Check external reference, reset behaviour and address strap.
+  board_evidence: Rank 256. Legacy lands 0.305 × 0.991 mm. A,C,E,G then H,F,D,B and
+    the single address input agree.
+  dimensions: 4.4 × 5 mm body, 0.65 mm pitch. Display span 6.4 mm and height 1.1 mm.
+  land_pattern: PW16 gull wing. Do not use RGE24.
+  marking: TI p. 48 specifies DAC7578. Upper line with index at lower left is illustrative,
+    no trace codes.
+  model_reference: KiCad TSSOP-16_4.4x5mm_P0.65mm nominal envelope. Index detail and
+    placement of any lettering illustrative.
+  orientation: LDAC at pin 1 by the index. Count counterclockwise in top view.
+  package_reference: TSSOP-16_4.4x5mm_P0.65mm. PW16 gull wing. Do not use RGE24.
+electrical:
+  interface: I²C
+  outputs: 8 voltage outputs, 12-bit resolution
+  supply_voltage: 2.7 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+  symbol: OOMP_Custom:electronic_ic_converter_digital_to_analog_8_channel_12_bit_tssop_16_texas_instruments_dac7578spw
+lcsc_search: DAC7578SPW
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: DAC7578SPW
+name_proper: Texas Instruments DAC7578SPW octal 12-bit voltage DAC, TSSOP-16
+name_readable: Texas Instruments DAC7578SPW octal 12-bit voltage DAC, TSSOP-16
+name_readable_override: Texas Instruments DAC7578SPW octal 12-bit voltage DAC, TSSOP-16
+name_short: Texas Instruments DAC7578SPW octal 12-bit voltage DAC, TSSOP-16
+part_number_jlcpcb: C1554686
+part_number_manufacturer: DAC7578SPW
+pins:
+  pin_1:
+    name: LDAC
+    number: '1'
+    type: input
+  pin_10:
+    name: VOUTH
+    number: '10'
+    type: output
+  pin_11:
+    name: VOUTF
+    number: '11'
+    type: output
+  pin_12:
+    name: VOUTD
+    number: '12'
+    type: output
+  pin_13:
+    name: VOUTB
+    number: '13'
+    type: output
+  pin_14:
+    name: GND
+    number: '14'
+    type: power_in
+  pin_15:
+    name: SDA
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: SCL
+    number: '16'
+    type: input
+  pin_2:
+    name: ADDR0
+    number: '2'
+    type: input
+  pin_3:
+    name: AVDD
+    number: '3'
+    type: power_in
+  pin_4:
+    name: VOUTA
+    number: '4'
+    type: output
+  pin_5:
+    name: VOUTC
+    number: '5'
+    type: output
+  pin_6:
+    name: VOUTE
+    number: '6'
+    type: output
+  pin_7:
+    name: VOUTG
+    number: '7'
+    type: output
+  pin_8:
+    name: VREFIN
+    number: '8'
+    type: input
+  pin_9:
+    name: CLR
+    number: '9'
+    type: input
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-DAC7578SPW/C1554686
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: dac7578spw
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: digital_to_analog_8_channel_12_bit
+taxonomy_5: tssop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_digital_to_analog_8_channel_12_bit_tssop_16_texas_instruments_dac7578spw/working.yaml

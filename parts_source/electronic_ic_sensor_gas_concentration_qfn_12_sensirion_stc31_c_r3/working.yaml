@@ -1,0 +1,122 @@
+category: ic
+category_name: IC
+datasheet_note: Sensirion STC31-C v3.1 June 2024 pp. 18–20 outline, lands and pins,
+  p. 21 revision notice.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8603187421219463168-C22396918.pdf
+dimensions_mm:
+  aperture_diameter: 0.8
+  height: 1
+  lead_pitch: 0.8
+  length: 3
+  width: 3.5
+distributors:
+- key: jlcpcb
+  part_number: C22396918
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C22396918
+drawing_handoff:
+  assembly: Keep DNC open. Connect internally floating EP to ground as recommended.
+    Confirm ADDR, supply bypass, compensation and measurement mode for C.
+  board_evidence: Rank 127. Both 3.3 V designs leave 2, 8, 10 and 12 open. One grounds
+    DIEPAD (13), one leaves it open. Legacy 0.50 × 0.30 mm lands at ±1.40 and ±1.65
+    mm, one pattern offset. Check alignment. STC31 label does not prove revision C.
+  dimensions: 3 × 3.5 × 1 mm nominal. Pitch 0.80 mm.
+  land_pattern: Figure 2 example. Row centres 3.05 × 3.55 mm, lands 0.55 × 0.30 mm.
+    EP 1.80 × 2.30 mm. Review full paste aperture for assembly.
+  marking: Revision C text from p. 21. Figure 1 shows version and serial on line two.
+    Keep C only. Original A version differs.
+  model_reference: Nominal envelope and lands. Aperture depth, surface finish and
+    legend placement illustrative. No internal die geometry.
+  orientation: Reflect bottom-view pin diagram left to right. Pin 1 upper left on
+    left edge. Port above legend.
+  package_reference: STC31-C-R3 12 contacts plus exposed pad
+electrical:
+  interface: I²C
+  signal: Thermal conductivity, check carrier gas and compensation settings
+  supply: 2.7 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_concentration_qfn_12_sensirion_stc31_c_r3
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_concentration_qfn_12_sensirion_stc31_c_r3
+lcsc_search: STC31-C-R3
+manufacturer: Sensirion
+manufacturers:
+- manufacturer: Sensirion
+  part_number: STC31-C-R3
+name_proper: Sensirion STC31-C-R3 thermal conductivity CO₂ sensor
+name_readable: Sensirion STC31-C-R3 thermal conductivity CO₂ sensor
+name_readable_override: Sensirion STC31-C-R3 thermal conductivity CO₂ sensor
+name_short: Sensirion STC31-C-R3 thermal conductivity CO₂ sensor
+part_number_jlcpcb: C22396918
+part_number_manufacturer: STC31-C-R3
+pins:
+  pin_1:
+    name: VSS
+    number: '1'
+    type: power_in
+  pin_10:
+    name: DNC
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: VSS
+    number: '11'
+    type: power_in
+  pin_12:
+    name: DNC
+    number: '12'
+    type: no_connect
+  pin_13:
+    name: EP
+    number: '13'
+    type: passive
+  pin_2:
+    name: DNC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: ADDR
+    number: '3'
+    type: input
+  pin_4:
+    name: SCL
+    number: '4'
+    type: input
+  pin_5:
+    name: VSS
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VDD
+    number: '6'
+    type: power_in
+  pin_7:
+    name: SDA
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: DNC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: VSS
+    number: '9'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/Sensirion-STC31_CR3/C22396918
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sensirion
+taxonomy_15: stc31_c_r3
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_concentration
+taxonomy_5: qfn_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gas_concentration_qfn_12_sensirion_stc31_c_r3/working.yaml

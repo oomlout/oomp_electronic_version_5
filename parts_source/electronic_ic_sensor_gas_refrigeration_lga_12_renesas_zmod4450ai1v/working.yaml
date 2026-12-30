@@ -1,0 +1,126 @@
+category: ic
+category_name: IC
+datasheet_note: Renesas ZMOD4450 2020-12-07 pp. 4–6, 15, 22. Standard AI1 tray candidate
+  C1019066. Renesas lists ZMOD4450 as obsolete, see rank 904 reference capture.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/d6651500f3e98e9723b061f0a6c58aa9.pdf?productCode=C1019066
+dimensions_mm:
+  height: 0.7
+  inlet_diameter: 0.3
+  length: 3.0
+  long_pitch: 1.0
+  maximum_height: 0.77
+  short_pitch: 0.5
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C1019066
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1019066
+drawing_handoff:
+  assembly: Obsolete. Confirm actual fitted suffix and stock, assembly cleanliness,
+    humidity protection and firmware. AI1 is not the 0.9 mm waterproof AI3/4.
+  board_evidence: SparkFun IC-15106 U1. Pins 5/10/12 tied to 3.3 V, 6/7/9 to GND,
+    4/8 open. R3 pulls 11 high. INT to J3.1.
+  dimensions: 3 mm square, 0.63–0.77 mm high. 2.8 mm lid. Inlet Ø0.30 centred 0.70
+    from right, 0.75 from top.
+  land_pattern: SparkFun copper reproduced in top view, 0.50 × 0.25 radial pads at
+    radius 1.30 on mixed 0.5/1 mm pitches. Compare 0.35 × 0.25 terminals centred about
+    1.225 from midline.
+  marking: Drawing p. 22 shows clipped pad 1 and vent, no lettering. No exact top
+    photo on C1019066 or Renesas product page. Leave print unresolved.
+  model_reference: Nominal p. 22 metal cap and inlet. Estimated wall and substrate
+    thickness, finish and internal shadow. No membrane.
+  orientation: Top p. 4. Pin 1 SCL near lower left along bottom edge, 2 SDA, 3 INT.
+    4 and 8 open. Bottom drawing mirrored in X.
+  package_reference: LGG12D1 PSC-4685-01 Rev 03. AI1 standard lid without membrane
+    or sticker. Tray, MSL 3.
+electrical:
+  interface: I²C 0x32 seven-bit
+  interrupt: Push-pull high while measuring
+  operating_temperature: 0 to 25 °C
+  reset: Active low
+  supply_tracking: VDD and VDDH difference 0.4 V absolute maximum
+  supply_voltage: 1.7 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_gas_refrigeration_lga_12_renesas_zmod4450ai1v
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_refrigeration_lga_12_renesas_zmod4450ai1v
+lcsc_search: ZMOD4450AI1V
+manufacturer: Renesas
+manufacturers:
+- manufacturer: Renesas
+  part_number: ZMOD4450AI1V
+name_proper: Renesas ZMOD4450AI1V refrigeration air quality gas sensor, 12-LGA
+name_readable: Renesas ZMOD4450AI1V refrigeration air quality gas sensor, 12-LGA
+name_readable_override: Renesas ZMOD4450AI1V refrigeration air quality gas sensor,
+  12-LGA
+name_short: Renesas ZMOD4450AI1V refrigeration air quality gas sensor, 12-LGA
+part_number_jlcpcb: C1019066
+part_number_manufacturer: ZMOD4450AI1V
+pins:
+  pin_1:
+    name: SCL
+    number: '1'
+    type: input
+  pin_10:
+    name: VDDH
+    number: '10'
+    type: power_in
+  pin_11:
+    name: ~{RES_N}
+    number: '11'
+    type: input
+  pin_12:
+    name: VDDIO
+    number: '12'
+    type: power_in
+  pin_2:
+    name: SDA
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: INT
+    number: '3'
+    type: output
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VSS
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VSS
+    number: '7'
+    type: power_in
+  pin_8:
+    name: NC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: VSS
+    number: '9'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C1019066.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: renesas
+taxonomy_15: zmod4450ai1v
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_refrigeration
+taxonomy_5: lga_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gas_refrigeration_lga_12_renesas_zmod4450ai1v/working.yaml

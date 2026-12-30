@@ -1,0 +1,104 @@
+category: resistor
+category_name: Resistor
+datasheet_note: Bourns 4600X rev. 10/1/20 pp. 1–2, 101 circuit. DigiKey 1088983. Queue
+  title counts elements as pins. Both source placements have six terminals.
+datasheet_url: https://bourns.com/docs/Product-Datasheets/4600x.pdf
+dimensions_mm:
+  height: 8.38
+  lead_length: 3.3
+  lead_pitch: 2.54
+  lead_thickness: 0.254
+  lead_width: 0.5
+  length: 15.18
+  length_max: 15.19
+  seated_height_max: 5.08
+  width: 2.49
+distributors: []
+drawing_handoff:
+  assembly: Align common with square ground pad. Verify combined dissipation including
+    simultaneous loads and enclosure temperature. Do not fit isolated or five-terminal
+    versions.
+  board_evidence: Qtechknow ArduSensor Shield R4/R5 specify 330 and RPACK-BUSSED-SIP-PTH-5.
+    Despite five-pin queue title both have six pads. P$1 grounded. P$2 to P$6 are
+    N$21 through N$17 and N$27 through N$23 respectively. Maker unspecified.
+  dimensions: A ≤15.19, width ≤2.49 and seated height ≤5.08. Leads 0.50 ±0.10 × 0.254
+    ±0.050 at 2.54 ±0.07 non-cumulative pitch, 3.3 +0.5/−0.3 below shoulders.
+  land_pattern: KiCad Ø0.8 drills and 1.6 lands on 2.54 pitch vs board Ø0.8 and 1.6764
+    lands. Maximum terminal diagonal about 0.673.
+  marking: Typical fixed side code 6X-1-331 per p. 1 marking table and p. 2 value
+    table. Render side text and pin dot in geometry. Exclude variable date. DigiKey
+    image is a different value (184), colour and scallop reference only.
+  model_reference: Yellow conformal coating and flat silver terminals. Approximate
+    scallops and shoulders, 1.24 end offsets, maximum seated height.
+  orientation: Dot at pin 1 (common), left with printing facing viewer. Pins 2–6 each
+    connect through one resistor to pin 1.
+  package_reference: Bourns 4606X 101 circuit with code 331, 6-terminal low profile
+    conformal SIP.
+electrical:
+  configuration: Five bussed resistors, common pin 1
+  element_power: 0.20 W at 70 °C
+  resistance_ohm: 330
+  temperature: −55 to +125 °C
+  temperature_coefficient: ±100 ppm/°C
+  tolerance_percent: 2
+  total_power: 0.75 W at 70 °C, derate to zero at 125 °C
+  voltage: 100 V maximum operating, subject to power limits
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Resistor_THT:R_Array_SIP6
+  symbol: Device:R_Network05
+lcsc_search: 5_x_sip_bussed 330Ω resistor array
+manufacturer: Bourns
+manufacturers:
+- manufacturer: Bourns
+  part_number: 4606X-101-331LF
+name_proper: Bourns 4606X-101-331LF 5 × 330 Ω ±2% bussed resistor network, 6-pin SIP
+name_readable: Bourns 4606X-101-331LF 5 × 330 Ω ±2% bussed resistor network, 6-pin
+  SIP
+name_readable_override: Bourns 4606X-101-331LF 5 × 330 Ω ±2% bussed resistor network,
+  6-pin SIP
+name_short: Bourns 4606X-101-331LF 5 × 330 Ω ±2% bussed resistor network, 6-pin SIP
+part_number_manufacturer: 4606X-101-331LF
+pins:
+  pin_1:
+    name: common
+    number: '1'
+    type: passive
+  pin_2:
+    name: R1
+    number: '2'
+    type: passive
+  pin_3:
+    name: R2
+    number: '3'
+    type: passive
+  pin_4:
+    name: R3
+    number: '4'
+    type: passive
+  pin_5:
+    name: R4
+    number: '5'
+    type: passive
+  pin_6:
+    name: R5
+    number: '6'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/bourns-inc/4606X-101-331LF/1088983
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: bourns
+taxonomy_15: 4606x_101_331lf
+taxonomy_2: resistor_array
+taxonomy_3: 5_x_sip_bussed
+taxonomy_4: 330_ohm
+taxonomy_5: 6_pin
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_array_5_x_sip_bussed_330_ohm_6_pin_bourns_4606x_101_331lf/working.yaml

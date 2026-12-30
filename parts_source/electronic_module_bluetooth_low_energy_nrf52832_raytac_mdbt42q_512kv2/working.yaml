@@ -1,0 +1,237 @@
+category: other
+category_name: Other
+datasheet_note: Raytac Ver.P 2025-07-14 pp.6–14,17,20–21. Adafruit 4077 photograph.
+  DigiKey 13677592 via Raytac. Order direct MD-240A2-S19 tray or S19R reel.
+datasheet_url: https://www.raytac.com/download/index.php?index_id=27
+dimensions_mm:
+  antenna_keepout_depth: 3.8
+  height: 2.2
+  length: 16
+  pcb_thickness: 0.8
+  pitch: 0.7
+  width: 10
+distributors: []
+drawing_handoff:
+  assembly: Verify V2 and firmware, DC/DC parts, ground on 1/12/24/39 and antenna
+    clearance all layers per pp.8–12. Limit inner land paste to prevent lift.
+  board_evidence: Rank 987 Adafruit Feather 3406 U1 MDBT42 nRF52832 3.3V. Pins 2/3
+    SDA/SCL, 13/14 X4, 19/21 TX/RX, 22/23 NFC, 35 reset, 36/37 SWD. 40/41 open. Feather
+    confirms memory, links V2, installed revision unconfirmed.
+  dimensions: 16 × 10 × 2.2 +0.2/−0.15 mm. PCB thickness estimated. Outer 0.7 pitch
+    with gaps, two internal pads.
+  land_pattern: KiCad matches p.9, 1.4 × 0.4 pads except 1/39 width 0.8 and internal
+    1 × 0.4. EAGLE 1.6 × 0.48, 1.6 × 0.9, 1.2 × 0.5. Bottom row 0.05 offset.
+  marking: Raytac p.17 and Adafruit 4077 show shield text with antenna left. Keep
+    fixed maker, FCC, IC, CMIIT and model lines. Omit logos and date-dependent yellow
+    dot.
+  model_reference: Rotate module 90° CCW for display. P.6 shield, ceramic chip, blue
+    PCB and plated edge contacts. Estimate shield relief, antenna details and castellation
+    depths. No local STEP.
+  orientation: KiCad top view antenna up, GND 1 left, GND 39 right. V2 pp.6,13–14
+    match legacy KiCad MDBT42Q-512K pin functions including 40 P0.24 and 41 P0.23.
+  package_reference: Raytac 41-pad V2 with chip antenna, not P512KV2. Tray MD-240A2-S19
+    or reel MD-240A2-S19R.
+electrical:
+  decoupling: DEC4 regulator input/output, DCC switching output
+  operating_temperature: −40 to +85 °C
+  processor: nRF52832, 512 KB flash, 64 KB RAM
+  radio: 2.4 GHz BLE, chip antenna
+  supply: 1.7 to 3.6 V, rise to 1.7 V within 60 ms
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_Module:Raytac_MDBT42Q
+  symbol: RF_Module:MDBT42Q-512K
+lcsc_search: MDBT42Q-512KV2
+manufacturer: Raytac
+manufacturers:
+- manufacturer: Raytac
+  part_number: MDBT42Q-512KV2
+name_proper: Raytac MDBT42Q-512KV2 nRF52832 Bluetooth LE module with chip antenna
+name_readable: Raytac MDBT42Q-512KV2 nRF52832 Bluetooth LE module with chip antenna
+name_readable_override: Raytac MDBT42Q-512KV2 nRF52832 Bluetooth LE module with chip
+  antenna
+name_short: Raytac MDBT42Q-512KV2 nRF52832 Bluetooth LE module with chip antenna
+part_number_manufacturer: MDBT42Q-512KV2
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: DCC
+    number: '10'
+    type: power_out
+  pin_11:
+    name: VDD
+    number: '11'
+    type: power_in
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: P0.00/XL1
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: P0.01/XL2
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: P0.02/AIN0
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: P0.03/AIN1
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: P0.04/AIN2
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: P0.05/AIN3
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: P0.06
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: P0.25
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: P0.07
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: P0.08
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: P0.09/NFC1
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: P0.10/NFC2
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: GND
+    number: '24'
+    type: power_in
+  pin_25:
+    name: P0.11
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: P0.12
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: P0.13
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: P0.14/TRACEDATA3
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: P0.15/TRACEDATA2
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: P0.26
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: P0.16/TRACEDATA1
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: P0.17
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: P0.18/TRACEDATA0
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: P0.19
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: P0.20/TRACECLK
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: P0.21/RESET
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: SWDCLK
+    number: '36'
+    type: input
+  pin_37:
+    name: SWDIO
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: P0.22
+    number: '38'
+    type: bidirectional
+  pin_39:
+    name: GND
+    number: '39'
+    type: power_in
+  pin_4:
+    name: P0.27
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: P0.24
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: P0.23
+    number: '41'
+    type: bidirectional
+  pin_5:
+    name: P0.28/AIN4
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: P0.29/AIN5
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: P0.30/AIN6
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: P0.31/AIN7
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: DEC4
+    number: '9'
+    type: passive
+product_url: https://www.raytac.com/product/ins.php?index_id=31
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: raytac
+taxonomy_15: mdbt42q_512kv2
+taxonomy_2: module
+taxonomy_3: bluetooth_low_energy
+taxonomy_4: nrf52832
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_bluetooth_low_energy_nrf52832_raytac_mdbt42q_512kv2/working.yaml

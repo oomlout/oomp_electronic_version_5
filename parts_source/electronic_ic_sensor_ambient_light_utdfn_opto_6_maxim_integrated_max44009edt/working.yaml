@@ -1,0 +1,101 @@
+category: ic
+category_name: IC
+datasheet_note: Maxim MAX44009 pp. 1, 5–6 and 18–19. ADI outline 21-0490 Rev E and
+  Adafruit 6498 top view at queue/301_600/evidence/520/package.pdf and photo.jpg.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/max44009.pdf
+dimensions_mm:
+  active_center_from_left: 0.935
+  active_center_from_top: 0.945
+  active_side: 0.37
+  height: 0.6
+  lead_pitch: 0.65
+  length: 2.0
+  maximum_height: 0.65
+  paddle_length: 1.35
+  paddle_width: 0.65
+  width: 2.0
+distributors: []
+drawing_handoff:
+  assembly: Ground EP, provide bypass, check A0 and I2C pull-ups. Keep clear aperture
+    over offset sensor.
+  board_evidence: Exact MAX44009EDT+ on U1. VCC 3V3, 2/EP grounded, A0 ADDR, 4 INT,
+    5 SCL_3V, 6 SDA_3V. Exclude MAX44007 without separate review.
+  dimensions: 2.00 ±0.075 square, 0.60 ±0.05 high. 0.25 × 0.30 lands. EP 0.65 × 1.35
+    top view. Active area spans 0.75–1.12 from left and 0.76–1.13 from top.
+  land_pattern: Adafruit 6498 U1 lands 0.60 × 0.30 at ±0.90 on 0.65 pitch. EP ground
+    0.65 × 1.35. Matches host. Confirm stencil against 90-0344 before release.
+  marking: Drawing shows bottom marking placeholders. Adafruit 6498 has a clear optical
+    top and a board index. No top lettering or invented bottom codes.
+  model_reference: Fig. 9 active area beneath a tinted clear cover. Die boundary,
+    materials, vertical stack and metal edges illustrative. No optical performance
+    implied.
+  orientation: Pin 1 VCC upper left per Fig. 9. Rotate 21-0490 top view clockwise
+    a quarter turn. Local positive Y down in coordinate fields.
+  package_reference: D622+1 per p. 19, six terminals and grounded paddle. Keep original
+    plus suffix.
+electrical:
+  interface: I2C 0x4A or 0x4B
+  measurement_range: 0.045 to 188000 lux
+  supply: 1.7 to 3.6 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt
+  symbol: OOMP_Custom:electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt
+lcsc_search: MAX44009EDT+
+manufacturer: Maxim Integrated
+manufacturers:
+- manufacturer: Maxim Integrated
+  part_number: MAX44009EDT+
+name_proper: Maxim MAX44009EDT+ digital ambient light sensor, UTDFN-Opto-6
+name_readable: Maxim MAX44009EDT+ digital ambient light sensor, UTDFN-Opto-6
+name_readable_override: Maxim MAX44009EDT+ digital ambient light sensor, UTDFN-Opto-6
+name_short: Maxim MAX44009EDT+ digital ambient light sensor, UTDFN-Opto-6
+part_number_manufacturer: MAX44009EDT+
+pins:
+  pin_1:
+    name: VCC
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: A0
+    number: '3'
+    type: input
+  pin_4:
+    name: ~{INT}
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: SCL
+    number: '5'
+    type: input
+  pin_6:
+    name: SDA
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: EP/GND
+    number: '7'
+    type: power_in
+product_url: https://www.analog.com/en/products/MAX44009.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxim_integrated
+taxonomy_15: max44009edt
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: utdfn_opto_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt/working.yaml

@@ -1,0 +1,101 @@
+category: interface
+category_name: Interface
+datasheet_note: MAX31855 pp. 1–2 and 12. S8+4 per 21-0041 V and 90-0096 M p. 1 each
+  in queue/301_600/evidence/452.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX31855.pdf
+dimensions_mm:
+  body_width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  length: 6.0
+  width: 4.9
+distributors: []
+drawing_handoff:
+  assembly: Check voltage, thermocouple polarity, ungrounded probe, bypass and input
+    filter. Avoid temperature gradients near connector.
+  board_evidence: SparkFun IC-12578 U1. T- via L1 to JP2 minus and T+ via L2 to plus.
+    Ground 1, VCC 4, SCK/CS/SO to JP1 3/6/4, 8 open. Confirm packing.
+  dimensions: Variation A body 3.90 x 4.90 nominal. 6.00 span. 1.75 max height.
+  land_pattern: 90-0096 p. 1 pads 1.98 x 0.53 at 4.93 spacing. KiCad 1.95 x 0.60 at
+    4.95. Source 2.2098 x 0.6096 at 5.2324 spacing.
+  marking: SparkFun 13266-02 and Adafruit 269-07 show board identification. Chip text
+    unclear. Omit lettering pending clearer top photo.
+  model_reference: Narrow KiCad SOIC8. Dot style and plating illustrative. Height
+    at upper limit.
+  orientation: Index lower left on drawing, top left in KiCad.
+  package_reference: K version only. Plus denotes lead-free. No T reel suffix.
+electrical:
+  interface: Read-only SPI compatible
+  resolution: 0.25 C
+  supply: 3.0–3.6 V
+  temperature: -40 to +125 C
+  thermocouple: Type K, -200 to +1350 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: Sensor_Temperature:MAX31855KASA
+lcsc_search: MAX31855KASA+
+manufacturer: Maxim Integrated
+manufacturers:
+- manufacturer: Maxim Integrated
+  part_number: MAX31855KASA+
+name_proper: Maxim MAX31855KASA+ Type K thermocouple converter with cold-junction
+  compensation, SOIC-8
+name_readable: Maxim MAX31855KASA+ Type K thermocouple converter with cold-junction
+  compensation, SOIC-8
+name_readable_override: Maxim MAX31855KASA+ Type K thermocouple converter with cold-junction
+  compensation, SOIC-8
+name_short: Maxim MAX31855KASA+ Type K thermocouple converter with cold-junction compensation,
+  SOIC-8
+part_number_manufacturer: MAX31855KASA+
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_2:
+    name: T-
+    number: '2'
+    type: input
+  pin_3:
+    name: T+
+    number: '3'
+    type: input
+  pin_4:
+    name: VCC
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SCK
+    number: '5'
+    type: input
+  pin_6:
+    name: ~{CS}
+    number: '6'
+    type: input
+  pin_7:
+    name: SO
+    number: '7'
+    type: output
+  pin_8:
+    name: NC
+    number: '8'
+    type: no_connect
+product_url: https://www.analog.com/en/products/max31855.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxim
+taxonomy_15: max31855kasa_plus
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: thermocouple
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_thermocouple_soic_8_maxim_max31855kasa_plus/working.yaml

@@ -1,0 +1,80 @@
+category: inductor
+category_name: Inductor
+datasheet_note: Bourns SRP5030T p. 1, -2R2M row and dimensions. 35 mΩ max overrides
+  LCSC 5.5 mΩ listing. SparkFun schematic library gives 205 mΩ, identity inferred
+  from footprint and other specifications.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/944cd579a15d7dc0beb5896721112005.pdf?productCode=C1329375
+dimensions_mm:
+  height: 2.8
+  length: 5.7
+  terminal_length: 1.1
+  terminal_width: 1.5
+  width: 5.2
+distributors:
+- key: jlcpcb
+  part_number: C1329375
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1329375
+drawing_handoff:
+  assembly: Check actual BOM, peak ripple, heating and LMR33630 stability before substitution.
+  board_evidence: QwiicBus MidPoint COM-18000 L2 NDUC-15453. P$1 SW to P$2 3.3V. 2R2
+    and date line visible. Bourns, 5.5 A, case and pads agree. Library 205 mΩ conflicts.
+    Original order unconfirmed.
+  dimensions: 5.7 ±0.3 over ends, width 5.2 ±0.2, height 2.8 ±0.2. Terminal 1.1 ±0.3
+    × 1.5 ±0.2.
+  land_pattern: Official KiCad lands 2 × 1.8 centred X ±2.25 match 6.5 outer and 2.5
+    inner spans on drawing. Board has square corners.
+  marking: 2R2 first line on both C1329375 and COM-18000 photos. Omit variable YYWW
+    below.
+  model_reference: Grey moulded block, softened edges, recessed side tabs with narrow
+    centre return and dark value code.
+  orientation: Nonpolar. Terminal 1 on left in plan, 2 on right.
+  package_reference: Bourns SRP5030T p. 1 shielded iron powder core with tin terminations.
+electrical:
+  dcr: 35 mΩ maximum
+  inductance: 2.2 µH ±20% at 100 kHz, 1 V
+  operating_temperature: −40 to +125 °C including rise
+  rms_current: 5.5 A at 40 °C typical rise
+  saturation_current: 9 A at 20% typical inductance loss
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Inductor_SMD:L_Bourns_SRP5030T
+  symbol: Device:L
+lcsc_search: 5_7_mm_x_5_2_mm 2.2uH
+manufacturer: Bourns
+manufacturers:
+- manufacturer: Bourns
+  part_number: SRP5030T-2R2M
+name_proper: Bourns SRP5030T-2R2M 2.2 µH 5.5 A shielded power inductor
+name_readable: Bourns SRP5030T-2R2M 2.2 µH 5.5 A shielded power inductor
+name_readable_override: Bourns SRP5030T-2R2M 2.2 µH 5.5 A shielded power inductor
+name_short: Bourns SRP5030T-2R2M 2.2 µH 5.5 A shielded power inductor
+part_number_jlcpcb: C1329375
+part_number_manufacturer: SRP5030T-2R2M
+pins:
+  pin_1:
+    name: '~'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '~'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C1329375.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: bourns
+taxonomy_15: srp5030t_2r2m
+taxonomy_2: inductor
+taxonomy_3: 5_7_mm_x_5_2_mm
+taxonomy_4: 2_2_micro_henry
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_5_7_mm_x_5_2_mm_2_2_micro_henry_bourns_srp5030t_2r2m/working.yaml

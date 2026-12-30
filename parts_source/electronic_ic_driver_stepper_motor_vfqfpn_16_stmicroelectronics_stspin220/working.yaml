@@ -1,0 +1,141 @@
+category: ic
+category_name: IC
+datasheet_note: ST DS11633 Rev 5 pp. 1, 7, 22–24. Adafruit 6353-01 photo.jpg and LCSC
+  C2150516 reference.jpg in queue/301_600/evidence/549/.
+datasheet_url: https://www.st.com/resource/en/datasheet/stspin220.pdf
+dimensions_mm:
+  exposed_pad: 1.7
+  height: 0.9
+  lead_pitch: 0.5
+  length: 3.0
+  maximum_height: 1.0
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C2150516
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2150516
+drawing_handoff:
+  assembly: Connect EPAD to GND with 7. Check exposed pad stencil and thermal vias,
+    current sense and MODE pin sampling on reset release.
+  board_evidence: Adafruit 6353 X1. Pins 1 and 2 also configure microstepping. 4 and
+    9 to individual current shunts. 6 VMOTOR, 7 and THERMAL grounded. Pin 13 open
+    drain fault and enable input.
+  dimensions: 3 mm square. Height 0.8–1.0 nominal 0.9. EP 1.60–1.80 square.
+  land_pattern: ST Fig. 17 lands 0.63 × 0.30 at 2.77 centres with 1.75 square grounded
+    land 17. Proposed 64 percent paste in four windows. Host 0.80 × 0.28 on 3 centres
+    with 1.66 centre. KiCad stock extends span beyond ST 3.40.
+  marking: LCSC C2150516 front image S220. Omit variable second line. Adafruit 6353-01
+    print indistinct. PDF p. 1 confirms order only.
+  model_reference: KiCad QFN with 1.8 mm EP at tolerance limit. Scale Z to 0.9 mm.
+    Font and dimple illustrative.
+  orientation: Pin 1 upper left in CAD and lower left with upright print. Pin 1 at
+    bottom left on host.
+  package_reference: STSPIN220 tape and reel. ST VFQFPN 3x3x1.0 16L.
+electrical:
+  microstepping: Full through 1/256 step
+  motor_supply: 1.8–10 V
+  output_current: Up to 1.3 A RMS, thermally limited
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_driver_stepper_motor_vfqfpn_16_stmicroelectronics_stspin220
+  symbol: Driver_Motor:STSPIN220
+lcsc_search: STSPIN220
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: STSPIN220
+name_proper: STMicroelectronics STSPIN220 low-voltage microstepping driver VFQFPN-16
+name_readable: STMicroelectronics STSPIN220 low-voltage microstepping driver VFQFPN-16
+name_readable_override: STMicroelectronics STSPIN220 low-voltage microstepping driver
+  VFQFPN-16
+name_short: STMicroelectronics STSPIN220 low-voltage microstepping driver VFQFPN-16
+part_number_jlcpcb: C2150516
+part_number_manufacturer: STSPIN220
+pins:
+  pin_1:
+    name: DIR/MODE4
+    number: '1'
+    type: input
+  pin_10:
+    name: OUTB1
+    number: '10'
+    type: output
+  pin_11:
+    name: REF
+    number: '11'
+    type: input
+  pin_12:
+    name: TOFF
+    number: '12'
+    type: input
+  pin_13:
+    name: EN/~FAULT
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: ~STBY/~RESET
+    number: '14'
+    type: input
+  pin_15:
+    name: MODE2
+    number: '15'
+    type: input
+  pin_16:
+    name: MODE1
+    number: '16'
+    type: input
+  pin_17:
+    name: EPAD
+    number: '17'
+    type: passive
+  pin_2:
+    name: STCK/MODE3
+    number: '2'
+    type: input
+  pin_3:
+    name: OUTA1
+    number: '3'
+    type: output
+  pin_4:
+    name: SENSEA
+    number: '4'
+    type: output
+  pin_5:
+    name: OUTA2
+    number: '5'
+    type: output
+  pin_6:
+    name: VS
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: OUTB2
+    number: '8'
+    type: output
+  pin_9:
+    name: SENSEB
+    number: '9'
+    type: output
+product_url: https://www.st.com/en/motor-drivers/stspin220.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: stspin220
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: stepper_motor
+taxonomy_5: vfqfpn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_stepper_motor_vfqfpn_16_stmicroelectronics_stspin220/working.yaml

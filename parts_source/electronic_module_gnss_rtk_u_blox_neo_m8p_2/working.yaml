@@ -1,0 +1,165 @@
+category: other
+category_name: Other
+datasheet_note: u-blox UBX-15016656 R11 pp. 16, 19–20, 22 and 27. GPS-15005 README
+  identifies base-capable -2 and SparkFun photo shows -2-11.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/da41e7a5e1c0c3ad4141afda4070a8ca.pdf?productCode=C7009319
+dimensions_mm:
+  gap_pitch: 3.0
+  height: 2.4
+  length: 16.0
+  pitch: 1.1
+  width: 12.2
+distributors:
+- key: jlcpcb
+  part_number: C7009319
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C7009319
+drawing_handoff:
+  assembly: Check antenna bias, impedance and clearance to tabs. Leave SAFEBOOT_N
+    open normally. Confirm base firmware.
+  board_evidence: IC-14069 U1 rotated 180°. 7 and 23 on 3.3V, 22 BACKUP, 17 open.
+    D_SEL on JP4. GPS-15005 explicitly supports base mode.
+  dimensions: 16 × 12.2 × 2.4 mm nominal. Leave room for 0.5 mm depanel tabs on either
+    side.
+  land_pattern: ublox_NEO 1.8 × 0.8, 1.1 pitch with 3.0 step at 7/8 and 17/18. Matches
+    rotated SparkFun.
+  marking: SparkFun GPS-15005 photo and p. 27 confirm NEO-M8P-2 across upper white
+    label. Omit hardware revision -11, tracking fields and matrix.
+  model_reference: Reuse NEO-M9N castellations per fig. 7. Approximate the white label
+    by the flat cap finish. Shield cutouts illustrative.
+  orientation: Pad one upper left in KiCad. Display turned CCW with dot at lower left.
+  package_reference: NEO 24 castellations. Table 6 matches KiCad NEO-M8P.
+electrical:
+  antenna: 50 Ω RF input on 11. VCC_RF output on 9.
+  interfaces: UART and DDC when D_SEL high or open. SPI when low. USB and 1PPS.
+  supply: 2.7–3.6 V, USB 3.0–3.6 V, backup 1.4–3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_GPS:ublox_NEO
+  symbol: RF_GPS:NEO-M8P
+lcsc_search: NEO-M8P-2
+manufacturer: u-blox
+manufacturers:
+- manufacturer: u-blox
+  part_number: NEO-M8P-2
+name_proper: u-blox NEO-M8P-2 RTK GNSS base and rover module
+name_readable: u-blox NEO-M8P-2 RTK GNSS base and rover module
+name_readable_override: u-blox NEO-M8P-2 RTK GNSS base and rover module
+name_short: u-blox NEO-M8P-2 RTK GNSS base and rover module
+part_number_jlcpcb: C7009319
+part_number_manufacturer: NEO-M8P-2
+pins:
+  pin_1:
+    name: SAFEBOOT_N
+    number: '1'
+    type: input
+  pin_10:
+    name: GND
+    number: '10'
+    type: power_in
+  pin_11:
+    name: RF_IN
+    number: '11'
+    type: input
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: LNA_EN
+    number: '14'
+    type: output
+  pin_15:
+    name: RTK_STAT
+    number: '15'
+    type: output
+  pin_16:
+    name: GEOFENCE_STAT
+    number: '16'
+    type: output
+  pin_17:
+    name: RESERVED
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: SDA/SPI_CS_N
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: SCL/SPI_CLK
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: D_SEL
+    number: '2'
+    type: input
+  pin_20:
+    name: TXD/SPI_MISO
+    number: '20'
+    type: output
+  pin_21:
+    name: RXD/SPI_MOSI
+    number: '21'
+    type: input
+  pin_22:
+    name: V_BCKP
+    number: '22'
+    type: power_in
+  pin_23:
+    name: VCC
+    number: '23'
+    type: power_in
+  pin_24:
+    name: GND
+    number: '24'
+    type: power_in
+  pin_3:
+    name: TIMEPULSE
+    number: '3'
+    type: output
+  pin_4:
+    name: EXTINT
+    number: '4'
+    type: input
+  pin_5:
+    name: USB_DM
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: USB_DP
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: VDD_USB
+    number: '7'
+    type: power_in
+  pin_8:
+    name: RESET_N
+    number: '8'
+    type: input
+  pin_9:
+    name: VCC_RF
+    number: '9'
+    type: power_out
+product_url: https://www.lcsc.com/product-detail/C7009319.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: u_blox
+taxonomy_15: neo_m8p_2
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_4: rtk
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_gnss_rtk_u_blox_neo_m8p_2/working.yaml

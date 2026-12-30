@@ -1,0 +1,101 @@
+category: led
+category_name: LED
+datasheet_note: XINGLIGHT XL-5050RGBC pp. 4 and 9 via LCSC C2843868. Separate LED
+  pairs, no internal driver. Alternative to unconfirmed DIO-10298.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/c7b4bb8841da5973ba31f9cd1a1b23d8.pdf?productCode=C2843868
+dimensions_mm:
+  body_length: 5.0
+  foot_length: 1.0
+  height: 1.6
+  lead_pitch: 1.6
+  lead_width: 0.9
+  length: 5.4
+  width: 5.0
+distributors:
+- key: jlcpcb
+  part_number: C2843868
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2843868
+drawing_handoff:
+  assembly: Alternate only. Align by polarity and net, not EAGLE chamfer (upper left
+    versus lower right). Check optical output, current, solder wetting and height
+    (1.6 versus EAGLE comment 2.6) on first assembly.
+  board_evidence: LP55231 LED1–3. Original pads 1–6 correspond to XINGLIGHT 4,5,6,1,2,3.
+    Left GRB outputs feed anodes, right cathodes tied through defeat jumper to GND.
+    Original 2 × 1.1 lands on 4.8 centres, pitch 1.7.
+  dimensions: Page 9. Body 5 square, lead span 5.4, overall height 1.6. Terminal width
+    0.9, outer span 4.1, pitch 1.6. Terminal length 1.0 from underside gap 3.4.
+  land_pattern: Manufacturer p.9 recommended 1.3 × 1.2 lands, total 5.7 by 4.6, pitch
+    1.7 and column centres 4.4. Lead pitch differs from land pitch.
+  marking: No visible lettering on C2843868 image. Preserve the corner bevel.
+  model_reference: Pale housing and circular optical well. Approximate taper, bend
+    radii, aperture, translucent fill and internal leadframe. Omit unverified die
+    details.
+  orientation: Top view clipped pin 1 corner lower right. Green 4+ 3−, red 5+ 2−,
+    blue 6+ 1−.
+  package_reference: XL-5050RGBC individual GRB pairs and six wraparound contacts.
+    Exact order candidate, original source order unknown.
+electrical:
+  dominant_wavelength: R 620–630 nm, G 515–530 nm, B 460–470 nm
+  forward_voltage: At 20 mA, R 1.9–2.3 V, G and B 2.8–3.4 V
+  interface: Three independent anode and cathode pairs
+  viewing_angle_deg: 120
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_5050_rgb_independent_xinglight_xl_5050rgbc
+  symbol: OOMP_Custom:electronic_led_5050_rgb_independent_xinglight_xl_5050rgbc
+lcsc_search: 5050 led
+manufacturer: XINGLIGHT
+manufacturers:
+- manufacturer: XINGLIGHT
+  part_number: XL-5050RGBC
+name_proper: XINGLIGHT XL-5050RGBC discrete 5050 RGB LED with independent channels
+name_readable: XINGLIGHT XL-5050RGBC discrete 5050 RGB LED with independent channels
+name_readable_override: XINGLIGHT XL-5050RGBC discrete 5050 RGB LED with independent
+  channels
+name_short: XINGLIGHT XL-5050RGBC discrete 5050 RGB LED with independent channels
+part_number_jlcpcb: C2843868
+part_number_manufacturer: XL-5050RGBC
+pins:
+  pin_1:
+    name: BK
+    number: '1'
+    type: passive
+  pin_2:
+    name: RK
+    number: '2'
+    type: passive
+  pin_3:
+    name: GK
+    number: '3'
+    type: passive
+  pin_4:
+    name: GA
+    number: '4'
+    type: passive
+  pin_5:
+    name: RA
+    number: '5'
+    type: passive
+  pin_6:
+    name: BA
+    number: '6'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C2843868.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: xinglight
+taxonomy_15: xl_5050rgbc
+taxonomy_2: led
+taxonomy_3: '5050'
+taxonomy_4: rgb
+taxonomy_5: independent
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_5050_rgb_independent_xinglight_xl_5050rgbc/working.yaml

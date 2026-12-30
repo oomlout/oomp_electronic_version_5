@@ -1,0 +1,96 @@
+category: other
+category_name: Other
+datasheet_note: ST Z01 Doc ID 7474 Rev 10, SOT-223 terminal diagram p. 1, tables 1–2
+  p. 2, order scheme pp. 6–7, drawing and recommended pads p. 8, table 9 marking p.
+  11.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586200401468641280-C163595.pdf
+dimensions_mm:
+  height: 1.7
+  lead_pitch: 2.3
+  lead_span: 7.0
+  length: 6.5
+  maximum_height: 1.8
+  width: 3.5
+distributors:
+- key: jlcpcb
+  part_number: C163595
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C163595
+drawing_handoff:
+  assembly: Verify trigger current in the actual quadrant, thermal design, peak transients,
+    clearance and creepage. Treat the metal tab as live.
+  board_evidence: Rank 49. Sixteen 2.3114 mm pitch layouts with tab HV. Eight EL Sequencer
+    centre pads open. Eight EL Escudo Dos centre pads have distinct N$ net names,
+    originals missing. Confirm no unintended connection before use. No automatic matches.
+  dimensions: Body 6.5 × 3.5 mm typical, overall span 7.0 mm, height 1.80 mm maximum
+    and 2.30 mm lead pitch.
+  land_pattern: Four pad numbers with tab 4. KiCad offsets ±3.15 mm on 2.30 pitch,
+    small lands 2 × 1.5 mm. Compare ST figure 15 before substitution. Route pads 2
+    and 4 to one net.
+  marking: Z3M derived from Z3y for Z0103yN 5AA4, table 9, where y is M. C163595 photo
+    https://rs.jlcpcb.com/smt-static/inner/image/component/8821303013118173184-C163595/C163595-%E7%99%BD.jpg
+    shows the tab and branding. Use code alone, omit variable codes. Alignment illustrative.
+  model_reference: KiCad SOT-223 7 × 6.5 × 1.7 mm, tab to right, three leads to left.
+    Generic lead geometry and finish.
+  orientation: With leads down, A1 at left, A2 centre, G right. Tab 4 internally common
+    with A2. KiCad hides its A4 label and stacks the pin on A2.
+  package_reference: Z0103MN, 5AA4 tape and reel. M is 600 V, N is the SOT-223 package.
+    Z0103NN is the 800 V type.
+electrical:
+  gate_trigger_current: 3 mA maximum in quadrants I, II, III and 5 mA in IV at 25
+    °C
+  holding_current: 7 mA maximum at 25 °C
+  junction_temperature: −40 to +125 °C
+  repetitive_peak_voltage: 600 V. Voltage code M per ST p. 6. Disregard the conflicting
+    800 V distributor field.
+  rms_current: 1 A with tab at 90 °C under the stated sine-wave conditions
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-223
+  symbol: Triac_Thyristor:Z0103MN
+lcsc_search: Z0103MN5AA4
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: Z0103MN5AA4
+name_proper: ST Z0103MN5AA4 600 V 1 A sensitive-gate TRIAC, SOT-223
+name_readable: ST Z0103MN5AA4 600 V 1 A sensitive-gate TRIAC, SOT-223
+name_readable_override: ST Z0103MN5AA4 600 V 1 A sensitive-gate TRIAC, SOT-223
+name_short: ST Z0103MN5AA4 600 V 1 A sensitive-gate TRIAC, SOT-223
+part_number_jlcpcb: C163595
+part_number_manufacturer: Z0103MN5AA4
+pins:
+  pin_1:
+    name: A1
+    number: '1'
+    type: passive
+  pin_2:
+    name: A2
+    number: '2'
+    type: passive
+  pin_3:
+    name: G
+    number: '3'
+    type: input
+  pin_4:
+    name: A2 (tab)
+    number: '4'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-Z0103MN5AA4/C163595
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: z0103mn5aa4
+taxonomy_2: triac
+taxonomy_3: sot_223
+taxonomy_4: 600_volt
+taxonomy_5: 1_amp
+taxonomy_6: 3_milliamp_gate
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_triac_sot_223_600_volt_1_amp_3_milliamp_gate_stmicroelectronics_z0103mn5aa4/working.yaml

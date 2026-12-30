@@ -1,0 +1,84 @@
+category: power_management
+category_name: Power management
+datasheet_note: Analog Devices ADP122/123. Fixed part UJ pins p. 6, order and marking
+  p. 21.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586205476682285056-C143910.pdf
+dimensions_mm:
+  height: 1
+  lead_pitch: 0.95
+  length: 2.8
+  width: 2.9
+distributors:
+- key: jlcpcb
+  part_number: C143910
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C143910
+drawing_handoff:
+  assembly: Check dropout and heat dissipation under load.
+  board_evidence: Rank 282 TFT shield. 5 V input, enable high, BYP left open as needed
+    for pin 4 NC. Verify that VCC requires 3.3 V.
+  dimensions: 2.8 × 2.9 mm nominal span. Lead pitch 0.95 mm.
+  land_pattern: Thin SOT, Vin and Vout adjacent across the body.
+  marking: LEF per Analog Devices p. 21 and JLCPCB C143910. No variable symbols.
+  model_reference: KiCad TSOT-23-5 with representative 1 mm height.
+  orientation: VIN at pin 1, EN at 3.
+  package_reference: UJ-5 thin SOT.
+electrical:
+  input_voltage: 2.3 to 5.5 V subject to dropout
+  output_current: 300 mA maximum, thermally limited
+  output_voltage: 3.3 V fixed
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_tsot_23_5_analog_devices_adp122aujz_3_3_r7
+lcsc_search: ADP122AUJZ-3.3-R7
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: ADP122AUJZ-3.3-R7
+name_proper: Analog Devices ADP122AUJZ-3.3-R7 300 mA linear regulator, TSOT-23-5
+name_readable: Analog Devices ADP122AUJZ-3.3-R7 300 mA linear regulator, TSOT-23-5
+name_readable_override: Analog Devices ADP122AUJZ-3.3-R7 300 mA linear regulator,
+  TSOT-23-5
+name_short: Analog Devices ADP122AUJZ-3.3-R7 300 mA linear regulator, TSOT-23-5
+part_number_jlcpcb: C143910
+part_number_manufacturer: ADP122AUJZ-3.3-R7
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VOUT
+    number: '5'
+    type: power_out
+product_url: https://jlcpcb.com/partdetail/AnalogDevices-ADP122AUJZ_3_3R7/C143910
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: adp122aujz_3_3_r7
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: tsot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_tsot_23_5_analog_devices_adp122aujz_3_3_r7/working.yaml

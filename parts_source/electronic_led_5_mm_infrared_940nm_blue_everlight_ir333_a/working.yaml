@@ -1,0 +1,89 @@
+category: led
+category_name: LED
+datasheet_note: Everlight DIR-0000930 V5 pp.1–3. Adafruit TV-B-Gone v1.2 parts list
+  specifies IR333-A for LED2 and LED3. See evidence/735/guides.json.
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5972/IR333-A_Ver5_12-19-16.pdf
+dimensions_mm:
+  body_height: 8.6
+  cathode_length_min: 25.4
+  flange_diameter: 5.9
+  flange_height: 1.0
+  height: 35.0
+  lead_pitch: 2.54
+  lead_thickness: 0.5
+  lead_width: 0.5
+  length: 5.45
+  lens_diameter: 5.0
+  width: 5.9
+distributors: []
+drawing_handoff:
+  assembly: Form and trim for edge emission across existing 1.651 × 5.08 lands. Keep
+    original board lands. Verify polarity, pulse duration, duty, current limiting
+    and infrared exposure.
+  board_evidence: Adafruit TV-B-Gone tvbgone3 PCB v1.2 LED2 and LED3 narrow pair.
+    Guide specifies IR333-A. Map A and A2 to 1 VCC, K and K2 to 2 individual driver.
+    Overlapping top and bottom lands on 2.54 centres. Binary EAGLE identity unchecked.
+  dimensions: 5 mm dome, 5.9 flange with flat at cathode, 8.6 overall body height.
+    Model uses minimum 25.4 mm cathode and 1 mm lead difference. Approximate flat
+    depth.
+  land_pattern: Generic upright pair of 0.95 mm plated drills at 2.54 pitch for 0.5
+    square leads. No manufacturer PCB pattern given.
+  marking: Unprinted blue lens per DigiKey image and p.2. Distinguish polarity by
+    flange flat and lead length.
+  model_reference: Straight untrimmed leads and dome per p.2. Die cup schematic. Lead
+    bends and installed orientation depend on kit assembly.
+  orientation: Manufacturer numbering 1 long anode left, 2 short cathode right adjacent
+    to flat. Opposite numbering to KiCad Device:LED.
+  package_reference: Everlight p.2 5 mm T-1¾ through-hole emitter, blue plastic. 2θ½
+    20° at 20 mA.
+electrical:
+  continuous_current_max_ma_at_25c: 100
+  forward_voltage_max_v_at_20ma: 1.5
+  forward_voltage_typ_v_at_20ma: 1.2
+  material: GaAlAs
+  peak_current: 1 A maximum at ≤100 µs, ≤1% duty
+  peak_wavelength_nm: 940
+  radiant_intensity_typ_mw_per_sr_at_20ma: 20
+  reverse_voltage_max_v: 5
+  view_angle_deg: 20
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_5_mm_infrared_940nm_blue_everlight_ir333_a
+  symbol: OOMP_Custom:electronic_led_5_mm_infrared_940nm_blue_everlight_ir333_a
+lcsc_search: 5mm led
+manufacturer: Everlight
+manufacturers:
+- manufacturer: Everlight
+  part_number: IR333-A
+name_proper: Everlight IR333-A 940 nm infrared LED, 5 mm blue lens, 20°
+name_readable: Everlight IR333-A 940 nm infrared LED, 5 mm blue lens, 20°
+name_readable_override: Everlight IR333-A 940 nm infrared LED, 5 mm blue lens, 20°
+name_short: Everlight IR333-A 940 nm infrared LED, 5 mm blue lens, 20°
+part_number_manufacturer: IR333-A
+pins:
+  pin_1:
+    name: A
+    number: '1'
+    type: passive
+  pin_2:
+    name: K
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/everlight-electronics-co-ltd/IR333-A/2675571
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: everlight
+taxonomy_15: ir333_a
+taxonomy_2: led
+taxonomy_3: 5_mm
+taxonomy_4: infrared
+taxonomy_5: 940nm_blue
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_5_mm_infrared_940nm_blue_everlight_ir333_a/working.yaml

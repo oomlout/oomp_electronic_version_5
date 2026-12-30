@@ -1,0 +1,97 @@
+category: power_management
+category_name: Power management
+datasheet_note: Exar SPX29300/01/02 Rev. 2.2.0, Fig. 3 p. 4, order p. 5 and five-lead
+  BA pp. 8–9. MaxLinear listing C9013.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586173718208909313-C9013.pdf
+dimensions_mm:
+  body_depth: 9.25
+  height: 4.42
+  lead_pitch: 1.7
+  length: 10
+  width: 15
+distributors:
+- key: jlcpcb
+  part_number: C9013
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C9013
+drawing_handoff:
+  assembly: Verify thermal copper, regulator stability and divider values. Do not
+    fit the fixed-output or flag version.
+  board_evidence: Rank 217 SPX29302 has EN, VRAW, GND, output, ADJUST and GND tab.
+    Original 1 × 3.4 mm lands on 1.7 mm centres, 10.414 × 9.525 mm tab. Rotate to
+    align.
+  dimensions: 15 mm span, 10 mm wide, 9.25 mm body depth, 4.42 mm high, leads on 1.70
+    mm centres.
+  land_pattern: KiCad TO-263-5 TabPin6 uses 4.6 × 1.1 mm lands and 9.4 × 10.8 mm tab
+    copper. Confirm ground tab on the sourced revision before fabrication.
+  marking: C9013 views 1 and 3 show Sipex branding and a faint 29302T5 line consistent
+    with Fig. 3 SPX29302T5. Use the common 29302T5 portion only. Omit logo, uncertain
+    prefix and trace data.
+  model_reference: Drawing-based D²PAK, leads toward reader. Approximate bends, draft
+    and mould dimple from C9013.
+  orientation: EN on left with leads toward reader. KiCad footprint has leads to left.
+  package_reference: Five formed leads and a grounded thermal tab. Pin 6 is a CAD
+    assignment for the tab.
+electrical:
+  dropout_voltage: 600 mV typical at 3 A
+  output_current: 3 A with adequate cooling
+  output_voltage: Adjustable from 1.25 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:TO-263-5_TabPin6
+  symbol: OOMP_Custom:electronic_ic_power_management_low_dropout_regulator_to_263_5_maxlinear_spx29302t5_l_tr
+lcsc_search: SPX29302T5-L/TR
+manufacturer: MaxLinear
+manufacturers:
+- manufacturer: MaxLinear
+  part_number: SPX29302T5-L/TR
+name_proper: MaxLinear SPX29302T5-L/TR 3 A adjustable low-dropout regulator, TO-263-5
+name_readable: MaxLinear SPX29302T5-L/TR 3 A adjustable low-dropout regulator, TO-263-5
+name_readable_override: MaxLinear SPX29302T5-L/TR 3 A adjustable low-dropout regulator,
+  TO-263-5
+name_short: MaxLinear SPX29302T5-L/TR 3 A adjustable low-dropout regulator, TO-263-5
+part_number_jlcpcb: C9013
+part_number_manufacturer: SPX29302T5-L/TR
+pins:
+  pin_1:
+    name: EN
+    number: '1'
+    type: input
+  pin_2:
+    name: VIN
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: VOUT
+    number: '4'
+    type: power_out
+  pin_5:
+    name: ADJ
+    number: '5'
+    type: input
+  pin_6:
+    name: GND_TAB
+    number: '6'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/MaxLinear-SPX29302T5_LTR/C9013
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxlinear
+taxonomy_15: spx29302t5_l_tr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: low_dropout_regulator
+taxonomy_5: to_263_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_low_dropout_regulator_to_263_5_maxlinear_spx29302t5_l_tr/working.yaml

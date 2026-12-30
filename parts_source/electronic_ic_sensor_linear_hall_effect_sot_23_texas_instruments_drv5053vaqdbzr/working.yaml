@@ -1,0 +1,93 @@
+category: ic
+category_name: IC
+datasheet_note: TI DRV5053 ZHCSCR6D, February 2023 Chinese edition. DBZ pinout p.
+  3, operating ratings pp. 4–6, field sign p. 9, package options and marking p. 18
+  (9 Nov 2025 addendum), DBZ0003A pp. 22–24.
+datasheet_url: https://www.ti.com/cn/lit/ds/symlink/drv5053.pdf
+dimensions_mm:
+  height: 1.12
+  lead_span: 2.37
+  length: 2.92
+  terminal_pitch: 0.95
+  width: 1.3
+distributors:
+- key: jlcpcb
+  part_number: C962159
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C962159
+drawing_handoff:
+  assembly: Pin 1 to supply with ≥10 nF ceramic bypass to pin 3. Check magnetic axis,
+    polarity and ADC range before use.
+  board_evidence: Rank 24. All 64 sensors on the imaging tile have the DBZ signal
+    sequence, 3.3 V supply and 2.1 mm row spacing. Rotate the legacy lands clockwise
+    by 90° to match KiCad. SparkFun lists 64 DRV5053VA sensors at −90 mV/mT at https://www.sparkfun.com/sparkfun-magnetic-imaging-tile-8x8.html
+    . Commercial grade and reel size are catalogue selections.
+  dimensions: Body 2.80–3.04 × 1.20–1.40 mm, height 1.12 mm maximum. Lead span 2.10–2.64
+    mm.
+  land_pattern: KiCad SOT-23 at 0.95 mm pitch. TI p. 23 shows 1.30 × 0.60 mm lands
+    with 2.10 mm row spacing.
+  marking: TI package addendum p. 18 lists (+ALVA, 1M42) for DRV5053VAQDBZR. Show
+    only 1M42 as one option. No extra factory, date or lot data. Orientation illustrative.
+  model_reference: KiCad SOT-23 envelope 2.50 × 3.00 mm. Scale height to DBZ limit
+    1.12 mm. Pin dot illustrative.
+  orientation: Top view. With two leads at left, 1 upper left VCC, 2 lower left OUT,
+    3 right GND. Magnetic axis normal to the package.
+  package_reference: DBZ three-pin SOT-23 large reel of 3000. Commercial VAQ part.
+    LPG has different numbering.
+electrical:
+  bandwidth: 20 kHz typical
+  operating_temperature: −40 to +125 °C
+  output: Analog, 1.02 V typical at zero field, 0.2–1.8 V typical saturation
+  sensitivity: −90 mV/mT typical at 3.3 V (−140 to −45)
+  supply: 2.5–38 V
+  supply_current: 2.7 mA typical at 25 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: OOMP_Custom:electronic_ic_sensor_linear_hall_effect_sot_23_texas_instruments_drv5053vaqdbzr
+lcsc_search: DRV5053VAQDBZR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: DRV5053VAQDBZR
+name_proper: Texas Instruments DRV5053VAQDBZR bipolar linear Hall sensor, −90 mV/mT,
+  SOT-23
+name_readable: Texas Instruments DRV5053VAQDBZR bipolar linear Hall sensor, −90 mV/mT,
+  SOT-23
+name_readable_override: Texas Instruments DRV5053VAQDBZR bipolar linear Hall sensor,
+  −90 mV/mT, SOT-23
+name_short: Texas Instruments DRV5053VAQDBZR bipolar linear Hall sensor, −90 mV/mT,
+  SOT-23
+part_number_jlcpcb: C962159
+part_number_manufacturer: DRV5053VAQDBZR
+pins:
+  pin_1:
+    name: VCC
+    number: '1'
+    type: power_in
+  pin_2:
+    name: OUT
+    number: '2'
+    type: output
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-DRV5053VAQDBZR/C962159
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: drv5053vaqdbzr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: linear_hall_effect
+taxonomy_5: sot_23
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_linear_hall_effect_sot_23_texas_instruments_drv5053vaqdbzr/working.yaml

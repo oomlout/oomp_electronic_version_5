@@ -1,0 +1,262 @@
+category: amplifier
+category_name: Amplifier
+datasheet_note: Maxim MAX9744 Rev 1 via ADI pp. 1–2, 12–13, 23, 26–27. ADI 21-0144
+  Rev Y and LCSC C2690367 order photo in queue/301_600/evidence/579/.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX9744.pdf
+dimensions_mm:
+  exposed_pad_length: 4.7
+  exposed_pad_width: 4.7
+  height: 0.75
+  lead_pitch: 0.5
+  length: 7.0
+  maximum_height: 0.8
+  width: 7.0
+distributors:
+- key: jlcpcb
+  part_number: C2690367
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2690367
+drawing_handoff:
+  assembly: Keep PVDD separate from logic VDD. Bond 45 to PGND, check thermal vias
+    and single point ground join. Verify supply bypass, four 0.1 µF bootstrap caps,
+    BIAS 2.2 µF and mode straps. Neither speaker terminal goes to ground.
+  board_evidence: Adafruit amplifier U1 TQFN44_7MM. Board lands 1.05 × 0.25 on 6.95
+    centres and THERMAL 4.70 square grounded. 4/5/29/30 on board VDD are chip PVDD.
+    6/10/21/28 are 3.3 V. 23 open. Bridge pairs 2–3, 41–42, 31–32 and 36–37 share
+    nets within each pair.
+  dimensions: 21-0144 Rev Y p. 3 T4477+3. Body 7.00 ±0.10 square, height 0.70–0.80,
+    pitch 0.50, terminals 0.25 × 0.55 nominal. Exposed pad 4.70 ±0.15 square.
+  land_pattern: KiCad lands 1.025 × 0.25 on 6.725 centres, pitch 0.50. EP 45 is 4.70
+    square. Verify thermal relief and paste coverage.
+  marking: C2690367 front reads MAX9744 above ETH with lower-left plus. Keep two fixed
+    lines. Omit stylized brand, plus and variable codes. Line alignment approximate.
+  model_reference: KiCad TQFN-44 single 4.70 square exposed pad, 7 × 7 × 0.75 STEP.
+    Checked top corner recess and measured bounds.
+  orientation: Pin 1 BOOTL+ upper left in KiCad with index at −2.5, +2.5 in display
+    coordinates. Lower left on board. Pin 23 NC and centre pad 45 to PGND.
+  package_reference: MAX9744ETH+ T4477-3 pp. 1 and 27. LCSC C2690367 lists +T packing.
+    Placement specifies the family.
+electrical:
+  control: 64-step analog or I²C volume. MUTE high and SHDN low are active.
+  output: Stereo bridged Class D. Check load, supply, distortion and thermal conditions
+    for 20 W operation.
+  supply: PVDD 4.5–14 V. VDD 2.7–3.6 V in electrical table p. 2, 3–3.6 V in block
+    diagram. Board uses 3.3 V.
+  temperature: −40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:TQFN-44-1EP_7x7mm_P0.5mm_EP4.7x4.7mm
+  symbol: OOMP_Custom:electronic_ic_amplifier_stereo_class_d_tqfn_44_ep_analog_devices_max9744eth_t
+lcsc_search: MAX9744ETH+T
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: MAX9744ETH+T
+name_proper: Analog Devices MAX9744ETH+T stereo Class D speaker amplifier TQFN-44
+  EP
+name_readable: Analog Devices MAX9744ETH+T stereo Class D speaker amplifier TQFN-44
+  EP
+name_readable_override: Analog Devices MAX9744ETH+T stereo Class D speaker amplifier
+  TQFN-44 EP
+name_short: Analog Devices MAX9744ETH+T stereo Class D speaker amplifier TQFN-44 EP
+part_number_jlcpcb: C2690367
+part_number_manufacturer: MAX9744ETH+T
+pins:
+  pin_1:
+    name: BOOTL+
+    number: '1'
+    type: passive
+  pin_10:
+    name: VDD
+    number: '10'
+    type: power_in
+  pin_11:
+    name: GND
+    number: '11'
+    type: power_in
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: ADDR1
+    number: '13'
+    type: input
+  pin_14:
+    name: ADDR2
+    number: '14'
+    type: input
+  pin_15:
+    name: GND
+    number: '15'
+    type: power_in
+  pin_16:
+    name: INL
+    number: '16'
+    type: input
+  pin_17:
+    name: FBL
+    number: '17'
+    type: passive
+  pin_18:
+    name: FBR
+    number: '18'
+    type: passive
+  pin_19:
+    name: INR
+    number: '19'
+    type: input
+  pin_2:
+    name: OUTL+
+    number: '2'
+    type: output
+  pin_20:
+    name: BIAS
+    number: '20'
+    type: passive
+  pin_21:
+    name: VDD
+    number: '21'
+    type: power_in
+  pin_22:
+    name: ~{SHDN}
+    number: '22'
+    type: input
+  pin_23:
+    name: NC
+    number: '23'
+    type: no_connect
+  pin_24:
+    name: MUTE
+    number: '24'
+    type: input
+  pin_25:
+    name: SYNC
+    number: '25'
+    type: input
+  pin_26:
+    name: SYNCOUT
+    number: '26'
+    type: output
+  pin_27:
+    name: GND
+    number: '27'
+    type: power_in
+  pin_28:
+    name: VDD
+    number: '28'
+    type: power_in
+  pin_29:
+    name: PVDD
+    number: '29'
+    type: power_in
+  pin_3:
+    name: OUTL+
+    number: '3'
+    type: output
+  pin_30:
+    name: PVDD
+    number: '30'
+    type: power_in
+  pin_31:
+    name: OUTR+
+    number: '31'
+    type: output
+  pin_32:
+    name: OUTR+
+    number: '32'
+    type: output
+  pin_33:
+    name: BOOTR+
+    number: '33'
+    type: passive
+  pin_34:
+    name: PGND
+    number: '34'
+    type: power_in
+  pin_35:
+    name: PGND
+    number: '35'
+    type: power_in
+  pin_36:
+    name: OUTR-
+    number: '36'
+    type: output
+  pin_37:
+    name: OUTR-
+    number: '37'
+    type: output
+  pin_38:
+    name: BOOTR-
+    number: '38'
+    type: passive
+  pin_39:
+    name: PGND
+    number: '39'
+    type: power_in
+  pin_4:
+    name: PVDD
+    number: '4'
+    type: power_in
+  pin_40:
+    name: BOOTL-
+    number: '40'
+    type: passive
+  pin_41:
+    name: OUTL-
+    number: '41'
+    type: output
+  pin_42:
+    name: OUTL-
+    number: '42'
+    type: output
+  pin_43:
+    name: PGND
+    number: '43'
+    type: power_in
+  pin_44:
+    name: PGND
+    number: '44'
+    type: power_in
+  pin_45:
+    name: EP
+    number: '45'
+    type: power_in
+  pin_5:
+    name: PVDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VDD
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: SDA/VOL
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: SCLK/PWM
+    number: '9'
+    type: input
+product_url: https://www.lcsc.com/product-detail/C2690367.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: max9744eth_t
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: stereo_class_d
+taxonomy_5: tqfn_44_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_amplifier_stereo_class_d_tqfn_44_ep_analog_devices_max9744eth_t/working.yaml

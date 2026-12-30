@@ -1,0 +1,102 @@
+category: ic
+category_name: IC
+datasheet_note: onsemi FIN1017/D Rev. 3 pp. 1–2 and 6–7. FIN1017MX tape and reel,
+  marked obsolete on p. 1 and by DigiKey. DigiKey datasheet link labels another device,
+  use the saved onsemi PDF.
+datasheet_url: https://www.onsemi.com/pdf/datasheet/fin1017-d.pdf
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  maximum_height: 1.75
+  overall_width_across_leads: 6.0
+  width: 3.9
+distributors: []
+drawing_handoff:
+  assembly: Check PPS differential polarity and receiver termination. Verify sourcing
+    of obsolete part and review alternate devices separately.
+  board_evidence: SparkFun MicroMod ZED-F9P function board U9 IC-16701. 1 on 3.3 V,
+    2 PPS, 4 GND, 7/8 PPS_DIFF_P/N. NC pads isolated. Rotate original clockwise for
+    KiCad.
+  dimensions: 4.90 × 3.90 ±0.10 body. Span 6.00 ±0.20. Pitch 1.27. Height 1.75 max.
+  land_pattern: Case 751EB recommends 1.75 × 0.65 at ±2.80, SparkFun 1.20 × 0.60 at
+    ±2.80, KiCad 1.95 × 0.60 at ±2.475. Check stencil, toe extension and spacing.
+  marking: Per marking diagram p. 1 use FIN over 1017 below variable line. Rotate
+    clockwise from dot lower left. DigiKey picture generic, omit plant, date and lot.
+  model_reference: KiCad narrow SOIC-8 model with dot and standard lead form. Check
+    bevel option on actual specimens.
+  orientation: Pin map p. 1. Pin 1 VCC upper left, 7 DOUT+ and 8 DOUT− at upper right.
+    Leave 3, 5 and 6 open.
+  package_reference: SOIC8 case 751EB issue A. MS-012 AA. No exposed pad.
+electrical:
+  function: DIN high drives DOUT+ high and DOUT− low. Open input behaves as low.
+  input: LVTTL
+  output: LVDS, 350 mV typical differential swing
+  status: Obsolete
+  supply_voltage: 3.0 to 3.6 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_interface_lvds_driver_soic_8_onsemi_fin1017mx
+lcsc_search: FIN1017MX
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: FIN1017MX
+name_proper: onsemi FIN1017MX 3.3 V single LVDS differential driver, SOIC-8
+name_readable: onsemi FIN1017MX 3.3 V single LVDS differential driver, SOIC-8
+name_readable_override: onsemi FIN1017MX 3.3 V single LVDS differential driver, SOIC-8
+name_short: onsemi FIN1017MX 3.3 V single LVDS differential driver, SOIC-8
+part_number_manufacturer: FIN1017MX
+pins:
+  pin_1:
+    name: VCC
+    number: '1'
+    type: power_in
+  pin_2:
+    name: DIN
+    number: '2'
+    type: input
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: NC
+    number: '6'
+    type: no_connect
+  pin_7:
+    name: DOUT+
+    number: '7'
+    type: output
+  pin_8:
+    name: DOUT-
+    number: '8'
+    type: output
+product_url: https://www.digikey.com/en/products/detail/onsemi/FIN1017MX/1056257
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: fin1017mx
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: lvds_driver
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_lvds_driver_soic_8_onsemi_fin1017mx/working.yaml

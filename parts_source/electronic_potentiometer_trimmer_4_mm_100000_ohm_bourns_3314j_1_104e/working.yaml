@@ -1,0 +1,87 @@
+category: other
+category_name: Other
+datasheet_note: Bourns 3314 Rev 07/24 pp. 1–2, 4, 6. J hooks, -1 single slot, E embossed
+  tape 500 per 7 inch reel. Exclude cross slot -2, reverse markings and gull wing.
+datasheet_url: https://www.bourns.com/docs/Product-Datasheets/3314.pdf
+dimensions_mm:
+  body_width: 4.5
+  height: 2.55
+  lead_pitch: 2.35
+  length: 4.5
+  slot_depth: 0.51
+  width: 5.0
+distributors: []
+drawing_handoff:
+  assembly: Check end overlap and wetting before reuse. Verify contrast voltage decreases
+    clockwise. Use corrected end spacing on new boards.
+  board_evidence: Adafruit I2C SPI LCD STEMMA Backpack R2 exact value. 1 at 5 V, 2
+    CONTRAST, 3 grounded. Wiper land matches. Ends 1.30 x 1.778 at (1.492,1.883) and
+    (-1.556,1.927), span 3.048 vs recommended 2.30.
+  dimensions: 4.5 mm square housing, 5.0 over J leads, 2.55 tall. Terminal widths
+    0.80 and 1.30. Adjustment slot 2.45 x 0.51 x 0.51.
+  land_pattern: P. 1 pads centred at (1.15,2), (0,-2), (-1.15,2). Ends 1.30 x 2, wiper
+    2 square. KiCad Potentiometer_Bourns_3314J_Vertical swaps ends after 180 degree
+    rotation. Use custom.
+  marking: P. 2 specifies resistance code. P. 6 confirms 104 for 100000 ohms. Lower
+    left position illustrative from p. 1 family image. Omit brand graphic and variable
+    date code.
+  model_reference: Drawing pp. 1–2. Single slot with circular recesses. KiCad 3314J
+    STEP confirms 4.5 x 5 and single slot, its wiper is at bottom. Formed leads, lid
+    clips, materials and index marks illustrative.
+  orientation: P. 1 top view. Wiper 2 at top, 3 lower left, 1 lower right. Clockwise
+    moves toward 3 per p. 4.
+  package_reference: 3314J-1 standard top marking. MSL 1.
+electrical:
+  adjustment: 210° electrical, 240° mechanical
+  power: 0.25 W at 70 °C derate to zero at 125 °C
+  resistance_ohm: 100000
+  temperature: −55 to +125 °C
+  temperature_coefficient: ±100 ppm/°C
+  tolerance: ±20%
+  voltage: 300 V family limit subject to power derating
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_potentiometer_trimmer_4_mm_100000_ohm_bourns_3314j_1_104e
+  symbol: Device:R_Potentiometer
+lcsc_search: 3314J-1-104E
+manufacturer: Bourns
+manufacturers:
+- manufacturer: Bourns
+  part_number: 3314J-1-104E
+name_proper: Bourns 3314J-1-104E 100 kΩ single-turn cermet trimmer, top adjustment
+name_readable: Bourns 3314J-1-104E 100 kΩ single-turn cermet trimmer, top adjustment
+name_readable_override: Bourns 3314J-1-104E 100 kΩ single-turn cermet trimmer, top
+  adjustment
+name_short: Bourns 3314J-1-104E 100 kΩ single-turn cermet trimmer, top adjustment
+part_number_manufacturer: 3314J-1-104E
+pins:
+  pin_1:
+    name: CCW
+    number: '1'
+    type: passive
+  pin_2:
+    name: Wiper
+    number: '2'
+    type: passive
+  pin_3:
+    name: CW
+    number: '3'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/bourns-inc/3314J-1-104E/86669
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: bourns
+taxonomy_15: 3314j_1_104e
+taxonomy_2: potentiometer
+taxonomy_3: trimmer
+taxonomy_4: 4_mm
+taxonomy_5: 100000_ohm
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_potentiometer_trimmer_4_mm_100000_ohm_bourns_3314j_1_104e/working.yaml

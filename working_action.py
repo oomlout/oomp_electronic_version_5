@@ -1,9 +1,16 @@
 import copy
 
 import argparse
+import os
 from pathlib import Path
 import re
 import traceback
+
+
+def defer_render_action(action):
+    # Keep the saved recipe usable by the separate render process.
+    return (os.environ.get('_OOMP_DEFER_3D') == '1' and
+            Path(str(action.get('file_python', ''))).name == 'mat_render_action.py')
 
 
 def _verified_redirect(folder):
@@ -20,11 +27,11 @@ def _verified_redirect(folder):
     return target.parent == root and (target / 'working.yaml').is_file()
 
 
-def run_checked_folders(directory, **kwargs):
+def run_checked_folders(directory, on_part_complete=None, **kwargs):
     """Retain Roboclick's ordered modes and report each folder's outcome."""
     import oomlout_roboclick as robo
     root = Path(directory)
-    from kicad_agents.run_error_report import PartBuildFailures, append_run_summary, cad_review
+    from kicad_agents.run_error_report import CheckpointFailure, PartBuildFailures, append_run_summary, cad_review
     failures, aliases, completed, reviews, skipped = [], [], [], [], []
     if kwargs.get('recursive_threaded'):
         print('Checked execution uses the serial runner to preserve failure reporting.')
@@ -52,6 +59,8 @@ def run_checked_folders(directory, **kwargs):
                 def capture_action(**action_kwargs):
                     nonlocal action
                     action = action_kwargs.get('action') or {}
+                    if defer_render_action(action):
+                        return ""
                     return original_run_action(**action_kwargs)
                 robo.run_action = capture_action
                 try:
@@ -78,6 +87,13 @@ def run_checked_folders(directory, **kwargs):
             failures.append({'id': folder.name, 'mode': job.get('mode', ''),
                              'script': action.get('file_python', ''), 'action': action.get('command', ''),
                              'reason': str(error)})
+            continue
+        if on_part_complete and not expected_stop:
+            try:
+                on_part_complete(folder.name)
+            except Exception as error:
+                summary = append_run_summary('working_action', completed, failures, aliases, reviews, skipped)
+                raise CheckpointFailure(folder.name, summary, error) from error
     summary = append_run_summary('working_action', completed, failures, aliases, reviews, skipped)
     if failures:
         raise PartBuildFailures(summary['totals']['failed'], summary)
@@ -87,7 +103,7 @@ def run_checked_folders(directory, **kwargs):
 #  export to working_parts.csvhe best letrence_ doside of the board
 #  run this script
 
-def main(**kwargs):
+def main(on_part_complete=None, **kwargs):
     import oomlout_roboclick
     import working_oomp
 
@@ -131,7 +147,7 @@ def main(**kwargs):
         run_kwargs.setdefault("recursive_threaded", False)
         run_kwargs.setdefault("threaded_subprocess_actions", False)
         directory = run_kwargs.pop('directory')
-        return run_checked_folders(directory, **run_kwargs)
+        return run_checked_folders(directory, on_part_complete=on_part_complete, **run_kwargs)
 
     
 

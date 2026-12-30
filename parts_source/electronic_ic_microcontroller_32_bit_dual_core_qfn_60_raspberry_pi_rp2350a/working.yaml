@@ -1,0 +1,314 @@
+category: mcu
+category_name: MCU
+datasheet_note: Raspberry Pi RP2350 datasheet sections 1.2.1.1, 14.1, 14.4 pp. 16-18,
+  1328-1329, 1332. SparkFun Thing Plus RP2350 photograph in queue/301_600/evidence/475/photo.jpg.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756406112067297280-C42415655.pdf
+dimensions_mm:
+  exposed_pad_length: 3.4
+  exposed_pad_width: 3.4
+  height: 0.85
+  lead_pitch: 0.4
+  length: 7.0
+  maximum_height: 0.9
+  width: 7.0
+distributors: []
+drawing_handoff:
+  assembly: Ground paddle, check VREG loop and bypassing, external boot storage and
+    QSPI routing.
+  board_evidence: SparkFun Thing Plus U1 IC-21276. EPAD to 61 and 47 to ground, 48
+    to L1.2, 50 to 1.1 V, 51/52 USB D-/D+, 35-37 and 43 to wireless. Source ADC_IOVDD
+    and VREG_GND correspond to ADC_AVDD and VREG_PGND.
+  dimensions: 7 mm square, 0.80 to 0.90 high, leads 0.40 x 0.18 mm nominal at 0.40
+    pitch, exposed pad 3.40 +/-0.05 square.
+  land_pattern: Figure 144 recommends 0.875 x 0.20 at 3.4375 offset. KiCad 0.8 x 0.2
+    at 3.45, same 3.4 square paddle. Source 0.875 x 0.20 at 3.4365 with 3.5 ground.
+    Review mask and paste.
+  marking: RP2350A0 including package revision 0 per section 14.4. Omit die stepping,
+    lot, date and logos.
+  model_reference: Purpose-built QFN with 15 terminations per edge and an indexed
+    ground paddle from figure 143. Edge rounding approximate.
+  orientation: Rotate SparkFun photo clockwise for upper left pin 1 and horizontal
+    type below centre.
+  package_reference: Flashless A variant in QFN-60, figure 143.
+electrical:
+  finish: Matte tin
+  gpio: 30
+  memory: 520 kB SRAM, external flash
+  supply: IOVDD 1.8 to 3.3 V nominal, USB_OTP_VDD 3.3 V nominal
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm
+  symbol: MCU_RaspberryPi:RP2350A
+lcsc_search: RP2350A
+manufacturer: Raspberry Pi
+manufacturers:
+- manufacturer: Raspberry Pi
+  part_number: RP2350A
+name_proper: Raspberry Pi RP2350A dual-core MCU, QFN-60
+name_readable: Raspberry Pi RP2350A dual-core MCU, QFN-60
+name_readable_override: Raspberry Pi RP2350A dual-core MCU, QFN-60
+name_short: Raspberry Pi RP2350A dual-core MCU, QFN-60
+part_number_manufacturer: RP2350A
+pins:
+  pin_1:
+    name: IOVDD
+    number: '1'
+    type: power_in
+  pin_10:
+    name: GPIO7
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: IOVDD
+    number: '11'
+    type: power_in
+  pin_12:
+    name: GPIO8
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: GPIO9
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: GPIO10
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: GPIO11
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: GPIO12
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: GPIO13
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: GPIO14
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: GPIO15
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: GPIO0
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: IOVDD
+    number: '20'
+    type: power_in
+  pin_21:
+    name: XIN
+    number: '21'
+    type: input
+  pin_22:
+    name: XOUT
+    number: '22'
+    type: output
+  pin_23:
+    name: DVDD
+    number: '23'
+    type: power_in
+  pin_24:
+    name: SWCLK
+    number: '24'
+    type: input
+  pin_25:
+    name: SWDIO
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: RUN
+    number: '26'
+    type: input
+  pin_27:
+    name: GPIO16
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: GPIO17
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: GPIO18
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: GPIO1
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: IOVDD
+    number: '30'
+    type: power_in
+  pin_31:
+    name: GPIO19
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: GPIO20
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: GPIO21
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: GPIO22
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: GPIO23
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: GPIO24
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: GPIO25
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: IOVDD
+    number: '38'
+    type: power_in
+  pin_39:
+    name: DVDD
+    number: '39'
+    type: power_in
+  pin_4:
+    name: GPIO2
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: GPIO26/ADC0
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: GPIO27/ADC1
+    number: '41'
+    type: bidirectional
+  pin_42:
+    name: GPIO28/ADC2
+    number: '42'
+    type: bidirectional
+  pin_43:
+    name: GPIO29/ADC3
+    number: '43'
+    type: bidirectional
+  pin_44:
+    name: ADC_AVDD
+    number: '44'
+    type: power_in
+  pin_45:
+    name: IOVDD
+    number: '45'
+    type: power_in
+  pin_46:
+    name: VREG_AVDD
+    number: '46'
+    type: power_in
+  pin_47:
+    name: VREG_PGND
+    number: '47'
+    type: power_in
+  pin_48:
+    name: VREG_LX
+    number: '48'
+    type: output
+  pin_49:
+    name: VREG_VIN
+    number: '49'
+    type: power_in
+  pin_5:
+    name: GPIO3
+    number: '5'
+    type: bidirectional
+  pin_50:
+    name: VREG_FB
+    number: '50'
+    type: input
+  pin_51:
+    name: USB_DM
+    number: '51'
+    type: bidirectional
+  pin_52:
+    name: USB_DP
+    number: '52'
+    type: bidirectional
+  pin_53:
+    name: USB_OTP_VDD
+    number: '53'
+    type: power_in
+  pin_54:
+    name: QSPI_IOVDD
+    number: '54'
+    type: power_in
+  pin_55:
+    name: QSPI_SD3
+    number: '55'
+    type: bidirectional
+  pin_56:
+    name: QSPI_SCLK
+    number: '56'
+    type: output
+  pin_57:
+    name: QSPI_SD0
+    number: '57'
+    type: bidirectional
+  pin_58:
+    name: QSPI_SD2
+    number: '58'
+    type: bidirectional
+  pin_59:
+    name: QSPI_SD1
+    number: '59'
+    type: bidirectional
+  pin_6:
+    name: DVDD
+    number: '6'
+    type: power_in
+  pin_60:
+    name: ~{QSPI_SS}
+    number: '60'
+    type: output
+  pin_61:
+    name: GND
+    number: '61'
+    type: power_in
+  pin_7:
+    name: GPIO4
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: GPIO5
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: GPIO6
+    number: '9'
+    type: bidirectional
+product_url: https://www.raspberrypi.com/products/rp2350/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: raspberry_pi
+taxonomy_15: rp2350a
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 32_bit_dual_core
+taxonomy_5: qfn_60
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_32_bit_dual_core_qfn_60_raspberry_pi_rp2350a/working.yaml

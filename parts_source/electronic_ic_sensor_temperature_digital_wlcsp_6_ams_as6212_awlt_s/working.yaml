@@ -1,0 +1,91 @@
+category: ic
+category_name: IC
+datasheet_note: ams DS000677 v4-00 PDF pp. 6–8, 10–11 and 34–35. S reel 500 vs L 5000,
+  identical device. Selected S for procurement.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/50e2596aa68e9e0590563229e33fd95d.pdf?productCode=C3663708
+dimensions_mm:
+  ball_diameter: 0.25
+  height: 0.6
+  length: 1.49
+  pitch: 0.4
+  width: 1.025
+distributors:
+- key: jlcpcb
+  part_number: C3663708
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C3663708
+drawing_handoff:
+  assembly: Verify address links and bus pull-ups and keep away from board heat sources.
+  board_evidence: SparkFun U2 IC-16171 B1 3.3V, A2 ALERT/ADD1, B2 ADD0 on strap jumpers.
+    Source does not specify reel.
+  dimensions: 1.490 × 1.025 × 0.600 mm. 250 µm balls, 400 µm pitch.
+  land_pattern: KiCad matches all centres. Ø0.22 lands vs source 0.25, body outline
+    differs by 0.03 × 0.075 mm. Check solder mask and paste.
+  marking: Fig. 38 AS6212 upright on lower line. Omit trace code. LCSC image cannot
+    resolve text.
+  model_reference: Parametric fig. 37 body and separate solder spheres in place of
+    fused KiCad solid. Dot and shade estimated.
+  orientation: Top left A1 dot at VSS, SCL top right, SDA lower right.
+  package_reference: WLCSP 3 columns by 2 rows, fig. 37 bottom view mirrored for PCB.
+electrical:
+  accuracy: ±0.2 °C from −10 to +65 °C
+  interface: I²C with external pull-ups, open drain SDA and ALERT
+  supply: 2.0–3.6 V from −40 to +125 °C. Minimum 1.71 V from 0 °C.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_CSP:WLCSP-6_1.46x1.1mm_Layout3x2_P0.4mm
+  symbol: OOMP_Custom:electronic_ic_sensor_temperature_digital_wlcsp_6_ams_as6212_awlt_s
+lcsc_search: AS6212-AWLT-S
+manufacturer: ams
+manufacturers:
+- manufacturer: ams
+  part_number: AS6212-AWLT-S
+name_proper: ams AS6212-AWLT-S digital I²C temperature sensor, WLCSP-6
+name_readable: ams AS6212-AWLT-S digital I²C temperature sensor, WLCSP-6
+name_readable_override: ams AS6212-AWLT-S digital I²C temperature sensor, WLCSP-6
+name_short: ams AS6212-AWLT-S digital I²C temperature sensor, WLCSP-6
+part_number_jlcpcb: C3663708
+part_number_manufacturer: AS6212-AWLT-S
+pins:
+  pin_A1:
+    name: VSS
+    number: A1
+    type: power_in
+  pin_A2:
+    name: ALERT/ADD1
+    number: A2
+    type: bidirectional
+  pin_A3:
+    name: SCL
+    number: A3
+    type: input
+  pin_B1:
+    name: VDD
+    number: B1
+    type: power_in
+  pin_B2:
+    name: ADD0
+    number: B2
+    type: input
+  pin_B3:
+    name: SDA
+    number: B3
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C3663708.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ams
+taxonomy_15: as6212_awlt_s
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: temperature_digital
+taxonomy_5: wlcsp_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_temperature_digital_wlcsp_6_ams_as6212_awlt_s/working.yaml

@@ -1,0 +1,91 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI TPS54202 pin table p. 3 and DDC ordering addendum p. 23.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps54202
+dimensions_mm:
+  height: 0.95
+  lead_pitch: 0.95
+  length: 2.8
+  width: 2.9
+distributors:
+- key: jlcpcb
+  part_number: C191884
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C191884
+drawing_handoff:
+  assembly: Check input transients against limits and use a 100 nF bootstrap capacitor
+    from BOOT to SW.
+  board_evidence: Rank 268. 24 V input and 2.6 mm land row spacing. Pin 5 open is
+    permitted per TI p. 3.
+  dimensions: 1.6 × 2.9 mm body, 0.95 mm pitch. Display span 2.8 mm and height 0.95
+    mm.
+  land_pattern: DDC thin 6-lead package.
+  marking: TI p. 23 and C191884 package view confirm 4202. Pin 1 at lower left when
+    read.
+  model_reference: KiCad TSOT-23-6 nominal envelope. Index detail and placement of
+    any lettering illustrative.
+  orientation: GND at pin 1 by the index. Count counterclockwise in top view.
+  package_reference: TSOT-23-6. DDC thin 6-lead package.
+electrical:
+  input_voltage: 4.5 to 28 V
+  output_current: 2 A subject to cooling
+  switching_frequency: 500 kHz
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:TSOT-23-6
+  symbol: Regulator_Switching:TPS54202DDC
+lcsc_search: TPS54202DDCR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS54202DDCR
+name_proper: Texas Instruments TPS54202DDCR 2 A synchronous buck converter, TSOT-23-6
+name_readable: Texas Instruments TPS54202DDCR 2 A synchronous buck converter, TSOT-23-6
+name_readable_override: Texas Instruments TPS54202DDCR 2 A synchronous buck converter,
+  TSOT-23-6
+name_short: Texas Instruments TPS54202DDCR 2 A synchronous buck converter, TSOT-23-6
+part_number_jlcpcb: C191884
+part_number_manufacturer: TPS54202DDCR
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_2:
+    name: SW
+    number: '2'
+    type: output
+  pin_3:
+    name: VIN
+    number: '3'
+    type: power_in
+  pin_4:
+    name: FB
+    number: '4'
+    type: input
+  pin_5:
+    name: EN
+    number: '5'
+    type: input
+  pin_6:
+    name: BOOT
+    number: '6'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS54202DDCR/C191884
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps54202ddcr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter
+taxonomy_5: tsot_23_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_converter_tsot_23_6_texas_instruments_tps54202ddcr/working.yaml

@@ -1,0 +1,97 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI ZHCSGF2C Rev C June 2019. DBV pins p. 4, limits p. 5, TLV74328PDBVR
+  and mark PDF p. 27, DBV0005A outline and example lands PDF pp. 33–34.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tlv743p
+dimensions_mm:
+  body_width: 1.6
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  width: 2.8
+distributors:
+- key: jlcpcb
+  part_number: C408971
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C408971
+drawing_handoff:
+  assembly: Check thermal dissipation and input headroom. Fit close input bypass and
+    a 1 µF ceramic output capacitor. Confirm effective capacitance at bias.
+  board_evidence: Guide 72. Three 2.8V rails, one fed by VPWR and two from 3.3V. Pin
+    3 tied to input and pin 4 open. Confirm order suffix and capacitor values against
+    BOM.
+  dimensions: 2.90 × 1.60 mm nominal mould, 2.80 lead span. Display height set to
+    1.45 mm maximum.
+  land_pattern: KiCad 0.95 pitch, 1.325 × 0.60 pads on 2.275 row centres. Check solder
+    overlap against original 1.20 × 0.55 lands on 2.60 centres.
+  marking: 1DFT per order table PDF p. 27, fixed device identifier only. Omit date
+    and lot. Position and font illustrative.
+  model_reference: KiCad SOT-23-5 STEP with length and height adjusted to the package
+    limit. Mould and lead details illustrative.
+  orientation: KiCad top view. IN upper left, GND middle left, EN lower left, NC lower
+    right and OUT upper right. Rotate 90° counterclockwise for guide pin 1 at bottom
+    left.
+  package_reference: Five-lead SOT-23. No exposed pad. See package drawing in the
+    saved datasheet.
+electrical:
+  enable: Active high
+  input_voltage: 1.4 to 5.5 V, allow dropout above 2.8 V
+  operating_temperature: −40 to +125 °C junction
+  output_current: 300 mA
+  output_voltage: 2.8 V fixed
+  protection: Foldback current limiting and thermal shutdown
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_2_8_volt_sot_23_5_texas_instruments_tlv74328pdbvr
+lcsc_search: TLV74328PDBVR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TLV74328PDBVR
+name_proper: Texas Instruments TLV74328PDBVR 2.8 V 300 mA fixed LDO, SOT-23-5
+name_readable: Texas Instruments TLV74328PDBVR 2.8 V 300 mA fixed LDO, SOT-23-5
+name_readable_override: Texas Instruments TLV74328PDBVR 2.8 V 300 mA fixed LDO, SOT-23-5
+name_short: Texas Instruments TLV74328PDBVR 2.8 V 300 mA fixed LDO, SOT-23-5
+part_number_jlcpcb: C408971
+part_number_manufacturer: TLV74328PDBVR
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TLV74328PDBVR/C408971
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tlv74328pdbvr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_2_8_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_2_8_volt_sot_23_5_texas_instruments_tlv74328pdbvr/working.yaml

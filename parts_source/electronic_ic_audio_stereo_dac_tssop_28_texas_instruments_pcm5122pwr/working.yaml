@@ -1,0 +1,180 @@
+category: ic
+category_name: IC
+datasheet_note: TI SLAS763C pp. 5-7, package addendum 10-Nov-2025 p. 115 and mechanical
+  data p. 120. Adafruit 6421-04 overhead image in queue/301_600/evidence/474/photo.jpg.
+datasheet_url: https://www.ti.com/lit/gpn/PCM5122
+dimensions_mm:
+  body_width: 4.4
+  height: 1.1
+  lead_pitch: 0.65
+  length: 6.4
+  width: 9.7
+distributors: []
+drawing_handoff:
+  assembly: Verify straps on MODE1 and MODE2, clock source, LDOO bypass and charge
+    pump loop.
+  board_evidence: Adafruit U1. Pins 6/7 feed R4/R6, 10 DEMP via R8 and C3, C2 on 2/4,
+    3.3 V on 1 and 28 with AVDD after FB1. Pin functions mode dependent. Reel unconfirmed.
+  dimensions: Body 4.3-4.5 x 9.6-9.8 mm, lead span 6.2-6.6, height 1.20 maximum.
+  land_pattern: KiCad 1.475 x 0.4 at 5.725 spacing. Source SSOP-28N 1.57 x 0.41 at
+    5.74. Verify toe and paste.
+  marking: PCM5122 per p. 115 and photo. Omit logo and two trace lines.
+  model_reference: KiCad TSSOP-28 4.4 x 9.7 mm at 1.10 mm height, dot style approximate.
+  orientation: Rotate Adafruit photo 180 degrees for pin 1 upper left. Text runs down
+    the right side.
+  package_reference: PW 28-pin TSSOP per order table and mechanical drawing 4040064-7/G.
+    Ignore inconsistent RHB headings on p. 5.
+electrical:
+  finish: NiPdAu
+  interface: I2S, hardware straps or I2C or SPI control
+  packaging: 2000 per reel
+  supply: CPVDD 3.1-3.46 V, AVDD 3.0-3.46 V in VCOM or 3.2-3.46 V in VREF, DVDD 1.65-1.95
+    or 3.1-3.46 V
+  temperature: -25 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm
+  symbol: Audio:PCM5122PW
+lcsc_search: PCM5122PWR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: PCM5122PWR
+name_proper: Texas Instruments PCM5122PWR stereo audio DAC, 2 V RMS line output, TSSOP-28
+name_readable: Texas Instruments PCM5122PWR stereo audio DAC, 2 V RMS line output,
+  TSSOP-28
+name_readable_override: Texas Instruments PCM5122PWR stereo audio DAC, 2 V RMS line
+  output, TSSOP-28
+name_short: Texas Instruments PCM5122PWR stereo audio DAC, 2 V RMS line output, TSSOP-28
+part_number_manufacturer: PCM5122PWR
+pins:
+  pin_1:
+    name: CPVDD
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VCOM/DEMP
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: SDA/MOSI/ATT2
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: SCL/MC/ATT1
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: GPIO5/ATT0
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: GPIO4/MAST
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: GPIO3/AGNS
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: ADR2/GPIO2/DOUT
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: MODE1
+    number: '17'
+    type: input
+  pin_18:
+    name: MODE2/MS
+    number: '18'
+    type: input
+  pin_19:
+    name: GPIO6/FLT
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: CAPP
+    number: '2'
+    type: passive
+  pin_20:
+    name: SCK
+    number: '20'
+    type: input
+  pin_21:
+    name: BCK
+    number: '21'
+    type: input
+  pin_22:
+    name: DIN
+    number: '22'
+    type: input
+  pin_23:
+    name: LRCK
+    number: '23'
+    type: input
+  pin_24:
+    name: ADR1/MISO/FMT
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: XSMT
+    number: '25'
+    type: input
+  pin_26:
+    name: LDOO
+    number: '26'
+    type: power_out
+  pin_27:
+    name: DGND
+    number: '27'
+    type: power_in
+  pin_28:
+    name: DVDD
+    number: '28'
+    type: power_in
+  pin_3:
+    name: CPGND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: CAPM
+    number: '4'
+    type: passive
+  pin_5:
+    name: VNEG
+    number: '5'
+    type: power_out
+  pin_6:
+    name: OUTL
+    number: '6'
+    type: output
+  pin_7:
+    name: OUTR
+    number: '7'
+    type: output
+  pin_8:
+    name: AVDD
+    number: '8'
+    type: power_in
+  pin_9:
+    name: AGND
+    number: '9'
+    type: power_in
+product_url: https://www.ti.com/product/PCM5122
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: pcm5122pwr
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: stereo_dac
+taxonomy_5: tssop_28
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_audio_stereo_dac_tssop_28_texas_instruments_pcm5122pwr/working.yaml

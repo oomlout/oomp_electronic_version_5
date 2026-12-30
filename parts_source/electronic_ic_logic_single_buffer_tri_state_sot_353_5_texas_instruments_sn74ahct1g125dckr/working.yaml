@@ -1,0 +1,90 @@
+category: logic
+category_name: Logic
+datasheet_note: TI SN74AHCT1G125 pp. 3–5, 13, 23–24. LCSC C350557. DCKR 3000 reel,
+  smaller than DBV.
+datasheet_url: https://www.ti.com/lit/gpn/SN74AHCT1G125
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.65
+  length: 2.0
+  maximum_height: 1.1
+  overall_width_across_leads: 2.1
+  width: 1.25
+distributors:
+- key: jlcpcb
+  part_number: C350557
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C350557
+drawing_handoff:
+  assembly: Confirm switched V+ stays in operating range including battery mode. Review
+    startup sequencing, low supply behaviour and pad coverage.
+  board_evidence: Rank 941 Prop Maker Feather IC2. OE and GND grounded, A from GPIO21
+    PIXELS, Y via R19 to NeoPixel, 5 on V+.
+  dimensions: Body 1.85–2.15 × 1.1–1.4. Span 1.8–2.4, height 1.1 max.
+  land_pattern: KiCad lands 1.025 × 0.35 on 1.675 row spacing. Source 0.7 × 0.4 on
+    1.7. TI example 0.95 × 0.4 on 2.2. Check toe allowance.
+  marking: BMG is a TI p. 13 option visible on C350557 with three leads below. Omit
+    extra dots. Other lots may use 1QK, BM3, BMJ, BML or BMS.
+  model_reference: Reviewed KiCad SOT-353 model at nominal lead span and maximum height.
+  orientation: Pin 1 upper left in KiCad with three leads on left. Rotate 90° CCW
+    to EAGLE package coordinates.
+  package_reference: TI DCK0005A SC70. Tin finish on selected order.
+electrical:
+  input: TTL, VIH ≥2 V, VIL ≤0.8 V. High OE disables output.
+  output_current: ±8 mA
+  supply: 4.5 to 5.5 V
+  temperature: −40 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+  symbol: 74xGxx:74AHCT1G125
+lcsc_search: SN74AHCT1G125DCKR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: SN74AHCT1G125DCKR
+name_proper: Texas Instruments SN74AHCT1G125DCKR tri-state buffer, SC70-5
+name_readable: Texas Instruments SN74AHCT1G125DCKR tri-state buffer, SC70-5
+name_readable_override: Texas Instruments SN74AHCT1G125DCKR tri-state buffer, SC70-5
+name_short: Texas Instruments SN74AHCT1G125DCKR tri-state buffer, SC70-5
+part_number_jlcpcb: C350557
+part_number_manufacturer: SN74AHCT1G125DCKR
+pins:
+  pin_1:
+    name: ~{OE}
+    number: '1'
+    type: input
+  pin_2:
+    name: A
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: Y
+    number: '4'
+    type: tri_state
+  pin_5:
+    name: VCC
+    number: '5'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C350557.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: sn74ahct1g125dckr
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_buffer_tri_state
+taxonomy_5: sot_353_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_single_buffer_tri_state_sot_353_5_texas_instruments_sn74ahct1g125dckr/working.yaml

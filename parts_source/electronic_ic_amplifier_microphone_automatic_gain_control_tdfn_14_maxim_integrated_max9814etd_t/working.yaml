@@ -1,0 +1,140 @@
+category: amplifier
+category_name: Amplifier
+datasheet_note: ADI MAX9814 pp. 1, 7, 11–12. See queue/301_600/evidence/508 for 21-0137X
+  p. 3 package.pdf, 90-0062D footprint.pdf, LCSC C41714 photo.jpg and Adafruit 1713
+  source_photo.jpg.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX9814.pdf
+dimensions_mm:
+  height: 0.75
+  length: 3.0
+  paddle_length: 2.3
+  paddle_width: 1.7
+  pitch: 0.4
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C41714
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C41714
+drawing_handoff:
+  assembly: Connect NC pins 4 and 11 to GND per p. 7. Ground and solder EP 15. Review
+    paste, bias filtering and gain straps.
+  board_evidence: Adafruit 1713 U$1 symbol and nets agree including 2 tied high, 4/7/11
+    and P$THERMAL grounded, 6 output, 9 A/R and 10 GAIN. Verify assembly suffix and
+    stencil before substitution.
+  dimensions: Body 3.00 ±0.10 square, height 0.75 ±0.05. Paddle 1.70 × 2.30 ±0.10
+    per 21-0137X.
+  land_pattern: 90-0062D cited by datasheet p.12 lists +1 and +3F, same critical dimensions
+    as +2 per 21-0137X. 1.78 × 2.35 EP. TDFN library terminals 0.775 × 0.20 on 2.975
+    centres vs drawing and host 0.70 × 0.20 on 2.95. Host thermal pad only 1.27 ×
+    2.35 without paste layer.
+  marking: LCSC C41714 top and Adafruit 1713 rear show ADB above different second
+    rows. Use only ADB. P. 7 locates the plus at CT. Represent it with the KiCad index.
+  model_reference: KiCad DFN proxy 3 × 2.98 × 0.77 within case tolerances. Index shape,
+    moulding and lettering placement approximate.
+  orientation: KiCad top pin 1 upper left. Read ADB vertically down right of the index,
+    with plus at pin 1.
+  package_reference: T1433+2 TDFN-EP, 14 terminals with exposed ground. Tape and reel.
+electrical:
+  bias: 2 V electret supply
+  gain: 40, 50 or 60 dB before compression
+  supply: 2.7 to 5.5 V
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:TDFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm
+  symbol: Amplifier_Audio:MAX9814
+lcsc_search: MAX9814ETD+T
+manufacturer: Maxim Integrated
+manufacturers:
+- manufacturer: Maxim Integrated
+  part_number: MAX9814ETD+T
+name_proper: Maxim MAX9814ETD+T microphone amplifier with automatic gain control and
+  electret bias, TDFN-14
+name_readable: Maxim MAX9814ETD+T microphone amplifier with automatic gain control
+  and electret bias, TDFN-14
+name_readable_override: Maxim MAX9814ETD+T microphone amplifier with automatic gain
+  control and electret bias, TDFN-14
+name_short: Maxim MAX9814ETD+T microphone amplifier with automatic gain control and
+  electret bias, TDFN-14
+part_number_jlcpcb: C41714
+part_number_manufacturer: MAX9814ETD+T
+pins:
+  pin_1:
+    name: CT
+    number: '1'
+    type: passive
+  pin_10:
+    name: GAIN
+    number: '10'
+    type: passive
+  pin_11:
+    name: NC/GND
+    number: '11'
+    type: passive
+  pin_12:
+    name: BIAS
+    number: '12'
+    type: passive
+  pin_13:
+    name: MICBIAS
+    number: '13'
+    type: passive
+  pin_14:
+    name: TH
+    number: '14'
+    type: passive
+  pin_15:
+    name: EP/GND
+    number: '15'
+    type: passive
+  pin_2:
+    name: ~{SHDN}
+    number: '2'
+    type: passive
+  pin_3:
+    name: CG
+    number: '3'
+    type: passive
+  pin_4:
+    name: NC/GND
+    number: '4'
+    type: passive
+  pin_5:
+    name: VDD
+    number: '5'
+    type: passive
+  pin_6:
+    name: MICOUT
+    number: '6'
+    type: passive
+  pin_7:
+    name: GND
+    number: '7'
+    type: passive
+  pin_8:
+    name: MICIN
+    number: '8'
+    type: passive
+  pin_9:
+    name: A/R
+    number: '9'
+    type: passive
+product_url: https://www.analog.com/en/products/max9814.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxim_integrated
+taxonomy_15: max9814etd_t
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: microphone_automatic_gain_control
+taxonomy_5: tdfn_14
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_amplifier_microphone_automatic_gain_control_tdfn_14_maxim_integrated_max9814etd_t/working.yaml

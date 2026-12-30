@@ -1,0 +1,94 @@
+category: led
+category_name: LED
+datasheet_note: Worldsemi WS2812B-4020-G1 via C42417614. Chinese sheet pp. 1–2 outline,
+  mounting, pads and ratings, pp. 3–4 timing, GRB and cascade. Product views saved
+  in queue/601_1100/evidence/622/.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/03fc85df40fcee689bb86f2072b4e6be.pdf?productCode=C42417614
+dimensions_mm:
+  height: 2.0
+  length: 3.98
+  pitch: 0.85
+  width: 1.7
+distributors:
+- key: jlcpcb
+  part_number: C42417614
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C42417614
+drawing_handoff:
+  assembly: Exclude BLM Badge at 3.3 V below 3.7 V minimum. Verify V+ range and input
+    thresholds on Hallowing and MagTag, LED current, GRB timing, land offsets and
+    side-light clearance before selection. No board assignments.
+  board_evidence: All 14 Adafruit WS2812B_4020 sites use the same original lands 0.50
+    × 1.25 at X ±1.30 and ±0.45, Y +0.75 KiCad. Same chain pinout. MagTag four MR180
+    mirrored. Hallowing M4 four on V+ and BLM Badge six on 3.3 V. Suffix unspecified.
+  dimensions: 3.98 +0.05/0 across, 1.70 ±0.03 in emission direction, 2.00 +0.05/0
+    high when mounted. Front opening 3.02 × 1.37.
+  land_pattern: Page 2 four 0.42 × 1.30 mm lands at 0.85 mm centres starting at body
+    midline. Drawing has no mask or stencil adjustments.
+  marking: White package with C0.35 corner feature per p. 1. No verified text on either
+    C42417614 photo. Silk dot indicates DIN on the board.
+  model_reference: Page 1 and C42417614 photo and reference. White reflector with
+    recessed unlit aperture, rear dimple and wrapped contacts. Taper, encapsulant
+    and internal detail illustrative.
+  orientation: Page 2 component view, light exits towards negative KiCad Y. Rear row
+    reads 4 VSS, 3 DOUT, 2 VDD, 1 DIN left to right. Front corner cue on VSS end.
+  package_reference: Side-view RGB, integrated driver. Worldsemi G1 order only. The
+    existing OPSCO SK6812SIDE-A entry shares signal names but has no reviewed land
+    pattern. Do not alias.
+electrical:
+  data: 800 kbit/s, GRB, MSB first, reset low at least 280 µs
+  input_high_min: 0.65 × VDD
+  operating_temperature: −40 to +65 °C
+  output_current: 36 mA typical total at full white and 5 V
+  supply_limits_v: 3.7 to 5.3
+  timing: T0H 220–380 ns. T1H, T0L and T1L 580–1000 ns. Bit period at least 1.25 µs.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_4020_side_view_rgb_ws2812b_worldsemi_ws2812b_4020_g1
+  symbol: OOMP_Custom:electronic_led_4020_side_view_rgb_ws2812b_worldsemi_ws2812b_4020_g1
+lcsc_search: 4020_side_view led
+manufacturer: Worldsemi
+manufacturers:
+- manufacturer: Worldsemi
+  part_number: WS2812B-4020-G1
+name_proper: Worldsemi WS2812B-4020-G1 side-emitting addressable RGB LED
+name_readable: Worldsemi WS2812B-4020-G1 side-emitting addressable RGB LED
+name_readable_override: Worldsemi WS2812B-4020-G1 side-emitting addressable RGB LED
+name_short: Worldsemi WS2812B-4020-G1 side-emitting addressable RGB LED
+part_number_jlcpcb: C42417614
+part_number_manufacturer: WS2812B-4020-G1
+pins:
+  pin_1:
+    name: DIN
+    number: '1'
+    type: input
+  pin_2:
+    name: VDD
+    number: '2'
+    type: power_in
+  pin_3:
+    name: DOUT
+    number: '3'
+    type: output
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C42417614.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: worldsemi
+taxonomy_15: ws2812b_4020_g1
+taxonomy_2: led
+taxonomy_3: 4020_side_view
+taxonomy_4: rgb
+taxonomy_5: ws2812b
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_4020_side_view_rgb_ws2812b_worldsemi_ws2812b_4020_g1/working.yaml

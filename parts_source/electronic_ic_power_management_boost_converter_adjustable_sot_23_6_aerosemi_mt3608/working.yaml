@@ -1,0 +1,92 @@
+category: power_management
+category_name: Power management
+datasheet_note: Aerosemi MT3608 Rev 1.1, order, pin and marking table p. 2 and package
+  p. 7. C84817. Source carries a reproduction restriction. Review before distribution.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756528535081234432-C84817.pdf
+dimensions_mm:
+  body_width: 1.6
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.8
+  width: 2.9
+distributors:
+- key: jlcpcb
+  part_number: C84817
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C84817
+drawing_handoff:
+  assembly: Check peak switch current separately from output current and confirm the
+    high-voltage programming rail divider. Retain NC open.
+  board_evidence: Rank 222 Adafruit HV UPDI Friend U3. Lands 1.2 × 0.55 mm, 2.6 mm
+    row centres. SHDN is active-high enable tied to VBUS. Pad 6 open.
+  dimensions: 2.9 × 1.6 mm body, span 2.8 mm, 1.45 mm maximum height. Pitch 0.95 mm.
+  land_pattern: Aerosemi shows 1.2 × 0.6 mm lands at ±1.3 mm. Use standard KiCad SOT-23-6
+    and verify toe allowance.
+  marking: Aerosemi p. 2 specifies B628DC with D year and C week. C84817 sample agrees.
+    Use only B628.
+  model_reference: KiCad SOT-23-6 scaled vertically to the 1.45 mm package limit.
+  orientation: SW upper left, index at lower left in reading view.
+  package_reference: Six-lead SOT-23.
+electrical:
+  feedback_voltage: 0.6 V
+  input_voltage: 2 to 24 V
+  output_voltage: Up to 28 V
+  switching_frequency: 1.2 MHz
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+  symbol: Regulator_Switching:MT3608
+lcsc_search: MT3608
+manufacturer: Aerosemi
+manufacturers:
+- manufacturer: Aerosemi
+  part_number: MT3608
+name_proper: Aerosemi MT3608 adjustable 1.2 MHz boost converter, SOT-23-6
+name_readable: Aerosemi MT3608 adjustable 1.2 MHz boost converter, SOT-23-6
+name_readable_override: Aerosemi MT3608 adjustable 1.2 MHz boost converter, SOT-23-6
+name_short: Aerosemi MT3608 adjustable 1.2 MHz boost converter, SOT-23-6
+part_number_jlcpcb: C84817
+part_number_manufacturer: MT3608
+pins:
+  pin_1:
+    name: SW
+    number: '1'
+    type: output
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: FB
+    number: '3'
+    type: input
+  pin_4:
+    name: EN
+    number: '4'
+    type: input
+  pin_5:
+    name: VIN
+    number: '5'
+    type: power_in
+  pin_6:
+    name: NC
+    number: '6'
+    type: no_connect
+product_url: https://jlcpcb.com/partdetail/XI_AN_AerosemiTech-MT3608/C84817
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aerosemi
+taxonomy_15: mt3608
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_adjustable
+taxonomy_5: sot_23_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_boost_converter_adjustable_sot_23_6_aerosemi_mt3608/working.yaml

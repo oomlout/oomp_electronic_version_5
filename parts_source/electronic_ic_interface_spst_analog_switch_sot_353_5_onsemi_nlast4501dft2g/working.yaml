@@ -1,0 +1,89 @@
+category: ic
+category_name: IC
+datasheet_note: ON Semiconductor NLAST4501/D rev 4 pp. 1–3, 8 and case 419A-02 p.
+  9. Exact Pb-free DF order. DigiKey 921487 lists it as obsolete.
+datasheet_url: https://www.mouser.com/datasheet/2/308/NLAST4501_D-1813324.pdf
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.65
+  length: 2.0
+  maximum_height: 1.1
+  overall_width_across_leads: 2.1
+  width: 1.25
+distributors: []
+drawing_handoff:
+  assembly: Obsolete. Check supply sequencing, USB detect levels and solder mask before
+    reuse. Verify any proposed substitute separately.
+  board_evidence: SparkFun MicroMod GNSS Function Board ZED-F9P U1 IC-16759. COM and
+    VCC on V_USB, NO on ZED_USB_DET, GND on 3, ENABLE from V_ZED.
+  dimensions: Body 1.80–2.20 × 1.15–1.35, span 2.00–2.20, height 0.80–1.10. Pitch
+    0.65.
+  land_pattern: Case recommendation 0.50 × 0.40 at ±0.95. Source 0.70 × 0.42 at ±0.95
+    after rotation. Standard KiCad 1.025 × 0.35 at ±0.8375, same pitch.
+  marking: A3 from device-specific DF diagram p. 1. Omit date, underbar and optional
+    microdot. Distributor image shows package only.
+  model_reference: KiCad SOT-353 STEP within package limits. Index, ink and position
+    illustrative.
+  orientation: Top view p. 1 pin 1 COM upper left, clockwise rotation from marking
+    diagram. Enable active high.
+  package_reference: SC-88A / SC70-5 DF, case 419A-02. Exclude DT TSOP-5.
+electrical:
+  analog_range: GND to VCC at COM and NO
+  enable: Low opens switch, high connects COM and NO. Input 0 to 5.5 V. At VCC 4.5–5.5
+    V, VIH ≥2.0 V, VIL ≤0.8 V.
+  lifecycle: Obsolete per DigiKey
+  supply_voltage: 2.0 to 5.5 V
+  temperature: −55 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+  symbol: OOMP_Custom:electronic_ic_interface_spst_analog_switch_sot_353_5_onsemi_nlast4501dft2g
+lcsc_search: NLAST4501DFT2G
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: NLAST4501DFT2G
+name_proper: onsemi NLAST4501DFT2G normally open SPST analog switch, SOT-353
+name_readable: onsemi NLAST4501DFT2G normally open SPST analog switch, SOT-353
+name_readable_override: onsemi NLAST4501DFT2G normally open SPST analog switch, SOT-353
+name_short: onsemi NLAST4501DFT2G normally open SPST analog switch, SOT-353
+part_number_manufacturer: NLAST4501DFT2G
+pins:
+  pin_1:
+    name: COM
+    number: '1'
+    type: passive
+  pin_2:
+    name: 'NO'
+    number: '2'
+    type: passive
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: ENABLE
+    number: '4'
+    type: input
+  pin_5:
+    name: VCC
+    number: '5'
+    type: power_in
+product_url: https://www.digikey.com/en/products/detail/onsemi/NLAST4501DFT2G/921487
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: nlast4501dft2g
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: spst_analog_switch
+taxonomy_5: sot_353_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_spst_analog_switch_sot_353_5_onsemi_nlast4501dft2g/working.yaml

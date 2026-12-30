@@ -1,0 +1,106 @@
+category: ic
+category_name: IC
+datasheet_note: TI ZHCSE26B, p. 3 pins and p. 18 order. DDA0008B outline and land
+  pattern pp. 26–28.
+datasheet_url: https://www.ti.com/cn/lit/gpn/drv8871
+dimensions_mm:
+  height: 1.6
+  lead_pitch: 1.27
+  length: 6
+  width: 4.9
+distributors:
+- key: jlcpcb
+  part_number: C75864
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C75864
+drawing_handoff:
+  assembly: Check clearance and paste around vias. Set ILIM using a resistor and ensure
+    adequate thermal copper.
+  board_evidence: Rank 271 matches 1.27 mm pitch, grounded paddle and four vias. Board
+    has 2.15 × 0.45 mm perimeter lands.
+  dimensions: 3.9 × 4.9 mm body, 5.8 to 6.2 mm overall. Maximum height 1.7 mm.
+  land_pattern: KiCad TI PowerPAD, 2.95 × 4.90 mm copper with 2.4 × 3.1 mm mask window.
+  marking: TI p. 18 fixes 8871. C75864 has pin-one stripe left when read. Omit variable
+    lines.
+  model_reference: KiCad HTSOP model scaled from 5.75 span and 1.10 height to 6.0
+    and 1.6 mm. Index dot represents stripe.
+  orientation: Ground first by index. IN2 precedes IN1.
+  package_reference: DDA0008B exposed-pad SOIC.
+electrical:
+  current: 3.6 A peak
+  interface: PWM via IN1 and IN2
+  supply_voltage: 6.5 to 45 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias
+  symbol: Driver_Motor:DRV8871DDA
+lcsc_search: DRV8871DDAR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: DRV8871DDAR
+name_proper: Texas Instruments DRV8871DDAR 3.6 A peak brushed motor driver, PowerPAD
+  SOIC-8
+name_readable: Texas Instruments DRV8871DDAR 3.6 A peak brushed motor driver, PowerPAD
+  SOIC-8
+name_readable_override: Texas Instruments DRV8871DDAR 3.6 A peak brushed motor driver,
+  PowerPAD SOIC-8
+name_short: Texas Instruments DRV8871DDAR 3.6 A peak brushed motor driver, PowerPAD
+  SOIC-8
+part_number_jlcpcb: C75864
+part_number_manufacturer: DRV8871DDAR
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_2:
+    name: IN2
+    number: '2'
+    type: input
+  pin_3:
+    name: IN1
+    number: '3'
+    type: input
+  pin_4:
+    name: ILIM
+    number: '4'
+    type: passive
+  pin_5:
+    name: VM
+    number: '5'
+    type: power_in
+  pin_6:
+    name: OUT1
+    number: '6'
+    type: output
+  pin_7:
+    name: PGND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: OUT2
+    number: '8'
+    type: output
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-DRV8871DDAR/C75864
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: drv8871ddar
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: h_bridge
+taxonomy_5: hsop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_h_bridge_hsop_8_texas_instruments_drv8871ddar/working.yaml

@@ -1,0 +1,166 @@
+category: interface
+category_name: Interface
+datasheet_note: Microchip DS20005426J pp. 1, 17–18, 49, 51–53 and 58. LCSC C5229264
+  front in queue/301_600/evidence/581/.
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/MCP960X-Data-Sheet-20005426.pdf
+dimensions_mm:
+  exposed_pad_length: 3.25
+  exposed_pad_width: 3.25
+  height: 0.95
+  lead_pitch: 0.65
+  length: 5.0
+  maximum_height: 1.0
+  width: 5.0
+distributors:
+- key: jlcpcb
+  part_number: C5229264
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5229264
+drawing_handoff:
+  assembly: Verify VSENSE network, VIN rail and bus pull-ups. Check ADDR bias. Keep
+    cold junction isothermal. Solder pad 21 to ground. Do not substitute MCP9600 without
+    checking pins 6, 7 and 9.
+  board_evidence: Adafruit IC1 P$1–20 match numbered pins. THRM grounded, 3.35 square.
+    0.40 × 0.75 lands on 4.70 centres. VSENSE routed at 6, SC/OC alerts 7/9 open,
+    8 VIN, 11/12/14/15 alerts, 16 ADDR and 19/20 SCL/SDA.
+  dimensions: C04-186B pp. 51–52. 5 × 5, height 0.90–1.00 nominal 0.95, pitch 0.65,
+    0.30 × 0.40 nominal terminals and 3.15–3.35 square EP.
+  land_pattern: P. 53 suggests 0.40 × 0.55 lands on 4.50 centres. KiCad 0.30 × 0.80
+    on 4.90 centres. Both use 3.35 square centre pad. Verify solder coverage and vias.
+  marking: 9601 per p. 49 and C5229264 front with upper-left pin-one dot. Offset to
+    left. Exclude logo, date and trace line.
+  model_reference: 2017 KiCad StepUp QFN-20 with 3.35 square EP at upper limit. Scale
+    Z only from measured 0.77 to nominal 0.95 for display. Index at (−1.90, +1.90).
+  orientation: Top view p. 17. Pin 1 GND upper left on drawing, board and KiCad. Pin
+    2 VIN+, 4 VIN−. Ground 10 and 18 even though they are not electrical returns.
+    Ground EP 21. Explicit pins replace the grouped GND number in KiCad MCP96xx01x-x-MX.
+  package_reference: MX 20-lead MQFN per p. 58. Mechanical pages label this outline
+    NU. Adafruit uses VQFN20_5MM. Select E/MX without assuming historical packing.
+electrical:
+  input: One K, J, T, N, S, E, B or R thermocouple. Cold-junction compensation and
+    open or short detection.
+  interface: I²C with eight address levels and four programmable alerts
+  supply: 2.7–5.5 V
+  temperature: −40 to 125 °C device operating range
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm
+  symbol: OOMP_Custom:electronic_ic_converter_thermocouple_to_digital_mqfn_20_ep_microchip_mcp9601_e_mx
+lcsc_search: MCP9601-E/MX
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: MCP9601-E/MX
+name_proper: Microchip MCP9601-E/MX thermocouple converter with fault detection MQFN-20
+  EP
+name_readable: Microchip MCP9601-E/MX thermocouple converter with fault detection
+  MQFN-20 EP
+name_readable_override: Microchip MCP9601-E/MX thermocouple converter with fault detection
+  MQFN-20 EP
+name_short: Microchip MCP9601-E/MX thermocouple converter with fault detection MQFN-20
+  EP
+part_number_jlcpcb: C5229264
+part_number_manufacturer: MCP9601-E/MX
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: GND
+    number: '10'
+    type: power_in
+  pin_11:
+    name: Alert_1
+    number: '11'
+    type: output
+  pin_12:
+    name: Alert_2
+    number: '12'
+    type: output
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: Alert_3
+    number: '14'
+    type: output
+  pin_15:
+    name: Alert_4
+    number: '15'
+    type: output
+  pin_16:
+    name: ADDR
+    number: '16'
+    type: input
+  pin_17:
+    name: GND
+    number: '17'
+    type: power_in
+  pin_18:
+    name: GND
+    number: '18'
+    type: power_in
+  pin_19:
+    name: SCL
+    number: '19'
+    type: input
+  pin_2:
+    name: V_{IN}+
+    number: '2'
+    type: input
+  pin_20:
+    name: SDA
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: GND
+    number: '21'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: V_{IN}-
+    number: '4'
+    type: input
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: V_{SENSE}
+    number: '6'
+    type: input
+  pin_7:
+    name: SC_Alert
+    number: '7'
+    type: output
+  pin_8:
+    name: V_{DD}
+    number: '8'
+    type: power_in
+  pin_9:
+    name: OC_Alert
+    number: '9'
+    type: output
+product_url: https://www.microchip.com/en-us/product/MCP9601
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mcp9601_e_mx
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: thermocouple_to_digital
+taxonomy_5: mqfn_20_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_thermocouple_to_digital_mqfn_20_ep_microchip_mcp9601_e_mx/working.yaml

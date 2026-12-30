@@ -1,0 +1,104 @@
+category: ic
+category_name: IC
+datasheet_note: Mixed Signal Integration Seven Band Graphic Equalizer Data Sheet 9/2004.
+  MSGEQ7N ordering information p. 2, pins p. 3 and timing p. 4. SparkFun hookup guide
+  v2 photograph MSGEQ7_ICs.jpg.
+datasheet_url: https://www.sparkfun.com/datasheets/Components/General/MSGEQ7.pdf
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  overall_width_across_leads: 6
+  width: 3.9
+distributors: []
+drawing_handoff:
+  assembly: Keep pin 6 separate from VSS. Verify reference bypass and oscillator RC.
+    Respect 36 µs minimum settling under p. 4 load conditions.
+  board_evidence: Rank 175. Spectrum Shield U2 and U3 share STROBE and RESET. Pin
+    3 feeds ANALOG0 and ANALOG1 respectively. VSS is pin 2. Pin 6 CG is a generated
+    midpoint reference.
+  dimensions: Nominal narrow SOIC-8 envelope from KiCad. Manufacturer gives package
+    family and width class only. Confirm remaining dimensions against supplied units.
+  land_pattern: KiCad 1.27 mm pitch, 1.95 × 0.6 mm lands at ±2.475. Check supplied
+    lead reach against existing 2.2098 × 0.6096 mm pads at ±2.6162.
+  marking: MSGEQ7 first line in SparkFun Spectrum Shield Hookup Guide v2 MSGEQ7_ICs.jpg.
+    Omit both tracking lines. N is an order suffix.
+  model_reference: KiCad SOIC-8, 3.9 × 4.9 mm body. Nominal height and profile for
+    display.
+  orientation: VDD 1 upper left. Text upright with the circular pin index at bottom
+    left.
+  package_reference: MSGEQ7N is the 150 mil SOIC. MSGEQ7P is a DIP.
+electrical:
+  bands: 63, 160, 400, 1000, 2500, 6250 and 16000 Hz nominal
+  interface: RESET and STROBE with multiplexed analogue output
+  supply_voltage: 2.7 to 5.5 V
+  temperature: 0 to +70 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_audio_seven_band_graphic_equalizer_soic_8_mixed_signal_integration_msgeq7n
+lcsc_search: MSGEQ7N
+manufacturer: Mixed Signal Integration
+manufacturers:
+- manufacturer: Mixed Signal Integration
+  part_number: MSGEQ7N
+name_proper: Mixed Signal Integration MSGEQ7N seven-band graphic equalizer, narrow
+  SOIC-8
+name_readable: Mixed Signal Integration MSGEQ7N seven-band graphic equalizer, narrow
+  SOIC-8
+name_readable_override: Mixed Signal Integration MSGEQ7N seven-band graphic equalizer,
+  narrow SOIC-8
+name_short: Mixed Signal Integration MSGEQ7N seven-band graphic equalizer, narrow
+  SOIC-8
+part_number_manufacturer: MSGEQ7N
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: VSS
+    number: '2'
+    type: power_in
+  pin_3:
+    name: OUT
+    number: '3'
+    type: output
+  pin_4:
+    name: STROBE
+    number: '4'
+    type: input
+  pin_5:
+    name: IN
+    number: '5'
+    type: input
+  pin_6:
+    name: GND_REF
+    number: '6'
+    type: output
+  pin_7:
+    name: RESET
+    number: '7'
+    type: input
+  pin_8:
+    name: CKIN
+    number: '8'
+    type: input
+product_url: https://learn.sparkfun.com/tutorials/spectrum-shield-hookup-guide-v2
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: mixed_signal_integration
+taxonomy_15: msgeq7n
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: seven_band_graphic_equalizer
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_audio_seven_band_graphic_equalizer_soic_8_mixed_signal_integration_msgeq7n/working.yaml

@@ -1,0 +1,105 @@
+category: power_management
+category_name: Power management
+datasheet_note: Linear Technology LT1302/LT1302-5. N8 order p. 2 and pin functions
+  p. 4. Lead-free packaging suffix per Analog Devices C663368 listing. Adafruit Minty
+  Boost parts list links to asset 11493.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589802892405207040-C663368.pdf
+dimensions_mm:
+  height: 6.98
+  lead_pitch: 2.54
+  length: 7.874
+  row_spacing: 7.62
+  width: 9.27
+distributors:
+- key: jlcpcb
+  part_number: C663368
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C663368
+drawing_handoff:
+  assembly: Use the fixed 5 V order. Review VC network, IT, Schottky diode and inductor.
+    Pins 1 and 8 have distinct signal and switching returns.
+  board_evidence: 'Rank 159. https://learn.adafruit.com/minty-boost/parts-list specifies
+    LT1302CN8-5 for v2 and v3. Both IC1 pin 4 nets go directly to +5 V. Pin 2 appears
+    open on v2. Verify compensation before use. #PBF order is a catalogue choice.'
+  dimensions: KiCad DIP-8 envelope including legs, 7.62 mm row spacing and 2.54 mm
+    pitch.
+  land_pattern: KiCad default DIP-8_W7.62mm. Compare socket and lead clearance against
+    0.8128 mm legacy holes.
+  marking: https://learn.adafruit.com/assets/11493 shows LT1302 over CN8-5 with index
+    lower left when read. Rotate clockwise for KiCad. Omit logo and trace. Page 2
+    codes 1302 and 13025 refer to S8 only.
+  model_reference: KiCad standard DIP-8 with fixed DIP text confirmed by Adafruit.
+    Generic mould and pins.
+  orientation: KiCad top view, pin 1 upper left. Sense 4 goes to the regulated output.
+  package_reference: Linear Technology N8 8-lead PDIP.
+electrical:
+  input_voltage: 2.2 to 8 V specified IC input range, boost requires input below output
+  output_voltage: 5 V fixed
+  temperature: 0 to +70 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  symbol: OOMP_Custom:electronic_ic_power_management_boost_converter_5_volt_dip_8_analog_devices_lt1302cn8_5_pbf
+lcsc_search: LT1302CN8-5#PBF
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: LT1302CN8-5#PBF
+name_proper: Linear Technology LT1302CN8-5#PBF fixed 5 V boost converter, DIP-8
+name_readable: Linear Technology LT1302CN8-5#PBF fixed 5 V boost converter, DIP-8
+name_readable_override: Linear Technology LT1302CN8-5#PBF fixed 5 V boost converter,
+  DIP-8
+name_short: Linear Technology LT1302CN8-5#PBF fixed 5 V boost converter, DIP-8
+part_number_jlcpcb: C663368
+part_number_manufacturer: LT1302CN8-5#PBF
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_2:
+    name: VC
+    number: '2'
+    type: passive
+  pin_3:
+    name: SHDN
+    number: '3'
+    type: input
+  pin_4:
+    name: SENSE
+    number: '4'
+    type: input
+  pin_5:
+    name: IT
+    number: '5'
+    type: passive
+  pin_6:
+    name: VIN
+    number: '6'
+    type: power_in
+  pin_7:
+    name: SW
+    number: '7'
+    type: output
+  pin_8:
+    name: PGND
+    number: '8'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/AnalogDevices-LT1302CN8_5PBF/C663368
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: lt1302cn8_5_pbf
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_5_volt
+taxonomy_5: dip_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_boost_converter_5_volt_dip_8_analog_devices_lt1302cn8_5_pbf/working.yaml

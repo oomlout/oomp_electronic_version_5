@@ -1,0 +1,117 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SLVS696D. Application p. 1. DSK pins and fixed output p. 3. Marking
+  p. 19, DSK0010A pp. 24–26.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps63031
+dimensions_mm:
+  height: 0.75
+  lead_pitch: 0.5
+  length: 2.5
+  width: 2.5
+distributors:
+- key: jlcpcb
+  part_number: C15516
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C15516
+drawing_handoff:
+  assembly: Use short switching loops. Connect pad 11 to PGND. Check VIN transient,
+    inductor and current at minimum supply before relying on output current.
+  board_evidence: Rank 187. U3 has 11 ground and pin 10 FB tied to +3V3 with pin 1.
+    PS/SYNC tied to VSYS. Legacy centre pad on paste layer. Check actual stencil against
+    split recommendation.
+  dimensions: 2.5 mm square body × 0.75 nominal height. 1.2 × 2.0 mm exposed pad.
+  land_pattern: TI p. 25 and matching project lands. 0.6 × 0.25 at ±1.15 mm. Two 1.13
+    × 0.89 mm paste windows per p. 26 with illustrative ±0.55 mm centres on 0.125
+    mm stencil. Review vias.
+  marking: CEF from exact TPS63031DSKR p. 19 and C15516 photo. Omit variable lower
+    lines. Do not use the conflicting adjustable-device code on p. 3 for part identification.
+  model_reference: Drawing dimensions, nominal lands and exposed pad. The installed
+    KiCad STEP has uncoloured faces, so this model defines body and metal directly.
+  orientation: VOUT pin 1 upper left, reading orientation has the dot at bottom left.
+  package_reference: DSK0010A exposed PGND. WSON called VSON in main text.
+electrical:
+  input_voltage: 1.8 to 5.5 V
+  interface: EN and PS/SYNC. Logic high on PS/SYNC disables power save.
+  output_voltage: 3.3 V fixed
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_boost_converter_3_3_volt_wson_10_texas_instruments_tps63031dskr
+  symbol: Regulator_Switching:TPS63031DSK
+lcsc_search: TPS63031DSKR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS63031DSKR
+name_proper: Texas Instruments TPS63031DSKR fixed 3.3 V synchronous buck-boost converter,
+  WSON-10
+name_readable: Texas Instruments TPS63031DSKR fixed 3.3 V synchronous buck-boost converter,
+  WSON-10
+name_readable_override: Texas Instruments TPS63031DSKR fixed 3.3 V synchronous buck-boost
+  converter, WSON-10
+name_short: Texas Instruments TPS63031DSKR fixed 3.3 V synchronous buck-boost converter,
+  WSON-10
+part_number_jlcpcb: C15516
+part_number_manufacturer: TPS63031DSKR
+pins:
+  pin_1:
+    name: VOUT
+    number: '1'
+    type: power_out
+  pin_10:
+    name: FB
+    number: '10'
+    type: input
+  pin_11:
+    name: PGND
+    number: '11'
+    type: passive
+  pin_2:
+    name: L2
+    number: '2'
+    type: input
+  pin_3:
+    name: PGND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: L1
+    number: '4'
+    type: input
+  pin_5:
+    name: VIN
+    number: '5'
+    type: power_in
+  pin_6:
+    name: EN
+    number: '6'
+    type: input
+  pin_7:
+    name: PS/SYNC
+    number: '7'
+    type: input
+  pin_8:
+    name: VINA
+    number: '8'
+    type: passive
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS63031DSKR/C15516
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps63031dskr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_boost_converter_3_3_volt
+taxonomy_5: wson_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_boost_converter_3_3_volt_wson_10_texas_instruments_tps63031dskr/working.yaml

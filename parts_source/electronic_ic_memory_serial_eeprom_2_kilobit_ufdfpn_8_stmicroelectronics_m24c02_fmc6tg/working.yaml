@@ -1,0 +1,109 @@
+category: memory
+category_name: Memory
+datasheet_note: ST DocID024020 Rev 6. Pins and WC pp. 6–8. MC package and layout Figs.
+  19–20 pp. 36–37, ordering p. 38. Marking from C2061399 package photo.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588939573762539520-C2061399.pdf
+dimensions_mm:
+  height: 0.55
+  lead_pitch: 0.5
+  length: 2
+  width: 3
+distributors:
+- key: jlcpcb
+  part_number: C2061399
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2061399
+drawing_handoff:
+  assembly: Check write-protect polarity, supply ramp and I²C pull-ups. Review EP
+    paste and pad overlap on the original layout.
+  board_evidence: Rank 198 E0–E2 low, address 0x50, EPAD and VSS grounded. Legacy
+    pattern uses ±1.4 mm and 1.6 mm square EP. Pin 7 marked active-low WC in board
+    symbol. ST disables writes when WC is HIGH.
+  dimensions: 2 × 3 mm, 0.55 mm nominal height. Central metal spans 1.2–1.6 mm in
+    each direction.
+  land_pattern: ST Fig. 20. 0.30 × 0.60 mm lands at ±1.3 mm with centre pad 1.4 ×
+    1.2 mm. Illustrative 1.2 × 1.0 mm paste window. Verify stencil.
+  marking: C2061399 photo shows dot and 4AFT above a trace line. ST change notice
+    indexed at https://www.farnell.com/datasheets/4817878.pdf also shows 4AFT with
+    variable plant and YWW. Omit lower line.
+  model_reference: Nominal UFDFPN8, centre metal based on recommended copper dimensions.
+    Termination rounding and pin dot approximate.
+  orientation: Pin 1 E0 lower left per Fig. 19. Rotate the C2061399 sample 90 degrees
+    counterclockwise.
+  package_reference: MC, UFDFPN8 industrial tape and reel order. Centre pad to VSS
+    or floating.
+electrical:
+  capacity: 256 × 8 bits, 16-byte pages
+  interface: I²C up to 400 kHz
+  supply_voltage: 1.7 to 5.5 V full range, 1.6 V minimum at 0 to +85 °C
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_memory_serial_eeprom_2_kilobit_ufdfpn_8_stmicroelectronics_m24c02_fmc6tg
+  symbol: OOMP_Custom:electronic_ic_memory_serial_eeprom_2_kilobit_ufdfpn_8_stmicroelectronics_m24c02_fmc6tg
+lcsc_search: M24C02-FMC6TG
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: M24C02-FMC6TG
+name_proper: STMicroelectronics M24C02-FMC6TG 2 Kbit I²C EEPROM, UFDFPN-8
+name_readable: STMicroelectronics M24C02-FMC6TG 2 Kbit I²C EEPROM, UFDFPN-8
+name_readable_override: STMicroelectronics M24C02-FMC6TG 2 Kbit I²C EEPROM, UFDFPN-8
+name_short: STMicroelectronics M24C02-FMC6TG 2 Kbit I²C EEPROM, UFDFPN-8
+part_number_jlcpcb: C2061399
+part_number_manufacturer: M24C02-FMC6TG
+pins:
+  pin_1:
+    name: E0
+    number: '1'
+    type: input
+  pin_2:
+    name: E1
+    number: '2'
+    type: input
+  pin_3:
+    name: E2
+    number: '3'
+    type: input
+  pin_4:
+    name: VSS
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SDA
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SCL
+    number: '6'
+    type: input
+  pin_7:
+    name: WC
+    number: '7'
+    type: input
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+  pin_9:
+    name: VSS
+    number: '9'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-M24C02FMC6TG/C2061399
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: m24c02_fmc6tg
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_eeprom_2_kilobit
+taxonomy_5: ufdfpn_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_serial_eeprom_2_kilobit_ufdfpn_8_stmicroelectronics_m24c02_fmc6tg/working.yaml

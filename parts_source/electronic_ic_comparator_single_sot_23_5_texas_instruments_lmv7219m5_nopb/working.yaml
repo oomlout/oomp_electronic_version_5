@@ -1,0 +1,94 @@
+category: comparator
+category_name: Comparator
+datasheet_note: TI SNOS458I pp. 1, 3–6, 19, 26–27. Original value LMV7219M5 obsolete,
+  choose active /NOPB small reel candidate C10020. Confirm actual finish before purchase.
+datasheet_url: https://www.ti.com/lit/ds/symlink/lmv7219.pdf
+dimensions_mm:
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C10020
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C10020
+drawing_handoff:
+  assembly: Review input swing against common-mode range and confirm finish and reel
+    choice. Pins 1–5 agree with original KiCad nets.
+  board_evidence: SparkFun GNSS mosaic-T U3 IC-23719. Original KiCad board supplies
+    3.3 V. R15/R16 1 kΩ bias inputs from 1.8 V. R19 100 kΩ positive feedback, C11
+    1 nF to inverting input. R20 33 Ω on output.
+  dimensions: Body 2.90 × 1.60, span 2.60–3.00 mm, pitch 0.95, height 0.90–1.45 mm.
+    No EP.
+  land_pattern: TI 1.10 × 0.60 at ±1.30 vs SparkFun 1.20 × 0.55 at ±1.3001 and KiCad
+    1.325 × 0.60 at ±1.1375. Verify heel and toe.
+  marking: TI p. 19 and C10020 photograph show C14A with three leads below. Rotate
+    clockwise. Same code for old M5 so finish cannot be established from text.
+  model_reference: KiCad SOT-23-5 native 1.55 height scaled to TI 1.45 max on Z only.
+  orientation: TI p. 3 matches KiCad LMV7219M5. Out at 1, V− at 2, positive input
+    3, negative 4, V+ 5.
+  package_reference: DBV0005A on pp. 26–27. M5 SOT-23-5. M7 SC-70 has a different
+    outline.
+electrical:
+  output: Rail-to-rail
+  propagation_delay: 7 ns typical at 5 V
+  supply_voltage: 2.7 to 5 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: Comparator:LMV7219M5
+lcsc_search: LMV7219M5/NOPB
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LMV7219M5/NOPB
+name_proper: Texas Instruments LMV7219M5/NOPB single high-speed comparator, SOT-23-5
+name_readable: Texas Instruments LMV7219M5/NOPB single high-speed comparator, SOT-23-5
+name_readable_override: Texas Instruments LMV7219M5/NOPB single high-speed comparator,
+  SOT-23-5
+name_short: Texas Instruments LMV7219M5/NOPB single high-speed comparator, SOT-23-5
+part_number_jlcpcb: C10020
+part_number_manufacturer: LMV7219M5/NOPB
+pins:
+  pin_1:
+    name: OUT
+    number: '1'
+    type: output
+  pin_2:
+    name: V-
+    number: '2'
+    type: power_in
+  pin_3:
+    name: +IN
+    number: '3'
+    type: input
+  pin_4:
+    name: -IN
+    number: '4'
+    type: input
+  pin_5:
+    name: V+
+    number: '5'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C10020.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lmv7219m5_nopb
+taxonomy_2: ic
+taxonomy_3: comparator
+taxonomy_4: single
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_comparator_single_sot_23_5_texas_instruments_lmv7219m5_nopb/working.yaml

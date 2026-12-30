@@ -1,0 +1,457 @@
+category: other
+category_name: Other
+datasheet_note: u-blox UBX-16024152 R11 pp. 2, 16–19, 21–22, 29, 34–35. SparkFun shield
+  guide names -02B, 250 per reel per u-blox. Do not infer -00 hardware version or
+  firmware.
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/8/1/6/SARA-R4_Data_Sheet.pdf
+dimensions_mm:
+  central_pitch: 2.1
+  height: 2.53
+  lead_pitch: 1.1
+  length: 26.0
+  width: 16.0
+distributors: []
+drawing_handoff:
+  assembly: Verify UBX-16029218, paste and H2 fit, RF isolation including bottom 2.4
+    x 1.2 keepout at (-12,-3.3), 50 ohm antenna, supply droop, USB differential pair
+    and module revision. RTS/CTS flow control unsupported per R11.
+  board_evidence: U6 value SARA-R410M-2B resolved by SparkFun guide. 33 grounded explicitly
+    permitted p. 18. 2, 31, I2S and SDIO open. 12 TXD input RX-CELL, 13 RXD output
+    TX-CELL. USB, SIM, GPIO, UART, I2C, 1.8 V and 3.3 V nets consistent. ANT to C15,
+    ANT_DET to R8. All central grounds connected.
+  dimensions: Fig. 3. 26 ±0.2 x 16 ±0.2 x 2.53 +0.25/-0.15 mm. H2=0.90 on grounds
+    adjacent to antenna, other lateral widths 0.80.
+  land_pattern: SparkFun EAGLE SARA-LGA. All 96 centres and stencil openings checked.
+    Outer lands 1.5 x 0.8, including 55 and 57 narrower than H2. Paste 1.55 x 0.75
+    shifted outward 0.05, centre 1.05 square on 1.1. Board RF exclusions not embedded.
+  marking: 'Model: SARA-R410M per https://cdn.sparkfun.com/assets/learn_tutorials/8/1/6/hardware-power-02.jpg
+    and Fig. 6 format. Omit lot, type extension, codes, IMEI and approvals.'
+  model_reference: Figures 3 and 6. White label on shield with black dot. Carrier,
+    shield details and label size approximate. H2 edges inferred from J2.
+  orientation: Fig. 2 rotated CCW 90 degrees. Label upright with pin 1 lower left.
+    Figure 3 underside reflected. Board element rotated 180 degrees.
+  package_reference: SARA 96 LGA. Original R11 for shield. Verify exact production
+    revision and band approvals before sourcing.
+electrical:
+  bands: LTE 2, 3, 4, 5, 8, 12, 13, 20, 28 per R11
+  interfaces: UART, USB, SIM, I2C, external 50 ohm antenna
+  logic: V_INT 1.8 V output
+  supply: 3.2 to 4.2 V normal, 3.8 V nominal
+  temperature: -20 to +65 C normal, -40 to +85 C extended
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_cellular_lte_cat_m1_nb1_u_blox_sara_r410m_02b
+  symbol: OOMP_Custom:electronic_module_cellular_lte_cat_m1_nb1_u_blox_sara_r410m_02b
+lcsc_search: SARA-R410M-02B
+manufacturer: u-blox
+manufacturers:
+- manufacturer: u-blox
+  part_number: SARA-R410M-02B
+name_proper: u-blox SARA-R410M-02B LTE Cat M1 and NB1 cellular modem, LGA-96
+name_readable: u-blox SARA-R410M-02B LTE Cat M1 and NB1 cellular modem, LGA-96
+name_readable_override: u-blox SARA-R410M-02B LTE Cat M1 and NB1 cellular modem, LGA-96
+name_short: u-blox SARA-R410M-02B LTE Cat M1 and NB1 cellular modem, LGA-96
+part_number_manufacturer: SARA-R410M-02B
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: RTS
+    number: '10'
+    type: input
+  pin_11:
+    name: CTS
+    number: '11'
+    type: output
+  pin_12:
+    name: TXD
+    number: '12'
+    type: input
+  pin_13:
+    name: RXD
+    number: '13'
+    type: output
+  pin_14:
+    name: GND
+    number: '14'
+    type: power_in
+  pin_15:
+    name: PWR_ON
+    number: '15'
+    type: input
+  pin_16:
+    name: GPIO1
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: VUSB_DET
+    number: '17'
+    type: input
+  pin_18:
+    name: RESET_N
+    number: '18'
+    type: input
+  pin_19:
+    name: GPIO6
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: RSVD
+    number: '2'
+    type: no_connect
+  pin_20:
+    name: GND
+    number: '20'
+    type: power_in
+  pin_21:
+    name: GND
+    number: '21'
+    type: power_in
+  pin_22:
+    name: GND
+    number: '22'
+    type: power_in
+  pin_23:
+    name: GPIO2
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: GPIO3
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: GPIO4
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: SDA
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: SCL
+    number: '27'
+    type: open_collector
+  pin_28:
+    name: USB_D-
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: USB_D+
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_30:
+    name: GND
+    number: '30'
+    type: power_in
+  pin_31:
+    name: RSVD
+    number: '31'
+    type: no_connect
+  pin_32:
+    name: GND
+    number: '32'
+    type: power_in
+  pin_33:
+    name: RSVD
+    number: '33'
+    type: passive
+  pin_34:
+    name: I2S_WA/SPI_MOSI
+    number: '34'
+    type: no_connect
+  pin_35:
+    name: I2S_TXD/SPI_CS
+    number: '35'
+    type: no_connect
+  pin_36:
+    name: I2S_CLK/SPI_CLK
+    number: '36'
+    type: no_connect
+  pin_37:
+    name: I2S_RXD/SPI_MISO
+    number: '37'
+    type: no_connect
+  pin_38:
+    name: SIM_CLK
+    number: '38'
+    type: output
+  pin_39:
+    name: SIM_IO
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: V_INT
+    number: '4'
+    type: power_out
+  pin_40:
+    name: SIM_RST
+    number: '40'
+    type: output
+  pin_41:
+    name: VSIM
+    number: '41'
+    type: power_out
+  pin_42:
+    name: GPIO5
+    number: '42'
+    type: bidirectional
+  pin_43:
+    name: GND
+    number: '43'
+    type: power_in
+  pin_44:
+    name: SDIO_D2
+    number: '44'
+    type: no_connect
+  pin_45:
+    name: SDIO_CLK
+    number: '45'
+    type: no_connect
+  pin_46:
+    name: SDIO_CMD
+    number: '46'
+    type: no_connect
+  pin_47:
+    name: SDIO_D0
+    number: '47'
+    type: no_connect
+  pin_48:
+    name: SDIO_D3
+    number: '48'
+    type: no_connect
+  pin_49:
+    name: SDIO_D1
+    number: '49'
+    type: no_connect
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_50:
+    name: GND
+    number: '50'
+    type: power_in
+  pin_51:
+    name: VCC
+    number: '51'
+    type: power_in
+  pin_52:
+    name: VCC
+    number: '52'
+    type: power_in
+  pin_53:
+    name: VCC
+    number: '53'
+    type: power_in
+  pin_54:
+    name: GND
+    number: '54'
+    type: power_in
+  pin_55:
+    name: GND
+    number: '55'
+    type: power_in
+  pin_56:
+    name: ANT
+    number: '56'
+    type: passive
+  pin_57:
+    name: GND
+    number: '57'
+    type: power_in
+  pin_58:
+    name: GND
+    number: '58'
+    type: power_in
+  pin_59:
+    name: GND
+    number: '59'
+    type: power_in
+  pin_6:
+    name: DSR
+    number: '6'
+    type: output
+  pin_60:
+    name: GND
+    number: '60'
+    type: power_in
+  pin_61:
+    name: GND
+    number: '61'
+    type: power_in
+  pin_62:
+    name: ANT_DET
+    number: '62'
+    type: input
+  pin_63:
+    name: GND
+    number: '63'
+    type: power_in
+  pin_64:
+    name: GND
+    number: '64'
+    type: power_in
+  pin_65:
+    name: GND
+    number: '65'
+    type: power_in
+  pin_66:
+    name: GND
+    number: '66'
+    type: power_in
+  pin_67:
+    name: GND
+    number: '67'
+    type: power_in
+  pin_68:
+    name: GND
+    number: '68'
+    type: power_in
+  pin_69:
+    name: GND
+    number: '69'
+    type: power_in
+  pin_7:
+    name: RI
+    number: '7'
+    type: output
+  pin_70:
+    name: GND
+    number: '70'
+    type: power_in
+  pin_71:
+    name: GND
+    number: '71'
+    type: power_in
+  pin_72:
+    name: GND
+    number: '72'
+    type: power_in
+  pin_73:
+    name: GND
+    number: '73'
+    type: power_in
+  pin_74:
+    name: GND
+    number: '74'
+    type: power_in
+  pin_75:
+    name: GND
+    number: '75'
+    type: power_in
+  pin_76:
+    name: GND
+    number: '76'
+    type: power_in
+  pin_77:
+    name: GND
+    number: '77'
+    type: power_in
+  pin_78:
+    name: GND
+    number: '78'
+    type: power_in
+  pin_79:
+    name: GND
+    number: '79'
+    type: power_in
+  pin_8:
+    name: DCD
+    number: '8'
+    type: output
+  pin_80:
+    name: GND
+    number: '80'
+    type: power_in
+  pin_81:
+    name: GND
+    number: '81'
+    type: power_in
+  pin_82:
+    name: GND
+    number: '82'
+    type: power_in
+  pin_83:
+    name: GND
+    number: '83'
+    type: power_in
+  pin_84:
+    name: GND
+    number: '84'
+    type: power_in
+  pin_85:
+    name: GND
+    number: '85'
+    type: power_in
+  pin_86:
+    name: GND
+    number: '86'
+    type: power_in
+  pin_87:
+    name: GND
+    number: '87'
+    type: power_in
+  pin_88:
+    name: GND
+    number: '88'
+    type: power_in
+  pin_89:
+    name: GND
+    number: '89'
+    type: power_in
+  pin_9:
+    name: DTR
+    number: '9'
+    type: input
+  pin_90:
+    name: GND
+    number: '90'
+    type: power_in
+  pin_91:
+    name: GND
+    number: '91'
+    type: power_in
+  pin_92:
+    name: GND
+    number: '92'
+    type: power_in
+  pin_93:
+    name: GND
+    number: '93'
+    type: power_in
+  pin_94:
+    name: GND
+    number: '94'
+    type: power_in
+  pin_95:
+    name: GND
+    number: '95'
+    type: power_in
+  pin_96:
+    name: GND
+    number: '96'
+    type: power_in
+product_url: https://learn.sparkfun.com/tutorials/lte-cat-m1nb-iot-shield-hookup-guide/all?print=1
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: u_blox
+taxonomy_15: sara_r410m_02b
+taxonomy_2: module
+taxonomy_3: cellular
+taxonomy_4: lte_cat_m1_nb1
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_cellular_lte_cat_m1_nb1_u_blox_sara_r410m_02b/working.yaml

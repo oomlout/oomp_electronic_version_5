@@ -1,0 +1,93 @@
+category: ic
+category_name: IC
+datasheet_note: ams TCS3472 v1-04 2020-04-10. Pins and supply pp. 5–7, layout p. 29,
+  FN drawing p. 30, TCS34725FN order p. 34.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893297116504064-C2649487.pdf
+dimensions_mm:
+  height: 0.65
+  lead_pitch: 0.65
+  length: 2.0
+  width: 2.4
+  window_height: 0.406
+  window_width: 0.369
+distributors: []
+drawing_handoff:
+  assembly: Decouple VDD, use pullups to VDD, keep NC4 floating and keep optical window
+    clean.
+  board_evidence: Rank 81. All three layouts have pin 1 at +3V3, SDA6 and SCL2 at
+    3 V logic, 4 open and INT5. Legacy pads reach 0.2 mm further outwards, pin 1 extended.
+  dimensions: 2.00 × 2.40 × 0.65 mm, 0.65 mm pitch. Clear compound and NiPdAu contacts.
+    Active array starts 0.877 mm from left, 0.871 mm from top.
+  land_pattern: Figure 36. Rectangular 1 × 0.4 mm lands on 1.5 mm centres, pitch 0.65
+    mm. Inner tips simplified to square. Check stencil.
+  marking: No printed legend visible in package figure 37 p. 30 or sample https://rs.jlcpcb.com/smt-static/inner/image/component/8821862627395878912-C2649487/C2649487-%E7%99%BD.jpg.
+    Index is the square contact. The RGB diagram describes filters, not ink.
+  model_reference: Figure 37 clear encapsulation, six contacts and 3 × 4 array at
+    0.295 mm above base. Die extent, colour and optical transmission illustrative.
+  orientation: Rectangular pin 1 VDD upper left. Pins descend the left side, SDA upper
+    right. Preserve clear optical path.
+  package_reference: Optical six-lead dual flat no-lead. TCS34727FN requires different
+    bus voltage.
+electrical:
+  channels: Red, green, blue and clear, 16 bits each
+  interface: I²C, 7-bit address 0x29, bus at VDD
+  operating_temperature: -30 to 70 °C
+  supply_voltage: 2.7 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_color_light_dfn_6_ams_tcs34725fn
+  symbol: OOMP_Custom:electronic_ic_sensor_color_light_dfn_6_ams_tcs34725fn
+lcsc_search: TCS34725FN
+manufacturer: ams
+manufacturers:
+- manufacturer: ams
+  part_number: TCS34725FN
+name_proper: ams TCS34725FN RGB and clear light sensor with IR filter, I²C, FN-6
+name_readable: ams TCS34725FN RGB and clear light sensor with IR filter, I²C, FN-6
+name_readable_override: ams TCS34725FN RGB and clear light sensor with IR filter,
+  I²C, FN-6
+name_short: ams TCS34725FN RGB and clear light sensor with IR filter, I²C, FN-6
+part_number_manufacturer: TCS34725FN
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: INT
+    number: '5'
+    type: open_collector
+  pin_6:
+    name: SDA
+    number: '6'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/AMS-TCS34725FN/C2649487
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ams
+taxonomy_15: tcs34725fn
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: color_light
+taxonomy_5: dfn_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_color_light_dfn_6_ams_tcs34725fn/working.yaml

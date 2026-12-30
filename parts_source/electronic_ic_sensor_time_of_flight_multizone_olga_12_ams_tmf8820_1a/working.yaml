@@ -1,0 +1,122 @@
+category: ic
+category_name: IC
+datasheet_note: ams OSRAM DS000693 v8-00, 2023-Aug-02. PDF pages 7–11, 95 (printed
+  pages 6–10, 94), ordering information, pinout and Fig. 153. Product page confirms
+  4000 per reel Q65114A1276.
+datasheet_url: https://look.ams-osram.com/m/52236c476132a095/original/TMF8820-21-28-Multizone-Time-of-Flight-Sensor.pdf
+dimensions_mm:
+  height: 1.4
+  length: 4.6
+  pitch: 0.82
+  row_spacing: 1.35
+  width: 2.0
+distributors: []
+drawing_handoff:
+  assembly: Check each rail bypass, optical clearances, laser safety, firmware and
+    calibration. Inspect backside orientation and stencil before release.
+  board_evidence: Both SparkFun IC-16432 boards share 12 contacts after backside reflection
+    and origin correction. 3.3 V on 1/7/12, 2/8/11 grounded, 3 sync, 4 INT, 5/6 I2C,
+    9 EN, 10 GPIO1.
+  dimensions: Fig. 153. 4.6 x 2.0 x 1.4 mm, 1.5 mm max height, terminal 0.50 x 0.35
+    on 0.82 pitch.
+  land_pattern: Sensor_Distance:AMS_OLGA12. KiCad centres +/-0.68 vs nominal +/-0.675.
+    P1-P12 in order. Schematic stacks VDDC,VDD,VDDV and GNDC,GND,GNDV per mandated
+    connections.
+  marking: Fig. 153 note 6. Only 8-digit bottom-side trace code, variable and omitted.
+    Use pin 1 feature only.
+  model_reference: DS000693 Fig. 153 based illustration. Port shape, lens material,
+    recesses, index dimple and finishes approximate. Do not design cover glass from
+    this model.
+  orientation: Pin 1 upper left at VCSEL end. Display rotated 90 degrees counterclockwise
+    to VCSEL left and pin 1 lower left.
+  package_reference: OLGA12, 3x3. Use -1A as catalogue order. Board does not specify
+    reel size. Exclude separate -1AM reel entry.
+electrical:
+  protocol: I2C
+  pull_up: 1.62 to 3.5 V SDA, SCL, INT
+  range: Up to 5000 mm
+  supply: 2.7 to 3.5 V, 3.0 V nominal
+  temperature: -40 to +85 C
+  zones: 3x3
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Sensor_Distance:AMS_OLGA12
+  symbol: Sensor_Distance:TMF8820
+lcsc_search: TMF8820-1A
+manufacturer: ams
+manufacturers:
+- manufacturer: ams
+  part_number: TMF8820-1A
+name_proper: ams TMF8820-1A 3x3 multizone time-of-flight sensor with VCSEL, OLGA-12
+name_readable: ams TMF8820-1A 3x3 multizone time-of-flight sensor with VCSEL, OLGA-12
+name_readable_override: ams TMF8820-1A 3x3 multizone time-of-flight sensor with VCSEL,
+  OLGA-12
+name_short: ams TMF8820-1A 3x3 multizone time-of-flight sensor with VCSEL, OLGA-12
+part_number_manufacturer: TMF8820-1A
+pins:
+  pin_1:
+    name: VDDC
+    number: '1'
+    type: power_in
+  pin_10:
+    name: GPIO1
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: GNDV
+    number: '11'
+    type: power_in
+  pin_12:
+    name: VDDV
+    number: '12'
+    type: power_in
+  pin_2:
+    name: GNDC
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GPIO0
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: INT
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: SCL
+    number: '5'
+    type: input
+  pin_6:
+    name: SDA
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: VDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: EN
+    number: '9'
+    type: input
+product_url: https://ams-osram.com/products/sensor-solutions/direct-time-of-flight-sensors-dtof/ams-tmf8820-3x3-multi-zone-time-of-flight-sensor
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ams
+taxonomy_15: tmf8820_1a
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight_multizone
+taxonomy_5: olga_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_time_of_flight_multizone_olga_12_ams_tmf8820_1a/working.yaml

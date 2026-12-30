@@ -1,0 +1,82 @@
+category: transistor
+category_name: Transistor
+datasheet_note: Diodes Inc. DS37639 Rev 2-2, DMG3406L marking and pins p. 1, limits
+  p. 2 and SOT23 outline p. 5.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588885238978392064-C460978.pdf
+dimensions_mm:
+  height: 1.025
+  lead_pitch: 0.915
+  length: 2.9
+  overall_width_across_leads: 2.4
+  width: 1.3
+distributors:
+- key: jlcpcb
+  part_number: C460978
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C460978
+drawing_handoff:
+  assembly: Verify RDS(on) at actual drive and thermal dissipation on RGB channels.
+    Check enable pull-up.
+  board_evidence: Rank 168. Prop Maker Q2/Q4/Q5/Q6 all G1 S2 D3. Order chosen from
+    DMG3406 base and SOT-23 pattern.
+  dimensions: 2.9 × 1.3 mm body, 2.4 mm lead span and 1.025 mm total height typical.
+  land_pattern: Compare KiCad 1.475 × 0.60 mm lands with p. 5. Eagle SOT23-WIDE pads
+    1.0 × 1.2 mm at 2 mm row separation.
+  marking: N36 fixed code per p. 1. Keep right edge free of the variable YM suffix.
+  model_reference: KiCad SOT-23 scaled to typical span, length and K1 height. Lead
+    pitch near nominal, within G limits.
+  orientation: Upright text with the two leads below. Turn clockwise to match KiCad
+    G1 upper left.
+  package_reference: SOT23, -7 tape and reel.
+electrical:
+  continuous_drain_current: 3.6 A at 25 °C with 10 V drive per note 6
+  drain_source_voltage: 30 V
+  gate_source_voltage: ±20 V
+  on_resistance: 50 mΩ max at 10 V, 70 mΩ max at 4.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: Transistor_FET:DMG3406L
+lcsc_search: DMG3406L-7
+manufacturer: Diodes Incorporated
+manufacturers:
+- manufacturer: Diodes Incorporated
+  part_number: DMG3406L-7
+name_proper: Diodes Incorporated DMG3406L-7 30 V N-channel enhancement MOSFET, SOT-23
+name_readable: Diodes Incorporated DMG3406L-7 30 V N-channel enhancement MOSFET, SOT-23
+name_readable_override: Diodes Incorporated DMG3406L-7 30 V N-channel enhancement
+  MOSFET, SOT-23
+name_short: Diodes Incorporated DMG3406L-7 30 V N-channel enhancement MOSFET, SOT-23
+part_number_jlcpcb: C460978
+part_number_manufacturer: DMG3406L-7
+pins:
+  pin_1:
+    name: G
+    number: '1'
+    type: input
+  pin_2:
+    name: S
+    number: '2'
+    type: passive
+  pin_3:
+    name: D
+    number: '3'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/DiodesIncorporated-DMG3406L7/C460978
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: diodes_incorporated
+taxonomy_15: dmg3406l_7
+taxonomy_2: transistor
+taxonomy_3: sot_23
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_diodes_incorporated_dmg3406l_7/working.yaml

@@ -1,0 +1,104 @@
+category: amplifier
+category_name: Amplifier
+datasheet_note: TI INA240 ZHCSFM1C. D package p. 3, option addendum PDF p. 26, D0008
+  outline pp. 32–34.
+datasheet_url: https://www.ti.com/cn/lit/gpn/ina240
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  overall_width_across_leads: 6
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C2060769
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2060769
+drawing_handoff:
+  assembly: Use Kelvin inputs. Check shunt polarity, 1.65 V nominal midpoint, gain
+    headroom and PWM settling.
+  board_evidence: Rank 169. All U/V/W phases ground 4, permitted by TI Table 6-1.
+    KiCad labels 4 GND. TI describes it as internally NC. REF2 high, REF1 grounded.
+  dimensions: 3.9 × 4.9 mm nominal body, 6 mm span and 1.75 mm maximum height.
+  land_pattern: KiCad 1.95 × 0.60 mm opposed lands, centres ±2.475 mm vs Eagle 1.4605
+    × 0.5588 at ±2.72415. Check heel.
+  marking: I240A1 in TI ordering table and C2060769 photo upper line. Omit factory
+    and tracking lines.
+  model_reference: KiCad SOIC-8 with top line toward the side opposite pin 1.
+  orientation: IN− pin 1 upper left in KiCad. Text upright with the dot lower left.
+  package_reference: TI D SOIC-8. The PW version swaps pin assignments.
+electrical:
+  common_mode_voltage: -4 to +80 V
+  gain: 20 V/V
+  supply_voltage: 2.7 to 5.5 V
+  temperature: -40 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: Amplifier_Current:INA240A1D
+lcsc_search: INA240A1DR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: INA240A1DR
+name_proper: Texas Instruments INA240A1DR bidirectional 20 V/V current sense amplifier,
+  SOIC-8
+name_readable: Texas Instruments INA240A1DR bidirectional 20 V/V current sense amplifier,
+  SOIC-8
+name_readable_override: Texas Instruments INA240A1DR bidirectional 20 V/V current
+  sense amplifier, SOIC-8
+name_short: Texas Instruments INA240A1DR bidirectional 20 V/V current sense amplifier,
+  SOIC-8
+part_number_jlcpcb: C2060769
+part_number_manufacturer: INA240A1DR
+pins:
+  pin_1:
+    name: IN-
+    number: '1'
+    type: input
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: REF2
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: passive
+  pin_5:
+    name: OUT
+    number: '5'
+    type: output
+  pin_6:
+    name: VS
+    number: '6'
+    type: power_in
+  pin_7:
+    name: REF1
+    number: '7'
+    type: input
+  pin_8:
+    name: IN+
+    number: '8'
+    type: input
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-INA240A1DR/C2060769
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: ina240a1dr
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: current_sense_20_v_v
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_amplifier_current_sense_20_v_v_soic_8_texas_instruments_ina240a1dr/working.yaml

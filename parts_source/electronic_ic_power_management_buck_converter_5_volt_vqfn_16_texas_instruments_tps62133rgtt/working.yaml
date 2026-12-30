@@ -1,0 +1,134 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI TPS6213x, pin functions p. 3, order addendum p. 33 and RGT0016C
+  pp. 40–42.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps62132
+dimensions_mm:
+  height: 0.9
+  lead_pitch: 0.5
+  length: 3
+  width: 3
+distributors:
+- key: jlcpcb
+  part_number: C2070960
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2070960
+drawing_handoff:
+  assembly: Check thermal vias, switch loop and fixed-output FB strap. Maintain quiet
+    sense return.
+  board_evidence: Rank 242 SparkFun IOIO OTG uses 0.85 × 0.28, EXT 1.68 square grounded,
+    FB grounded, VOS to 5 V and EN to VIN.
+  dimensions: 3 × 3 × 0.9, 1.68 square paddle, pitch 0.5.
+  land_pattern: KiCad 0.825 × 0.25 at ±1.4625 versus p. 41 0.60 × 0.24 at ±1.40. Match
+    EP to ground.
+  marking: p. 33 and original C2070960 photo confirm QVZ. Exclude remaining trace
+    lines.
+  model_reference: RGT outline, side metallisation and font approximate.
+  orientation: Pin 1 SW upper left in reading view.
+  package_reference: RGT0016C VQFN, 250 on small reel.
+electrical:
+  input_voltage: 3–17 V, allow headroom above output
+  output_current: 3 A subject to thermal and inductor limits
+  output_voltage: 5 V nominal
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm
+  symbol: Regulator_Switching:TPS62133
+lcsc_search: TPS62133RGTT
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS62133RGTT
+name_proper: TI TPS62133RGTT 5 V 3 A step-down converter
+name_readable: TI TPS62133RGTT 5 V 3 A step-down converter
+name_readable_override: TI TPS62133RGTT 5 V 3 A step-down converter
+name_short: TI TPS62133RGTT 5 V 3 A step-down converter
+part_number_jlcpcb: C2070960
+part_number_manufacturer: TPS62133RGTT
+pins:
+  pin_1:
+    name: SW
+    number: '1'
+    type: output
+  pin_10:
+    name: AVIN
+    number: '10'
+    type: power_in
+  pin_11:
+    name: PVIN
+    number: '11'
+    type: passive
+  pin_12:
+    name: PVIN
+    number: '12'
+    type: passive
+  pin_13:
+    name: EN
+    number: '13'
+    type: input
+  pin_14:
+    name: VOS
+    number: '14'
+    type: input
+  pin_15:
+    name: PGND
+    number: '15'
+    type: passive
+  pin_16:
+    name: PGND
+    number: '16'
+    type: passive
+  pin_17:
+    name: EP
+    number: '17'
+    type: passive
+  pin_2:
+    name: SW
+    number: '2'
+    type: passive
+  pin_3:
+    name: SW
+    number: '3'
+    type: passive
+  pin_4:
+    name: PG
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: FB
+    number: '5'
+    type: input
+  pin_6:
+    name: AGND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: FSW
+    number: '7'
+    type: input
+  pin_8:
+    name: DEF
+    number: '8'
+    type: input
+  pin_9:
+    name: SS/TR
+    number: '9'
+    type: input
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS62133RGTT/C2070960
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps62133rgtt
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter_5_volt
+taxonomy_5: vqfn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_converter_5_volt_vqfn_16_texas_instruments_tps62133rgtt/working.yaml

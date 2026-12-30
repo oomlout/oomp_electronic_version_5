@@ -1,0 +1,134 @@
+category: logic
+category_name: Logic
+datasheet_note: Nexperia 74HC_HCT4052 Rev 15. SO16 p. 2, pin and function p. 5, operating
+  conditions p. 6, SOT109-1 p. 19. Product page 933714830653 marking column.
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/74HC_HCT4052.pdf
+dimensions_mm:
+  body_width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  length: 6.0
+  width: 9.9
+distributors: []
+drawing_handoff:
+  assembly: Verify HC input levels, analogue swing, boot strapping and part suffix.
+    Do not substitute 74HCT at 3.3 V.
+  board_evidence: Four IC-13103 sites explicitly specify 74HC4052D, VEE and enable
+    tied to ground, 3.3 V supply. S1 pin 9 and S0 pin 10. No separate MPN field.
+  dimensions: 3.8 to 4.0 x 9.8 to 10.0 body, span 5.8 to 6.2 and height max 1.75.
+  land_pattern: Source SO16 at 1.27 pitch, 0.60 x 1.20 on 5.60 row centres. Check
+    toe and heel against longer KiCad pads.
+  marking: Nexperia product page, active order 933714830653, Marking column 74HC4052D.
+    Omit reel suffix and production codes. Text size and placement illustrative.
+  model_reference: KiCad SOIC-16 within p. 19 envelope. Generic lead bends and pin
+    recess.
+  orientation: Pin 1 upper left. Rotate counterclockwise to put pin 1 at lower left
+    as on source boards.
+  package_reference: SO16 SOT109-1, 2500 reel. Distinct from 74HC4052PW,118 TSSOP
+    and Texas Instruments CD74HC4052M96.
+electrical:
+  logic: HC, active-low enable, S1 and S0 select both channels
+  operating_temperature: -40 to +125 C
+  signal_range: VEE to VCC
+  supply: VCC relative to both GND and VEE 2 to 10 V per Table 5
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  symbol: 4xxx:4052
+lcsc_search: 74HC4052D,653
+manufacturer: Nexperia
+manufacturers:
+- manufacturer: Nexperia
+  part_number: 74HC4052D,653
+name_proper: Nexperia 74HC4052D,653 dual four-channel analogue multiplexer and demultiplexer,
+  SO16
+name_readable: Nexperia 74HC4052D,653 dual four-channel analogue multiplexer and demultiplexer,
+  SO16
+name_readable_override: Nexperia 74HC4052D,653 dual four-channel analogue multiplexer
+  and demultiplexer, SO16
+name_short: Nexperia 74HC4052D,653 dual four-channel analogue multiplexer and demultiplexer,
+  SO16
+part_number_manufacturer: 74HC4052D,653
+pins:
+  pin_1:
+    name: 2Y0
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: S0
+    number: '10'
+    type: input
+  pin_11:
+    name: 1Y3
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: 1Y0
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: 1Z
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: 1Y1
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: 1Y2
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power_in
+  pin_2:
+    name: 2Y2
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: 2Z
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: 2Y3
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: 2Y1
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: ~{E}
+    number: '6'
+    type: input
+  pin_7:
+    name: VEE
+    number: '7'
+    type: power_in
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: S1
+    number: '9'
+    type: input
+product_url: https://www.nexperia.com/product/74HC4052D
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nexperia
+taxonomy_15: 74hc4052d_653
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: dual_4_channel_analog_multiplexer_demultiplexer
+taxonomy_5: soic_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_dual_4_channel_analog_multiplexer_demultiplexer_soic_16_nexperia_74hc4052d_653/working.yaml

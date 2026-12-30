@@ -1,0 +1,109 @@
+category: ic
+category_name: IC
+datasheet_note: Nexperia 74LVC_LVCH2T45 rev 14 pp. 2–6 and 26. Board identifies the
+  LVC DC type. LCSC C730237 confirms the ,125 order and V45.
+datasheet_url: https://assets.nexperia.com/documents/data-sheet/74LVC_LVCH2T45.pdf
+dimensions_mm:
+  height: 0.85
+  lead_pitch: 0.5
+  length: 2.0
+  overall_width_across_leads: 3.1
+  width: 2.3
+distributors:
+- key: jlcpcb
+  part_number: C730237
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C730237
+drawing_handoff:
+  assembly: Review longer KiCad lands and nearby clearances before substitution. Direction
+    fixed A to B. Keep TP3 free of other drivers.
+  board_evidence: SparkFun GNSS Mosaic-T U2 IC-19989. Pins 1 and 5 at 1.8 V. 2 and
+    3 share PPS_1V8. 4 GND, 6 to TP3, 7 PPS, 8 at 3.3 V. Original KiCad board confirms
+    both outputs.
+  dimensions: Body 1.9–2.1 × 2.2–2.4, span 3.0–3.2, pitch 0.5 and maximum height 0.85.
+  land_pattern: KiCad pad 1 at −1.4,−0.75, 1.25 × 0.35. Board at −1.475,−0.75, 0.55
+    × 0.30. Both 0.50 pitch.
+  marking: V45 per p. 2 and photo. Dot lower left below text when leads run along
+    top and bottom. Rotate clockwise for KiCad. Omit trace codes.
+  model_reference: KiCad VSSOP-8 nominal width and length, maximum height. Text size
+    approximate.
+  orientation: Top view pin 1 upper left with leads at left and right. Pins 1–4 VCCA,
+    1A, 2A, GND. Pins 5–8 DIR, 2B, 1B, VCCB.
+  package_reference: DC SOT765-1 VSSOP8 per p. 26. Use LVC without H bus hold.
+electrical:
+  function: DIR high A to B, low B to A. Either supply at GND places both ports in
+    high impedance.
+  inputs: DIR referenced to VCCA. At 1.8 V, VIH ≥1.17 V and VIL ≤0.63 V. At 3.3 V,
+    VIH ≥2 V and VIL ≤0.8 V.
+  supply_voltage: Each rail 1.2 to 5.5 V
+  temperature: −40 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:VSSOP-8_2.3x2mm_P0.5mm
+  symbol: Logic_LevelTranslator:74LVC2T45DC
+lcsc_search: 74LVC2T45DC,125
+manufacturer: Nexperia
+manufacturers:
+- manufacturer: Nexperia
+  part_number: 74LVC2T45DC,125
+name_proper: Nexperia 74LVC2T45DC,125 two-bit dual-supply translating transceiver,
+  VSSOP8
+name_readable: Nexperia 74LVC2T45DC,125 two-bit dual-supply translating transceiver,
+  VSSOP8
+name_readable_override: Nexperia 74LVC2T45DC,125 two-bit dual-supply translating transceiver,
+  VSSOP8
+name_short: Nexperia 74LVC2T45DC,125 two-bit dual-supply translating transceiver,
+  VSSOP8
+part_number_jlcpcb: C730237
+part_number_manufacturer: 74LVC2T45DC,125
+pins:
+  pin_1:
+    name: VCCA
+    number: '1'
+    type: power_in
+  pin_2:
+    name: 1A
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: 2A
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: DIR
+    number: '5'
+    type: input
+  pin_6:
+    name: 2B
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: 1B
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCCB
+    number: '8'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C730237.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nexperia
+taxonomy_15: 74lvc2t45dc_125
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: dual_supply_translating_transceiver
+taxonomy_5: vssop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_dual_supply_translating_transceiver_vssop_8_nexperia_74lvc2t45dc_125/working.yaml

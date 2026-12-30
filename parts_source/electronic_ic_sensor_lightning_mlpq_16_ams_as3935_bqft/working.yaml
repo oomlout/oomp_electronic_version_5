@@ -1,0 +1,129 @@
+category: ic
+category_name: IC
+datasheet_note: ams AS3935 v1-04 via SparkFun. AS3935-BQFT figure 49 p. 38, dimensions
+  and marking variables p. 37, pins pp. 4–5.
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/9/2/1/AS3935_Datasheet_EN_v2.pdf
+dimensions_mm:
+  height: 0.75
+  lead_pitch: 0.65
+  length: 4
+  width: 4
+distributors: []
+drawing_handoff:
+  assembly: Ground EP to pin 4 plane, verify regulator strapping and tune the external
+    resonant network.
+  board_evidence: Rank 121. Both tie VDD and VREG to 3.3 V with EN_VREG grounded.
+    First board selects SPI. Second breaks out SI and ADD pins. Pin 14 open.
+  dimensions: 4 × 4 × 0.75 mm, pitch 0.65 mm, nominal EP 2.70 mm square.
+  land_pattern: KiCad MLPQ 2.80 mm EP and 0.80 × 0.35 mm peripheral lands. Both guides
+    use 2.70 mm EP and 0.70 × 0.35 mm leads with small centre offset. Review stencil.
+  marking: AS3935 per p. 38 ordering table. Omit all date, site and trace characters
+    described in figure 48.
+  model_reference: Nominal figure 47 envelope. Corner radii, dot and typeface illustrative.
+  orientation: ACG upper left in top view, EP underneath. Text orientation illustrative.
+  package_reference: 16LD MLPQ plus ground pad. Symbol shows NC pin 14 explicitly.
+electrical:
+  interface: SPI or I2C selected by SI
+  supply: 2.4–5.5 V with regulator on, 2.4–3.6 V with regulator off
+  temperature: -40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:MLPQ-16-1EP_4x4mm_P0.65mm_EP2.8x2.8mm
+  symbol: OOMP_Custom:electronic_ic_sensor_lightning_mlpq_16_ams_as3935_bqft
+lcsc_search: AS3935-BQFT
+manufacturer: ams
+manufacturers:
+- manufacturer: ams
+  part_number: AS3935-BQFT
+name_proper: ams AS3935-BQFT Franklin lightning sensor, MLPQ-16
+name_readable: ams AS3935-BQFT Franklin lightning sensor, MLPQ-16
+name_readable_override: ams AS3935-BQFT Franklin lightning sensor, MLPQ-16
+name_short: ams AS3935-BQFT Franklin lightning sensor, MLPQ-16
+part_number_manufacturer: AS3935-BQFT
+pins:
+  pin_1:
+    name: ACG
+    number: '1'
+    type: passive
+  pin_10:
+    name: IRQ
+    number: '10'
+    type: output
+  pin_11:
+    name: I2CL/SCL
+    number: '11'
+    type: input
+  pin_12:
+    name: MISO
+    number: '12'
+    type: output
+  pin_13:
+    name: I2CD/MOSI
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: ADD0
+    number: '15'
+    type: input
+  pin_16:
+    name: ADD1
+    number: '16'
+    type: input
+  pin_17:
+    name: EP
+    number: '17'
+    type: power_in
+  pin_2:
+    name: INN
+    number: '2'
+    type: input
+  pin_3:
+    name: INP
+    number: '3'
+    type: input
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VREG
+    number: '6'
+    type: passive
+  pin_7:
+    name: EN_VREG
+    number: '7'
+    type: input
+  pin_8:
+    name: CS
+    number: '8'
+    type: input
+  pin_9:
+    name: SI
+    number: '9'
+    type: input
+product_url: https://learn.sparkfun.com/tutorials/sparkfun-as3935-lightning-detector-hookup-guide-v20/all
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ams
+taxonomy_15: as3935_bqft
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: lightning
+taxonomy_5: mlpq_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_lightning_mlpq_16_ams_as3935_bqft/working.yaml

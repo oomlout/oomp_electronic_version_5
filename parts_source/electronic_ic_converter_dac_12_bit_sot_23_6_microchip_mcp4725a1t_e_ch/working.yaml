@@ -1,0 +1,95 @@
+category: interface
+category_name: Interface
+datasheet_note: Microchip DS22039D pp. 1, 13 specifications and pins, p. 43 marking
+  table, p. 44 six-lead drawing.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586201471419895808-C61423.pdf
+dimensions_mm:
+  height: 0.95
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  width: 2.8
+distributors:
+- key: jlcpcb
+  part_number: C61423
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C61423
+drawing_handoff:
+  assembly: Decouple VDD, set A0 and verify the I²C pull-ups, EEPROM defaults and
+    rail-dependent output range.
+  board_evidence: Rank 129. Both specify A1T-E/CH with SDA on 4 and SCL on 5. Rotated
+    legacy footprint uses 1.20 × 0.55 mm at ±1.30 mm.
+  dimensions: Length 2.70–3.10 mm, span 2.20–3.20 mm, height 0.90–1.45 mm. Lead pitch
+    0.95 mm.
+  land_pattern: KiCad 1.325 × 0.60 mm contacts at ±1.1375 mm. Check toe extension
+    against the original board.
+  marking: AP per A1 row. Omit NN traceability characters. AJ25 illustrates a different
+    address option.
+  model_reference: KiCad low-profile TSOT-23-6 geometry within the CH envelope. Height
+    0.95 mm illustrated, reserve 1.45 mm.
+  orientation: KiCad pin 1 VOUT upper left, rotate top legend 90° from the three-leads-down
+    view.
+  package_reference: Microchip CH 6-lead SOT-23.
+electrical:
+  interface: I²C, 7-bit 0x62 or 0x63 via A0
+  reference: VDD
+  resolution: 12 bits
+  supply: 2.7 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+  symbol: Analog_DAC:MCP4725xxx-xCH
+lcsc_search: MCP4725A1T-E/CH
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: MCP4725A1T-E/CH
+name_proper: Microchip MCP4725A1T-E/CH 12-bit I²C DAC with EEPROM, SOT-23-6
+name_readable: Microchip MCP4725A1T-E/CH 12-bit I²C DAC with EEPROM, SOT-23-6
+name_readable_override: Microchip MCP4725A1T-E/CH 12-bit I²C DAC with EEPROM, SOT-23-6
+name_short: Microchip MCP4725A1T-E/CH 12-bit I²C DAC with EEPROM, SOT-23-6
+part_number_jlcpcb: C61423
+part_number_manufacturer: MCP4725A1T-E/CH
+pins:
+  pin_1:
+    name: VOUT
+    number: '1'
+    type: output
+  pin_2:
+    name: VSS
+    number: '2'
+    type: power_in
+  pin_3:
+    name: VDD
+    number: '3'
+    type: power_in
+  pin_4:
+    name: SDA
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SCL
+    number: '5'
+    type: input
+  pin_6:
+    name: A0
+    number: '6'
+    type: input
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP4725A1T_ECH/C61423
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mcp4725a1t_e_ch
+taxonomy_2: ic
+taxonomy_3: converter
+taxonomy_4: dac_12_bit
+taxonomy_5: sot_23_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_converter_dac_12_bit_sot_23_6_microchip_mcp4725a1t_e_ch/working.yaml

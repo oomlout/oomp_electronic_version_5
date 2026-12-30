@@ -1,0 +1,98 @@
+category: ic
+category_name: IC
+datasheet_note: Melexis 3901090632 Rev. 12 March 2023 via Mouser pp. 5, 8–9, 21, 45–47.
+  DCB confirmed at https://www.adafruit.com/product/6403 . 000 inferred from 3V3 I2C.
+datasheet_url: https://www.mouser.com/datasheet/2/734/MLX90632_Datasheet_Melexis-1595868.pdf
+dimensions_mm:
+  height: 0.95
+  length: 3.0
+  pitch: 0.5
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: Verify paddle net, via pattern and stencil before manufacture. Review
+    thermal gradients. Keep C1 within 10 mm. Fig. 25 stencil at most 100 um. Confirm
+    3.3 V I2C grade on BOM.
+  board_evidence: Adafruit 6403 U1 1 SDA_3V, 2 3.3V, 3 GND, 4 SCL_3V and 5 ADDR. 6
+    EXP is board numbering only. Ground on this board, no explicit EP net in Table
+    5. Exclude BCB and 1.8 V DCB-100.
+  dimensions: 3.00 square ±0.10, 0.90–1.00 high. Nominal 2.50 x 2.10 exposed pad.
+    2.01 x 1.43 opening.
+  land_pattern: Adafruit 6403 U1 board variant. Five 0.75 x 0.25 lands radius 0.10.
+    Paddle 2.00 x 2.30 with three 0.508 square apertures. Differs from Melexis Fig.
+    25, which specifies eight tented or plugged 0.20 vias and 0.25 square stencil
+    windows. Vias not included.
+  marking: Fig. 24 and https://cdn-shop.adafruit.com/970x728/6403-04.jpg . Only D
+    fixed. Exclude five lot digits.
+  model_reference: Fig. 24 nominal envelope and land geometry. Approximate window
+    rim and finish. No photographic reflections reproduced.
+  orientation: P. 8 pin 1 lower left with code below window. Rotate clockwise for
+    upper left pin 1 on footprint.
+  package_reference: LD SFN 3x3. Five signal and supply lands plus unnumbered exposed
+    paddle.
+electrical:
+  field_of_view: 50 degrees
+  grade: D medical accuracy
+  interface: 3.3 V I2C
+  supply: 3.0–3.6 V
+  temperature: -20 to +85 C sensor temperature
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_infrared_temperature_sfn_5_melexis_mlx90632sld_dcb_000_re
+  symbol: OOMP_Custom:electronic_ic_sensor_infrared_temperature_sfn_5_melexis_mlx90632sld_dcb_000_re
+lcsc_search: MLX90632SLD-DCB-000-RE
+manufacturer: Melexis
+manufacturers:
+- manufacturer: Melexis
+  part_number: MLX90632SLD-DCB-000-RE
+name_proper: Melexis MLX90632SLD-DCB-000-RE medical-grade FIR temperature sensor,
+  SFN-5
+name_readable: Melexis MLX90632SLD-DCB-000-RE medical-grade FIR temperature sensor,
+  SFN-5
+name_readable_override: Melexis MLX90632SLD-DCB-000-RE medical-grade FIR temperature
+  sensor, SFN-5
+name_short: Melexis MLX90632SLD-DCB-000-RE medical-grade FIR temperature sensor, SFN-5
+part_number_manufacturer: MLX90632SLD-DCB-000-RE
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: VDD
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: SCL
+    number: '4'
+    type: input
+  pin_5:
+    name: ADDR
+    number: '5'
+    type: input
+  pin_6:
+    name: EXP
+    number: '6'
+    type: passive
+product_url: https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90632
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: melexis
+taxonomy_15: mlx90632sld_dcb_000_re
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_temperature
+taxonomy_5: sfn_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_infrared_temperature_sfn_5_melexis_mlx90632sld_dcb_000_re/working.yaml

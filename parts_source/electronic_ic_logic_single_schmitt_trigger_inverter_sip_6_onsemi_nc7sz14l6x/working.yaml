@@ -1,0 +1,96 @@
+category: logic
+category_name: Logic
+datasheet_note: onsemi NC7SZ14/D Rev. 6 pp. 1–2, order table p. 5 and SIP6 CASE 127EB
+  drawing p. 6.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588876909421998080-C895592.pdf
+dimensions_mm:
+  height: 0.5
+  lead_pitch: 0.5
+  length: 1.45
+  width: 1
+distributors:
+- key: jlcpcb
+  part_number: C895592
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C895592
+drawing_handoff:
+  assembly: Confirm 3.3 V logic thresholds, inversion and rail bypass. NC7SZ14-D is
+    the board value, L6X selected by footprint.
+  board_evidence: Rank 176. RTK Express Plus U8 and U9 translate EXT_WT and EXT_DIR
+    into inverted ZED signals. P1 and P5 unused. Eagle 0.52 mm long pads all around
+    with a small origin shift.
+  dimensions: 1.45 × 1.00 × 0.50 mm nominal. Terminal one extended to 0.4 mm, inner
+    corner chamfer 0.075 mm.
+  land_pattern: CASE 127EB recommended six 0.30 mm lands. Length 0.52 mm on pad 1
+    and 0.49 on others. 0.50 mm pitch and 0.75 mm between rows.
+  marking: B6 upper line per pp. 1 and 5 with rectangular lower-left index. Omit KK
+    and XYZ lot, date and plant information.
+  model_reference: Nominal MicroPak outline, longer pin 1 with 45 degree corner cut.
+    Letter proportions illustrative.
+  orientation: Case drawing top view. Pin 1 lower left, row 1–3 below. Pin table on
+    p. 2 is rotated.
+  package_reference: SIP6 CASE 127EB MicroPak. Do not use SOT23, SC88 or smaller UDFN.
+electrical:
+  drive: ±24 mA at 3 V
+  input: Schmitt trigger, tolerates up to 5.5 V
+  supply_voltage: 1.65 to 5.5 V
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_logic_single_schmitt_trigger_inverter_sip_6_onsemi_nc7sz14l6x
+  symbol: OOMP_Custom:electronic_ic_logic_single_schmitt_trigger_inverter_sip_6_onsemi_nc7sz14l6x
+lcsc_search: NC7SZ14L6X
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: NC7SZ14L6X
+name_proper: onsemi NC7SZ14L6X TinyLogic Schmitt trigger inverter, six-pad MicroPak
+name_readable: onsemi NC7SZ14L6X TinyLogic Schmitt trigger inverter, six-pad MicroPak
+name_readable_override: onsemi NC7SZ14L6X TinyLogic Schmitt trigger inverter, six-pad
+  MicroPak
+name_short: onsemi NC7SZ14L6X TinyLogic Schmitt trigger inverter, six-pad MicroPak
+part_number_jlcpcb: C895592
+part_number_manufacturer: NC7SZ14L6X
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_2:
+    name: A
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: Y
+    number: '4'
+    type: output
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: VCC
+    number: '6'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/onsemi-NC7SZ14L6X/C895592
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: nc7sz14l6x
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: single_schmitt_trigger_inverter
+taxonomy_5: sip_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_single_schmitt_trigger_inverter_sip_6_onsemi_nc7sz14l6x/working.yaml

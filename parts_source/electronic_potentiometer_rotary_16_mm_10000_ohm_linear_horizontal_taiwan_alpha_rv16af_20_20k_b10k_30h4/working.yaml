@@ -1,0 +1,97 @@
+category: other
+category_name: Other
+datasheet_note: Taiwan Alpha metal shaft series via Electric Druid. PDF p. 1 order
+  key, p. 2 RV16AF-20, p. 4 type 20 and ratings, p. 6 K shaft and RV16A bushing. Full
+  order and tolerance per Rapid 65-0715 in queue/601_1100/evidence/623/reference.jpg.
+datasheet_url: https://electricdruid.net/wp-content/uploads/2016/12/Taiwan-Alpha-16mm-pots-datasheet.pdf
+dimensions_mm:
+  body_depth: 9.1
+  body_diameter: 16.5
+  height: 24.5
+  knurl_length: 11.0
+  length: 17.0
+  pitch: 5.0
+  shaft_diameter: 6.0
+  shaft_height_from_board: 12.5
+  shaft_length: 20.0
+  terminal_length: 3.5
+  width: 29.1
+distributors: []
+drawing_handoff:
+  assembly: Verify taper and end direction, shaft reach, panel offset, antirotation
+    tab and thread engagement. Review hole tolerances before release. Do not assign
+    exact order from family and resistance alone.
+  board_evidence: All 12 SparkFun POT_ALPHA_RV16AF-20 sites match pitch, numbering
+    and wiper. Gyrator EQ two and both Teensy Pedal designs five each. Source uses
+    Ø1.50 drills and shows only 17 mm projection from lead row versus 23.8 here.
+  dimensions: 17 mm front, Ø16.5 can. Row 3.8 behind front and 5.3 from back. Axis
+    12.5 above board. M7 × 0.75 bushing 6.5 long and Ø6 × 20 split K shaft with 18
+    teeth. Height includes 3.5 tails.
+  land_pattern: Page 2 mono layout. Three Ø1.20 finished holes at 5 mm pitch for 1
+    × 0.5 terminals. Ø2.54 copper per original. Conservative envelope includes entire
+    projecting shaft. No tap hole.
+  marking: Rapid photo shows no fixed legible text. Rear face unverified. Do not infer
+    body printing from B10K order code.
+  model_reference: PDF pp. 2 and 6 and Rapid photo. Installed washer and nut illustrated
+    without panel. Thread crests, shell crimps and insulating wafer simplified.
+  orientation: Face the shaft with leads down. 1 CCW at left, 2 wiper, 3 CW at right.
+    Shaft projects toward positive KiCad Y. Index tab at left.
+  package_reference: RV16AF-20 horizontal PC terminals, 20K shaft, B10K resistance
+    curve and value. 30H4 tail per Rapid. Three terminals only.
+electrical:
+  maximum_voltage: 200 V AC family ceiling subject to track dissipation. 35.4 V RMS
+    at 10 kΩ nominal and rated power.
+  power: 0.125 W
+  resistance_ohm: 10000
+  taper: B linear
+  tolerance: ±20%
+  travel: 300° ±5°, no detent
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_potentiometer_rotary_16_mm_10000_ohm_linear_horizontal_taiwan_alpha_rv16af_20_20k_b10k_30h4
+  symbol: Device:R_Potentiometer
+lcsc_search: RV16AF-20-20K-B10K-30H4
+manufacturer: Taiwan Alpha
+manufacturers:
+- manufacturer: Taiwan Alpha
+  part_number: RV16AF-20-20K-B10K-30H4
+name_proper: Taiwan Alpha RV16AF 10 kΩ linear horizontal potentiometer, 20 mm split
+  knurled shaft
+name_readable: Taiwan Alpha RV16AF 10 kΩ linear horizontal potentiometer, 20 mm split
+  knurled shaft
+name_readable_override: Taiwan Alpha RV16AF 10 kΩ linear horizontal potentiometer,
+  20 mm split knurled shaft
+name_short: Taiwan Alpha RV16AF 10 kΩ linear horizontal potentiometer, 20 mm split
+  knurled shaft
+part_number_manufacturer: RV16AF-20-20K-B10K-30H4
+pins:
+  pin_1:
+    name: CCW
+    number: '1'
+    type: passive
+  pin_2:
+    name: WIPER
+    number: '2'
+    type: passive
+  pin_3:
+    name: CW
+    number: '3'
+    type: passive
+product_url: https://www.rapidonline.com/taiwan-alpha-rv16af-10k-lin-16mm-metal-case-pcb-potentiometer-65-0715
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: taiwan_alpha
+taxonomy_15: rv16af_20_20k_b10k_30h4
+taxonomy_2: potentiometer
+taxonomy_3: rotary
+taxonomy_4: 16_mm
+taxonomy_5: 10000_ohm
+taxonomy_6: linear
+taxonomy_7: horizontal
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_potentiometer_rotary_16_mm_10000_ohm_linear_horizontal_taiwan_alpha_rv16af_20_20k_b10k_30h4/working.yaml

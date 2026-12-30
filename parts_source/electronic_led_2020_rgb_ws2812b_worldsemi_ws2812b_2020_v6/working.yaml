@@ -1,0 +1,93 @@
+category: led
+category_name: LED
+datasheet_note: Worldsemi WS2812B-2020-V6, 10 pages. Supply p. 1, mechanical drawing,
+  lands and pin table p. 2, electrical p. 3, 24-bit data and application figures following.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8788162877201104896-C52917434.pdf
+dimensions_mm:
+  height: 0.84
+  length: 2.0
+  substrate_height: 0.28
+  terminal_pitch: 1.1
+  width: 2.0
+distributors:
+- key: jlcpcb
+  part_number: C52917434
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C52917434
+drawing_handoff:
+  assembly: Verify cascade direction, local supply decoupling and current budget on
+    each board.
+  board_evidence: Rank 16. All 13 layouts follow the manufacturer top view, rotated
+    180° relative to KiCad. Eleven have named pads and two have numbered pads. Nine
+    supplies explicitly reference 3.3 V. Confirm RAW, VOUT and unnamed supplies, level
+    margins and the fitted revision.
+  dimensions: 2.00 × 2.00 × 0.84 mm, substrate 0.28 mm. Drawing tolerance ±0.15 mm.
+  land_pattern: Four 0.70 mm square contacts, centres 1.83 × 1.10 mm apart per p.
+    2. Pin 1 in the KiCad top-left corner.
+  marking: No fixed printed text shown. Model the back stripe and rectangular controller
+    die. The G R B, DI, DO and supply labels in the drawing are annotations. JLCPCB
+    C52917434 front sample shows a pale body and dark die.
+  model_reference: KiCad references a missing 2020 STEP. Drawing-based unlit display
+    with castellations, polarity stripe and die positions. Lens, metal finish and
+    chip shapes illustrative.
+  orientation: Turn the manufacturer top view 180° to put pin 1 DO at upper left,
+    2 GND lower left, 3 DI lower right and 4 VDD upper right. The underside polarity
+    stripe is toward the DO and GND side.
+  package_reference: V6 catalogue choice with 3.3 V support. The original C965555
+    datasheet lists 3.7 V as its lower limit. Neither version is an APA102.
+electrical:
+  logic: VIH minimum 0.55 VDD per 5 V table
+  protocol: 800 kbit/s single-wire cascade. 24 bits GRB, MSB first, reset low longer
+    than 280 µs.
+  supply: 3.3 V supported explicitly on p. 1. Rating table +3.3 to +5.3 V.
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm
+  symbol: LED:WS2812B-2020
+lcsc_search: 2020 led
+manufacturer: Worldsemi
+manufacturers:
+- manufacturer: Worldsemi
+  part_number: WS2812B-2020-V6
+name_proper: Worldsemi WS2812B-2020-V6 2 mm addressable RGB LED
+name_readable: Worldsemi WS2812B-2020-V6 2 mm addressable RGB LED
+name_readable_override: Worldsemi WS2812B-2020-V6 2 mm addressable RGB LED
+name_short: Worldsemi WS2812B-2020-V6 2 mm addressable RGB LED
+part_number_jlcpcb: C52917434
+part_number_manufacturer: WS2812B-2020-V6
+pins:
+  pin_1:
+    name: DO
+    number: '1'
+    type: output
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: DI
+    number: '3'
+    type: input
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/Worldsemi-WS2812B_2020V6/C52917434
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: worldsemi
+taxonomy_15: ws2812b_2020_v6
+taxonomy_2: led
+taxonomy_3: '2020'
+taxonomy_4: rgb
+taxonomy_5: ws2812b
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_2020_rgb_ws2812b_worldsemi_ws2812b_2020_v6/working.yaml

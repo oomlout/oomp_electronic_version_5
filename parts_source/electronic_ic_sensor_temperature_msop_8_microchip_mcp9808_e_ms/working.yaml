@@ -1,0 +1,98 @@
+category: ic
+category_name: IC
+datasheet_note: Microchip MCP9808, DS25095A_CN. Supply and accuracy p. 1, MSOP example
+  p. 37. JLCPCB C94847 photograph confirms the fixed prefix.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588882201370890240-C94847.pdf
+dimensions_mm:
+  height: 0.95
+  lead_pitch: 0.65
+  length: 4.9
+  width: 3
+distributors:
+- key: jlcpcb
+  part_number: C94847
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C94847
+drawing_handoff:
+  assembly: Check I²C address straps and avoid nearby heat sources.
+  board_evidence: Rank 142. Both have SDA, SCL, ALERT and A2/A1/A0 in MS order. Legacy
+    rows 4.4 mm apart, 1.4 mm lands. Verify VDD and alert pull-up.
+  dimensions: 3 × 3 mm body on 0.65 mm pitch. KiCad nominal lead span 4.90 mm.
+  land_pattern: KiCad 1.625 × 0.40 lands on 4.225 mm row spacing.
+  marking: MSOP example p. 37 and JLCPCB C94847 photo 3 show 9808E on the first line,
+    dot lower left. Exclude logo, date and trace.
+  model_reference: KiCad MSOP-8 nominal body and lead span. Dot and lettering size
+    illustrative.
+  orientation: SDA pin 1 beside index. Pins count counterclockwise.
+  package_reference: MS, 8-lead MSOP. Exclude exposed-pad DFN.
+electrical:
+  accuracy: ±0.5 °C maximum from -20 to +100 °C
+  interface: I²C / SMBus
+  supply_voltage: 2.7 to 5.5 V
+  temperature: -40 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-8_3x3mm_P0.65mm
+  symbol: Sensor_Temperature:MCP9808_MSOP
+lcsc_search: MCP9808-E/MS
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: MCP9808-E/MS
+name_proper: Microchip MCP9808-E/MS digital temperature sensor, I²C, MSOP-8
+name_readable: Microchip MCP9808-E/MS digital temperature sensor, I²C, MSOP-8
+name_readable_override: Microchip MCP9808-E/MS digital temperature sensor, I²C, MSOP-8
+name_short: Microchip MCP9808-E/MS digital temperature sensor, I²C, MSOP-8
+part_number_jlcpcb: C94847
+part_number_manufacturer: MCP9808-E/MS
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: ALERT
+    number: '3'
+    type: open_collector
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: A2
+    number: '5'
+    type: input
+  pin_6:
+    name: A1
+    number: '6'
+    type: input
+  pin_7:
+    name: A0
+    number: '7'
+    type: input
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP9808_EMS/C94847
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mcp9808_e_ms
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: temperature
+taxonomy_5: msop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_temperature_msop_8_microchip_mcp9808_e_ms/working.yaml

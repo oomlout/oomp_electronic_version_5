@@ -1,0 +1,134 @@
+category: amplifier
+category_name: Amplifier
+datasheet_note: Maxim 19-5919 Rev 2 pp. 1–2, 8–12. ADI 21-0137 p. 2 and LCSC C124549
+  sample in queue/301_600/evidence/518/package.pdf and photo.jpg.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98306.pdf
+dimensions_mm:
+  height: 0.75
+  length: 3.0
+  paddle_length: 2.3
+  paddle_width: 1.7
+  pitch: 0.4
+  width: 3.0
+distributors:
+- key: jlcpcb
+  part_number: C124549
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C124549
+drawing_handoff:
+  assembly: Check GAIN strap. Bypass PVDD with 100 nF and 10 µF locally. Solder exposed
+    pad to ground. Keep both speaker terminals isolated from ground.
+  board_evidence: Adafruit MAX98306 U1 exact MPN. 1/8/EP ground, 2 R5 pullup, 3/4
+    left and 6/7 right inputs, 5 JP1, 9/10 right speaker and 13/14 left, 11/12 VDD.
+  dimensions: Body 3.00 ±0.10 square, 0.75 ±0.05 high. Paddle 1.70 × 2.30 ±0.10.
+  land_pattern: KiCad terminals 0.775 × 0.20 on 2.975 centres vs host 0.70 × 0.20
+    on 2.95. EP 1.78 × 2.35 vs grounded host 1.27 × 2.35 without paste layer. P. 12
+    refers to 90-0063, not independently verified. Check stencil and copper.
+  marking: P. 1 +AEV confirmed by LCSC C124549. Use AEV only, KiCad index represents
+    plus. Omit second trace row.
+  model_reference: KiCad DFN proxy 3 × 2.98 × 0.77 within drawing tolerance. Letter
+    spacing and index shape illustrative.
+  orientation: Pin 1 upper left in KiCad. Read AEV with plus at lower left of text
+    and seven leads along lower edge.
+  package_reference: T1433+2 TDFN-EP, 14 terminals plus ground paddle. KiCad symbol
+    name MAX98306xDT has transposed suffix. All pins verified against p. 8. Actual
+    ETD+T listed by LCSC.
+electrical:
+  gain: 6, 9, 12, 15 or 18 dB
+  power: 3.7 W at 5 V, 3 Ω and 10% THD
+  supply: 2.6 to 5.5 V
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:TDFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm
+  symbol: Amplifier_Audio:MAX98306xDT
+lcsc_search: MAX98306ETD+T
+manufacturer: Maxim Integrated
+manufacturers:
+- manufacturer: Maxim Integrated
+  part_number: MAX98306ETD+T
+name_proper: Maxim MAX98306ETD+T stereo Class D audio amplifier, TDFN-14
+name_readable: Maxim MAX98306ETD+T stereo Class D audio amplifier, TDFN-14
+name_readable_override: Maxim MAX98306ETD+T stereo Class D audio amplifier, TDFN-14
+name_short: Maxim MAX98306ETD+T stereo Class D audio amplifier, TDFN-14
+part_number_jlcpcb: C124549
+part_number_manufacturer: MAX98306ETD+T
+pins:
+  pin_1:
+    name: PGND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: OUTR+
+    number: '10'
+    type: output
+  pin_11:
+    name: PVDD
+    number: '11'
+    type: power_in
+  pin_12:
+    name: PVDD
+    number: '12'
+    type: power_in
+  pin_13:
+    name: OUTL+
+    number: '13'
+    type: output
+  pin_14:
+    name: OUTL-
+    number: '14'
+    type: output
+  pin_15:
+    name: EP/PGND
+    number: '15'
+    type: power_in
+  pin_2:
+    name: ~{SHDN}
+    number: '2'
+    type: input
+  pin_3:
+    name: INL+
+    number: '3'
+    type: input
+  pin_4:
+    name: INL-
+    number: '4'
+    type: input
+  pin_5:
+    name: GAIN
+    number: '5'
+    type: input
+  pin_6:
+    name: INR-
+    number: '6'
+    type: input
+  pin_7:
+    name: INR+
+    number: '7'
+    type: input
+  pin_8:
+    name: PGND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: OUTR-
+    number: '9'
+    type: output
+product_url: https://www.analog.com/en/products/MAX98306.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxim_integrated
+taxonomy_15: max98306etd_t
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: class_d_stereo
+taxonomy_5: tdfn_14
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_amplifier_class_d_stereo_tdfn_14_maxim_integrated_max98306etd_t/working.yaml

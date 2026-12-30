@@ -1,0 +1,139 @@
+category: logic
+category_name: Logic
+datasheet_note: Texas Instruments SCHS027C p. 1, package option addendum 18-Dec-2026
+  p. 7 and N package drawing p. 18.
+datasheet_url: https://www.ti.com/lit/gpn/CD4017B
+dimensions_mm:
+  body_width: 6.35
+  height: 6.98
+  lead_pitch: 2.54
+  length: 7.874
+  maximum_seated_height: 5.08
+  row_spacing: 7.62
+  width: 19.177
+distributors: []
+drawing_handoff:
+  assembly: Confirm historic order and lead forming on kit. Pin 13 active high inhibit
+    despite source ENA label. Observe notch and supply orientation.
+  board_evidence: SparkPunk IC6 CD4017. Q0-Q9 to STEP1-10, carry unused, inhibit grounded,
+    clock on CLK-IN, reset at R3 D1 D2 C10. Search for source DigiKey 296-2037-5-ND
+    indicates CD4017BE listing 67253. Stock field not independently readable, retain
+    candidate status.
+  dimensions: Body 18.92 to 19.69 by 6.10 to 6.60 mm. Seated height 5.08 maximum.
+    Display bounds include leads.
+  land_pattern: 2.54 pitch. KiCad 7.62 rows, 0.80 drills and 1.60 pads. DIL16-KIT
+    uses 8.382 rows, 0.8636 drills and 1.905 pads. Allow lead forming and review socket
+    fit.
+  marking: CD4017BE per p. 7. Shared with .A and E4 variants. Omit trace lines and
+    logo.
+  model_reference: KiCad DIP-16 default with notch, formed for 7.62 row spacing. Total
+    display height includes tails.
+  orientation: Top view, notch up, pin 1 upper left. Text rotation illustrative.
+  package_reference: 16-pin plastic DIP N MS-001 BB. CD4022B has only eight outputs.
+    Exclude ceramic J.
+electrical:
+  function: Modulo ten. Rising edge with inhibit low. Asynchronous active high reset.
+  packaging: 25 per tube, NiPdAu
+  supply: 3 to 18 V recommended
+  temperature: -55 to +125 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DIP:DIP-16_W7.62mm
+  symbol: 4xxx:4017
+lcsc_search: CD4017BE
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: CD4017BE
+name_proper: Texas Instruments CD4017BE CMOS decade counter with ten decoded outputs,
+  DIP-16
+name_readable: Texas Instruments CD4017BE CMOS decade counter with ten decoded outputs,
+  DIP-16
+name_readable_override: Texas Instruments CD4017BE CMOS decade counter with ten decoded
+  outputs, DIP-16
+name_short: Texas Instruments CD4017BE CMOS decade counter with ten decoded outputs,
+  DIP-16
+part_number_manufacturer: CD4017BE
+pins:
+  pin_1:
+    name: Q5
+    number: '1'
+    type: output
+  pin_10:
+    name: Q4
+    number: '10'
+    type: output
+  pin_11:
+    name: Q9
+    number: '11'
+    type: output
+  pin_12:
+    name: CARRY_OUT
+    number: '12'
+    type: output
+  pin_13:
+    name: CLOCK_INHIBIT
+    number: '13'
+    type: input
+  pin_14:
+    name: CLOCK
+    number: '14'
+    type: input
+  pin_15:
+    name: RESET
+    number: '15'
+    type: input
+  pin_16:
+    name: VDD
+    number: '16'
+    type: power_in
+  pin_2:
+    name: Q1
+    number: '2'
+    type: output
+  pin_3:
+    name: Q0
+    number: '3'
+    type: output
+  pin_4:
+    name: Q2
+    number: '4'
+    type: output
+  pin_5:
+    name: Q6
+    number: '5'
+    type: output
+  pin_6:
+    name: Q7
+    number: '6'
+    type: output
+  pin_7:
+    name: Q3
+    number: '7'
+    type: output
+  pin_8:
+    name: VSS
+    number: '8'
+    type: power_in
+  pin_9:
+    name: Q8
+    number: '9'
+    type: output
+product_url: https://www.ti.com/product/CD4017B/part-details/CD4017BE
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: cd4017be
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: decade_counter_divider
+taxonomy_5: dip_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_decade_counter_divider_dip_16_texas_instruments_cd4017be/working.yaml

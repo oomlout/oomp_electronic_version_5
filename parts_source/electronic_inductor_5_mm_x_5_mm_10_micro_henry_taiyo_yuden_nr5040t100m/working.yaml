@@ -1,0 +1,84 @@
+category: inductor
+category_name: Inductor
+datasheet_note: Taiyo Yuden general electronics catalogue via LCSC C223066, PDF pp.
+  4 and 11 (printed 53 and 60). NR 5040T 100M row, height note 7. Candidate based
+  on package and value. No confirmed populated order.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/af24f6a47538a3f1f3d04cda44f31232.pdf?productCode=C223066
+dimensions_mm:
+  height: 4.1
+  length: 4.9
+  maximum_height: 4.1
+  terminal_depth: 1.2
+  terminal_width: 3.3
+  width: 4.9
+distributors:
+- key: jlcpcb
+  part_number: C223066
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C223066
+drawing_handoff:
+  assembly: Check actual fitted order and availability, paste width, peak switch current,
+    RMS heating and display clearance. Do not assume NRS variant.
+  board_evidence: Adafruit 3.5 inch resistive breakout and PyPortal L1. Original P$1
+    to +5V and P$2 to U3 FAN5333BSX pin 1 and MBR0540 anode on N$3 and N$6 respectively.
+    Both specify 10 µH NR5040.
+  dimensions: 4.9 ±0.2 square, 4.1 high max for 1R5–100. Lands on part 1.2 × 3.3 ±0.2.
+  land_pattern: PDF p.4 specifies two 1.50 × 4.00 lands on 3.60 centres. Existing
+    pads are 1.80 × 4.00 at same centres.
+  marking: LCSC C223066 front shows 100 with broad underline. No extra text.
+  model_reference: Use maximum height. Dark top and bottom ferrite plates with chamfered
+    corners, recessed winding and bright contacts. Plate split, winding profile and
+    fillets illustrative.
+  orientation: Nonpolar. Orient terminal pair left and right, number from left. Legend
+    orientation to winding illustrative.
+  package_reference: NR5040 shielded two-terminal SMD, p.4 drawing and p.11 electrical
+    row.
+electrical:
+  dc_resistance: 56 mΩ ±30%
+  inductance: 10 µH ±20% at 100 kHz
+  saturation_current: 2.3 A at 20 °C, catalogue Idc1, 30% criterion
+  self_resonant_frequency: 18 MHz min
+  temperature_rise_current: 2.1 A at 40 °C rise from 20 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_5_mm_x_5_mm_10_micro_henry_taiyo_yuden_nr5040t100m
+  symbol: Device:L
+lcsc_search: 5_mm_x_5_mm 10uH
+manufacturer: Taiyo Yuden
+manufacturers:
+- manufacturer: Taiyo Yuden
+  part_number: NR5040T100M
+name_proper: Taiyo Yuden NR5040T100M 10 µH shielded power inductor, 4.9 × 4.9 mm
+name_readable: Taiyo Yuden NR5040T100M 10 µH shielded power inductor, 4.9 × 4.9 mm
+name_readable_override: Taiyo Yuden NR5040T100M 10 µH shielded power inductor, 4.9
+  × 4.9 mm
+name_short: Taiyo Yuden NR5040T100M 10 µH shielded power inductor, 4.9 × 4.9 mm
+part_number_jlcpcb: C223066
+part_number_manufacturer: NR5040T100M
+pins:
+  pin_1:
+    name: '~'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '~'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C223066.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: taiyo_yuden
+taxonomy_15: nr5040t100m
+taxonomy_2: inductor
+taxonomy_3: 5_mm_x_5_mm
+taxonomy_4: 10_micro_henry
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_5_mm_x_5_mm_10_micro_henry_taiyo_yuden_nr5040t100m/working.yaml

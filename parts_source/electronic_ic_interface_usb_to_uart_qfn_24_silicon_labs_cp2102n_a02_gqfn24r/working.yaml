@@ -1,0 +1,183 @@
+category: ic
+category_name: IC
+datasheet_note: Silicon Labs CP2102N Rev 1.5. Selection p. 2, supply and VBUS pp.
+  5–10, pins pp. 29–31, QFN24 package and marking pp. 37–40. Guide MF and document
+  identify Silicon Labs. C969151 currently lists Skyworks under the same ordering
+  code.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588903250884513792-C969151.pdf
+dimensions_mm:
+  exposed_pad: 2.45
+  height: 0.75
+  lead_pitch: 0.5
+  length: 4.0
+  width: 4.0
+distributors:
+- key: jlcpcb
+  part_number: C969151
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C969151
+drawing_handoff:
+  assembly: Leave pins 10 and 16 floating. Use a VBUS sense divider, verify local
+    bypass capacitors and check RSTb pull-up and I/O levels before assignment.
+  board_evidence: Rank 50. Three Adafruit EP lands 2.50 mm, SparkFun 2.45 mm. All
+    four ground EP, pair VIO with VDD and place D+/D− at 3/4. Only SparkFun supplies
+    the exact MPN. Friend IC1 NC16 is named N$2 with no other guide endpoint. Confirm
+    isolated and check RI/CLK configuration where RI is grounded.
+  dimensions: 4 × 4 mm, 0.70–0.80 mm high, pitch 0.5 mm. Terminals 0.25 × 0.40 mm,
+    2.45 mm square exposed pad nominal.
+  land_pattern: KiCad symbol default with 0.825 × 0.25 mm lands, 3.875 mm rows and
+    2.60 mm EP. Silicon Labs p. 39 calls for 0.85 × 0.30 on 3.90 mm rows and 2.55
+    mm EP. Verify stencil against p. 40, four 0.9 mm square openings at 1.2 mm pitch.
+  marking: Figure 7.3 p. 40 with photograph https://rs.jlcpcb.com/smt-static/inner/image/component/8821916571393073152-C969151-white.jpg.
+    Retain CP2102N only. Omit trace field, year, week and revision. The ordering suffix
+    does not establish a firmware mark. Text centred illustratively.
+  model_reference: Nominal geometry from table 7.1, including 2.45 mm EP. KiCad STEP
+    underside uses the larger 2.60 mm size. Dot, metal finish and radii illustrative.
+  orientation: Pin 1 RI/CLK upper left, 6 VDD lower left, exposed pad 25 GND. Pin-one
+    indicator shape can vary.
+  package_reference: A02 GQFN24 tape and reel. Distinct from A01 QFN28, CP2102 and
+    QFN20.
+electrical:
+  ambient_temperature: −40 to +85 °C
+  interface: USB to UART, four GPIOs, no charger detect
+  vdd: 3.0 to 3.6 V
+  vio: 1.71 V to VDD
+  vregin: 3.0 to 5.25 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm
+  symbol: Interface_USB:CP2102N-Axx-xQFN24
+lcsc_search: CP2102N-A02-GQFN24R
+manufacturer: Silicon Labs
+manufacturers:
+- manufacturer: Silicon Labs
+  part_number: CP2102N-A02-GQFN24R
+name_proper: Silicon Labs CP2102N-A02-GQFN24R USB to UART bridge with separate VIO,
+  QFN-24
+name_readable: Silicon Labs CP2102N-A02-GQFN24R USB to UART bridge with separate VIO,
+  QFN-24
+name_readable_override: Silicon Labs CP2102N-A02-GQFN24R USB to UART bridge with separate
+  VIO, QFN-24
+name_short: Silicon Labs CP2102N-A02-GQFN24R USB to UART bridge with separate VIO,
+  QFN-24
+part_number_jlcpcb: C969151
+part_number_manufacturer: CP2102N-A02-GQFN24R
+pins:
+  pin_1:
+    name: RI/CLK
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: NC
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: GPIO.3/WAKEUP
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: GPIO.2/RS485
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: GPIO.1/RXT
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: GPIO.0/TXT
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: SUSPENDb
+    number: '15'
+    type: output
+  pin_16:
+    name: NC
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: SUSPEND
+    number: '17'
+    type: output
+  pin_18:
+    name: CTS
+    number: '18'
+    type: input
+  pin_19:
+    name: RTS
+    number: '19'
+    type: output
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_20:
+    name: RXD
+    number: '20'
+    type: input
+  pin_21:
+    name: TXD
+    number: '21'
+    type: output
+  pin_22:
+    name: DSR
+    number: '22'
+    type: input
+  pin_23:
+    name: DTR
+    number: '23'
+    type: output
+  pin_24:
+    name: DCD
+    number: '24'
+    type: input
+  pin_25:
+    name: GND_EP
+    number: '25'
+    type: passive
+  pin_3:
+    name: D+
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: D-
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: VIO
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VDD
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VREGIN
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VBUS
+    number: '8'
+    type: input
+  pin_9:
+    name: RSTb
+    number: '9'
+    type: input
+product_url: https://jlcpcb.com/partdetail/1058352-CP2102N_A02GQFN24R/C969151
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: silicon_labs
+taxonomy_15: cp2102n_a02_gqfn24r
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_to_uart
+taxonomy_5: qfn_24
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2102n_a02_gqfn24r/working.yaml

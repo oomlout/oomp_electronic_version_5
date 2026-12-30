@@ -1,0 +1,86 @@
+category: amplifier
+category_name: Amplifier
+datasheet_note: Maxim Integrated 19-1950 Rev 2 pp. 1, 10–11. SC70 order MAX4466EXK+T,
+  drawing 21-0076 Rev H, X5+1. Do not substitute EUK or unity-gain MAX4465.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX4465-MAX4469.pdf
+dimensions_mm:
+  body_width: 1.25
+  height: 1.1
+  lead_pitch: 0.65
+  length: 2.1
+  width: 2.0
+distributors: []
+drawing_handoff:
+  assembly: Check gain at least +5 V/V, common mode, microphone bias, supply bypass
+    and feedback routing. No shutdown pin.
+  board_evidence: Both values MAX4466EXK+T. IN+ 1 and IN- 3 consistent, AGND 2, AVCC
+    5, output on 4 (MIC_OUT or N$6). Assembly unspecified.
+  dimensions: 21-0076 Rev H. Body 2.00 x 1.25 nominal, lead span 1.80 to 2.40, height
+    up to 1.10 mm. KiCad nominal span 2.1 mm.
+  land_pattern: KiCad 1.025 x 0.35 on 1.675 row pitch. Both boards 1.15 x 0.35 on
+    1.70 after quarter turn, pitch 0.65. Maxim land reference 90-0188.
+  marking: ACH visible between the leads in https://cdn-shop.adafruit.com/970x728/1063-08.jpg
+    on Adafruit 1063. Omit trace symbols. Outline shows orientation only.
+  model_reference: KiCad SOT-353 SC-70-5 STEP. Approximate lettering and indicator
+    size.
+  orientation: Pin 1 lower left with code horizontal, rotate clockwise for KiCad.
+  package_reference: SC70 X5+1, schematic top view in datasheet. Outline queue/301_600/evidence/393/outline.pdf.
+electrical:
+  function: Single microphone preamplifier, rail-to-rail output
+  gain_bandwidth: 600 kHz
+  stable_gain: +5 V/V minimum
+  supply: 2.4 to 5.5 V
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-353_SC-70-5
+  symbol: OOMP_Custom:electronic_ic_amplifier_microphone_preamplifier_sc_70_5_maxim_integrated_max4466exk_t
+lcsc_search: MAX4466EXK+T
+manufacturer: Maxim Integrated
+manufacturers:
+- manufacturer: Maxim Integrated
+  part_number: MAX4466EXK+T
+name_proper: Maxim Integrated MAX4466EXK+T microphone preamplifier, SC-70-5
+name_readable: Maxim Integrated MAX4466EXK+T microphone preamplifier, SC-70-5
+name_readable_override: Maxim Integrated MAX4466EXK+T microphone preamplifier, SC-70-5
+name_short: Maxim Integrated MAX4466EXK+T microphone preamplifier, SC-70-5
+part_number_manufacturer: MAX4466EXK+T
+pins:
+  pin_1:
+    name: IN+
+    number: '1'
+    type: input
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: IN-
+    number: '3'
+    type: input
+  pin_4:
+    name: OUT
+    number: '4'
+    type: output
+  pin_5:
+    name: VCC
+    number: '5'
+    type: power_in
+product_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX4465-MAX4469.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxim_integrated
+taxonomy_15: max4466exk_t
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: microphone_preamplifier
+taxonomy_5: sc_70_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_amplifier_microphone_preamplifier_sc_70_5_maxim_integrated_max4466exk_t/working.yaml

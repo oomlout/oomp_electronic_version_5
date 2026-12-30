@@ -1,0 +1,134 @@
+category: ic
+category_name: IC
+datasheet_note: ST DS13510 Rev 4 May 2023. Order p. 1, mode pins pp. 9–11, voltage
+  p. 14, package drawing fig. 33 p. 175.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590905926637600768-C5267406.pdf
+dimensions_mm:
+  height: 0.86
+  length: 3
+  terminal_pitch: 0.5
+  width: 2.5
+distributors:
+- key: jlcpcb
+  part_number: C5267406
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5267406
+drawing_handoff:
+  assembly: Verify CS and address straps. SPI mode is unavailable with Qvar or analog
+    hub enabled. Keep recommended supply decouplers nearby.
+  board_evidence: Rank 101. P1–P14 on both layouts map to 1–14. 3.3 V on 5 and 8.
+    Earlier 0.575 mm lands at y ±1.00. One board routes AH1/AH2, the other grounds
+    them and leaves auxiliary lines open.
+  dimensions: 3 × 2.5 mm, 0.83 nominal summary and 0.86 mm maximum in figure 33, 0.5
+    mm pitch.
+  land_pattern: KiCad 3 by 4 border, 0.625 × 0.35 lands at x ±1.1625 or y ±0.9125.
+    Check TN0018 before assembly.
+  marking: Pin index from figure 33. Photo https://rs.jlcpcb.com/smt-static/inner/image/component/8822311267760087040-C5267406/C5267406-%E7%99%BD.jpg
+    shows an indistinct two-character legend and matrix. Unresolved. Exclude text
+    pending a clearer image and code key.
+  model_reference: Maximum height, underside midpoint lands. Substrate thickness,
+    corner shapes, index and colour illustrative.
+  orientation: Pin 1 SDO/SA0 at upper left with the long edge horizontal. INT1 lower
+    left.
+  package_reference: 14-land LGA, TR packing. Use auxiliary SPI only in a compatible
+    sensing mode.
+electrical:
+  interface: SPI, I²C, MIPI I3C
+  io_supply: 1.08 to 3.6 V
+  range: ±2 to ±16 g and ±125 to ±2000 dps
+  supply_voltage: 1.71 to 3.6 V
+  temperature: -40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y
+  symbol: OOMP_Custom:electronic_ic_sensor_imu_6_axis_lga_14_stmicroelectronics_lsm6dsv16xtr
+lcsc_search: LSM6DSV16XTR
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: LSM6DSV16XTR
+name_proper: STMicroelectronics LSM6DSV16XTR six-axis IMU with sensor fusion and Qvar,
+  LGA-14
+name_readable: STMicroelectronics LSM6DSV16XTR six-axis IMU with sensor fusion and
+  Qvar, LGA-14
+name_readable_override: STMicroelectronics LSM6DSV16XTR six-axis IMU with sensor fusion
+  and Qvar, LGA-14
+name_short: STMicroelectronics LSM6DSV16XTR six-axis IMU with sensor fusion and Qvar,
+  LGA-14
+part_number_jlcpcb: C5267406
+part_number_manufacturer: LSM6DSV16XTR
+pins:
+  pin_1:
+    name: SDO/SA0
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: OCS_AUX
+    number: '10'
+    type: input
+  pin_11:
+    name: SDO_AUX
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: CS
+    number: '12'
+    type: input
+  pin_13:
+    name: SCL/SPC
+    number: '13'
+    type: input
+  pin_14:
+    name: SDA/SDI/SDO
+    number: '14'
+    type: bidirectional
+  pin_2:
+    name: SDx/AH1/QVAR1
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: SCx/AH2/QVAR2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: INT1
+    number: '4'
+    type: output
+  pin_5:
+    name: VDD_IO
+    number: '5'
+    type: power_in
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+  pin_9:
+    name: INT2/DEN
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-LSM6DSV16XTR/C5267406
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: lsm6dsv16xtr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: imu_6_axis
+taxonomy_5: lga_14
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_imu_6_axis_lga_14_stmicroelectronics_lsm6dsv16xtr/working.yaml

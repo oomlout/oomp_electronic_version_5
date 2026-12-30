@@ -1,0 +1,141 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SLUS534G pp. 3–4 RSA pins and limits, PDF p. 20 order, pp. 26–28
+  outline, land and stencil.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps61030
+dimensions_mm:
+  exposed_pad: 2.7
+  height: 0.9
+  lead_pitch: 0.65
+  length: 4
+  width: 4
+distributors:
+- key: jlcpcb
+  part_number: C10110
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C10110
+drawing_handoff:
+  assembly: Tie thermal pad to PGND, keep 2 open. Check input range, divider, inductor
+    peak rating, hot-loop layout and vias.
+  board_evidence: Rank 133. Both use FB14, SYNC10 grounded, battery pin 8, VOUT on
+    1/15/16. Legacy 1.05 × 0.35 mm on 4.2 mm rows. THERMAL and P$18–22 correspond
+    to ground area 17.
+  dimensions: 4 × 4 × 0.8–1.0 mm, pitch 0.65 mm, exposed pad 2.7 mm square.
+  land_pattern: KiCad 0.825 × 0.30 mm on 3.925 mm rows. TI p. 27 example 0.6 × 0.31
+    mm on 3.8 mm centres. Check segmented EP paste and via pattern.
+  marking: TPS6 over 1030 per order table and JLC C10110 photograph. Remove variable
+    lines. Relative position illustrative.
+  model_reference: Nominal RSA0016B outline with index. Midrange height and lead dimensions.
+  orientation: Top view VOUT1 upper left, NC2 open, PGND_EP17 under body.
+  package_reference: TI RSA0016B, 16 peripheral contacts plus PGND_EP.
+electrical:
+  ambient_temperature: -40 to 85 °C per section 8.3
+  input_voltage: 1.8 to 5.5 V
+  output: Adjustable via FB
+  switch_current: 4 A switch rating, calculate available output current for the application
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.7x2.7mm
+  symbol: OOMP_Custom:electronic_ic_power_management_boost_converter_adjustable_vqfn_16_texas_instruments_tps61030rsar
+lcsc_search: TPS61030RSAR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS61030RSAR
+name_proper: Texas Instruments TPS61030RSAR adjustable synchronous boost converter,
+  4 A switch, VQFN-16
+name_readable: Texas Instruments TPS61030RSAR adjustable synchronous boost converter,
+  4 A switch, VQFN-16
+name_readable_override: Texas Instruments TPS61030RSAR adjustable synchronous boost
+  converter, 4 A switch, VQFN-16
+name_short: Texas Instruments TPS61030RSAR adjustable synchronous boost converter,
+  4 A switch, VQFN-16
+part_number_jlcpcb: C10110
+part_number_manufacturer: TPS61030RSAR
+pins:
+  pin_1:
+    name: VOUT
+    number: '1'
+    type: power_out
+  pin_10:
+    name: SYNC
+    number: '10'
+    type: input
+  pin_11:
+    name: EN
+    number: '11'
+    type: input
+  pin_12:
+    name: LBO
+    number: '12'
+    type: open_collector
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: FB
+    number: '14'
+    type: input
+  pin_15:
+    name: VOUT
+    number: '15'
+    type: power_out
+  pin_16:
+    name: VOUT
+    number: '16'
+    type: power_out
+  pin_17:
+    name: PGND_EP
+    number: '17'
+    type: power_in
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: SW
+    number: '3'
+    type: passive
+  pin_4:
+    name: SW
+    number: '4'
+    type: passive
+  pin_5:
+    name: PGND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: PGND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: PGND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VBAT
+    number: '8'
+    type: power_in
+  pin_9:
+    name: LBI
+    number: '9'
+    type: input
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS61030RSAR/C10110
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps61030rsar
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_adjustable
+taxonomy_5: vqfn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_boost_converter_adjustable_vqfn_16_texas_instruments_tps61030rsar/working.yaml

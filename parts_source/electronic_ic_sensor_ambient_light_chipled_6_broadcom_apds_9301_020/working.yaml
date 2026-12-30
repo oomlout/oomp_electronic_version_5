@@ -1,0 +1,87 @@
+category: ic
+category_name: IC
+datasheet_note: Broadcom AV02-2315EN pp. 1–2 order, pin table and ratings, p. 14 outline
+  and PCB lands, pp. 18–20 window and application.
+datasheet_url: https://docs.broadcom.com/docs/AV02-2315EN
+dimensions_mm:
+  height: 0.55
+  length: 2.6
+  maximum_height: 0.65
+  width: 2.2
+distributors:
+- key: jlcpcb
+  part_number: C53090216
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C53090216
+drawing_handoff:
+  dimensions: 2.60 × 2.20 × 0.55 mm, all ±0.10 mm.
+  land_pattern: KiCad outer pads 0.60 × 1.10 mm, middle pads 0.70 × 1.10 mm, row spacing
+    2.20 mm and column pitch 1 mm match rotated layout.
+  model_reference: OptoDevice Broadcom APDS-9301. Keep active area unobstructed.
+  orientation: Rotate top view on p. 14 clockwise 90° for KiCad. Marker at pin 1 VDD,
+    pin 2 GND, pin 6 INT.
+  package_reference: Six-contact ChipLED.
+electrical:
+  address: 0x39 with ADR SEL floating
+  interface: I²C
+  operating_temperature: −30 to +85 °C
+  supply_voltage: 2.7 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OptoDevice:Broadcom_APDS-9301
+  symbol: Sensor_Optical:APDS-9301
+lcsc_search: APDS-9301-020
+manufacturer: Broadcom
+manufacturers:
+- manufacturer: Broadcom
+  part_number: APDS-9301-020
+name_proper: Broadcom APDS-9301-020 digital ambient light sensor
+name_readable: Broadcom APDS-9301-020 digital ambient light sensor
+name_readable_override: Broadcom APDS-9301-020 digital ambient light sensor
+name_short: Broadcom APDS-9301-020 digital ambient light sensor
+part_number_jlcpcb: C53090216
+part_number_manufacturer: APDS-9301-020
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: ADR_SEL
+    number: '3'
+    type: input
+  pin_4:
+    name: SCL
+    number: '4'
+    type: input
+  pin_5:
+    name: SDA
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: INT
+    number: '6'
+    type: open_collector
+procurement_notes: 2500 per reel, MSL 3. Use the window design guidance on pp. 18–19.
+product_url: https://jlcpcb.com/partdetail/BroadcomLimited-APDS_9301020/C53090216
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: broadcom
+taxonomy_15: apds_9301_020
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: chipled_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_ambient_light_chipled_6_broadcom_apds_9301_020/working.yaml

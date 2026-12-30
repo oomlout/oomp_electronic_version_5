@@ -1,0 +1,95 @@
+category: ic
+category_name: IC
+datasheet_note: Infineon TLV493D-A1B6 Rev. 1.1 pp. 5, 8, 10–12 and 19–20. DigiKey
+  TLV493DA1B6HTSA2 alias SP001286056. Listing artwork in queue/301_600/evidence/588/.
+datasheet_url: https://www.infineon.com/assets/row/public/documents/30/49/infineon-tlv493d-a1b6-datasheet-en.pdf
+dimensions_mm:
+  body_width: 1.6
+  height: 1.1
+  lead_pitch: 0.95
+  length: 2.5
+  overall_width_across_leads: 2.5
+  width: 2.9
+distributors: []
+drawing_handoff:
+  assembly: Verify VDD ramp and I²C reset per p. 12, bus pullups, address sampling
+    and interrupt timing. Check sensor axes and magnet position.
+  board_evidence: Adafruit TLV493D IC1 SOT23-6. 1 SCL_3V, 2/3/5 ground, 4 at 3.3 V,
+    6 SDA_3V. Host pads 0.55 × 1.20 on 2.60 centres with pin 1 lower left. Rotate
+    to match and review paste.
+  dimensions: Fig. 13 p. 20. Body 2.9 ±0.2 by 1.6 ±0.1, lead span 2.5 ±0.1, maximum
+    height 1.1. Model X across terminals. Lead width 0.35 nominal at 0.95 pitch.
+  land_pattern: Infineon Fig. 11 reflow. Pads 0.50 square, 0.95 pitch, 1.90 inner
+    gap, 2.90 overall, 2.40 row centres. Wave solder uses a different layout.
+  marking: Table 1 p. 5 confirms VA for series parts. Fig. 10 and DigiKey photo.jpg
+    show illustrative artwork, no lot data used. Text orientation based on bottom-left
+    index in Fig. 10, actual print placement unconfirmed.
+  model_reference: Fig. 13 nominal lead span 2.5 and maximum height 1.10. KiCad SOT-23-6
+    STEP spans 2.80. Lead bends, dimple and mould draft illustrative.
+  orientation: Pin 1 SCL/INT bottom left in Infineon Fig. 3. Upper left in KiCad.
+    Match field axes in Fig. 4 after rotation.
+  package_reference: Infineon Table 1 TLV493D-A1B6 PG-TSOP-6-6-5 ordering code SP001286056
+    maps to DigiKey TLV493DA1B6HTSA2. Board family and pins agree. Original suffix
+    unknown.
+electrical:
+  interface: I²C up to 1 Mbit/s, multiplexed clock and interrupt, SDA address selection
+  junction_temperature: −40 to 125 °C
+  resolution: 12 bits per axis
+  supply_voltage: 2.8 to 3.5 V, 3.3 V typical
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_magnetometer_3_axis_tsop_6_infineon_tlv493da1b6htsa2
+  symbol: Sensor_Magnetic:TLV493D
+lcsc_search: TLV493DA1B6HTSA2
+manufacturer: Infineon
+manufacturers:
+- manufacturer: Infineon
+  part_number: TLV493DA1B6HTSA2
+name_proper: Infineon TLV493D-A1B6 three-axis magnetic sensor, PG-TSOP-6-6-5
+name_readable: Infineon TLV493D-A1B6 three-axis magnetic sensor, PG-TSOP-6-6-5
+name_readable_override: Infineon TLV493D-A1B6 three-axis magnetic sensor, PG-TSOP-6-6-5
+name_short: Infineon TLV493D-A1B6 three-axis magnetic sensor, PG-TSOP-6-6-5
+part_number_manufacturer: TLV493DA1B6HTSA2
+pins:
+  pin_1:
+    name: SCL/INT
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power_in
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: SDA/ADDR
+    number: '6'
+    type: bidirectional
+product_url: https://www.digikey.com/en/products/detail/infineon-technologies/TLV493DA1B6HTSA2/5887140
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: infineon
+taxonomy_15: tlv493da1b6htsa2
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: magnetometer_3_axis
+taxonomy_5: tsop_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_magnetometer_3_axis_tsop_6_infineon_tlv493da1b6htsa2/working.yaml

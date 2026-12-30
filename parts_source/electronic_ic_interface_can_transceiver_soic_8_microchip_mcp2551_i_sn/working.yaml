@@ -1,0 +1,101 @@
+category: ic
+category_name: IC
+datasheet_note: Microchip DS21667F. Pinout p. 1, marking format p. 15, SOIC pp. 17–18.
+  Industrial suffix confirmed by C7376 photograph.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586182167613886464-C7376.pdf
+dimensions_mm:
+  body_width: 3.9
+  height: 1.75
+  lead_pitch: 1.27
+  length: 6.0
+  width: 4.9
+distributors:
+- key: jlcpcb
+  part_number: C7376
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C7376
+drawing_handoff:
+  assembly: Check RXD logic levels, local decoupling, RS pull-down and end-of-bus
+    termination.
+  board_evidence: Rank 114. Two SO-8 boards use 5 V, leave VREF open and connect RS
+    to local N$14 or N$11. Confirm slope control before substitution.
+  dimensions: Span 6.0 mm nominal. Body 3.90 × 4.90 mm, height up to 1.75 mm. Pitch
+    1.27 mm.
+  land_pattern: KiCad 4.95 mm row spacing, 1.95 × 0.60 mm lands. Historical board
+    centres 5.2324 mm. Confirm heel and toe.
+  marking: JLCPCB C7376 product photo 3 shows MCP2551I over SN. DS21667F p. 15 shows
+    a different grade example. Omit date and trace codes. https://rs.jlcpcb.com/smt-static/inner/image/component/8821210647275094016-C7376/C7376-%E7%99%BD.jpg
+  model_reference: KiCad SOIC-8 narrow. Mould details and typeface illustrative.
+  orientation: TXD pin 1 upper left in library view. Turn 90° counterclockwise to
+    read with dot lower left.
+  package_reference: SN, 150 mil 8-lead plastic SOIC. Industrial I grade.
+electrical:
+  bit_rate: Up to 1 Mbit/s
+  supply: 4.5 to 5.5 V
+  temperature: Industrial, -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: Interface_CAN_LIN:MCP2551-I-SN
+lcsc_search: MCP2551-I/SN
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: MCP2551-I/SN
+name_proper: Microchip MCP2551-I/SN high-speed CAN transceiver, SOIC-8
+name_readable: Microchip MCP2551-I/SN high-speed CAN transceiver, SOIC-8
+name_readable_override: Microchip MCP2551-I/SN high-speed CAN transceiver, SOIC-8
+name_short: Microchip MCP2551-I/SN high-speed CAN transceiver, SOIC-8
+part_number_jlcpcb: C7376
+part_number_manufacturer: MCP2551-I/SN
+pins:
+  pin_1:
+    name: TXD
+    number: '1'
+    type: input
+  pin_2:
+    name: VSS
+    number: '2'
+    type: power_in
+  pin_3:
+    name: VDD
+    number: '3'
+    type: power_in
+  pin_4:
+    name: RXD
+    number: '4'
+    type: output
+  pin_5:
+    name: VREF
+    number: '5'
+    type: output
+  pin_6:
+    name: CANL
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: CANH
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: RS
+    number: '8'
+    type: input
+product_url: https://jlcpcb.com/partdetail/MicrochipTech-MCP2551_ISN/C7376
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: mcp2551_i_sn
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: can_transceiver
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_can_transceiver_soic_8_microchip_mcp2551_i_sn/working.yaml

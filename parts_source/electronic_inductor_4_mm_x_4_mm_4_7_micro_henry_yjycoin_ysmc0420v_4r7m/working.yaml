@@ -1,0 +1,81 @@
+category: inductor
+category_name: Inductor
+datasheet_note: YJYCOIN YSMC0420V Series pp. 1–2. Body and underside per p. 1. Use
+  exact 4R7M row for ratings.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8603015183350845440-C7433093.pdf
+dimensions_mm:
+  height: 2
+  length: 4
+  termination_length: 1.2
+  width: 4
+distributors:
+- key: jlcpcb
+  part_number: C7433093
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C7433093
+drawing_handoff:
+  assembly: Check copper overlap on actual sample, stencil, ripple, DC bias and winding
+    temperature before manufacturing.
+  board_evidence: Rank 178. Adafruit TPS65131 split supply L1 and L2 both specify
+    4.7 µH 2 A and this exact order on INDUCTOR_4X4MM_NR401. P$1 and P$2 map directly
+    to 1 and 2.
+  dimensions: 4.0 ±0.3 mm square. 2.0 mm max height. E = 1.2 +0.3/−0.2 mm.
+  land_pattern: Existing project copper, 1.2 × 3.7 mm lands centred at ±1.4 mm. The
+    apparent G = 4.3 mm inner gap on p. 1 would miss the 4 mm part. Do not implement
+    that gap. Hold for supplier clarification and paste review.
+  marking: C7433093 photograph shows faint 4R7. Drawing p. 1 locates Mark on top.
+    Contrast approximate.
+  model_reference: Maximum height. Full width metal strips below dark moulded core.
+    Corner radii and termination thickness illustrative.
+  orientation: Nonpolar, terminals left and right. Text orientation per drawing. Confirm
+    any winding convention before layout.
+  package_reference: Low-profile moulded power inductor with two broad underside contacts.
+electrical:
+  dc_resistance: 52 mΩ typical, 63 mΩ maximum
+  heat_rating_current: 4.0 A for 40 °C rise at 20 °C
+  inductance: 4.7 µH ±20% at 100 kHz
+  saturation_current: 5.5 A per p. 2 criterion at 20 °C
+  temperature: -40 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_yjycoin_ysmc0420v_4r7m
+  symbol: Device:L
+lcsc_search: 4_mm_x_4_mm 4.7uH
+manufacturer: YJYCOIN
+manufacturers:
+- manufacturer: YJYCOIN
+  part_number: YSMC0420V-4R7M
+name_proper: YJYCOIN YSMC0420V-4R7M 4.7 µH moulded power inductor, 4 × 4 mm
+name_readable: YJYCOIN YSMC0420V-4R7M 4.7 µH moulded power inductor, 4 × 4 mm
+name_readable_override: YJYCOIN YSMC0420V-4R7M 4.7 µH moulded power inductor, 4 ×
+  4 mm
+name_short: YJYCOIN YSMC0420V-4R7M 4.7 µH moulded power inductor, 4 × 4 mm
+part_number_jlcpcb: C7433093
+part_number_manufacturer: YSMC0420V-4R7M
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/YJYCOIN-YSMC0420V4R7M/C7433093
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: yjycoin
+taxonomy_15: ysmc0420v_4r7m
+taxonomy_2: inductor
+taxonomy_3: 4_mm_x_4_mm
+taxonomy_4: 4_7_micro_henry
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_4_mm_x_4_mm_4_7_micro_henry_yjycoin_ysmc0420v_4r7m/working.yaml

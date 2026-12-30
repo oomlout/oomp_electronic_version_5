@@ -1,0 +1,243 @@
+category: other
+category_name: Other
+datasheet_note: Espressif ESP32-WROVER-E and ESP32-WROVER-IE v1.9 Chinese edition
+  via LCSC C701352. PDF pp. 7, 11–13, 17, 21, 23–25. RTK EVK guide and EAGLE device
+  confirm memory.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/e741a62b50999937ba63daf52c5654c5.pdf?productCode=C701352
+dimensions_mm:
+  connector_offset_from_bottom: 23.05
+  connector_offset_from_right: 2.25
+  height: 3.3
+  lead_pitch: 1.27
+  length: 18.0
+  maximum_height: 3.45
+  pcb_thickness: 0.8
+  width: 31.4
+distributors:
+- key: jlcpcb
+  part_number: C701352
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C701352
+drawing_handoff:
+  assembly: Review source ±9.00 vs recommended ±8.75 rows, all-layer clearances, EP
+    vias and paste and cable mating space. Verify EN, IO0/2/5/12/15 straps, especially
+    IO12 pull-up vs flash voltage.
+  board_evidence: RTK EVK U1 IC-19265. Original SparkFun-RF ESP32-WROVER-E/IE device
+    _IE-N16R8 resolves conversion warning. Rotate imported pad coordinates 90° CCW
+    and shift Y −0.46. GND and GNDT1–8 map to 39. 14/23 SDA2/SCL2, 25 BOOT, 30/31/37
+    SPI, 34/35 CH340 TX/RX.
+  dimensions: Fig. 11. 18 × 31.4 × 3.3 mm, each ±0.15. Shield 15.84 × 24.09. Receptacle
+    centre 2.25 from right and 23.05 from bottom.
+  land_pattern: Fig. 12 rows ±8.75 mm, first Y −8.26. 1.50 × 0.90 edge pads. Nine
+    0.90 squares on 1.40 pitch centred (−1.50, −0.46). Reserve 18 × 6.22 outer copper
+    area at top.
+  marking: C701352 photograph shows ESP32-WROVER-IE upright toward upper left on shield.
+    Omit logo, QR, regulatory, memory and trace fields.
+  model_reference: Figs. 11, 13. Shield step and RF stack shown. Mask traces, finishes,
+    edge plating and connector internals illustrative.
+  orientation: Fig. 5 top, connector upper right. Pin 1 GND upper left. 17–22, 27,
+    28 and 32 NC. Fig. 5 pin 39 GND covers nine thermal lands beyond the 38 edge contacts
+    in Table 4.
+  package_reference: Table 2 IE-N16R8. External RF receptacle distinguishes IE from
+    E.
+electrical:
+  antenna: External via U.FL, MHF I or AMC compatible receptacle
+  flash: 16 MB quad SPI
+  psram: 8 MB quad SPI
+  radio: 2.4 GHz 802.11 b/g/n and Bluetooth BR/EDR and LE
+  supply_voltage: 3.0–3.6 V, nominal 3.3 V, supply at least 500 mA
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_wifi_espressif_esp32_wrover_ie_n16r8
+  symbol: OOMP_Custom:electronic_module_wifi_espressif_esp32_wrover_ie_n16r8
+lcsc_search: ESP32-WROVER-IE-N16R8
+manufacturer: Espressif
+manufacturers:
+- manufacturer: Espressif
+  part_number: ESP32-WROVER-IE-N16R8
+name_proper: Espressif ESP32-WROVER-IE-N16R8 Wi-Fi and Bluetooth module with external
+  antenna connector
+name_readable: Espressif ESP32-WROVER-IE-N16R8 Wi-Fi and Bluetooth module with external
+  antenna connector
+name_readable_override: Espressif ESP32-WROVER-IE-N16R8 Wi-Fi and Bluetooth module
+  with external antenna connector
+name_short: Espressif ESP32-WROVER-IE-N16R8 Wi-Fi and Bluetooth module with external
+  antenna connector
+part_number_jlcpcb: C701352
+part_number_manufacturer: ESP32-WROVER-IE-N16R8
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: IO25
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: IO26
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IO27
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: IO14
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: IO12
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: GND
+    number: '15'
+    type: power_in
+  pin_16:
+    name: IO13
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: NC
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: NC
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: NC
+    number: '19'
+    type: no_connect
+  pin_2:
+    name: 3V3
+    number: '2'
+    type: power_in
+  pin_20:
+    name: NC
+    number: '20'
+    type: no_connect
+  pin_21:
+    name: NC
+    number: '21'
+    type: no_connect
+  pin_22:
+    name: NC
+    number: '22'
+    type: no_connect
+  pin_23:
+    name: IO15
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: IO2
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: IO0
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: IO4
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: NC
+    number: '27'
+    type: no_connect
+  pin_28:
+    name: NC
+    number: '28'
+    type: no_connect
+  pin_29:
+    name: IO5
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_30:
+    name: IO18
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: IO19
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: NC
+    number: '32'
+    type: no_connect
+  pin_33:
+    name: IO21
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: RXD0/IO3
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: TXD0/IO1
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: IO22
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: IO23
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: GND
+    number: '38'
+    type: power_in
+  pin_39:
+    name: EPAD/GND
+    number: '39'
+    type: power_in
+  pin_4:
+    name: SENSOR_VP/IO36
+    number: '4'
+    type: input
+  pin_5:
+    name: SENSOR_VN/IO39
+    number: '5'
+    type: input
+  pin_6:
+    name: IO34
+    number: '6'
+    type: input
+  pin_7:
+    name: IO35
+    number: '7'
+    type: input
+  pin_8:
+    name: IO32
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: IO33
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C701352.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: espressif
+taxonomy_15: esp32_wrover_ie_n16r8
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_espressif_esp32_wrover_ie_n16r8/working.yaml

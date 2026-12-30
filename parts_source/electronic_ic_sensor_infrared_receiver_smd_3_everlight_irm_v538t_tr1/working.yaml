@@ -1,0 +1,95 @@
+category: ic
+category_name: IC
+datasheet_note: Everlight DMO-0000382 rev 3 (3 March 2015), pp. 1–3 and 7. Family
+  photo p.1. Adafruit 5939 specifies 38 kHz and 3–5 V. C5656560 out of stock at review.
+datasheet_url: https://www.novitronic.com/Datenbl%C3%A4tter/Sensoren/IRM-V538T-TR1.PDF
+dimensions_mm:
+  body_depth: 2.4
+  height: 2.65
+  length: 5.3
+  lens_axis_height: 1.1
+  pitch: 1.7
+  width: 3.8
+distributors:
+- key: jlcpcb
+  part_number: C5656560
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5656560
+drawing_handoff:
+  assembly: Hold for tab grounding and paste check. Board MT on GND but Everlight
+    specifies only three electrical pins. Confirm suffix, optical clearance and protocol
+    burst length.
+  board_evidence: Adafruit 5939 O2 IRM-V5 matches pitch, OUT to OUTH selector SW1
+    and JP3.1, VS to N$4 filtered with R4/C1 shared with O1. Board lands 1 × 0.8 and
+    1.2 × 1.7 tab 2.6 apart.
+  dimensions: 5.3 × 3.8 × 2.65 mm overall, optical axis 1.1 above base. Default tolerance
+    ±0.3 mm.
+  land_pattern: Page 7 suggested 0.70 × 0.90 on 1.70 centres, tab 1.40 × 1.20 at X
+    +1.68. Y separation 1.60 edge gap + 0.45 + 0.60 = 2.65.
+  marking: No fixed legend visible in family photograph p.1 or 5939 board view. Omit
+    text.
+  model_reference: Black optical filter, offset spherical lens and folded metallic
+    shield per pp.1,7. Curvature, feet, sheet gauge and side clips estimated.
+  orientation: Lens faces top of PCB plan, OUT at lower right. Facing lens directly
+    with shield uppermost, pins 1 OUT, 2 VCC, 3 GND left to right.
+  package_reference: Everlight IRM-V5XXT/TR1 p.7. Three terminals plus separate mechanical
+    shield lug. MT is local naming.
+electrical:
+  carrier_frequency_khz: 38
+  half_angle_deg: 45
+  minimum_range_m: 8 on axis per test conditions p.3
+  operating_temperature_c: -20 to +80
+  output: Demodulated, active low with internal pull-up
+  peak_wavelength_nm: 940
+  supply_current: 1.0 mA typical, 1.2 mA max at 3 V, idle
+  supply_voltage_v: 2.7–5.5
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_infrared_receiver_smd_3_everlight_irm_v538t_tr1
+  symbol: OOMP_Custom:electronic_ic_sensor_infrared_receiver_smd_3_everlight_irm_v538t_tr1
+lcsc_search: IRM-V538T/TR1
+manufacturer: Everlight
+manufacturers:
+- manufacturer: Everlight
+  part_number: IRM-V538T/TR1
+name_proper: Everlight IRM-V538T/TR1 38 kHz side-view infrared remote receiver
+name_readable: Everlight IRM-V538T/TR1 38 kHz side-view infrared remote receiver
+name_readable_override: Everlight IRM-V538T/TR1 38 kHz side-view infrared remote receiver
+name_short: Everlight IRM-V538T/TR1 38 kHz side-view infrared remote receiver
+part_number_jlcpcb: C5656560
+part_number_manufacturer: IRM-V538T/TR1
+pins:
+  pin_1:
+    name: OUT
+    number: '1'
+    type: output
+  pin_2:
+    name: VCC
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_MT:
+    name: MT
+    number: MT
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C5656560.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: everlight
+taxonomy_15: irm_v538t_tr1
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_receiver
+taxonomy_5: smd_3
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_infrared_receiver_smd_3_everlight_irm_v538t_tr1/working.yaml

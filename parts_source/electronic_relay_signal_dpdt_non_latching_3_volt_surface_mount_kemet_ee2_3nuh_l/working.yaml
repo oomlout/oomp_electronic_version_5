@@ -1,0 +1,104 @@
+category: other
+category_name: Other
+datasheet_note: YAGEO Group KEMET R7002_EC2_EE2 2026-07-15 pp. 1–4, 6, 8–9 and 16.
+  Table 1 EE2-3(1)NUH-L with (1) blank selects 3 V non-latching minimum footprint
+  tape and reel.
+datasheet_url: https://www.yageogroup.com/content/datasheet/asset/file/KEM_R7002_EC2_EE2
+dimensions_mm:
+  height: 10.0
+  length: 7.5
+  row_pitch: 6.29
+  terminal_pitch: 2.54
+  width: 15.0
+distributors: []
+drawing_handoff:
+  assembly: 3.3 V board candidate only after coil temperature, flyback and load review.
+    VIN unspecified, leave unassigned. Check clearance, contact derating and relay
+    solder profile.
+  board_evidence: Rank 385. Both layouts have 1 positive and 12 switched. 10/9/8 NC/COM/NO,
+    3/4/5 second pole unused on FeatherWing. Lands 1.25 × 2.50, rows 6.30, first interval
+    5.13. No fitted order proved.
+  dimensions: 7.5 × 15 × 10 mm maxima per p. 2. Coil to NC gap 5.08 mm.
+  land_pattern: Page 6 NUH lands 1.11 × 2.00, row centres 6.29 mm, offsets 5.08/2.54/2.54.
+    Matches KiCad.
+  marking: Illustrate EE2-3NUH using order code without tape suffix per pp. 1 and
+    4. Exact face text unverified. Omit certification, date, logo and country.
+  model_reference: KiCad NUH STEP with coil end index. Lettering illustrative.
+  orientation: Pin 1 positive upper left on KiCad footprint, 12 negative. Rotate CCW
+    to put 1 at lower left and coil on left. See p. 3 bottom view.
+  package_reference: EE2 NUH 8-terminal non-latching, -L reel. Ignore incorrect double-coil
+    description on KiCad eight-pad footprint. Exclude S, T, NU and NUX.
+electrical:
+  coil: 3 VDC 64.3 Ω ±10% at 20°C, 140 mW
+  contacts: 2 Form C, gold alloy over silver alloy
+  rating: 2 A at 30 VDC resistive. Observe load curves and independent power and voltage
+    limits.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Relay_SMD:Relay_DPDT_Kemet_EE2_NUH
+  symbol: Relay:EE2-3NUH
+lcsc_search: EE2-3NUH-L
+manufacturer: KEMET
+manufacturers:
+- manufacturer: KEMET
+  part_number: EE2-3NUH-L
+name_proper: KEMET EE2-3NUH-L 3 V non-latching DPDT signal relay, minimum-footprint
+  SMD
+name_readable: KEMET EE2-3NUH-L 3 V non-latching DPDT signal relay, minimum-footprint
+  SMD
+name_readable_override: KEMET EE2-3NUH-L 3 V non-latching DPDT signal relay, minimum-footprint
+  SMD
+name_short: KEMET EE2-3NUH-L 3 V non-latching DPDT signal relay, minimum-footprint
+  SMD
+part_number_manufacturer: EE2-3NUH-L
+pins:
+  pin_1:
+    name: COIL+
+    number: '1'
+    type: passive
+  pin_10:
+    name: NC1
+    number: '10'
+    type: passive
+  pin_12:
+    name: COIL-
+    number: '12'
+    type: passive
+  pin_3:
+    name: NC2
+    number: '3'
+    type: passive
+  pin_4:
+    name: COM2
+    number: '4'
+    type: passive
+  pin_5:
+    name: NO2
+    number: '5'
+    type: passive
+  pin_8:
+    name: NO1
+    number: '8'
+    type: passive
+  pin_9:
+    name: COM1
+    number: '9'
+    type: passive
+product_url: https://uk.farnell.com/kemet/ee2-3nuh-l/relay-signal-dpdt-250vac-220vdc/dp/2360801
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: kemet
+taxonomy_15: ee2_3nuh_l
+taxonomy_2: relay
+taxonomy_3: signal
+taxonomy_4: dpdt
+taxonomy_5: non_latching
+taxonomy_6: 3_volt
+taxonomy_7: surface_mount
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_relay_signal_dpdt_non_latching_3_volt_surface_mount_kemet_ee2_3nuh_l/working.yaml

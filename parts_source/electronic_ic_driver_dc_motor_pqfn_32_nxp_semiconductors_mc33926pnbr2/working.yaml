@@ -1,0 +1,204 @@
+category: ic
+category_name: IC
+datasheet_note: NXP MC33926 Rev. 16. Table 1 p. 2 reel suffix, Fig. 3 p. 3 pinout,
+  Figs. 16 and 17 pp. 19–20 package CASE 1536-04, Fig. 25 p. 29 thermal guidance.
+datasheet_url: https://www.nxp.com.cn/docs/en/data-sheet/MC33926.pdf
+dimensions_mm:
+  height: 2.1
+  lead_pitch: 0.8
+  length: 8
+  width: 8
+distributors:
+- key: jlcpcb
+  part_number: C729076
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C729076
+drawing_handoff:
+  assembly: Check current path and fanout. Tie AGND to PGND with low impedance. Fit
+    30–100 nF from CCP to VPWR. Limit open-drain status pull-up current to under 0.5
+    mA.
+  board_evidence: Rank 171. All three drivers map odd CTRL to IN2 and even CTRL to
+    IN1. OUT1 pins 12–15 drive even P_OUT and OUT2 pins 27–30 drive odd P_OUT. Confirm
+    motor direction before assembly.
+  dimensions: 8 mm square, 2.0–2.2 mm height. Nominal 5 mm exposed pad with 0.5 mm
+    corner cut.
+  land_pattern: Recentred Eagle pattern including four square corner pads. Added nine
+    1.30 mm square paste apertures at 1.55 mm pitch. Project-derived, not a vendor
+    land pattern. Review stencil, vias, copper and heat dissipation before manufacture.
+  marking: MC33926 from C729076 product photo. Omit logo, country and lot data.
+  model_reference: Nominal package with simplified corner metallization and lead contours.
+  orientation: Top left IN2. Read with the pin one index at lower left.
+  package_reference: CASE 1536-04. Pin 1 is a corner terminal, seven additional contacts
+    per side. Connect exposed pad 33 to AGND.
+electrical:
+  current: 5 A peak, thermal limits apply
+  logic: 3 and 5 V compatible, PWM up to 20 kHz
+  motor_voltage: 5 to 28 V continuous, 40 V transient only
+  temperature: -40 to +125 °C ambient
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_driver_dc_motor_pqfn_32_nxp_semiconductors_mc33926pnbr2
+  symbol: OOMP_Custom:electronic_ic_driver_dc_motor_pqfn_32_nxp_semiconductors_mc33926pnbr2
+lcsc_search: MC33926PNBR2
+manufacturer: NXP Semiconductors
+manufacturers:
+- manufacturer: NXP Semiconductors
+  part_number: MC33926PNBR2
+name_proper: NXP MC33926PNBR2 5 A peak brushed DC motor H-bridge, 32-pin power QFN
+name_readable: NXP MC33926PNBR2 5 A peak brushed DC motor H-bridge, 32-pin power QFN
+name_readable_override: NXP MC33926PNBR2 5 A peak brushed DC motor H-bridge, 32-pin
+  power QFN
+name_short: NXP MC33926PNBR2 5 A peak brushed DC motor H-bridge, 32-pin power QFN
+part_number_jlcpcb: C729076
+part_number_manufacturer: MC33926PNBR2
+pins:
+  pin_1:
+    name: IN2
+    number: '1'
+    type: input
+  pin_10:
+    name: EN
+    number: '10'
+    type: input
+  pin_11:
+    name: VPWR
+    number: '11'
+    type: power_in
+  pin_12:
+    name: OUT1
+    number: '12'
+    type: output
+  pin_13:
+    name: OUT1
+    number: '13'
+    type: output
+  pin_14:
+    name: OUT1
+    number: '14'
+    type: output
+  pin_15:
+    name: OUT1
+    number: '15'
+    type: output
+  pin_16:
+    name: ~D2
+    number: '16'
+    type: input
+  pin_17:
+    name: NC
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: PGND
+    number: '18'
+    type: power_in
+  pin_19:
+    name: PGND
+    number: '19'
+    type: power_in
+  pin_2:
+    name: IN1
+    number: '2'
+    type: input
+  pin_20:
+    name: PGND
+    number: '20'
+    type: power_in
+  pin_21:
+    name: ~SF
+    number: '21'
+    type: open_collector
+  pin_22:
+    name: PGND
+    number: '22'
+    type: power_in
+  pin_23:
+    name: PGND
+    number: '23'
+    type: power_in
+  pin_24:
+    name: PGND
+    number: '24'
+    type: power_in
+  pin_25:
+    name: NC
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: D1
+    number: '26'
+    type: input
+  pin_27:
+    name: OUT2
+    number: '27'
+    type: output
+  pin_28:
+    name: OUT2
+    number: '28'
+    type: output
+  pin_29:
+    name: OUT2
+    number: '29'
+    type: output
+  pin_3:
+    name: SLEW
+    number: '3'
+    type: input
+  pin_30:
+    name: OUT2
+    number: '30'
+    type: output
+  pin_31:
+    name: VPWR
+    number: '31'
+    type: power_in
+  pin_32:
+    name: CCP
+    number: '32'
+    type: power_out
+  pin_33:
+    name: AGND
+    number: '33'
+    type: power_in
+  pin_4:
+    name: VPWR
+    number: '4'
+    type: power_in
+  pin_5:
+    name: AGND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: VPWR
+    number: '6'
+    type: power_in
+  pin_7:
+    name: INV
+    number: '7'
+    type: input
+  pin_8:
+    name: FB
+    number: '8'
+    type: output
+  pin_9:
+    name: NC
+    number: '9'
+    type: no_connect
+product_url: https://jlcpcb.com/partdetail/NXPSemicon-MC33926PNBR2/C729076
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nxp_semiconductors
+taxonomy_15: mc33926pnbr2
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: dc_motor
+taxonomy_5: pqfn_32
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_dc_motor_pqfn_32_nxp_semiconductors_mc33926pnbr2/working.yaml

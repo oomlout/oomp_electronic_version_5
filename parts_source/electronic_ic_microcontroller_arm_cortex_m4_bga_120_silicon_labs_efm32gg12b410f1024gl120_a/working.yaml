@@ -1,0 +1,556 @@
+category: mcu
+category_name: MCU
+datasheet_note: Silicon Labs EFM32GG12 preliminary Rev 0.5 pp. 5, 26, 123–125, 212–216
+  reviewed online at https://www.alldatasheet.com/html-pdf/2294549/SILABS/EFM32GG12/56153/216/EFM32GG12.html
+  . Current PDF https://www.silabs.com/documents/public/data-sheets/efm32gg12-datasheet.pdf
+  could not be exported. Reconfirm against current revision.
+dimensions_mm:
+  ball_diameter: 0.25
+  height: 0.84
+  height_max: 0.9
+  length: 7
+  pitch: 0.5
+  width: 7
+distributors: []
+drawing_handoff:
+  assembly: Check revision, power sequencing, regulator loading on A12, J13 decoupling
+    and SWD firmware before substitution. Confirm current drawing and via escape.
+  board_evidence: SparkFun U3 IC-16889. All 120 labels and positions compared to 5.3.
+    USB A13/B13, V_USB A11/B12, reset M7 also tied PB9, DECOUPLE J13. Ground pins
+    match. Verify shared debug IO drive modes.
+  dimensions: Table 6.1, height 0.78–0.90, typical 0.84, A1 gap 0.18, substrate 0.21,
+    mould 0.45 reference. Ball diameter 0.20–0.30.
+  land_pattern: OOMP_Custom:electronic_ic_microcontroller_arm_cortex_m4_bga_120_silicon_labs_efm32gg12b410f1024gl120_a
+    per table 6.2. Circular 0.20 NSMD with 0.06 mask expansion per side, 1:1 apertures,
+    0.125 stencil. No EP.
+  marking: EFM32 and A1 dot as solid legend per fig 6.3. Exclude unspecified ten-character
+    designation, revision/trace and year/week. Top texture left empty.
+  model_reference: Tables 6.1 and 6.2 with fig 6.3. Nominal outline, rounded mould,
+    illustrative ball immersion, substrate color and italic lettering.
+  orientation: A1 upper left dot, PE15. 13 x 13 minus central 7 x 7. Skip I. Columns
+    increase right, rows down.
+  package_reference: G temperature class, L120, revision A. Exact order p. 5. Source
+    omits revision. Do not infer packing.
+electrical:
+  frequency: 72 MHz max, VSCALE2 WS3
+  gpio: 93
+  memory: 1024 kB flash, 192 kB RAM
+  supply: AVDD 1.8–3.8 V, nominal 3.3 V. Consult table 4.2 for DVDD/IOVDD and USB
+    regulator requirements.
+  temperature: -40 to 85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_microcontroller_arm_cortex_m4_bga_120_silicon_labs_efm32gg12b410f1024gl120_a
+  symbol: OOMP_Custom:electronic_ic_microcontroller_arm_cortex_m4_bga_120_silicon_labs_efm32gg12b410f1024gl120_a
+lcsc_search: EFM32GG12B410F1024GL120-A
+manufacturer: Silicon Labs
+manufacturers:
+- manufacturer: Silicon Labs
+  part_number: EFM32GG12B410F1024GL120-A
+name_proper: Silicon Labs EFM32GG12B410F1024GL120-A Giant Gecko 72 MHz Cortex-M4,
+  BGA120
+name_readable: Silicon Labs EFM32GG12B410F1024GL120-A Giant Gecko 72 MHz Cortex-M4,
+  BGA120
+name_readable_override: Silicon Labs EFM32GG12B410F1024GL120-A Giant Gecko 72 MHz
+  Cortex-M4, BGA120
+name_short: Silicon Labs EFM32GG12B410F1024GL120-A Giant Gecko 72 MHz Cortex-M4, BGA120
+part_number_manufacturer: EFM32GG12B410F1024GL120-A
+pins:
+  pin_A1:
+    name: PE15
+    number: A1
+    type: bidirectional
+  pin_A10:
+    name: PF2
+    number: A10
+    type: bidirectional
+  pin_A11:
+    name: VREGI
+    number: A11
+    type: power_in
+  pin_A12:
+    name: VREGO
+    number: A12
+    type: power_out
+  pin_A13:
+    name: PF11
+    number: A13
+    type: bidirectional
+  pin_A2:
+    name: PE14
+    number: A2
+    type: bidirectional
+  pin_A3:
+    name: PE12
+    number: A3
+    type: bidirectional
+  pin_A4:
+    name: PE9
+    number: A4
+    type: bidirectional
+  pin_A5:
+    name: PD11
+    number: A5
+    type: bidirectional
+  pin_A6:
+    name: PD9
+    number: A6
+    type: bidirectional
+  pin_A7:
+    name: PF7
+    number: A7
+    type: bidirectional
+  pin_A8:
+    name: PF5
+    number: A8
+    type: bidirectional
+  pin_A9:
+    name: PF4
+    number: A9
+    type: bidirectional
+  pin_B1:
+    name: PA15
+    number: B1
+    type: bidirectional
+  pin_B10:
+    name: PF1
+    number: B10
+    type: bidirectional
+  pin_B11:
+    name: PF12
+    number: B11
+    type: bidirectional
+  pin_B12:
+    name: VBUS
+    number: B12
+    type: power_in
+  pin_B13:
+    name: PF10
+    number: B13
+    type: bidirectional
+  pin_B2:
+    name: PE13
+    number: B2
+    type: bidirectional
+  pin_B3:
+    name: PE11
+    number: B3
+    type: bidirectional
+  pin_B4:
+    name: PE8
+    number: B4
+    type: bidirectional
+  pin_B5:
+    name: PD12
+    number: B5
+    type: bidirectional
+  pin_B6:
+    name: PD10
+    number: B6
+    type: bidirectional
+  pin_B7:
+    name: PF8
+    number: B7
+    type: bidirectional
+  pin_B8:
+    name: PF6
+    number: B8
+    type: bidirectional
+  pin_B9:
+    name: PF3
+    number: B9
+    type: bidirectional
+  pin_C1:
+    name: PA1
+    number: C1
+    type: bidirectional
+  pin_C10:
+    name: PF0
+    number: C10
+    type: bidirectional
+  pin_C11:
+    name: PE4
+    number: C11
+    type: bidirectional
+  pin_C12:
+    name: PC14
+    number: C12
+    type: bidirectional
+  pin_C13:
+    name: PC15
+    number: C13
+    type: bidirectional
+  pin_C2:
+    name: PA0
+    number: C2
+    type: bidirectional
+  pin_C3:
+    name: PE10
+    number: C3
+    type: bidirectional
+  pin_C4:
+    name: PD13
+    number: C4
+    type: bidirectional
+  pin_C5:
+    name: VSS
+    number: C5
+    type: power_in
+  pin_C6:
+    name: IOVDD1
+    number: C6
+    type: power_in
+  pin_C7:
+    name: PF9
+    number: C7
+    type: bidirectional
+  pin_C8:
+    name: VSS
+    number: C8
+    type: power_in
+  pin_C9:
+    name: IOVDD0
+    number: C9
+    type: power_in
+  pin_D1:
+    name: PA3
+    number: D1
+    type: bidirectional
+  pin_D11:
+    name: PE5
+    number: D11
+    type: bidirectional
+  pin_D12:
+    name: PC12
+    number: D12
+    type: bidirectional
+  pin_D13:
+    name: PC13
+    number: D13
+    type: bidirectional
+  pin_D2:
+    name: PA2
+    number: D2
+    type: bidirectional
+  pin_D3:
+    name: PB15
+    number: D3
+    type: bidirectional
+  pin_E1:
+    name: PA6
+    number: E1
+    type: bidirectional
+  pin_E11:
+    name: PE6
+    number: E11
+    type: bidirectional
+  pin_E12:
+    name: PC10
+    number: E12
+    type: bidirectional
+  pin_E13:
+    name: PC11
+    number: E13
+    type: bidirectional
+  pin_E2:
+    name: PA5
+    number: E2
+    type: bidirectional
+  pin_E3:
+    name: PA4
+    number: E3
+    type: bidirectional
+  pin_F1:
+    name: PB0
+    number: F1
+    type: bidirectional
+  pin_F11:
+    name: PE7
+    number: F11
+    type: bidirectional
+  pin_F12:
+    name: PC8
+    number: F12
+    type: bidirectional
+  pin_F13:
+    name: PC9
+    number: F13
+    type: bidirectional
+  pin_F2:
+    name: PB1
+    number: F2
+    type: bidirectional
+  pin_F3:
+    name: PB2
+    number: F3
+    type: bidirectional
+  pin_G1:
+    name: PB3
+    number: G1
+    type: bidirectional
+  pin_G11:
+    name: PE0
+    number: G11
+    type: bidirectional
+  pin_G12:
+    name: PE1
+    number: G12
+    type: bidirectional
+  pin_G13:
+    name: PE3
+    number: G13
+    type: bidirectional
+  pin_G2:
+    name: PB4
+    number: G2
+    type: bidirectional
+  pin_G3:
+    name: IOVDD0
+    number: G3
+    type: power_in
+  pin_H1:
+    name: PB5
+    number: H1
+    type: bidirectional
+  pin_H11:
+    name: DVDD
+    number: H11
+    type: power_in
+  pin_H12:
+    name: PE2
+    number: H12
+    type: bidirectional
+  pin_H13:
+    name: PC7
+    number: H13
+    type: bidirectional
+  pin_H2:
+    name: PB6
+    number: H2
+    type: bidirectional
+  pin_H3:
+    name: VSS
+    number: H3
+    type: power_in
+  pin_J1:
+    name: PD14
+    number: J1
+    type: bidirectional
+  pin_J11:
+    name: IOVDD0
+    number: J11
+    type: power_in
+  pin_J12:
+    name: PC6
+    number: J12
+    type: bidirectional
+  pin_J13:
+    name: DECOUPLE
+    number: J13
+    type: power_out
+  pin_J2:
+    name: PD15
+    number: J2
+    type: bidirectional
+  pin_J3:
+    name: VSS
+    number: J3
+    type: power_in
+  pin_K1:
+    name: PC0
+    number: K1
+    type: bidirectional
+  pin_K11:
+    name: VSS
+    number: K11
+    type: power_in
+  pin_K12:
+    name: VSS
+    number: K12
+    type: power_in
+  pin_K13:
+    name: PD8
+    number: K13
+    type: bidirectional
+  pin_K2:
+    name: PC1
+    number: K2
+    type: bidirectional
+  pin_K3:
+    name: IOVDD0
+    number: K3
+    type: power_in
+  pin_L1:
+    name: PC2
+    number: L1
+    type: bidirectional
+  pin_L10:
+    name: PD0
+    number: L10
+    type: bidirectional
+  pin_L11:
+    name: PD1
+    number: L11
+    type: bidirectional
+  pin_L12:
+    name: PD4
+    number: L12
+    type: bidirectional
+  pin_L13:
+    name: PD7
+    number: L13
+    type: bidirectional
+  pin_L2:
+    name: PC3
+    number: L2
+    type: bidirectional
+  pin_L3:
+    name: PA7
+    number: L3
+    type: bidirectional
+  pin_L4:
+    name: IOVDD0
+    number: L4
+    type: power_in
+  pin_L5:
+    name: VSS
+    number: L5
+    type: power_in
+  pin_L6:
+    name: VSS
+    number: L6
+    type: power_in
+  pin_L7:
+    name: IOVDD0
+    number: L7
+    type: power_in
+  pin_L8:
+    name: PB9
+    number: L8
+    type: bidirectional
+  pin_L9:
+    name: PB10
+    number: L9
+    type: bidirectional
+  pin_M1:
+    name: PB7
+    number: M1
+    type: bidirectional
+  pin_M10:
+    name: AVDD
+    number: M10
+    type: power_in
+  pin_M11:
+    name: VSS
+    number: M11
+    type: power_in
+  pin_M12:
+    name: PD3
+    number: M12
+    type: bidirectional
+  pin_M13:
+    name: PD6
+    number: M13
+    type: bidirectional
+  pin_M2:
+    name: PC4
+    number: M2
+    type: bidirectional
+  pin_M3:
+    name: PA8
+    number: M3
+    type: bidirectional
+  pin_M4:
+    name: PA10
+    number: M4
+    type: bidirectional
+  pin_M5:
+    name: PA13
+    number: M5
+    type: bidirectional
+  pin_M6:
+    name: PA14
+    number: M6
+    type: bidirectional
+  pin_M7:
+    name: ~{RESET}
+    number: M7
+    type: input
+  pin_M8:
+    name: VSS
+    number: M8
+    type: power_in
+  pin_M9:
+    name: AVDD
+    number: M9
+    type: power_in
+  pin_N1:
+    name: PB8
+    number: N1
+    type: bidirectional
+  pin_N10:
+    name: PB14
+    number: N10
+    type: bidirectional
+  pin_N11:
+    name: AVDD
+    number: N11
+    type: power_in
+  pin_N12:
+    name: PD2
+    number: N12
+    type: bidirectional
+  pin_N13:
+    name: PD5
+    number: N13
+    type: bidirectional
+  pin_N2:
+    name: PC5
+    number: N2
+    type: bidirectional
+  pin_N3:
+    name: PA9
+    number: N3
+    type: bidirectional
+  pin_N4:
+    name: PA11
+    number: N4
+    type: bidirectional
+  pin_N5:
+    name: PA12
+    number: N5
+    type: bidirectional
+  pin_N6:
+    name: PB11
+    number: N6
+    type: bidirectional
+  pin_N7:
+    name: PB12
+    number: N7
+    type: bidirectional
+  pin_N8:
+    name: VSS
+    number: N8
+    type: power_in
+  pin_N9:
+    name: PB13
+    number: N9
+    type: bidirectional
+product_url: https://www.silabs.com/mcu/32-bit-microcontrollers/efm32-giant-gecko-gg11/device.efm32gg12b410f1024gl120
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: silicon_labs
+taxonomy_15: efm32gg12b410f1024gl120_a
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: arm_cortex_m4
+taxonomy_5: bga_120
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_arm_cortex_m4_bga_120_silicon_labs_efm32gg12b410f1024gl120_a/working.yaml

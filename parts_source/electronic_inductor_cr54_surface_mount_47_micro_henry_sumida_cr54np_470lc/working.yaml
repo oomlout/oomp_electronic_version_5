@@ -1,0 +1,79 @@
+category: inductor
+category_name: Inductor
+datasheet_note: Sumida CR54 revised 7 January 2014, outline and land pattern p. 1,
+  electrical characteristics including CR54NP-470LC and stamp p. 2.
+datasheet_url: https://eu.mouser.com/datasheet/3/265/1/CR54.pdf
+dimensions_mm:
+  height: 4.5
+  length: 5.3
+  maximum_height: 4.85
+  width: 5.8
+distributors: []
+drawing_handoff:
+  assembly: Check converter peak current, field coupling, heating and dimensions individually.
+    Do not assume the smaller Red Stick lands fit.
+  board_evidence: Rank 51. Mr Roboto and two NCP1402 boards have 5.50 × 2.15 mm pads
+    at 3.84 mm pitch. Only the 3.3 V NCP1402 original is available locally. Red Stick
+    4.2 × 1.4 lands at 3.7 mm pitch differ materially. NDUC-10789 does not establish
+    this order.
+  dimensions: 5.3 ±0.3 × 5.8 ±0.3 × 4.50 ±0.35 mm. Termination span 4.7 mm. Maximum
+    envelope 5.6 × 6.1 × 4.85 mm.
+  land_pattern: Two 5.50 × 2.15 mm lands with 1.70 mm clear gap, 6.00 mm total span,
+    derived from p. 1. Rectangular corners simplify R1.0 on the drawing. Review mask
+    and stencil.
+  marking: 470 in the Stamp column for CR54NP-470LC, page 2. Position, orientation
+    and ink colour illustrative. No lot codes.
+  model_reference: Nominal drum and terminal envelope per p. 1. Grooves, visible winding
+    courses, finish and bend radii illustrative. The winding count is not an electrical
+    specification.
+  orientation: Top view as page 1, two electrodes along the 5.3 mm sides. Electrically
+    nonpolar.
+  package_reference: Unshielded two-terminal SMD power inductor with ferrite drum
+    core. Tape and reel.
+electrical:
+  dc_resistance: 0.37 Ω maximum at 20 °C
+  inductance: 47 µH ±15% at 2.52 MHz
+  operating_temperature: −40 to +100 °C including self-heating
+  rated_current: 0.72 A at 20 °C, limited by 10% inductance loss or 40 °C rise, whichever
+    occurs first
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_cr54_surface_mount_47_micro_henry_sumida_cr54np_470lc
+  symbol: Device:L
+lcsc_search: cr54 47uH
+manufacturer: Sumida
+manufacturers:
+- manufacturer: Sumida
+  part_number: CR54NP-470LC
+name_proper: Sumida CR54NP-470LC 47 µH 720 mA unshielded ferrite drum inductor
+name_readable: Sumida CR54NP-470LC 47 µH 720 mA unshielded ferrite drum inductor
+name_readable_override: Sumida CR54NP-470LC 47 µH 720 mA unshielded ferrite drum inductor
+name_short: Sumida CR54NP-470LC 47 µH 720 mA unshielded ferrite drum inductor
+part_number_manufacturer: CR54NP-470LC
+pins:
+  pin_1:
+    name: L1
+    number: '1'
+    type: passive
+  pin_2:
+    name: L2
+    number: '2'
+    type: passive
+product_url: https://eu.mouser.com/en/ProductDetail/Sumida/CR54NP-470LC?qs=LKl%2FVGYbYtg0BkvnOBZtrw%3D%3D
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sumida
+taxonomy_15: cr54np_470lc
+taxonomy_2: inductor
+taxonomy_3: cr54
+taxonomy_4: surface_mount
+taxonomy_5: 47_micro_henry
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_cr54_surface_mount_47_micro_henry_sumida_cr54np_470lc/working.yaml

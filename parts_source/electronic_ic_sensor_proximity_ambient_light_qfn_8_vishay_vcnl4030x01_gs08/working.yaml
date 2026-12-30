@@ -1,0 +1,107 @@
+category: ic
+category_name: IC
+datasheet_note: Vishay 84250 Rev 1.4 pp. 1–3, 9, 16–17. GS08 tape and reel MOQ 3300.
+  Exclude GS18 and address options 0x51, 0x40 and 0x41.
+datasheet_url: https://www.vishay.com/docs/84250/vcnl4030x01.pdf
+dimensions_mm:
+  height: 0.75
+  length: 4.0
+  pitch: 1.05
+  row_spacing: 2.01
+  width: 2.36
+distributors: []
+drawing_handoff:
+  assembly: Connect 5 and 6. Check LED supply and decoupling versus p. 16, MSL 3,
+    cover glass and IR isolation. Keep exposed ground clear of live metal.
+  board_evidence: Adafruit U1 MP exact. All eight positions and functions agree. 1
+    regulated 3.3 V, 4 VCC, 5 to 6 on N$3, 7 pulled to 3.3 V, I2C translated. Verify
+    VCC before use.
+  dimensions: Drawing 6.550-5326.01-4. 4.00 x 2.36 x 0.75, emitter and sensor 2.41
+    apart, exposed internal GND metal 1.95 x 1.03.
+  land_pattern: Eight lands 0.65 x 0.75 on rows 2.01 apart with 1.05 pitch. Exposed
+    rectangle tied to GND internally. No ninth land or paste in recommended pattern.
+  marking: P. 1 package photograph shows two optics without a printed legend. Do not
+    print order code or address.
+  model_reference: P. 17 top view windows and reflected underside. Aperture depths,
+    internal die, edge radius and underside tabs approximate.
+  orientation: P. 17 top view with LED at left and pin 1 upper right. Rotate CCW 90
+    degrees to match footprint pin 1 upper left.
+  package_reference: Optical 8-pad surface mount package. QFN-8 per source. Do not
+    substitute a generic QFN.
+electrical:
+  emitter: 200 mA pulse
+  interface: I2C 1.8 to 5.5 V, 10 to 400 kHz, address 0x60
+  moisture: MSL 3
+  range: 0 to 300 mm
+  resolution_bits: 16
+  supply: VDD 2.5 to 3.6 V
+  temperature: -40 to +105 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_qfn_8_vishay_vcnl4030x01_gs08
+  symbol: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_qfn_8_vishay_vcnl4030x01_gs08
+lcsc_search: VCNL4030X01-GS08
+manufacturer: Vishay
+manufacturers:
+- manufacturer: Vishay
+  part_number: VCNL4030X01-GS08
+name_proper: Vishay VCNL4030X01 16-bit proximity and ambient light sensor with IR
+  emitter, 0x60
+name_readable: Vishay VCNL4030X01 16-bit proximity and ambient light sensor with IR
+  emitter, 0x60
+name_readable_override: Vishay VCNL4030X01 16-bit proximity and ambient light sensor
+  with IR emitter, 0x60
+name_short: Vishay VCNL4030X01 16-bit proximity and ambient light sensor with IR emitter,
+  0x60
+part_number_manufacturer: VCNL4030X01-GS08
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: IR_ANODE
+    number: '4'
+    type: passive
+  pin_5:
+    name: IR_CATHODE
+    number: '5'
+    type: passive
+  pin_6:
+    name: LDR
+    number: '6'
+    type: passive
+  pin_7:
+    name: INT
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: SDA
+    number: '8'
+    type: bidirectional
+product_url: https://www.vishay.com/en/product/84250/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: vishay
+taxonomy_15: vcnl4030x01_gs08
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: proximity_ambient_light
+taxonomy_5: qfn_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_proximity_ambient_light_qfn_8_vishay_vcnl4030x01_gs08/working.yaml

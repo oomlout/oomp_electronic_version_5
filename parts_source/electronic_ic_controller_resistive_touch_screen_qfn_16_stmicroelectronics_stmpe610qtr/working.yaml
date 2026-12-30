@@ -1,0 +1,131 @@
+category: controller
+category_name: Controller
+datasheet_note: ST Doc ID 15432 Rev 4 September 2011. Device summary p. 1, pin configuration
+  pp. 5–7, mechanical and land data pp. 49–51.
+datasheet_url: https://www.st.com/resource/en/datasheet/stmpe610.pdf
+dimensions_mm:
+  exposed_pad_length: 1.7
+  exposed_pad_width: 1.7
+  lead_pitch: 0.5
+  length: 3
+  maximum_height: 1
+  width: 3
+distributors: []
+drawing_handoff:
+  dimensions: Body 3 × 3 mm. Height up to 1 mm. Pitch 0.5 mm. Exposed pad 1.7 × 1.7
+    mm.
+  land_pattern: Table 26 gives 0.30 × 0.80 mm lands and 3.80 mm span. Compare Fig.
+    14 centre pattern separately.
+  marking: '"610C". Figure 17. Keep pin 1 clear.'
+  marking_source: datsheet.pdf p. 54
+  model_reference: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+  open_questions: No exact symbol. Pin table lists 16 pins and does not specify the
+    electrical treatment of pad 17. Confirm before routing.
+  orientation: Top view per Fig. 2 has pin 1 at bottom left. Pin 8 NC. Ground 10.
+    Mode low for I²C and high for SPI.
+  package_reference: QFN16 with exposed metal.
+electrical:
+  adc: 6 inputs, 12 bits
+  gpio: 6 lines
+  interface: SPI or I²C
+  supply_voltage: 1.8 to 3.3 V
+  touch_panel: 4-wire resistive
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+  symbol: ''
+lcsc_search: STMPE610QTR
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: STMPE610QTR
+name_proper: STMicroelectronics STMPE610QTR touchscreen controller with GPIO
+name_readable: STMicroelectronics STMPE610QTR touchscreen controller with GPIO
+name_readable_override: STMicroelectronics STMPE610QTR touchscreen controller with
+  GPIO
+name_short: STMicroelectronics STMPE610QTR touchscreen controller with GPIO
+part_number_manufacturer: STMPE610QTR
+pins:
+  pin_1:
+    name: Y-/GPIO7
+    number: '1'
+    type: passive
+  pin_10:
+    name: GND
+    number: '10'
+    type: power_in
+  pin_11:
+    name: IN2/GPIO2
+    number: '11'
+    type: passive
+  pin_12:
+    name: IN3/GPIO3
+    number: '12'
+    type: passive
+  pin_13:
+    name: X+/GPIO4
+    number: '13'
+    type: passive
+  pin_14:
+    name: VIO
+    number: '14'
+    type: power_in
+  pin_15:
+    name: Y+/GPIO5
+    number: '15'
+    type: passive
+  pin_16:
+    name: X-/GPIO6
+    number: '16'
+    type: passive
+  pin_2:
+    name: INT
+    number: '2'
+    type: open_collector
+  pin_3:
+    name: A0/DOUT
+    number: '3'
+    type: passive
+  pin_4:
+    name: SCLK
+    number: '4'
+    type: input
+  pin_5:
+    name: SDAT/CS
+    number: '5'
+    type: passive
+  pin_6:
+    name: VCC
+    number: '6'
+    type: power_in
+  pin_7:
+    name: DIN
+    number: '7'
+    type: input
+  pin_8:
+    name: NC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: MODE
+    number: '9'
+    type: input
+procurement_notes: Tape and reel. ST marks this document obsolete. Legacy boards only.
+product_url: https://www.st.com/resource/en/datasheet/stmpe610.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: stmpe610qtr
+taxonomy_2: ic
+taxonomy_3: controller
+taxonomy_4: resistive_touch_screen
+taxonomy_5: qfn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_controller_resistive_touch_screen_qfn_16_stmicroelectronics_stmpe610qtr/working.yaml

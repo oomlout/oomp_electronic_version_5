@@ -1,0 +1,97 @@
+category: memory
+category_name: Memory
+datasheet_note: Renesas legacy Adesto AT25SF041-SSHD-B, DS-25SF041–044J, PDF pp. 40–42
+  order and 8S1. Adafruit AS7262 product 3779 photo 07. Obsolete.
+datasheet_url: https://www.renesas.com/en/document/dst/at25sf041-datasheet?r=1608756
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  overall_width_across_leads: 6
+  width: 3.9
+distributors: []
+drawing_handoff:
+  assembly: Requires compatible spectral-sensor firmware. Original order obsolete.
+    Qualify any replacement against the boot sequence, voltage limits and flash commands.
+  board_evidence: Rank 230 Adafruit AS7262 U1 matches 150 mil body. Board 2.20 × 0.60
+    mm lands at ±2.6 mm. WP and HOLD at 3.3 V, SPI on pins 1, 2, 5 and 6.
+  dimensions: 4.80–5.05 × 3.81–3.99 mm, span 5.79–6.20 mm, height 1.35–1.75 mm, pitch
+    1.27 mm.
+  land_pattern: KiCad lands 1.95 × 0.60 mm at ±2.475 mm.
+  marking: Adafruit original AS7262 photo https://cdn-shop.adafruit.com/970x728/3779-07.jpg
+    shows 25SF041 and SSHD beside logo. Omit trace characters and logo. Order table
+    excludes the shipping code from markings.
+  model_reference: KiCad narrow SOIC-8. Two fixed lines, simplified bevel and typeface.
+  orientation: Pin 1 CS upper left. Leads below and above type when read.
+  package_reference: 8S1 narrow SOIC in tubes. B after final hyphen denotes bulk.
+    AT25SF041B-SSHD-T in catalogue is a separate silicon revision.
+electrical:
+  capacity: 4 Mbit
+  interface: SPI with dual and quad read, up to 85 MHz
+  supply_voltage: 2.5 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_memory_serial_flash_4_megabit_soic_8_renesas_at25sf041_sshd_b
+lcsc_search: AT25SF041-SSHD-B
+manufacturer: Renesas
+manufacturers:
+- manufacturer: Renesas
+  part_number: AT25SF041-SSHD-B
+name_proper: Renesas Adesto AT25SF041-SSHD-B 4 Mbit SPI flash, 150 mil SOIC-8, obsolete
+name_readable: Renesas Adesto AT25SF041-SSHD-B 4 Mbit SPI flash, 150 mil SOIC-8, obsolete
+name_readable_override: Renesas Adesto AT25SF041-SSHD-B 4 Mbit SPI flash, 150 mil
+  SOIC-8, obsolete
+name_short: Renesas Adesto AT25SF041-SSHD-B 4 Mbit SPI flash, 150 mil SOIC-8, obsolete
+part_number_manufacturer: AT25SF041-SSHD-B
+pins:
+  pin_1:
+    name: ~{CS}
+    number: '1'
+    type: input
+  pin_2:
+    name: SO/IO1
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: ~{WP}/IO2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SI/IO0
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SCK
+    number: '6'
+    type: input
+  pin_7:
+    name: ~{HOLD}/IO3
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+product_url: https://www.renesas.com/en/products/at25sf041/part-details/at25sf041-sshd-b
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: renesas
+taxonomy_15: at25sf041_sshd_b
+taxonomy_2: ic
+taxonomy_3: memory
+taxonomy_4: serial_flash_4_megabit
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_memory_serial_flash_4_megabit_soic_8_renesas_at25sf041_sshd_b/working.yaml

@@ -1,0 +1,97 @@
+category: other
+category_name: Other
+datasheet_note: Melexis MLX90640 Rev 11 via SparkFun pp. 6, 8–9, 57–58. Adafruit 4469-09
+  reference.jpg and alternate 4407-13 photo.jpg in queue/301_600/evidence/562/.
+datasheet_url: https://cdn.sparkfun.com/assets/3/1/c/6/f/MLX90640-Datasheet.pdf
+dimensions_mm:
+  aperture_diameter: 2.6
+  base_radius: 4.57
+  base_span_with_tab: 10.03
+  body_height: 5.7
+  diameter: 9.3
+  height: 11.7
+  lead_length: 6.0
+  length: 9.3
+  pin_circle_diameter: 5.84
+  pin_diameter: 0.45
+  width: 10.11
+distributors: []
+drawing_handoff:
+  assembly: Confirm lens and tab orientation before installation. Replicate host insulation
+    where necessary. Check drawing tolerances and thermal isolation.
+  board_evidence: Adafruit IC1 has matching 3V rails, SDA/SCL, ground and a 1.30 radius
+    aperture suggesting BAA. Same PCB can take BAB. No automatic assignment from MLX90640
+    name alone.
+  dimensions: Fig. 28. Barrel Ø9.30 ±0.15 by 5.70 ±0.30. Base radius 4.57 with 10.03
+    overall to tab, giving 10.11 combined width including barrel. Aperture Ø2.60 ±0.10.
+    Pins Ø0.45 ±0.05 × 6 ±0.50.
+  land_pattern: Match host 2.24 × 5.40 rectangular array on 5.84 pin circle. Ø0.60
+    holes and 1.4224 copper. Check finished clearance, custom solder mask and case
+    insulation against source. Courtyard includes tab.
+  marking: p. 58 yields 0AA for standard BAA with TGC disabled per p. 6. Omit seven
+    variable lot and split digits. Laser legend on wall only, not the optical face.
+    Confirm actual TGC configuration.
+  model_reference: Fig. 28 and wide 4469-09. Recess angle, glass, base stack and circumferential
+    legend position representative. Modelled 0AA as curved solid lettering.
+  orientation: Mirror p. 8 underside vertically into top view. Tab down, SDA 1 lower
+    right, VDD 2 upper right, GND 3 upper left and SCL 4 lower left. Host MR0 mounts
+    on reverse.
+  package_reference: Wide BAA standard tube. 4469 specifications and Melexis give
+    110 × 75 degrees despite Adafruit prose giving 110 × 70. BAB 4407 is 55 × 35 with
+    11.25 high housing.
+electrical:
+  array: 32 × 24
+  field_of_view: 110° × 75° per Melexis Table 1
+  interface: I2C, default address 0x33
+  supply: 3.0–3.6 V, 20 mA typical
+  temperature: −40 to +85 °C ambient
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu
+  symbol: OOMP_Custom:electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu
+lcsc_search: MLX90640ESF-BAA-000-TU
+manufacturer: Melexis
+manufacturers:
+- manufacturer: Melexis
+  part_number: MLX90640ESF-BAA-000-TU
+name_proper: Melexis MLX90640ESF-BAA-000-TU 32 × 24 wide-angle thermal array TO-39
+name_readable: Melexis MLX90640ESF-BAA-000-TU 32 × 24 wide-angle thermal array TO-39
+name_readable_override: Melexis MLX90640ESF-BAA-000-TU 32 × 24 wide-angle thermal
+  array TO-39
+name_short: Melexis MLX90640ESF-BAA-000-TU 32 × 24 wide-angle thermal array TO-39
+part_number_manufacturer: MLX90640ESF-BAA-000-TU
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: VDD
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: SCL
+    number: '4'
+    type: input
+product_url: https://www.adafruit.com/product/4469
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: melexis
+taxonomy_15: mlx90640esf_baa_000_tu
+taxonomy_2: sensor
+taxonomy_3: infrared
+taxonomy_4: thermal_array
+taxonomy_5: 32_x_24_pixel
+taxonomy_6: to_39
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu/working.yaml

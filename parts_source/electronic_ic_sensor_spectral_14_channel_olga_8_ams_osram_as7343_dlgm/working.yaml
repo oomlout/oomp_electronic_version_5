@@ -1,0 +1,103 @@
+category: ic
+category_name: IC
+datasheet_note: ams OSRAM DS001046 v5-00, order PDF p. 6, pins pp. 7–8, electrical
+  p. 10, figure 67 PDF p. 52.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8555630678418829312-C19085986.pdf
+dimensions_mm:
+  height: 1
+  lead_pitch: 0.8
+  length: 2
+  width: 3.1
+distributors:
+- key: jlcpcb
+  part_number: C19085986
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C19085986
+drawing_handoff:
+  assembly: Keep window clean and unobstructed. Review LED current, pull-ups and aperture
+    alignment.
+  board_evidence: Rank 122. Both boards ground pins 3 and 5, route pin 4 to LED drive
+    and use low-voltage bus nets. Verify pull-ups against the 1.8 V domain.
+  dimensions: 2 × 3.10 × 1.0 mm, 0.80 mm lead pitch. Diameter 0.90 mm optical opening
+    centred 0.609 mm toward pin 1 end.
+  land_pattern: KiCad OLGA-8 pads 0.575 × 0.488 mm centred at ±0.638 mm. First board
+    differs by 0.003 mm each side.
+  marking: JLC C19085986 view 3 shows AM and SQR, with no definition of fixed characters
+    in figure 67. Adafruit https://cdn-shop.adafruit.com/970x728/6477-05.jpg confirms
+    aperture but text is unclear. Leave legend pending independent confirmation.
+  model_reference: Figure 67 nominal external geometry. Optical depth, reflectance
+    and layer thicknesses illustrative.
+  orientation: VDD upper left. Pin 1 has a chamfered underside land. Opening toward
+    pins 1 and 8.
+  package_reference: DLGM 500 pieces per reel. The second footprint name AS7341 refers
+    to shared physical geometry.
+electrical:
+  interface: I2C, 7-bit address 0x39
+  supply: 1.7 to 1.98 V
+  temperature: -30 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:AMS_OLGA-8_2x3.1mm_P0.8mm
+  symbol: Sensor_Optical:AS7343xDLG
+lcsc_search: AS7343-DLGM
+manufacturer: ams OSRAM
+manufacturers:
+- manufacturer: ams OSRAM
+  part_number: AS7343-DLGM
+name_proper: ams OSRAM AS7343-DLGM 14-channel spectral sensor, OLGA-8
+name_readable: ams OSRAM AS7343-DLGM 14-channel spectral sensor, OLGA-8
+name_readable_override: ams OSRAM AS7343-DLGM 14-channel spectral sensor, OLGA-8
+name_short: ams OSRAM AS7343-DLGM 14-channel spectral sensor, OLGA-8
+part_number_jlcpcb: C19085986
+part_number_manufacturer: AS7343-DLGM
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_2:
+    name: SCL
+    number: '2'
+    type: input
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: LDR
+    number: '4'
+    type: passive
+  pin_5:
+    name: PGND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: GPIO
+    number: '6'
+    type: input
+  pin_7:
+    name: INT
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: SDA
+    number: '8'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/AMS-AS7343DLGM/C19085986
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ams_osram
+taxonomy_15: as7343_dlgm
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: spectral_14_channel
+taxonomy_5: olga_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_spectral_14_channel_olga_8_ams_osram_as7343_dlgm/working.yaml

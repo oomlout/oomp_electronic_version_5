@@ -1,0 +1,83 @@
+category: ic
+category_name: IC
+datasheet_note: Vishay 84286 Rev 1.4. Pin labels, product photo and TR vs TT table
+  p. 1. Outline and top-view pads p. 8, TT reel p. 10. Shared sheet from TR listing.
+  TT order verified on Farnell 2627812.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589835238357426176-C504893.pdf
+dimensions_mm:
+  height: 2.35
+  lead_pitch: 1.27
+  length: 6.6
+  width: 3
+distributors: []
+drawing_handoff:
+  assembly: Confirm optical direction, pull-ups and enclosure window. Verify TT availability
+    and placement tape rotation.
+  board_evidence: Rank 150. Both use SCL, 3.3 V, GND, SDA and nominal 1.60 mm land
+    length. Check actual copper rotation because guide pad width and height are transposed.
+    Verify top-view packing before assigning.
+  dimensions: Nominal body 6.6 × 3 mm, top-view height 2.35 mm including formed terminals.
+    Allow 6.8 mm with mould residue.
+  land_pattern: Page 8 top-view pads 0.7 × 1.6 mm on 1.27 mm centres. Offset +1.10
+    mm from legacy board. Confirm centroid and rotation.
+  marking: Page 8 labels a marking area but gives no code. No legible text on the
+    light-facing surface on p. 1. Leave legend unresolved.
+  model_reference: Optical cutaway based on p. 1 photo and p. 8 dimensions. Resin,
+    leadframe, die and bond wires illustrative. No optical simulation.
+  orientation: Optical face up, contacts toward viewer, SCL at left. Keep the sensitive
+    area clear.
+  package_reference: VEML7700-TT top-view tape. Do not order side-view TR for this
+    orientation.
+electrical:
+  interface: I²C, bus 1.7 to 3.6 V
+  range: 0 to 120000 lx
+  supply_voltage: 2.5 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_ambient_light_smd_4_vishay_veml7700_tt
+  symbol: OOMP_Custom:electronic_ic_sensor_ambient_light_smd_4_vishay_veml7700_tt
+lcsc_search: VEML7700-TT
+manufacturer: Vishay
+manufacturers:
+- manufacturer: Vishay
+  part_number: VEML7700-TT
+name_proper: Vishay VEML7700-TT top-view 16-bit ambient light sensor, I²C
+name_readable: Vishay VEML7700-TT top-view 16-bit ambient light sensor, I²C
+name_readable_override: Vishay VEML7700-TT top-view 16-bit ambient light sensor, I²C
+name_short: Vishay VEML7700-TT top-view 16-bit ambient light sensor, I²C
+part_number_manufacturer: VEML7700-TT
+pins:
+  pin_1:
+    name: SCL
+    number: '1'
+    type: input
+  pin_2:
+    name: VDD
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: SDA
+    number: '4'
+    type: bidirectional
+product_url: https://uk.farnell.com/vishay/veml7700-tt/ambient-light-sensor-i2c-3-6v/dp/2627812
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: vishay
+taxonomy_15: veml7700_tt
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: smd_4
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_ambient_light_smd_4_vishay_veml7700_tt/working.yaml

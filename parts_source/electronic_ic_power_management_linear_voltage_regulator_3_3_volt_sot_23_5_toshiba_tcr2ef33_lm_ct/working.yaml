@@ -1,0 +1,95 @@
+category: power_management
+category_name: Power management
+datasheet_note: Toshiba TCR2EF/EE 2019-06-20 pp. 1–5, 15. TCR2EF33 in SMV, LCSC C843273
+  for order suffix. Do not use the smaller EE package.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/60c3c913e57512ed0173a7fc1c3bb6ba.pdf?productCode=C843273
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.3
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors:
+- key: jlcpcb
+  part_number: C843273
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C843273
+drawing_handoff:
+  assembly: Verify reel suffix, effective C8, thermal margin and input headroom at
+    load before assembly.
+  board_evidence: SparkFun Notecarrier U2 VREG-16875, TCR2EF33. 1 VIN, 2 GND, 3 N$5
+    via R13, 4 open, 5 N$10 to C8 and D7 anode.
+  dimensions: Body 2.9 ±0.2 × 1.6 +0.2/-0.1. Span 2.8 +0.2/-0.3. Pitch 0.95. Height
+    1.1 +0.2/-0.1 mm.
+  land_pattern: KiCad lands 1.325 × 0.60 at ±1.1375 on 0.95 pitch. SparkFun 1.20 ×
+    0.55 at ±1.3001 after rotation. Verify toe and heel margins.
+  marking: 3N3 per p. 4 SMV row and C843273 photograph. Read with three pins below.
+    Omit variable second line.
+  model_reference: KiCad SOT-23-5 with Z scaled to 1.10 mm. Mold index and typography
+    approximate.
+  orientation: Top p. 3, three terminals down, 1 VIN lower left. Leave 4 NC open.
+    Rotate clockwise for KiCad pin 1 upper left.
+  package_reference: SMV, SOT-25 (SC-74A), Toshiba drawing p. 15.
+electrical:
+  bypass: At least 0.1 µF input, 1 µF output
+  control: Active high
+  input_voltage: 1.5 to 5.5 V operating range, allow dropout above 3.3 V
+  operating_temperature: -40 to +85 °C
+  output_current: 200 mA maximum subject to dissipation
+  output_voltage: 3.3 V nominal
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_toshiba_tcr2ef33_lm_ct
+lcsc_search: TCR2EF33,LM(CT
+manufacturer: Toshiba
+manufacturers:
+- manufacturer: Toshiba
+  part_number: TCR2EF33,LM(CT
+name_proper: Toshiba TCR2EF33,LM(CT 3.3 V 200 mA low-dropout regulator, SOT-25
+name_readable: Toshiba TCR2EF33,LM(CT 3.3 V 200 mA low-dropout regulator, SOT-25
+name_readable_override: Toshiba TCR2EF33,LM(CT 3.3 V 200 mA low-dropout regulator,
+  SOT-25
+name_short: Toshiba TCR2EF33,LM(CT 3.3 V 200 mA low-dropout regulator, SOT-25
+part_number_jlcpcb: C843273
+part_number_manufacturer: TCR2EF33,LM(CT
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: CONTROL
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VOUT
+    number: '5'
+    type: power_out
+product_url: https://www.lcsc.com/product-detail/C843273.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: toshiba
+taxonomy_15: tcr2ef33_lm_ct
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_toshiba_tcr2ef33_lm_ct/working.yaml

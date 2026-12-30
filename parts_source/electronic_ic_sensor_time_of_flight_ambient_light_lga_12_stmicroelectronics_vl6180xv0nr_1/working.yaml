@@ -1,0 +1,120 @@
+category: ic
+category_name: IC
+datasheet_note: ST DocID026171 Rev 7, pinout pp. 9–10, ratings p. 46, outline pp.
+  78–79 and marking and order p. 81.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893536427118592-C2688732.pdf
+dimensions_mm:
+  height: 1
+  lead_pitch: 0.75
+  length: 2.8
+  width: 4.8
+distributors:
+- key: jlcpcb
+  part_number: C2688732
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2688732
+drawing_handoff:
+  assembly: Leave all NC pads floating, verify GPIO0 pull-up, loader sequence, cover
+    glass, apertures and optical crosstalk. Keep 2.8 V domains within limits.
+  board_evidence: Rank 156. Both boards show GPIO1 on pin 1 and shutdown on 4. AVDD
+    and VCSEL on 2.8 V with separate ground contacts. Check actual bus voltage on
+    nets labelled 3V.
+  dimensions: 2.80 × 4.80 × 1.00 mm, all ±0.10 mm. Optical aperture diameters 0.30,
+    0.80 and 0.50 mm.
+  land_pattern: Existing board pattern 1.00 × 0.50 mm at X ±1.20 mm on 0.75 mm pitch.
+    Part metal 0.70 × 0.55 mm per Fig. 38. Check solder area and mask before fabrication.
+  marking: Underside only. Fig. 40 shows VL6180X and a small triangular index near
+    1. Omit the entire lot, week and ROM revision line. C2688732 top photo shows no
+    printed text.
+  model_reference: Figs. 37–40. Fixed underside ID modelled in solid lettering. Recess
+    depths, gate, vent and lens colours illustrative.
+  orientation: Pin 1 GPIO1 upper left in top view. Emitter nearest 1/12. Ambient light
+    aperture nearest 6/7.
+  package_reference: ST Figs. 37–38. Twelve gold contacts, two rows of six.
+electrical:
+  interface: I²C, GPIO0 shutdown and GPIO1 interrupt
+  supply_voltage: 2.6–3.0 V functional, 2.7–2.9 V optimum
+  temperature: -20 to +70 °C functional
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1
+  symbol: OOMP_Custom:electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1
+lcsc_search: VL6180XV0NR/1
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: VL6180XV0NR/1
+name_proper: ST VL6180XV0NR/1 time-of-flight ranging and ambient light sensor, LGA-12
+name_readable: ST VL6180XV0NR/1 time-of-flight ranging and ambient light sensor, LGA-12
+name_readable_override: ST VL6180XV0NR/1 time-of-flight ranging and ambient light
+  sensor, LGA-12
+name_short: ST VL6180XV0NR/1 time-of-flight ranging and ambient light sensor, LGA-12
+part_number_jlcpcb: C2688732
+part_number_manufacturer: VL6180XV0NR/1
+pins:
+  pin_1:
+    name: GPIO1
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: AVDD
+    number: '10'
+    type: power_in
+  pin_11:
+    name: NC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: AVSS
+    number: '12'
+    type: power_in
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: GPIO0
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SCL
+    number: '5'
+    type: input
+  pin_6:
+    name: SDA
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: AVDD_VCSEL
+    number: '8'
+    type: power_in
+  pin_9:
+    name: AVSS_VCSEL
+    number: '9'
+    type: power_in
+product_url: https://jlcpcb.com/partdetail/STMicroelectronics-VL6180XV0NR1/C2688732
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: vl6180xv0nr_1
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: time_of_flight_ambient_light
+taxonomy_5: lga_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_time_of_flight_ambient_light_lga_12_stmicroelectronics_vl6180xv0nr_1/working.yaml

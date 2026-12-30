@@ -1,0 +1,101 @@
+category: led
+category_name: LED
+datasheet_note: OSRAM v1.1 2017-06-23 pp. 2–4, 24 and 26. Q65110A9484. SparkFun-LED.lbr
+  cites LTRB GFSF for the PLCC-6-LED footprint, see queue/601_1100/evidence/681/library.json.
+  Original order unconfirmed.
+datasheet_url: https://www.farnell.com/datasheets/2618746.pdf
+dimensions_mm:
+  body_width: 3.0
+  height: 1.8
+  lead_depth: 0.75
+  lead_pitch: 1.1
+  lead_width: 0.5
+  length: 3.3
+  width: 3.4
+distributors: []
+drawing_handoff:
+  assembly: Family confirmed by SparkFun footprint note. Check exact stock and headroom
+    against 2 mm max height as its library says 1.39 mm. Verify thermal spreading,
+    drive and polarity. Do not substitute ASMT-YTB7 with swapped green and red.
+  board_evidence: Interactive Badge U$1 and LED3 both DIO-12113. CB/CR/CG map to 1/2/3
+    and AG/AR/AB to 4/5/6. U$1 anodes BLUE, RED, GREEN independent. LED3 links all
+    anodes to 3.3V on board.
+  dimensions: Use p. 24 over library comments. X 3.1–3.5, Y mould 2.8–3.2, overall
+    Y 3.2–3.6, height 1.60–2.00 mm. Outer lead centres 2.1–2.3 apart.
+  land_pattern: Source board PLCC-6-LED. Two rows separated by 2.95 on 1.10 pitch.
+    0.70 × 1.30 lands. Pin 1 marks CB. Different from the larger thermal copper on
+    p. 26.
+  marking: OSRAM p. 24 corner indicator by C1, dark rim per black color callout. No
+    fixed text on drawing or Farnell illustration.
+  model_reference: White body, six wrap-under leads, recessed optical window. Internal
+    die positions, tone, lead folds and cavity illustrative. No claim of an exact
+    bin photo.
+  orientation: Top view per OSRAM. Local numeric pins 1–6 correspond to C1, C2, C3,
+    A3, A2, A1. Blue cathode C1 adjacent to marked lower left corner. Blue, red, true
+    green from left to right.
+  package_reference: OSRAM MULTILED PLCC-6 RGB, separate anodes and cathodes. Type
+    LTRB GFSF-ABCB-QKYO, order Q65110A9484.
+electrical:
+  dominant_wavelength: 625, 530, 460 nm typical R/G/B
+  forward_voltage: At 20 mA typical red 2.05 V, green and blue 3.2 V
+  interface: Three independent emitters. Six terminals, no controller.
+  junction_max_c: 125
+  typical_intensity: Red 700 and green 1350 mcd at 20 mA, blue 160 mcd at 10 mA
+  viewing_angle_degrees: 120
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_plcc_6_rgb_independent_osram_ltrb_gfsf_abcb_qkyo
+  symbol: OOMP_Custom:electronic_led_plcc_6_rgb_independent_osram_ltrb_gfsf_abcb_qkyo
+lcsc_search: plcc_6 led
+manufacturer: OSRAM
+manufacturers:
+- manufacturer: OSRAM
+  part_number: LTRB GFSF-ABCB-QKYO
+name_proper: OSRAM MULTILED LTRB GFSF-ABCB-QKYO independent RGB LED, PLCC-6
+name_readable: OSRAM MULTILED LTRB GFSF-ABCB-QKYO independent RGB LED, PLCC-6
+name_readable_override: OSRAM MULTILED LTRB GFSF-ABCB-QKYO independent RGB LED, PLCC-6
+name_short: OSRAM MULTILED LTRB GFSF-ABCB-QKYO independent RGB LED, PLCC-6
+part_number_manufacturer: LTRB GFSF-ABCB-QKYO
+pins:
+  pin_1:
+    name: C1_B
+    number: '1'
+    type: passive
+  pin_2:
+    name: C2_R
+    number: '2'
+    type: passive
+  pin_3:
+    name: C3_G
+    number: '3'
+    type: passive
+  pin_4:
+    name: A3_G
+    number: '4'
+    type: passive
+  pin_5:
+    name: A2_R
+    number: '5'
+    type: passive
+  pin_6:
+    name: A1_B
+    number: '6'
+    type: passive
+product_url: https://uk.farnell.com/ams-osram-group/ltrb-gfsf-abcb-qkyo/led-rgb-700mcd-1-35cd-160mcd-plcc/dp/2894709
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: osram
+taxonomy_15: ltrb_gfsf_abcb_qkyo
+taxonomy_2: led
+taxonomy_3: plcc_6
+taxonomy_4: rgb
+taxonomy_5: independent
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_plcc_6_rgb_independent_osram_ltrb_gfsf_abcb_qkyo/working.yaml

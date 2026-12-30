@@ -1,0 +1,84 @@
+category: resistor
+category_name: Resistor
+datasheet_note: Yageo CFR V.3 pp. 2–4,14 reused from rank 658. C1372673 confirms order,
+  dimensions, tolerance and power.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/f0f3a83063ebf64abe482cdf33f1844a.pdf?productCode=C1367399
+dimensions_mm:
+  diameter: 2.4
+  lead_diameter: 0.55
+  lead_length: 28.0
+  lead_pitch: 10.16
+  length: 6.3
+  width: 2.4
+distributors:
+- key: jlcpcb
+  part_number: C1372673
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1372673
+drawing_handoff:
+  assembly: Hold LED current and dissipation for colour, duty cycle and forward voltage.
+    At 2 V forward and 5 V supply the nominal 36 Ω already dissipates 250 mW. Verify
+    availability, LCSC out of stock.
+  board_evidence: Rank 949 SparkFun Tri Color LED Breakout R1 36 AXIAL-0.4 P$1 LED1.A,
+    P$2 5V.
+  dimensions: 6.3 ±0.5 long, Ø2.4 ±0.2 body, Ø0.55 ±0.05 leads 28 ±2 long before forming.
+    52 is a forming code, not the PCB pitch.
+  land_pattern: 10.16 pitch. KiCad Ø1.60 lands with Ø0.80 holes versus source Ø1.8796
+    and Ø0.90. Retain original holes.
+  marking: Yageo V.3 p.14 four bands orange / blue / black / gold give 36 × 1 Ω ±5%.
+    No unit photo at C1372673. Coating shade and band spacing illustrative.
+  model_reference: KiCad DIN0207 horizontal STEP with Ø2.50 body, Ø0.60 wire and 10.16
+    pitch within component tolerances. Body spans x=1.93 to 8.23. Leads clipped 3
+    mm below board surface for display.
+  orientation: Nonpolar. Pin 1 left. Read orange toward separated gold tolerance band.
+  package_reference: Yageo CFR-25JB-52-36R axial bulk carbon film. Selection for PTH-1/4W,
+    original manufacturer and tolerance unspecified.
+electrical:
+  derating: 0.25 W at 70 °C, linear to zero at 155 °C. Limit applied voltage to the
+    lower of 250 V and the derated power limit.
+  maximum_working_voltage_v: 250
+  rated_power_w: 0.25
+  resistance_ohm: 36
+  tolerance_percent: 5
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+  symbol: Device:R_Small
+lcsc_search: 36Ω through hole
+manufacturer: YAGEO
+manufacturers:
+- manufacturer: YAGEO
+  part_number: CFR-25JB-52-36R
+name_proper: Yageo CFR-25JB-52-36R 36 Ω ±5% ¼ W axial carbon film resistor
+name_readable: Yageo CFR-25JB-52-36R 36 Ω ±5% ¼ W axial carbon film resistor
+name_readable_override: Yageo CFR-25JB-52-36R 36 Ω ±5% ¼ W axial carbon film resistor
+name_short: Yageo CFR-25JB-52-36R 36 Ω ±5% ¼ W axial carbon film resistor
+part_number_jlcpcb: C1372673
+part_number_manufacturer: CFR-25JB-52-36R
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C1372673.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: yageo
+taxonomy_15: cfr_25jb_52_36r
+taxonomy_2: resistor
+taxonomy_3: quarter_watt_through_hole
+taxonomy_4: 36_ohm
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_quarter_watt_through_hole_36_ohm_yageo_cfr_25jb_52_36r/working.yaml

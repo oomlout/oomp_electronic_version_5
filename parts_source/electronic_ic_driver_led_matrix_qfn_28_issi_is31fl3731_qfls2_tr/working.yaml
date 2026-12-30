@@ -1,0 +1,191 @@
+category: ic
+category_name: IC
+datasheet_note: ISSI IS31FL3731 Rev D 2013-04-22, pinout pp. 2–3, ordering p. 4, electrical
+  p. 5, QFN dimensions p. 21.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883876534235136-C191206.pdf
+dimensions_mm:
+  exposed_pad: 2.3
+  height: 0.75
+  lead_pitch: 0.4
+  length: 4.0
+  maximum_height: 0.8
+  width: 4.0
+distributors:
+- key: jlcpcb
+  part_number: C191206
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C191206
+drawing_handoff:
+  assembly: Confirm QFLS2-TR substitution before ordering. Ground the exposed pad.
+    Check R_EXT, address strapping, LED duty cycle and paste coverage.
+  board_evidence: Rank 54. All four Adafruit sources say IS31FL3731-SALS2 but have
+    seven terminals per side at 0.4 mm pitch, 0.18 × 0.60 lands on 4 mm row centres
+    and a grounded THERMAL pad 2.30 mm square. Pin functions and geometry identify
+    the QFN option. Retain the discrepancy for BOM review.
+  dimensions: 4.00 ±0.05 mm square, 0.75 ±0.05 mm height, 2.30 mm nominal square pad.
+    Pitch 0.40 mm, nominal lead 0.20 × 0.40 mm.
+  land_pattern: Official QF footprint. Pin 1 centre (−1.9375, −1.20) mm, 0.825 × 0.20
+    mm. Pad 29 2.30 mm square.
+  marking: 3731 second line on C191206 photograph https://rs.jlcpcb.com/smt-static/inner/image/component/8821391907511861248-C191206/C191206-%E7%99%BD.jpg.
+    Rotate clockwise to put the lower-left dot at upper left. Omit unverified first
+    line.
+  model_reference: Nominal dimensions per p. 21. Pin index and termination finish
+    illustrative. Small exposed-pad corner relief omitted.
+  orientation: Top view pin 1 CA9 upper left. Pad 29 is the centre ground.
+  package_reference: QFLS2-TR 28-pin QFN with grounded thermal pad, reel. SALS2 is
+    SSOP-28 in tubes and does not fit these boards.
+electrical:
+  control: I²C
+  matrix: Two 72-LED blocks, 1/9 multiplex
+  operating_temperature: −40 to +85 °C
+  supply: 2.7–5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-28-1EP_4x4mm_P0.4mm_EP2.3x2.3mm
+  symbol: Driver_LED:IS31FL3731-QF
+lcsc_search: IS31FL3731-QFLS2-TR
+manufacturer: ISSI
+manufacturers:
+- manufacturer: ISSI
+  part_number: IS31FL3731-QFLS2-TR
+name_proper: ISSI IS31FL3731-QFLS2-TR I²C 144 LED matrix driver QFN-28
+name_readable: ISSI IS31FL3731-QFLS2-TR I²C 144 LED matrix driver QFN-28
+name_readable_override: ISSI IS31FL3731-QFLS2-TR I²C 144 LED matrix driver QFN-28
+name_short: ISSI IS31FL3731-QFLS2-TR I²C 144 LED matrix driver QFN-28
+part_number_jlcpcb: C191206
+part_number_manufacturer: IS31FL3731-QFLS2-TR
+pins:
+  pin_1:
+    name: CA9
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: CB4
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: CB5
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: CB6
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: CB7
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: CB8
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: CB9
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: C_FILT
+    number: '16'
+    type: passive
+  pin_17:
+    name: IN
+    number: '17'
+    type: input
+  pin_18:
+    name: AD
+    number: '18'
+    type: input
+  pin_19:
+    name: SDA
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: VCC
+    number: '2'
+    type: power_in
+  pin_20:
+    name: SCL
+    number: '20'
+    type: input
+  pin_21:
+    name: CA1
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: CA2
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: CA3
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: CA4
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: CA5
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: CA6
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: CA7
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: CA8
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: GND_EP
+    number: '29'
+    type: passive
+  pin_3:
+    name: SDB
+    number: '3'
+    type: input
+  pin_4:
+    name: INTB
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: R_EXT
+    number: '6'
+    type: passive
+  pin_7:
+    name: CB1
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: CB2
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: CB3
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/214396-IS31FL3731_QFLS2TR/C191206
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: issi
+taxonomy_15: is31fl3731_qfls2_tr
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: led_matrix
+taxonomy_5: qfn_28
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_led_matrix_qfn_28_issi_is31fl3731_qfls2_tr/working.yaml

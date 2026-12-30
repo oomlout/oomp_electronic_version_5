@@ -1,0 +1,186 @@
+category: mcu
+category_name: MCU
+datasheet_note: Microchip DS39881E pp. 1–2, 251, 254–255. 28-lead SSOP. Example marking
+  for 16 KB only. Exact order https://www.digikey.com/en/products/detail/microchip-technology/PIC24FJ64GA002-I-SS/1635680
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/39881e.pdf
+dimensions_mm:
+  body_length: 5.3
+  body_width: 10.2
+  height: 2.0
+  lead_pitch: 0.65
+  length: 7.8
+  width: 10.2
+distributors: []
+drawing_handoff:
+  assembly: Verify grade, land widths, regulator bypass, oscillator settings and firmware
+    peripheral mapping. Keep grounded RB2 and RB3 inputs. Never drive high.
+  board_evidence: SparkFun Bus Pirate v3.6a U3 IC-09426. 28 lands, 7.312 centres,
+    1.397 × 0.348. VDD 13/28 via 3V3 MIC5205, VSS 8/27. DISVREG 19 low, VCAP 20 N$3
+    C9 10 uF. VREGEN is RA0 GPIO. PGD/PGC on 4/5. 9–12 TP0/CTS/RX/RTS and 14–18 TX/CS/MISO/CLK/MOSI
+    use configurable pins. 21/22 AUX1/PULLUPEN and 23–26 ADC1–4 on AN12–9. Grade unspecified.
+    https://www.sparkfun.com/bus-pirate-v3-6a.html
+  dimensions: KiCad nominal 5.30 × 10.20 body, 7.80 span. C04-073B p. 254. Overall
+    height 2.0 max, mould thickness 1.65–1.85, width 5.00–5.60, length 9.90–10.50,
+    span 7.40–8.20.
+  land_pattern: DS39881E p. 255 C04-2073A. 0.65 pitch, 7.20 between rows, 1.75 × 0.45
+    max lands, 0.20 gap. Stock KiCad 1.90 long exceeds recommendation.
+  marking: Show /SS only, illustrative package suffix per DS39881E p. 251. Example
+    is 16 KB. Exact 64 KB first line unclear in SparkFun 12942-04.jpg. Omit it, logo
+    and trace fields.
+  model_reference: KiCad SSOP-28 5.3 x 10.2, scale Z from 2.10 to 2.00 mm for display.
+    No exposed pad.
+  orientation: Pin 1 MCLR upper left, left row counts down. Dot lower left with lettering
+    readable per p. 251.
+  package_reference: 28-lead SSOP (SS), no EP. Exclude /SO, /SP and QFN.
+electrical:
+  core: PIC24F, up to 16 MIPS at 32 MHz
+  flash_kb: 64
+  sram_kb: 8
+  supply: 2.0 to 3.6 V
+  temperature: Industrial, -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_microcontroller_16_bit_pic24_64_kb_flash_ssop_28_microchip_pic24fj64ga002_i_ss
+  symbol: OOMP_Custom:electronic_ic_microcontroller_16_bit_pic24_64_kb_flash_ssop_28_microchip_pic24fj64ga002_i_ss
+lcsc_search: PIC24FJ64GA002-I/SS
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: PIC24FJ64GA002-I/SS
+name_proper: Microchip PIC24FJ64GA002-I/SS 16-bit microcontroller, 64 KB, SSOP-28
+name_readable: Microchip PIC24FJ64GA002-I/SS 16-bit microcontroller, 64 KB, SSOP-28
+name_readable_override: Microchip PIC24FJ64GA002-I/SS 16-bit microcontroller, 64 KB,
+  SSOP-28
+name_short: Microchip PIC24FJ64GA002-I/SS 16-bit microcontroller, 64 KB, SSOP-28
+part_number_manufacturer: PIC24FJ64GA002-I/SS
+pins:
+  pin_1:
+    name: ~{MCLR}
+    number: '1'
+    type: input
+  pin_10:
+    name: RA3/OSCO
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: RB4/SOSCI
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: RA4/SOSCO
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: VDD
+    number: '13'
+    type: power_in
+  pin_14:
+    name: RB5/PGED3
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: RB6/PGEC3
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: RB7/INT0
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: RB8/SCL1
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: RB9/SDA1
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: DISVREG
+    number: '19'
+    type: input
+  pin_2:
+    name: RA0/AN0
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: VCAP/VDDCORE
+    number: '20'
+    type: passive
+  pin_21:
+    name: RB10/PGED2
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: RB11/PGEC2
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: RB12/AN12
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: RB13/AN11
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: RB14/AN10
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: RB15/AN9
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: VSS
+    number: '27'
+    type: power_in
+  pin_28:
+    name: VDD
+    number: '28'
+    type: power_in
+  pin_3:
+    name: RA1/AN1
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: RB0/PGED1
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: RB1/PGEC1
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: RB2/SDA2
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: RB3/SCL2
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VSS
+    number: '8'
+    type: power_in
+  pin_9:
+    name: RA2/OSCI
+    number: '9'
+    type: bidirectional
+product_url: https://www.microchip.com/en-us/product/PIC24FJ64GA002
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: pic24fj64ga002_i_ss
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 16_bit_pic24_64_kb_flash
+taxonomy_5: ssop_28
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_16_bit_pic24_64_kb_flash_ssop_28_microchip_pic24fj64ga002_i_ss/working.yaml

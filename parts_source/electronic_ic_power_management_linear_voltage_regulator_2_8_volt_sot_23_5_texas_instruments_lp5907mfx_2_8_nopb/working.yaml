@@ -1,0 +1,97 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SNVS798Q July 2025. DBV pins p. 3 and operating limits p. 4. LP5907MFX-2.8/NOPB
+  and mark PDF p. 21, DBV0005A outline and example lands pp. 37–38.
+datasheet_url: https://www.ti.com/cn/lit/gpn/lp5907
+dimensions_mm:
+  body_width: 1.6
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  width: 2.8
+distributors:
+- key: jlcpcb
+  part_number: C186700
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C186700
+drawing_handoff:
+  assembly: Fit 1 µF input and at least 1 µF low ESR output capacitance. Check supply
+    headroom and thermal rise. EN has an internal pulldown.
+  board_evidence: Guide 64. Four VCC to 2.8V layouts. Pin 3 tied to input and pin
+    4 open. Confirm order suffix and capacitor values against BOM.
+  dimensions: 2.90 × 1.60 mm nominal mould, 2.80 lead span. Display height set to
+    1.45 mm maximum.
+  land_pattern: KiCad 0.95 pitch, 1.325 × 0.60 pads on 2.275 row centres. Check solder
+    overlap against original 1.20 × 0.55 lands on 2.60 centres.
+  marking: LLYB per order table PDF p. 21, fixed device identifier only. Omit date
+    and lot. Position and font illustrative.
+  model_reference: KiCad SOT-23-5 STEP with height adjusted to the package limit.
+    Mould and lead details illustrative.
+  orientation: KiCad top view. IN upper left, GND middle left, EN lower left, NC lower
+    right and OUT upper right. Rotate 90° counterclockwise for guide pin 1 at bottom
+    left.
+  package_reference: Five-lead SOT-23. No exposed pad. See package drawing in the
+    saved datasheet.
+electrical:
+  enable: Active high
+  input_voltage: 2.2 to 5.5 V, allow dropout above 2.8 V
+  operating_temperature: −40 to +125 °C junction
+  output_current: 250 mA
+  output_discharge: 230 Ω typical in shutdown
+  output_voltage: 2.8 V fixed
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: Regulator_Linear:LP5907MFX-2.8
+lcsc_search: LP5907MFX-2.8/NOPB
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LP5907MFX-2.8/NOPB
+name_proper: Texas Instruments LP5907MFX-2.8/NOPB 2.8 V 250 mA fixed LDO, SOT-23-5
+name_readable: Texas Instruments LP5907MFX-2.8/NOPB 2.8 V 250 mA fixed LDO, SOT-23-5
+name_readable_override: Texas Instruments LP5907MFX-2.8/NOPB 2.8 V 250 mA fixed LDO,
+  SOT-23-5
+name_short: Texas Instruments LP5907MFX-2.8/NOPB 2.8 V 250 mA fixed LDO, SOT-23-5
+part_number_jlcpcb: C186700
+part_number_manufacturer: LP5907MFX-2.8/NOPB
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: OUT
+    number: '5'
+    type: power_out
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-LP5907MFX_2_8NOPB/C186700
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lp5907mfx_2_8_nopb
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_2_8_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_2_8_volt_sot_23_5_texas_instruments_lp5907mfx_2_8_nopb/working.yaml

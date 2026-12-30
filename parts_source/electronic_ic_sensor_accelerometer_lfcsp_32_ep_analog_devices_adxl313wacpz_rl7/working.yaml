@@ -1,0 +1,202 @@
+category: ic
+category_name: IC
+datasheet_note: Analog Devices ADXL313 Rev. D pp. 1, 6 and 29. CP-32-17, selected
+  1000-piece RL7 reel.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL313.pdf
+dimensions_mm:
+  exposed_pad: 3.6
+  height: 1.45
+  lead_pitch: 0.5
+  length: 5.0
+  width: 5.0
+distributors: []
+drawing_handoff:
+  assembly: Ground and solder EP. Leave 7 and NCs open. 2 open or VS, 22 open or GND.
+    Review accelerometer mounting stress, axis directions, VDDIO and SPI/I2C strapping.
+  board_evidence: SparkFun SEN-17241 U1 IC-15318. 1/3/4/EP GND, VS and VDD_IO share
+    N$3. 6 CS, 20/21 interrupts, 23/24/26 bus. Reserved positions open. Source 32
+    RESERVED correctly open under Rev D NC rule. EPAD maps to 33. Reel unspecified.
+  dimensions: Fig. 30 body 5.00 ±0.10 square, EP 3.60 ±0.10, height nominal 1.45 ±0.10.
+    Ordering table lists 1.55 maximum.
+  land_pattern: Fig. 31 and SparkFun copper 0.57 x 0.30 at ±2.385, EP 3.60. KiCad
+    0.875 x 0.25 at ±2.4375 and 3.60 EP. Same numbering and pitch, review stencil
+    before changing pattern.
+  marking: https://www.sparkfun.com/media/catalog/product/1/7/17241-SparkFun_3-Axis_Digital_Accelerometer_Breakout_-_ADXL313__Qwiic_03.jpg
+    . Use clear 313 line only. Omit prefix, logo and production codes. Fig. 30 shows
+    index.
+  model_reference: Fig. 30 geometry. Omit small EP relief and approximate index. Stock
+    KiCad STEP is only 0.81 high.
+  orientation: SparkFun SEN-17241 image 03 rotated clockwise places the dot at top
+    left. Read 313 horizontally.
+  package_reference: CP-32-17 thick quad. RL is a separate 4000-piece reel.
+electrical:
+  interface: SPI or I2C
+  range: ±0.5, ±1, ±2 or ±4 g
+  supply: 2.0–3.6 V
+  temperature: -40 to +105 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_lfcsp_32_ep_analog_devices_adxl313wacpz_rl7
+lcsc_search: ADXL313WACPZ-RL7
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: ADXL313WACPZ-RL7
+name_proper: Analog Devices ADXL313WACPZ-RL7 automotive 3-axis accelerometer, LFCSP-32
+name_readable: Analog Devices ADXL313WACPZ-RL7 automotive 3-axis accelerometer, LFCSP-32
+name_readable_override: Analog Devices ADXL313WACPZ-RL7 automotive 3-axis accelerometer,
+  LFCSP-32
+name_short: Analog Devices ADXL313WACPZ-RL7 automotive 3-axis accelerometer, LFCSP-32
+part_number_manufacturer: ADXL313WACPZ-RL7
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: NC
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: NC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: NC
+    number: '12'
+    type: no_connect
+  pin_13:
+    name: NC
+    number: '13'
+    type: no_connect
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: NC
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: NC
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: NC
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: NC
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: NC
+    number: '19'
+    type: no_connect
+  pin_2:
+    name: RESERVED
+    number: '2'
+    type: passive
+  pin_20:
+    name: INT1
+    number: '20'
+    type: output
+  pin_21:
+    name: INT2
+    number: '21'
+    type: output
+  pin_22:
+    name: RESERVED
+    number: '22'
+    type: passive
+  pin_23:
+    name: SDO/ALT_ADDRESS
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: SDA/SDI/SDIO
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: NC
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: SCL/SCLK
+    number: '26'
+    type: input
+  pin_27:
+    name: NC
+    number: '27'
+    type: no_connect
+  pin_28:
+    name: NC
+    number: '28'
+    type: no_connect
+  pin_29:
+    name: NC
+    number: '29'
+    type: no_connect
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_30:
+    name: NC
+    number: '30'
+    type: no_connect
+  pin_31:
+    name: VDD_IO
+    number: '31'
+    type: power_in
+  pin_32:
+    name: NC
+    number: '32'
+    type: no_connect
+  pin_33:
+    name: EP_GND
+    number: '33'
+    type: power_in
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: VS
+    number: '5'
+    type: power_in
+  pin_6:
+    name: ~{CS}
+    number: '6'
+    type: input
+  pin_7:
+    name: RESERVED
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: NC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: NC
+    number: '9'
+    type: no_connect
+product_url: https://www.analog.com/en/products/adxl313.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: adxl313wacpz_rl7
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: lfcsp_32_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_accelerometer_lfcsp_32_ep_analog_devices_adxl313wacpz_rl7/working.yaml

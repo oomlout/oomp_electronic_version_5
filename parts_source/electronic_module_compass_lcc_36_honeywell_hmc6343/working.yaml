@@ -1,0 +1,217 @@
+category: other
+category_name: Other
+datasheet_note: Honeywell HMC6343 pp. 2–6 and 13. SparkFun SEN-12916 photo.jpg and
+  v13 schematic.pdf in queue/301_600/evidence/554/.
+datasheet_url: https://cdn.sparkfun.com/datasheets/Sensors/Magneto/HMC6343.pdf
+dimensions_mm:
+  height: 1.87
+  lead_pitch: 0.8
+  length: 9.0
+  maximum_height: 2.02
+  minimum_height: 1.73
+  terminal_length: 0.57
+  terminal_width: 0.34
+  width: 9.0
+distributors: []
+drawing_handoff:
+  assembly: Keep magnetic parts and high current traces away. Bypass with 1 µF. Verify
+    jumper-enabled 10k pull-ups and calibrate after assembly.
+  board_evidence: SEN-12916 U1 pins 3/11/21 on 3V3, 25/29 ground, 32 and 36 SCL/SDA,
+    22 and 35 linked as p. 6. Pins 23/24 are X OFF on p. 3 and NC on p. 4. Leave open
+    with other offset pins.
+  dimensions: 9 mm square at 0.8 pitch. Height 1.73–2.02. 0.34 × 0.57 contacts inset
+    0.10.
+  land_pattern: Host LCC36 copper 1.0 × 0.42 centred ±4.4 at 0.8 pitch. p. 5 underside
+    dimensions describe terminals. 100 percent paste per stencil note.
+  marking: SparkFun README hmc6343_angled.jpg shows HONEYWELL over HMC6343 with dot
+    upper left. Omit four date digits. PDF p. 5 underside only.
+  model_reference: Honeywell nominal outline and pad layout, illustrative substrate
+    split, edge finish, index and font.
+  orientation: Pin 1 top left with print upright. Reflect lower-left pin 1 in underside
+    photo vertically into top view.
+  package_reference: Order HMC6343 in tubes per p. 13. A is the SparkFun EAGLE variant.
+    Page 5 caption says 32 but photo shows nine contacts per side and pp. 3–4 number
+    1 through 36.
+electrical:
+  heading_resolution: 0.1 degree
+  interface: I2C, 7-bit 0x19 default
+  power_up: Wait at least 500 ms
+  supply: 2.7–3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_compass_lcc_36_honeywell_hmc6343
+  symbol: OOMP_Custom:electronic_module_compass_lcc_36_honeywell_hmc6343
+lcsc_search: HMC6343
+manufacturer: Honeywell
+manufacturers:
+- manufacturer: Honeywell
+  part_number: HMC6343
+name_proper: Honeywell HMC6343 tilt-compensated three-axis digital compass LCC-36
+name_readable: Honeywell HMC6343 tilt-compensated three-axis digital compass LCC-36
+name_readable_override: Honeywell HMC6343 tilt-compensated three-axis digital compass
+  LCC-36
+name_short: Honeywell HMC6343 tilt-compensated three-axis digital compass LCC-36
+part_number_manufacturer: HMC6343
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: NC
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: VDD3
+    number: '11'
+    type: power_in
+  pin_12:
+    name: NC
+    number: '12'
+    type: no_connect
+  pin_13:
+    name: NC
+    number: '13'
+    type: no_connect
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: Z_OFF-
+    number: '15'
+    type: passive
+  pin_16:
+    name: Z_OFF+
+    number: '16'
+    type: passive
+  pin_17:
+    name: NC
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: NC
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: Y_OFF-
+    number: '19'
+    type: passive
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_20:
+    name: Y_OFF+
+    number: '20'
+    type: passive
+  pin_21:
+    name: VDD2
+    number: '21'
+    type: power_in
+  pin_22:
+    name: CS
+    number: '22'
+    type: input
+  pin_23:
+    name: X_OFF-
+    number: '23'
+    type: passive
+  pin_24:
+    name: X_OFF+
+    number: '24'
+    type: passive
+  pin_25:
+    name: GND2
+    number: '25'
+    type: power_in
+  pin_26:
+    name: NC
+    number: '26'
+    type: no_connect
+  pin_27:
+    name: NC
+    number: '27'
+    type: no_connect
+  pin_28:
+    name: NC
+    number: '28'
+    type: no_connect
+  pin_29:
+    name: GND1
+    number: '29'
+    type: power_in
+  pin_3:
+    name: VDD1
+    number: '3'
+    type: power_in
+  pin_30:
+    name: NC
+    number: '30'
+    type: no_connect
+  pin_31:
+    name: NC
+    number: '31'
+    type: no_connect
+  pin_32:
+    name: SCK/SCL
+    number: '32'
+    type: input
+  pin_33:
+    name: NC
+    number: '33'
+    type: no_connect
+  pin_34:
+    name: NC
+    number: '34'
+    type: no_connect
+  pin_35:
+    name: CS_CTRL
+    number: '35'
+    type: output
+  pin_36:
+    name: SDA
+    number: '36'
+    type: bidirectional
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: NC
+    number: '6'
+    type: no_connect
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: NC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: NC
+    number: '9'
+    type: no_connect
+product_url: https://www.sparkfun.com/products/12916
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: honeywell
+taxonomy_15: hmc6343
+taxonomy_2: module
+taxonomy_3: compass
+taxonomy_4: lcc_36
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_compass_lcc_36_honeywell_hmc6343/working.yaml

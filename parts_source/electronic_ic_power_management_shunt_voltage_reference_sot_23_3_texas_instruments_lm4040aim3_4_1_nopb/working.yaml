@@ -1,0 +1,78 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI LM4040-N Rev. N, LM4040AIM3-4.1/NOPB, pin table p. 4, exact order
+  and marking PDF p. 55, DBZ0003A outline p. 77.
+datasheet_url: https://www.ti.com/lit/gpn/LM4040-N
+dimensions_mm:
+  body_width: 1.3
+  height: 1.12
+  lead_pitch: 0.95
+  length: 3
+  width: 2.5
+distributors: []
+drawing_handoff:
+  assembly: Use the correct setpoint. Verify shunt bias at load extremes. Leave pin
+    3 open as drawn. TI also permits a connection to anode for noise immunity.
+  board_evidence: Rank 227 D2 references 4.096 V at pin 1. Anode grounded, pin 3 open.
+    Original 1.016 × 0.635 mm lands at ±1.0 mm.
+  dimensions: 2.80–3.04 mm body length, 1.20–1.40 mm body width, 2.10–2.64 mm span,
+    height up to 1.12 mm.
+  land_pattern: KiCad 1.475 × 0.60 mm at ±0.9375 mm, 1.90 mm pin 1 to pin 2.
+  marking: TI package option addendum for LM4040AIM3-4.1/NOPB specifies R4A. Orientation
+    inferred from package convention, no lot characters.
+  model_reference: KiCad SOT-23 with height adjusted to TI maximum. Text layout illustrative.
+  orientation: Pin 1 cathode upper left, assumed two leads below lettering for reading.
+  package_reference: DBZ0003A SOT-23. Pin 3 marked NC in KiCad for the open option.
+electrical:
+  initial_accuracy: ±0.1% maximum at 25 °C, A grade
+  reference_voltage: 4.096 V
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: Reference_Voltage:LM4040DBZ-4.1
+lcsc_search: LM4040AIM3-4.1/NOPB
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LM4040AIM3-4.1/NOPB
+name_proper: Texas Instruments LM4040AIM3-4.1/NOPB 4.096 V 0.1% shunt voltage reference,
+  SOT-23
+name_readable: Texas Instruments LM4040AIM3-4.1/NOPB 4.096 V 0.1% shunt voltage reference,
+  SOT-23
+name_readable_override: Texas Instruments LM4040AIM3-4.1/NOPB 4.096 V 0.1% shunt voltage
+  reference, SOT-23
+name_short: Texas Instruments LM4040AIM3-4.1/NOPB 4.096 V 0.1% shunt voltage reference,
+  SOT-23
+part_number_manufacturer: LM4040AIM3-4.1/NOPB
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+product_url: https://www.ti.com/product/LM4040-N/part-details/LM4040AIM3-4.1/NOPB
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lm4040aim3_4_1_nopb
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: shunt_voltage_reference
+taxonomy_5: sot_23_3
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_shunt_voltage_reference_sot_23_3_texas_instruments_lm4040aim3_4_1_nopb/working.yaml

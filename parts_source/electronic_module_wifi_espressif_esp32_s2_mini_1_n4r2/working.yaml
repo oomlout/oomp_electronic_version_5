@@ -1,0 +1,332 @@
+category: other
+category_name: Other
+datasheet_note: Espressif ESP32-S2-MINI-1 & MINI-1U v1.6 pp. 3, 10–12, 15, 24–25.
+  S2 Wi-Fi only. Disregard S3 link and Bluetooth description in KiCad footprint.
+datasheet_url: https://documentation.espressif.com/esp32-s2-mini-1_esp32-s2-mini-1u_datasheet_en.pdf
+dimensions_mm:
+  height: 2.4
+  length: 15.4
+  pcb_thickness: 0.8
+  pitch: 0.85
+  width: 20.0
+distributors: []
+drawing_handoff:
+  assembly: NRND. Check actual order, boot GPIO0/45/46, EN timing, thermal vias, antenna
+    edge and keepout through every layer. Do not route 26 or 27.
+  board_evidence: All three U1 placements agree to 0.00001 mm after translation. Source
+    lands inch-rounded. Grounds and USB correct, 26/27 open. 4+2 MB supported by https://www.adafruit.com/product/5000
+    and https://learn.adafruit.com/esp32-s2-reverse-tft-feather/overview and https://learn.adafruit.com/adafruit-esp32-s2-tft-feather/overview
+    . Exact populated revision unspecified.
+  dimensions: Fig. 8, 15.4 x 20.0 ±0.2, height 2.4 ±0.15. Cover 14.0 x 13.55. Antenna
+    at top.
+  land_pattern: Checked Fig. 10 and all 73 KiCad centres. 60 lands 0.4 x 0.8 at 0.85
+    pitch, 4 square corners 0.8, nine 1.2 ground pads at 1.65 pitch, all numbered
+    61. Source 66–73 mapped to 61.
+  marking: ESP32-S2-MINI-1 per https://cdn-shop.adafruit.com/970x728/5000-17.jpg .
+    Omit logo, certifications, matrix, lot and order suffix.
+  model_reference: Fig. 8 body, shield, underside and PCB antenna. Trace widths, metal
+    finish and lettering placement approximate. No STEP file installed.
+  orientation: Pin 1 left, 3V3 on 3. The lower left dot on the shield differs from
+    pin 1. Ground 61 upper left bevel on PCB.
+  package_reference: PCB antenna, 65 numbers, 73 contacts. N4R2 reserves IO26 for
+    PSRAM. Exclude 1U and original ESP32-MINI-1.
+electrical:
+  chip: ESP32-S2FN4R2, integrated 4 MB flash and 2 MB PSRAM
+  radio: 2.4 GHz 802.11 b/g/n PCB antenna
+  supply: 3.0–3.6 V, supply capacity at least 500 mA
+  temperature: -40 to +85 C
+  usb: GPIO19 D- and GPIO20 D+
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_Module:ESP32-S2-MINI-1
+  symbol: OOMP_Custom:electronic_module_wifi_espressif_esp32_s2_mini_1_n4r2
+lcsc_search: ESP32-S2-MINI-1-N4R2
+manufacturer: Espressif
+manufacturers:
+- manufacturer: Espressif
+  part_number: ESP32-S2-MINI-1-N4R2
+name_proper: Espressif ESP32-S2-MINI-1-N4R2 Wi-Fi module, 4 MB flash and 2 MB PSRAM
+name_readable: Espressif ESP32-S2-MINI-1-N4R2 Wi-Fi module, 4 MB flash and 2 MB PSRAM
+name_readable_override: Espressif ESP32-S2-MINI-1-N4R2 Wi-Fi module, 4 MB flash and
+  2 MB PSRAM
+name_short: Espressif ESP32-S2-MINI-1-N4R2 Wi-Fi module, 4 MB flash and 2 MB PSRAM
+part_number_manufacturer: ESP32-S2-MINI-1-N4R2
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: IO6
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: IO7
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IO8
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: IO9
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: IO10
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: IO11
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: IO12
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: IO13
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: IO14
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: IO15
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_20:
+    name: IO16
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: IO17
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: IO18
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: IO19
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: IO20
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: IO21
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: IO26_PSRAM
+    number: '26'
+    type: no_connect
+  pin_27:
+    name: NC
+    number: '27'
+    type: no_connect
+  pin_28:
+    name: IO33
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: IO34
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: 3V3
+    number: '3'
+    type: power_in
+  pin_30:
+    name: GND
+    number: '30'
+    type: power_in
+  pin_31:
+    name: IO35
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: IO36
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: IO37
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: IO38
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: IO39
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: IO40
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: IO41
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: IO42
+    number: '38'
+    type: bidirectional
+  pin_39:
+    name: TXD0
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: IO0
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: RXD0
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: IO45
+    number: '41'
+    type: bidirectional
+  pin_42:
+    name: GND
+    number: '42'
+    type: power_in
+  pin_43:
+    name: GND
+    number: '43'
+    type: power_in
+  pin_44:
+    name: IO46
+    number: '44'
+    type: input
+  pin_45:
+    name: EN
+    number: '45'
+    type: input
+  pin_46:
+    name: GND
+    number: '46'
+    type: power_in
+  pin_47:
+    name: GND
+    number: '47'
+    type: power_in
+  pin_48:
+    name: GND
+    number: '48'
+    type: power_in
+  pin_49:
+    name: GND
+    number: '49'
+    type: power_in
+  pin_5:
+    name: IO1
+    number: '5'
+    type: bidirectional
+  pin_50:
+    name: GND
+    number: '50'
+    type: power_in
+  pin_51:
+    name: GND
+    number: '51'
+    type: power_in
+  pin_52:
+    name: GND
+    number: '52'
+    type: power_in
+  pin_53:
+    name: GND
+    number: '53'
+    type: power_in
+  pin_54:
+    name: GND
+    number: '54'
+    type: power_in
+  pin_55:
+    name: GND
+    number: '55'
+    type: power_in
+  pin_56:
+    name: GND
+    number: '56'
+    type: power_in
+  pin_57:
+    name: GND
+    number: '57'
+    type: power_in
+  pin_58:
+    name: GND
+    number: '58'
+    type: power_in
+  pin_59:
+    name: GND
+    number: '59'
+    type: power_in
+  pin_6:
+    name: IO2
+    number: '6'
+    type: bidirectional
+  pin_60:
+    name: GND
+    number: '60'
+    type: power_in
+  pin_61:
+    name: GND
+    number: '61'
+    type: power_in
+  pin_62:
+    name: GND
+    number: '62'
+    type: power_in
+  pin_63:
+    name: GND
+    number: '63'
+    type: power_in
+  pin_64:
+    name: GND
+    number: '64'
+    type: power_in
+  pin_65:
+    name: GND
+    number: '65'
+    type: power_in
+  pin_7:
+    name: IO3
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: IO4
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: IO5
+    number: '9'
+    type: bidirectional
+product_url: https://documentation.espressif.com/esp32-s2-mini-1_esp32-s2-mini-1u_datasheet_en.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: espressif
+taxonomy_15: esp32_s2_mini_1_n4r2
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_espressif_esp32_s2_mini_1_n4r2/working.yaml

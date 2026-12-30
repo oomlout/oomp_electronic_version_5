@@ -1,0 +1,143 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SLVS484C pp. 1, 3–4, 22, 27–29. RSA0016B, 16 peripheral contacts
+  plus thermal pad. The p. 3 caption says 10 pins in error. Use the pin table and
+  dimensioned drawing.
+datasheet_url: https://www.ti.com/cn/lit/gpn/tps61090
+dimensions_mm:
+  exposed_pad: 2.7
+  height: 0.9
+  lead_pitch: 0.65
+  length: 4.0
+  width: 4.0
+distributors:
+- key: jlcpcb
+  part_number: C206167
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C206167
+drawing_handoff:
+  board_evidence: Rank 77. All three 5 V PowerBoost layouts use adjustable FB14, SYNC10
+    low, switch 3/4 and battery 8. Old lands 1.05 × 0.35 on 4.2 mm rows. Map ground
+    islands to 17, verify divider values, inductor peak current and thermal vias before
+    substitution.
+  dimensions: 4 × 4 × 0.8–1.0 mm, 0.65 mm pitch. 2.7 mm square exposed pad.
+  land_pattern: KiCad 0.825 × 0.30 lands on 3.925 mm rows. TI p. 28 uses 0.6 × 0.31
+    on 3.8 mm centres. Check solder coverage and segmented EP paste before fabrication.
+  marking: Order addendum p. 22 gives TPS6 and 1090 for RSAR. Preserve this order
+    on two lines, omit trace marks. Placement illustrative.
+  model_reference: Nominal RSA0016B outline. Midrange height and lead dimensions.
+    Dot and finishes illustrative.
+  orientation: Pin 1 VOUT upper left. Connect thermal land 17 to PGND and leave pin
+    2 open.
+electrical:
+  ambient_temperature: -40 to 85 °C
+  enable: active high
+  input_voltage: 1.8 to 5.5 V
+  output: adjustable with external feedback divider
+  switch_current: 2 A switch, not output current
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.7x2.7mm
+  symbol: Regulator_Switching:TPS61090
+lcsc_search: TPS61090RSAR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS61090RSAR
+name_proper: Texas Instruments TPS61090RSAR adjustable synchronous boost converter,
+  2 A switch, VQFN-16
+name_readable: Texas Instruments TPS61090RSAR adjustable synchronous boost converter,
+  2 A switch, VQFN-16
+name_readable_override: Texas Instruments TPS61090RSAR adjustable synchronous boost
+  converter, 2 A switch, VQFN-16
+name_short: Texas Instruments TPS61090RSAR adjustable synchronous boost converter,
+  2 A switch, VQFN-16
+part_number_jlcpcb: C206167
+part_number_manufacturer: TPS61090RSAR
+pins:
+  pin_1:
+    name: VOUT
+    number: '1'
+    type: power_out
+  pin_10:
+    name: SYNC
+    number: '10'
+    type: input
+  pin_11:
+    name: EN
+    number: '11'
+    type: input
+  pin_12:
+    name: LBO
+    number: '12'
+    type: open_collector
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: FB
+    number: '14'
+    type: input
+  pin_15:
+    name: VOUT
+    number: '15'
+    type: passive
+  pin_16:
+    name: VOUT
+    number: '16'
+    type: passive
+  pin_17:
+    name: PGND_EP
+    number: '17'
+    type: power_in
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: SW
+    number: '3'
+    type: passive
+  pin_4:
+    name: SW
+    number: '4'
+    type: passive
+  pin_5:
+    name: PGND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: PGND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: PGND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: VBAT
+    number: '8'
+    type: power_in
+  pin_9:
+    name: LBI
+    number: '9'
+    type: input
+product_url: https://jlcpcb.com/partdetail/TexasInstruments-TPS61090RSAR/C206167
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps61090rsar
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: boost_converter_adjustable
+taxonomy_5: vqfn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_boost_converter_adjustable_vqfn_16_texas_instruments_tps61090rsar/working.yaml

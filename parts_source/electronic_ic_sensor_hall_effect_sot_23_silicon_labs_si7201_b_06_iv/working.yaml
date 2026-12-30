@@ -1,5 +1,19 @@
 category: ic
 category_name: IC
+display_render:
+  description: The KiCad SOT-23 model has 2.5 x 3.0 x 1.2 mm bounds; its 2.5 mm lead
+    span differs from the Silicon Labs 2.75 mm nominal drawing. Source width is 2.6
+    mm and the device identity is inferred from the catalogue ID. Not a verified mechanical
+    model or footprint. 7201 is an illustrative family identifier, not an established
+    production marking; the manufacturer specifies a manufacturing code. Typeface,
+    orientation, placement and variable lot/date details are illustrative.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: '7201'
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors: []
 kicad:
   allow_project_fallback: false
@@ -9,6 +23,11 @@ kicad:
 kicad_assembly_note: Schematic only. Soldered digital Hall breakout U1, Si7201-B-06-IV
   BOM. Logical VDD, OUT, GND only. Confirm output drive, pull-up, polarity, axis and
   package against the ordered variant.
+label_drawer_overrides:
+  details:
+  - Digital Hall sensor
+  package: ''
+  primary: Si7201-B-06-IV
 lcsc_search: sensor hall effect sot 23 silicon labs si7201 b 06 iv ic
 manufacturers: []
 name_proper: Si7201-B-06-IV digital Hall sensor
@@ -184,8 +203,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-label_drawer_overrides:
-  package: ''
-  primary: Si7201-B-06-IV
-  details:
-  - Digital Hall sensor

@@ -1,0 +1,108 @@
+category: ic
+category_name: IC
+datasheet_note: Toshiba TC7USB40MU 2024-06-06 Rev 5.0 pp. 1–3, 11. Product listing
+  specifies TC7USB40MU,LF and 3000 packing.
+datasheet_url: https://www.mouser.com/datasheet/2/408/TC7USB40MU_datasheet_en_20240606-1082948.pdf
+dimensions_mm:
+  height: 0.48
+  lead_pitch: 0.4
+  length: 1.4
+  width: 1.8
+distributors: []
+drawing_handoff:
+  assembly: Use manufacturer copper. Check differential routing, bypass, switch levels,
+    OE low and S defined. S low selects CP210X and high selects ESP32.
+  board_evidence: SparkFun ESP32-S2 Thing Plus U5 IC-15600. J5 A6/B6 to 3 and A7/B7
+    to 5. CP210X 1/7, ESP32 2/6. 4/8 grounded, 9 3.3 V, 10 USB_SEL. Legacy 0.50 x
+    0.205 lands are shorter. Confirm LF packing.
+  dimensions: P. 11 1.40 x 1.80 ±0.05 mm, 0.48 +0.02/-0.03 thick. Inset leads 0.20
+    wide, 0.475 sides and 0.325 ends.
+  land_pattern: https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/master/en/semiconductor/design-development/package-detail/Pkg_paddim/UQFN10B_paddim.png
+    . 1.700 x 2.100 total extent. 0.225 wide by 0.713 sides or 0.563 ends at pitch
+    0.400.
+  marking: P. 2 section 5. Fixed A lower left only. Omit lot and internal control
+    codes.
+  model_reference: P. 11 underside reflected vertically. Pin 1 bevel, dot size and
+    terminal depth illustrative.
+  orientation: Pin one upper left on left side, S top left on top edge. Read A upright
+    below index.
+  package_reference: UQFN10B, no EP. Do not use generic UQFN10 or RSW artwork.
+electrical:
+  interface: USB 2.0, 480 Mbit/s
+  on_capacitance: 5 pF typical at 3.3 V
+  on_resistance: 4.5 ohm typical at VCC 3 V, VIS 0 V
+  supply: 2.3 to 4.3 V
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_interface_usb_switch_uqfn_10_toshiba_tc7usb40mu_lf
+  symbol: OOMP_Custom:electronic_ic_interface_usb_switch_uqfn_10_toshiba_tc7usb40mu_lf
+lcsc_search: TC7USB40MU,LF
+manufacturer: Toshiba
+manufacturers:
+- manufacturer: Toshiba
+  part_number: TC7USB40MU,LF
+name_proper: Toshiba TC7USB40MU dual SPDT USB 2.0 switch, UQFN10B
+name_readable: Toshiba TC7USB40MU dual SPDT USB 2.0 switch, UQFN10B
+name_readable_override: Toshiba TC7USB40MU dual SPDT USB 2.0 switch, UQFN10B
+name_short: Toshiba TC7USB40MU dual SPDT USB 2.0 switch, UQFN10B
+part_number_manufacturer: TC7USB40MU,LF
+pins:
+  pin_1:
+    name: 1D+
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: S
+    number: '10'
+    type: input
+  pin_2:
+    name: 2D+
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: D+
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: D-
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: 2D-
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: 1D-
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: ~{OE}
+    number: '8'
+    type: input
+  pin_9:
+    name: VCC
+    number: '9'
+    type: power_in
+product_url: https://toshiba.semicon-storage.com/ap-en/semiconductor/product/general-purpose-logic-ics/detail.TC7USB40MU.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: toshiba
+taxonomy_15: tc7usb40mu_lf
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_switch
+taxonomy_5: uqfn_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_usb_switch_uqfn_10_toshiba_tc7usb40mu_lf/working.yaml

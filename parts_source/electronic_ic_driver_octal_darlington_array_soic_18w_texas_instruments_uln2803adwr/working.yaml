@@ -1,0 +1,152 @@
+category: ic
+category_name: IC
+datasheet_note: TI SLRS049H pp. 1, 3–5, 14, 19 and C9683 front image in queue/301_600/evidence/592/.
+  Historical datasheet from LCSC. Verify lifecycle before purchase.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/7afb846474654789bbb70447aa9c4cdb.pdf?productCode=C9683
+dimensions_mm:
+  height: 2.65
+  lead_pitch: 1.27
+  length: 11.55
+  maximum_height: 2.65
+  overall_width_across_leads: 10.3
+  width: 7.5
+distributors:
+- key: jlcpcb
+  part_number: C9683
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C9683
+drawing_handoff:
+  assembly: COM is the clamp cathode. Check VCC and LED load path, logic drive voltage,
+    per-row limiting, duty and shared package dissipation.
+  board_evidence: SparkFun RG medium matrix ULN1 SO18L. ROW1–8 inputs on 1–8, 9 ground,
+    10 VCC, outputs ROW_8 through ROW_1 on 11–18. Existing 2.032 × 0.6604 pads at
+    9.8044 row spacing cover model feet.
+  dimensions: TI DW p. 19. Body 11.35–11.75 × 7.40–7.60, span 9.97–10.63, height 2.65
+    max, pitch 1.27. Do not use N package.
+  land_pattern: KiCad 2.05 × 0.60 on 9.30 row centres. Confirm stencil for chosen
+    process. TI p. 19 outline, no land pattern assumed.
+  marking: Addendum p. 14 specifies ULN2803A. C9683 photo.jpg shows this middle row
+    parallel to long side with index at lower left when read. Omit logo, production
+    string and G4 suffix.
+  model_reference: KiCad SOIC-18W measured 10.30 × 11.55 × 2.75. Scale display Z to
+    2.65 max. Foot 0.578 × 0.41 and pin-one recess verified.
+  orientation: Top index pin 1 at upper left, GND 9 lower left. KiCad I1–8 correspond
+    to TI 1B–8B. O8–1 are collectors 8C–1C.
+  package_reference: TI DW 18-pin wide SOIC reel of 2000 per PDF p. 14. Selected for
+    SO18L board. Manufacturer and reel suffix not explicit in source design.
+electrical:
+  collector_current: 500 mA single output rating, derate for duty cycle and active
+    outputs
+  collector_emitter_voltage: 0 to 50 V
+  interface: Eight 2.7 kΩ inputs for TTL or 5 V CMOS, high turns corresponding sink
+    on
+  temperature: −40 to 85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm
+  symbol: Transistor_Array:ULN2803A
+lcsc_search: ULN2803ADWR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: ULN2803ADWR
+name_proper: Texas Instruments ULN2803ADWR octal Darlington low-side driver, wide
+  SOIC-18
+name_readable: Texas Instruments ULN2803ADWR octal Darlington low-side driver, wide
+  SOIC-18
+name_readable_override: Texas Instruments ULN2803ADWR octal Darlington low-side driver,
+  wide SOIC-18
+name_short: Texas Instruments ULN2803ADWR octal Darlington low-side driver, wide SOIC-18
+part_number_jlcpcb: C9683
+part_number_manufacturer: ULN2803ADWR
+pins:
+  pin_1:
+    name: I1
+    number: '1'
+    type: input
+  pin_10:
+    name: COM
+    number: '10'
+    type: passive
+  pin_11:
+    name: O8
+    number: '11'
+    type: open_collector
+  pin_12:
+    name: O7
+    number: '12'
+    type: open_collector
+  pin_13:
+    name: O6
+    number: '13'
+    type: open_collector
+  pin_14:
+    name: O5
+    number: '14'
+    type: open_collector
+  pin_15:
+    name: O4
+    number: '15'
+    type: open_collector
+  pin_16:
+    name: O3
+    number: '16'
+    type: open_collector
+  pin_17:
+    name: O2
+    number: '17'
+    type: open_collector
+  pin_18:
+    name: O1
+    number: '18'
+    type: open_collector
+  pin_2:
+    name: I2
+    number: '2'
+    type: input
+  pin_3:
+    name: I3
+    number: '3'
+    type: input
+  pin_4:
+    name: I4
+    number: '4'
+    type: input
+  pin_5:
+    name: I5
+    number: '5'
+    type: input
+  pin_6:
+    name: I6
+    number: '6'
+    type: input
+  pin_7:
+    name: I7
+    number: '7'
+    type: input
+  pin_8:
+    name: I8
+    number: '8'
+    type: input
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C9683.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: uln2803adwr
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: octal_darlington_array
+taxonomy_5: soic_18w
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_octal_darlington_array_soic_18w_texas_instruments_uln2803adwr/working.yaml

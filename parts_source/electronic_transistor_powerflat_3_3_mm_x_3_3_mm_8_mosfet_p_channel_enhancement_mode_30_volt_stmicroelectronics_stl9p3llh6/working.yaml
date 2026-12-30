@@ -1,0 +1,107 @@
+category: transistor
+category_name: Transistor
+datasheet_note: ST DS10145 Rev 3. Pin groups and marking on p. 1, ratings pp. 2–3,
+  package and drain geometry pp. 10–12. Drain fingers 5–8 form a single exposed terminal.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/ffe969fbe458778994b8959898ddaa09.pdf?productCode=C2969828
+dimensions_mm:
+  body_length: 3
+  body_width: 3.15
+  drain_length: 1.7
+  drain_width: 2.25
+  height: 0.8
+  lead_pitch: 0.65
+  lead_thickness: 0.15
+  lead_width: 0.3
+  length: 3.3
+  maximum_height: 0.9
+  width: 3.3
+distributors:
+- key: jlcpcb
+  part_number: C2969828
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C2969828
+drawing_handoff:
+  assembly: Align source pin 1 and check gate location before reflow. Verify drain
+    paste subdivision, heat spreading and current rating at actual PCB temperature.
+  board_evidence: SparkFun STUSB4500 Q1 TRANS-14715, variant -STL9P3LLH6. Sources
+    on VIN, gate N$8 and drain 5@1/2/3 on VSNK. The three imported drain rectangles
+    become one common shaped land.
+  dimensions: Fig. 15 and table 7. D and E 3.3 nominal, 3.5 maximum. D1 3.15, E1 3.00.
+    A 0.8. Fingers b 0.3 and L 0.45. Common drain D2 2.25 and E2 1.7.
+  land_pattern: Fig. 16. Four 0.75 × 0.40 lands at X −1.525 on 0.65 centres. Single
+    drain 2.4 × 2.45 centred at X 0.7 with two 0.40 × 0.53 ears at X 0. Full paste
+    aperture requires stencil review.
+  marking: 9P3L per p. 1 and exact C2969828 front photograph. Upright under logo with
+    dot upper left. Omit logo and compliance artwork.
+  model_reference: Fig. 15 and exact photo. Nominal terminals and exposed slug. Body
+    chamfer, mould taper and index diameter illustrative.
+  orientation: Component side, dot at upper left. S 1/2/3 then G 4 down left. Drain
+    5 to 8 from bottom to top on right. Turn fig. 16 clockwise by 90°.
+  package_reference: ST PowerFLAT 3.3 × 3.3, 8 lead positions, single contiguous exposed
+    drain. One symbol pin 5 represents physical terminals 5–8 including the exposed
+    pad.
+electrical:
+  continuous_drain_current: −9 A at PCB 25 °C, −5.9 A at PCB 100 °C
+  drain_source_voltage: −30 V
+  gate_charge: 24 nC typical at −15 V, −9 A, −4.5 V gate
+  gate_source_voltage: ±20 V
+  on_resistance: 15 mΩ maximum at −10 V gate, 22.5 mΩ maximum at −4.5 V gate, both
+    at −4.5 A
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_transistor_powerflat_3_3_mm_x_3_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_stmicroelectronics_stl9p3llh6
+  symbol: OOMP_Custom:electronic_transistor_powerflat_3_3_mm_x_3_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_stmicroelectronics_stl9p3llh6
+lcsc_search: STL9P3LLH6
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: STL9P3LLH6
+name_proper: STMicroelectronics STL9P3LLH6 P-channel MOSFET, −30 V, PowerFLAT 3.3
+  × 3.3
+name_readable: STMicroelectronics STL9P3LLH6 P-channel MOSFET, −30 V, PowerFLAT 3.3
+  × 3.3
+name_readable_override: STMicroelectronics STL9P3LLH6 P-channel MOSFET, −30 V, PowerFLAT
+  3.3 × 3.3
+name_short: STMicroelectronics STL9P3LLH6 P-channel MOSFET, −30 V, PowerFLAT 3.3 ×
+  3.3
+part_number_jlcpcb: C2969828
+part_number_manufacturer: STL9P3LLH6
+pins:
+  pin_1:
+    name: S
+    number: '1'
+    type: passive
+  pin_2:
+    name: S
+    number: '2'
+    type: passive
+  pin_3:
+    name: S
+    number: '3'
+    type: passive
+  pin_4:
+    name: G
+    number: '4'
+    type: input
+  pin_5:
+    name: D
+    number: '5'
+    type: passive
+product_url: https://www.lcsc.com/product-detail/C2969828.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: stl9p3llh6
+taxonomy_2: transistor
+taxonomy_3: powerflat_3_3_mm_x_3_3_mm_8
+taxonomy_4: mosfet
+taxonomy_5: p_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_powerflat_3_3_mm_x_3_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_stmicroelectronics_stl9p3llh6/working.yaml

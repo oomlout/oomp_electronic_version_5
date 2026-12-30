@@ -1,0 +1,122 @@
+category: ic
+category_name: IC
+datasheet_note: Bosch BST-BMA456-DS000-09 revision 3.6 pp. 1–2, 88–92, 95–96 and C189518
+  front in queue/301_600/evidence/595/. The SparkFun BMA400 datasheet link is incorrect.
+datasheet_url: https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bma456-ds000.pdf
+dimensions_mm:
+  height: 0.65
+  lead_pitch: 0.5
+  length: 2.0
+  maximum_height: 0.7
+  width: 2.0
+distributors:
+- key: jlcpcb
+  part_number: C189518
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C189518
+drawing_handoff:
+  assembly: Check board land and mask alignment. Place 100 nF at each supply. Confirm
+    CSB high and SDO address strap for I²C. Check auxiliary interface and sensor orientation.
+  board_evidence: SparkFun native KiCad U1 IC-29229 value and symbol BMA456. Reject
+    stale BMA400 link. Pins 3 and 7 3.3 V, 8/9 GND, 1/2/4/5/6/10/11/12 match Bosch.
+    Board lands 0.41 × 0.28 at 1.63 row spacing.
+  dimensions: 2 × 2 × 0.65 ±0.05 high. Contact centres at ±0.755 on four-contact sides
+    and ±0.750 on two-contact sides. Pads 0.290 × 0.280 and 0.280 × 0.290 respectively.
+  land_pattern: KiCad 4/2/4/2 lands 0.375 × 0.35, radial centre 0.7625, pitch 0.50.
+    Compare Bosch p. 95 lands 0.35 × 0.30 on 1.55 centres. Clear central area of tracks
+    and vias.
+  marking: Bosch p. 96 defines every production character as variable CCC. C189518
+    photo.jpg supports the index dot and trace row. Show only the fixed pin-one dot.
+  model_reference: Use Bosch p. 92 dimensions. KiCad generic model is 1.025 high with
+    0.25 square contacts. Draw correct .65 height. Index size, finish and layer split
+    illustrative. Omit underside process detail.
+  orientation: Pin 1 SDO upper left, pin 4 lower left. Keep axis direction per Bosch
+    sensor orientation. The land drawing on p. 95 is rotated from p. 92.
+  package_reference: BMA456 reference 0 273 141 282, LGA-12 per Bosch p. 1 and p.
+    92. No packing claim.
+electrical:
+  interface: I²C, 3- or 4-wire SPI, secondary I²C master
+  range: ±2, ±4, ±8 or ±16 g
+  supply_voltage: VDD 1.62 to 3.6 V, VDDIO 1.2 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:LGA-12_2x2mm_P0.5mm
+  symbol: OOMP_Custom:electronic_ic_sensor_accelerometer_lga_12_bosch_sensortec_bma456
+lcsc_search: BMA456
+manufacturer: Bosch Sensortec
+manufacturers:
+- manufacturer: Bosch Sensortec
+  part_number: BMA456
+name_proper: Bosch Sensortec BMA456 16-bit triaxial accelerometer, LGA-12
+name_readable: Bosch Sensortec BMA456 16-bit triaxial accelerometer, LGA-12
+name_readable_override: Bosch Sensortec BMA456 16-bit triaxial accelerometer, LGA-12
+name_short: Bosch Sensortec BMA456 16-bit triaxial accelerometer, LGA-12
+part_number_jlcpcb: C189518
+part_number_manufacturer: BMA456
+pins:
+  pin_1:
+    name: SDO
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: ~{CSB}
+    number: '10'
+    type: input
+  pin_11:
+    name: ASCL
+    number: '11'
+    type: output
+  pin_12:
+    name: SCX
+    number: '12'
+    type: input
+  pin_2:
+    name: SDX
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: VDDIO
+    number: '3'
+    type: power_in
+  pin_4:
+    name: ASDA
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: INT1
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: INT2
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: VDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: GNDIO
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://www.bosch-sensortec.com/en/products/motion-sensors/accelerometers/bma456
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: bosch_sensortec
+taxonomy_15: bma456
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: lga_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_accelerometer_lga_12_bosch_sensortec_bma456/working.yaml

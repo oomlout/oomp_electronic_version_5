@@ -1,0 +1,297 @@
+category: other
+category_name: Other
+datasheet_note: UBX-18053713 R08 pp. 2, 8–12, 17, 19 applies to 00B-02. SparkFun 18774
+  hookup guide specifies 00B and shows 00B-01. Confirm revision before reusing the
+  board.
+datasheet_url: https://cdn.sparkfun.com/assets/7/a/e/d/3/ZED-F9T-00B_DataSheet_UBX-18053713.pdf
+dimensions_mm:
+  ground_pitch: 2.1
+  height: 2.4
+  length: 22.0
+  maximum_height: 2.6
+  maximum_length: 22.35
+  maximum_width: 17.2
+  pitch: 1.1
+  width: 17.0
+distributors: []
+drawing_handoff:
+  assembly: Revision review required. Source uses TX_READY_LV on pin 46, reserved
+    in R08. Leave disconnected for this definition. Confirm fitted revision, SAFEBOOT_N
+    open in normal use, antenna supply, RF routing, grounding and stencil. Integration
+    manual download unavailable.
+  board_evidence: SparkFun 18774 U3 IC-16292 R90. All 102 sites compared. Board outer
+    copper centres match with 0.85 × 1.52 lands. Inner ground rows differ by up to
+    0.10 mm. 33/34/38 to 3.3 V, 36 V_BACKUP. Pin 52 open. Pins 53/54 TP1_LV and TP2_LV.
+  dimensions: 22 × 17 × 2.4 mm nominal, pitch 1.10 and inner ground grid 2.10. Figure
+    5 shows underside.
+  land_pattern: All 48 grounds map to common 55. KiCad copper matches nominal 0.8
+    × 1.5 and 1.1 square. Two outer rows offset 0.05 from display centres. Check paste
+    and solder mask against the integration manual before release.
+  marking: ZED-F9T-00B per p. 19 and photo of 00B-01. Omit revision, lot, matrix code,
+    logos and serial.
+  model_reference: Shared ZED-F9P geometry compared to Fig. 5. Label and shield details
+    illustrative.
+  orientation: Readable label pin 1 lower left. Rotate KiCad footprint 90° counterclockwise
+    to match readable top. Pins 51/52 EXTINT/EXTINT2 and 53/54 TIMEPULSE/TIMEPULSE2.
+  package_reference: ZED-F9T-00B per table 21. 54 external contacts and 48 inner grounds.
+    Pin map per figure 2 and table 8.
+electrical:
+  antenna: RF_IN pin 2, VCC_RF pin 7. Operating table lists 50 mA for external LNA.
+  backup: 1.65 to 3.6 V
+  interfaces: UART and I2C with D_SEL high or open, SPI with D_SEL low. Correction
+    UART, USB and two time pulses.
+  supply: 2.7 to 3.6 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_GPS:ublox_ZED
+  symbol: OOMP_Custom:electronic_module_gnss_timing_u_blox_zed_f9t_00b
+lcsc_search: ZED-F9T-00B
+manufacturer: u-blox
+manufacturers:
+- manufacturer: u-blox
+  part_number: ZED-F9T-00B
+name_proper: u-blox ZED-F9T-00B high accuracy timing GNSS receiver
+name_readable: u-blox ZED-F9T-00B high accuracy timing GNSS receiver
+name_readable_override: u-blox ZED-F9T-00B high accuracy timing GNSS receiver
+name_short: u-blox ZED-F9T-00B high accuracy timing GNSS receiver
+part_number_manufacturer: ZED-F9T-00B
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: Reserved
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: Reserved
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: Reserved
+    number: '13'
+    type: no_connect
+  pin_14:
+    name: GND
+    number: '14'
+    type: power_in
+  pin_15:
+    name: Reserved
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: Reserved
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: Reserved
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: Reserved
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: GEOFENCE_STAT
+    number: '19'
+    type: output
+  pin_2:
+    name: RF_IN
+    number: '2'
+    type: input
+  pin_20:
+    name: Reserved
+    number: '20'
+    type: no_connect
+  pin_21:
+    name: Reserved
+    number: '21'
+    type: no_connect
+  pin_22:
+    name: Reserved
+    number: '22'
+    type: no_connect
+  pin_23:
+    name: Reserved
+    number: '23'
+    type: no_connect
+  pin_24:
+    name: Reserved
+    number: '24'
+    type: no_connect
+  pin_25:
+    name: Reserved
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: RXD2
+    number: '26'
+    type: input
+  pin_27:
+    name: TXD2
+    number: '27'
+    type: output
+  pin_28:
+    name: Reserved
+    number: '28'
+    type: no_connect
+  pin_29:
+    name: Reserved
+    number: '29'
+    type: no_connect
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_30:
+    name: Reserved
+    number: '30'
+    type: no_connect
+  pin_31:
+    name: Reserved
+    number: '31'
+    type: no_connect
+  pin_32:
+    name: GND
+    number: '32'
+    type: power_in
+  pin_33:
+    name: VCC
+    number: '33'
+    type: power_in
+  pin_34:
+    name: VCC
+    number: '34'
+    type: power_in
+  pin_35:
+    name: Reserved
+    number: '35'
+    type: no_connect
+  pin_36:
+    name: V_BCKP
+    number: '36'
+    type: power_in
+  pin_37:
+    name: GND
+    number: '37'
+    type: power_in
+  pin_38:
+    name: V_USB
+    number: '38'
+    type: power_in
+  pin_39:
+    name: USB_DM
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: ANT_DETECT
+    number: '4'
+    type: input
+  pin_40:
+    name: USB_DP
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: GND
+    number: '41'
+    type: power_in
+  pin_42:
+    name: TXD/SPI_MISO
+    number: '42'
+    type: output
+  pin_43:
+    name: RXD/SPI_MOSI
+    number: '43'
+    type: input
+  pin_44:
+    name: SDA/~{SPI_CS}
+    number: '44'
+    type: bidirectional
+  pin_45:
+    name: SCL/SPI_CLK
+    number: '45'
+    type: bidirectional
+  pin_46:
+    name: Reserved
+    number: '46'
+    type: no_connect
+  pin_47:
+    name: D_SEL
+    number: '47'
+    type: input
+  pin_48:
+    name: GND
+    number: '48'
+    type: power_in
+  pin_49:
+    name: ~{RESET}
+    number: '49'
+    type: input
+  pin_5:
+    name: ANT_OFF
+    number: '5'
+    type: output
+  pin_50:
+    name: ~{SAFEBOOT}
+    number: '50'
+    type: input
+  pin_51:
+    name: EXTINT
+    number: '51'
+    type: input
+  pin_52:
+    name: EXTINT2
+    number: '52'
+    type: input
+  pin_53:
+    name: TIMEPULSE
+    number: '53'
+    type: output
+  pin_54:
+    name: TIMEPULSE2
+    number: '54'
+    type: output
+  pin_55:
+    name: GND
+    number: '55'
+    type: passive
+  pin_6:
+    name: ~{ANT_SHORT}
+    number: '6'
+    type: input
+  pin_7:
+    name: VCC_RF
+    number: '7'
+    type: power_out
+  pin_8:
+    name: Reserved
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: Reserved
+    number: '9'
+    type: no_connect
+product_url: https://learn.sparkfun.com/tutorials/gnss-timing-breakout---zed-f9t-qwiic-hookup-guide/all
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: u_blox
+taxonomy_15: zed_f9t_00b
+taxonomy_2: module
+taxonomy_3: gnss
+taxonomy_4: timing
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_gnss_timing_u_blox_zed_f9t_00b/working.yaml

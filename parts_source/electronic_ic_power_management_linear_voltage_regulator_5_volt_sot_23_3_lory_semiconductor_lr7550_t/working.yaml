@@ -1,0 +1,92 @@
+category: power_management
+category_name: Power management
+datasheet_note: LORY LR75XX series Jul 2022 Rev B. LR7550-T, C486073 exact listing
+  and top photograph. Selection p.2, pins p.3, ratings pp.4–5, layout p.11 and T outline
+  p.12.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/3fe757be74da5a2c9cd7033a54399b19.pdf?productCode=C486073
+dimensions_mm:
+  body_length: 1.4
+  height: 1.1
+  lead_width: 0.37
+  length: 2.8
+  pitch: 0.95
+  width: 2.9
+distributors:
+- key: jlcpcb
+  part_number: C486073
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C486073
+drawing_handoff:
+  assembly: Check VUSB range and heat dissipation before loading. At 5 V input expect
+    dropout. 100 mA typical at VIN = VOUT + 2 V. Verify 1–10 µF local capacitors and
+    voltage ratings per p.11.
+  board_evidence: Both CH549 and CH552 USB-C U1 records explicitly say ACTUAL_PART
+    LR7550-T despite MCP1703CB library value. 1 ground, 2 +5V, 3 VUSB. Lands 1 × 1.4
+    on 2.20 row centres.
+  dimensions: Display span 2.80, body 1.40 × 2.90, seated height 1.10. Drawing ranges
+    2.60–3.00, 1.05–1.70 × 2.28–3.03, 1.05–1.15. Pitch 0.95.
+  land_pattern: KiCad SOT-23. 1.475 × 0.6 at x ±0.9375 and y ±0.95 or 0. No EP.
+  marking: LR50B per p.2 and C486073 top image with pair of leads nearest reader.
+    Rotate clockwise in footprint axes.
+  model_reference: Custom mould and formed leads per p.12. Typical illustrative dimensions
+    inside limits. KiCad donor 2.50 lead span falls short of 2.60 minimum. Taper and
+    bends estimated.
+  orientation: Readable top view p.3 has VSS 1 lower left, VOUT 2 lower right and
+    VIN 3 centred above. Clockwise quarter turn to KiCad.
+  package_reference: LR7550-T SOT23-3L, not the M suffix SOT89 version. See pp.2–3
+    and 12.
+electrical:
+  maximum_dropout_mv_at_100ma: 900
+  maximum_operating_input_v: 24
+  operating_temperature: −40 to +105 °C
+  output_tolerance_percent: 2
+  output_voltage_v: 5.0
+  typical_output_current_ma: 100
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_3_lory_semiconductor_lr7550_t
+lcsc_search: LR7550-T
+manufacturer: LORY Semiconductor
+manufacturers:
+- manufacturer: LORY Semiconductor
+  part_number: LR7550-T
+name_proper: LORY Semiconductor LR7550-T 5 V 100 mA low-power linear regulator, SOT-23-3
+name_readable: LORY Semiconductor LR7550-T 5 V 100 mA low-power linear regulator,
+  SOT-23-3
+name_readable_override: LORY Semiconductor LR7550-T 5 V 100 mA low-power linear regulator,
+  SOT-23-3
+name_short: LORY Semiconductor LR7550-T 5 V 100 mA low-power linear regulator, SOT-23-3
+part_number_jlcpcb: C486073
+part_number_manufacturer: LR7550-T
+pins:
+  pin_1:
+    name: VSS
+    number: '1'
+    type: power_in
+  pin_2:
+    name: VOUT
+    number: '2'
+    type: power_out
+  pin_3:
+    name: VIN
+    number: '3'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C486073.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: lory_semiconductor
+taxonomy_15: lr7550_t
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_5: sot_23_3
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_3_lory_semiconductor_lr7550_t/working.yaml

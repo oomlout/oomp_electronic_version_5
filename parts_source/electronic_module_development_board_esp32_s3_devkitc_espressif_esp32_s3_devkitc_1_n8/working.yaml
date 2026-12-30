@@ -1,0 +1,256 @@
+category: other
+category_name: Other
+datasheet_note: Espressif DevKitC-1 dimensions V1 2021-03-12 p.1 linked by https://docs.espressif.com/projects/esp-idf/en/v5.0.6/esp32s3/hw-reference/esp32s3/user-guide-devkitc-1.html
+  with v1.1 pin list, N8 memory table and photo. Separate v1.1 schematic timed out,
+  use saved pinout.jpg. C20438410 order, check revision.
+datasheet_url: https://dl.espressif.com/dl/DXF_ESP32-S3-DevKitC-1_V1_20210312CB.pdf
+dimensions_mm:
+  estimated_length_overall: 70.22
+  header_pitch: 2.54
+  height: 13.45
+  lead_span: 53.34
+  length: 70.22
+  pcb_length: 62.74
+  row_spacing: 22.86
+  width: 25.4
+distributors:
+- key: jlcpcb
+  part_number: C20438410
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C20438410
+drawing_handoff:
+  assembly: Hold Ø0.8 carrier drills too tight for 0.64 square. Check exclusive population
+    and supply isolation, USB contention, straps, revision LED GPIO38 on v1.1 vs 48
+    on V1.0.
+  board_evidence: Rank 989 Easyduino U2 native KiCad. All 44 functions match. EN on
+    3, VBUS on 21, USB2 on 25/26. GPIO35–37 routed, avoid octal memory builds. WROOM
+    and development board options on same schematic, exact population unknown.
+  dimensions: 25.4 × 62.74 PCB, 22 pins per side at 2.54, lower pair 8 from edge.
+    Estimate antenna overhang 6.68, USB lip 0.8 and 13.45 overall height including
+    header.
+  land_pattern: Use Ø1.05 plated holes on 22.86 centres for assumed 0.64 square posts.
+    Body envelope includes projections. Provide manual all-layer antenna keepout and
+    cable clearance.
+  marking: Official v1.1 photo shows ESPRESSIF and ESP32-S3-WROOM-1 upright with antenna
+    left. Exclude matrix, approvals and production text. LCSC image placeholder.
+  model_reference: V1 drawing and v1.1 photo. Estimate headers, sockets, passives,
+    chip placement, shield height. Display only.
+  orientation: Antenna up, pin 1 top left 3V3. Left 1–22 downward and right 44–23
+    downward per Easyduino. Display rotated CCW.
+  package_reference: ESP32-S3-DevKitC-1-N8 dual micro USB. Assume v1.1. V1 outline
+    from manufacturer guide.
+electrical:
+  interfaces: 2.4 GHz Wi-Fi and BLE, native USB on IO19/20 and USB-UART on IO43/44
+  logic: 3.3 V GPIO
+  module: ESP32-S3-WROOM-1-N8, 8 MB quad flash, no PSRAM, PCB antenna
+  supply: USB or 5V pin or 3V3 pin, one supply method at a time
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_development_board_esp32_s3_devkitc_espressif_esp32_s3_devkitc_1_n8
+  symbol: OOMP_Custom:electronic_module_development_board_esp32_s3_devkitc_espressif_esp32_s3_devkitc_1_n8
+lcsc_search: ESP32-S3-DevKitC-1-N8
+manufacturer: Espressif
+manufacturers:
+- manufacturer: Espressif
+  part_number: ESP32-S3-DevKitC-1-N8
+name_proper: Espressif ESP32-S3-DevKitC-1-N8 development board with ESP32-S3-WROOM-1-N8
+name_readable: Espressif ESP32-S3-DevKitC-1-N8 development board with ESP32-S3-WROOM-1-N8
+name_readable_override: Espressif ESP32-S3-DevKitC-1-N8 development board with ESP32-S3-WROOM-1-N8
+name_short: Espressif ESP32-S3-DevKitC-1-N8 development board with ESP32-S3-WROOM-1-N8
+part_number_jlcpcb: C20438410
+part_number_manufacturer: ESP32-S3-DevKitC-1-N8
+pins:
+  pin_1:
+    name: 3V3
+    number: '1'
+    type: passive
+  pin_10:
+    name: IO17/ADC2_CH6
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: IO18/ADC2_CH7
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IO8/ADC1_CH7
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: IO3/ADC1_CH2
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: IO46
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: IO9/ADC1_CH8
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: IO10/ADC1_CH9
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: IO11/ADC2_CH0
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: IO12/ADC2_CH1
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: IO13/ADC2_CH2
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: 3V3
+    number: '2'
+    type: passive
+  pin_20:
+    name: IO14/ADC2_CH3
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: 5V
+    number: '21'
+    type: passive
+  pin_22:
+    name: GND
+    number: '22'
+    type: power_in
+  pin_23:
+    name: GND
+    number: '23'
+    type: power_in
+  pin_24:
+    name: GND
+    number: '24'
+    type: power_in
+  pin_25:
+    name: IO19/USB_D-
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: IO20/USB_D+
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: IO21
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: IO47
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: IO48
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_30:
+    name: IO45
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: IO0
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: IO35
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: IO36
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: IO37
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: IO38
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: IO39/MTCK
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: IO40/MTDO
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: IO41/MTDI
+    number: '38'
+    type: bidirectional
+  pin_39:
+    name: IO42/MTMS
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: IO4/ADC1_CH3
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: IO2/ADC1_CH1
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: IO1/ADC1_CH0
+    number: '41'
+    type: bidirectional
+  pin_42:
+    name: IO44/U0RXD
+    number: '42'
+    type: bidirectional
+  pin_43:
+    name: IO43/U0TXD
+    number: '43'
+    type: bidirectional
+  pin_44:
+    name: GND
+    number: '44'
+    type: power_in
+  pin_5:
+    name: IO5/ADC1_CH4
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: IO6/ADC1_CH5
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: IO7/ADC1_CH6
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: IO15/ADC2_CH4/XTAL32K_P
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: IO16/ADC2_CH5/XTAL32K_N
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C20438410.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: espressif
+taxonomy_15: esp32_s3_devkitc_1_n8
+taxonomy_2: module
+taxonomy_3: development_board
+taxonomy_4: esp32_s3
+taxonomy_5: devkitc
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_development_board_esp32_s3_devkitc_espressif_esp32_s3_devkitc_1_n8/working.yaml

@@ -1,0 +1,107 @@
+category: ic
+category_name: IC
+datasheet_note: Skyworks Si5351A/B/C-B Rev. 1.3 pp. 1, 4, 8, 25, 33–34, 41–43, 46.
+datasheet_url: https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si5351-B.pdf
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.5
+  length: 3.0
+  maximum_height: 1.1
+  overall_width_across_leads: 4.9
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: Power VDDO before or with VDD. Bypass both with 0.1–1 µF near pins. Check
+    crystal load and program clocks over I2C.
+  board_evidence: Adafruit U1 exact device. 1/7 VDD, 8 ground, 2/3 to 25 MHz Y1, 4/5
+    to R5/R6 10k and level shifters, 6/9/10 CLK2/1/0.
+  dimensions: Body 3 × 3, overall 4.9 across leads. Maximum 1.1 high including standoff.
+    Lead width 0.17–0.33.
+  land_pattern: Skyworks suggests 1.40 × 0.30 on 4.40 centres. KiCad 1.50 × 0.35 on
+    4.20. Host 1 × 0.25 on 4.2262. Verify mask webs and heel.
+  marking: P. 46 laser 5351 on first row, 0.60 mm. Omit TTTT assembly code and YWW
+    date. Dimple lower left.
+  model_reference: KiCad MSOP at maximum height, dimple size and laser face illustrative.
+  orientation: VDD 1 upper left in vertical KiCad view, lower left with text upright
+    per Fig. 33.
+  package_reference: GT 10-pin, blank, crystal-only. Do not substitute GM or a factory-programmed
+    frequency plan.
+electrical:
+  configuration: Blank, I2C programmable, crystal reference
+  output_supply: 1.8, 2.5 or 3.3 V nominal
+  outputs: 3 CMOS clocks up to 200 MHz
+  supply: 2.25–2.75 V or 3.0–3.6 V core
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-10_3x3mm_P0.5mm
+  symbol: Oscillator:Si5351A-B-GT
+lcsc_search: Si5351A-B-GT
+manufacturer: Skyworks
+manufacturers:
+- manufacturer: Skyworks
+  part_number: Si5351A-B-GT
+name_proper: Skyworks Si5351A-B-GT I2C three-output clock generator MSOP-10
+name_readable: Skyworks Si5351A-B-GT I2C three-output clock generator MSOP-10
+name_readable_override: Skyworks Si5351A-B-GT I2C three-output clock generator MSOP-10
+name_short: Skyworks Si5351A-B-GT I2C three-output clock generator MSOP-10
+part_number_manufacturer: Si5351A-B-GT
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_10:
+    name: CLK0
+    number: '10'
+    type: output
+  pin_2:
+    name: XA
+    number: '2'
+    type: input
+  pin_3:
+    name: XB
+    number: '3'
+    type: input
+  pin_4:
+    name: SCL
+    number: '4'
+    type: input
+  pin_5:
+    name: SDA
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: CLK2
+    number: '6'
+    type: output
+  pin_7:
+    name: VDDO
+    number: '7'
+    type: power_in
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: CLK1
+    number: '9'
+    type: output
+product_url: https://www.skyworksinc.com/en/Products/Timing/CMOS-Clock-Generators/si5351a-b-gt
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: skyworks
+taxonomy_15: si5351a_b_gt
+taxonomy_2: ic
+taxonomy_3: clock_management
+taxonomy_4: clock_generator_3_output
+taxonomy_5: msop_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_clock_management_clock_generator_3_output_msop_10_skyworks_si5351a_b_gt/working.yaml

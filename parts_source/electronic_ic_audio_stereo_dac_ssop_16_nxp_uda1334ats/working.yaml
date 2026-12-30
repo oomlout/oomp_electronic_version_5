@@ -1,0 +1,126 @@
+category: ic
+category_name: IC
+datasheet_note: NXP UDA1334ATS product specification, 31 July 2000. Electrical limits
+  pp. 3–4 and package p. 17. Adafruit 3678-09 board photo for legend.
+datasheet_url: https://cdn-shop.adafruit.com/product-files/3678/UDA1334ATS.pdf
+dimensions_mm:
+  height: 1.4
+  lead_pitch: 0.65
+  length: 6.5
+  width: 5.2
+distributors: []
+drawing_handoff:
+  assembly: Confirm supply filtering, SYSCLK/PLL and format selection. Check lifecycle.
+  board_evidence: Rank 144. Both have 3.3 V on pin 4, analog rail on 13, AGND on 15,
+    L/R outputs 14/16. Existing lands 1.75 mm long on 5.84 mm rows. Check mode straps.
+  dimensions: 4.4 × 5.2 mm nominal body, 6.2–6.6 mm overall width. STEP span 6.5 mm.
+  land_pattern: KiCad 1 × 0.40 mm pads, 5.8 mm rows. Verify toe and heel against SOT369.
+  marking: https://cdn-shop.adafruit.com/970x728/3678-09.jpg shows 1334A running downward
+    on the right of the dot with pin one upper left. Omit NXP logo and variable rows.
+    Page 17 gives orientation only.
+  model_reference: KiCad SSOP, lead shapes and index nominal. Legend from photographed
+    assembly.
+  orientation: BCK pin 1 upper left in KiCad, leads left and right.
+  package_reference: SOT369, SSOP-16, 0.65 mm pitch.
+electrical:
+  interface: I²S and LSB-justified
+  sample_rate: 16 to 100 kHz in asynchronous mode
+  supply_voltage: 2.4 to 3.6 V analog and digital
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SSOP-16_4.4x5.2mm_P0.65mm
+  symbol: Audio:UDA1334ATS
+lcsc_search: UDA1334ATS
+manufacturer: NXP Semiconductors
+manufacturers:
+- manufacturer: NXP Semiconductors
+  part_number: UDA1334ATS
+name_proper: NXP UDA1334ATS stereo I²S DAC with PLL, SSOP-16
+name_readable: NXP UDA1334ATS stereo I²S DAC with PLL, SSOP-16
+name_readable_override: NXP UDA1334ATS stereo I²S DAC with PLL, SSOP-16
+name_short: NXP UDA1334ATS stereo I²S DAC with PLL, SSOP-16
+part_number_manufacturer: UDA1334ATS
+pins:
+  pin_1:
+    name: BCK
+    number: '1'
+    type: input
+  pin_10:
+    name: PLL0
+    number: '10'
+    type: input
+  pin_11:
+    name: SFOR0
+    number: '11'
+    type: input
+  pin_12:
+    name: VREF(DAC)
+    number: '12'
+    type: passive
+  pin_13:
+    name: VDDA
+    number: '13'
+    type: power_in
+  pin_14:
+    name: VOUTL
+    number: '14'
+    type: output
+  pin_15:
+    name: VSSA
+    number: '15'
+    type: power_in
+  pin_16:
+    name: VOUTR
+    number: '16'
+    type: output
+  pin_2:
+    name: WS
+    number: '2'
+    type: input
+  pin_3:
+    name: DATAI
+    number: '3'
+    type: input
+  pin_4:
+    name: VDDD
+    number: '4'
+    type: power_in
+  pin_5:
+    name: VSSD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: SYSCLK/PLL1
+    number: '6'
+    type: input
+  pin_7:
+    name: SFOR1
+    number: '7'
+    type: input
+  pin_8:
+    name: MUTE
+    number: '8'
+    type: input
+  pin_9:
+    name: DEEM/CLKOUT
+    number: '9'
+    type: bidirectional
+product_url: https://learn.adafruit.com/adafruit-i2s-stereo-decoder-uda1334a/downloads
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nxp
+taxonomy_15: uda1334ats
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: stereo_dac
+taxonomy_5: ssop_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_audio_stereo_dac_ssop_16_nxp_uda1334ats/working.yaml

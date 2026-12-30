@@ -1,0 +1,89 @@
+category: inductor
+category_name: Inductor
+datasheet_note: Sunlord WPN series revised 20230601 p. 1 Fig. 1, p. 2 WPN252012H/HS,
+  p. 5 exact Y01 row. See queue/601_1100/evidence/839 for distributor excerpts and
+  C279858 photo.
+datasheet_url: https://www.sunlordinc.com//uploads/files/20230828/WPN%C2%A0series%C2%A0of%C2%A0SMD%C2%A0Power%C2%A0Inductor.pdf
+dimensions_mm:
+  height: 1.2
+  length: 2.5
+  maximum_height: 1.2
+  termination_length: 0.8
+  termination_width: 1.65
+  width: 2.0
+distributors:
+- key: jlcpcb
+  part_number: C279858
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C279858
+drawing_handoff:
+  assembly: Check ripple, peak current and thermal rise against the lower distributor
+    rating until saturation data is reconciled. Review pad and stencil differences
+    before reuse.
+  board_evidence: Adafruit Newxie Nine Controller Rev A L1. MPN and C279858 exact.
+    Pin 1 on SW at TLV62569 U2.3, 2 to 3.3 V. Original Taiyo Yuden NRH2412T artwork
+    uses 1.0 × 2.0 on 1.45 centres.
+  dimensions: 2.5 ±0.2 × 2.0 ±0.2 × 1.2 maximum mm. Bottom contacts D 1.65 ±0.2 by
+    E 0.8 ±0.2.
+  land_pattern: Sunlord p. 2 a 0.8 gap, b 0.85 pad width and c 2.0 pad length. Custom
+    0.85 × 2.0 on 1.65 centres.
+  marking: Fig. 1 and LCSC C279858 show a single dot. Use model geometry for the dot.
+    No value text or lot code.
+  model_reference: Dark composite body with silver contacts and grey dot per LCSC.
+    Use maximum height. Edge cutbacks, plating, core spacing and dot diameter illustrative.
+  orientation: Top view rotated clockwise 90 degrees from Fig. 1, dot at lower left.
+    Two passive terminals numbered left to right.
+  package_reference: WPN252012H, design Y01, shielded wire-wound ferrite. Use exact
+    Y01 row. Plain MT order has different current, SRF and DCR.
+electrical:
+  dc_resistance: 85 mΩ typical, 102 mΩ maximum
+  inductance: 2.2 µH at 1 MHz, 1 V
+  operating_temperature: −40 to +125 °C including self-heating
+  rated_current: 2.10 A (2.40 A typical per Sunlord)
+  saturation_current: 2.7 A per both distributors and source board. Sunlord p. 5 Y01
+    row lists 2.90 A Max and 3.30 A Typ. Confirm before design signoff.
+  self_resonant_frequency: 36 MHz minimum
+  tolerance: ±20%
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_2_5_mm_x_2_mm_2_2_micro_henry_sunlord_wpn252012h2r2mty01
+  symbol: Device:L
+lcsc_search: 2_5_mm_x_2_mm 2.2uH
+manufacturer: Sunlord
+manufacturers:
+- manufacturer: Sunlord
+  part_number: WPN252012H2R2MTY01
+name_proper: Sunlord WPN252012H2R2MTY01 2.2 µH shielded wire-wound power inductor
+name_readable: Sunlord WPN252012H2R2MTY01 2.2 µH shielded wire-wound power inductor
+name_readable_override: Sunlord WPN252012H2R2MTY01 2.2 µH shielded wire-wound power
+  inductor
+name_short: Sunlord WPN252012H2R2MTY01 2.2 µH shielded wire-wound power inductor
+part_number_jlcpcb: C279858
+part_number_manufacturer: WPN252012H2R2MTY01
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/shenzhen-sunlord-electronics-co-ltd/WPN252012H2R2MTY01/14119978
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sunlord
+taxonomy_15: wpn252012h2r2mty01
+taxonomy_2: inductor
+taxonomy_3: 2_5_mm_x_2_mm
+taxonomy_4: 2_2_micro_henry
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_2_5_mm_x_2_mm_2_2_micro_henry_sunlord_wpn252012h2r2mty01/working.yaml

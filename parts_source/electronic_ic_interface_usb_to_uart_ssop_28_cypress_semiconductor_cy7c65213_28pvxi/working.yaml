@@ -1,0 +1,180 @@
+category: ic
+category_name: IC
+datasheet_note: Infineon / Cypress 001-81011 Rev. *P PDF pp. 13, 23–24, tables 11
+  and 14 plus figure 14.
+datasheet_url: https://www.infineon.com/assets/row/public/documents/30/49/infineon-cy7c65213-usb-uart-lp-bridge-controller-datasheet-en.pdf
+dimensions_mm:
+  body_width: 5.3
+  height: 2.0
+  lead_pitch: 0.65
+  length: 7.8
+  width: 10.2
+distributors: []
+drawing_handoff:
+  assembly: C2 1uF at VCCD pin 17. Do not power external loads. Verify JP2 ties VCCD
+    to VCCIO only for low-voltage mode below 2 V. Check I/O jumper, USB routing and
+    flash configuration.
+  board_evidence: BOB-13830 U1 IC-12487. UART and USB pins match. 19 reset open allowed,
+    24/26 open and 25 single pad NC1. GPIO2 not necessarily TXDEN. GPIO6/7 J5 despite
+    OSCI/OSCO names. Confirm configuration, revision and packing.
+  dimensions: 51-85079 body 5.00–5.60 x 10.00–10.40, span 7.50–8.10, height max 2.00.
+  land_pattern: KiCad 1.90 x 0.40 at 7.00 row centres. Board 1.397 x 0.348 at 7.312
+    pitch 0.65. Verify solder overlap.
+  marking: https://www.sparkfun.com/sparkfun-usb-uart-serial-breakout-cy7c65213.html
+    photo 13830-02 and hookup guide show faint legend. Exact fixed line not reliably
+    legible. Leave lettering pending a clearer photo.
+  model_reference: KiCad SSOP 28. Scale Z to 2.00. Index size and bends illustrative.
+  orientation: Dot upper left. SparkFun 13830-02 lettering along long axis, three
+    lines visible.
+  package_reference: Non-A PV SSOP 210 mil. Exclude 32LTXI QFN and check configuration
+    before substituting A.
+electrical:
+  grade: Industrial, Pb-free
+  interface: USB 2.0 full speed to UART
+  vcc: 3.15–5.25 V
+  vccio: 1.71–5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SSOP-28_5.3x10.2mm_P0.65mm
+  symbol: Interface_USB:CY7C65213-28PVXI
+lcsc_search: CY7C65213-28PVXI
+manufacturer: Cypress Semiconductor
+manufacturers:
+- manufacturer: Cypress Semiconductor
+  part_number: CY7C65213-28PVXI
+name_proper: Cypress CY7C65213-28PVXI USB to UART bridge, SSOP-28
+name_readable: Cypress CY7C65213-28PVXI USB to UART bridge, SSOP-28
+name_readable_override: Cypress CY7C65213-28PVXI USB to UART bridge, SSOP-28
+name_short: Cypress CY7C65213-28PVXI USB to UART bridge, SSOP-28
+part_number_manufacturer: CY7C65213-28PVXI
+pins:
+  pin_1:
+    name: TXD
+    number: '1'
+    type: output
+  pin_10:
+    name: ~{DCD}
+    number: '10'
+    type: input
+  pin_11:
+    name: ~{CTS}
+    number: '11'
+    type: input
+  pin_12:
+    name: GPIO4
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: GPIO2
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: GPIO3
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: USBDP
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: USBDM
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: VCCD
+    number: '17'
+    type: power_out
+  pin_18:
+    name: GND
+    number: '18'
+    type: power_in
+  pin_19:
+    name: ~{RESET}
+    number: '19'
+    type: input
+  pin_2:
+    name: ~{DTR}
+    number: '2'
+    type: output
+  pin_20:
+    name: VCC
+    number: '20'
+    type: power_in
+  pin_21:
+    name: GND
+    number: '21'
+    type: power_in
+  pin_22:
+    name: GPIO1
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: GPIO0
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: NC
+    number: '24'
+    type: no_connect
+  pin_25:
+    name: NC
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: DNU
+    number: '26'
+    type: no_connect
+  pin_27:
+    name: GPIO6
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: GPIO7
+    number: '28'
+    type: bidirectional
+  pin_3:
+    name: ~{RTS}
+    number: '3'
+    type: output
+  pin_4:
+    name: VCCIO
+    number: '4'
+    type: power_in
+  pin_5:
+    name: RXD
+    number: '5'
+    type: input
+  pin_6:
+    name: ~{RI}
+    number: '6'
+    type: input
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: GPIO5
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: ~{DSR}
+    number: '9'
+    type: input
+product_url: https://www.infineon.com/part/CY7C65213-28PVXI
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: cypress_semiconductor
+taxonomy_15: cy7c65213_28pvxi
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: usb_to_uart
+taxonomy_5: ssop_28
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_usb_to_uart_ssop_28_cypress_semiconductor_cy7c65213_28pvxi/working.yaml

@@ -1,0 +1,97 @@
+category: switch
+category_name: Switch
+dimensions_mm:
+  body_length: 5.4
+  height: 2.5
+  land_row_spacing: 7.7
+  length: 8
+  pitch: 1.27
+  width: 6.6
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Require verified rating at least 200 mA on pole 1 including
+    live switching, thermal margin, low contact resistance, body and land check.
+  board_evidence: Adafruit https://www.adafruit.com/product/6354 and 6354-00 photo
+    reference.jpg show recessed actuator and labeled positions. Reject CHS-04B (C132839
+    photo.jpg and rejected_candidate.pdf pp.3,8,11), mechanically close at 7.62 centres
+    but only 100 mA carry and 100 mA at 6 V switching. Maker unknown.
+  dimensions: Layer 21 case 6.6 × 5.4. Rows y −3.8 and +3.9 in EAGLE with 0.76 × 1.27
+    lands. Estimate 8 lead span and 2.5 height from comparable CHS.
+  land_pattern: Original lands via ranked_intake --batch 601_1100 986 --pads. No production
+    footprint assigned.
+  marking: White ON and position numbers 1–4 per 6354-00 photo, modelled in geometry.
+    No maker or production code.
+  model_reference: kicad_agents/ranked_reference_models.py rank 986. Approximate display
+    only.
+  orientation: SW2 R90. Local ON side positive EAGLE Y. Numbers 1 to 4 left to right
+    along opposite edge. White ON and numbers per reference.jpg, no maker or lot text.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 986, SW2. See queue/601_1100/research.json.
+electrical:
+  application: Adds nominal 200, 100, 50, 25 mA respectively over fixed 25 mA. These
+    are circuit requirements, not verified switch ratings.
+  pinout: Four independent SPST. OFF lands common LEDK FB. ON lands 1 N$4 R4 1 Ω,
+    2 N$1 R5 2.1 Ω, 3 N$3 R2 4.2 Ω, 4 N$2 R3 8.2 Ω.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: dip switch spst 4 position recessed actuator tps61169 interface switch
+manufacturers: []
+name_proper: Adafruit 6354 four-way half-pitch LED current selector (board reference)
+name_readable: Adafruit 6354 four-way half-pitch LED current selector (board reference)
+name_readable_override: Adafruit 6354 four-way half-pitch LED current selector (board
+  reference)
+name_short: Adafruit 6354 four-way half-pitch LED current selector (board reference)
+pins:
+  pin_1OFF:
+    name: 1OFF
+    number: 1OFF
+    type: passive
+  pin_1ON:
+    name: 1ON
+    number: 1ON
+    type: passive
+  pin_2OFF:
+    name: 2OFF
+    number: 2OFF
+    type: passive
+  pin_2ON:
+    name: 2ON
+    number: 2ON
+    type: passive
+  pin_3OFF:
+    name: 3OFF
+    number: 3OFF
+    type: passive
+  pin_3ON:
+    name: 3ON
+    number: 3ON
+    type: passive
+  pin_4OFF:
+    name: 4OFF
+    number: 4OFF
+    type: passive
+  pin_4ON:
+    name: 4ON
+    number: 4ON
+    type: passive
+procurement_notes: No manufacturer order verified. Require verified rating at least
+  200 mA on pole 1 including live switching, thermal margin, low contact resistance,
+  body and land check.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: switch
+taxonomy_3: dip_switch
+taxonomy_4: surface_mount
+taxonomy_5: spst_4_position
+taxonomy_6: recessed_actuator
+taxonomy_7: tps61169_interface
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_switch_dip_switch_surface_mount_spst_4_position_recessed_actuator_tps61169_interface/working.yaml

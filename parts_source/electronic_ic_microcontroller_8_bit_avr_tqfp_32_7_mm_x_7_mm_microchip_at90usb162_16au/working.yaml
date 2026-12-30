@@ -1,0 +1,199 @@
+category: mcu
+category_name: MCU
+datasheet_note: Atmel 7707F pp. 1–3, 187, 294 and 296. Microchip product AT90USB162.
+  See LCSC C618722 photo in queue/301_600/evidence/526/photo.jpg.
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/doc7707.pdf
+dimensions_mm:
+  height: 1.1
+  lead_pitch: 0.8
+  length: 7.0
+  maximum_height: 1.2
+  overall_width_across_leads: 9.0
+  width: 7.0
+distributors:
+- key: jlcpcb
+  part_number: C618722
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C618722
+drawing_handoff:
+  assembly: Hold board substitution. UCAP 27 goes to C1 10 µF and U$1 pin 2 on +3V3.
+    P. 187 specifies 1 µF ±10%. Check header loads, capacitance, HWB fuse and bootloader.
+  board_evidence: Adafruit USB LCD IC2 value AT90USB162 on ATMEGA32U2 symbol. 16 MHz
+    crystal, 4/31/32 +5V, 3/28 grounded, 13 HWB low, 29/30 D+/D− via R2/R1. Verify
+    populated IC and firmware.
+  dimensions: 7 × 7 body, 9 × 9 tip envelope. 1.00 nominal mould plus standoff. 1.20
+    maximum total.
+  land_pattern: 0.8 pitch. KiCad 1.475 × 0.55 at 8.325 centres vs host 1.27 × 0.508
+    at 8.5852. Review solder fillets.
+  marking: Product marking table p. 294 and LCSC photograph show 90USB162 over 16AU.
+    Omit logo and lot string.
+  model_reference: KiCad TQFP32 nominal. Index depth, font and finish illustrative.
+  orientation: Package dimple near XTAL1 upper left with horizontal text per C618722.
+  package_reference: AU TQFP32, 32 perimeter leads without paddle. Exclude MU QFN.
+electrical:
+  clock: 16 MHz from 4.5 V, 8 MHz from 2.7 V
+  flash: 16 KB
+  supply: 2.7 to 5.5 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_QFP:TQFP-32_7x7mm_P0.8mm
+  symbol: MCU_Microchip_AVR:AT90USB162-16A
+lcsc_search: AT90USB162-16AU
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: AT90USB162-16AU
+name_proper: Microchip AT90USB162-16AU USB AVR microcontroller TQFP-32
+name_readable: Microchip AT90USB162-16AU USB AVR microcontroller TQFP-32
+name_readable_override: Microchip AT90USB162-16AU USB AVR microcontroller TQFP-32
+name_short: Microchip AT90USB162-16AU USB AVR microcontroller TQFP-32
+part_number_jlcpcb: C618722
+part_number_manufacturer: AT90USB162-16AU
+pins:
+  pin_1:
+    name: XTAL1
+    number: '1'
+    type: input
+  pin_10:
+    name: PD4
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: PD5
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: PD6
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: ~{HWB}/PD7
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: PB0
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: PB1
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: PB2
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: PB3
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: PB4
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: PB5
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: PC0/XTAL2
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: PB6
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: PB7
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: PC7
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: PC6
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: PC1/~{RESET}
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: PC5
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: PC4
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: UCAP
+    number: '27'
+    type: passive
+  pin_28:
+    name: UGND
+    number: '28'
+    type: power_in
+  pin_29:
+    name: D+
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_30:
+    name: D-
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: UVCC
+    number: '31'
+    type: power_in
+  pin_32:
+    name: AVCC
+    number: '32'
+    type: power_in
+  pin_4:
+    name: VCC
+    number: '4'
+    type: power_in
+  pin_5:
+    name: PC2
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: PD0
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: PD1
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: PD2
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: PD3
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C618722.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: at90usb162_16au
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_avr
+taxonomy_5: tqfp_32_7_mm_x_7_mm
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_at90usb162_16au/working.yaml

@@ -1,0 +1,116 @@
+category: ic
+category_name: IC
+datasheet_note: Vishay 83798 Rev 1.8, 10 May 2012. Photo and numbering p. 1, order
+  and limits p. 2, internal IRED p. 3, drawing 6.550-5302.01-4 on p. 11. GS08 MOQ
+  1800, exclude GS18.
+datasheet_url: https://static.datasheets.com/doc/15826969-vishay-vcnl4000-gs08-ds.pdf
+dimensions_mm:
+  height: 0.75
+  lead_pitch: 0.75
+  length: 3.95
+  width: 3.95
+distributors: []
+drawing_handoff:
+  assembly: Keep cathode nodes 2/3 open per board and internal driver. No trace on
+    8–11. Verify cover aperture, emitter isolation, bus pull-ups and availability.
+  board_evidence: Rank 391. Both route 1 to IR supply, 4 SDA, 5 SCL, 6/12 GND, 7 3.3
+    V. One uses 0.20 rather than 0.175 offset on 12. Verify IR rail and tape suffix.
+  dimensions: 3.95 × 3.95 × 0.75 mm. Die body 0.60 mm plus 0.15 mm optical windows.
+  land_pattern: P. 11 recommended. Two rows of five 0.35 × 0.805 lands on 0.75 pitch.
+    6 and 12 are 0.805 × 0.40 shifted 0.715 and 0.175 below centre.
+  marking: P. 1 photograph shows faint VCNL prefix. Illustrate prefix only, rotated
+    to drawing view. Remaining characters unresolved.
+  model_reference: Optical centres per p. 11. Lenses, lower termination extent, encapsulation
+    and laser contrast approximate.
+  orientation: Page 11 top view. Pin 1 lower left IR anode, 6 right ground and 12
+    left ground. IR source lower left, proximity sensor upper left and ambient detector
+    upper right.
+  package_reference: VCNL4000 LLP, 12 lands including four isolated solder pads.
+electrical:
+  function: 16-bit ambient light and proximity
+  interface: I²C high level 1.7–5 V
+  supply: VDD 2.5–3.6 V, IR anode 2.5–5 V
+  temperature: -25 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_llp_12_vishay_vcnl4000_gs08
+  symbol: OOMP_Custom:electronic_ic_sensor_proximity_ambient_light_llp_12_vishay_vcnl4000_gs08
+lcsc_search: VCNL4000-GS08
+manufacturer: Vishay
+manufacturers:
+- manufacturer: Vishay
+  part_number: VCNL4000-GS08
+name_proper: Vishay VCNL4000-GS08 I²C proximity and ambient light sensor with IR emitter
+name_readable: Vishay VCNL4000-GS08 I²C proximity and ambient light sensor with IR
+  emitter
+name_readable_override: Vishay VCNL4000-GS08 I²C proximity and ambient light sensor
+  with IR emitter
+name_short: Vishay VCNL4000-GS08 I²C proximity and ambient light sensor with IR emitter
+part_number_manufacturer: VCNL4000-GS08
+pins:
+  pin_1:
+    name: IR_A
+    number: '1'
+    type: power_in
+  pin_10:
+    name: NC
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: NC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_2:
+    name: IR_K
+    number: '2'
+    type: passive
+  pin_3:
+    name: IR_K
+    number: '3'
+    type: passive
+  pin_4:
+    name: SDA
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SCL
+    number: '5'
+    type: input
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: NC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: NC
+    number: '9'
+    type: no_connect
+product_url: https://www.alldatasheet.com/datasheet-pdf/pdf/425013/VISHAY/VCNL4000-GS08.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: vishay
+taxonomy_15: vcnl4000_gs08
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: proximity_ambient_light
+taxonomy_5: llp_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_proximity_ambient_light_llp_12_vishay_vcnl4000_gs08/working.yaml

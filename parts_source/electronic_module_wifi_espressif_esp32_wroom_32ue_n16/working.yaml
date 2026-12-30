@@ -1,0 +1,233 @@
+category: other
+category_name: Other
+datasheet_note: Espressif ESP32-WROOM-32E & ESP32-WROOM-32UE v1.6 Table 2, pp. 10–12,
+  25, 27–28. UE external antenna only. SparkFun 17381 specifies 16 MB. GPIO16 breakout
+  supports non-PSRAM selection.
+datasheet_url: https://cdn.sparkfun.com/assets/6/b/d/9/0/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en_v1-6.pdf
+dimensions_mm:
+  height: 3.2
+  length: 18.0
+  pcb_thickness: 0.8
+  pitch: 1.27
+  width: 19.2
+distributors: []
+drawing_handoff:
+  assembly: Review U.FL cable clearance and RF requirements, EN timing, strap pins,
+    thermal vias, paste and stencil. Source NARROW layout requires independent mechanical
+    and land review before reuse.
+  board_evidence: SparkFun https://www.sparkfun.com/sparkfun-thing-plus-esp32-wroom-u-fl.html
+    corrects EU in U5 name to UE. Pin 27 IO16 exposed at J4.14. U4 TX to 34, RX to
+    35. 17–22 and 32 open. Ground and P$1–8 map to 39. Transformed thermal centre
+    about (-1.015,-0.929) vs (-1.50,-1.07). Redesign only. Confirm actual order.
+  dimensions: Fig. 9, 18 x 19.2 x 3.2, ±0.15 mm. PCB 0.8. U.FL centre 3.27 from right
+    and 3.07 from top.
+  land_pattern: Fig. 11 and KiCad 14+10+14 at 1.27 and 9 ground squares numbered 39.
+    Check stencil per Fig. 12. Source NARROW uses 16.476 mm row spacing vs 17.50 and
+    1.33 square thermal pads at about 1.83 pitch vs 0.9 at 1.4.
+  marking: ESP32-WROOM-32UE from SparkFun 17381 photograph https://www.sparkfun.com/media/catalog/product/1/7/17381-SparkFun_Thing_Plus_-_ESP32_WROOM__U.FL_-01.jpg
+    . Omit logo, lot, matrix, approvals and memory suffix.
+  model_reference: Fig. 9 reconstructed stepped cover, 38 castellations, underside
+    ground array and coax connector. Connector profile, finishes, shield radii and
+    lettering placement illustrative. No matching UE STEP installed.
+  orientation: External antenna socket upper right. Pin 1 upper left. Shield label
+    upright.
+  package_reference: External antenna UE, 38 edge contacts and divided exposed ground
+    39. Do not substitute the longer 32E PCB antenna module or N16R2.
+electrical:
+  chip: ESP32 dual core up to 240 MHz, 16 MB flash, no PSRAM
+  radio: 2.4 GHz 802.11 b/g/n, Bluetooth Classic and LE, external antenna connector
+  supply: 3.0–3.6 V, at least 500 mA supply capacity
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: RF_Module:ESP32-WROOM-32UE
+  symbol: OOMP_Custom:electronic_module_wifi_espressif_esp32_wroom_32ue_n16
+lcsc_search: ESP32-WROOM-32UE-N16
+manufacturer: Espressif
+manufacturers:
+- manufacturer: Espressif
+  part_number: ESP32-WROOM-32UE-N16
+name_proper: Espressif ESP32-WROOM-32UE-N16 Wi-Fi and Bluetooth module, 16 MB flash,
+  external antenna
+name_readable: Espressif ESP32-WROOM-32UE-N16 Wi-Fi and Bluetooth module, 16 MB flash,
+  external antenna
+name_readable_override: Espressif ESP32-WROOM-32UE-N16 Wi-Fi and Bluetooth module,
+  16 MB flash, external antenna
+name_short: Espressif ESP32-WROOM-32UE-N16 Wi-Fi and Bluetooth module, 16 MB flash,
+  external antenna
+part_number_manufacturer: ESP32-WROOM-32UE-N16
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: IO25
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: IO26
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: IO27
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: IO14
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: IO12
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: GND
+    number: '15'
+    type: power_in
+  pin_16:
+    name: IO13
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: NC
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: NC
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: NC
+    number: '19'
+    type: no_connect
+  pin_2:
+    name: 3V3
+    number: '2'
+    type: power_in
+  pin_20:
+    name: NC
+    number: '20'
+    type: no_connect
+  pin_21:
+    name: NC
+    number: '21'
+    type: no_connect
+  pin_22:
+    name: NC
+    number: '22'
+    type: no_connect
+  pin_23:
+    name: IO15
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: IO2
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: IO0
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: IO4
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: IO16
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: IO17
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: IO5
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: EN
+    number: '3'
+    type: input
+  pin_30:
+    name: IO18
+    number: '30'
+    type: bidirectional
+  pin_31:
+    name: IO19
+    number: '31'
+    type: bidirectional
+  pin_32:
+    name: NC
+    number: '32'
+    type: no_connect
+  pin_33:
+    name: IO21
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: RXD0/IO3
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: TXD0/IO1
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: IO22
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: IO23
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: GND
+    number: '38'
+    type: power_in
+  pin_39:
+    name: GND
+    number: '39'
+    type: power_in
+  pin_4:
+    name: SENSOR_VP
+    number: '4'
+    type: input
+  pin_5:
+    name: SENSOR_VN
+    number: '5'
+    type: input
+  pin_6:
+    name: IO34
+    number: '6'
+    type: input
+  pin_7:
+    name: IO35
+    number: '7'
+    type: input
+  pin_8:
+    name: IO32
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: IO33
+    number: '9'
+    type: bidirectional
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-esp32-wroom-u-fl.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: espressif
+taxonomy_15: esp32_wroom_32ue_n16
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_espressif_esp32_wroom_32ue_n16/working.yaml

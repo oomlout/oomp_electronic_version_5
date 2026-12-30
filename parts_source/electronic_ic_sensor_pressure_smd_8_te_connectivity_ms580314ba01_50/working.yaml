@@ -1,0 +1,110 @@
+category: ic
+category_name: IC
+datasheet_note: Measurement Specialties DA5803-14BA_005, 7 September 2012. Fig. 17
+  p. 14, mounting p. 16. Order MS580314BA01-50 p. 20 via SparkFun. TE C5166455.
+datasheet_url: https://cdn.sparkfun.com/datasheets/Sensors/Weather/ms5803_14ba.pdf
+dimensions_mm:
+  cap_diameter: 5.8
+  height: 2.88
+  length: 6.4
+  width: 6.2
+distributors:
+- key: jlcpcb
+  part_number: C5166455
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C5166455
+drawing_handoff:
+  assembly: Solder every pad, leave NC electrically open and protect port. Confirm
+    O-ring compression separately. Page 20 repeats the same reel code for both feed
+    orientations.
+  board_evidence: Rank 208 SparkFun U1 matches all eight lands including elongated
+    pin 3. NC pad 4 present. PS selects bus and CSB selects address on I²C.
+  dimensions: 6.4 × 6.2 mm, 2.88 mm high. Cap Ø5.80 mm. Base corners cut 0.50 mm.
+    Outer rim chamfer 0.15 mm.
+  land_pattern: Fig. 17 p. 14 rotated to index upper left. 2.25 × 0.90 mm lands except
+    2.80 mm pin 3, 5.35 mm nominal row span. Pitch sequence 1.25, 1.30, 1.25 mm.
+  marking: Fig. 17 shows a pin index at the corner. No fixed text established on C5166455
+    photograph. Include only index. Confirm actual lid and tape orientation.
+  model_reference: Ceramic base, eight castellations, annular steel cap, recessed
+    gel surface. Inside diameter, gel depth, colour and standoff illustrative. Do
+    not dimension a seal from this model.
+  orientation: Top view rotated 180° from Fig. 17 for index upper left. Pin 3 is the
+    elongated contact.
+  package_reference: MS5803-14BA01 ceramic base with pressure port. Tape and reel
+    suffix -50.
+electrical:
+  interface: I²C or SPI modes 0 and 3
+  pressure: 0 to 14 bar
+  resolution: 24-bit ADC
+  supply_voltage: 1.8 to 3.6 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_pressure_smd_8_te_connectivity_ms580314ba01_50
+  symbol: OOMP_Custom:electronic_ic_sensor_pressure_smd_8_te_connectivity_ms580314ba01_50
+lcsc_search: MS580314BA01-50
+manufacturer: TE Connectivity
+manufacturers:
+- manufacturer: TE Connectivity
+  part_number: MS580314BA01-50
+name_proper: TE Connectivity MS580314BA01-50 14 bar digital pressure sensor with stainless
+  cap
+name_readable: TE Connectivity MS580314BA01-50 14 bar digital pressure sensor with
+  stainless cap
+name_readable_override: TE Connectivity MS580314BA01-50 14 bar digital pressure sensor
+  with stainless cap
+name_short: TE Connectivity MS580314BA01-50 14 bar digital pressure sensor with stainless
+  cap
+part_number_jlcpcb: C5166455
+part_number_manufacturer: MS580314BA01-50
+pins:
+  pin_1:
+    name: SCLK
+    number: '1'
+    type: input
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: CSB
+    number: '3'
+    type: input
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: PS
+    number: '6'
+    type: input
+  pin_7:
+    name: SDI/SDA
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: SDO
+    number: '8'
+    type: output
+product_url: https://learn.sparkfun.com/tutorials/ms5803-14ba-pressure-sensor-hookup-guide/all
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: te_connectivity
+taxonomy_15: ms580314ba01_50
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: smd_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_pressure_smd_8_te_connectivity_ms580314ba01_50/working.yaml

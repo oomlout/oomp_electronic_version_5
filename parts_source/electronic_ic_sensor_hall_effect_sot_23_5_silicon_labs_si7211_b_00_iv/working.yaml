@@ -1,5 +1,21 @@
 category: ic
 category_name: IC
+display_render:
+  description: The KiCad SOT-23 model has 2.5 x 3.0 x 1.2 mm bounds; its 2.5 mm lead
+    span differs from the Silicon Labs 2.75 mm nominal drawing. Identity is inferred
+    from the catalogue ID. The source specifies a five-pin footprint, while the specific
+    Silicon Labs data sheet and current product selector specify three pins; a separate
+    Silicon Labs selector guide contradicts them with five pins. Not a verified mechanical
+    model or footprint. 7211 is an illustrative family identifier, not an established
+    production marking; the manufacturer specifies a manufacturing code. Typeface,
+    orientation, placement and variable lot/date details are illustrative.
+  image: data/display_render/render.png
+  license: CC-BY-SA-4.0 with KiCad library exception; see original STEP header
+  marking: '7211'
+  model_credit: 2025 KiCAD
+  model_source: https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/SOT-23.step
+  preview: data/display_render/preview.webp
+  provenance: data/display_render/manifest.json
 distributors: []
 kicad:
   allow_project_fallback: false
@@ -10,6 +26,11 @@ kicad_assembly_note: Schematic only. Soldered analog Hall breakout U1, Si7211-B-
   BOM. Logical VDD, OUT, GND only. Project reused a Si7201 symbol. Confirm analog
   transfer, axis and exact package. The legacy five-pin ID conflicts with the three-pad
   project and current selector.
+label_drawer_overrides:
+  details:
+  - Analog Hall sensor
+  package: ''
+  primary: Si7211-B-00-IV
 lcsc_search: sensor hall effect sot 23 5 silicon labs si7211 b 00 iv ic
 manufacturers: []
 name_proper: Si7211-B-00-IV analog Hall sensor
@@ -185,8 +206,3 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-label_drawer_overrides:
-  package: ''
-  primary: Si7211-B-00-IV
-  details:
-  - Analog Hall sensor

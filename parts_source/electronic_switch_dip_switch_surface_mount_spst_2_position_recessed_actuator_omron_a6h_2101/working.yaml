@@ -1,0 +1,96 @@
+category: switch
+category_name: Switch
+datasheet_note: Omron A117-E1 A6H p1 tube order, p2 rating, dimensions, recommended
+  lands and pole pairs. DigiKey 1811590 photo and Battery Babysitter guide in queue/601_1100/evidence/789.
+datasheet_url: https://components.omron.com/us-en/sites/components.omron.com.us/files/datasheet_pdf/A117-E1.pdf
+dimensions_mm:
+  body_height: 1.45
+  body_length: 4.5
+  foot_length: 0.6
+  height: 1.55
+  length: 6.7
+  pitch: 1.27
+  standoff: 0.1
+  width: 3.77
+distributors: []
+drawing_handoff:
+  assembly: Candidate only. Source 7.40 row centres leave just 0.285 nominal overlap
+    with lead tips on 1.27 long lands. Check solderability or revise pattern before
+    substitution. Confirm process and low-current suitability. Do not wash this unsealed
+    version.
+  board_evidence: SparkFun Battery Babysitter S2 SWCH-13215. EAGLE cites A6H-2101
+    and sealed A6H-2102 as examples. Pads 1 and 2 grounded, 4 EN1 and 3 EN2. Hookup
+    guide confirms closing a switch pulls its enable low. Align by pad 1 and ON edge.
+  dimensions: 4.50 × 3.77 × 1.45 body, 0.10 standoff. Span 6.70, pitch 1.27, lead
+    foot length 0.60. No mechanical tabs.
+  land_pattern: Omron p2 gives 7.40 outside and 4.90 inside, or 6.15 row centres.
+    KiCad A6H-2101 lands 1.25 × 0.76 on 1.27 pitch.
+  marking: ON and position numbers 1 and 2 modelled separately as pale lettering per
+    p1 and DigiKey A6H-2101 photo. Omit small variable characters.
+  model_reference: P2 flat package and photo. KiCad A6H-2101 STEP agrees on plan dimensions.
+    Drawing model includes gull wings, two recesses and printed legends. Slide travel,
+    aperture shape, lead width and bends approximate.
+  orientation: KiCad component side. ON edge at right. Pole 1 is the upper pair 1–4,
+    pole 2 the lower pair 2–3. Both shown off.
+  package_reference: A6H-2101 two poles, flat actuator without tape, tube order. See
+    A117-E1 pp1–2.
+electrical:
+  contact_form: 2 independent latching SPST
+  electrical_life_cycles_min: 1000
+  initial_contact_resistance_max_milliohm: 200
+  minimum_load: 10 µA at 3.5 V DC
+  operating_temperature: −20 to +70 °C
+  rated_load: 25 mA at 24 V DC resistive
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Button_Switch_SMD:SW_DIP_SPSTx02_Slide_Omron_A6H-2101_W6.15mm_P1.27mm
+  symbol: Switch:SW_DIP_x02
+lcsc_search: A6H-2101
+manufacturer: Omron
+manufacturers:
+- manufacturer: Omron
+  part_number: A6H-2101
+name_proper: Omron A6H-2101 half-pitch two-position surface-mount SPST DIP switch,
+  flat actuator
+name_readable: Omron A6H-2101 half-pitch two-position surface-mount SPST DIP switch,
+  flat actuator
+name_readable_override: Omron A6H-2101 half-pitch two-position surface-mount SPST
+  DIP switch, flat actuator
+name_short: Omron A6H-2101 half-pitch two-position surface-mount SPST DIP switch,
+  flat actuator
+part_number_manufacturer: A6H-2101
+pins:
+  pin_1:
+    name: 1OFF
+    number: '1'
+    type: passive
+  pin_2:
+    name: 2OFF
+    number: '2'
+    type: passive
+  pin_3:
+    name: 2ON
+    number: '3'
+    type: passive
+  pin_4:
+    name: 1ON
+    number: '4'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/A6H-2101/1811590
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: omron
+taxonomy_15: a6h_2101
+taxonomy_2: switch
+taxonomy_3: dip_switch
+taxonomy_4: surface_mount
+taxonomy_5: spst_2_position
+taxonomy_6: recessed_actuator
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_switch_dip_switch_surface_mount_spst_2_position_recessed_actuator_omron_a6h_2101/working.yaml

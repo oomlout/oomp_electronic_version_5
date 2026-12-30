@@ -1,0 +1,367 @@
+category: other
+category_name: Other
+datasheet_note: u-blox UBX-17052099 R11 pp. 2, 6–9, 24–26, 29–30, 43–44, 49–51. UBX-17056748
+  R13 pp. 38–39, 42 saved as evidence/859/integration.pdf. SparkFun Thing Plus WRL-20854
+  hookup guide photo.
+datasheet_url: https://cdn.sparkfun.com/assets/a/f/5/e/b/NINA-B3_DataSheet_UBX-17052099.pdf
+dimensions_mm:
+  antenna_cutout_depth: 3.1
+  antenna_cutout_width: 8.0
+  ground_pitch: 1.15
+  height: 2.23
+  inner_pitch: 1.1
+  length: 10.0
+  maximum_height: 2.63
+  outer_pitch: 1.0
+  width: 15.0
+distributors: []
+drawing_handoff:
+  assembly: Review board layers, stencil and edge position. Ground under module except
+    antenna cutout. Extend ground ≥10 mm both sides, keep metal and casing ≥10 mm
+    away. Check radio-sensitive GPIO drive and speed, NFC mode and crystal-specific
+    firmware.
+  board_evidence: Thing Plus U2 IC-16760 all 71 pads match after 180° rotation. 9/10
+    3.3V, 11/15 SWD, 13 open, 31 via FB1 to V_USB, 42/43 SCL/SDA, 54/55 USB +/−, all
+    EGP and EAGP grounded.
+  dimensions: Figures 15–16 and Table 25. 10 × 15 (+0.20/−0.10) × 2.23 (+0.40/−0.20)
+    mm. Shield step and 7.5 square label.
+  land_pattern: Table 25 lands, NSMD +0.05 per side and 1:1 paste per integration
+    p. 42. Apply 8.0 × 3.1 ground cutout centred at (0, 5.95) on board per Fig. 14,
+    tangent to EAGP. Board rule required, no cutout embedded.
+  marking: Photo rotated 180° reads MODEL:NINA-B306 with 00B-00 above. Show NINA-B306
+    and red pin-one dot only. Omit logo, serial matrix, date and lot codes.
+  model_reference: Figs. 15 and 23 plus WRL-20854 photograph. Label position and metal
+    lid approximate. Green antenna traces and passives illustrative only.
+  orientation: Fig. 4 top, PCB antenna down, 1 top left, 13 unused on B306. 56–67
+    EGP and 68–71 EAGP local SparkFun numbers for ground lands. Table 7 default GPIO
+    functions are configurable.
+  package_reference: NINA-B306-00B per 00B-00 on WRL-20854 photo. Exclude cost-reduced
+    01B and locked B316. SparkFun bootloader is board-specific.
+electrical:
+  clock: Internal 32.768 kHz crystal on 00B
+  processor: nRF52840 open CPU, 64 MHz, 1 MB flash and 256 KB RAM
+  radio: Bluetooth 5 LE, 2.4 GHz integral PCB antenna
+  supply_voltage: 1.7–3.6 V, nominal 3.3 V. Tie VCC_IO to VCC.
+  temperature: −40 to +85 °C
+  usb: VBUS 5 V required for USB
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_bluetooth_low_energy_nrf52840_u_blox_nina_b306_00b
+  symbol: OOMP_Custom:electronic_module_bluetooth_low_energy_nrf52840_u_blox_nina_b306_00b
+lcsc_search: NINA-B306-00B
+manufacturer: u-blox
+manufacturers:
+- manufacturer: u-blox
+  part_number: NINA-B306-00B
+name_proper: u-blox NINA-B306-00B nRF52840 Bluetooth LE module with PCB antenna and
+  low-frequency crystal
+name_readable: u-blox NINA-B306-00B nRF52840 Bluetooth LE module with PCB antenna
+  and low-frequency crystal
+name_readable_override: u-blox NINA-B306-00B nRF52840 Bluetooth LE module with PCB
+  antenna and low-frequency crystal
+name_short: u-blox NINA-B306-00B nRF52840 Bluetooth LE module with PCB antenna and
+  low-frequency crystal
+part_number_manufacturer: NINA-B306-00B
+pins:
+  pin_1:
+    name: IO1/P0.13
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: VCC
+    number: '10'
+    type: power_in
+  pin_11:
+    name: SWDCLK
+    number: '11'
+    type: input
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: NC
+    number: '13'
+    type: no_connect
+  pin_14:
+    name: GND
+    number: '14'
+    type: power_in
+  pin_15:
+    name: SWDIO
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: IO16/P0.03
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: IO17/P0.28
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: IO18/P0.02
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: ~{RESET}/P0.18
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: IO2/P0.14
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: IO20/P0.31
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: IO21/P1.12
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: IO22/P1.13
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: IO23/P0.29
+    number: '23'
+    type: bidirectional
+  pin_24:
+    name: IO24/P0.30
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: IO25/P0.04
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: GND
+    number: '26'
+    type: power_in
+  pin_27:
+    name: IO27/P0.05
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: NFC1/IO28/P0.09
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: NFC2/IO29/P0.10
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: IO3/P0.15
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: GND
+    number: '30'
+    type: power_in
+  pin_31:
+    name: VBUS
+    number: '31'
+    type: power_in
+  pin_32:
+    name: TRACE_D2/IO32/P0.11
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: TRACE_D3/IO33/P1.09
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: IO34/P1.08
+    number: '34'
+    type: bidirectional
+  pin_35:
+    name: IO35/P1.01
+    number: '35'
+    type: bidirectional
+  pin_36:
+    name: IO36/P1.02
+    number: '36'
+    type: bidirectional
+  pin_37:
+    name: IO37/P1.03
+    number: '37'
+    type: bidirectional
+  pin_38:
+    name: IO38/P1.10
+    number: '38'
+    type: bidirectional
+  pin_39:
+    name: IO39/P1.11
+    number: '39'
+    type: bidirectional
+  pin_4:
+    name: IO4/P0.16
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: IO40/P1.15
+    number: '40'
+    type: bidirectional
+  pin_41:
+    name: IO41/P1.14
+    number: '41'
+    type: bidirectional
+  pin_42:
+    name: IO42/P0.26
+    number: '42'
+    type: bidirectional
+  pin_43:
+    name: IO43/P0.06
+    number: '43'
+    type: bidirectional
+  pin_44:
+    name: IO44/P0.27
+    number: '44'
+    type: bidirectional
+  pin_45:
+    name: TRACE_CLK/IO45/P0.07
+    number: '45'
+    type: bidirectional
+  pin_46:
+    name: TRACE_D1/IO46/P0.12
+    number: '46'
+    type: bidirectional
+  pin_47:
+    name: QSPI_D3/IO47/P0.23
+    number: '47'
+    type: bidirectional
+  pin_48:
+    name: QSPI_D1/IO48/P0.21
+    number: '48'
+    type: bidirectional
+  pin_49:
+    name: QSPI_D2/IO49/P0.22
+    number: '49'
+    type: bidirectional
+  pin_5:
+    name: IO5/P0.24
+    number: '5'
+    type: bidirectional
+  pin_50:
+    name: QSPI_D0/IO50/P0.20
+    number: '50'
+    type: bidirectional
+  pin_51:
+    name: QSPI_CS/IO51/P0.17
+    number: '51'
+    type: bidirectional
+  pin_52:
+    name: QSPI_CLK/IO52/P0.19
+    number: '52'
+    type: bidirectional
+  pin_53:
+    name: GND
+    number: '53'
+    type: power_in
+  pin_54:
+    name: USB_DP
+    number: '54'
+    type: bidirectional
+  pin_55:
+    name: USB_DM
+    number: '55'
+    type: bidirectional
+  pin_56:
+    name: EGP
+    number: '56'
+    type: power_in
+  pin_57:
+    name: EGP
+    number: '57'
+    type: power_in
+  pin_58:
+    name: EGP
+    number: '58'
+    type: power_in
+  pin_59:
+    name: EGP
+    number: '59'
+    type: power_in
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_60:
+    name: EGP
+    number: '60'
+    type: power_in
+  pin_61:
+    name: EGP
+    number: '61'
+    type: power_in
+  pin_62:
+    name: EGP
+    number: '62'
+    type: power_in
+  pin_63:
+    name: EGP
+    number: '63'
+    type: power_in
+  pin_64:
+    name: EGP
+    number: '64'
+    type: power_in
+  pin_65:
+    name: EGP
+    number: '65'
+    type: power_in
+  pin_66:
+    name: EGP
+    number: '66'
+    type: power_in
+  pin_67:
+    name: EGP
+    number: '67'
+    type: power_in
+  pin_68:
+    name: EAGP
+    number: '68'
+    type: power_in
+  pin_69:
+    name: EAGP
+    number: '69'
+    type: power_in
+  pin_7:
+    name: IO7/P0.25
+    number: '7'
+    type: bidirectional
+  pin_70:
+    name: EAGP
+    number: '70'
+    type: power_in
+  pin_71:
+    name: EAGP
+    number: '71'
+    type: power_in
+  pin_8:
+    name: SWO/TRACE_D0/IO8/P1.00
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: VCC_IO
+    number: '9'
+    type: power_in
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-nina-b306.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: u_blox
+taxonomy_15: nina_b306_00b
+taxonomy_2: module
+taxonomy_3: bluetooth_low_energy
+taxonomy_4: nrf52840
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_bluetooth_low_energy_nrf52840_u_blox_nina_b306_00b/working.yaml

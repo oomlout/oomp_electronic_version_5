@@ -1,0 +1,84 @@
+category: led
+category_name: LED
+datasheet_note: Kingbright DSAF2061 rev V.12B pp. 1–2. Indicator candidate for DIO-13847
+  based on polarity, lens, pitch and panel geometry. No supplier cross-reference established.
+datasheet_url: https://www.kingbrightusa.com/images/catalog/SPEC/WP1503CB-GD.pdf
+dimensions_mm:
+  body_depth: 9.2
+  body_height: 6.0
+  height: 9.5
+  lead_length: 3.5
+  lead_pitch: 2.54
+  lead_setback: 5.75
+  length: 6.0
+  lens_diameter: 5.0
+  lens_projection: 4.0
+  optical_axis_height: 3.0
+  width: 13.2
+distributors: []
+drawing_handoff:
+  assembly: Alternate only. Tip reach from pin line 5.75 + 4.0 = 9.75 vs 5.0 + 4.5
+    = 9.50 mm, optical axis 0.1 lower. Check panel and drive resistor before substitution.
+  board_evidence: RTK EVK and Reference Station D2 share DIO-13847. Left A N$45 to
+    pin 2, right C GND to pin 1. Existing 1 mm drills at 2.54 pitch. Board shows 6.2
+    × 9.4 holder with 3.1 axis.
+  dimensions: 6 × 6 × 9.2 holder. Lens projects 4.0 ±0.3 mm, axis 3 mm above PCB.
+    Leads 0.50 square with 3.5 mm minimum exposed below.
+  land_pattern: P. 1 rotated to emit toward KiCad +Y. Two 0.9 drills on 2.54 centres
+    with 1.60 mm lands. Courtyard includes lens.
+  marking: No fixed legend on Kingbright p. 1 or exact distributor photograph. Keep
+    lens and holder plain.
+  model_reference: Use p. 1 side profile and photo for rear lead channels and green
+    dome. Minimum lead length. Omit tooling marks and internal die.
+  orientation: Looking at lens with leads down, right is cathode 1, left anode 2.
+    Lens faces KiCad +Y.
+  package_reference: Single green GaP emitter, tinted diffuse dome, black UL94 V-0
+    nylon 66 holder.
+electrical:
+  dominant_wavelength: 568 nm typical at 10 mA
+  forward_voltage: 2.0 V typical, 2.4 V maximum at 10 mA
+  intensity: 15 mcd min, 30 mcd typical at 10 mA
+  maximum_dc_current: 25 mA at 25 °C
+  viewing_angle: 30° full angle at half intensity
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_led_5_mm_green_right_angle_diffused_kingbright_wp1503cb_gd
+  symbol: Device:LED
+lcsc_search: 5mm led
+manufacturer: Kingbright
+manufacturers:
+- manufacturer: Kingbright
+  part_number: WP1503CB/GD
+name_proper: Kingbright WP1503CB/GD green diffused 5 mm right-angle LED indicator
+name_readable: Kingbright WP1503CB/GD green diffused 5 mm right-angle LED indicator
+name_readable_override: Kingbright WP1503CB/GD green diffused 5 mm right-angle LED
+  indicator
+name_short: Kingbright WP1503CB/GD green diffused 5 mm right-angle LED indicator
+part_number_manufacturer: WP1503CB/GD
+pins:
+  pin_1:
+    name: K
+    number: '1'
+    type: passive
+  pin_2:
+    name: A
+    number: '2'
+    type: passive
+product_url: https://www.digikey.com/en/products/detail/kingbright/WP1503CB-GD/2704751
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: kingbright
+taxonomy_15: wp1503cb_gd
+taxonomy_2: led
+taxonomy_3: 5_mm
+taxonomy_4: green
+taxonomy_5: right_angle_diffused
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_led_5_mm_green_right_angle_diffused_kingbright_wp1503cb_gd/working.yaml

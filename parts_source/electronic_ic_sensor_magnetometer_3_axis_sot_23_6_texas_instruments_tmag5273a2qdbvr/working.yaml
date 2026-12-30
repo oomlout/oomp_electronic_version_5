@@ -1,0 +1,95 @@
+category: ic
+category_name: IC
+datasheet_note: TI order and marking addendum, 13-Jan-2026 p. 1, reel 3000. Family
+  data reviewed online at https://www.ti.com/document-viewer/TMAG5273/datasheet SLYS045C
+  sections 4, 5.3, 6.3.4. Full sheet including table p. 57 in queue/301_600/evidence/444/family.pdf.
+datasheet_url: https://www.ti.com/ods/sysadd/oa/symlink/tmag5273_oa.pdf
+dimensions_mm:
+  body_width: 1.6
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.8
+  width: 2.9
+distributors: []
+drawing_handoff:
+  assembly: Ground TEST pin 3. Check axis orientation and clearance to magnetic material.
+    A1 has a different range at the same address.
+  board_evidence: Adafruit TMAG5273 A2 IC2. SCL_3V, ground twice, 3.3 V, INT, SDA_3V.
+    Rotated rows 2.6 apart, 1.2 x 0.55 lands. Reel and population unconfirmed.
+  dimensions: Body 1.6 x 2.9 mm, 2.8 lead span, height at DBV maximum 1.45 mm.
+  land_pattern: DBV0006A example 1.1 x 0.6 lands at 2.6 row spacing. KiCad 1.325 x
+    0.6 at 2.275 spacing. Review heel and toe.
+  marking: TI option table 52A2 only. No production characters.
+  model_reference: KiCad SOT-23-6 with height scaled to 1.45. Hall die location not
+    represented.
+  orientation: Top view index by SCL. Letter baseline along long body axis is illustrative.
+  package_reference: TI DBV 6-pin SOT-23. Common package reference SN74LVC2G34DBVR
+    pp. 30–32 DBV0006A. Check latest TMAG-specific drawing before fabrication.
+electrical:
+  finish: Sn
+  interface: I2C address 0x35 at power up
+  moisture: MSL 3
+  range: ±133 or ±266 mT
+  supply: 1.7–3.6 V
+  temperature: -40 to +125 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-6
+  symbol: Sensor_Magnetic:TMAG5273x2QDBV
+lcsc_search: TMAG5273A2QDBVR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TMAG5273A2QDBVR
+name_proper: Texas Instruments TMAG5273A2QDBVR three-axis Hall sensor, ±133 or ±266
+  mT, I2C, SOT-23-6
+name_readable: Texas Instruments TMAG5273A2QDBVR three-axis Hall sensor, ±133 or ±266
+  mT, I2C, SOT-23-6
+name_readable_override: Texas Instruments TMAG5273A2QDBVR three-axis Hall sensor,
+  ±133 or ±266 mT, I2C, SOT-23-6
+name_short: Texas Instruments TMAG5273A2QDBVR three-axis Hall sensor, ±133 or ±266
+  mT, I2C, SOT-23-6
+part_number_manufacturer: TMAG5273A2QDBVR
+pins:
+  pin_1:
+    name: SCL
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: TEST
+    number: '3'
+    type: input
+  pin_4:
+    name: VCC
+    number: '4'
+    type: power_in
+  pin_5:
+    name: ~{INT}
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: SDA
+    number: '6'
+    type: bidirectional
+product_url: https://www.ti.com/product/TMAG5273
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tmag5273a2qdbvr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: magnetometer_3_axis
+taxonomy_5: sot_23_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_magnetometer_3_axis_sot_23_6_texas_instruments_tmag5273a2qdbvr/working.yaml

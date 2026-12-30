@@ -1,0 +1,109 @@
+category: transistor
+category_name: Transistor
+datasheet_note: onsemi FDS6630A-D, Fairchild Rev C1 pp. 2–3. Obsolete per onsemi.
+  Case 751EB Issue A and C236905 photo in queue/601_1100/evidence/894/.
+datasheet_url: https://www.onsemi.com/download/data-sheet/pdf/fds6630a-d.pdf
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  lead_width: 0.42
+  length: 4.9
+  maximum_height: 1.75
+  overall_width_across_leads: 6.0
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C236905
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C236905
+drawing_handoff:
+  assembly: Obsolete order. Confirm drive voltage and switching speed through 10 kΩ.
+    No guaranteed 3.3 V on-resistance. Check copper area and load transient suppression.
+  board_evidence: SparkFun MOSFET Power Controller Q1 SO08 R90 IC-08089. All three
+    sources GND, gate via R1 10 kΩ to TRIG+ with R2 1 MΩ pull-down. All four drains
+    OUT−. Verify footprint rotation on transfer.
+  dimensions: 4.90 ±0.10 × 3.90 ±0.10 mm. Span 6.00 ±0.20. Pitch 1.27. Model at max
+    1.75 height.
+  land_pattern: Case drawing 1.75 × 0.65 at ±2.80 vs KiCad 1.95 × 0.60 at ±2.475.
+    Board 2.2098 × 0.6096 at ±2.6162 with 1.27 pitch. Verify solder fillets.
+  marking: FDS over 6630A from LCSC C236905 with pin 1 lower left. Rotate clockwise.
+    Fixed device marking per p. 2. Omit logo and trace row.
+  model_reference: KiCad narrow SOIC-8. Chamfer, ink and index approximate. No exposed
+    pad.
+  orientation: KiCad pin 1 upper left. Sources 1–3, gate 4, drains 5–8. Rotate case
+    drawing clockwise. Source board package pin 1 lower left before placement rotation.
+  package_reference: onsemi 751EB SOIC8 JEDEC MS-012 variation AA. Page 2 ordering
+    table confirms FDS6630A.
+electrical:
+  drain_current: 6.5 A at 25 °C per note 1a, 40 A pulsed
+  gate_charge: 5 nC typical at VGS 5 V
+  junction_temperature: −55 to +150 °C
+  on_resistance: 38 mΩ maximum at 10 V and 6.5 A. 53 mΩ maximum at 4.5 V and 5.5 A.
+  vds: 30 V maximum
+  vgs: ±20 V maximum
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: Transistor_FET:FDS6630A
+lcsc_search: FDS6630A
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: FDS6630A
+name_proper: onsemi FDS6630A 30 V N-channel PowerTrench MOSFET, SOIC-8
+name_readable: onsemi FDS6630A 30 V N-channel PowerTrench MOSFET, SOIC-8
+name_readable_override: onsemi FDS6630A 30 V N-channel PowerTrench MOSFET, SOIC-8
+name_short: onsemi FDS6630A 30 V N-channel PowerTrench MOSFET, SOIC-8
+part_number_jlcpcb: C236905
+part_number_manufacturer: FDS6630A
+pins:
+  pin_1:
+    name: S
+    number: '1'
+    type: passive
+  pin_2:
+    name: S
+    number: '2'
+    type: passive
+  pin_3:
+    name: S
+    number: '3'
+    type: passive
+  pin_4:
+    name: G
+    number: '4'
+    type: input
+  pin_5:
+    name: D
+    number: '5'
+    type: passive
+  pin_6:
+    name: D
+    number: '6'
+    type: passive
+  pin_7:
+    name: D
+    number: '7'
+    type: passive
+  pin_8:
+    name: D
+    number: '8'
+    type: passive
+product_url: https://www.onsemi.com/products/discrete-power-modules/mosfets/small-signal-mosfets/fds6630a
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: fds6630a
+taxonomy_2: transistor
+taxonomy_3: soic_8
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 30_volt
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_soic_8_mosfet_n_channel_enhancement_mode_30_volt_onsemi_fds6630a/working.yaml

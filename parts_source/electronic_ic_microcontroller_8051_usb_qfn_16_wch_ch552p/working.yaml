@@ -1,0 +1,137 @@
+category: mcu
+category_name: MCU
+datasheet_note: WCH CH552/CH551 manual v1H, CH552P pin assignment pp. 2–4 and QFN16
+  section 19.2 p. 51. C968536 photograph.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8618867652526170112-C968536.pdf
+dimensions_mm:
+  exposed_pad: 1.7
+  height: 0.75
+  lead_pitch: 0.5
+  length: 3
+  width: 3
+distributors:
+- key: jlcpcb
+  part_number: C968536
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C968536
+drawing_handoff:
+  assembly: Check ground pad soldering, V33 decoupling and USB programming method.
+    Firmware is separate.
+  board_evidence: Rank 219 Adafruit QT Py IC1 CH552PP combines device CH552P and variant
+    P. THERMAL grounded, V33 and VCC on 3.3 V, USB D+ and D- at 14 and 15. Original
+    copper 1.8 mm square, 0.60 × 0.28 mm perimeter pads.
+  dimensions: 3 × 3 × 0.75 mm, 1.70 mm square ground contact, 0.5 mm pitch.
+  land_pattern: KiCad 3 mm QFN, 1.7 mm ground pad. Connect pad 17 even though WCH
+    calls it 0.
+  marking: C968536 view 3 reads 552P followed by sample-dependent characters. Keep
+    552P and pin index only. Omit trailing characters, line and WCH logo.
+  model_reference: Section 19.2 lead and thermal dimensions with simplified corners
+    and chamfer toward pin 1.
+  orientation: V33 pin 1 upper left, index at lower left in the reading view.
+  package_reference: CH552P QFN16. WCH pin 0 GND mapped to KiCad exposed pad 17.
+electrical:
+  core: Enhanced E8051 up to 24 MHz
+  interface: USB full-speed device, SPI and UART
+  memory: 16 KB ROM, 256 B iRAM, 1 KB xRAM
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+  symbol: OOMP_Custom:electronic_ic_microcontroller_8051_usb_qfn_16_wch_ch552p
+lcsc_search: CH552P
+manufacturer: WCH
+manufacturers:
+- manufacturer: WCH
+  part_number: CH552P
+name_proper: WCH CH552P 8-bit USB microcontroller, QFN-16
+name_readable: WCH CH552P 8-bit USB microcontroller, QFN-16
+name_readable_override: WCH CH552P 8-bit USB microcontroller, QFN-16
+name_short: WCH CH552P 8-bit USB microcontroller, QFN-16
+part_number_jlcpcb: C968536
+part_number_manufacturer: CH552P
+pins:
+  pin_1:
+    name: V33
+    number: '1'
+    type: power_in
+  pin_10:
+    name: P3.0/RXD
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: P1.1
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: P3.3/INT1
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: P3.4/T0
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: P3.6/UDP
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: P3.7/UDM
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: VCC
+    number: '16'
+    type: power_in
+  pin_17:
+    name: GND
+    number: '17'
+    type: power_in
+  pin_2:
+    name: P1.5/MOSI
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: P1.4/SCS
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: P3.2/INT0
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: P1.6/MISO
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: P1.7/SCK
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: RST
+    number: '7'
+    type: input
+  pin_8:
+    name: P1.0
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: P3.1/TXD
+    number: '9'
+    type: bidirectional
+product_url: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH552P/C968536
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wch
+taxonomy_15: ch552p
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8051_usb
+taxonomy_5: qfn_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_8051_usb_qfn_16_wch_ch552p/working.yaml

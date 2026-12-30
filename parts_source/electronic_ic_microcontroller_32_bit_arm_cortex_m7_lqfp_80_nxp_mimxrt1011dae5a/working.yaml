@@ -1,0 +1,404 @@
+category: mcu
+category_name: MCU
+datasheet_note: NXP IMXRT1010CEC Rev. 0, 09/2019. Order Table 1, operating Table 9,
+  Fig. 35 outline, Tables 51–52 and Fig. 36 pinout. C1575810 image and Adafruit board
+  guide excerpts under queue/601_1100/evidence/702/.
+datasheet_url: https://www.nxp.com/docs/en/data-sheet/IMXRT1010CEC.pdf
+dimensions_mm:
+  body_height: 1.4
+  body_length: 12.0
+  body_width: 12.0
+  height: 1.5
+  length: 14.0
+  max_height: 1.6
+  pitch: 0.5
+  width: 14.0
+distributors:
+- key: jlcpcb
+  part_number: C1575810
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1575810
+drawing_handoff:
+  assembly: Check clock, boot straps, reset timing, rail sequencing, DCDC inductor
+    and cap-only pins. Power ADC rail even when unused per p.17. Confirm silicon revision,
+    flash image and thermal margins at 500 MHz.
+  board_evidence: AirLift and microSD Metro M7 IC2. Guides specify RT1011 500 MHz.
+    Both 80-pad arrays 1.4732 × 0.2794 on 13.462 rows with rounded pitch. Both 17/18/25/39/42
+    and NVCC_GPIO at 3.3 V, 32/33 USB D−/D+, 64–69 external flash. Correct legacy
+    VDD_SNCS_CAP at 26 to VDD_SNVS_CAP. GPIO_AD_14 selects ESP or SD.
+  dimensions: 12 × 12 body, 14 × 14 span. Body 1.35–1.45 plus 0.05–0.15 standoff.
+    1.60 maximum. 20 leads per side at 0.50 pitch.
+  land_pattern: KiCad default LQFP lands 1.475 × 0.25 on 13.375 row span. Neither
+    board has a centre land.
+  marking: LCSC C1575810 top photo. Read MIMXRT1011DAE5A with small corner index below
+    left. Rotate clockwise to put that corner upper left. Omit logo, mask, date, site
+    and lot lines.
+  model_reference: KiCad LQFP-80_12x12mm_P0.5mm at native 14 × 14 × 1.50. Generic
+    body and lead forming. Check index on physical lot.
+  orientation: Pin 1 GPIO_11 upper left in Fig. 36. Counterclockwise top view. Pin
+    20 DCDC_GND, 40 NVCC_PLL, 60 GPIO_AD_00 and 80 GPIO_12.
+  package_reference: LQFP-80 SOT315-2, outline 98ASS23174V rev F, pp.58–63. No EP.
+electrical:
+  boot_rom_kb: 64
+  cpu: Arm Cortex-M7
+  flash: External FlexSPI
+  junction_temperature: 0 to 95 °C
+  maximum_frequency_mhz: 500
+  on_chip_ram_kb: 128
+  supply: DCDC_IN and VDD_HIGH_IN 3.0–3.6 V. VDD_SOC_IN 1.25–1.30 V in overdrive.
+    See Table 9 for rail and lifetime restrictions.
+  usb_vbus_v: 4.40–5.5
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_QFP:LQFP-80_12x12mm_P0.5mm
+  symbol: OOMP_Custom:electronic_ic_microcontroller_32_bit_arm_cortex_m7_lqfp_80_nxp_mimxrt1011dae5a
+lcsc_search: MIMXRT1011DAE5A
+manufacturer: NXP Semiconductors
+manufacturers:
+- manufacturer: NXP Semiconductors
+  part_number: MIMXRT1011DAE5A
+name_proper: NXP MIMXRT1011DAE5A i.MX RT1011 500 MHz Arm Cortex-M7, LQFP-80
+name_readable: NXP MIMXRT1011DAE5A i.MX RT1011 500 MHz Arm Cortex-M7, LQFP-80
+name_readable_override: NXP MIMXRT1011DAE5A i.MX RT1011 500 MHz Arm Cortex-M7, LQFP-80
+name_short: NXP MIMXRT1011DAE5A i.MX RT1011 500 MHz Arm Cortex-M7, LQFP-80
+part_number_jlcpcb: C1575810
+part_number_manufacturer: MIMXRT1011DAE5A
+pins:
+  pin_1:
+    name: GPIO_11
+    number: '1'
+    type: bidirectional
+  pin_10:
+    name: GPIO_03
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: GPIO_02
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: GPIO_01
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: GPIO_00
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: VDD_SOC_IN/DCDC_SENSE
+    number: '14'
+    type: power_in
+  pin_15:
+    name: DCDC_PSWITCH
+    number: '15'
+    type: input
+  pin_16:
+    name: VSS
+    number: '16'
+    type: power_in
+  pin_17:
+    name: DCDC_IN_Q
+    number: '17'
+    type: power_in
+  pin_18:
+    name: DCDC_IN
+    number: '18'
+    type: power_in
+  pin_19:
+    name: DCDC_LP
+    number: '19'
+    type: passive
+  pin_2:
+    name: GPIO_10
+    number: '2'
+    type: bidirectional
+  pin_20:
+    name: DCDC_GND
+    number: '20'
+    type: power_in
+  pin_21:
+    name: ONOFF
+    number: '21'
+    type: input
+  pin_22:
+    name: POR_B
+    number: '22'
+    type: input
+  pin_23:
+    name: TEST_MODE
+    number: '23'
+    type: input
+  pin_24:
+    name: PMIC_ON_REQ
+    number: '24'
+    type: output
+  pin_25:
+    name: VDD_SNVS_IN
+    number: '25'
+    type: power_in
+  pin_26:
+    name: VDD_SNVS_CAP
+    number: '26'
+    type: passive
+  pin_27:
+    name: RTC_XTALI
+    number: '27'
+    type: input
+  pin_28:
+    name: RTC_XTALO
+    number: '28'
+    type: output
+  pin_29:
+    name: USB_OTG1_VBUS
+    number: '29'
+    type: power_in
+  pin_3:
+    name: GPIO_09
+    number: '3'
+    type: bidirectional
+  pin_30:
+    name: VSS
+    number: '30'
+    type: power_in
+  pin_31:
+    name: VDD_USB_CAP
+    number: '31'
+    type: passive
+  pin_32:
+    name: USB_OTG1_DN
+    number: '32'
+    type: bidirectional
+  pin_33:
+    name: USB_OTG1_DP
+    number: '33'
+    type: bidirectional
+  pin_34:
+    name: NGND_KEL0
+    number: '34'
+    type: power_in
+  pin_35:
+    name: VDD_HIGH_CAP
+    number: '35'
+    type: passive
+  pin_36:
+    name: USB_OTG1_CHD_B
+    number: '36'
+    type: passive
+  pin_37:
+    name: XTALI
+    number: '37'
+    type: input
+  pin_38:
+    name: XTALO
+    number: '38'
+    type: output
+  pin_39:
+    name: VDD_HIGH_IN
+    number: '39'
+    type: power_in
+  pin_4:
+    name: GPIO_08
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: NVCC_PLL
+    number: '40'
+    type: passive
+  pin_41:
+    name: VSSA_ADC_3P3/ADC_VREFL
+    number: '41'
+    type: power_in
+  pin_42:
+    name: VDDA_ADC_3P3/ADC_VREFH
+    number: '42'
+    type: power_in
+  pin_43:
+    name: GPIO_AD_14
+    number: '43'
+    type: bidirectional
+  pin_44:
+    name: GPIO_AD_13
+    number: '44'
+    type: bidirectional
+  pin_45:
+    name: GPIO_AD_12
+    number: '45'
+    type: bidirectional
+  pin_46:
+    name: GPIO_AD_11
+    number: '46'
+    type: bidirectional
+  pin_47:
+    name: GPIO_AD_10
+    number: '47'
+    type: bidirectional
+  pin_48:
+    name: GPIO_AD_09
+    number: '48'
+    type: bidirectional
+  pin_49:
+    name: GPIO_AD_08
+    number: '49'
+    type: bidirectional
+  pin_5:
+    name: GPIO_07
+    number: '5'
+    type: bidirectional
+  pin_50:
+    name: NVCC_GPIO
+    number: '50'
+    type: power_in
+  pin_51:
+    name: GPIO_AD_07
+    number: '51'
+    type: bidirectional
+  pin_52:
+    name: GPIO_AD_06
+    number: '52'
+    type: bidirectional
+  pin_53:
+    name: VDD_SOC_IN
+    number: '53'
+    type: power_in
+  pin_54:
+    name: VSS
+    number: '54'
+    type: power_in
+  pin_55:
+    name: GPIO_AD_05
+    number: '55'
+    type: bidirectional
+  pin_56:
+    name: GPIO_AD_04
+    number: '56'
+    type: bidirectional
+  pin_57:
+    name: GPIO_AD_03
+    number: '57'
+    type: bidirectional
+  pin_58:
+    name: GPIO_AD_02
+    number: '58'
+    type: bidirectional
+  pin_59:
+    name: GPIO_AD_01
+    number: '59'
+    type: bidirectional
+  pin_6:
+    name: GPIO_06
+    number: '6'
+    type: bidirectional
+  pin_60:
+    name: GPIO_AD_00
+    number: '60'
+    type: bidirectional
+  pin_61:
+    name: GPIO_SD_13
+    number: '61'
+    type: bidirectional
+  pin_62:
+    name: GPIO_SD_12
+    number: '62'
+    type: bidirectional
+  pin_63:
+    name: NVCC_GPIO
+    number: '63'
+    type: power_in
+  pin_64:
+    name: GPIO_SD_11
+    number: '64'
+    type: bidirectional
+  pin_65:
+    name: GPIO_SD_10
+    number: '65'
+    type: bidirectional
+  pin_66:
+    name: GPIO_SD_09
+    number: '66'
+    type: bidirectional
+  pin_67:
+    name: GPIO_SD_08
+    number: '67'
+    type: bidirectional
+  pin_68:
+    name: GPIO_SD_07
+    number: '68'
+    type: bidirectional
+  pin_69:
+    name: GPIO_SD_06
+    number: '69'
+    type: bidirectional
+  pin_7:
+    name: NVCC_GPIO
+    number: '7'
+    type: power_in
+  pin_70:
+    name: GPIO_SD_05
+    number: '70'
+    type: bidirectional
+  pin_71:
+    name: NVCC_GPIO
+    number: '71'
+    type: power_in
+  pin_72:
+    name: GPIO_SD_04
+    number: '72'
+    type: bidirectional
+  pin_73:
+    name: GPIO_SD_03
+    number: '73'
+    type: bidirectional
+  pin_74:
+    name: GPIO_SD_02
+    number: '74'
+    type: bidirectional
+  pin_75:
+    name: GPIO_SD_01
+    number: '75'
+    type: bidirectional
+  pin_76:
+    name: GPIO_SD_00
+    number: '76'
+    type: bidirectional
+  pin_77:
+    name: VDD_SOC_IN
+    number: '77'
+    type: power_in
+  pin_78:
+    name: VSS
+    number: '78'
+    type: power_in
+  pin_79:
+    name: GPIO_13
+    number: '79'
+    type: bidirectional
+  pin_8:
+    name: GPIO_05
+    number: '8'
+    type: bidirectional
+  pin_80:
+    name: GPIO_12
+    number: '80'
+    type: bidirectional
+  pin_9:
+    name: GPIO_04
+    number: '9'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C1575810.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nxp
+taxonomy_15: mimxrt1011dae5a
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 32_bit_arm_cortex_m7
+taxonomy_5: lqfp_80
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_32_bit_arm_cortex_m7_lqfp_80_nxp_mimxrt1011dae5a/working.yaml

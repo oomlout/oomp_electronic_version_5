@@ -1,0 +1,106 @@
+category: ic
+category_name: IC
+datasheet_note: Microchip DS00001572B pp. 4–5, 7, 46–48, 51, 57 and C1522284. Address
+  option 1 selected. The EAGLE value omits the suffix.
+datasheet_url: https://datasheet.lcsc.com/datasheet/pdf/114f3a6d1af70bfc4dc9229d183eff0c.pdf?productCode=C1522284
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  maximum_height: 1.75
+  overall_width_across_leads: 6.0
+  width: 3.9
+distributors:
+- key: jlcpcb
+  part_number: C1522284
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C1522284
+drawing_handoff:
+  assembly: Verify host address 0x28 before fitting, option 2 uses 0x29. Check solder
+    toe, electrode capacitance and alert load.
+  board_evidence: SparkFun Qwiic slider U2 IC-14356. 1 to R2, D3 and J4 INT. SDA/SCL
+    on 2/3. 4 on 3.3 V, 5 ground. Channels CS1–3 run to S1/J3.
+  dimensions: Body 4.90 × 3.90, 6.00 overall, height 1.75 max. Pitch 1.27.
+  land_pattern: Microchip recommends 1.55 × 0.60 at ±2.70. KiCad 1.95 × 0.60 at ±2.475.
+    SparkFun tight lands 1.20 × 0.60 at ±2.80 after rotation.
+  marking: Fig. 6-5 and C1522284 confirm C2 over D, with 1 lower left. Omit variable
+    revision after D, logo and finish symbol.
+  model_reference: KiCad narrow SOIC-8 at maximum height. Laser tone, index and spacing
+    approximate.
+  orientation: Top, 1 ALERT lower left in Fig. 6-5, rotate clockwise to KiCad 1 upper
+    left. Channels 1–3 on pins 8–6 respectively.
+  package_reference: SN narrow 8-lead plastic SOIC without exposed pad. Do not use
+    AC3 TDFN.
+electrical:
+  alert: Active low open drain
+  inputs: Three analog I/O touch channels, ground unused CS pins
+  interface: SMBus / I²C, 0x28 seven-bit
+  supply_voltage: 3.0 to 5.5 V
+  temperature: 0 to +85 °C per table 2-2
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_capacitive_touch_controller_3_channel_soic_8_microchip_cap1203_1_sn
+lcsc_search: CAP1203-1-SN
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: CAP1203-1-SN
+name_proper: Microchip CAP1203-1-SN three-channel capacitive touch controller, SOIC-8
+name_readable: Microchip CAP1203-1-SN three-channel capacitive touch controller, SOIC-8
+name_readable_override: Microchip CAP1203-1-SN three-channel capacitive touch controller,
+  SOIC-8
+name_short: Microchip CAP1203-1-SN three-channel capacitive touch controller, SOIC-8
+part_number_jlcpcb: C1522284
+part_number_manufacturer: CAP1203-1-SN
+pins:
+  pin_1:
+    name: ~{ALERT}
+    number: '1'
+    type: open_collector
+  pin_2:
+    name: SMDATA
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: SMCLK
+    number: '3'
+    type: input
+  pin_4:
+    name: VDD
+    number: '4'
+    type: power_in
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: CS3
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: CS2
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: CS1
+    number: '8'
+    type: bidirectional
+product_url: https://www.lcsc.com/product-detail/C1522284.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: cap1203_1_sn
+taxonomy_2: ic
+taxonomy_3: capacitive_touch_controller
+taxonomy_4: 3_channel
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_capacitive_touch_controller_3_channel_soic_8_microchip_cap1203_1_sn/working.yaml

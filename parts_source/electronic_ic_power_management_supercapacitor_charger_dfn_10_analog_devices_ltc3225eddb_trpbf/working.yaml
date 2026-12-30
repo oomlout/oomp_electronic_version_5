@@ -1,0 +1,131 @@
+category: power_management
+category_name: Power management
+datasheet_note: Linear Technology 3225fb pp. 2, 5–6, 8 and 12 from Analog Devices.
+  Board LTC3225EDDB. Full reel order and LCYR match C462634. The -1 voltage option
+  carries LFFS.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/3225fb.pdf
+dimensions_mm:
+  exposed_pad_length: 2.39
+  exposed_pad_width: 0.64
+  height: 0.77
+  lead_pitch: 0.5
+  length: 2.98
+  maximum_height: 0.85
+  nominal_body_height: 0.75
+  nominal_length: 3.0
+  width: 2.0
+distributors:
+- key: jlcpcb
+  part_number: C462634
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C462634
+drawing_handoff:
+  assembly: Assembly hold pending review of C5 and C6 rated 1 F 2.7 V each against
+    p. 2 maximum 2.75 V per cell. Confirm effective local VIN bypass above 2.2 µF
+    and JP1 setting. Solder pins 8 and 11 to low impedance ground.
+  board_evidence: Artemis Global Tracker U2. VIN and VSEL at 3.3 V for 5.3 V. C3 1
+    µF across 1–2. CX joins C5 and C6. SHDN D27 with R5 pulldown, PGOOD D28 with R8
+    pullup. JP1 selects R7 30.1 kΩ about 60 mA or R6 12 kΩ about 150 mA.
+  dimensions: Body 3.00 ±0.10 × 2.00 ±0.10. Height 0.75 ±0.05 plus standoff 0–0.05.
+    Pitch 0.50. EP 0.64 × 2.39.
+  land_pattern: Recommended 0.70 × 0.25 on 1.85 rows as KiCad. EP length 2.40 vs drawing
+    2.39. Board lands 0.7112 × 0.254 on 1.8796 rows with rounded Y positions ±0.9906
+    and ±0.508. EP 0.635 × 2.3876.
+  marking: LCYR per p. 2 and C462634 closeup. Rotate label clockwise with pin-one
+    bar at upper left. Omit variable line.
+  model_reference: KiCad DDB-compatible DFN. Measured 2.00 × 2.98 × 0.77 within limits.
+    Body length records model value. Mark position approximate.
+  orientation: Top view pin 1 C+ upper left and pin 10 COUT upper right. EP11 joins
+    GND8.
+  package_reference: DDB package p. 12, top pin map p. 2. Ten edge leads and ground
+    pad 11.
+electrical:
+  charging: Up to 150 mA. Matched capacitors give IOUT in A about 1800 divided by
+    RPROG in ohms.
+  control: SHDN low disables. PGOOD open drain releases near regulation and in shutdown.
+  output: 5.3 V typical with VSEL high, 4.8 V low. Internal feedback balances CX to
+    COUT/2.
+  supply_voltage: VSEL high 3 to 5.5 V, low 2.8 to 5.5 V
+  temperature: −40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:DFN-10-1EP_2x3mm_P0.5mm_EP0.64x2.4mm
+  symbol: OOMP_Custom:electronic_ic_power_management_supercapacitor_charger_dfn_10_analog_devices_ltc3225eddb_trpbf
+lcsc_search: LTC3225EDDB#TRPBF
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: LTC3225EDDB#TRPBF
+name_proper: Analog Devices LTC3225EDDB#TRPBF 150 mA dual supercapacitor charger,
+  DDB DFN-10
+name_readable: Analog Devices LTC3225EDDB#TRPBF 150 mA dual supercapacitor charger,
+  DDB DFN-10
+name_readable_override: Analog Devices LTC3225EDDB#TRPBF 150 mA dual supercapacitor
+  charger, DDB DFN-10
+name_short: Analog Devices LTC3225EDDB#TRPBF 150 mA dual supercapacitor charger, DDB
+  DFN-10
+part_number_jlcpcb: C462634
+part_number_manufacturer: LTC3225EDDB#TRPBF
+pins:
+  pin_1:
+    name: C+
+    number: '1'
+    type: passive
+  pin_10:
+    name: COUT
+    number: '10'
+    type: power_out
+  pin_11:
+    name: GND
+    number: '11'
+    type: power_in
+  pin_2:
+    name: C-
+    number: '2'
+    type: passive
+  pin_3:
+    name: CX
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: ~{SHDN}
+    number: '4'
+    type: input
+  pin_5:
+    name: PGOOD
+    number: '5'
+    type: open_collector
+  pin_6:
+    name: VSEL
+    number: '6'
+    type: input
+  pin_7:
+    name: PROG
+    number: '7'
+    type: passive
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: VIN
+    number: '9'
+    type: power_in
+product_url: https://www.lcsc.com/product-detail/C462634.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: ltc3225eddb_trpbf
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: supercapacitor_charger
+taxonomy_5: dfn_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_supercapacitor_charger_dfn_10_analog_devices_ltc3225eddb_trpbf/working.yaml
