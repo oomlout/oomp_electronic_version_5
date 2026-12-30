@@ -1,6 +1,6 @@
 # Prototyping 170 Point White Color BREADBOARD
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/prototyping/breadboard/170_point/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`7AJDSN`** or the three words **road dial alien**.
 
@@ -23,6 +23,7 @@ Find this part by its short code **`7AJDSN`** or the three words **road dial ali
 | Type | Prototyping |
 | Package / style | breadboard |
 | Nominal size | 46.0 &#x00D7; 35.0 mm |
+
 
 
 
@@ -111,6 +112,8 @@ Find this part by its short code **`7AJDSN`** or the three words **road dial ali
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_prototyping_breadboard_170_point_white_color)
 
 
+
+[Browse this category](../../navigation/electronic/prototyping/breadboard/170_point/README.md)
 
 
 ---

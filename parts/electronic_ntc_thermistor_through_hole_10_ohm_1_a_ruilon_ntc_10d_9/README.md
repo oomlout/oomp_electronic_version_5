@@ -1,6 +1,6 @@
 # Ntc Thermistor NTC 10D-9 THROUGH HOLE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ntc_thermistor/through_hole/10_ohm/1_a/ruilon/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`4XIWDQ`** or the three words **lazy author invest**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`4XIWDQ`** or the three words **lazy author i
 | Type | Ntc Thermistor |
 | Package / style | through hole |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -127,6 +128,8 @@ Find this part by its short code **`4XIWDQ`** or the three words **lazy author i
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ntc_thermistor_through_hole_10_ohm_1_a_ruilon_ntc_10d_9)
 
 
+
+[Browse this category](../../navigation/electronic/ntc_thermistor/through_hole/10_ohm/1_a/ruilon/README.md)
 
 
 ---

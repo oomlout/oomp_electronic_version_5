@@ -1,6 +1,6 @@
 # Photointerrupter ITR8402-A DIP 4
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/photointerrupter/dip_4/everlight/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`7DDHTC`** or the three words **rude goose drink**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`7DDHTC`** or the three words **rude goose dr
 | Type | Photointerrupter |
 | Package / style | dip 4 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -125,6 +126,8 @@ Find this part by its short code **`7DDHTC`** or the three words **rude goose dr
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_photointerrupter_dip_4_everlight_itr8402_a)
 
 
+
+[Browse this category](../../navigation/electronic/photointerrupter/dip_4/everlight/README.md)
 
 
 ---

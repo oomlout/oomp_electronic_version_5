@@ -1,6 +1,6 @@
 # Ntc Thermistor NTC 5D-7 THROUGH HOLE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ntc_thermistor/through_hole/5_ohm/2_a/ruilon/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`4NFXQN`** or the three words **jaguar pet proud**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`4NFXQN`** or the three words **jaguar pet pr
 | Type | Ntc Thermistor |
 | Package / style | through hole |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -127,6 +128,8 @@ Find this part by its short code **`4NFXQN`** or the three words **jaguar pet pr
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ntc_thermistor_through_hole_5_ohm_2_a_ruilon_ntc_5d_7)
 
 
+
+[Browse this category](../../navigation/electronic/ntc_thermistor/through_hole/5_ohm/2_a/ruilon/README.md)
 
 
 ---

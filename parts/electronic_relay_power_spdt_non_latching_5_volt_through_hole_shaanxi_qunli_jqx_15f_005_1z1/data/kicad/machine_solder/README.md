@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_relay_power_spdt_non_latching_5_volt_through_hole_shaanxi_qunli_jqx_15f_005_1z1](electronic_relay_power_spdt_non_latching_5_volt_through_hole_shaanxi_qunli_jqx_15f_005_1z1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_relay_power_spdt_non_latching_5_volt_through_hole_shaanxi_qunli_jqx_15f_005_1z1`. [License](../LICENSE.md).

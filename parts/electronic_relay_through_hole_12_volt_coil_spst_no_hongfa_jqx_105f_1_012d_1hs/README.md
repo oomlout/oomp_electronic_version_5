@@ -1,6 +1,6 @@
 # Relay JQX-105F-1/012D-1HS THROUGH HOLE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spst_no/hongfa/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`76K3YI`** or the three words **retreat mystery nation**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`76K3YI`** or the three words **retreat myste
 | Type | Relay |
 | Package / style | through hole |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -127,6 +128,8 @@ Find this part by its short code **`76K3YI`** or the three words **retreat myste
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_jqx_105f_1_012d_1hs)
 
 
+
+[Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spst_no/hongfa/README.md)
 
 
 ---

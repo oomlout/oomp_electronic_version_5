@@ -1,6 +1,6 @@
 # Relay HFD23/012-1ZS THROUGH HOLE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spdt/hongfa/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`FC9GQO`** or the three words **april gadget boss**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`FC9GQO`** or the three words **april gadget 
 | Type | Relay |
 | Package / style | through hole |
 | Nominal size | 12.5 &#x00D7; 7.5 mm |
+
 
 
 
@@ -134,6 +135,8 @@ Find this part by its short code **`FC9GQO`** or the three words **april gadget 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hfd23_012_1zs)
 
 
+
+[Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spdt/hongfa/README.md)
 
 
 ---

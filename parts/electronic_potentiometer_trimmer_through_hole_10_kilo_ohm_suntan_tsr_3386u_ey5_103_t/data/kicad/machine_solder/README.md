@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_potentiometer_trimmer_through_hole_10_kilo_ohm_suntan_tsr_3386u_ey5_103_t](electronic_potentiometer_trimmer_through_hole_10_kilo_ohm_suntan_tsr_3386u_ey5_103_t.kicad_mod)
+
+Source: `OOMP_Custom:electronic_potentiometer_trimmer_through_hole_10_kilo_ohm_suntan_tsr_3386u_ey5_103_t`. [License](../LICENSE.md).

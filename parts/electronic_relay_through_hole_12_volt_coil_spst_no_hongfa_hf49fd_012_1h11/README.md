@@ -1,6 +1,6 @@
 # Relay HF49FD/012-1H11 THROUGH HOLE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spst_no/hongfa/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`68DN7Z`** or the three words **panic trigger vapor**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`68DN7Z`** or the three words **panic trigger
 | Type | Relay |
 | Package / style | through hole |
 | Nominal size | 20.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -134,6 +135,8 @@ Find this part by its short code **`68DN7Z`** or the three words **panic trigger
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_hf49fd_012_1h11)
 
 
+
+[Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spst_no/hongfa/README.md)
 
 
 ---

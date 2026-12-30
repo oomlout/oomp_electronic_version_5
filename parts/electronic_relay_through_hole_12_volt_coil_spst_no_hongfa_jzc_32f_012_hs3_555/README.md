@@ -1,6 +1,6 @@
 # Relay JZC-32F/012-HS3(555) THROUGH HOLE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spst_no/hongfa/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`4MR5PF`** or the three words **issue retire jacket**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`4MR5PF`** or the three words **issue retire 
 | Type | Relay |
 | Package / style | through hole |
 | Nominal size | 18.4 &#x00D7; 10.2 mm |
+
 
 
 
@@ -134,6 +135,8 @@ Find this part by its short code **`4MR5PF`** or the three words **issue retire 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_jzc_32f_012_hs3_555)
 
 
+
+[Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spst_no/hongfa/README.md)
 
 
 ---

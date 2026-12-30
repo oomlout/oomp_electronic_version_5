@@ -1,6 +1,6 @@
 # Relay JZC-33F/012-HS3&#xFF08;555&#xFF09; THROUGH HOLE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spst_no/hongfa/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`6XXTMK`** or the three words **rapid knock mystery**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6XXTMK`** or the three words **rapid knock m
 | Type | Relay |
 | Package / style | through hole |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -127,6 +128,8 @@ Find this part by its short code **`6XXTMK`** or the three words **rapid knock m
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_relay_through_hole_12_volt_coil_spst_no_hongfa_jzc_33f_012_hs3_555)
 
 
+
+[Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spst_no/hongfa/README.md)
 
 
 ---

@@ -1,6 +1,6 @@
 # Photointerrupter ITR8105 DIP 4
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/photointerrupter/dip_4/everlight/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`51ARIK`** or the three words **library mistake over**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`51ARIK`** or the three words **library mista
 | Type | Photointerrupter |
 | Package / style | dip 4 |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -125,6 +126,8 @@ Find this part by its short code **`51ARIK`** or the three words **library mista
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_photointerrupter_dip_4_everlight_itr8105)
 
 
+
+[Browse this category](../../navigation/electronic/photointerrupter/dip_4/everlight/README.md)
 
 
 ---

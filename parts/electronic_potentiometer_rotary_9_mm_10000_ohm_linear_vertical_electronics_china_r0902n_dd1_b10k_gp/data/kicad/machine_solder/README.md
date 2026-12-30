@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_electronics_china_r0902n_dd1_b10k_gp](electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_electronics_china_r0902n_dd1_b10k_gp.kicad_mod)
+
+Source: `Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical`. [License](../LICENSE.md).

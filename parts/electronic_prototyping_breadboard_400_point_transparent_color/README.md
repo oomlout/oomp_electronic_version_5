@@ -1,6 +1,6 @@
 # Prototyping 400 Point Transparent Color BREADBOARD
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/prototyping/breadboard/400_point/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`99MEBJ`** or the three words **unique bench text**.
 
@@ -23,6 +23,7 @@ Find this part by its short code **`99MEBJ`** or the three words **unique bench 
 | Type | Prototyping |
 | Package / style | breadboard |
 | Nominal size | 82.0 &#x00D7; 55.0 mm |
+
 
 
 
@@ -111,6 +112,8 @@ Find this part by its short code **`99MEBJ`** or the three words **unique bench 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_prototyping_breadboard_400_point_transparent_color)
 
 
+
+[Browse this category](../../navigation/electronic/prototyping/breadboard/400_point/README.md)
 
 
 ---

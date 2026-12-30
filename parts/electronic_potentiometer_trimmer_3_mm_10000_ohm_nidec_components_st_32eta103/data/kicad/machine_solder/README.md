@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_potentiometer_trimmer_3_mm_10000_ohm_nidec_components_st_32eta103](electronic_potentiometer_trimmer_3_mm_10000_ohm_nidec_components_st_32eta103.kicad_mod)
+
+Source: `OOMP_Custom:electronic_potentiometer_trimmer_3_mm_10000_ohm_nidec_components_st_32eta103`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_potentiometer_rotary_16_mm_10000_ohm_linear_horizontal_taiwan_alpha_rv16af_20_20k_b10k_30h4](electronic_potentiometer_rotary_16_mm_10000_ohm_linear_horizontal_taiwan_alpha_rv16af_20_20k_b10k_30h4.kicad_mod)
+
+Source: `OOMP_Custom:electronic_potentiometer_rotary_16_mm_10000_ohm_linear_horizontal_taiwan_alpha_rv16af_20_20k_b10k_30h4`. [License](../LICENSE.md).

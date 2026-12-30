@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_relay_power_spdt_non_latching_5_volt_through_hole_zhejiang_dongya_jzc_11f_05vdc_1z](electronic_relay_power_spdt_non_latching_5_volt_through_hole_zhejiang_dongya_jzc_11f_05vdc_1z.kicad_mod)
+
+Source: `OOMP_Custom:electronic_relay_power_spdt_non_latching_5_volt_through_hole_zhejiang_dongya_jzc_11f_05vdc_1z`. [License](../LICENSE.md).

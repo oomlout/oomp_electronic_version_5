@@ -1,0 +1,201 @@
+# Abracon ASE-16.000MHZ-L-C-T 16 MHz 3.3 V CMOS oscillator, &#x00B1;50 ppm
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/oscillator/3225/surface_mount/4_pin/16_mhz/3_3_volt/cmos/abracon/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`49D90H`** or the three words **honey kingdom define**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Check stock, 10 nF bypass across 2/4, camera load and SJ2 clock selection before fitting.
+- **board evidence** — Rank 968 Adafruit PiCowbell Camera OSC1, 1 and 4 on 3.3V, 2 GND, 3 INT_XCLK to SJ2.3. Original 16MHz 3.3V Oscillator.
+- **dimensions** — 3.2 &#x00D7; 2.5, 1.2 maximum. Pin centres 2.1 &#x00D7; 1.65.
+- **land pattern** — KiCad p.5 lands 1.30 &#x00D7; 1.10 at &#x00B1;1.05, &#x00B1;0.825. Board lands 1.4 &#x00D7; 1.2 at &#x00B1;1.1, &#x00B1;0.8 with compatible orientation.
+- **marking** — Pin 1 dot per p.5. DigiKey illustration is generic. C17413141 placeholder. No confirmed 16 MHz top print, do not copy 24 MHz sibling.
+- **model reference** — Use reviewed ASE 3225 geometry with approximate lid, ceramic and rim finishes. Omit unverified text.
+- **orientation** — Dot bottom left EN, GND lower right, OUT upper right, Vdd upper left.
+- **package reference** — ASE 3.3 V active oscillator. Generic board selection. Not a passive crystal.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Abracon |
+| OOMP ID | `electronic_oscillator_3225_surface_mount_4_pin_16_mhz_3_3_volt_cmos_abracon_ase_16_000mhz_l_c_t` |
+| Type | Oscillator |
+| Package / style | 3225 |
+| Length &#x00D7; width | 3.2 &#x00D7; 2.5 mm |
+| Documented pins | 4 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Enable | High or open runs, low disables to high impedance |
+| Frequency | 16 MHz |
+| Output load | 15 pF CMOS |
+| Stability | &#x00B1;50 ppm |
+| Startup | 2 ms maximum |
+| Supply current | 2.5 mA typical, 7 mA maximum |
+| Supply voltage | 3.135 to 3.465 V |
+| Temperature | &#x2212;40 to +85 &#x00B0;C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Abracon ASE-16.000MHZ-L-C-T 16 MHz 3.3 V CMOS oscillator, &#x00B1;50 ppm A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 1.2 mm |
+| Length | 3.2 mm |
+| Pad Length | 0.9 mm |
+| Pad Width | 0.65 mm |
+| Width | 2.5 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `ASE-16.000MHZ-L-C-T` |
+| JLCPCB | [`C17413141`](https://jlcpcb.com/partdetail/C17413141) |
+| DigiKey | [`535-ASE-16.000MHZ-LC-TTR-ND`](https://www.digikey.com/en/products/result?keywords=535-ASE-16.000MHZ-LC-TTR-ND) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | EN | input |
+| 2 | GND | power_in |
+| 3 | OUT | output |
+| 4 | Vdd | power_in |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+Abracon ASE series 2022-02-18 pp.1&#x2013;3,5. L &#x2212;40 to +85 &#x00B0;C, C &#x00B1;50 ppm, T reel. DigiKey alias ASE-16.000MHZ-LC-T matches LCSC C17413141. DigiKey out of stock at review.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_oscillator_3225_surface_mount_4_pin_16_mhz_3_3_volt_cmos_abracon_ase_16_000mhz_l_c_t)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `oscillator` |
+| 3 | `3225` |
+| 4 | `surface_mount` |
+| 5 | `4_pin` |
+| 6 | `16_mhz` |
+| 7 | `3_3_volt` |
+| 8 | `cmos` |
+| 14 | `abracon` |
+| 15 | `ase_16_000mhz_l_c_t` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_oscillator_3225_surface_mount_4_pin_16_mhz_3_3_volt_cmos_abracon_ase_16_000mhz_l_c_t.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_oscillator_3225_surface_mount_4_pin_16_mhz_3_3_volt_cmos_abracon_ase_16_000mhz_l_c_t.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_oscillator_3225_surface_mount_4_pin_16_mhz_3_3_volt_cmos_abracon_ase_16_000mhz_l_c_t)
+
+
+
+[Browse this category](../../navigation/electronic/oscillator/3225/surface_mount/4_pin/16_mhz/3_3_volt/cmos/abracon/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

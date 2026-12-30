@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_potentiometer_rotary_12_mm_10000_ohm_linear_vertical_dual_panasonic_evj_y81f30b14](electronic_potentiometer_rotary_12_mm_10000_ohm_linear_vertical_dual_panasonic_evj_y81f30b14.kicad_mod)
+
+Source: `OOMP_Custom:electronic_potentiometer_rotary_12_mm_10000_ohm_linear_vertical_dual_panasonic_evj_y81f30b14`. [License](../LICENSE.md).

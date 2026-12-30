@@ -1,6 +1,6 @@
 # Relay HF32F/012-ZS3 THROUGH HOLE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spdt/hongfa/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`1DBEZQ`** or the three words **cart theory season**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`1DBEZQ`** or the three words **cart theory s
 | Type | Relay |
 | Package / style | through hole |
 | Nominal size | 18.4 &#x00D7; 10.2 mm |
+
 
 
 
@@ -134,6 +135,8 @@ Find this part by its short code **`1DBEZQ`** or the three words **cart theory s
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_relay_through_hole_12_volt_coil_spdt_hongfa_hf32f_012_zs3)
 
 
+
+[Browse this category](../../navigation/electronic/relay/through_hole/12_volt_coil/spdt/hongfa/README.md)
 
 
 ---

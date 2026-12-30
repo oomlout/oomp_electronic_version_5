@@ -1,6 +1,6 @@
 # Prototyping 800 Point Transparent Color BREADBOARD
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/prototyping/breadboard/800_point/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`1WUY6J`** or the three words **country coin lift**.
 
@@ -23,6 +23,7 @@ Find this part by its short code **`1WUY6J`** or the three words **country coin 
 | Type | Prototyping |
 | Package / style | breadboard |
 | Nominal size | 165.0 &#x00D7; 55.0 mm |
+
 
 
 
@@ -111,6 +112,8 @@ Find this part by its short code **`1WUY6J`** or the three words **country coin 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_prototyping_breadboard_800_point_transparent_color)
 
 
+
+[Browse this category](../../navigation/electronic/prototyping/breadboard/800_point/README.md)
 
 
 ---

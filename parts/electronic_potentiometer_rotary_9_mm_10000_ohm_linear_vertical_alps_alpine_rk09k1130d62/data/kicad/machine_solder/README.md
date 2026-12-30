@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_alps_alpine_rk09k1130d62](electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_alps_alpine_rk09k1130d62.kicad_mod)
+
+Source: `Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical`. [License](../LICENSE.md).

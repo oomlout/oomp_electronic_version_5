@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_relay_solid_state_spst_no_zero_cross_3_to_15_volt_through_hole_te_connectivity_ssrf_240d25](electronic_relay_solid_state_spst_no_zero_cross_3_to_15_volt_through_hole_te_connectivity_ssrf_240d25.kicad_mod)
+
+Source: `OOMP_Custom:electronic_relay_solid_state_spst_no_zero_cross_3_to_15_volt_through_hole_te_connectivity_ssrf_240d25`. [License](../LICENSE.md).
