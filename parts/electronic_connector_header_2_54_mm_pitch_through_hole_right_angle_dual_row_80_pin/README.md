@@ -1,6 +1,6 @@
 # Connector Header 2.54-2*40PBend
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`9TVQGE`** or the three words **winner jar custom**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`9TVQGE`** or the three words **winner jar cu
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 203.2 &#x00D7; 2.48 mm |
+
 
 
 
@@ -129,6 +130,8 @@ Find this part by its short code **`9TVQGE`** or the three words **winner jar cu
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_dual_row_80_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/2_54_mm_pitch/through_hole/README.md)
 
 
 ---

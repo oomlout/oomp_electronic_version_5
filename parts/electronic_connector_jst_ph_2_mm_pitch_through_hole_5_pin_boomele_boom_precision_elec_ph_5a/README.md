@@ -1,6 +1,6 @@
 # BOOMELE PH 2 mm 5-position vertical header (PH-5A)
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst_ph/2_mm_pitch/through_hole/5_pin/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9RPX4E`** or the three words **whip chief cereal**.
 
@@ -25,6 +25,7 @@ Housing envelope from the distributor drawing. Refer to the drawing for PCB dril
 | Package / style | jst ph |
 | Nominal size | 12.0 &#x00D7; 5.0 mm |
 | Documented pins | 5 |
+
 
 
 
@@ -154,6 +155,8 @@ Housing envelope from the distributor drawing. Refer to the drawing for PCB dril
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_ph_2_mm_pitch_through_hole_5_pin_boomele_boom_precision_elec_ph_5a)
 
 
+
+[Browse this category](../../navigation/electronic/connector/jst_ph/2_mm_pitch/through_hole/5_pin/boomele_boom_precision_elec/README.md)
 
 
 ---

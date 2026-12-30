@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin_shrouded_hanxia_hx_jn2_54_2x8p_zz_h8_9](electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin_shrouded_hanxia_hx_jn2_54_2x8p_zz_h8_9.kicad_mod)
+
+Source: `Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical`. [License](../LICENSE.md).

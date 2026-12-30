@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin_male_samtec_tsw_104_07_g_t](electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin_male_samtec_tsw_104_07_g_t.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin_male_samtec_tsw_104_07_g_t`. [License](../LICENSE.md).

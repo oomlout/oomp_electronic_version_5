@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_mm_pitch_surface_mount_single_row_10_pin_socket_sullins_nppn101bfld_rc](electronic_connector_header_2_mm_pitch_surface_mount_single_row_10_pin_socket_sullins_nppn101bfld_rc.kicad_mod)
+
+Source: `Connector_PinSocket_2.00mm:PinSocket_1x10_P2.00mm_Vertical_SMD_Pin1Left`. [License](../LICENSE.md).

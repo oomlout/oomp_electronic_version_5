@@ -35,6 +35,7 @@ Find this part by its short code **`5Y973N`** or the three words **obtain docume
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

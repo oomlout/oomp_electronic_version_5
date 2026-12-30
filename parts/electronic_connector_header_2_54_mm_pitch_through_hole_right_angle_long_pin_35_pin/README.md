@@ -34,6 +34,7 @@ Find this part by its short code **`4RMN4G`** or the three words **kick kitchen 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

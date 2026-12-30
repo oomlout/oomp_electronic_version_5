@@ -35,6 +35,7 @@ Find this part by its short code **`7GYCZH`** or the three words **satoshi shy y
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

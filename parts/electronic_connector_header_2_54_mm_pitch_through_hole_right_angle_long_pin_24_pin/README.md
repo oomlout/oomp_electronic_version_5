@@ -34,6 +34,7 @@ Find this part by its short code **`7XP76G`** or the three words **slice charge 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

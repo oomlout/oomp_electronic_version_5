@@ -29,6 +29,7 @@ Find this part by its short code **`5L3ECN`** or the three words **monkey entry 
 
 
 
+
 ## Purchasing notes
 
 The board uses a horizontal 2&#x00D7;6 socket at 2.54 mm pitch. Check the female connector, mating direction and pin 1 position before selecting an order code.

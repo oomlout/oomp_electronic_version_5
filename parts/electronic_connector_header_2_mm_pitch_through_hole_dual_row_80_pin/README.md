@@ -1,6 +1,6 @@
 # Connector Header 2.0-2*40PStraight pin
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`1VSZMS`** or the three words **core clown outdoor**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`1VSZMS`** or the three words **core clown ou
 | OOMP ID | `electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin` |
 | Type | Connector |
 | Package / style | header |
+
 
 
 
@@ -120,6 +121,8 @@ Find this part by its short code **`1VSZMS`** or the three words **core clown ou
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/README.md)
 
 
 ---

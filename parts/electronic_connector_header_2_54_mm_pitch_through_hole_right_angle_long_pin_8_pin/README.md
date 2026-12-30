@@ -34,6 +34,7 @@ Find this part by its short code **`47G8BH`** or the three words **hint monster 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

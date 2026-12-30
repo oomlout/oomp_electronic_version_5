@@ -1,6 +1,6 @@
 # Connector Housing Contact XH-T
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/housing_contact/xh_series/phosphor_bronze/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`7F9KMW`** or the three words **salad claim pepper**.
 
@@ -24,6 +24,7 @@ Find this part by its short code **`7F9KMW`** or the three words **salad claim p
 | Type | Connector |
 | Package / style | housing contact |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -126,6 +127,8 @@ Find this part by its short code **`7F9KMW`** or the three words **salad claim p
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_housing_contact_xh_series_phosphor_bronze_boomele_boom_precision_elec_xh_t)
 
 
+
+[Browse this category](../../navigation/electronic/connector/housing_contact/xh_series/phosphor_bronze/boomele_boom_precision_elec/README.md)
 
 
 ---

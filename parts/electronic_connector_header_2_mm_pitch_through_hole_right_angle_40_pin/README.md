@@ -1,6 +1,6 @@
 # Connector Header 2.0-1*40PReverse bent pin
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`8TW07X`** or the three words **time kick vocal**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`8TW07X`** or the three words **time kick voc
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 101.6 &#x00D7; 2.48 mm |
+
 
 
 
@@ -129,6 +130,8 @@ Find this part by its short code **`8TW07X`** or the three words **time kick voc
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_mm_pitch_through_hole_right_angle_40_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/README.md)
 
 
 ---

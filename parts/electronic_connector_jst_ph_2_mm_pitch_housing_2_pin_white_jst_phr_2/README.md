@@ -48,6 +48,7 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 
 
+
 ## Connector details
 
 | Detail | Value |
@@ -69,13 +70,13 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 ## Compatible components
 
 
-- **Contact option:** [JST PH crimp socket 32&#x2013;28 AWG, tin (SPH-004T-P0.5S)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_sph_004t_p0_5s/README.md) &#x2014; quantity 2.
+- **Contact option:** [JST PH crimp socket 32&#x2013;28 AWG, tin (SPH-004T-P0.5S)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_28_to_32_awg_tin_jst_sph_004t_p0_5s/README.md) — quantity 2.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf).
 
-- **Contact option:** [JST PH crimp socket 30&#x2013;24 AWG, tin (SPH-002T-P0.5S)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_30_awg_tin_jst_sph_002t_p0_5s/README.md) &#x2014; quantity 2.
+- **Contact option:** [JST PH crimp socket 30&#x2013;24 AWG, tin (SPH-002T-P0.5S)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_30_awg_tin_jst_sph_002t_p0_5s/README.md) — quantity 2.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf).
 
-- **Contact option:** [JST PH crimp socket 28&#x2013;24 AWG, tin (SPH-002T-P0.5L)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_28_awg_tin_jst_sph_002t_p0_5l/README.md) &#x2014; quantity 2.
+- **Contact option:** [JST PH crimp socket 28&#x2013;24 AWG, tin (SPH-002T-P0.5L)](../electronic_connector_jst_ph_2_mm_pitch_crimp_1_pin_socket_24_to_28_awg_tin_jst_sph_002t_p0_5l/README.md) — quantity 2.
   Quantity fills the active cavities. Select the contact for the wire gauge and insulation diameter. [Manufacturer evidence](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf).
 
 

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_32_pin_female_hong_cheng_hc_pm254_8_5h_2x16pz](electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_32_pin_female_hong_cheng_hc_pm254_8_5h_2x16pz.kicad_mod)
+
+Source: `Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical`. [License](../LICENSE.md).

@@ -29,7 +29,7 @@ Prepared `header_long` for a printed OOBB connector. Pins extend 6.25 mm from bo
 
 Nominal geometry follows the HOAUC drawing HYC-1812011115 supplied by [LCSC C343639](https://www.lcsc.com/product-detail/C343639.html), MPN 1625-1140CNG0S150001. [Local manufacturer datasheet](data/datasheet.pdf) · [LCSC-hosted PDF](https://atta.szlcsc.com/upload/public/pdf/source/20260917/9F655738B2D4F4FC500A9931BECCBD77.pdf).
 
-The drawing specifies 1&#x2013;40 positions, 2.54 mm pitch, 6.25 mm at each end, a 2.5 mm insulator and 15 mm overall pin length. Snap grooves and tip bevels are illustrative where the drawing gives no feature dimensions. The snap grooves remain on the top and bottom of a horizontal strip; vertical models rotate the same geometry.
+The drawing specifies 1–40 positions, 2.54 mm pitch, 6.25 mm at each end, a 2.5 mm insulator and 15 mm overall pin length. Snap grooves and tip bevels are illustrative where the drawing gives no feature dimensions. The snap grooves remain on the top and bottom of a horizontal strip; vertical models rotate the same geometry.
 
 
 
@@ -64,7 +64,7 @@ The prepared header is the starting strip after modification, not an additional 
 Push out pins **1, 6**. Retain pins **2, 3, 4, 5** and keep the plastic strip intact.
 
 
-Count from negative X, the key side for the basic, power and I&#x00B2;C types. Motor variants remove both end contacts symmetrically. Seat the strip across the plate, with one set of 6.25 mm ends facing forward and the equal rear ends inside the socket housing.
+Count from negative X, the key side for the basic, power and I²C types. Motor variants remove both end contacts symmetrically. Seat the strip across the plate, with one set of 6.25 mm ends facing forward and the equal rear ends inside the socket housing.
 
 
 

@@ -1,6 +1,6 @@
 # Connector Header 2.0-2*40PFemale
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/dual_row_80_pin/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`8X0IHX`** or the three words **tonight egg fade**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`8X0IHX`** or the three words **tonight egg f
 | Type | Connector |
 | Package / style | header |
 | Nominal size | 203.2 &#x00D7; 2.48 mm |
+
 
 
 
@@ -131,6 +132,8 @@ Find this part by its short code **`8X0IHX`** or the three words **tonight egg f
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin_boomele_boom_precision_elec_2_0_2_40pfemale)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/dual_row_80_pin/boomele_boom_precision_elec/README.md)
 
 
 ---

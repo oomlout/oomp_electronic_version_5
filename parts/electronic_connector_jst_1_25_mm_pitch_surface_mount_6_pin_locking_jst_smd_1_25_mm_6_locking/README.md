@@ -1,6 +1,6 @@
 # Connector JST 1.25 mm pitch surface-mount 6 pin Locking
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/jst/1_25_mm_pitch/surface_mount/6_pin/locking/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
 
 Find this part by its short code **`6QENMJ`** or the three words **prosper night saddle**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`6QENMJ`** or the three words **prosper night
 | Package / style | jst |
 | Nominal size | 9.5 &#x00D7; 4.5 mm |
 | Documented pins | 6 |
+
 
 
 
@@ -134,6 +135,8 @@ Find this part by its short code **`6QENMJ`** or the three words **prosper night
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_jst_1_25_mm_pitch_surface_mount_6_pin_locking_jst_smd_1_25_mm_6_locking)
 
 
+
+[Browse this category](../../navigation/electronic/connector/jst/1_25_mm_pitch/surface_mount/6_pin/locking/README.md)
 
 
 ---

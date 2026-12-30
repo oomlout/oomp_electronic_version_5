@@ -34,6 +34,7 @@ Find this part by its short code **`5K1DSF`** or the three words **mobile elite 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

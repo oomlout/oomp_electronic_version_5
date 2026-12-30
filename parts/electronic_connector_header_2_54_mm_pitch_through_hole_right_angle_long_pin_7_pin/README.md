@@ -34,6 +34,7 @@ Find this part by its short code **`6LUKEH`** or the three words **power paper s
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

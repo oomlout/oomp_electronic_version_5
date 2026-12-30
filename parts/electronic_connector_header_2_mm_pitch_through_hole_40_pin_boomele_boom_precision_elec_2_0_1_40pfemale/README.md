@@ -1,6 +1,6 @@
 # Connector Header 2.0-1*40PFemale
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/40_pin/boomele_boom_precision_elec/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`6LM7PC`** or the three words **powder ethics leave**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`6LM7PC`** or the three words **powder ethics
 | OOMP ID | `electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale` |
 | Type | Connector |
 | Package / style | header |
+
 
 
 
@@ -122,6 +123,8 @@ Find this part by its short code **`6LM7PC`** or the three words **powder ethics
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_mm_pitch_through_hole_40_pin_boomele_boom_precision_elec_2_0_1_40pfemale)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/40_pin/boomele_boom_precision_elec/README.md)
 
 
 ---

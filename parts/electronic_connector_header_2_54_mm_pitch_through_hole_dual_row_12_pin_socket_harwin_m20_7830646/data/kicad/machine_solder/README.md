@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin_socket_harwin_m20_7830646](electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin_socket_harwin_m20_7830646.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin_socket_harwin_m20_7830646`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_40_pin_tall_female_4ucon_12313](electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_40_pin_tall_female_4ucon_12313.kicad_mod)
+
+Source: `Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical`. [License](../LICENSE.md).

@@ -1,6 +1,6 @@
 # Connector Header 2.0-1*40PStraight Pin Header
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`16YYLE`** or the three words **burden room height**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`16YYLE`** or the three words **burden room h
 | OOMP ID | `electronic_connector_header_2_mm_pitch_through_hole_40_pin` |
 | Type | Connector |
 | Package / style | header |
+
 
 
 
@@ -120,6 +121,8 @@ Find this part by its short code **`16YYLE`** or the three words **burden room h
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_mm_pitch_through_hole_40_pin)
 
 
+
+[Browse this category](../../navigation/electronic/connector/header/2_mm_pitch/through_hole/README.md)
 
 
 ---
