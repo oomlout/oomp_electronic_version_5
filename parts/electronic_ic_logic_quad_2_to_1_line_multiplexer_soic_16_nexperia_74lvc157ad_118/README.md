@@ -7,7 +7,6 @@ Find this part by its short code **`9KMQ1`** or the three words **vocal sign gal
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC157AD,118 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC157AD,118 SOIC 16 studio render](data/display_render/render.png) |

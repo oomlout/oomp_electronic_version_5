@@ -7,7 +7,6 @@ Find this part by its short code **`5748F`** or the three words **lunch ramp voi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 6N139M DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC 6N139M DIP 8 studio render](data/display_render/render.png) |

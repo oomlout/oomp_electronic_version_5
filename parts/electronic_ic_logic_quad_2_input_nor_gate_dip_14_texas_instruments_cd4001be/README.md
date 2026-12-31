@@ -7,7 +7,6 @@ Find this part by its short code **`3ON41`** or the three words **fury hybrid ho
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4001BE DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC CD4001BE DIP 14 studio render](data/display_render/render.png) |

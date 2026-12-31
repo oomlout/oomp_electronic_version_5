@@ -7,7 +7,6 @@ Find this part by its short code **`65E93`** or the three words **outside twenty
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HCT4066D,118 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74HCT4066D,118 SOIC 14 studio render](data/display_render/render.png) |

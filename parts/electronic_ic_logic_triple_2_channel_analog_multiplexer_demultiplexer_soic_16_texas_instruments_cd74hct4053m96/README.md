@@ -7,7 +7,6 @@ Find this part by its short code **`JAIU`** or the three words **asset then next
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74HCT4053M96 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD74HCT4053M96 SOIC 16 studio render](data/display_render/render.png) |

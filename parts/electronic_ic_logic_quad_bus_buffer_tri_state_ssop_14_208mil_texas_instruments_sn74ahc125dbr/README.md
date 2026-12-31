@@ -7,7 +7,6 @@ Find this part by its short code **`3SFIC`** or the three words **gentle aerobic
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74AHC125DBR SSOP 14 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74AHC125DBR SSOP 14 208MIL studio render](data/display_render/render.png) |

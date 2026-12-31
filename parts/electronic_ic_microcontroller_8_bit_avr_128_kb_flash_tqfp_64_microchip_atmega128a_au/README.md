@@ -7,7 +7,6 @@ Find this part by its short code **`4CF1O`** or the three words **hungry sunny a
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC ATMEGA128A-AU TQFP 64 on the millimetre mat](data/display_render/mat.png) | ![IC ATMEGA128A-AU TQFP 64 studio render](data/display_render/render.png) |

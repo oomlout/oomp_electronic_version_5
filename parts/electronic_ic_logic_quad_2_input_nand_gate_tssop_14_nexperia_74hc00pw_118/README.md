@@ -7,7 +7,6 @@ Find this part by its short code **`6YO60`** or the three words **raven plug cou
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC00PW,118 TSSOP 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC00PW,118 TSSOP 14 studio render](data/display_render/render.png) |

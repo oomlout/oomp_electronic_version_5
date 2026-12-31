@@ -7,7 +7,6 @@ Find this part by its short code **`6TVI3`** or the three words **pyramid fictio
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AT89C2051-24PU DIP 20 on the millimetre mat](data/display_render/mat.png) | ![IC AT89C2051-24PU DIP 20 studio render](data/display_render/render.png) |

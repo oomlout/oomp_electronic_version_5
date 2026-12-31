@@ -7,7 +7,6 @@ Find this part by its short code **`49H1T`** or the three words **hood behind fu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC HEF4053BT,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4053BT,653 SOIC 16 studio render](data/display_render/render.png) |

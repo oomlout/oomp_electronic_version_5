@@ -7,7 +7,6 @@ Find this part by its short code **`7F19Z`** or the three words **safe super tri
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC595PW,118 TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC595PW,118 TSSOP 16 studio render](data/display_render/render.png) |

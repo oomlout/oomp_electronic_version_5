@@ -7,7 +7,6 @@ Find this part by its short code **`8JL9T`** or the three words **sustain squeez
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TC7S14FU,LF SOT 353 5 on the millimetre mat](data/display_render/mat.png) | ![IC TC7S14FU,LF SOT 353 5 studio render](data/display_render/render.png) |

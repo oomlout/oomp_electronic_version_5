@@ -7,7 +7,6 @@ Find this part by its short code **`9R5UK`** or the three words **wheat wife che
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 24FC512T-I/SM SOIC 8 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC 24FC512T-I/SM SOIC 8 208MIL studio render](data/display_render/render.png) |

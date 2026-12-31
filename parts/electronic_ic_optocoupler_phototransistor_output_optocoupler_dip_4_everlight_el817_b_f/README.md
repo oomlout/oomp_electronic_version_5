@@ -7,7 +7,6 @@ Find this part by its short code **`9PAI0`** or the three words **weather fashio
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC EL817(B)-F DIP 4 on the millimetre mat](data/display_render/mat.png) | ![IC EL817(B)-F DIP 4 studio render](data/display_render/render.png) |

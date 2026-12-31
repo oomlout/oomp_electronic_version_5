@@ -7,7 +7,6 @@ Find this part by its short code **`240LR`** or the three words **current vacant
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC32DR SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC32DR SOIC 14 studio render](data/display_render/render.png) |

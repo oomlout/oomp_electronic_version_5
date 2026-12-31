@@ -7,7 +7,6 @@ Find this part by its short code **`1J3KA`** or the three words **cheese soft re
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Microcontroller 8 Bit Avr QFN_32_5_MM_X_5_MM on the millimetre mat](data/display_render/mat.png) | ![IC Microcontroller 8 Bit Avr QFN_32_5_MM_X_5_MM studio render](data/display_render/render.png) |

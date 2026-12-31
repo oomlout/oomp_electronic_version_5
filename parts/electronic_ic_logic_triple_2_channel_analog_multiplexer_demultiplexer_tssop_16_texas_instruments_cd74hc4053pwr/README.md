@@ -7,7 +7,6 @@ Find this part by its short code **`7N98K`** or the three words **sentence promo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74HC4053PWR TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD74HC4053PWR TSSOP 16 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`5SUTS`** or the three words **net letter bla
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Microcontroller 8 Bit Avr SOIC_14 on the millimetre mat](data/display_render/mat.png) | ![IC Microcontroller 8 Bit Avr SOIC_14 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`257O1`** or the three words **dad scene gadg
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4053BM96 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD4053BM96 SOIC 16 studio render](data/display_render/render.png) |

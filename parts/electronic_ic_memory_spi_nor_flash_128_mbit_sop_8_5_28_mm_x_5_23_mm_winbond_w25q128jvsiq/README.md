@@ -7,7 +7,6 @@ Find this part by its short code **`4D4N8`** or the three words **hurt tower car
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM on the millimetre mat](data/display_render/mat.png) | ![IC W25Q128JVSIQ SOP 8 5 28 MM X 5 23 MM studio render](data/display_render/render.png) |

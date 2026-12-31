@@ -7,7 +7,6 @@ Find this part by its short code **`4JPCR`** or the three words **innocent flee 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AT25DF321A-SH-T SOIC 8 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC AT25DF321A-SH-T SOIC 8 208MIL studio render](data/display_render/render.png) |

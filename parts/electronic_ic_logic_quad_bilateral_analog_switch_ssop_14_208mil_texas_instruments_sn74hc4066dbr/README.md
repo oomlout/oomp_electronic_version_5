@@ -7,7 +7,6 @@ Find this part by its short code **`9UNWY`** or the three words **wise uncle ref
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC4066DBR SSOP 14 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC4066DBR SSOP 14 208MIL studio render](data/display_render/render.png) |

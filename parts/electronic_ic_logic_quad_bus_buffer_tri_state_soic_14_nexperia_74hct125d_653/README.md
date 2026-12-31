@@ -7,7 +7,6 @@ Find this part by its short code **`A2AN`** or the three words **already extend 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HCT125D,653 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74HCT125D,653 SOIC 14 studio render](data/display_render/render.png) |

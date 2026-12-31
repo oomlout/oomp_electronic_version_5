@@ -7,7 +7,6 @@ Find this part by its short code **`6XNLU`** or the three words **random task or
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AiP74HC595TA16.TR TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC AiP74HC595TA16.TR TSSOP 16 studio render](data/display_render/render.png) |

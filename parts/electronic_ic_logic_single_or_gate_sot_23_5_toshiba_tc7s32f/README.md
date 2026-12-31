@@ -7,7 +7,6 @@ Find this part by its short code **`O0DK`** or the three words **baby satisfy ba
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TC7S32F SOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC TC7S32F SOT 23 5 studio render](data/display_render/render.png) |

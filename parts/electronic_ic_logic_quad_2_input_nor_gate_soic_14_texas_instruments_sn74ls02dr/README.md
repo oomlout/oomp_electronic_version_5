@@ -7,7 +7,6 @@ Find this part by its short code **`8852Q`** or the three words **spot outside r
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74LS02DR SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74LS02DR SOIC 14 studio render](data/display_render/render.png) |

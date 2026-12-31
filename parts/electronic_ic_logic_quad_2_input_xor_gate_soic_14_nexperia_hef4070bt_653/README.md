@@ -7,7 +7,6 @@ Find this part by its short code **`92WID`** or the three words **trim spawn fic
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC HEF4070BT,653 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4070BT,653 SOIC 14 studio render](data/display_render/render.png) |

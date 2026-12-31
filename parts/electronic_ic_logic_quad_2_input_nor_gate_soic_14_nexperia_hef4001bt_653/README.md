@@ -7,7 +7,6 @@ Find this part by its short code **`1JH4K`** or the three words **cherry victory
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC HEF4001BT,653 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4001BT,653 SOIC 14 studio render](data/display_render/render.png) |

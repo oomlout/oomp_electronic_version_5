@@ -7,7 +7,6 @@ Find this part by its short code **`9VO8P`** or the three words **wood profit ex
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC125N DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC125N DIP 14 studio render](data/display_render/render.png) |

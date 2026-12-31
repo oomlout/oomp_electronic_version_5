@@ -7,7 +7,6 @@ Find this part by its short code **`35E5V`** or the three words **expose sort wh
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC161DR SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC161DR SOIC 16 studio render](data/display_render/render.png) |

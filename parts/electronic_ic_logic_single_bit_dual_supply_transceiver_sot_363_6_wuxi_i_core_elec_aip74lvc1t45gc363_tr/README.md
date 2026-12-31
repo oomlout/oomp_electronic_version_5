@@ -7,7 +7,6 @@ Find this part by its short code **`7L6OY`** or the three words **second three o
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AiP74LVC1T45GC363.TR SOT 363 6 on the millimetre mat](data/display_render/mat.png) | ![IC AiP74LVC1T45GC363.TR SOT 363 6 studio render](data/display_render/render.png) |

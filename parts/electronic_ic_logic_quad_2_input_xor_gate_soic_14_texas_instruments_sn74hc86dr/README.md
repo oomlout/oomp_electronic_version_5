@@ -7,7 +7,6 @@ Find this part by its short code **`61PF7`** or the three words **online travel 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC86DR SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC86DR SOIC 14 studio render](data/display_render/render.png) |

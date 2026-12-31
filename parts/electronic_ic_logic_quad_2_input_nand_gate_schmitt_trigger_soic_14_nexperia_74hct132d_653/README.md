@@ -7,7 +7,6 @@ Find this part by its short code **`1NZL2`** or the three words **click poet map
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HCT132D,653 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74HCT132D,653 SOIC 14 studio render](data/display_render/render.png) |

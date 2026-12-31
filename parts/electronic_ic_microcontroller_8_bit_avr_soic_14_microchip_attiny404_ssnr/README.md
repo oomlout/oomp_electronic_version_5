@@ -7,7 +7,6 @@ Find this part by its short code **`8TJV1`** or the three words **tilt mobile en
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Microcontroller 8 Bit Avr SOIC_14 on the millimetre mat](data/display_render/mat.png) | ![IC Microcontroller 8 Bit Avr SOIC_14 studio render](data/display_render/render.png) |

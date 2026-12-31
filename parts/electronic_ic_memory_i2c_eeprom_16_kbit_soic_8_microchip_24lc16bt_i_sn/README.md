@@ -7,7 +7,6 @@ Find this part by its short code **`62E4P`** or the three words **opinion space 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 24LC16BT-I/SN SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC 24LC16BT-I/SN SOIC 8 studio render](data/display_render/render.png) |

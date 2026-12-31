@@ -7,7 +7,6 @@ Find this part by its short code **`1U8O`** or the three words **access kiss cur
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74AHC595D,118 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74AHC595D,118 SOIC 16 studio render](data/display_render/render.png) |

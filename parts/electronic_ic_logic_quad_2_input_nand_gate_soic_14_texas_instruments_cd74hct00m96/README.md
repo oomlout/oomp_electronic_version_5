@@ -7,7 +7,6 @@ Find this part by its short code **`7LDP7`** or the three words **secret wolf ta
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74HCT00M96 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC CD74HCT00M96 SOIC 14 studio render](data/display_render/render.png) |

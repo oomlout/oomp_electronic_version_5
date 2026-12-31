@@ -7,7 +7,6 @@ Find this part by its short code **`5W2TJ`** or the three words **notice surface
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC ATMEGA16A-AU TQFP 44 on the millimetre mat](data/display_render/mat.png) | ![IC ATMEGA16A-AU TQFP 44 studio render](data/display_render/render.png) |

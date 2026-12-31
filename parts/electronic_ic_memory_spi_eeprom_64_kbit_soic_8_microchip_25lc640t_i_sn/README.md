@@ -7,7 +7,6 @@ Find this part by its short code **`9N7DM`** or the three words **warm ignore mo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 25LC640T-I/SN SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC 25LC640T-I/SN SOIC 8 studio render](data/display_render/render.png) |

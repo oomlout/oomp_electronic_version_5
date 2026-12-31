@@ -7,7 +7,6 @@ Find this part by its short code **`77N2Y`** or the three words **rhythm rubber 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC125AD,118 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC125AD,118 SOIC 14 studio render](data/display_render/render.png) |

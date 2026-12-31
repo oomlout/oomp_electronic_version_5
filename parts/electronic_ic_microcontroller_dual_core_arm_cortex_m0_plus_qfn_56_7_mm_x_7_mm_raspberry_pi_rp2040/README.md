@@ -7,7 +7,6 @@ Find this part by its short code **`7NG7J`** or the three words **series shoe tr
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC RP2040 QFN 56 7 MM X 7 MM on the millimetre mat](data/display_render/mat.png) | ![IC RP2040 QFN 56 7 MM X 7 MM studio render](data/display_render/render.png) |

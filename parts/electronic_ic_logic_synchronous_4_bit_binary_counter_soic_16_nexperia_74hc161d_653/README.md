@@ -7,7 +7,6 @@ Find this part by its short code **`8A170`** or the three words **stage good dar
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC161D,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC161D,653 SOIC 16 studio render](data/display_render/render.png) |

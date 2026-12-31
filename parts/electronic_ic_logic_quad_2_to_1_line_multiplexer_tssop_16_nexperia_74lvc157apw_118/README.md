@@ -7,7 +7,6 @@ Find this part by its short code **`2B6Z4`** or the three words **depth spatial 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC157APW,118 TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC157APW,118 TSSOP 16 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`25TUP`** or the three words **danger drink d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74HC4053M96 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD74HC4053M96 SOIC 16 studio render](data/display_render/render.png) |
