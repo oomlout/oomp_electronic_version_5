@@ -1,0 +1,73 @@
+taxonomy_2: sensor
+taxonomy_3: transmissive_optical
+taxonomy_4: 10_mm_gap
+taxonomy_5: through_hole
+taxonomy_14: sharp
+taxonomy_15: gp1a57hrj00f
+name_readable_override: Sharp GP1A57HRJ00F photointerrupter, 10 mm slot
+manufacturer: Sharp
+part_number_manufacturer: GP1A57HRJ00F
+product_url: https://www.digikey.co.uk/en/products/detail/sharp-socle-technology/GP1A57HRJ00F/718287
+datasheet_url: https://global.sharp/products/device/lineup/data/pdf/datasheet/gp1a57hr_e.pdf
+datasheet_note: Sharp D3-A03901FEN, pp. 2–4. GP1A57HRJ00F connection diagram, package outline and ratings.
+kicad:
+  symbol: OOMP_Custom:electronic_sensor_transmissive_optical_10_mm_gap_through_hole_sharp_gp1a57hrj00f
+  machine_solder: OOMP_Custom:electronic_sensor_transmissive_optical_10_mm_gap_through_hole_sharp_gp1a57hrj00f
+pins:
+  pin_1:
+    number: '1'
+    name: A
+    type: passive
+  pin_2:
+    number: '2'
+    name: K
+    type: passive
+  pin_3:
+    number: '3'
+    name: VCC
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VO
+    type: output
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 18.6
+  width: 5.0
+  height: 19.2
+  body_height: 15.2
+  slot_width: 10.0
+  slit_width: 1.8
+  optical_axis_from_top: 2.5
+  lead_pitch: 2.54
+  lead_span: 15.2
+  lead_width: 0.4
+  lead_thickness: 0.45
+  tail_length: 4.0
+  post_length: 1.5
+electrical:
+  supply_voltage: 4.5 to 17 V
+  led_drive: 1.14 V typical at 7 mA, 50 mA absolute maximum. Provide current limiting.
+  output: High when illuminated, low when blocked. 15 kΩ internal pull-up to VCC. Check downstream voltage tolerance.
+  operating_temperature: -25 to +85 °C
+drawing_handoff:
+  package_reference: THROUGH HOLE
+  dimensions: Body 18.6 by 5.0 and 15.2 high with 10 mm gap, 1.80 detector slit and optical axis 2.5 below top.
+    Overall height 19.2 includes 4.0 minimum tails. Optical windows, key details and edge treatment illustrative.
+  orientation: Use the bottom-view mechanical drawing reflected in X. On board top with positive Y down, pin 1 is
+    upper left by small key, 2 below, 3 lower right, 4 inset right, 5 upper right.
+  land_pattern: Pin centres from p. 2. Signal pad 4 inset 1.50 mm. Engineering allowance 0.85 drill and 1.25 copper,
+    0.90 and 1.70 unplated holes for 0.7 and 1.5 keys. Under p. 2 general ±0.20 mm tolerance, a 0.40 × 0.45 lead
+    could reach a 0.885 mm diagonal. Neither nominal peg hole has clearance at maximum peg size.
+    Resolve drill and position tolerances before fabrication. Existing 0.70 plated holes and exact-size
+    key holes are tighter.
+  marking: P. 2 shows GP1A57HR on the side. Keep top clear and omit side engraving and variable date code in the
+    top-surface renderer.
+  model_reference: Body 18.6 by 5.0 and 15.2 high with 10 mm gap, 1.80 detector slit and optical axis 2.5 below
+    top. Overall height 19.2 includes 4.0 minimum tails. Optical windows, key details and edge treatment illustrative.
+  board_evidence: U1 on sparkfun_photo_interrupter_breakout_photo_interrupter_breakout. GP1A57HR five 0.70 plated
+    holes plus 0.70 and 1.50 NPTH locating holes. Emitter pads 1 VCC and 2 N$2, detector 3 VCC, 4 SIG, 5 ground.
+  assembly: Hold assembly. Check LED current limiter, output polarity, slot position and keying.

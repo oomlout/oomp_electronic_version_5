@@ -1,0 +1,285 @@
+category: other
+category_name: Other
+datasheet_note: Microchip RN52 DS70005120A via TME. Tables 1-1 to 1-4 and Figures
+  1-1 to 1-3 pp. 2–6. Keepout p. 13, reflow p. 15 and RN52-I/RM order p. 22.
+datasheet_url: https://www.tme.eu/Document/8f16ce429848962ca369333b24424729/rn52.pdf
+dimensions_mm:
+  antenna_depth: 4.6
+  height: 2.7
+  length: 26
+  pcb_thickness: 0.8
+  side_pitch: 1.2
+  width: 13.5
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check all RF grounds, keepout, audio routing and firmware
+    before selecting the module. Reconcile renumbering, stencil and ground plane exclusion
+    at 21.4. Confirm 31 mm enclosure clearance. One reflow pass only.
+  board_evidence: SparkFun U1 BLUETOOTH-RN-52 has 40 numbered lands and ten ground
+    contacts including RFG1–6. VDD 20 at 3.3 V, USB 11/12, UART 13–16 and PWREN 19.
+    The original SparkFun-RF library has no suffix. Do not map by number. EAGLE signals
+    1–16 become 2–17, 17–24 become 19–26 and 25–40 become 28–43. G1–4 become 1,18,27,44.
+    RFG1–6 become 50–45. AIC0 maps to AIO0. Board side lands are 1.2 long at ±6.6
+    and RF ground lands 1.2 long. Figure 1-2 calls for 1.6 at ±6.75 and 1.0 RF length.
+  dimensions: 13.5 × 26 × 2.7. PCB 0.8 thick, antenna section 4.6. Left and right
+    columns on 1.2 pitch, bottom row centre eight terminals on 1.2 pitch with 1.7
+    end spacing, six RF grounds on 1.4 pitch.
+  land_pattern: Figure 1-2. 44 rectangular 1.6 × 0.8 edge lands, 6 oval 0.8 × 1 RF
+    ground lands. Outer copper exclusion on antenna end begins just beyond side lands.
+    Clear internal layers manually, host ground plane edge at 21.4 from base and 31
+    metal clearance per p. 13.
+  marking: No fixed shield legend verified. Omit text.
+  model_reference: DS70005120A Figure 1-1. Shield corner radii, antenna trace, plating
+    and colours illustrative.
+  orientation: Top view, antenna above. Pin 1 ground at upper left. 18–27 bottom left
+    to right and 28–44 right side bottom to top. RF grounds 45–50 from right to left.
+  package_reference: DS70005120A Figures 1-1 to 1-3 and Figure 2-1.
+electrical:
+  interfaces: UART, USB, PCM, I²S, S/PDIF, differential speaker and microphone
+  pin_notes: Use Table 1-4 AIO0 for pin 4 despite Figure 1-3 AIO3. PCM clock 26 is
+    an output per Direction, §1.1.1 and Figure 1-4 despite I/O type column. LEDs 32–33
+    open drain.
+  profiles: Standard application A2DP/AVRCP/SPP
+  radio: Bluetooth 3.0 Class 2, 2.4–2.48 GHz, 4 dBm
+  supply_voltage_v: 3.0–3.6
+  temperature_c: −40 to +85
+  working_current_ma_typ: 30
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_bluetooth_class_2_audio_microchip_rn52_i_rm
+  symbol: OOMP_Custom:electronic_module_bluetooth_class_2_audio_microchip_rn52_i_rm
+lcsc_search: RN52-I/RM
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: RN52-I/RM
+name_proper: Microchip RN52-I/RM Bluetooth 3.0 Class 2 stereo audio module with PCB
+  antenna
+name_readable: Microchip RN52-I/RM Bluetooth 3.0 Class 2 stereo audio module with
+  PCB antenna
+name_readable_override: Microchip RN52-I/RM Bluetooth 3.0 Class 2 stereo audio module
+  with PCB antenna
+name_short: Microchip RN52-I/RM Bluetooth 3.0 Class 2 stereo audio module with PCB
+  antenna
+part_number_manufacturer: RN52-I/RM
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: GPIO10
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: GPIO9
+    number: '11'
+    type: input
+  pin_12:
+    name: USBD-
+    number: '12'
+    type: bidirectional
+  pin_13:
+    name: USBD+
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: UART_RTS
+    number: '14'
+    type: output
+  pin_15:
+    name: UART_CTS
+    number: '15'
+    type: input
+  pin_16:
+    name: UART_TX
+    number: '16'
+    type: output
+  pin_17:
+    name: UART_RX
+    number: '17'
+    type: input
+  pin_18:
+    name: GND
+    number: '18'
+    type: power_in
+  pin_19:
+    name: GPIO7
+    number: '19'
+    type: bidirectional
+  pin_2:
+    name: GPIO3
+    number: '2'
+    type: input
+  pin_20:
+    name: GPIO6
+    number: '20'
+    type: bidirectional
+  pin_21:
+    name: PWREN
+    number: '21'
+    type: input
+  pin_22:
+    name: VDD
+    number: '22'
+    type: power_in
+  pin_23:
+    name: PCM_IN
+    number: '23'
+    type: input
+  pin_24:
+    name: PCM_OUT
+    number: '24'
+    type: output
+  pin_25:
+    name: PCM_SYNC
+    number: '25'
+    type: output
+  pin_26:
+    name: PCM_CLK
+    number: '26'
+    type: output
+  pin_27:
+    name: GND
+    number: '27'
+    type: power_in
+  pin_28:
+    name: SPI_SS
+    number: '28'
+    type: input
+  pin_29:
+    name: SPI_MISO
+    number: '29'
+    type: output
+  pin_3:
+    name: GPIO2
+    number: '3'
+    type: output
+  pin_30:
+    name: SPI_CLK
+    number: '30'
+    type: input
+  pin_31:
+    name: SPI_MOSI
+    number: '31'
+    type: input
+  pin_32:
+    name: LED1
+    number: '32'
+    type: open_collector
+  pin_33:
+    name: LED0
+    number: '33'
+    type: open_collector
+  pin_34:
+    name: MIC_BIAS
+    number: '34'
+    type: output
+  pin_35:
+    name: MIC_L+
+    number: '35'
+    type: input
+  pin_36:
+    name: MIC_R+
+    number: '36'
+    type: input
+  pin_37:
+    name: MIC_L-
+    number: '37'
+    type: input
+  pin_38:
+    name: MIC_R-
+    number: '38'
+    type: input
+  pin_39:
+    name: AGND
+    number: '39'
+    type: power_in
+  pin_4:
+    name: AIO0
+    number: '4'
+    type: bidirectional
+  pin_40:
+    name: SPK_R-
+    number: '40'
+    type: output
+  pin_41:
+    name: SPK_L-
+    number: '41'
+    type: output
+  pin_42:
+    name: SPK_R+
+    number: '42'
+    type: output
+  pin_43:
+    name: SPK_L+
+    number: '43'
+    type: output
+  pin_44:
+    name: GND
+    number: '44'
+    type: power_in
+  pin_45:
+    name: GND
+    number: '45'
+    type: power_in
+  pin_46:
+    name: GND
+    number: '46'
+    type: power_in
+  pin_47:
+    name: GND
+    number: '47'
+    type: power_in
+  pin_48:
+    name: GND
+    number: '48'
+    type: power_in
+  pin_49:
+    name: GND
+    number: '49'
+    type: power_in
+  pin_5:
+    name: GPIO4
+    number: '5'
+    type: input
+  pin_50:
+    name: GND
+    number: '50'
+    type: power_in
+  pin_6:
+    name: GPIO5
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: GPIO12
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: GPIO13
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: GPIO11
+    number: '9'
+    type: bidirectional
+procurement_notes: RN52-I/RM standard firmware proposed from Table 5-1. Historical
+  board order and firmware unknown.
+product_url: https://www.tme.eu/ng/en/details/rn52-i_rm/iot-wifi-bluetooth-modules/microchip-technology/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: rn52_i_rm
+taxonomy_2: module
+taxonomy_3: bluetooth
+taxonomy_4: class_2
+taxonomy_5: audio
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_bluetooth_class_2_audio_microchip_rn52_i_rm/working.yaml

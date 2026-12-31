@@ -1,0 +1,78 @@
+category: display
+category_name: Display
+dimensions_mm:
+  contact_pitch: 1
+  contact_span: 36
+  estimated_active_height: 56.9
+  estimated_active_width: 42.67
+  estimated_panel_length: 69
+  estimated_panel_width: 49
+  estimated_thickness: 3.2
+  support_pitch: 39
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify panel size, controller, flex, LED limits, bus mode
+    and multiplexed touch before fitting. U$2 grounds NC-labelled 11 and 21. At rank
+    713 the ILI9325 library labels these IMO and IM3, tying 11 high and 21 low. Never
+    assume NC or identical bus configuration.
+  board_evidence: Original schematic describes 2.4 inch JCTTQ2437PS01-T01. Original
+    board and Adafruit 330 photo both show microTouch2v4. Adafruit lists 2.8 inch
+    320 × 240 resistive touch. Flex sticker reads HUA CHUANG, with no legible order.
+    The library name may be stale. Preserve both sources.
+  dimensions: Converted U$2 has 37 rear 3 × 0.6 mm lands on 1 mm pitch plus 4 × 1.5
+    supports at X −0.5, Y ±19.5. Adafruit 330 photo scaled against 50 × 45 mm PCB
+    gives roughly 49 × 69 mm panel. Illustrative 2.8 inch 4:3 active area 42.67 ×
+    56.90 mm, thickness 3.2 and tail projection 9 mm.
+  land_pattern: Original board data via ranked_intake --batch 601_1100 1004 --pads.
+    No production footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1004. Approximate
+    depiction of the 2.8 inch retail assembly. Board pad widths used for illustrative
+    fingers. No production geometry or paper inspection sticker represented.
+  orientation: Converted rear layer 180°. Pin 1 local Y +18, pin 37 at −18. Flex unfolded
+    for illustration. Verify actual contact face and fold.
+  package_reference: Microtouch U$2, rank 1004. https://www.adafruit.com/product/330
+    and reverse photograph https://cdn-shop.adafruit.com/970x728/330-03.jpg. EAGLE
+    LCD371MM library description conflicts with shipped panel size.
+electrical:
+  comparison: Same 37-way pattern as rank 713, different board use. Both CN1 and CN2
+    there ground DB0–7 for 8-bit operation, apply VCC to 11 and use 0.50 × 3 lands.
+    U$2 routes 16 data lines with 11 grounded and uses 0.60 × 3 lands plus supports.
+    Mode-strapped variants may share glass, but a common order is unverified.
+  pinout: 1–4 DB0–3, 5 GND, 6 VCC, 7–10 CS/RS/WR/RD. 12–15 X+/Y+/X−/Y− share DB4/5/14/15.
+    16 LEDA VCC, 17–20 cathodes. 22 DB4, 23–30 labelled DB10–17 but wired DB8–15.
+    31 RESET, 32 VCI, 33 VCC, 34 GND, 35–37 DB5–7.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: tft 2 4 inch 37 pin 1 mm pitch microtouch interface display
+manufacturers: []
+name_proper: Microtouch 37-way 320 × 240 touch display interface (board reference,
+  size disputed)
+name_readable: Microtouch 37-way 320 × 240 touch display interface (board reference,
+  size disputed)
+name_readable_override: Microtouch 37-way 320 × 240 touch display interface (board
+  reference, size disputed)
+name_short: Microtouch 37-way 320 × 240 touch display interface (board reference,
+  size disputed)
+procurement_notes: Keep on hold. The 2.4 inch ID reflects the EAGLE library description,
+  while Adafruit 330 lists a 2.8 inch fitted display. Require installed revision,
+  flex drawing, controller, mode straps and exact order.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 2_4_inch
+taxonomy_5: 37_pin
+taxonomy_6: 1_mm_pitch
+taxonomy_7: microtouch_interface
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_tft_2_4_inch_37_pin_1_mm_pitch_microtouch_interface/working.yaml

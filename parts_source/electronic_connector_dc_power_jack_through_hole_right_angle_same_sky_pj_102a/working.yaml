@@ -1,0 +1,93 @@
+category: connector
+category_name: Connector
+datasheet_note: Same Sky (formerly CUI Devices) PJ-102A 03/11/2025 pp. 1-2. Ratings
+  and product photo p. 1. Dimensions, slot layout, plug and switch p. 2.
+datasheet_url: https://www.sameskydevices.com/product/resource/pj-102a.pdf
+dimensions_mm:
+  axis_height: 6.5
+  body_height: 11
+  body_width: 9
+  centre_pin_diameter: 2
+  height: 14.5
+  insertion_depth: 9.5
+  length: 14.4
+  mating_plug_diameter: 5.5
+  opening_diameter: 6.4
+  tail_length: 3.5
+  width: 9.35
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify round holes, blade and solder fillet clearances,
+    polarity at N$17 and mating plug. Keep switch pin distinct.
+  board_evidence: J1 on adafruit_adafruit_menta_pcb_menta. 2.1MMJACK, package PJ-102A.
+    TIP N$17 and RING GND 5.90 apart. RING_SW isolated at lateral offset 4.70. All
+    holes 3.00 diameter. PJ-102AH is a separate rating.
+  dimensions: Body length 14.40 mm, face 9.00 x 11.00 mm. Centre 6.50 mm above PCB.
+    Tails 3.50 mm below PCB. Display width 9.35 mm includes estimated 0.30 mm thick
+    side tab on 4.70 mm centre.
+  land_pattern: P. 2. PTH slots 1.00 x 1.60 on 6.00 mm centres, third rotated at midpoint
+    +4.70 mm in Y. Housing front 10.70 mm left of 3. Copper sizing is an engineering
+    choice. Original 3 mm round holes and 5.90 mm centres differ.
+  marking: No fixed text visible on p. 1 or specified on p. 2. Omit drawing references
+    and production codes.
+  model_reference: Pp. 1-2. Black PBT housing, nickel centre pin, silver terminals.
+    Approximate cover, rivet, spring profile and terminal thickness. Exact model unavailable
+    in installed KiCad library.
+  orientation: PCB top view with opening at left, terminal 1 right, 2 left and 3 below.
+    Plug insertion opens the 2 to 3 contact. No inherent supply polarity.
+  package_reference: Switched PCB jack. 2.00 mm centre pin, 6.40 mm mouth. Manufacturer
+    shows 5.50 mm OD plug and 9.50 mm insertion depth. Check actual mating bore.
+electrical:
+  centre_pin: Nickel plated copper
+  contact_resistance: 30 milliohms maximum
+  housing: Black PBT UL94V-0
+  input_voltage: 24 V DC
+  life: 5000 cycles
+  operating_temperature: -25 to +85 C
+  rated_current: 2.5 A maximum
+  terminals: Silver plated brass (1,3) and copper alloy (2)
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_102a
+  symbol: Connector:Barrel_Jack_Switch
+lcsc_search: PJ-102A
+manufacturer: Same Sky
+manufacturers:
+- manufacturer: Same Sky
+  part_number: PJ-102A
+name_proper: Same Sky PJ-102A right-angle switched 2.5 A DC power jack
+name_readable: Same Sky PJ-102A right-angle switched 2.5 A DC power jack
+name_readable_override: Same Sky PJ-102A right-angle switched 2.5 A DC power jack
+name_short: Same Sky PJ-102A right-angle switched 2.5 A DC power jack
+part_number_manufacturer: PJ-102A
+pins:
+  pin_1:
+    name: Centre
+    number: '1'
+    type: passive
+  pin_2:
+    name: Sleeve
+    number: '2'
+    type: passive
+  pin_3:
+    name: Sleeve_NC
+    number: '3'
+    type: passive
+product_url: https://www.digikey.co.uk/en/products/detail/same-sky-formerly-cui-devices/PJ-102A/275425
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: same_sky
+taxonomy_15: pj_102a
+taxonomy_2: connector
+taxonomy_3: dc_power_jack
+taxonomy_4: through_hole
+taxonomy_5: right_angle
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_102a/working.yaml

@@ -1,0 +1,36 @@
+id: electronic_switch_rotary_encoder_red_green_push_button_through_hole_top_up_ec12plgrsdvf_d_25k_24_32_07_6h_h
+evidence: Top-Up Industry Corp. EC12PSD-010-2 version A, 25 May 2017, sheet 1. Model EC12PLGRSDVF-D-25K-24-32/07-6H(H).
+  SW02, GR colour table and mounting-side PWB detail. Only the mechanical drawing and terminal circuit apply.
+  The separate electrical sheet linked by the retailer covers a different order. SparkFun BOB-11722 U1 ENCODER_2LEDKIT,
+  underside MR0, alternative to the RGB population on the opposite face. The mounting-side drawing maps 4/3/2/1
+  to SW/+R/+G/GND and SWITCH/RED/GREEN/COMMON, with A/C/B on independent nets A/C/B. The original README calls
+  COM-15140 common anode, conflicting with the schematic and this drawing. Verify actual polarity and fitted
+  order. Viewed from mounting side with Y up, four holes at X -3/-1/1/3, Y 7 (Ø1.0 +0.2/0) and three at X -2.5/0/2.5,
+  Y -7.5 (Ø1.1 +0.2/0). U1 uses Ø1.1 for all seven. Drawing calls for 2.0 × 2.1 mm rectangular openings (+0.1/0)
+  at X ±5.6 (13.2 outside), Y 0 in 1.5 mm PCB. U1 has Ø2.1 round holes at ±5.55. No footprint selected. Check
+  spring clearance and rout corner radii before layout. https://www.electronics123.net/amazon/datasheet/Part_5239_EC12PLGRSDVF-D-25K-24-32___07-6H_H_.pdf
+symbol:
+  reference: SW
+  left:
+  - - '1'
+    - K_COMMON/SW
+    - passive
+  - - '2'
+    - A_GREEN
+    - passive
+  - - '3'
+    - A_RED
+    - passive
+  - - '4'
+    - SW_NO
+    - passive
+  right:
+  - - A
+    - A
+    - passive
+  - - C
+    - ENC_COM
+    - passive
+  - - B
+    - B
+    - passive

@@ -1,0 +1,93 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: h_bridge_motor
+taxonomy_5: to_220_11
+taxonomy_14: texas_instruments
+taxonomy_15: lmd18201t_nopb
+name_readable_override: Texas Instruments LMD18201T/NOPB 3 A motor H-bridge, staggered TO-220-11
+manufacturer: Texas Instruments
+part_number_manufacturer: LMD18201T/NOPB
+product_url: https://www.ti.com/product/LMD18201
+datasheet_url: https://www.ti.com/lit/gpn/LMD18201
+datasheet_note: TI SNVS092D pp. 2–3, 7, 12, 14 and 16. Pin 8 SGND identifies LMD18201 variant, NDJ0011B.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_h_bridge_motor_to_220_11_texas_instruments_lmd18201t_nopb
+  machine_solder: OOMP_Custom:electronic_ic_driver_h_bridge_motor_to_220_11_texas_instruments_lmd18201t_nopb
+pins:
+  pin_1:
+    number: '1'
+    name: BS1
+    type: passive
+  pin_2:
+    number: '2'
+    name: OUT1
+    type: output
+  pin_3:
+    number: '3'
+    name: DIR
+    type: input
+  pin_4:
+    number: '4'
+    name: BRAKE
+    type: input
+  pin_5:
+    number: '5'
+    name: PWM
+    type: input
+  pin_6:
+    number: '6'
+    name: VS
+    type: power_in
+  pin_7:
+    number: '7'
+    name: PGND/SENSE
+    type: power_in
+  pin_8:
+    number: '8'
+    name: SGND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: ~{TF}
+    type: output
+  pin_10:
+    number: '10'
+    name: OUT2
+    type: output
+  pin_11:
+    number: '11'
+    name: BS2
+    type: passive
+dimensions_mm:
+  length: 24.79
+  width: 20.02
+  height: 9.575
+  body_thickness: 4.5
+  lead_pitch: 1.7
+  row_spacing: 5.08
+  mounting_hole_diameter: 3.81
+electrical:
+  input_voltage: 12 to 55 V
+  continuous_current: Up to 3 A with adequate thermal design
+  junction_temperature: -40 to +125 C
+  thermal_flag: Active low at 145 C typical
+  grounding: Tab tied to PGND pin 7. Pin 8 signal return. Keep pin 7 within -1 to +0.5 V relative to pin 8.
+drawing_handoff:
+  package_reference: TO 220 11
+  dimensions: NDJ0011B p. 16. Free body on tab, width 20.02 and thickness 4.50 mm. Overall 24.79 includes 2.79 hole
+    offset and 22.00 to tips. Display height includes staggered leads. Shoulder radii, lead bends and mold relief
+    illustrative.
+  orientation: Front view with tab above, pin 1 left, pin 11 right. Odd pins in forward row as on source. Display
+    rotated 90 degrees CCW.
+  land_pattern: 1.70 mm pitch staggered 5.08 mm, odd pins forward. Max 1.09 by 0.46 lead diagonal 1.19 mm exceeds
+    KiCad 1.00 and legacy 1.10 drills. Custom engineering choice 1.35 mm drill and 2.10 copper. Verify finished
+    fit, trace currents and heatsink.
+  marking: P. 14 order table gives LMD18201T P+. Illustrative placement on front, no trace codes.
+  model_reference: NDJ0011B p. 16. Free body on tab, width 20.02 and thickness 4.50 mm. Overall 24.79 includes 2.79
+    hole offset and 22.00 to tips. Display height includes staggered leads. Shoulder radii, lead bends and mold
+    relief illustrative.
+  board_evidence: U$1 on sparkfun_lmd1820x_breakout_spark_fun_lmd1820x_breakout. LMD1820X TO220 11 leads staggered
+    at 1.70 pitch, 5.08 row spacing. Bootstraps 1/11, outputs 2/10, DIR/BRK/PWM 3/4/5, power 6, PGND 7, SGND 8,
+    thermal flag 9.
+  assembly: Hold assembly. Verify ground partition, thermal tab and driver load. Do not map an alternate current
+    sense pin to SGND.

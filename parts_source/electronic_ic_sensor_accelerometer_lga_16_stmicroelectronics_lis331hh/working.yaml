@@ -1,0 +1,135 @@
+category: ic
+category_name: IC
+datasheet_note: STMicroelectronics preliminary Doc ID 16366 Rev 1, October 2009. Features
+  and tray order p. 1, pin view and functions pp. 7–8, Fig. 12 package p. 35. DigiKey
+  copy linked by KiCad.
+datasheet_url: https://media.digikey.com/pdf/Data%20Sheets/ST%20Microelectronics%20PDFS/LIS331HH.pdf
+dimensions_mm:
+  height: 1.0
+  height_max: 1.0
+  lead_pitch: 0.5
+  length: 3.0
+  width: 3.0
+distributors: []
+drawing_handoff:
+  assembly: Confirm tray or reel and latest datasheet before purchasing. Review stress
+    relief and stencil. Pull CS high for I²C and set SA0. Check scale factor for LIS331HH.
+  board_evidence: SparkFun Triple Axis Accelerometer Breakout U1, SEN-10345. https://github.com/sparkfun/Triple_Axis_Accelerometer_Breakout-LIS331
+    identifies LIS331HH specifically. 1/14/15 VCC, 5/10/12/13/16 ground, 2/3 open,
+    serial bus 4/6/7/8 and interrupt pins 9/11 agree. Distinct from SEN-14480 H3LIS331DL.
+  dimensions: 16-terminal LGA, 3.00 ±0.15 mm square, maximum height 1 mm. Pitch 0.50
+    mm, five terminals per vertical side and three per horizontal side.
+  land_pattern: KiCad LGA-16 lands 0.55 × 0.35 mm on 1.225 mm offsets. Board 0.70
+    × 0.28 at 1.40. Review overlap and paste before assembly.
+  marking: Show Fig. 12 pin 1 marker only. Do not transfer H3D3 text from H3LIS331DL.
+  model_reference: Reuse KiCad 3 × 3 LGA-16 3 × 5 perimeter model at 1.00 mm maximum
+    thickness, scaling native height from 1.025 mm. Index and terminal finishes illustrative.
+  orientation: Top view with pin 1 mark upper left. Pin 10 reserved tied low and pin
+    15 reserved tied high. Pin 7 is an address input in I²C mode and data output for
+    four-wire SPI. KiCad models pin 7 as output.
+  package_reference: STMicroelectronics preliminary Doc ID 16366 Rev 1, October 2009.
+    Features and tray order p. 1, pin view and functions pp. 7–8, Fig. 12 package
+    p. 35. DigiKey copy linked by KiCad.
+electrical:
+  interface: I²C or SPI
+  operating_temperature: −40 to +85 °C
+  output_rate: 0.5 Hz to 1 kHz
+  range: ±6, ±12 or ±24 g
+  supply_voltage: 2.16 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y
+  symbol: Sensor_Motion:LIS331HH
+lcsc_search: LIS331HH
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: LIS331HH
+name_proper: STMicroelectronics LIS331HH 3-axis high-g accelerometer, LGA-16
+name_readable: STMicroelectronics LIS331HH 3-axis high-g accelerometer, LGA-16
+name_readable_override: STMicroelectronics LIS331HH 3-axis high-g accelerometer, LGA-16
+name_short: STMicroelectronics LIS331HH 3-axis high-g accelerometer, LGA-16
+part_number_manufacturer: LIS331HH
+pins:
+  pin_1:
+    name: Vdd_IO
+    number: '1'
+    type: power_in
+  pin_10:
+    name: RES_GND
+    number: '10'
+    type: passive
+  pin_11:
+    name: INT1
+    number: '11'
+    type: output
+  pin_12:
+    name: GND
+    number: '12'
+    type: passive
+  pin_13:
+    name: GND
+    number: '13'
+    type: passive
+  pin_14:
+    name: Vdd
+    number: '14'
+    type: power_in
+  pin_15:
+    name: RES_VDD
+    number: '15'
+    type: passive
+  pin_16:
+    name: GND
+    number: '16'
+    type: passive
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: SCL/SPC
+    number: '4'
+    type: input
+  pin_5:
+    name: GND
+    number: '5'
+    type: power_in
+  pin_6:
+    name: SDA/SDI/SDO
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: SA0/SDO
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: ~{CS}
+    number: '8'
+    type: input
+  pin_9:
+    name: INT2
+    number: '9'
+    type: output
+product_url: https://github.com/sparkfun/Triple_Axis_Accelerometer_Breakout-LIS331
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: lis331hh
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: lga_16
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_accelerometer_lga_16_stmicroelectronics_lis331hh/working.yaml

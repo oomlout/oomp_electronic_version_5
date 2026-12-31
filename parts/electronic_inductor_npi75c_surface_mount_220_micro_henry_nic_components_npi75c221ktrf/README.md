@@ -1,0 +1,192 @@
+# NIC Components NPI75C221KTRF 220 &#x00B5;H 490 mA unshielded power inductor
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/inductor/npi75c/surface_mount/220_micro_henry/nic_components/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`1PGFWP`** or the three words **cloth advance celery**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Before fitting verify converter peak and RMS current with the 0.49 A combined limit, DCR drop and 5.5 mm maximum height. Verify reflow process against p. 1. Selection does not establish original purchasing history.
+- **board evidence** — SparkFun Color LCD Shield L1 R180, NPI75C 220uH. Converted board has pads 1 N$13 and 2 N$15 in the MC34063 backlight converter and 7.8 &#x00D7; 7.0 body. Exact land dimensions and pitch match p. 1. Binary original contains NPI75C library text but no explicit supplier order.
+- **dimensions** — Case NPI75C, 7.80 &#x00B1;0.30 &#x00D7; 7.00 &#x00B1;0.30 &#x00D7; 5.00 &#x00B1;0.50 mm. Low-profile drum core with flats and notches.
+- **land pattern** — NIC p. 1 dimensions G 2.0, H 7.5, I 3.0 mm. Two 3.0 &#x00D7; 7.5 mm pads at &#x00B1;2.5 mm, overall span 8.0 mm. Custom copper retains source area. The KiCad Sumida CR75 pattern has shorter 5.5 mm lands.
+- **marking** — The p. 1 family example shows 150. The code 221 is in the 220 &#x00B5;H order number but no exact top legend is established. Omit lettering.
+- **model reference** — NIC p. 1 nominal outline, open winding and opposing notches. Wire courses, contact contours, finish and local subdimensions illustrative.
+- **orientation** — Top view as drawn on p. 1, lands left and right. Assign 1 left and 2 right for PCB reference only. Nonpolar.
+- **package reference** — NIC Components NPI__C series via Datasheet Archive, PDF p. 1 (catalogue p. 53) package, code and land dimensions, p. 6 (58) case 75 electrical table, p. 10 (116) current definition.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | NIC Components |
+| OOMP ID | `electronic_inductor_npi75c_surface_mount_220_micro_henry_nic_components_npi75c221ktrf` |
+| Type | Inductor |
+| Package / style | npi75c |
+| Length &#x00D7; width | 7.8 &#x00D7; 7.0 mm |
+| Documented pins | 2 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Dc resistance | 0.96 &#x03A9; listed |
+| Inductance | 220 &#x00B5;H &#x00B1;10% at 1 kHz |
+| Operating temperature | &#x2212;40 to +105 &#x00B0;C |
+| Rated current | 0.49 A combined Isat/Irms rating. Limits are 30% inductance loss and 40 &#x00B0;C rise. No separate higher current rating claimed. |
+| Termination | 100% tin, RoHS. Tape and reel. |
+
+
+
+
+
+## Engineering drawings
+
+
+[![NIC Components NPI75C221KTRF 220 &#x00B5;H 490 mA unshielded power inductor A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 5.0 mm |
+| Length | 7.8 mm |
+| Maximum Height | 5.5 mm |
+| Maximum Length | 8.1 mm |
+| Maximum Width | 7.3 mm |
+| Width | 7.0 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `NPI75C221KTRF` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | L1 | passive |
+| 2 | L2 | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.futureelectronics.com/p/passives--inductors--power-inductors/npi75c221ktrf-nic-components-1098417)
+
+
+
+NIC Components NPI__C series via Datasheet Archive, PDF p. 1 (catalogue p. 53) package, code and land dimensions, p. 6 (58) case 75 electrical table, p. 10 (116) current definition.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_inductor_npi75c_surface_mount_220_micro_henry_nic_components_npi75c221ktrf)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `inductor` |
+| 3 | `npi75c` |
+| 4 | `surface_mount` |
+| 5 | `220_micro_henry` |
+| 14 | `nic_components` |
+| 15 | `npi75c221ktrf` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_inductor_npi75c_surface_mount_220_micro_henry_nic_components_npi75c221ktrf.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_inductor_npi75c_surface_mount_220_micro_henry_nic_components_npi75c221ktrf.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_npi75c_surface_mount_220_micro_henry_nic_components_npi75c221ktrf)
+
+
+
+[Browse this category](../../navigation/electronic/inductor/npi75c/surface_mount/220_micro_henry/nic_components/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -1,0 +1,256 @@
+id: electronic_module_wifi_atmel_atwinc1500_mr210pa
+evidence: Atmel-42376C, March 2015. Table 1-1 on p. 5 confirms order ATWINC1500-MR210PA. Pinout pp. 7–8, outline
+  p. 9, rails and 4 Mbit flash p. 10, SPI p. 15, power sequence p. 18, land pattern and RF placement pp. 21–22.
+  Atmel p. 21, top view. 28 lands 0.80 × 1.90 on 1.016 pitch with gaps. J1–9 along bottom, J10–19 across top
+  and J20–28 on left. No central land shown. CAD keepout covers only the outer copper layers under the module.
+  Extend the metal-free area on the host PCB before layout release. Centre a 22 mm metal-free span along the
+  host board edge under the antenna on every layer, 5 mm deep plus any module setback. Keep the antenna over
+  1.5 mm PCB near the edge. Avoid overhang, shields, metal objects and nearby RF noise sources.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - GPIO_18
+    - bidirectional
+  - - 2
+    - I2C_SCL_DBG
+    - bidirectional
+  - - 3
+    - I2C_SDA_DBG
+    - bidirectional
+  - - 4
+    - RESET_N
+    - input
+  - - 5
+    - NC
+    - no_connect
+  - - 6
+    - NC
+    - no_connect
+  - - 7
+    - NC
+    - no_connect
+  - - 8
+    - NC
+    - no_connect
+  - - 9
+    - GND_1
+    - power_in
+  - - 10
+    - SPI_CFG
+    - input
+  - - 11
+    - WAKE
+    - input
+  - - 12
+    - GND_2
+    - power_in
+  - - 13
+    - IRQN
+    - output
+  - - 14
+    - UART_TXD
+    - output
+  right:
+  - - 15
+    - SPI_RXD/MOSI
+    - input
+  - - 16
+    - SPI_SSN
+    - input
+  - - 17
+    - SPI_TXD/MISO
+    - output
+  - - 18
+    - SPI_SCK
+    - input
+  - - 19
+    - UART_RXD
+    - input
+  - - 20
+    - VBATT
+    - power_in
+  - - 21
+    - GPIO_1
+    - input
+  - - 22
+    - CHIP_EN
+    - input
+  - - 23
+    - VDDIO
+    - power_in
+  - - 24
+    - 1P3V_TP
+    - no_connect
+  - - 25
+    - NC
+    - no_connect
+  - - 26
+    - GPIO_15
+    - bidirectional
+  - - 27
+    - GPIO_16
+    - bidirectional
+  - - 28
+    - GND_3
+    - power_in
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 21.72
+  - 14.73
+  pads:
+  - - 1
+    - -8.19
+    - 7.365
+    - 0.8
+    - 1.9
+  - - 2
+    - -7.174
+    - 7.365
+    - 0.8
+    - 1.9
+  - - 3
+    - -6.158
+    - 7.365
+    - 0.8
+    - 1.9
+  - - 4
+    - -5.142
+    - 7.365
+    - 0.8
+    - 1.9
+  - - 5
+    - -1.078
+    - 7.365
+    - 0.8
+    - 1.9
+  - - 6
+    - 0.954
+    - 7.365
+    - 0.8
+    - 1.9
+  - - 7
+    - 1.97
+    - 7.365
+    - 0.8
+    - 1.9
+  - - 8
+    - 2.986
+    - 7.365
+    - 0.8
+    - 1.9
+  - - 9
+    - 4.002
+    - 7.365
+    - 0.8
+    - 1.9
+  - - 10
+    - 1.964
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 11
+    - 0.948
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 12
+    - -0.068
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 13
+    - -1.084
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 14
+    - -2.1
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 15
+    - -3.116
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 16
+    - -4.132
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 17
+    - -5.148
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 18
+    - -6.164
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 19
+    - -7.18
+    - -7.365
+    - 0.8
+    - 1.9
+  - - 20
+    - -10.86
+    - -5.465
+    - 1.9
+    - 0.8
+  - - 21
+    - -10.86
+    - -2.417
+    - 1.9
+    - 0.8
+  - - 22
+    - -10.86
+    - -1.401
+    - 1.9
+    - 0.8
+  - - 23
+    - -10.86
+    - -0.385
+    - 1.9
+    - 0.8
+  - - 24
+    - -10.86
+    - 0.631
+    - 1.9
+    - 0.8
+  - - 25
+    - -10.86
+    - 1.647
+    - 1.9
+    - 0.8
+  - - 26
+    - -10.86
+    - 2.663
+    - 1.9
+    - 0.8
+  - - 27
+    - -10.86
+    - 3.679
+    - 1.9
+    - 0.8
+  - - 28
+    - -10.86
+    - 4.695
+    - 1.9
+    - 0.8
+  margin: 0.35
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -8.19
+    - 5.92
+    - 0.4
+  outer_copper_keepout:
+  - 8.36
+  - 0
+  - 5.0
+  - 14.73

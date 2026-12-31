@@ -21,10 +21,12 @@ dimensions_mm:
   exposed_pad_width: 2.2
   exposed_pad_length: 3.1
 electrical:
-  clock_operating_voltage: 1.0 to 5.5 V
-  interface: I2C up to 1 MHz under specified conditions
+  clock_operating_voltage: Inactive bus, 1.2 to 5.5 V from −40 to +85 °C or 1.0 to 5.5 V from +10 to +85 °C.
+    Allow at least 1.5 V for startup. Power management requires 1.8 to 5.5 V on VDD and VBAT.
+  interface: Active I²C requires at least 1.6 V. Fm+ at 1 MHz requires 3.0 V < VDD < 5.5 V.
   crystal: 32.768 kHz
-  backup_current: 150 nA typical at 3 V and 25 °C
+  idle_supply_current: 150 nA typical at 3 V and 25 °C with bus idle, interrupts, CLKOUT and power
+    management disabled. See NXP tables 48–49.
 pins:
   pin_1:
     number: '1'

@@ -1,0 +1,93 @@
+taxonomy_2: switch
+taxonomy_3: rotary_encoder
+taxonomy_4: red_green
+taxonomy_5: push_button
+taxonomy_6: through_hole
+taxonomy_14: top_up
+taxonomy_15: ec12plgrsdvf_d_25k_24_32_07_6h_h
+name_readable_override: Top-Up EC12PL red and green illuminated rotary encoder with push switch and 6 mm knurled
+  shaft
+manufacturer: Top-Up Industry
+part_number_manufacturer: EC12PLGRSDVF-D-25K-24-32/07-6H(H)
+product_url: https://www.electronics123.com/shop/components-light-display-269/com-15140-rotary-encoder-illuminated-red-green-11139
+datasheet_url: https://www.electronics123.net/amazon/datasheet/Part_5239_EC12PLGRSDVF-D-25K-24-32___07-6H_H_.pdf
+datasheet_note: Top-Up Industry Corp. EC12PSD-010-2 version A, 25 May 2017, sheet 1. Model EC12PLGRSDVF-D-25K-24-32/07-6H(H).
+  SW02, GR colour table and mounting-side PWB detail. Only the mechanical drawing and terminal circuit apply.
+  The separate electrical sheet linked by the retailer covers a different order.
+kicad:
+  symbol: OOMP_Custom:electronic_switch_rotary_encoder_red_green_push_button_through_hole_top_up_ec12plgrsdvf_d_25k_24_32_07_6h_h
+  machine_solder: ''
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: K_COMMON/SW
+    type: passive
+  pin_2:
+    number: '2'
+    name: A_GREEN
+    type: passive
+  pin_3:
+    number: '3'
+    name: A_RED
+    type: passive
+  pin_4:
+    number: '4'
+    name: SW_NO
+    type: passive
+  pin_A:
+    number: A
+    name: A
+    type: passive
+  pin_C:
+    number: C
+    name: ENC_COM
+    type: passive
+  pin_B:
+    number: B
+    name: B
+    type: passive
+dimensions_mm:
+  length: 14.0
+  width: 14.8
+  height: 28.2
+  body_width: 12.4
+  body_depth: 13.2
+  body_height: 7.3
+  above_pcb: 25.0
+  shaft_diameter: 6.0
+  shaft_projection: 17.7
+  bushing_diameter: 7.0
+  bushing_height: 5.0
+  switch_stroke: 0.5
+  encoder_pin_projection: 2.8
+  switch_pin_projection: 2.9
+  terminal_thickness: 0.3
+electrical:
+  illumination: GR variant. Common cathode 1, green anode 2 and red anode 3. Verify current limits and forward
+    voltages before selecting resistors.
+  switch: Normally open push contact 4 to 1. Nominal 0.5 mm travel (+0/-0.3). Contact rating unverified.
+  encoder: A and B share encoder common C, separate from 1. Pulse count, detents and phase sequence unverified.
+drawing_handoff:
+  package_reference: Top-Up EC12PSD-010-2 A, mounting-side view. 6 mm 18-tooth shaft. Tooth count describes
+    the grip only.
+  dimensions: Case 12.4 × 13.2 × 7.3, 14 across retaining ears. Shaft tip 25 above PCB. Lead projections 2.8
+    and 2.9. Display envelope 14 × 14.8 × 28.2 including estimated spring reach.
+  orientation: Shaft toward viewer, mounting side. Upper row 4 3 2 1 from left to right. Lower row A C B from
+    left to right.
+  marking: No fixed product legend visible on the drawing. Omit markings from this illustration pending an
+    exact photograph. A/C/B and terminal numbers are drawing callouts.
+  model_reference: EC12PSD-010-2 sheet 1, LED off. Approximate spring bends and 3.2 mm clip projection, formed
+    leads, case folds, collar, shaft taper, 18-tooth profile and frosted shaft appearance. No panel hardware
+    shown.
+  land_pattern: Viewed from mounting side with Y up, four holes at X -3/-1/1/3, Y 7 (Ø1.0 +0.2/0) and three
+    at X -2.5/0/2.5, Y -7.5 (Ø1.1 +0.2/0). U1 uses Ø1.1 for all seven. Drawing calls for 2.0 × 2.1 mm rectangular
+    openings (+0.1/0) at X ±5.6 (13.2 outside), Y 0 in 1.5 mm PCB. U1 has Ø2.1 round holes at ±5.55. No footprint
+    selected. Check spring clearance and rout corner radii before layout.
+  board_evidence: SparkFun BOB-11722 U1 ENCODER_2LEDKIT, underside MR0, alternative to the RGB population on
+    the opposite face. The mounting-side drawing maps 4/3/2/1 to SW/+R/+G/GND and SWITCH/RED/GREEN/COMMON,
+    with A/C/B on independent nets A/C/B. The original README calls COM-15140 common anode, conflicting with
+    the schematic and this drawing. Verify actual polarity and fitted order.
+  assembly: Hold assembly. Verify a sample for cathode polarity, isolated encoder common, LED voltages and
+    current limits, encoder pulses and detents, contact and push-switch ratings. Check the mirrored face, retaining
+    slots, board thickness, panel and switch travel. Do not populate both encoder options.

@@ -1,0 +1,77 @@
+taxonomy_2: connector
+taxonomy_3: audio_jack
+taxonomy_4: 3_5_mm
+taxonomy_5: trrs
+taxonomy_6: right_angle
+taxonomy_7: surface_mount
+taxonomy_14: 4ucon
+taxonomy_15: '18510'
+name_readable_override: 4UCON 18510 unswitched 3.5 mm TRRS right-angle surface-mount jack
+manufacturer: 4UCON
+part_number_manufacturer: '18510'
+product_url: http://www.4uconnector.com/online/SearchPro.asp?FormName=ProSearch&FormAction=search&s_GroupNo=&sample=0&s_keyword=18510
+datasheet_url: http://www.4uconnector.com/online/object/4udrawing/18510.pdf
+datasheet_note: 4UCON 18510 B2, 439NH24801, 24 August 2023, sheet 1. Use the rightmost circuit, without shunts
+  5 and 6.
+procurement_notes: Original manufacturer drawing verified. The current 4UCON keyword search returns zero matches.
+  Verify availability before ordering.
+kicad:
+  symbol: Connector_Audio:AudioJack4
+  machine_solder: OOMP_Custom:electronic_connector_audio_jack_3_5_mm_trrs_right_angle_surface_mount_4ucon_18510
+pins:
+  pin_S:
+    number: S
+    name: Sleeve_1
+    type: passive
+  pin_T:
+    number: T
+    name: Tip_2
+    type: passive
+  pin_R1:
+    number: R1
+    name: First_ring_3
+    type: passive
+  pin_R2:
+    number: R2
+    name: Second_ring_4
+    type: passive
+dimensions_mm:
+  length: 14
+  width: 9.1
+  height: 5
+  body_length: 12
+  body_width: 6.2
+  body_height: 4.1
+  bushing_length: 2
+  bushing_diameter: 5
+  bore_diameter: 3.6
+  axis_height: 2
+  locator_diameter: 1.2
+  locator_height: 0.5
+electrical:
+  rating: DC 30 V, 0.5 A
+  contact_resistance: 30 mΩ maximum initially, 50 mΩ maximum after test
+  insulation: 100 MΩ minimum at DC 500 V
+  withstand: AC 500 V
+  operating_temperature: −20 to +70 °C
+  insertion_extraction: 3–30 N
+drawing_handoff:
+  package_reference: 4UCON 18510 B2, 439NH24801, 24 August 2023, sheet 1. Use the rightmost circuit, without
+    shunts 5 and 6.
+  dimensions: 12 ±0.3 × 6.2 ±0.3 × 4.1 ±0.3 mm housing. Ø5 collar projects 2 ±0.2. Ø3.6 ±0.05 opening. Axis
+    2 ±0.2 above PCB. Ø1.2 ±0.1 post 0.50 ±0.2 high. Terminal span 9.1 ±0.5.
+  orientation: Mouth at left. Sleeve S = 1, tip T = 2, ring next to tip R1 = 3 and ring next to sleeve R2
+    = 4. Recommended plug M/G/R/L from sleeve to tip. No detect switch.
+  marking: No verified fixed text on the black PA10T housing. Omit text. Do not copy drawing callouts.
+  model_reference: B2 sheet 1. Nominal body, bushing, bore, locator and four contact exits. Contact forms,
+    recesses and internal bore depth illustrative.
+  land_pattern: Component side. Origin at PCB edge on jack axis. +X inward, +Y down. 9.8 outer span gives
+    centres Y +3.65 for S and R1, −3.65 for T, −3.20 for R2. Ø1.50 NPTH at (10.50, 0). Omit family pads 5/6.
+    Check plug and collar clearance at edge, including 3.30 × 1.20 central edge detail.
+  board_evidence: Rank 52. All eight Adafruit original 4UCONN_18510 packages match the four X positions, with
+    Ø1.30 locator and narrower contact spans. Brain Craft HEADPHONE0 is HEADPHONE in EAGLE. FONA ties 2/3
+    to HP+ with 1 microphone and 4 return. Music Maker leaves 4 open. NeoTrellis uses 1 MIC_IN and 4 AGND.
+    Brain Craft grounds both 1 and 4.
+  assembly: Hold substitution. Use physical land numbers, not the misleading EAGLE TIP name mapped to sleeve
+    1. Check channel routing, plug standard, actual collar clearance and 1.30 versus recommended 1.50 locator
+    drill.

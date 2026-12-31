@@ -1,0 +1,69 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light_uv
+taxonomy_5: chipled_6
+taxonomy_14: lite_on
+taxonomy_15: ltr_390uv_01
+name_readable_override: Lite-On LTR-390UV-01 ambient light and UV sensor, ChipLED-6
+manufacturer: Lite-On
+part_number_manufacturer: LTR-390UV-01
+product_url: https://learn.adafruit.com/adafruit-ltr390-uv-sensor/downloads
+datasheet_url: https://optoelectronics.liteon.com/upload/download/DS86-2015-0004/LTR-390UV_Final_%20DS_V1%201.pdf
+datasheet_note: Lite-On DS86-2015-0004, LTR-390UV-01. PDF p. 3 outline, p. 5 pin map, p. 6 ratings, pp. 31–32
+  land and stencil.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_ambient_light_uv_chipled_6_lite_on_ltr_390uv_01
+  machine_solder: OOMP_Custom:electronic_ic_sensor_ambient_light_uv_chipled_6_lite_on_ltr_390uv_01
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+  pin_5:
+    number: '5'
+    name: INT
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 2.0
+  width: 2.0
+  height: 0.7
+  lead_pitch: 0.65
+  detector_width: 0.28
+  detector_height: 0.28
+electrical:
+  supply_voltage: 1.7 to 3.6 V
+  interface: I²C
+  interrupt: Open drain output
+  pull_up: 1 kΩ to 10 kΩ per application circuit
+drawing_handoff:
+  package_reference: Lite-On DS86-2015-0004, LTR-390UV-01. PDF p. 3 outline, p. 5 pin map, p. 6 ratings, pp.
+    31–32 land and stencil.
+  dimensions: 2 × 2 × 0.70 mm ChipLED, 0.40 mm clear upper section over 0.30 mm base. Six 0.30 × 0.40 terminals.
+    Detector area 0.28 mm square.
+  orientation: Rotate vendor top view 90° clockwise to place the pin 1 mark upper left. Pins 1–3 run down the
+    left and 4–6 up the right. Detector centre then sits 0.39 mm above body centre.
+  marking: Outline shows a rectangular pin 1 marker only. No text inferred.
+  model_reference: ChipLED nominal optical stack. Illustrative lens tint, die field, pin marker dimensions
+    and colours. Detector follows the offset in the rotated top view.
+  land_pattern: Vendor RLP rotated to 0.65 × 0.30 mm pads on 0.65 mm pitch, 1.80 mm row centres. Equal-size
+    apertures in 0.11 or 0.127 mm stencil.
+  board_evidence: Adafruit LTR390 X1 matches. VDD1 3.3V, NC2 isolated, GND3, SCL4, INT5 and SDA6. 0.65 mm pitch,
+    1.8 mm row centres, lands 0.30 × 0.65 before rotation.
+  assembly: Leave 2 unconnected. Confirm bus and interrupt pull-ups and check UV transmission and aperture
+    alignment after enclosure assembly.

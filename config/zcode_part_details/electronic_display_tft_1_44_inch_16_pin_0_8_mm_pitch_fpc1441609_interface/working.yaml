@@ -1,0 +1,50 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 1_44_inch
+taxonomy_5: 16_pin
+taxonomy_6: 0_8_mm_pitch
+taxonomy_7: fpc1441609_interface
+name_readable_override: Adafruit TFT144 1.44 inch FPC1441609 panel interface (board reference)
+procurement_notes: FPC1441609 confirmed as module designation only. Manufacturer, order suffix and current
+  revision unknown. Hold for VDD and pin 16 discrepancies.
+dimensions_mm:
+  outline_width: 32.2
+  outline_height: 38.2
+  maximum_thickness: 3.01
+  active_width: 26.4
+  active_height: 26.5
+  lcd_width: 28.9
+  lcd_height: 33.5
+  contact_pitch: 0.8
+  contact_span: 12.0
+  contact_width: 0.4
+  flex_width: 27.92
+  flex_projection: 10.93
+kicad: {}
+drawing_handoff:
+  package_reference: Adafruit TFT144 TFT2. FPC1441609 Specification For Approval V1.0 pp. 1, 3–4, 9–10 and
+    12, https://cdn-shop.adafruit.com/datasheets/FPC1441609_ST7735R%282010-10-18%29.pdf. Page 4 drawing carries
+    S018TQQ001NH, distinct from cover.
+  dimensions: 32.2 × 38.2 ±0.2 mm outline, thickness 3.01 maximum without DT. Glass 28.9 × 33.5. Active area
+    26.4 × 26.5. Unfolded flex 27.92 wide, 10.93 projection. Board silk 32.004 × 37.465 differs. Four Ø0.8
+    board holes on 29.718 × 37.211 centres lack corresponding panel features.
+  orientation: MR90. Unmirrored EAGLE pin 1 right at X +6 and 16 left at −6. Page 4 rear view has 1 left and
+    16 right. Confirm contact face, bend, adhesive and mounting side.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1030. Unfolded display from pp. 3–4. Window
+    position, moulding, flex shoulder, tab holes, contact length, face and finish illustrative.
+  land_pattern: Page 4 tail 16 contacts 0.40 wide on 0.80 pitch. EAGLE board 0.50 × 2.00 lands at Y 0.235.
+    No production footprint assigned.
+  board_evidence: Adafruit TFT144 TFT2 MR90. Board routes 1/2/4/11/15 GND, 5/12 +3V3, 6 TFTRESET, 7 TFTDC,
+    8 SCK, 9 MOSI, 10 TFTCS, 13 +3V3 and 14 N$5. Pins 3 and 16 open. Distinct from the fourteen-contact panel
+    at rank 388.
+  assembly: Hold assembly. Both pp. 4 and 10 require GND on pin 16, open on PCB. Pages 9 and 12 limit VDD to
+    3.0 V while p. 10 and PCB specify 3.3 V. Confirm supplier revision, voltage, pin 16, backlight current,
+    fitting, temperature and sequencing.
+electrical:
+  controller: ST7735R, 128 × 128 RGB, 4-wire SPI, white LED backlight, 12 o’clock viewing direction.
+  pinout: Per pp. 4 and 10. Pins 1/2/4/11/15/16 GND, 3 NC, 5/12 VDD, 6 /RESET, 7 A0 data high, 8 SCL, 9 SDA,
+    10 /CS, 13 LEDA, 14 LEDK.
+  voltage: Pages 9 and 12 VDD 2.6–3.0 V, 2.8 V typical. IDD typical 5 mA at 2.8 V. VIH 0.8 VDD to VDD. Page
+    10 conflicts at 3.3 V.
+  backlight: Page 9 VF 3.2 V typical at 30 mA test condition. Current limit unconfirmed.

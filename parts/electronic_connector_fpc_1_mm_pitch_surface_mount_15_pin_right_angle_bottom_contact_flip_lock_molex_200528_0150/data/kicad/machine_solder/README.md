@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_fpc_1_mm_pitch_surface_mount_15_pin_right_angle_bottom_contact_flip_lock_molex_200528_0150](electronic_connector_fpc_1_mm_pitch_surface_mount_15_pin_right_angle_bottom_contact_flip_lock_molex_200528_0150.kicad_mod)
+
+Source: `Connector_FFC-FPC:Molex_200528-0150_1x15-1MP_P1.00mm_Horizontal`. [License](../LICENSE.md).

@@ -1,0 +1,84 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: rgb_led
+taxonomy_5: fsop_8
+taxonomy_14: worldsemi
+taxonomy_15: ws2811f
+name_readable_override: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80 mm pitch FSOP-8
+manufacturer: Worldsemi
+part_number_manufacturer: WS2811F
+product_url: https://www.world-semi.com/products/ws2811f.html
+datasheet_url: https://www.world-semi.com/downloads/datasheets/en/ws2811f-2.5.pdf
+datasheet_note: Worldsemi WS2811F V2.5. PDF p. 2 pinout, p. 3 electrical limits, p. 4 timing, pp. 5–6 supply
+  examples, p. 6 package, p. 7 FSOP8 revision history. Product lists FSOP8 (23-8).
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+  machine_solder: OOMP_Custom:electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+pins:
+  pin_1:
+    number: '1'
+    name: OUTR
+    type: output
+  pin_2:
+    number: '2'
+    name: OUTG
+    type: output
+  pin_3:
+    number: '3'
+    name: OUTB
+    type: output
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: DO
+    type: output
+  pin_6:
+    number: '6'
+    name: DIN
+    type: input
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 3.25
+  width: 2.85
+  height: 1.05
+  body_width: 1.65
+  body_height: 1.0
+  lead_pitch: 0.8
+  lead_width: 0.35
+  lead_thickness: 0.15
+electrical:
+  supply_voltage: 4.5 to 5.5 V electrical test range, logic VDD
+  operating_temperature: −40 to +85 °C
+  interface: Single-wire RGB, MSB first. Reset low >350 µs.
+  channel_current: 13.5 to 18.5 mA at 5 V per channel
+  din_threshold: High ≥0.7 VDD, low ≤0.3 VDD
+drawing_handoff:
+  package_reference: Worldsemi WS2811F V2.5. PDF p. 2 pinout, p. 3 electrical limits, p. 4 timing, pp. 5–6
+    supply examples, p. 6 package, p. 7 FSOP8 revision history. Product lists FSOP8 (23-8).
+  dimensions: 3.25 × 1.65 × 1.00 mm nominal mould over 0.05 mm standoff. Overall span 2.85. SOT23-8 heading
+    on p. 6 specifies 0.80 pitch and 0.35 wide terminals.
+  orientation: Rotate p. 6 top view 180° with notch on left and pin 1 lower left. Pins 1–4 run left to right,
+    5–8 return opposite.
+  marking: Worldsemi product image https://www.world-semi.com/assets/products/ws2811f-fsop8.webp with left
+    notch. Print fixed WS2811F only. Omit second-line numeric field. Notch orientation agrees with p. 6 rotated
+    180 degrees.
+  model_reference: Worldsemi package p. 6 rotated 180°. Lead forming, mould radius and notch depth illustrative.
+  land_pattern: Original Neo RGB STEMMA lands 0.35 × 1.02 on 2.00 row spacing and 0.80 pitch. Foot length nominal
+    0.4. Outer copper ±1.51 vs nominal lead tips ±1.425. Review margins with assembler. KiCad SOT-23-8 at 0.65
+    pitch is incompatible.
+  board_evidence: Adafruit Neo RGB STEMMA IC1 R90, WS2811 device option F. 1–3 RGB outputs N$7–N$9, 4 GND,
+    5 DOUT, 6 DIN N$10, 8 5V. Legacy SET 7 is left open, correct for F where this is NC. Distinct from catalogue
+    WS2811 SOP-8 at 1.27 mm pitch.
+  assembly: Leave 7 open. Check load drive, logic-level margin at 5 V, supply limiting and bypassing per pp.
+    3–6, and timing against actual revision. Higher-voltage applications require the external network. Do not
+    apply strip supply directly to logic VDD.

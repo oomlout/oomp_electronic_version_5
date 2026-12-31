@@ -1,0 +1,123 @@
+category: logic
+category_name: Logic
+datasheet_note: onsemi MC74AC125/D Rev. 10 pp. 1, 2, 4, 5 and 7. ACT variant, SOIC-14
+  NB case 751A-03.
+datasheet_url: https://www.onsemi.com/pdf/datasheet/mc74ac125-d.pdf
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 8.7
+  maximum_height: 1.75
+  overall_width_across_leads: 6.0
+  width: 3.9
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify target voltage, logic thresholds and tri-state enable
+    polarity. Do not substitute HC without checking thresholds.
+  board_evidence: U2 on sparkfun_pocket_avr_programmer_avr_pocket_programmer. 74ACT125D
+    SO14 at 1.27 pitch, enable pins 1/4/10/13 tied CTL. Four paths 2>3 reset, 5>6
+    MOSI, 9>8 MISO, 12>11 clock. GND 7, TARGET-PWR 14.
+  dimensions: KiCad 8.70 by 3.90 mm narrow body within case limits. Lead span 6.00,
+    maximum height 1.75. Text placement illustrative.
+  land_pattern: 1.27 mm pitch SOIC-14 narrow. Check 6.50 mm overall land span on p.
+    7 against legacy long lands.
+  marking: P. 5 identifies ACT125. Include fixed Pb-free G per p. 1 and omit factory,
+    wafer and date fields.
+  model_reference: KiCad 8.70 by 3.90 mm narrow body within case limits. Lead span
+    6.00, maximum height 1.75. Text placement illustrative.
+  orientation: Top view pin 1 A0 by index. Control inputs A0 to A3 active low.
+  package_reference: SOIC 14
+electrical:
+  logic: ACT with TTL-compatible inputs
+  operation: A low enables noninverting path from B to O. A high places output in
+    high impedance.
+  supply_voltage: 4.5 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_logic_quad_buffer_three_state_soic_14_onsemi_mc74act125dr2g
+lcsc_search: MC74ACT125DR2G
+manufacturer: onsemi
+manufacturers:
+- manufacturer: onsemi
+  part_number: MC74ACT125DR2G
+name_proper: onsemi MC74ACT125DR2G quad tri-state buffer, SOIC-14
+name_readable: onsemi MC74ACT125DR2G quad tri-state buffer, SOIC-14
+name_readable_override: onsemi MC74ACT125DR2G quad tri-state buffer, SOIC-14
+name_short: onsemi MC74ACT125DR2G quad tri-state buffer, SOIC-14
+part_number_manufacturer: MC74ACT125DR2G
+pins:
+  pin_1:
+    name: ~{A0}
+    number: '1'
+    type: input
+  pin_10:
+    name: ~{A3}
+    number: '10'
+    type: input
+  pin_11:
+    name: O2
+    number: '11'
+    type: tri_state
+  pin_12:
+    name: B2
+    number: '12'
+    type: input
+  pin_13:
+    name: ~{A2}
+    number: '13'
+    type: input
+  pin_14:
+    name: VCC
+    number: '14'
+    type: power_in
+  pin_2:
+    name: B0
+    number: '2'
+    type: input
+  pin_3:
+    name: O0
+    number: '3'
+    type: tri_state
+  pin_4:
+    name: ~{A1}
+    number: '4'
+    type: input
+  pin_5:
+    name: B1
+    number: '5'
+    type: input
+  pin_6:
+    name: O1
+    number: '6'
+    type: tri_state
+  pin_7:
+    name: GND
+    number: '7'
+    type: power_in
+  pin_8:
+    name: O3
+    number: '8'
+    type: tri_state
+  pin_9:
+    name: B3
+    number: '9'
+    type: input
+product_url: https://www.digikey.co.uk/en/products/detail/onsemi/MC74ACT125DR2G/919144
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: onsemi
+taxonomy_15: mc74act125dr2g
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: quad_buffer_three_state
+taxonomy_5: soic_14
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_logic_quad_buffer_three_state_soic_14_onsemi_mc74act125dr2g/working.yaml

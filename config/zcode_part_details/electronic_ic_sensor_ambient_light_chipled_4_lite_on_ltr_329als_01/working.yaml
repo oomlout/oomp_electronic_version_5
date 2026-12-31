@@ -1,0 +1,62 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: chipled_4
+taxonomy_14: lite_on
+taxonomy_15: ltr_329als_01
+name_readable_override: Lite-On LTR-329ALS-01 ambient light sensor, ChipLED-4
+manufacturer: Lite-On
+part_number_manufacturer: LTR-329ALS-01
+product_url: https://learn.adafruit.com/adafruit-ltr-329-ltr-303/downloads
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/115/507/original/LTR-329ALS-01_DS_V1.5.PDF?1664491404
+datasheet_note: Lite-On LTR-329ALS-01 V1.5. PDF p. 3 outline, pp. 4–5 pin map and ratings, p. 26 lands and
+  stencil, p. 28 pinout revision.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_ambient_light_chipled_4_lite_on_ltr_329als_01
+  machine_solder: OOMP_Custom:electronic_ic_sensor_ambient_light_chipled_4_lite_on_ltr_329als_01
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: SDA
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+dimensions_mm:
+  length: 2.0
+  width: 2.0
+  height: 0.7
+  lead_pitch: 1.2
+  row_spacing: 1.4
+  detector_width: 0.29
+  detector_height: 0.32
+electrical:
+  supply_voltage: 2.4 to 3.6 V
+  interface: I²C with 1.7 V logic capability
+  operating_temperature: −30 to +70 °C
+  sensing: Visible plus infrared and infrared channels
+drawing_handoff:
+  package_reference: Lite-On LTR-329ALS-01 V1.5. PDF p. 3 outline, pp. 4–5 pin map and ratings, p. 26 lands
+    and stencil, p. 28 pinout revision.
+  dimensions: 2 × 2 × 0.70 mm ChipLED. Four 0.60 × 0.45 mm contacts before rotation. Centred detector 0.32
+    × 0.29 mm before rotation.
+  orientation: Rotate vendor top view 90° clockwise for pin 1 upper left. Pin 2 below, 3 lower right and 4
+    upper right. Follow V1.5 pin assignment.
+  marking: Pin 1 black rectangle is shown. No text inferred.
+  model_reference: ChipLED body, marker and detector per outline. Lens tint, die field, marker dimensions and
+    colours illustrative.
+  land_pattern: Rotated manufacturer RLP is 0.60 × 0.70 mm on 1.40 mm row spacing, 1.20 mm pitch. Equal-size
+    stencil apertures at 0.11 or 0.127 mm thickness.
+  board_evidence: Adafruit LTR-329 X2 uses pin 1 at 3.3 V, 2 GND, 3 SDA, 4 SCL. Original 0.75 × 0.70 lands
+    on 1.20 × 1.35 mm grid give broader coverage than recommended lands. Distinct from the six-terminal LTR-303.
+  assembly: Use the V1.5 pin map. Confirm board land overlap, I²C levels, startup delay and optical window
+    clearance.

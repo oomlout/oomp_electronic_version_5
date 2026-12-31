@@ -1,0 +1,64 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: magnetometer_3_axis
+taxonomy_5: wlp_4
+taxonomy_14: memsic
+taxonomy_15: mmc5603nj
+name_readable_override: MEMSIC MMC5603NJ 3-axis magnetometer, WLP-4
+manufacturer: MEMSIC
+part_number_manufacturer: MMC5603NJ
+product_url: https://learn.adafruit.com/adafruit-mmc5603-triple-axis-magnetometer/downloads
+datasheet_url: https://cdn-learn.adafruit.com/assets/assets/000/113/957/original/MMC5603NJ_RevB_7-12-18.pdf?1659554945
+datasheet_note: MEMSIC MMC5603NJ Rev. B, July 12 2018. Ratings p. 2, pin functions, order and marking p. 4,
+  WLP drawing p. 17, RLP and sensitivity directions p. 18.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_magnetometer_3_axis_wlp_4_memsic_mmc5603nj
+  machine_solder: OOMP_Custom:electronic_ic_sensor_magnetometer_3_axis_wlp_4_memsic_mmc5603nj
+pins:
+  pin_A1:
+    number: A1
+    name: VSA
+    type: power_in
+  pin_A2:
+    number: A2
+    name: SCL
+    type: input
+  pin_B1:
+    number: B1
+    name: VDD
+    type: power_in
+  pin_B2:
+    number: B2
+    name: SDA
+    type: bidirectional
+dimensions_mm:
+  length: 0.82
+  width: 0.82
+  height: 0.54
+  body_height: 0.4
+  ball_diameter: 0.22
+  ball_standoff: 0.14
+  lead_pitch: 0.4
+electrical:
+  supply_voltage: 1.62 to 3.6 V
+  io_supply: 1.2 V to VDD
+  operating_temperature: −40 to +85 °C
+  interface: I²C
+  magnetic_range: ±30 G on each axis
+drawing_handoff:
+  package_reference: MEMSIC MMC5603NJ Rev. B, July 12 2018. Ratings p. 2, pin functions, order and marking
+    p. 4, WLP drawing p. 17, RLP and sensitivity directions p. 18.
+  dimensions: 0.82 ±0.03 mm square, 0.40 ±0.03 mm body over 0.14 ±0.03 mm ball standoff. Four Ø0.22 ±0.03 mm
+    bumps on a 0.40 mm square.
+  orientation: Top view p. 17. A1 dot upper left, A2 to right, B1 below A1. Positive X to left, Y down and
+    Z out of the top surface. VSA is ground.
+  marking: Only the orientation dot is fixed by the drawing. N and XX illustrate a device field and lot field,
+    so neither is printed here.
+  model_reference: WLP body and bumps per p. 17. Bumps approximated as embedded spheres. Dot radius and colours
+    illustrative.
+  land_pattern: Four Ø0.23 mm round lands on 0.40 mm centres per p. 18. Paste set equal to copper as an initial
+    stencil choice.
+  board_evidence: Adafruit MMC5603 X1 MMC56X3 transposes the ball labels. 1A VSS is A1 VSA ground, 2A A2 SCL,
+    1B B1 VDD at 3.3 V, 2B B2 SDA. Ø0.23 lands on 0.40 pitch match.
+  assembly: Check stencil, flux and WLP handling. Confirm bus levels and transform sensor axes into board coordinates.
+    Keep ferromagnetic parts and high-current traces clear.

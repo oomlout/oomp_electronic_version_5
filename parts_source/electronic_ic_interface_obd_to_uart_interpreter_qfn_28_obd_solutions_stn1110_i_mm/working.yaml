@@ -1,0 +1,208 @@
+category: ic
+category_name: IC
+datasheet_note: OBD Solutions STN1110DSG via official ScanTool download linked by
+  https://www.obdsol.com/solutions/chips/stn1110/. Pinout pp. 5–9, supplies p. 23,
+  package and PCB pp. 29–30, order p. 31. Document revision G despite filename.
+datasheet_url: https://www.scantool.net/scantool/downloads/313/stn1110_ds_f.pdf
+dimensions_mm:
+  exposed_pad: 3.7
+  height: 0.9
+  length: 6.0
+  pitch: 0.65
+  terminal_length: 0.4
+  terminal_width: 0.38
+  width: 6.0
+distributors:
+- key: jlcpcb
+  part_number: C9900114113
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/C9900114113
+drawing_handoff:
+  assembly: Hold assembly. Review thermal paddle, stencil, 16 MHz oscillator, VCAP,
+    CAN and UART pull-ups, input protection, firmware pin remapping and HOST_PRESENT
+    sleep behavior.
+  board_evidence: Rank 1005. SparkFun OBD-II UART IC1 SCANTOOL original EAGLE device
+    explicitly names STN1110-QFN. UART 13/14, CAN 11/12, 3.3 V 10/25, VCAP 17 and
+    HOST_PRESENT 9. All 28 pad centres agree with p. 30. Original 0.35 mm lands and
+    grounded EXP 1 mm square differ from proposed lands.
+  dimensions: 6.00 mm square, 0.90 ±0.10 mm high, 0.65 mm pitch. Exposed metal nominal
+    3.70 mm square with limits 3.65–4.70 mm.
+  land_pattern: P. 30 C04-2124. Pads 0.85 × 0.40 mm on 0.65 mm pitch with 6.00 mm
+    opposing centres. Centre 3.70 mm square chosen for nominal paddle within 4.70
+    mm maximum. Nine 1 mm square paste windows provide 65.74% coverage, process review
+    required.
+  marking: P. 29 permits a variable visual index. Illustrate the index only. P. 5
+    is a schematic pinout and does not establish the physical top legend.
+  model_reference: P. 29 C04-124B nominal package. Tip radii, edge finish and index
+    recess illustrative.
+  orientation: Pin 1 upper left per p. 5, increase down left. Package drawing p. 29
+    is rotated 180° from this pinout.
+  package_reference: STN1110-I/MM QFN-S. Table 1 QFN-S pin column. Pin 12 CAN_TX/GP9
+    per p. 6, p. 5 drawing duplicates GP8. Pad 29 represents isolated thermal PAD,
+    connect externally to VSS per p. 5.
+electrical:
+  interface: ELM327-compatible UART and external OBD transceiver interfaces. 16 MHz
+    crystal.
+  operating_temperature: −40 to +85 °C
+  outputs: CAN_TX, UART_TX, PWR_CTRL and OBD LEDs are open drain. Pin 18 doubles as
+    RST_NVM input. Use pull-ups as specified.
+  power: VCAP to ground with 4.7–10 µF, 16 V ceramic or tantalum, ESR below 5 Ω per
+    p. 10. Verify C4 rating and the recommended trace length of at most 6 mm. Keep
+    VCAP separate from VDD.
+  supply: VDD 3.0–3.6 V, AVDD within 0.3 V of VDD and 3.0–3.6 V.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_interface_obd_to_uart_interpreter_qfn_28_obd_solutions_stn1110_i_mm
+  symbol: OOMP_Custom:electronic_ic_interface_obd_to_uart_interpreter_qfn_28_obd_solutions_stn1110_i_mm
+lcsc_search: STN1110-I/MM
+manufacturer: OBD Solutions
+manufacturers:
+- manufacturer: OBD Solutions
+  part_number: STN1110-I/MM
+name_proper: OBD Solutions STN1110-I/MM multiprotocol OBD to UART interpreter, QFN-S
+  28
+name_readable: OBD Solutions STN1110-I/MM multiprotocol OBD to UART interpreter, QFN-S
+  28
+name_readable_override: OBD Solutions STN1110-I/MM multiprotocol OBD to UART interpreter,
+  QFN-S 28
+name_short: OBD Solutions STN1110-I/MM multiprotocol OBD to UART interpreter, QFN-S
+  28
+part_number_jlcpcb: C9900114113
+part_number_manufacturer: STN1110-I/MM
+pins:
+  pin_1:
+    name: ~{VPW_RX}/GP1
+    number: '1'
+    type: input
+  pin_10:
+    name: VDD
+    number: '10'
+    type: power_in
+  pin_11:
+    name: CAN_RX/GP8
+    number: '11'
+    type: input
+  pin_12:
+    name: CAN_TX/GP9
+    number: '12'
+    type: open_collector
+  pin_13:
+    name: UART_RX
+    number: '13'
+    type: input
+  pin_14:
+    name: UART_TX
+    number: '14'
+    type: open_collector
+  pin_15:
+    name: ~{PWR_CTRL}/GP19
+    number: '15'
+    type: open_collector
+  pin_16:
+    name: VSS
+    number: '16'
+    type: power_in
+  pin_17:
+    name: VCAP
+    number: '17'
+    type: passive
+  pin_18:
+    name: ~{OBD_TX_LED}/~{RST_NVM}/GP22
+    number: '18'
+    type: bidirectional
+  pin_19:
+    name: ~{OBD_RX_LED}/~{INT}/GP23
+    number: '19'
+    type: open_collector
+  pin_2:
+    name: PWM_RX/GP0
+    number: '2'
+    type: input
+  pin_20:
+    name: ~{UART_TX_LED}/GP24
+    number: '20'
+    type: output
+  pin_21:
+    name: ~{UART_RX_LED}/GP25
+    number: '21'
+    type: output
+  pin_22:
+    name: ~{ISO_K_TX}/GP6
+    number: '22'
+    type: output
+  pin_23:
+    name: ~{ISO_L_TX}/GP7
+    number: '23'
+    type: output
+  pin_24:
+    name: AVSS
+    number: '24'
+    type: power_in
+  pin_25:
+    name: AVDD
+    number: '25'
+    type: power_in
+  pin_26:
+    name: ~{RESET}
+    number: '26'
+    type: input
+  pin_27:
+    name: ANALOG_IN
+    number: '27'
+    type: input
+  pin_28:
+    name: PWM/~{VPW}/GP4
+    number: '28'
+    type: output
+  pin_29:
+    name: VSS
+    number: '29'
+    type: passive
+  pin_3:
+    name: J1850_BUS+_TX/GP2
+    number: '3'
+    type: output
+  pin_4:
+    name: ~{J1850_BUS-_TX}/GP3
+    number: '4'
+    type: output
+  pin_5:
+    name: VSS
+    number: '5'
+    type: power_in
+  pin_6:
+    name: OSC1
+    number: '6'
+    type: input
+  pin_7:
+    name: OSC2
+    number: '7'
+    type: output
+  pin_8:
+    name: ~{ISO_RX}/GP5
+    number: '8'
+    type: input
+  pin_9:
+    name: ~{SLEEP}/GP18
+    number: '9'
+    type: input
+procurement_notes: Tube SKU 365121. Legacy part. Manufacturer recommends STN2100 for
+  new designs. No substitution approved.
+product_url: https://jlcpcb.com/partdetail/JLCPCBAssembly-STN1110_IMM/C9900114113
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: obd_solutions
+taxonomy_15: stn1110_i_mm
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: obd_to_uart_interpreter
+taxonomy_5: qfn_28
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_obd_to_uart_interpreter_qfn_28_obd_solutions_stn1110_i_mm/working.yaml

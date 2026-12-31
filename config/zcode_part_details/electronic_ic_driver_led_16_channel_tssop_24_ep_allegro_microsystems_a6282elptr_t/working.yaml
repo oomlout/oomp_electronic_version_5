@@ -1,0 +1,155 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: led_16_channel
+taxonomy_5: tssop_24_ep
+taxonomy_14: allegro_microsystems
+taxonomy_15: a6282elptr_t
+name_readable_override: Allegro MicroSystems A6282ELPTR-T 16-channel serial constant-current LED driver, LP
+  TSSOP-24 exposed pad
+manufacturer: Allegro MicroSystems
+part_number_manufacturer: A6282ELPTR-T
+product_url: https://www.digikey.com/en/products/detail/allegro-microsystems/A6282ELPTR-T/1785725
+datasheet_url: https://www.allegromicro.com/~/media/Files/Datasheets/A6282-Datasheet.ashx
+datasheet_note: Allegro 6282-DS Rev. 4. PDF pp. 1–2 ratings and 4000-piece reel order, p. 4 LP pinout, pp.
+  9–10 current and layout, p. 12 MO-153 ADT outline and PCB layout.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_led_16_channel_tssop_24_ep_allegro_microsystems_a6282elptr_t
+  machine_solder: OOMP_Custom:electronic_ic_driver_led_16_channel_tssop_24_ep_allegro_microsystems_a6282elptr_t
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SDI
+    type: input
+  pin_3:
+    number: '3'
+    name: CLK
+    type: input
+  pin_4:
+    number: '4'
+    name: LE
+    type: input
+  pin_5:
+    number: '5'
+    name: OUT0
+    type: output
+  pin_6:
+    number: '6'
+    name: OUT1
+    type: output
+  pin_7:
+    number: '7'
+    name: OUT2
+    type: output
+  pin_8:
+    number: '8'
+    name: OUT3
+    type: output
+  pin_9:
+    number: '9'
+    name: OUT4
+    type: output
+  pin_10:
+    number: '10'
+    name: OUT5
+    type: output
+  pin_11:
+    number: '11'
+    name: OUT6
+    type: output
+  pin_12:
+    number: '12'
+    name: OUT7
+    type: output
+  pin_13:
+    number: '13'
+    name: OUT8
+    type: output
+  pin_14:
+    number: '14'
+    name: OUT9
+    type: output
+  pin_15:
+    number: '15'
+    name: OUT10
+    type: output
+  pin_16:
+    number: '16'
+    name: OUT11
+    type: output
+  pin_17:
+    number: '17'
+    name: OUT12
+    type: output
+  pin_18:
+    number: '18'
+    name: OUT13
+    type: output
+  pin_19:
+    number: '19'
+    name: OUT14
+    type: output
+  pin_20:
+    number: '20'
+    name: OUT15
+    type: output
+  pin_21:
+    number: '21'
+    name: nOE
+    type: input
+  pin_22:
+    number: '22'
+    name: SDO
+    type: output
+  pin_23:
+    number: '23'
+    name: REXT
+    type: passive
+  pin_24:
+    number: '24'
+    name: VDD
+    type: power_in
+  pin_25:
+    number: '25'
+    name: EP_GND
+    type: passive
+dimensions_mm:
+  length: 7.8
+  width: 6.4
+  height: 1.15
+  maximum_height: 1.2
+  body_width: 4.4
+  lead_pitch: 0.65
+  lead_width: 0.25
+  lead_thickness: 0.15
+  exposed_pad_length: 4.32
+  exposed_pad_width: 3.0
+electrical:
+  supply_voltage: 3.0 to 5.5 V
+  operating_temperature: −40 to +85 °C
+  interface: Serial shift register, latch enable, active-low output enable
+  channel_current: Up to 50 mA per channel, thermally limited
+  output_voltage: Up to 12 V
+  exposed_pad: Not internally connected. Tie to power ground separately from REXT return.
+drawing_handoff:
+  package_reference: Allegro 6282-DS Rev. 4. PDF pp. 1–2 ratings and 4000-piece reel order, p. 4 LP pinout,
+    pp. 9–10 current and layout, p. 12 MO-153 ADT outline and PCB layout.
+  dimensions: LP 7.80 × 4.40 mm body, 6.40 mm lead span, 1.20 mm max height. 24 leads at 0.65 pitch. 4.32 ×
+    3.00 mm exposed metal with long side parallel to 12-lead rows.
+  orientation: Top view p. 12. Pin 1 GND lower left, 12 lower right, 13 upper right and 24 upper left. Unnumbered
+    thermal pad is 25 here.
+  marking: Vendor p. 12 specifies a terminal 1 mark area only. Display with pin 1 dot and no inferred text.
+  model_reference: LP TSSOP outline p. 12. Approximate height 1.15 mm within 1.20 maximum. Lead forming, mould
+    radii, dot size and colours illustrative.
+  land_pattern: Use p. 12 PCB reference. 0.45 × 1.65 lands, 0.65 pitch, 6.10 row spacing. Centre copper 4.32
+    × 3.00, six 1.16 × 1.20 windows provide 64.4% paste as a starting point. Thermal vias by board design.
+  board_evidence: Legacy SparkFun Serial Alphanumeric Display Driver U3 A6282-LP R90. 1 GND, 2 SDI, 3 CLK,
+    4 LE, OUT0–15 drive M N D1 E G1 F H A1 J K A2 B G2 C L D2, 21 OE, 22 SDO, 23 REXT, 24 3.3V. Original converted
+    lands 0.40 × 1.65 at 0.65 pitch. Original EP to GND is 3.00 × 4.32 with axes interchanged vs p. 12 and
+    only 0.065 mm pad clearance. New CAD uses manufacturer layout.
+  assembly: Do not release the original board until EP orientation is corrected. Check power-ground plane,
+    separate REXT return, thermal vias, paste and output load limits. Use local 100 nF VDD decoupling, set
+    current per p. 9.

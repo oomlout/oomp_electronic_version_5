@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_driver_led_16_channel_tssop_24_ep_allegro_microsystems_a6282elptr_t](electronic_ic_driver_led_16_channel_tssop_24_ep_allegro_microsystems_a6282elptr_t.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_driver_led_16_channel_tssop_24_ep_allegro_microsystems_a6282elptr_t`. [License](../LICENSE.md).

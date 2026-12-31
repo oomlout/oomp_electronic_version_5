@@ -14,10 +14,11 @@ dimensions_mm:
   width: 2.5
 distributors: []
 drawing_handoff:
-  assembly: Strap both address inputs. Treat ALERT as push-pull. TI p. 4 permits an
-    unsoldered EP, a floating land (preferred) or ground. Compare isolated paste and
-    thermal path. Keep sensing surface free of flux and contaminants. Remove temporary
-    tape after assembly before use.
+  assembly: Strap both address inputs. X1.6 goes only to JP1.5. Connect unused nRESET
+    to VDD per TI p. 4. Treat ALERT as push-pull. TI p. 4 permits an unsoldered EP,
+    a floating land (preferred) or ground. Compare isolated paste and thermal path.
+    Keep sensing surface free of flux and contaminants. Remove temporary tape after
+    assembly before use.
   board_evidence: Adafruit HDC3021 X1 WSON8 has HDC302X value. SDA, ADDR, ALERT, SCL,
     VCC, RESET, ADDR1, GND in manufacturer order. Original centre PAD isolated 1.0
     × 1.9 mm, narrower than TI. Title selects peelable HDC3021 option.

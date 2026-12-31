@@ -8,9 +8,9 @@ The upload groups 2,195 placements on 885 boards into 301 ranked candidates. Rea
 
 Only the `components` list is queued. The five existing-part examples are rematching work. Six conflicts remain in `resolve_before_adding`. No project files are changed by this batch.
 
-After verifying the 6 Ω order at rank 143, the evidence pass identified 285 distinct orders across 278 ranks. Rank 219 shares rank 14's order. Fifteen resistor values and seven other candidates still needed evidence. Use the queue for live status. A `built` row records a successful individual build. Review the asset report for missing models, drawings and CAD before publication.
+The queue now covers 298 distinct orders across 291 ranks. Rank 219 shares rank 14's order. [Nine evidence holds](assembly_photos/README.md) remain, covering seven resistor values, one switch and one regulator. The [board review](assembly_photos/board_review.md) gives fitting and wiring checks for twelve additional orders. Two comparison resistors identified from photographs remain outside the literal order count. A `built` row records an individual build. Check deferred renders, shared navigation and CAD packaging before publication.
 
-Run `python -B -X utf8 queue/project_candidates_2026_12_26/verify.py` to check ranks, placements, unique orders, IDs and PDF hashes. The evidence index retains the acquisition method, original listing and any alternate family listing. Supplemental drawings in ignored research folders may be available only by URL on other machines. Use `--write` only when intentionally refreshing the index on the machine holding the complete capture records. Verify the new receipts before building.
+Run `python -B -X utf8 queue/project_candidates_2026_12_26/verify.py` to check ranks, placements, unique orders, IDs, PDF hashes, photographed markings, review windows and comparison orders. The evidence index retains the acquisition method, original listing and any alternate family listing. Supplemental drawings in ignored research folders may be available only by URL on other machines. Use `--write` only when intentionally refreshing the index on the machine holding the complete capture records. Verify the new receipts before building.
 
 ## Working through the list
 
@@ -36,7 +36,7 @@ python -B -X utf8 queue/project_candidates_2026_12_26/build.py --through 301
 
 ## Asset review
 
-Dimensions below are in millimetres. The measurements use the model envelope in the studio and 1 mm mat manifests, including leads. Ranks 20 and 52 are awaiting drawings. Treat generic model heights as display approximations. Use the package drawings for clearance checks.
+Dimensions below are in millimetres. The measurements use the model envelope in the studio and 1 mm mat manifests, including leads. Ranks 20 and 52 now have supplier drawings. Their renders are deferred. Treat generic model heights as display approximations. Use the package drawings for clearance checks.
 
 | Rank | Findings |
 | --- | --- |

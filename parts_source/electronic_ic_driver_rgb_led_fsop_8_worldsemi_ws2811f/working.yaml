@@ -1,0 +1,114 @@
+category: ic
+category_name: IC
+datasheet_note: Worldsemi WS2811F V2.5. PDF p. 2 pinout, p. 3 electrical limits, p.
+  4 timing, pp. 5–6 supply examples, p. 6 package, p. 7 FSOP8 revision history. Product
+  lists FSOP8 (23-8).
+datasheet_url: https://www.world-semi.com/downloads/datasheets/en/ws2811f-2.5.pdf
+dimensions_mm:
+  body_height: 1.0
+  body_width: 1.65
+  height: 1.05
+  lead_pitch: 0.8
+  lead_thickness: 0.15
+  lead_width: 0.35
+  length: 3.25
+  width: 2.85
+distributors: []
+drawing_handoff:
+  assembly: Leave 7 open. Check load drive, logic-level margin at 5 V, supply limiting
+    and bypassing per pp. 3–6, and timing against actual revision. Higher-voltage
+    applications require the external network. Do not apply strip supply directly
+    to logic VDD.
+  board_evidence: Adafruit Neo RGB STEMMA IC1 R90, WS2811 device option F. 1–3 RGB
+    outputs N$7–N$9, 4 GND, 5 DOUT, 6 DIN N$10, 8 5V. Legacy SET 7 is left open, correct
+    for F where this is NC. Distinct from catalogue WS2811 SOP-8 at 1.27 mm pitch.
+  dimensions: 3.25 × 1.65 × 1.00 mm nominal mould over 0.05 mm standoff. Overall span
+    2.85. SOT23-8 heading on p. 6 specifies 0.80 pitch and 0.35 wide terminals.
+  land_pattern: Original Neo RGB STEMMA lands 0.35 × 1.02 on 2.00 row spacing and
+    0.80 pitch. Foot length nominal 0.4. Outer copper ±1.51 vs nominal lead tips ±1.425.
+    Review margins with assembler. KiCad SOT-23-8 at 0.65 pitch is incompatible.
+  marking: Worldsemi product image https://www.world-semi.com/assets/products/ws2811f-fsop8.webp
+    with left notch. Print fixed WS2811F only. Omit second-line numeric field. Notch
+    orientation agrees with p. 6 rotated 180 degrees.
+  model_reference: Worldsemi package p. 6 rotated 180°. Lead forming, mould radius
+    and notch depth illustrative.
+  orientation: Rotate p. 6 top view 180° with notch on left and pin 1 lower left.
+    Pins 1–4 run left to right, 5–8 return opposite.
+  package_reference: Worldsemi WS2811F V2.5. PDF p. 2 pinout, p. 3 electrical limits,
+    p. 4 timing, pp. 5–6 supply examples, p. 6 package, p. 7 FSOP8 revision history.
+    Product lists FSOP8 (23-8).
+electrical:
+  channel_current: 13.5 to 18.5 mA at 5 V per channel
+  din_threshold: High ≥0.7 VDD, low ≤0.3 VDD
+  interface: Single-wire RGB, MSB first. Reset low >350 µs.
+  operating_temperature: −40 to +85 °C
+  supply_voltage: 4.5 to 5.5 V electrical test range, logic VDD
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+  symbol: OOMP_Custom:electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+lcsc_search: WS2811F
+manufacturer: Worldsemi
+manufacturers:
+- manufacturer: Worldsemi
+  part_number: WS2811F
+name_proper: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80 mm
+  pitch FSOP-8
+name_readable: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80 mm
+  pitch FSOP-8
+name_readable_override: Worldsemi WS2811F three-channel RGB constant-current driver,
+  0.80 mm pitch FSOP-8
+name_short: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80 mm pitch
+  FSOP-8
+part_number_manufacturer: WS2811F
+pins:
+  pin_1:
+    name: OUTR
+    number: '1'
+    type: output
+  pin_2:
+    name: OUTG
+    number: '2'
+    type: output
+  pin_3:
+    name: OUTB
+    number: '3'
+    type: output
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: DO
+    number: '5'
+    type: output
+  pin_6:
+    name: DIN
+    number: '6'
+    type: input
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+product_url: https://www.world-semi.com/products/ws2811f.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: worldsemi
+taxonomy_15: ws2811f
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: rgb_led
+taxonomy_5: fsop_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f/working.yaml

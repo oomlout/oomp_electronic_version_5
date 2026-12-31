@@ -53,6 +53,16 @@ def check_sources():
 check_sources()
 
 
+def radial_studio(recipe):
+    studio = json.loads(STUDIO.read_text(encoding='utf-8'))
+    if 'camera_direction' in recipe:
+        from kicad_agents.display_render_studio import studio_for_recipe
+        studio = studio_for_recipe(studio, recipe)
+        if studio is None:
+            raise ValueError('Invalid radial camera direction')
+    return studio
+
+
 def generate(part_id, *, model_root=None, output=None, pixels=None, samples=None, check=False, force=False):
     from PIL import Image
     recipes = json.loads(RECIPES.read_text(encoding='utf-8'))
@@ -61,7 +71,8 @@ def generate(part_id, *, model_root=None, output=None, pixels=None, samples=None
     recipe = recipes[part_id]
     if recipe.get('family') != 'radial_aluminum_capacitor':
         raise ValueError('This experimental renderer only accepts reviewed radial capacitors')
-    studio = json.loads(STUDIO.read_text(encoding='utf-8'))
+    # The sleeve UVs and the camera must use the same viewing direction.
+    studio = radial_studio(recipe)
     model_path = locate_model(recipe['model']['relative_path'], model_root)
     if digest(model_path) != recipe['model']['sha256']:
         raise ValueError('KiCad model changed. Review geometry/colours and update its pinned hash explicitly.')

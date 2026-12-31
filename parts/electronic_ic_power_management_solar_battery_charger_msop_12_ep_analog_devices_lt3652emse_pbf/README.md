@@ -11,7 +11,7 @@ Find this part by its short code **`4CIZH`** or the three words **hunt jump gasp
 
 ## Drawing and model handoff
 
-- **assembly** — Check battery chemistry, float divider, charge current, timer, NTC, startup input margin and panel operating point. Review thermal path and switch routing before assembly.
+- **assembly** — Check battery chemistry, float divider, charge current, timer, NTC, startup input margin and panel operating point. VIN must exceed float by at least 3.3 V at startup and 0.75 V in operation with adequate bootstrap margin. R1 at 0.22 ohm sets about 455 mA. Check R6 compensation before relying on the 4.005 V nominal divider setting. BAT monitors battery voltage despite the KiCad output type. Review thermal path and switch routing before assembly.
 - **board evidence** — SparkFun Sunny Buddy U1 LT3652 MSOP-12_GND. All thirteen connections agree including VIN strapped to SHDN, VIN_REG at SET, status outputs on 4/5, BAT 9, SENSE 10, BOOST 11, SW 12 and GND 13. Grade is unspecified.
 - **dimensions** — MSE12 4.039 &#x00D7; 3 mm nominal, 4.9 mm lead span, 1.10 mm maximum mounted height. The KiCad model is 0.95 mm tall.
 - **land pattern** — KiCad and manufacturer EP 1.651 &#x00D7; 2.845 mm, 0.65 mm pitch. Source board EP rotated 90 degrees with normalized dimensions matching. Board leads 0.889 &#x00D7; 0.42 mm on 4.20 mm centres.

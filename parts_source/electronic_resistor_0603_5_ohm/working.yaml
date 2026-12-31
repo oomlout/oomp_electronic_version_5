@@ -1,0 +1,80 @@
+category: resistor
+category_name: Resistor
+datasheet_note: Stackpole CSRT rev 2026-10-21 pp. 1, 2, 4 and 8. 0603 standard thin
+  film, F tolerance, T paper tape, 5R00 is 5 Ω.
+datasheet_url: https://www.seielect.com/catalog/SEI-CSRT.pdf
+diagram_evidence: Stackpole CSRT rev 2026-10-21 pp. 1, 2, 4 and 8. 0603 standard thin
+  film, F tolerance, T paper tape, 5R00 is 5 Ω. Nonpolar matte tin over nickel. Top
+  0.25 ±0.15 mm and bottom 0.30 ±0.15 mm. Page 4. Gap 0.80, overall 2.40, pad width
+  1.00 mm. Check against standard KiCad 0603 before layout.
+dimensions_mm:
+  height: 0.45
+  length: 1.6
+  maximum_height: 0.55
+  width: 0.8
+distributors: []
+drawing_handoff:
+  assembly: Verify the 0.625 mm board gap, rail drop, inrush and dissipated power
+    for both designs.
+  board_evidence: Both R2 sites are 0603-NO at R90, 1.075 × 1.00 mm pads on 1.70 centres.
+    One connects DVDD to N$3 and the other VCC to AVDD.
+  dimensions: 1.60 × 0.80 × 0.45 mm, each ±0.10 mm.
+  land_pattern: Page 4. Gap 0.80, overall 2.40, pad width 1.00 mm. Check against standard
+    KiCad 0603 before layout.
+  marking: P. 2 shows R470 as an example only. Omit print until the 5 Ω marking is
+    documented.
+  marking_source: datsheet.pdf p. 2
+  model_reference: KiCad Resistor_SMD:R_0603_1608Metric. Display height 0.45 mm. Finish
+    and termination relief are illustrative.
+  orientation: Two passive ends. Either orientation is electrically equivalent.
+  package_reference: Stackpole Electronics CSRT0603FT5R00 imperial 0603
+  terminals: Nonpolar matte tin over nickel. Top 0.25 ±0.15 mm and bottom 0.30 ±0.15
+    mm.
+electrical:
+  power_rating: 0.4 W at 70 °C
+  resistance: 5 Ω
+  resistance_tolerance: ±1%
+  temperature_coefficient: ±50 ppm/°C
+kicad:
+  allow_project_fallback: false
+  hand_solder: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+  machine_solder: Resistor_SMD:R_0603_1608Metric
+  symbol: Device:R_Small
+lcsc_search: 0603 5Ω
+manufacturer: Stackpole Electronics
+manufacturers:
+- manufacturer: Stackpole Electronics
+  part_number: CSRT0603FT5R00
+name_proper: Resistor 5 Ohm 0603
+name_readable: Resistor 5 Ohm 0603
+name_short: Resistor 5 Ohm 0603
+part_number_manufacturer: CSRT0603FT5R00
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: DigiKey lists CSRT0603FT5R00 explicitly. Value outside the preferred
+  E24 series in the ordering guide. Confirm availability for production. Avoid milliohm
+  alternatives.
+product_url: https://www.digikey.co.uk/en/products/detail/stackpole-electronics-inc/CSRT0603FT5R00/16204542
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: resistor
+taxonomy_3: '0603'
+taxonomy_4: 5_ohm
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_0603_5_ohm/working.yaml

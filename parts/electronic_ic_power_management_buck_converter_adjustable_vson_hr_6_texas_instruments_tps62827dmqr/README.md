@@ -11,7 +11,7 @@ Find this part by its short code **`4329`** or the three words **actual dune equ
 
 ## Drawing and model handoff
 
-- **assembly** — Verify FB divider for 3.3 V, EN drive and PG pull-up. Check inductor saturation, thermal limits, input ripple and compact switch loop. Confirm PSM operation is wanted.
+- **assembly** — Hold assembly. The 450 k&#x03A9; / 100 k&#x03A9; divider targets 3.3 V. Check EN drive and PG pull-up. Adafruit 4920-07.jpg shows R2 marked 64D (453 k&#x03A9;), R3 marked 01D (100 k&#x03A9;) and L1 marked R47 (consistent with 0.47 &#x00B5;H). Confirm actual revision and L1 order. See the rank 122 assembly photo in queue/project_candidates_2026_12_26/assembly_photos. The 2.2 &#x00B5;H SDER041H-2R2MS at L1 (rank 1032) differs from the 0.47 &#x00B5;H combinations in TI Table 8-4. Its lower listed current is 2.8 A. The IC rating does not establish 4 A board operation. Validate peak current, saturation, stability, temperature and input ripple before use.
 - **board evidence** — Adafruit TPS62827 3.3 V Buck IC2 original TPS6282X VSON_6. EAGLE P$1&#x2013;6 correspond to EN, PGOOD, FB, GND, SW, VIN in order and board lands match TI. Title supports adjustable 4 A TPS62827 over fixed TPS6282533.
 - **dimensions** — 1.50 &#x00B1;0.05 mm square. Height 0.80&#x2013;1.00 mm. Six unequal leads, no exposed centre pad.
 - **land pattern** — TI p. 33 DMQ0006A top land layout. Three 0.60 &#x00D7; 0.25 mm pads at x &#x2212;0.65, three 1.00 &#x00D7; 0.20 mm pads at x +0.45. NSMD, R0.05, 0.50 mm pitch. Review mask clearance with fabricator.
@@ -41,7 +41,7 @@ Find this part by its short code **`4329`** or the three words **actual dune equ
 
 | Property | Value |
 | --- | --- |
-| Input voltage | 2.4 to 5.5 V |
+| Input voltage | 2.5 to 5.5 V (TPS62827x, TI section 6.3, p. 4) |
 | Mode | PSM/PWM, active high enable, open-drain PG |
 | Output current | 4 A maximum |
 | Output voltage | 0.6 to 4 V adjustable |

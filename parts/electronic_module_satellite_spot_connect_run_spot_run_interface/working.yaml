@@ -1,0 +1,431 @@
+bip_39_2_word_array:
+- blue
+- connect
+bip_39_2_word_no_space: blueconnect
+bip_39_2_word_space: blue connect
+bip_39_2_word_underscore: blue_connect
+bip_39_3_word_array:
+- blue
+- connect
+- shy
+bip_39_3_word_no_space: blueconnectshy
+bip_39_3_word_space: blue connect shy
+bip_39_3_word_underscore: blue_connect_shy
+bip_39_4_word_array:
+- blue
+- connect
+- shy
+- brief
+bip_39_4_word_no_space: blueconnectshybrief
+bip_39_4_word_space: blue connect shy brief
+bip_39_4_word_underscore: blue_connect_shy_brief
+bip_39_full_array:
+- blue
+- connect
+- shy
+- brief
+- stamp
+- account
+- wash
+- jealous
+- cliff
+- slender
+- spider
+- then
+bip_39_full_no_space: blueconnectshybriefstampaccountwashjealouscliffslenderspiderthen
+bip_39_full_space: blue connect shy brief stamp account wash jealous cliff slender
+  spider then
+bip_39_full_underscore: blue_connect_shy_brief_stamp_account_wash_jealous_cliff_slender_spider_then
+category: other
+category_name: Other
+dimensions_mm:
+  alignment_drill: 1.2
+  contact_count: 36
+  contact_pitch: 2
+  land_length: 2.7
+  land_width: 0.8
+  mount_drill: 2.5
+  paired_spacing: 4.3
+directory: parts/electronic_module_satellite_spot_connect_run_spot_run_interface
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Confirm whether the board receives salvaged hardware. Check
+    antenna clearance, ground straps, power sequencing and UART direction.
+  board_evidence: SparkFun Run Spot Run U4 SPOT-CONNECT module has 36 named pads plus
+    11 unnumbered drill features. BT-RX receives SPOT-TX-3V, BT-TX on SPOT-RX-3V,
+    multiple 3.3 V and GPS power nets. No module revision.
+  dimensions: Four banks centred on X ±23. Bank pairs separated by 4.3 and rows by
+    2. Three Ø2.5 board holes at (0,30) and (±17,−30) and eight Ø1.2 holes. Display
+    shows only a 56 × 65 × 1.6 example coupon with 0.035 lands. No assumed donor outline.
+  land_pattern: Original board data via ranked_intake --batch 601_1100 1015 --pads.
+    No production footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1015. Approximate
+    display only.
+  orientation: Original R0. Local upper banks have 3 pairs each, lower left 4 pairs
+    and lower right 8 pairs. EAGLE Y up. Lower right is the UART bank.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 1015, U4. See queue/601_1100/research.json.
+electrical:
+  pinout: BT-RX at +20.85,−18 on SPOT-TX-3V and BT-TX at +25.15,−18 on SPOT-RX-3V.
+    3.3V@1–4, 3VMSP and BATT on 3.3V, five GND. Separate 1.8V-GPS, 3V-GPS and 3V-PIC.
+    ON/OFF on active-low ON-3V. Remaining pads unrouted.
+id: electronic_module_satellite_spot_connect_run_spot_run_interface
+id_no_class: electronic_module_satellite_spot_connect_run_spot_run_interface
+id_no_size: electronic_module_satellite_spot_connect_run_spot_run_interface
+id_no_type: electronic_module_satellite_spot_connect_run_spot_run_interface
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: satellite spot connect run spot run interface module
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_satellite_spot_connect_run_spot_run_interface
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_satellite_spot_connect_run_spot_run_interface
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_satellite_spot_connect_run_spot_run_interface
+manufacturers: []
+md5: 1845e71e0dfd46033ddbbc2af96b46f0
+md5_10: 1845e71e0d
+md5_10_upper: 1845E71E0D
+md5_5: 1845e
+md5_5_upper: 1845E
+md5_6: 1845e7
+md5_6_alpha: y3fryy
+md5_6_alpha_legacy: y3fr
+md5_6_alpha_upper: Y3FRYY
+md5_6_upper: 1845E7
+name: Electronic Module Satellite Spot Connect Run Spot Run Interface
+name_no_class: Electronic Module Satellite Spot Connect Run Spot Run Interface
+name_no_size: Electronic Module Satellite Spot Connect Run Spot Run Interface
+name_no_type: Electronic Module Satellite Spot Connect Run Spot Run Interface
+name_proper: SparkFun Run Spot Run SPOT Connect docking interface (board reference)
+name_readable: SparkFun Run Spot Run SPOT Connect docking interface (board reference)
+name_readable_override: SparkFun Run Spot Run SPOT Connect docking interface (board
+  reference)
+name_short: SparkFun Run Spot Run SPOT Connect docking interface (board reference)
+name_space: electronic module satellite spot connect run spot run interface
+name_upper: ELECTRONIC MODULE SATELLITE SPOT CONNECT RUN SPOT RUN INTERFACE
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: other
+      category_name: Other
+      dimensions_mm:
+        alignment_drill: 1.2
+        contact_count: 36
+        contact_pitch: 2
+        land_length: 2.7
+        land_width: 0.8
+        mount_drill: 2.5
+        paired_spacing: 4.3
+      directory: parts\electronic_module_satellite_spot_connect_run_spot_run_interface
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Confirm whether the board receives salvaged hardware.
+          Check antenna clearance, ground straps, power sequencing and UART direction.
+        board_evidence: SparkFun Run Spot Run U4 SPOT-CONNECT module has 36 named
+          pads plus 11 unnumbered drill features. BT-RX receives SPOT-TX-3V, BT-TX
+          on SPOT-RX-3V, multiple 3.3 V and GPS power nets. No module revision.
+        dimensions: Four banks centred on X ±23. Bank pairs separated by 4.3 and rows
+          by 2. Three Ø2.5 board holes at (0,30) and (±17,−30) and eight Ø1.2 holes.
+          Display shows only a 56 × 65 × 1.6 example coupon with 0.035 lands. No assumed
+          donor outline.
+        land_pattern: Original board data via ranked_intake --batch 601_1100 1015
+          --pads. No production footprint assigned.
+        marking: No verified fixed lettering. Omit production text.
+        model_reference: kicad_agents/ranked_reference_models.py rank 1015. Approximate
+          display only.
+        orientation: Original R0. Local upper banks have 3 pairs each, lower left
+          4 pairs and lower right 8 pairs. EAGLE Y up. Lower right is the UART bank.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 1015, U4. See
+          queue/601_1100/research.json.
+      electrical:
+        pinout: BT-RX at +20.85,−18 on SPOT-TX-3V and BT-TX at +25.15,−18 on SPOT-RX-3V.
+          3.3V@1–4, 3VMSP and BATT on 3.3V, five GND. Separate 1.8V-GPS, 3V-GPS and
+          3V-PIC. ON/OFF on active-low ON-3V. Remaining pads unrouted.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: satellite spot connect run spot run interface module
+      manufacturers: []
+      name: electronic_module_satellite_spot_connect_run_spot_run_interface
+      name_proper: SparkFun Run Spot Run SPOT Connect docking interface (board reference)
+      name_readable: SparkFun Run Spot Run SPOT Connect docking interface (board reference)
+      name_readable_override: SparkFun Run Spot Run SPOT Connect docking interface
+        (board reference)
+      name_short: SparkFun Run Spot Run SPOT Connect docking interface (board reference)
+      name_space: electronic module satellite spot connect run spot run interface
+      name_upper: ELECTRONIC MODULE SATELLITE SPOT CONNECT RUN SPOT RUN INTERFACE
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/module/satellite/spot_connect/README.md
+        oomp_id: electronic_module_satellite_spot_connect_run_spot_run_interface
+        pins: []
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_module_satellite_spot_connect_run_spot_run_interface
+        - title: Type
+          value: Module
+        - title: Package / style
+          value: satellite
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_satellite_spot_connect_run_spot_run_interface
+        summary: SparkFun Run Spot Run SPOT Connect docking interface (board reference)
+          is an OOMP electronic module definition. It uses the satellite package or
+          form factor.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: module
+        - level: 3
+          value: satellite
+        - level: 4
+          value: spot_connect
+        - level: 5
+          value: run_spot_run_interface
+      procurement_notes: No verified order assigned. Evidence needed — Module revision,
+        donor order, detailed mating drawing and RF restrictions.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_satellite_spot_connect_run_spot_run_interface
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: module
+      taxonomy_3: satellite
+      taxonomy_4: spot_connect
+      taxonomy_5: run_spot_run_interface
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_module_satellite_spot_connect_run_spot_run_interface/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_module_satellite_spot_connect_run_spot_run_interface
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/module/satellite/spot_connect/README.md
+  oomp_id: electronic_module_satellite_spot_connect_run_spot_run_interface
+  pins: []
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_module_satellite_spot_connect_run_spot_run_interface
+  - title: Type
+    value: Module
+  - title: Package / style
+    value: satellite
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_module_satellite_spot_connect_run_spot_run_interface
+  summary: SparkFun Run Spot Run SPOT Connect docking interface (board reference)
+    is an OOMP electronic module definition. It uses the satellite package or form
+    factor.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: module
+  - level: 3
+    value: satellite
+  - level: 4
+    value: spot_connect
+  - level: 5
+    value: run_spot_run_interface
+procurement_notes: No verified order assigned. Evidence needed — Module revision,
+  donor order, detailed mating drawing and RF restrictions.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_module_satellite_spot_connect_run_spot_run_interface
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: module
+taxonomy_2_capital: Module
+taxonomy_2_first_letter: m
+taxonomy_2_first_letter_upper: M
+taxonomy_2_length_1: m
+taxonomy_2_length_2: mo
+taxonomy_2_length_3: mod
+taxonomy_2_length_4: modu
+taxonomy_2_length_5: modul
+taxonomy_2_upper: MODULE
+taxonomy_2_upper_length_1: M
+taxonomy_2_upper_length_2: MO
+taxonomy_2_upper_length_3: MOD
+taxonomy_2_upper_length_4: MODU
+taxonomy_2_upper_length_5: MODUL
+taxonomy_3: satellite
+taxonomy_3_capital: Satellite
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: sa
+taxonomy_3_length_3: sat
+taxonomy_3_length_4: sate
+taxonomy_3_length_5: satel
+taxonomy_3_upper: SATELLITE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SA
+taxonomy_3_upper_length_3: SAT
+taxonomy_3_upper_length_4: SATE
+taxonomy_3_upper_length_5: SATEL
+taxonomy_4: spot_connect
+taxonomy_4_capital: Spot Connect
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: sp
+taxonomy_4_length_3: spo
+taxonomy_4_length_4: spot
+taxonomy_4_length_5: spot_
+taxonomy_4_upper: SPOT_CONNECT
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SP
+taxonomy_4_upper_length_3: SPO
+taxonomy_4_upper_length_4: SPOT
+taxonomy_4_upper_length_5: SPOT_
+taxonomy_5: run_spot_run_interface
+taxonomy_5_capital: Run Spot Run Interface
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: ru
+taxonomy_5_length_3: run
+taxonomy_5_length_4: run_
+taxonomy_5_length_5: run_s
+taxonomy_5_upper: RUN_SPOT_RUN_INTERFACE
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RU
+taxonomy_5_upper_length_3: RUN
+taxonomy_5_upper_length_4: RUN_
+taxonomy_5_upper_length_5: RUN_S
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_module_satellite_spot_connect_run_spot_run_interface/working.yaml

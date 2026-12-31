@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_driver_h_bridge_motor_to_220_11_texas_instruments_lmd18201t_nopb](electronic_ic_driver_h_bridge_motor_to_220_11_texas_instruments_lmd18201t_nopb.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_driver_h_bridge_motor_to_220_11_texas_instruments_lmd18201t_nopb`. [License](../LICENSE.md).

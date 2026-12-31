@@ -1,0 +1,194 @@
+# Lite-On LTR-329ALS-01 ambient light sensor, ChipLED-4
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/sensor/ambient_light/chipled_4/lite_on/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`3WKBA`** or the three words **goat modify mass**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Use the V1.5 pin map. Confirm board land overlap, I&#x00B2;C levels, startup delay and optical window clearance.
+- **board evidence** — Adafruit LTR-329 X2 uses pin 1 at 3.3 V, 2 GND, 3 SDA, 4 SCL. Original 0.75 &#x00D7; 0.70 lands on 1.20 &#x00D7; 1.35 mm grid give broader coverage than recommended lands. Distinct from the six-terminal LTR-303.
+- **dimensions** — 2 &#x00D7; 2 &#x00D7; 0.70 mm ChipLED. Four 0.60 &#x00D7; 0.45 mm contacts before rotation. Centred detector 0.32 &#x00D7; 0.29 mm before rotation.
+- **land pattern** — Rotated manufacturer RLP is 0.60 &#x00D7; 0.70 mm on 1.40 mm row spacing, 1.20 mm pitch. Equal-size stencil apertures at 0.11 or 0.127 mm thickness.
+- **marking** — Pin 1 black rectangle is shown. No text inferred.
+- **model reference** — ChipLED body, marker and detector per outline. Lens tint, die field, marker dimensions and colours illustrative.
+- **orientation** — Rotate vendor top view 90&#x00B0; clockwise for pin 1 upper left. Pin 2 below, 3 lower right and 4 upper right. Follow V1.5 pin assignment.
+- **package reference** — Lite-On LTR-329ALS-01 V1.5. PDF p. 3 outline, pp. 4&#x2013;5 pin map and ratings, p. 26 lands and stencil, p. 28 pinout revision.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Lite-On |
+| OOMP ID | `electronic_ic_sensor_ambient_light_chipled_4_lite_on_ltr_329als_01` |
+| Type | IC |
+| Package / style | chipled 4 |
+| Length &#x00D7; width | 2.0 &#x00D7; 2.0 mm |
+| Documented pins | 4 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Interface | I&#x00B2;C with 1.7 V logic capability |
+| Operating temperature | &#x2212;30 to +70 &#x00B0;C |
+| Sensing | Visible plus infrared and infrared channels |
+| Supply voltage | 2.4 to 3.6 V |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Lite-On LTR-329ALS-01 ambient light sensor, ChipLED-4 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Detector Height | 0.32 mm |
+| Detector Width | 0.29 mm |
+| Height | 0.7 mm |
+| Lead Pitch | 1.2 mm |
+| Length | 2.0 mm |
+| Row Spacing | 1.4 mm |
+| Width | 2.0 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `LTR-329ALS-01` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | VDD | power_in |
+| 2 | GND | power_in |
+| 3 | SDA | bidirectional |
+| 4 | SCL | input |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://learn.adafruit.com/adafruit-ltr-329-ltr-303/downloads)
+
+
+
+Lite-On LTR-329ALS-01 V1.5. PDF p. 3 outline, pp. 4&#x2013;5 pin map and ratings, p. 26 lands and stencil, p. 28 pinout revision.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_sensor_ambient_light_chipled_4_lite_on_ltr_329als_01)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `sensor` |
+| 4 | `ambient_light` |
+| 5 | `chipled_4` |
+| 14 | `lite_on` |
+| 15 | `ltr_329als_01` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_sensor_ambient_light_chipled_4_lite_on_ltr_329als_01.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_sensor_ambient_light_chipled_4_lite_on_ltr_329als_01.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_ambient_light_chipled_4_lite_on_ltr_329als_01)
+
+
+
+[Browse this category](../../navigation/electronic/ic/sensor/ambient_light/chipled_4/lite_on/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

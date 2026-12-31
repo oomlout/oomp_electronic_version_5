@@ -1,0 +1,86 @@
+category: resistor
+category_name: Resistor
+datasheet_note: Vishay Dale Thin Film FC 60093, 11-May-2026 pp. 1, 2, 4. FC0402E6000FST1.
+  E temperature grade, 6000 = 600 Ω, F tolerance, S wraparound lead-free, T1 preferred
+  1000 tape and reel. Element voltage 30 V. Power limits applied voltage to 5.48 V
+  at 70 °C.
+datasheet_url: https://www.vishay.com/doc?60093
+diagram_evidence: Vishay Dale Thin Film FC 60093, 11-May-2026 pp. 1, 2, 4. FC0402E6000FST1.
+  E temperature grade, 6000 = 600 Ω, F tolerance, S wraparound lead-free, T1 preferred
+  1000 tape and reel. Element voltage 30 V. Power limits applied voltage to 5.48 V
+  at 70 °C. Wraparound Sn96.5 Ag3 Cu0.5. D and E 0.254 ±0.127 mm. Nominal bottom contact
+  at X 0.2795–0.5335 overlaps board land X 0.208–0.808. Check tolerance extremes,
+  especially width against 0.60 mm pads.
+dimensions_mm:
+  height: 0.381
+  length: 1.067
+  maximum_height: 0.4191
+  width: 0.559
+distributors: []
+drawing_handoff:
+  assembly: BQ25185 ZHCSTK2B p. 7. The 1 V typical ISET voltage gives approximately
+    1.67 mW per 600 Ω. KISET 300 AΩ typical implies 0.5 A charge with R20 alone, 1
+    A with R1 paralleled. Confirm battery limits and jumper state. These are bias
+    resistors, no current-shunt role. Observe ESD controls.
+  board_evidence: Both Adafruit BQ25185 3.3 V buck and 5 V boost boards, IC2 pin 8
+    ISET. R20 is always from ISET to GND. R1 connects ISET to N$1 and SJ1.1, SJ1.2
+    GND. SJ1 is SOLDERJUMPER_CLOSEDWIRE so both 600 Ω branches are present by default.
+    Four placements, no Kelvin leads. Original 0.60 × 0.60 lands at X ±0.508.
+  dimensions: 1.067 ±0.203 × 0.559 ±0.127 × 0.381 ±0.0381 mm. Nichrome film on alumina.
+  land_pattern: Nominal bottom contact at X 0.2795–0.5335 overlaps board land X 0.208–0.808.
+    Check tolerance extremes, especially width against 0.60 mm pads.
+  marking: No fixed top legend documented for this order. Omit text in the illustration.
+  marking_source: datsheet.pdf p. 1
+  model_reference: KiCad Resistor_SMD:R_0402_1005Metric. Display height 0.381 mm.
+    Finish and termination relief are illustrative.
+  orientation: Two passive ends. Either orientation is electrically equivalent.
+  package_reference: Vishay Dale Thin Film FC0402E6000FST1 imperial 0402
+  terminals: Wraparound Sn96.5 Ag3 Cu0.5. D and E 0.254 ±0.127 mm.
+electrical:
+  power_rating: 0.050 W at 70 °C
+  resistance: 600 Ω
+  resistance_tolerance: ±1%
+  temperature_coefficient: ±25 ppm/°C from −55 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+  machine_solder: Resistor_SMD:R_0402_1005Metric
+  symbol: Device:R_Small
+lcsc_search: 0402 600Ω
+manufacturer: Vishay Dale Thin Film
+manufacturers:
+- manufacturer: Vishay Dale Thin Film
+  part_number: FC0402E6000FST1
+name_proper: Resistor 600 Ohm 0402
+name_readable: Resistor 600 Ohm 0402
+name_short: Resistor 600 Ohm 0402
+part_number_manufacturer: FC0402E6000FST1
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: Mouser 594-FC0402E6000FST1, non-stocked, minimum 1000. Board names
+  a generic value and size. Distributor order is an engineering selection. Verify
+  sourcing, solder lands and circuit before production.
+product_url: https://www.mouser.co.uk/en/ProductDetail/Vishay-Thin-Film/FC0402E6000FST1?qs=sGAEpiMZZMvJ0LzZQ6JhWoAMzN%2F9qrwSOQoKLB318PcEFkufCaW0BQ%3D%3D
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: resistor
+taxonomy_3: '0402'
+taxonomy_4: 600_ohm
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_0402_600_ohm/working.yaml

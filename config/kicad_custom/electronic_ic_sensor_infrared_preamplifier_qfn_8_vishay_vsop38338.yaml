@@ -1,0 +1,89 @@
+id: electronic_ic_sensor_infrared_preamplifier_qfn_8_vishay_vsop38338
+evidence: Vishay 82443 Rev. 1.5 via Farnell. 38 kHz order VSOP38338 and external photodiode interface p. 1, ratings
+  p. 2, package, marking and proposed layout p. 4. Adafruit Infrared Transmit and Receive on Circuit Playground Express
+  in C++ p. 4 confirms 38 kHz demodulation. Vishay p. 4 component-side pattern. Two rows on 1.95 mm centres (1.30
+  mm inner gap) with 0.35 × 0.65 mm pads. As drawn, no central copper or paste. Do not infer a ground connection for
+  the unassigned exposed pad.
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 2.0
+  - 2.0
+  margin: 0.25
+  pads:
+  - - 1
+    - -0.75
+    - 0.975
+    - 0.35
+    - 0.65
+  - - 2
+    - -0.25
+    - 0.975
+    - 0.35
+    - 0.65
+  - - 3
+    - 0.25
+    - 0.975
+    - 0.35
+    - 0.65
+  - - 4
+    - 0.75
+    - 0.975
+    - 0.35
+    - 0.65
+  - - 5
+    - 0.75
+    - -0.975
+    - 0.35
+    - 0.65
+  - - 6
+    - 0.25
+    - -0.975
+    - 0.35
+    - 0.65
+  - - 7
+    - -0.25
+    - -0.975
+    - 0.35
+    - 0.65
+  - - 8
+    - -0.75
+    - -0.975
+    - 0.35
+    - 0.65
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -0.71
+    - 0.71
+    - 0.25
+symbol:
+  reference: U
+  left:
+  - - 1
+    - NC
+    - no_connect
+  - - 2
+    - VS
+    - power_in
+  - - 3
+    - OUT
+    - output
+  - - 4
+    - NC
+    - no_connect
+  right:
+  - - 8
+    - GND
+    - power_in
+  - - 7
+    - IN
+    - input
+  - - 6
+    - GND
+    - power_in
+  - - 5
+    - NC
+    - no_connect

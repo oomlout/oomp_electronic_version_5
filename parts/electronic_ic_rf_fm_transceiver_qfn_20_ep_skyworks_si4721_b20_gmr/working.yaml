@@ -1,0 +1,855 @@
+bip_39_2_word_array:
+- tube
+- deer
+bip_39_2_word_no_space: tubedeer
+bip_39_2_word_space: tube deer
+bip_39_2_word_underscore: tube_deer
+bip_39_3_word_array:
+- tube
+- deer
+- nasty
+bip_39_3_word_no_space: tubedeernasty
+bip_39_3_word_space: tube deer nasty
+bip_39_3_word_underscore: tube_deer_nasty
+bip_39_4_word_array:
+- tube
+- deer
+- nasty
+- under
+bip_39_4_word_no_space: tubedeernastyunder
+bip_39_4_word_space: tube deer nasty under
+bip_39_4_word_underscore: tube_deer_nasty_under
+bip_39_full_array:
+- tube
+- deer
+- nasty
+- under
+- atom
+- mirror
+- excite
+- ribbon
+- connect
+- crowd
+- ship
+- stairs
+bip_39_full_no_space: tubedeernastyunderatommirrorexciteribbonconnectcrowdshipstairs
+bip_39_full_space: tube deer nasty under atom mirror excite ribbon connect crowd ship
+  stairs
+bip_39_full_underscore: tube_deer_nasty_under_atom_mirror_excite_ribbon_connect_crowd_ship_stairs
+category: ic
+category_name: IC
+datasheet_note: Silicon Laboratories Si4720/21-B20 Rev. 1.0, PDF pp. 5, 24–25 supply
+  and controls, p. 41 pinout, p. 42 order, p. 43 marking, pp. 44–46 package and PCB
+  land pattern. Skyworks SI4721-B20-GMR reel of 2500, discontinued.
+datasheet_url: https://cdn.sparkfun.com/assets/7/7/e/8/1/Si4720-21-B20.pdf
+dimensions_mm:
+  exposed_pad_length: 1.7
+  exposed_pad_width: 1.7
+  height: 0.55
+  lead_length: 0.4
+  lead_pitch: 0.5
+  lead_width: 0.25
+  length: 3.0
+  maximum_height: 0.6
+  width: 3.0
+directory: parts/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+distributors: []
+drawing_handoff:
+  assembly: Check 70 µm mask web capability, original land gap, stencil, AC coupling,
+    reference clock, reset and address select. Verify matching and RF layout against
+    AN383 and local transmit rules. Keep NC pins floating. Check old stock and firmware
+    revision before purchase.
+  board_evidence: SparkFun Qwiic FM Transceiver Si4721 U1 R270. FMI 2, RF ground 3,
+    TXO 4, reset N$1, SEN ADDR, SCLK 7, SDIO 8, RCLK N$2, VIO 10 and VDD 11 on 3.3V,
+    GND 12 and 21, analog ROUT LOUT RIN LIN 13–16. Original 0.61 mm lands at ±1.335
+    give 2.06 gap below 2.10 minimum, EP 1.60 square. Revised CAD follows p. 46. Board
+    has no explicit order suffix.
+  dimensions: Figure 26 and Table 22. Body 3.00 × 3.00 mm, height 0.55 ±0.05 mm. Side
+    terminals 0.25 × 0.40 mm at 0.50 pitch. Four 0.32 square corner terminals on 2.53
+    mm spacing. Central 1.70 square exposed pad.
+  land_pattern: Figure 27 and Table 23. 0.34 mm square corners, 0.28 × 0.60 lands
+    at 2.71 row spacing for 2.11 inner gap and 3.31 span. Side lands have square inner
+    ends instead of drawing radii. 1.73 square ground land. NSMD mask clearance 0.06
+    mm. 0.125 mm stencil, peripheral 1:1 and single 1.45 square centre aperture, 70.25%
+    paste.
+  marking: Section 9.3 first line 2120 denotes Si4721 and firmware 2.0. Omit tracking
+    and date rows. Rotate marking clockwise so the 0.50 mm dot is at pin 1 upper left.
+  model_reference: Figure 26 package outline. Nominal dimensions with illustrative
+    fillets, inset pin indicator, terminal ends and laser typography.
+  orientation: Top view p. 41. Pin 1 NC upper left, 6 lower left, 11 lower right,
+    16 upper right. Unnumbered central GND pad assigned 21 here.
+  package_reference: Silicon Laboratories Si4720/21-B20 Rev. 1.0, PDF pp. 5, 24–25
+    supply and controls, p. 41 pinout, p. 42 order, p. 43 marking, pp. 44–46 package
+    and PCB land pattern. Skyworks SI4721-B20-GMR reel of 2500, discontinued.
+electrical:
+  frequency: 76–108 MHz FM, RDS/RBDS receive and transmit
+  ground: 3, 12 and exposed pad 21 to ground plane. Leave 1 and 20 open.
+  interface: 2-wire, 3-wire or SPI control plus analog or digital audio
+  io_voltage: VIO 1.5 to 3.6 V
+  operating_temperature: −20 to +85 °C per p. 42 ordering guide, narrower than distributor
+    listing
+  supply_voltage: VDD 2.7 to 5.5 V
+id: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+id_no_class: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+id_no_size: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+id_no_type: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+  symbol: OOMP_Custom:electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+lcsc_search: SI4721-B20-GMR
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+manufacturer: Skyworks
+manufacturers:
+- manufacturer: Skyworks
+  part_number: SI4721-B20-GMR
+md5: ea072a4cf660e51b13b5c82f268b186a
+md5_10: ea072a4cf6
+md5_10_upper: EA072A4CF6
+md5_5: ea072
+md5_5_upper: EA072
+md5_6: ea072a
+md5_6_alpha: 94qay
+md5_6_alpha_legacy: 94qay
+md5_6_alpha_upper: 94QAY
+md5_6_upper: EA072A
+name: Electronic Ic Rf Fm Transceiver Qfn 20 Ep Skyworks Si4721 B20 Gmr
+name_no_class: Electronic Ic Rf Fm Transceiver Qfn 20 Ep Skyworks Si4721 B20 Gmr
+name_no_size: Electronic Ic Rf Fm Transceiver Qfn 20 Ep Skyworks Si4721 B20 Gmr
+name_no_type: Electronic Ic Rf Fm Transceiver Qfn 20 Ep Skyworks Si4721 B20 Gmr
+name_proper: Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS encoder
+  and decoder, 3 mm QFN-20
+name_readable: Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS encoder
+  and decoder, 3 mm QFN-20
+name_readable_override: Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS
+  encoder and decoder, 3 mm QFN-20
+name_short: Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS encoder
+  and decoder, 3 mm QFN-20
+name_space: electronic ic rf fm transceiver qfn 20 ep skyworks si4721 b20 gmr
+name_upper: ELECTRONIC IC RF FM TRANSCEIVER QFN 20 EP SKYWORKS SI4721 B20 GMR
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: ic
+      category_name: IC
+      datasheet_note: Silicon Laboratories Si4720/21-B20 Rev. 1.0, PDF pp. 5, 24–25
+        supply and controls, p. 41 pinout, p. 42 order, p. 43 marking, pp. 44–46 package
+        and PCB land pattern. Skyworks SI4721-B20-GMR reel of 2500, discontinued.
+      datasheet_url: https://cdn.sparkfun.com/assets/7/7/e/8/1/Si4720-21-B20.pdf
+      dimensions_mm:
+        exposed_pad_length: 1.7
+        exposed_pad_width: 1.7
+        height: 0.55
+        lead_length: 0.4
+        lead_pitch: 0.5
+        lead_width: 0.25
+        length: 3.0
+        maximum_height: 0.6
+        width: 3.0
+      directory: parts\electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+      distributors: []
+      drawing_handoff:
+        assembly: Check 70 µm mask web capability, original land gap, stencil, AC
+          coupling, reference clock, reset and address select. Verify matching and
+          RF layout against AN383 and local transmit rules. Keep NC pins floating.
+          Check old stock and firmware revision before purchase.
+        board_evidence: SparkFun Qwiic FM Transceiver Si4721 U1 R270. FMI 2, RF ground
+          3, TXO 4, reset N$1, SEN ADDR, SCLK 7, SDIO 8, RCLK N$2, VIO 10 and VDD
+          11 on 3.3V, GND 12 and 21, analog ROUT LOUT RIN LIN 13–16. Original 0.61
+          mm lands at ±1.335 give 2.06 gap below 2.10 minimum, EP 1.60 square. Revised
+          CAD follows p. 46. Board has no explicit order suffix.
+        dimensions: Figure 26 and Table 22. Body 3.00 × 3.00 mm, height 0.55 ±0.05
+          mm. Side terminals 0.25 × 0.40 mm at 0.50 pitch. Four 0.32 square corner
+          terminals on 2.53 mm spacing. Central 1.70 square exposed pad.
+        land_pattern: Figure 27 and Table 23. 0.34 mm square corners, 0.28 × 0.60
+          lands at 2.71 row spacing for 2.11 inner gap and 3.31 span. Side lands have
+          square inner ends instead of drawing radii. 1.73 square ground land. NSMD
+          mask clearance 0.06 mm. 0.125 mm stencil, peripheral 1:1 and single 1.45
+          square centre aperture, 70.25% paste.
+        marking: Section 9.3 first line 2120 denotes Si4721 and firmware 2.0. Omit
+          tracking and date rows. Rotate marking clockwise so the 0.50 mm dot is at
+          pin 1 upper left.
+        model_reference: Figure 26 package outline. Nominal dimensions with illustrative
+          fillets, inset pin indicator, terminal ends and laser typography.
+        orientation: Top view p. 41. Pin 1 NC upper left, 6 lower left, 11 lower right,
+          16 upper right. Unnumbered central GND pad assigned 21 here.
+        package_reference: Silicon Laboratories Si4720/21-B20 Rev. 1.0, PDF pp. 5,
+          24–25 supply and controls, p. 41 pinout, p. 42 order, p. 43 marking, pp.
+          44–46 package and PCB land pattern. Skyworks SI4721-B20-GMR reel of 2500,
+          discontinued.
+      electrical:
+        frequency: 76–108 MHz FM, RDS/RBDS receive and transmit
+        ground: 3, 12 and exposed pad 21 to ground plane. Leave 1 and 20 open.
+        interface: 2-wire, 3-wire or SPI control plus analog or digital audio
+        io_voltage: VIO 1.5 to 3.6 V
+        operating_temperature: −20 to +85 °C per p. 42 ordering guide, narrower than
+          distributor listing
+        supply_voltage: VDD 2.7 to 5.5 V
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+        symbol: OOMP_Custom:electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+      lcsc_search: SI4721-B20-GMR
+      manufacturer: Skyworks
+      manufacturers:
+      - manufacturer: Skyworks
+        part_number: SI4721-B20-GMR
+      name: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+      name_proper: Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS
+        encoder and decoder, 3 mm QFN-20
+      name_readable: Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS
+        encoder and decoder, 3 mm QFN-20
+      name_readable_override: Skyworks SI4721-B20-GMR broadcast FM transceiver with
+        RDS/RBDS encoder and decoder, 3 mm QFN-20
+      name_short: Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS encoder
+        and decoder, 3 mm QFN-20
+      name_space: electronic ic rf fm transceiver qfn 20 ep skyworks si4721 b20 gmr
+      name_upper: ELECTRONIC IC RF FM TRANSCEIVER QFN 20 EP SKYWORKS SI4721 B20 GMR
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: SI4721-B20-GMR
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: SI4721-B20-GMR
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/rf/fm_transceiver/qfn_20_ep/skyworks/README.md
+        oomp_id: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+        pins:
+        - name: NC
+          number: '1'
+          type: no_connect
+        - name: FMI
+          number: '2'
+          type: input
+        - name: RFGND
+          number: '3'
+          type: power_in
+        - name: TXO
+          number: '4'
+          type: output
+        - name: nRST
+          number: '5'
+          type: input
+        - name: nSEN
+          number: '6'
+          type: input
+        - name: SCLK
+          number: '7'
+          type: input
+        - name: SDIO
+          number: '8'
+          type: bidirectional
+        - name: RCLK
+          number: '9'
+          type: input
+        - name: VIO
+          number: '10'
+          type: power_in
+        - name: VDD
+          number: '11'
+          type: power_in
+        - name: GND
+          number: '12'
+          type: power_in
+        - name: ROUT/DIN
+          number: '13'
+          type: bidirectional
+        - name: LOUT/DFS
+          number: '14'
+          type: bidirectional
+        - name: RIN/DOUT
+          number: '15'
+          type: bidirectional
+        - name: LIN/DFS
+          number: '16'
+          type: input
+        - name: GPO3/DCLK
+          number: '17'
+          type: bidirectional
+        - name: GPO2/INT
+          number: '18'
+          type: output
+        - name: GPO1
+          number: '19'
+          type: output
+        - name: NC
+          number: '20'
+          type: no_connect
+        - name: EP_GND
+          number: '21'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: qfn 20 ep
+        - title: Length × width
+          value: 3.0 × 3.0 mm
+        - title: Documented pins
+          value: 21
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+        summary: Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS encoder
+          and decoder, 3 mm QFN-20 is an OOMP electronic ic definition. It uses the
+          qfn 20 ep package or form factor. Its listed length and width are 3.0 ×
+          3.0 mm. The definition includes 21 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: rf
+        - level: 4
+          value: fm_transceiver
+        - level: 5
+          value: qfn_20_ep
+        - level: 14
+          value: skyworks
+        - level: 15
+          value: si4721_b20_gmr
+      pins:
+        pin_1:
+          name: NC
+          number: '1'
+          type: no_connect
+        pin_10:
+          name: VIO
+          number: '10'
+          type: power_in
+        pin_11:
+          name: VDD
+          number: '11'
+          type: power_in
+        pin_12:
+          name: GND
+          number: '12'
+          type: power_in
+        pin_13:
+          name: ROUT/DIN
+          number: '13'
+          type: bidirectional
+        pin_14:
+          name: LOUT/DFS
+          number: '14'
+          type: bidirectional
+        pin_15:
+          name: RIN/DOUT
+          number: '15'
+          type: bidirectional
+        pin_16:
+          name: LIN/DFS
+          number: '16'
+          type: input
+        pin_17:
+          name: GPO3/DCLK
+          number: '17'
+          type: bidirectional
+        pin_18:
+          name: GPO2/INT
+          number: '18'
+          type: output
+        pin_19:
+          name: GPO1
+          number: '19'
+          type: output
+        pin_2:
+          name: FMI
+          number: '2'
+          type: input
+        pin_20:
+          name: NC
+          number: '20'
+          type: no_connect
+        pin_21:
+          name: EP_GND
+          number: '21'
+          type: passive
+        pin_3:
+          name: RFGND
+          number: '3'
+          type: power_in
+        pin_4:
+          name: TXO
+          number: '4'
+          type: output
+        pin_5:
+          name: nRST
+          number: '5'
+          type: input
+        pin_6:
+          name: nSEN
+          number: '6'
+          type: input
+        pin_7:
+          name: SCLK
+          number: '7'
+          type: input
+        pin_8:
+          name: SDIO
+          number: '8'
+          type: bidirectional
+        pin_9:
+          name: RCLK
+          number: '9'
+          type: input
+      product_url: https://www.digikey.com/en/products/detail/skyworks-solutions-inc/SI4721-B20-GMR/2278322
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: skyworks
+      taxonomy_15: si4721_b20_gmr
+      taxonomy_2: ic
+      taxonomy_3: rf
+      taxonomy_4: fm_transceiver
+      taxonomy_5: qfn_20_ep
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+part_number_manufacturer: SI4721-B20-GMR
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: SI4721-B20-GMR
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/rf/fm_transceiver/qfn_20_ep/skyworks/README.md
+  oomp_id: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+  pins:
+  - name: NC
+    number: '1'
+    type: no_connect
+  - name: FMI
+    number: '2'
+    type: input
+  - name: RFGND
+    number: '3'
+    type: power_in
+  - name: TXO
+    number: '4'
+    type: output
+  - name: nRST
+    number: '5'
+    type: input
+  - name: nSEN
+    number: '6'
+    type: input
+  - name: SCLK
+    number: '7'
+    type: input
+  - name: SDIO
+    number: '8'
+    type: bidirectional
+  - name: RCLK
+    number: '9'
+    type: input
+  - name: VIO
+    number: '10'
+    type: power_in
+  - name: VDD
+    number: '11'
+    type: power_in
+  - name: GND
+    number: '12'
+    type: power_in
+  - name: ROUT/DIN
+    number: '13'
+    type: bidirectional
+  - name: LOUT/DFS
+    number: '14'
+    type: bidirectional
+  - name: RIN/DOUT
+    number: '15'
+    type: bidirectional
+  - name: LIN/DFS
+    number: '16'
+    type: input
+  - name: GPO3/DCLK
+    number: '17'
+    type: bidirectional
+  - name: GPO2/INT
+    number: '18'
+    type: output
+  - name: GPO1
+    number: '19'
+    type: output
+  - name: NC
+    number: '20'
+    type: no_connect
+  - name: EP_GND
+    number: '21'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: qfn 20 ep
+  - title: Length × width
+    value: 3.0 × 3.0 mm
+  - title: Documented pins
+    value: 21
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+  summary: Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS encoder
+    and decoder, 3 mm QFN-20 is an OOMP electronic ic definition. It uses the qfn
+    20 ep package or form factor. Its listed length and width are 3.0 × 3.0 mm. The
+    definition includes 21 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: rf
+  - level: 4
+    value: fm_transceiver
+  - level: 5
+    value: qfn_20_ep
+  - level: 14
+    value: skyworks
+  - level: 15
+    value: si4721_b20_gmr
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: VIO
+    number: '10'
+    type: power_in
+  pin_11:
+    name: VDD
+    number: '11'
+    type: power_in
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_13:
+    name: ROUT/DIN
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: LOUT/DFS
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: RIN/DOUT
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: LIN/DFS
+    number: '16'
+    type: input
+  pin_17:
+    name: GPO3/DCLK
+    number: '17'
+    type: bidirectional
+  pin_18:
+    name: GPO2/INT
+    number: '18'
+    type: output
+  pin_19:
+    name: GPO1
+    number: '19'
+    type: output
+  pin_2:
+    name: FMI
+    number: '2'
+    type: input
+  pin_20:
+    name: NC
+    number: '20'
+    type: no_connect
+  pin_21:
+    name: EP_GND
+    number: '21'
+    type: passive
+  pin_3:
+    name: RFGND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: TXO
+    number: '4'
+    type: output
+  pin_5:
+    name: nRST
+    number: '5'
+    type: input
+  pin_6:
+    name: nSEN
+    number: '6'
+    type: input
+  pin_7:
+    name: SCLK
+    number: '7'
+    type: input
+  pin_8:
+    name: SDIO
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: RCLK
+    number: '9'
+    type: input
+product_url: https://www.digikey.com/en/products/detail/skyworks-solutions-inc/SI4721-B20-GMR/2278322
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: skyworks
+taxonomy_14_capital: Skyworks
+taxonomy_14_first_letter: s
+taxonomy_14_first_letter_upper: S
+taxonomy_14_length_1: s
+taxonomy_14_length_2: sk
+taxonomy_14_length_3: sky
+taxonomy_14_length_4: skyw
+taxonomy_14_length_5: skywo
+taxonomy_14_upper: SKYWORKS
+taxonomy_14_upper_length_1: S
+taxonomy_14_upper_length_2: SK
+taxonomy_14_upper_length_3: SKY
+taxonomy_14_upper_length_4: SKYW
+taxonomy_14_upper_length_5: SKYWO
+taxonomy_15: si4721_b20_gmr
+taxonomy_15_capital: Si4721 B20 Gmr
+taxonomy_15_first_letter: s
+taxonomy_15_first_letter_upper: S
+taxonomy_15_length_1: s
+taxonomy_15_length_2: si
+taxonomy_15_length_3: si4
+taxonomy_15_length_4: si47
+taxonomy_15_length_5: si472
+taxonomy_15_upper: SI4721_B20_GMR
+taxonomy_15_upper_length_1: S
+taxonomy_15_upper_length_2: SI
+taxonomy_15_upper_length_3: SI4
+taxonomy_15_upper_length_4: SI47
+taxonomy_15_upper_length_5: SI472
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: rf
+taxonomy_3_capital: Rf
+taxonomy_3_first_letter: r
+taxonomy_3_first_letter_upper: R
+taxonomy_3_length_1: r
+taxonomy_3_length_2: rf
+taxonomy_3_length_3: rf
+taxonomy_3_length_4: rf
+taxonomy_3_length_5: rf
+taxonomy_3_upper: RF
+taxonomy_3_upper_length_1: R
+taxonomy_3_upper_length_2: RF
+taxonomy_3_upper_length_3: RF
+taxonomy_3_upper_length_4: RF
+taxonomy_3_upper_length_5: RF
+taxonomy_4: fm_transceiver
+taxonomy_4_capital: Fm Transceiver
+taxonomy_4_first_letter: f
+taxonomy_4_first_letter_upper: F
+taxonomy_4_length_1: f
+taxonomy_4_length_2: fm
+taxonomy_4_length_3: fm_
+taxonomy_4_length_4: fm_t
+taxonomy_4_length_5: fm_tr
+taxonomy_4_upper: FM_TRANSCEIVER
+taxonomy_4_upper_length_1: F
+taxonomy_4_upper_length_2: FM
+taxonomy_4_upper_length_3: FM_
+taxonomy_4_upper_length_4: FM_T
+taxonomy_4_upper_length_5: FM_TR
+taxonomy_5: qfn_20_ep
+taxonomy_5_capital: Qfn 20 Ep
+taxonomy_5_first_letter: q
+taxonomy_5_first_letter_upper: Q
+taxonomy_5_length_1: q
+taxonomy_5_length_2: qf
+taxonomy_5_length_3: qfn
+taxonomy_5_length_4: qfn_
+taxonomy_5_length_5: qfn_2
+taxonomy_5_upper: QFN_20_EP
+taxonomy_5_upper_length_1: Q
+taxonomy_5_upper_length_2: QF
+taxonomy_5_upper_length_3: QFN
+taxonomy_5_upper_length_4: QFN_
+taxonomy_5_upper_length_5: QFN_2
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr/working.yaml

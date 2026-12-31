@@ -3,7 +3,8 @@ PART = "electronic_battery_holder_pp3_through_hole_leaf_contact_memory_protectio
 PACKAGE = "mpd_bc9vpc"
 PAGE = 1
 BOUNDS = [55.12, 30.12, 26.54]
-MATERIALS = {"shell": ("plastic", [.018, .02, .025], .42),
+STUDIO_TURN = True  # Look into the open side of the positive-X leaf contacts.
+MATERIALS = {"shell": ("plastic", [.035, .038, .043], .42),
              "termination": ("metal", [.65, .65, .64], .28)}
 
 

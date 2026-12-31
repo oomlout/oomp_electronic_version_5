@@ -1,0 +1,184 @@
+taxonomy_2: ic
+taxonomy_3: rf
+taxonomy_4: 2_4_ghz_transceiver_usb_32_kb
+taxonomy_5: qfn_32_ep_5x5
+taxonomy_14: nordic_semiconductor
+taxonomy_15: nrf24lu1p_f32q32_t
+name_readable_override: Nordic nRF24LU1P-F32Q32-T 2.4 GHz USB transceiver SoC, 32 kB QFN-32
+manufacturer: Nordic Semiconductor
+part_number_manufacturer: nRF24LU1P-F32Q32-T
+product_url: https://www.digikey.co.uk/en/products/detail/nordic-semiconductor-asa/NRF24LU1P-F32Q32-T/4626386
+datasheet_url: https://4donline.ihs.com/images/VipMasterIC/IC/NRSA/NRSAS00114/NRSAS00114-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6
+datasheet_note: Nordic nRF24LU1+ Product Specification rev. 1.1, pp. 14–16, 18, 176–182. F32Q32-T is the 32 kB tray
+  option.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_rf_2_4_ghz_transceiver_usb_32_kb_qfn_32_ep_5x5_nordic_semiconductor_nrf24lu1p_f32q32_t
+  machine_solder: Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VBUS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: D+
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: D-
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: VSS
+    type: power_in
+  pin_7:
+    number: '7'
+    name: PROG
+    type: input
+  pin_8:
+    number: '8'
+    name: ~{RESET}
+    type: input
+  pin_9:
+    number: '9'
+    name: VDD
+    type: power_in
+  pin_10:
+    number: '10'
+    name: P0.0
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: P0.1
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: VSS
+    type: power_in
+  pin_13:
+    number: '13'
+    name: P0.2
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: P0.3
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: P0.4
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: P0.5
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: VSS
+    type: power_in
+  pin_18:
+    number: '18'
+    name: VSS
+    type: power_in
+  pin_19:
+    number: '19'
+    name: VDD
+    type: power_in
+  pin_20:
+    number: '20'
+    name: VDD_PA
+    type: power_out
+  pin_21:
+    number: '21'
+    name: ANT1
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: ANT2
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: VSS
+    type: power_in
+  pin_24:
+    number: '24'
+    name: VDD
+    type: power_in
+  pin_25:
+    number: '25'
+    name: IREF
+    type: input
+  pin_26:
+    number: '26'
+    name: VSS
+    type: power_in
+  pin_27:
+    number: '27'
+    name: VDD
+    type: power_in
+  pin_28:
+    number: '28'
+    name: DEC1
+    type: power_out
+  pin_29:
+    number: '29'
+    name: DEC2
+    type: power_out
+  pin_30:
+    number: '30'
+    name: VSS
+    type: power_in
+  pin_31:
+    number: '31'
+    name: XC2
+    type: input
+  pin_32:
+    number: '32'
+    name: XC1
+    type: input
+  pin_33:
+    number: '33'
+    name: EP
+    type: no_connect
+dimensions_mm:
+  length: 5.0
+  width: 5.0
+  height: 0.85
+  lead_pitch: 0.5
+  lead_width: 0.23
+  lead_length: 0.4
+  exposed_pad_width: 3.3
+  exposed_pad_length: 3.3
+electrical:
+  supply_voltage: VBUS 4.0–5.25 V with on-chip regulator or external VDD 3.05–3.50 V with VBUS open. Tie and bypass
+    all VDD pins externally.
+  temperature: -40 to +85 °C
+  memory: 32 kB flash
+  radio: Balanced antenna. Maintain DC path to VDD_PA through matching circuit. Check layout against pp. 176–179.
+  interface: USB D+ pin 4 and D- pin 5. External ESD protection recommended. PROG pull-down required.
+drawing_handoff:
+  package_reference: QFN 32 EP 5X5
+  dimensions: P. 180 nominal 5.0 by 5.0 by 0.85, EP 3.30 and pin pitch 0.50. Use KiCad QFN32 display geometry. Index
+    at pin 1.
+  orientation: Top dot by pin 1 VDD. Counterclockwise perimeter. Exposed paddle assigned CAD 33 is internally substrate
+    ground but leave electrically unconnected on the PCB per pp. 15 and 177.
+  land_pattern: KiCad QFN32 5 × 5, 0.50 pitch. P. 180 EP 3.20–3.40 vs legacy 2.50 pad. No thermal vias or net on
+    EP. Check paste area, VSS grounding and RF match.
+  marking: P. 181 F32 fixed nRF over 24LU1P. Omit build, optional X, week, year and wafer lot fields. Font and placement
+    illustrative.
+  model_reference: P. 180 nominal 5.0 by 5.0 by 0.85, EP 3.30 and pin pitch 0.50. Use KiCad QFN32 display geometry.
+    Index at pin 1.
+  board_evidence: U2 on sparkfun_transceiver_breakout_n_rf24_lu1_rp_sma_spark_fun_transceiver_breakout_nrf24_lu1.
+    Eagle U2 called NRF24LU1 in SparkFun WRL-09034. Original upstream README explicitly specifies nRF24LU1+ and
+    32 kB flash. QFN32 0.50 pitch. VBUS 2, D+/- 4/5, PROG 7, reset 8, PA 20 and ANT1/2 21/22. All VDD pins to VCC
+    and seven VSS pins to GND. Centre P$33 unconnected and 2.50 square.
+  assembly: Hold assembly. Confirm actual plus silicon and memory marking. Check 2.50 square legacy centre pad against
+    3.30 nominal paddle, keep unconnected per p. 177. Verify only one supply mode, PROG pull-down, VDD bypass, crystal
+    and RF match.

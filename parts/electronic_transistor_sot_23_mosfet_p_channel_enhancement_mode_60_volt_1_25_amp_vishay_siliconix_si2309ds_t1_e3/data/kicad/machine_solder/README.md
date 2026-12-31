@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3](electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:SOT-23`. [License](../LICENSE.md).

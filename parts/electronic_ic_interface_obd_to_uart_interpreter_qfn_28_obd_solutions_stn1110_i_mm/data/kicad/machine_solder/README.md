@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_interface_obd_to_uart_interpreter_qfn_28_obd_solutions_stn1110_i_mm](electronic_ic_interface_obd_to_uart_interpreter_qfn_28_obd_solutions_stn1110_i_mm.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_interface_obd_to_uart_interpreter_qfn_28_obd_solutions_stn1110_i_mm`. [License](../LICENSE.md).

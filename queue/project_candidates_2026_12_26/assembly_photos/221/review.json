@@ -1,0 +1,16 @@
+{
+  "rank": 221,
+  "source": "https://jlcpcb.com/partdetail/MicrochipTech-MIC5225_2_8YM5TR/C17550964",
+  "board_count": 2,
+  "board_review": "VL53L0X and VL6180X U2 in Eagle VREG_SOT23-5, value MIC5225_2.8V, top R0, 0.95 pitch and 2.6002 mm between rows. Five 0.55 × 1.20 lands. IN 1 and EN 3 tied to VIN, GND 2, pin 4 open, OUT 5 drives 2.8V. Both have nominal 10 µF input (C1 on VL53L0X, C3 on VL6180X) plus 10 µF C2 and 0.1 µF sensor decoupling on output. These two circuits need a fixed-output version. The adjustable version requires an external divider on pin 4.",
+  "assembly": "Verify actual source voltage, headroom, sensor peak/transient load, effective capacitance and thermal margins. Catalogued TI TLV74328PDBVR and LP5907MFX-2.8/NOPB may be considered for a separate 5.5 V maximum input redesign with verified electrical and land overlap. Neither establishes the historical Microchip order.",
+  "missing": "Original manufacturer order acknowledgement or custom-voltage drawing explicitly covering MIC5225 2.8 V fixed SOT-23-5, confirm pin 4 NC, precision and enable, and exact package marking. No inferred QT28 marking.",
+  "recommendation": "Keep needs_evidence. Preserve the documented 2.8 V rail. Standard 2.7 V and 3.0 V values are different outputs.",
+  "verified_local_comparisons": [
+    "config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr/datsheet.pdf",
+    "config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_2_8_volt_sot_23_5_texas_instruments_tlv74328pdbvr/datsheet.pdf",
+    "config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_2_8_volt_sot_23_5_texas_instruments_lp5907mfx_2_8_nopb/datsheet.pdf"
+  ],
+  "evidence": "JLCPCB C17550964 displays MIC5225-2.8YM5 TR, package blank, no sheet and no EasyEDA library. Local Micrel M9999-072908-A p. 2 lists 1.5, 1.8, 2.5, 2.7, 3.0, 3.3 and 5.0 V plus adjustable, with other options via Micrel Marketing. No manufacturer confirmation of a 2.8 V stock order.",
+  "alternative_review": "Both sensor boards label VIN as 3–5 V. At 3.0 V the nominal headroom is 200 mV. TI LP5907 p. 5 gives 250 mV maximum dropout for SOT-23 at 250 mA. TLV743 p. 6 gives 260 mV up to 85 °C and 290 mV up to 125 °C for the 2.8 V option at full load. Neither establishes regulation at the input limit under full load. Check actual peak loads, startup and stability. Compare DBV0005A example lands 0.60 × 1.10 mm with original 0.55 × 1.20 mm before any redesign."
+}

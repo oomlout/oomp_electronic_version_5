@@ -1,0 +1,211 @@
+category: ic
+category_name: IC
+datasheet_note: Nordic nRF24LU1+ Product Specification rev. 1.1, pp. 14–16, 18, 176–182.
+  F32Q32-T is the 32 kB tray option.
+datasheet_url: https://4donline.ihs.com/images/VipMasterIC/IC/NRSA/NRSAS00114/NRSAS00114-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6
+dimensions_mm:
+  exposed_pad_length: 3.3
+  exposed_pad_width: 3.3
+  height: 0.85
+  lead_length: 0.4
+  lead_pitch: 0.5
+  lead_width: 0.23
+  length: 5.0
+  width: 5.0
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Confirm actual plus silicon and memory marking. Check 2.50
+    square legacy centre pad against 3.30 nominal paddle, keep unconnected per p.
+    177. Verify only one supply mode, PROG pull-down, VDD bypass, crystal and RF match.
+  board_evidence: U2 on sparkfun_transceiver_breakout_n_rf24_lu1_rp_sma_spark_fun_transceiver_breakout_nrf24_lu1.
+    Eagle U2 called NRF24LU1 in SparkFun WRL-09034. Original upstream README explicitly
+    specifies nRF24LU1+ and 32 kB flash. QFN32 0.50 pitch. VBUS 2, D+/- 4/5, PROG
+    7, reset 8, PA 20 and ANT1/2 21/22. All VDD pins to VCC and seven VSS pins to
+    GND. Centre P$33 unconnected and 2.50 square.
+  dimensions: P. 180 nominal 5.0 by 5.0 by 0.85, EP 3.30 and pin pitch 0.50. Use KiCad
+    QFN32 display geometry. Index at pin 1.
+  land_pattern: KiCad QFN32 5 × 5, 0.50 pitch. P. 180 EP 3.20–3.40 vs legacy 2.50
+    pad. No thermal vias or net on EP. Check paste area, VSS grounding and RF match.
+  marking: P. 181 F32 fixed nRF over 24LU1P. Omit build, optional X, week, year and
+    wafer lot fields. Font and placement illustrative.
+  model_reference: P. 180 nominal 5.0 by 5.0 by 0.85, EP 3.30 and pin pitch 0.50.
+    Use KiCad QFN32 display geometry. Index at pin 1.
+  orientation: Top dot by pin 1 VDD. Counterclockwise perimeter. Exposed paddle assigned
+    CAD 33 is internally substrate ground but leave electrically unconnected on the
+    PCB per pp. 15 and 177.
+  package_reference: QFN 32 EP 5X5
+electrical:
+  interface: USB D+ pin 4 and D- pin 5. External ESD protection recommended. PROG
+    pull-down required.
+  memory: 32 kB flash
+  radio: Balanced antenna. Maintain DC path to VDD_PA through matching circuit. Check
+    layout against pp. 176–179.
+  supply_voltage: VBUS 4.0–5.25 V with on-chip regulator or external VDD 3.05–3.50
+    V with VBUS open. Tie and bypass all VDD pins externally.
+  temperature: -40 to +85 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm
+  symbol: OOMP_Custom:electronic_ic_rf_2_4_ghz_transceiver_usb_32_kb_qfn_32_ep_5x5_nordic_semiconductor_nrf24lu1p_f32q32_t
+lcsc_search: nRF24LU1P-F32Q32-T
+manufacturer: Nordic Semiconductor
+manufacturers:
+- manufacturer: Nordic Semiconductor
+  part_number: nRF24LU1P-F32Q32-T
+name_proper: Nordic nRF24LU1P-F32Q32-T 2.4 GHz USB transceiver SoC, 32 kB QFN-32
+name_readable: Nordic nRF24LU1P-F32Q32-T 2.4 GHz USB transceiver SoC, 32 kB QFN-32
+name_readable_override: Nordic nRF24LU1P-F32Q32-T 2.4 GHz USB transceiver SoC, 32
+  kB QFN-32
+name_short: Nordic nRF24LU1P-F32Q32-T 2.4 GHz USB transceiver SoC, 32 kB QFN-32
+part_number_manufacturer: nRF24LU1P-F32Q32-T
+pins:
+  pin_1:
+    name: VDD
+    number: '1'
+    type: power_in
+  pin_10:
+    name: P0.0
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: P0.1
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: VSS
+    number: '12'
+    type: power_in
+  pin_13:
+    name: P0.2
+    number: '13'
+    type: bidirectional
+  pin_14:
+    name: P0.3
+    number: '14'
+    type: bidirectional
+  pin_15:
+    name: P0.4
+    number: '15'
+    type: bidirectional
+  pin_16:
+    name: P0.5
+    number: '16'
+    type: bidirectional
+  pin_17:
+    name: VSS
+    number: '17'
+    type: power_in
+  pin_18:
+    name: VSS
+    number: '18'
+    type: power_in
+  pin_19:
+    name: VDD
+    number: '19'
+    type: power_in
+  pin_2:
+    name: VBUS
+    number: '2'
+    type: power_in
+  pin_20:
+    name: VDD_PA
+    number: '20'
+    type: power_out
+  pin_21:
+    name: ANT1
+    number: '21'
+    type: bidirectional
+  pin_22:
+    name: ANT2
+    number: '22'
+    type: bidirectional
+  pin_23:
+    name: VSS
+    number: '23'
+    type: power_in
+  pin_24:
+    name: VDD
+    number: '24'
+    type: power_in
+  pin_25:
+    name: IREF
+    number: '25'
+    type: input
+  pin_26:
+    name: VSS
+    number: '26'
+    type: power_in
+  pin_27:
+    name: VDD
+    number: '27'
+    type: power_in
+  pin_28:
+    name: DEC1
+    number: '28'
+    type: power_out
+  pin_29:
+    name: DEC2
+    number: '29'
+    type: power_out
+  pin_3:
+    name: VDD
+    number: '3'
+    type: power_in
+  pin_30:
+    name: VSS
+    number: '30'
+    type: power_in
+  pin_31:
+    name: XC2
+    number: '31'
+    type: input
+  pin_32:
+    name: XC1
+    number: '32'
+    type: input
+  pin_33:
+    name: EP
+    number: '33'
+    type: no_connect
+  pin_4:
+    name: D+
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: D-
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: VSS
+    number: '6'
+    type: power_in
+  pin_7:
+    name: PROG
+    number: '7'
+    type: input
+  pin_8:
+    name: ~{RESET}
+    number: '8'
+    type: input
+  pin_9:
+    name: VDD
+    number: '9'
+    type: power_in
+product_url: https://www.digikey.co.uk/en/products/detail/nordic-semiconductor-asa/NRF24LU1P-F32Q32-T/4626386
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nordic_semiconductor
+taxonomy_15: nrf24lu1p_f32q32_t
+taxonomy_2: ic
+taxonomy_3: rf
+taxonomy_4: 2_4_ghz_transceiver_usb_32_kb
+taxonomy_5: qfn_32_ep_5x5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_rf_2_4_ghz_transceiver_usb_32_kb_qfn_32_ep_5x5_nordic_semiconductor_nrf24lu1p_f32q32_t/working.yaml

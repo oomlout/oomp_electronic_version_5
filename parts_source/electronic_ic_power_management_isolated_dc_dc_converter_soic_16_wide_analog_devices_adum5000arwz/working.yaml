@@ -1,0 +1,134 @@
+category: power_management
+category_name: Power management
+datasheet_note: Analog Devices ADuM5000 Rev. B pp. 3–5, 8 and 15. RW-16 industrial
+  grade. VSEL and RCSEL strapped high on source.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM5000.pdf
+dimensions_mm:
+  height: 2.65
+  lead_pitch: 1.27
+  length: 10.3
+  maximum_height: 2.65
+  overall_width_across_leads: 10.3
+  width: 7.5
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Confirm isolation clearances, power budget, control straps
+    and thermal design.
+  board_evidence: U2 on adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator.
+    ADUM5000 SOIC16WIDE, 1.27 pitch. Inputs 1/7 VCC and 2/8 ground. Pin 6 pulled to
+    VCC, 4/5 open. Output grounds 9/15 AGND, 10/16 AVCC with VSEL 13 high.
+  dimensions: RW-16 length 10.30 and width 7.50 nominal. KiCad lead span 10.30, cap
+    native STEP height at 2.65 mm per drawing.
+  land_pattern: Wide SOIC-16 1.27 mm pitch. Check application isolation barriers and
+    required creepage separately.
+  marking: P. 15 establishes order, no verified literal marking. Omit text.
+  model_reference: RW-16 length 10.30 and width 7.50 nominal. KiCad lead span 10.30,
+    cap native STEP height at 2.65 mm per drawing.
+  orientation: Top view pin 1 VDD1 by index. Primary pins 1–8 and isolated secondary
+    pins 9–16.
+  package_reference: SOIC 16 WIDE
+electrical:
+  input_voltage: 3.0 to 5.5 V at pins 1 and 7 per p. 8. Use 4.5 to 5.5 V for the 5
+    V output.
+  mode: RCSEL high selects self-regulation. Never pull RCIN high in slave mode.
+  output_voltage: 3.3 V with VSEL low or 5 V with VSEL high. Check the load and temperature
+    limits for each combination on pp. 3–6.
+  temperature: -40 to +105 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_power_management_isolated_dc_dc_converter_soic_16_wide_analog_devices_adum5000arwz
+lcsc_search: ADUM5000ARWZ
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: ADUM5000ARWZ
+name_proper: Analog Devices ADuM5000ARWZ isolated DC-DC converter, wide SOIC-16
+name_readable: Analog Devices ADuM5000ARWZ isolated DC-DC converter, wide SOIC-16
+name_readable_override: Analog Devices ADuM5000ARWZ isolated DC-DC converter, wide
+  SOIC-16
+name_short: Analog Devices ADuM5000ARWZ isolated DC-DC converter, wide SOIC-16
+part_number_manufacturer: ADUM5000ARWZ
+pins:
+  pin_1:
+    name: VDD1
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VISO
+    number: '10'
+    type: power_out
+  pin_11:
+    name: NC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: NC
+    number: '12'
+    type: no_connect
+  pin_13:
+    name: VSEL
+    number: '13'
+    type: input
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: GNDISO
+    number: '15'
+    type: power_in
+  pin_16:
+    name: VISO
+    number: '16'
+    type: power_out
+  pin_2:
+    name: GND1
+    number: '2'
+    type: power_in
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: RCIN
+    number: '4'
+    type: input
+  pin_5:
+    name: RCOUT
+    number: '5'
+    type: output
+  pin_6:
+    name: RCSEL
+    number: '6'
+    type: input
+  pin_7:
+    name: VDD1
+    number: '7'
+    type: power_in
+  pin_8:
+    name: GND1
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GNDISO
+    number: '9'
+    type: power_in
+product_url: https://www.digikey.co.uk/en/products/detail/analog-devices-inc/ADUM5000ARWZ/1972297
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: adum5000arwz
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: isolated_dc_dc_converter
+taxonomy_5: soic_16_wide
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_isolated_dc_dc_converter_soic_16_wide_analog_devices_adum5000arwz/working.yaml

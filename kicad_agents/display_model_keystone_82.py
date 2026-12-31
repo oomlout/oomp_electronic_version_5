@@ -3,7 +3,7 @@ PART = "electronic_battery_holder_aaa_through_hole_clip_pair_keystone_electronic
 PACKAGE = "keystone_82_pair"
 BOUNDS = [46.372, 10.50, 17.28]
 PAGE = 1
-MATERIALS = {"termination": ("metal", [.73, .72, .68], .27)}
+MATERIALS = {"termination": ("metal", [.40, .39, .36], .36)}
 
 
 def clip(cq):

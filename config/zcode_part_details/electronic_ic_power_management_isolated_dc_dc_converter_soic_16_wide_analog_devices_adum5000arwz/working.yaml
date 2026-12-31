@@ -1,0 +1,106 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: isolated_dc_dc_converter
+taxonomy_5: soic_16_wide
+taxonomy_14: analog_devices
+taxonomy_15: adum5000arwz
+name_readable_override: Analog Devices ADuM5000ARWZ isolated DC-DC converter, wide SOIC-16
+manufacturer: Analog Devices
+part_number_manufacturer: ADUM5000ARWZ
+product_url: https://www.digikey.co.uk/en/products/detail/analog-devices-inc/ADUM5000ARWZ/1972297
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM5000.pdf
+datasheet_note: Analog Devices ADuM5000 Rev. B pp. 3–5, 8 and 15. RW-16 industrial grade. VSEL and RCSEL strapped
+  high on source.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_isolated_dc_dc_converter_soic_16_wide_analog_devices_adum5000arwz
+  machine_solder: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: VDD1
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND1
+    type: power_in
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: RCIN
+    type: input
+  pin_5:
+    number: '5'
+    name: RCOUT
+    type: output
+  pin_6:
+    number: '6'
+    name: RCSEL
+    type: input
+  pin_7:
+    number: '7'
+    name: VDD1
+    type: power_in
+  pin_8:
+    number: '8'
+    name: GND1
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GNDISO
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VISO
+    type: power_out
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: NC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: VSEL
+    type: input
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: GNDISO
+    type: power_in
+  pin_16:
+    number: '16'
+    name: VISO
+    type: power_out
+dimensions_mm:
+  length: 10.3
+  width: 7.5
+  height: 2.65
+  maximum_height: 2.65
+  overall_width_across_leads: 10.3
+  lead_pitch: 1.27
+electrical:
+  input_voltage: 3.0 to 5.5 V at pins 1 and 7 per p. 8. Use 4.5 to 5.5 V for the 5 V output.
+  output_voltage: 3.3 V with VSEL low or 5 V with VSEL high. Check the load and temperature limits for each combination on pp. 3–6.
+  temperature: -40 to +105 C
+  mode: RCSEL high selects self-regulation. Never pull RCIN high in slave mode.
+drawing_handoff:
+  package_reference: SOIC 16 WIDE
+  dimensions: RW-16 length 10.30 and width 7.50 nominal. KiCad lead span 10.30, cap native STEP height at 2.65 mm
+    per drawing.
+  orientation: Top view pin 1 VDD1 by index. Primary pins 1–8 and isolated secondary pins 9–16.
+  land_pattern: Wide SOIC-16 1.27 mm pitch. Check application isolation barriers and required creepage separately.
+  marking: P. 15 establishes order, no verified literal marking. Omit text.
+  model_reference: RW-16 length 10.30 and width 7.50 nominal. KiCad lead span 10.30, cap native STEP height at 2.65
+    mm per drawing.
+  board_evidence: U2 on adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator. ADUM5000 SOIC16WIDE, 1.27 pitch.
+    Inputs 1/7 VCC and 2/8 ground. Pin 6 pulled to VCC, 4/5 open. Output grounds 9/15 AGND, 10/16 AVCC with VSEL
+    13 high.
+  assembly: Hold assembly. Confirm isolation clearances, power budget, control straps and thermal design.

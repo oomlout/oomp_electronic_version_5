@@ -1,0 +1,965 @@
+bip_39_2_word_array:
+- bar
+- crisp
+bip_39_2_word_no_space: barcrisp
+bip_39_2_word_space: bar crisp
+bip_39_2_word_underscore: bar_crisp
+bip_39_3_word_array:
+- bar
+- crisp
+- wood
+bip_39_3_word_no_space: barcrispwood
+bip_39_3_word_space: bar crisp wood
+bip_39_3_word_underscore: bar_crisp_wood
+bip_39_4_word_array:
+- bar
+- crisp
+- wood
+- trim
+bip_39_4_word_no_space: barcrispwoodtrim
+bip_39_4_word_space: bar crisp wood trim
+bip_39_4_word_underscore: bar_crisp_wood_trim
+bip_39_full_array:
+- bar
+- crisp
+- wood
+- trim
+- volume
+- narrow
+- man
+- planet
+- scatter
+- cross
+- gesture
+- play
+bip_39_full_no_space: barcrispwoodtrimvolumenarrowmanplanetscattercrossgestureplay
+bip_39_full_space: bar crisp wood trim volume narrow man planet scatter cross gesture
+  play
+bip_39_full_underscore: bar_crisp_wood_trim_volume_narrow_man_planet_scatter_cross_gesture_play
+category: ic
+category_name: IC
+datasheet_note: Maxim Integrated MAX7456. Ordering p. 1, operating range pp. 2–3,
+  terminals p. 9, grounding p. 42, package drawing 21-0108 Rev. F and U28E-5 p. 43.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7456.pdf
+dimensions_mm:
+  body_length: 9.7
+  body_width: 4.4
+  exposed_pad_length: 5.5
+  exposed_pad_width: 3
+  height: 1.0
+  lead_pitch: 0.65
+  length: 6.4
+  maximum_height: 1.1
+  overall_width_across_leads: 6.4
+  width: 9.7
+directory: parts/electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly on the original PCB. Review traces under the body for shorting,
+    add appropriate analogue ground copper per pp. 9 and 42, and check cumulative
+    pitch mismatch. Verify 27 MHz clock, pull-ups and video termination. JP1 pins
+    7, 10 and 9 expose LOS, nVSYNC and nHSYNC without pull-ups. Add 1 kΩ to a compatible
+    rail on each used output per p. 9. Connect SAG input 25 to VOUT when unused.
+  board_evidence: SparkFun On-Screen Display U3 MAX7456 TSSOP28. All 28 lead assignments
+    match, including 5 V rails on 3/21/24, clock 5–7, sync 17/18 and VIN/VOUT 22/26.
+    Board uses ~0.6604 mm pitch and short 0.80 × 0.25 mm lands on 5.842 mm centres.
+    No EP land.
+  dimensions: Drawing 21-0108 Rev. F AET 28-lead row. Body 9.6–9.8 × 4.3–4.5 mm. Lead
+    span 6.25–6.50 mm, EP 5.35–5.65 × 2.85–3.15 mm. The p. 43 summary label says 20
+    but U28E-5, ordering, pinout and AET drawing all specify 28.
+  land_pattern: Stock KiCad footprint cites the same drawing 21-0108. 0.65 mm pitch
+    and 1.475 × 0.40 mm leads on 5.725 mm centres, EP29 2.85 × 5.4 mm within AET drawing
+    limits. Check paste coverage.
+  marking: The AA placeholders on p. 43 are for orientation only. Omit text until
+    the fixed code is verified. Pin 1 indicated by a dot.
+  model_reference: Nominal U28E-5 drawing-based illustration. Lead bends and mould
+    finish approximate. No production text.
+  orientation: Upper left pin 1 NC. Route EP29 to AGND. Never depend on EP as sole
+    ground. Sync outputs and LOS require pull-ups.
+  package_reference: Maxim Integrated MAX7456. Ordering p. 1, operating range pp.
+    2–3, terminals p. 9, grounding p. 42, package drawing 21-0108 Rev. F and U28E-5
+    p. 43.
+electrical:
+  clock: 27 MHz
+  interface: PAL or NTSC composite video, serial register control
+  supply_voltage: 4.75 to 5.25 V on all three supplies
+  temperature: −40 to +85 °C
+id: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+id_no_class: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+id_no_size: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+id_no_type: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm
+  symbol: OOMP_Custom:electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+lcsc_search: MAX7456EUI+
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+manufacturer: Maxim Integrated
+manufacturers:
+- manufacturer: Maxim Integrated
+  part_number: MAX7456EUI+
+md5: 126677f4f45f5d2621b52fc0668185d3
+md5_10: 126677f4f4
+md5_10_upper: 126677F4F4
+md5_5: '12667'
+md5_5_upper: '12667'
+md5_6: '126677'
+md5_6_alpha: pugn
+md5_6_alpha_legacy: pugn
+md5_6_alpha_upper: PUGN
+md5_6_upper: '126677'
+name: Electronic Ic Interface Video On Screen Display Tssop 28 Ep Maxim Integrated
+  Max7456Eui Plus
+name_no_class: Electronic Ic Interface Video On Screen Display Tssop 28 Ep Maxim Integrated
+  Max7456Eui Plus
+name_no_size: Electronic Ic Interface Video On Screen Display Tssop 28 Ep Maxim Integrated
+  Max7456Eui Plus
+name_no_type: Electronic Ic Interface Video On Screen Display Tssop 28 Ep Maxim Integrated
+  Max7456Eui Plus
+name_proper: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28 with
+  exposed pad
+name_readable: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28 with
+  exposed pad
+name_readable_override: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28
+  with exposed pad
+name_short: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28 with exposed
+  pad
+name_space: electronic ic interface video on screen display tssop 28 ep maxim integrated
+  max7456eui plus
+name_upper: ELECTRONIC IC INTERFACE VIDEO ON SCREEN DISPLAY TSSOP 28 EP MAXIM INTEGRATED
+  MAX7456EUI PLUS
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: ic
+      category_name: IC
+      datasheet_note: Maxim Integrated MAX7456. Ordering p. 1, operating range pp.
+        2–3, terminals p. 9, grounding p. 42, package drawing 21-0108 Rev. F and U28E-5
+        p. 43.
+      datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7456.pdf
+      dimensions_mm:
+        body_length: 9.7
+        body_width: 4.4
+        exposed_pad_length: 5.5
+        exposed_pad_width: 3
+        height: 1.0
+        lead_pitch: 0.65
+        length: 6.4
+        maximum_height: 1.1
+        overall_width_across_leads: 6.4
+        width: 9.7
+      directory: parts\electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly on the original PCB. Review traces under the body
+          for shorting, add appropriate analogue ground copper per pp. 9 and 42, and
+          check cumulative pitch mismatch. Verify 27 MHz clock, pull-ups and video
+          termination. JP1 pins 7, 10 and 9 expose LOS, nVSYNC and nHSYNC without
+          pull-ups. Add 1 kΩ to a compatible rail on each used output per p. 9. Connect
+          SAG input 25 to VOUT when unused.
+        board_evidence: SparkFun On-Screen Display U3 MAX7456 TSSOP28. All 28 lead
+          assignments match, including 5 V rails on 3/21/24, clock 5–7, sync 17/18
+          and VIN/VOUT 22/26. Board uses ~0.6604 mm pitch and short 0.80 × 0.25 mm
+          lands on 5.842 mm centres. No EP land.
+        dimensions: Drawing 21-0108 Rev. F AET 28-lead row. Body 9.6–9.8 × 4.3–4.5
+          mm. Lead span 6.25–6.50 mm, EP 5.35–5.65 × 2.85–3.15 mm. The p. 43 summary
+          label says 20 but U28E-5, ordering, pinout and AET drawing all specify 28.
+        land_pattern: Stock KiCad footprint cites the same drawing 21-0108. 0.65 mm
+          pitch and 1.475 × 0.40 mm leads on 5.725 mm centres, EP29 2.85 × 5.4 mm
+          within AET drawing limits. Check paste coverage.
+        marking: The AA placeholders on p. 43 are for orientation only. Omit text
+          until the fixed code is verified. Pin 1 indicated by a dot.
+        model_reference: Nominal U28E-5 drawing-based illustration. Lead bends and
+          mould finish approximate. No production text.
+        orientation: Upper left pin 1 NC. Route EP29 to AGND. Never depend on EP as
+          sole ground. Sync outputs and LOS require pull-ups.
+        package_reference: Maxim Integrated MAX7456. Ordering p. 1, operating range
+          pp. 2–3, terminals p. 9, grounding p. 42, package drawing 21-0108 Rev. F
+          and U28E-5 p. 43.
+      electrical:
+        clock: 27 MHz
+        interface: PAL or NTSC composite video, serial register control
+        supply_voltage: 4.75 to 5.25 V on all three supplies
+        temperature: −40 to +85 °C
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm
+        symbol: OOMP_Custom:electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+      lcsc_search: MAX7456EUI+
+      manufacturer: Maxim Integrated
+      manufacturers:
+      - manufacturer: Maxim Integrated
+        part_number: MAX7456EUI+
+      name: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+      name_proper: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28
+        with exposed pad
+      name_readable: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28
+        with exposed pad
+      name_readable_override: Maxim Integrated MAX7456EUI+ monochrome video overlay,
+        TSSOP-28 with exposed pad
+      name_short: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28
+        with exposed pad
+      name_space: electronic ic interface video on screen display tssop 28 ep maxim
+        integrated max7456eui plus
+      name_upper: ELECTRONIC IC INTERFACE VIDEO ON SCREEN DISPLAY TSSOP 28 EP MAXIM
+        INTEGRATED MAX7456EUI PLUS
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: MAX7456EUI+
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: MAX7456EUI+
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/interface/video_on_screen_display/tssop_28_ep/maxim_integrated/README.md
+        oomp_id: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+        pins:
+        - name: NC
+          number: '1'
+          type: no_connect
+        - name: NC
+          number: '2'
+          type: no_connect
+        - name: DVDD
+          number: '3'
+          type: power_in
+        - name: DGND
+          number: '4'
+          type: power_in
+        - name: CLKIN
+          number: '5'
+          type: input
+        - name: XFB
+          number: '6'
+          type: output
+        - name: CLKOUT
+          number: '7'
+          type: output
+        - name: nCS
+          number: '8'
+          type: input
+        - name: SDIN
+          number: '9'
+          type: input
+        - name: SCLK
+          number: '10'
+          type: input
+        - name: SDOUT
+          number: '11'
+          type: output
+        - name: LOS
+          number: '12'
+          type: open_collector
+        - name: NC
+          number: '13'
+          type: no_connect
+        - name: NC
+          number: '14'
+          type: no_connect
+        - name: NC
+          number: '15'
+          type: no_connect
+        - name: NC
+          number: '16'
+          type: no_connect
+        - name: nVSYNC
+          number: '17'
+          type: open_collector
+        - name: nHSYNC
+          number: '18'
+          type: open_collector
+        - name: nRESET
+          number: '19'
+          type: input
+        - name: AGND
+          number: '20'
+          type: power_in
+        - name: AVDD
+          number: '21'
+          type: power_in
+        - name: VIN
+          number: '22'
+          type: input
+        - name: PGND
+          number: '23'
+          type: power_in
+        - name: PVDD
+          number: '24'
+          type: power_in
+        - name: SAG
+          number: '25'
+          type: passive
+        - name: VOUT
+          number: '26'
+          type: output
+        - name: NC
+          number: '27'
+          type: no_connect
+        - name: NC
+          number: '28'
+          type: no_connect
+        - name: AGND_EP
+          number: '29'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: tssop 28 ep
+        - title: Length × width
+          value: 6.4 × 9.7 mm
+        - title: Documented pins
+          value: 29
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+        summary: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28 with
+          exposed pad is an OOMP electronic ic definition. It uses the tssop 28 ep
+          package or form factor. Its listed length and width are 6.4 × 9.7 mm. The
+          definition includes 29 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: interface
+        - level: 4
+          value: video_on_screen_display
+        - level: 5
+          value: tssop_28_ep
+        - level: 14
+          value: maxim_integrated
+        - level: 15
+          value: max7456eui_plus
+      pins:
+        pin_1:
+          name: NC
+          number: '1'
+          type: no_connect
+        pin_10:
+          name: SCLK
+          number: '10'
+          type: input
+        pin_11:
+          name: SDOUT
+          number: '11'
+          type: output
+        pin_12:
+          name: LOS
+          number: '12'
+          type: open_collector
+        pin_13:
+          name: NC
+          number: '13'
+          type: no_connect
+        pin_14:
+          name: NC
+          number: '14'
+          type: no_connect
+        pin_15:
+          name: NC
+          number: '15'
+          type: no_connect
+        pin_16:
+          name: NC
+          number: '16'
+          type: no_connect
+        pin_17:
+          name: nVSYNC
+          number: '17'
+          type: open_collector
+        pin_18:
+          name: nHSYNC
+          number: '18'
+          type: open_collector
+        pin_19:
+          name: nRESET
+          number: '19'
+          type: input
+        pin_2:
+          name: NC
+          number: '2'
+          type: no_connect
+        pin_20:
+          name: AGND
+          number: '20'
+          type: power_in
+        pin_21:
+          name: AVDD
+          number: '21'
+          type: power_in
+        pin_22:
+          name: VIN
+          number: '22'
+          type: input
+        pin_23:
+          name: PGND
+          number: '23'
+          type: power_in
+        pin_24:
+          name: PVDD
+          number: '24'
+          type: power_in
+        pin_25:
+          name: SAG
+          number: '25'
+          type: passive
+        pin_26:
+          name: VOUT
+          number: '26'
+          type: output
+        pin_27:
+          name: NC
+          number: '27'
+          type: no_connect
+        pin_28:
+          name: NC
+          number: '28'
+          type: no_connect
+        pin_29:
+          name: AGND_EP
+          number: '29'
+          type: passive
+        pin_3:
+          name: DVDD
+          number: '3'
+          type: power_in
+        pin_4:
+          name: DGND
+          number: '4'
+          type: power_in
+        pin_5:
+          name: CLKIN
+          number: '5'
+          type: input
+        pin_6:
+          name: XFB
+          number: '6'
+          type: output
+        pin_7:
+          name: CLKOUT
+          number: '7'
+          type: output
+        pin_8:
+          name: nCS
+          number: '8'
+          type: input
+        pin_9:
+          name: SDIN
+          number: '9'
+          type: input
+      product_url: https://www.analog.com/en/products/max7456.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: maxim_integrated
+      taxonomy_15: max7456eui_plus
+      taxonomy_2: ic
+      taxonomy_3: interface
+      taxonomy_4: video_on_screen_display
+      taxonomy_5: tssop_28_ep
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+part_number_manufacturer: MAX7456EUI+
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: MAX7456EUI+
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/interface/video_on_screen_display/tssop_28_ep/maxim_integrated/README.md
+  oomp_id: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+  pins:
+  - name: NC
+    number: '1'
+    type: no_connect
+  - name: NC
+    number: '2'
+    type: no_connect
+  - name: DVDD
+    number: '3'
+    type: power_in
+  - name: DGND
+    number: '4'
+    type: power_in
+  - name: CLKIN
+    number: '5'
+    type: input
+  - name: XFB
+    number: '6'
+    type: output
+  - name: CLKOUT
+    number: '7'
+    type: output
+  - name: nCS
+    number: '8'
+    type: input
+  - name: SDIN
+    number: '9'
+    type: input
+  - name: SCLK
+    number: '10'
+    type: input
+  - name: SDOUT
+    number: '11'
+    type: output
+  - name: LOS
+    number: '12'
+    type: open_collector
+  - name: NC
+    number: '13'
+    type: no_connect
+  - name: NC
+    number: '14'
+    type: no_connect
+  - name: NC
+    number: '15'
+    type: no_connect
+  - name: NC
+    number: '16'
+    type: no_connect
+  - name: nVSYNC
+    number: '17'
+    type: open_collector
+  - name: nHSYNC
+    number: '18'
+    type: open_collector
+  - name: nRESET
+    number: '19'
+    type: input
+  - name: AGND
+    number: '20'
+    type: power_in
+  - name: AVDD
+    number: '21'
+    type: power_in
+  - name: VIN
+    number: '22'
+    type: input
+  - name: PGND
+    number: '23'
+    type: power_in
+  - name: PVDD
+    number: '24'
+    type: power_in
+  - name: SAG
+    number: '25'
+    type: passive
+  - name: VOUT
+    number: '26'
+    type: output
+  - name: NC
+    number: '27'
+    type: no_connect
+  - name: NC
+    number: '28'
+    type: no_connect
+  - name: AGND_EP
+    number: '29'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: tssop 28 ep
+  - title: Length × width
+    value: 6.4 × 9.7 mm
+  - title: Documented pins
+    value: 29
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+  summary: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28 with exposed
+    pad is an OOMP electronic ic definition. It uses the tssop 28 ep package or form
+    factor. Its listed length and width are 6.4 × 9.7 mm. The definition includes
+    29 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: interface
+  - level: 4
+    value: video_on_screen_display
+  - level: 5
+    value: tssop_28_ep
+  - level: 14
+    value: maxim_integrated
+  - level: 15
+    value: max7456eui_plus
+pins:
+  pin_1:
+    name: NC
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: SCLK
+    number: '10'
+    type: input
+  pin_11:
+    name: SDOUT
+    number: '11'
+    type: output
+  pin_12:
+    name: LOS
+    number: '12'
+    type: open_collector
+  pin_13:
+    name: NC
+    number: '13'
+    type: no_connect
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: NC
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: NC
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: nVSYNC
+    number: '17'
+    type: open_collector
+  pin_18:
+    name: nHSYNC
+    number: '18'
+    type: open_collector
+  pin_19:
+    name: nRESET
+    number: '19'
+    type: input
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_20:
+    name: AGND
+    number: '20'
+    type: power_in
+  pin_21:
+    name: AVDD
+    number: '21'
+    type: power_in
+  pin_22:
+    name: VIN
+    number: '22'
+    type: input
+  pin_23:
+    name: PGND
+    number: '23'
+    type: power_in
+  pin_24:
+    name: PVDD
+    number: '24'
+    type: power_in
+  pin_25:
+    name: SAG
+    number: '25'
+    type: passive
+  pin_26:
+    name: VOUT
+    number: '26'
+    type: output
+  pin_27:
+    name: NC
+    number: '27'
+    type: no_connect
+  pin_28:
+    name: NC
+    number: '28'
+    type: no_connect
+  pin_29:
+    name: AGND_EP
+    number: '29'
+    type: passive
+  pin_3:
+    name: DVDD
+    number: '3'
+    type: power_in
+  pin_4:
+    name: DGND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: CLKIN
+    number: '5'
+    type: input
+  pin_6:
+    name: XFB
+    number: '6'
+    type: output
+  pin_7:
+    name: CLKOUT
+    number: '7'
+    type: output
+  pin_8:
+    name: nCS
+    number: '8'
+    type: input
+  pin_9:
+    name: SDIN
+    number: '9'
+    type: input
+product_url: https://www.analog.com/en/products/max7456.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: maxim_integrated
+taxonomy_14_capital: Maxim Integrated
+taxonomy_14_first_letter: m
+taxonomy_14_first_letter_upper: M
+taxonomy_14_length_1: m
+taxonomy_14_length_2: ma
+taxonomy_14_length_3: max
+taxonomy_14_length_4: maxi
+taxonomy_14_length_5: maxim
+taxonomy_14_upper: MAXIM_INTEGRATED
+taxonomy_14_upper_length_1: M
+taxonomy_14_upper_length_2: MA
+taxonomy_14_upper_length_3: MAX
+taxonomy_14_upper_length_4: MAXI
+taxonomy_14_upper_length_5: MAXIM
+taxonomy_15: max7456eui_plus
+taxonomy_15_capital: Max7456Eui Plus
+taxonomy_15_first_letter: m
+taxonomy_15_first_letter_upper: M
+taxonomy_15_length_1: m
+taxonomy_15_length_2: ma
+taxonomy_15_length_3: max
+taxonomy_15_length_4: max7
+taxonomy_15_length_5: max74
+taxonomy_15_upper: MAX7456EUI_PLUS
+taxonomy_15_upper_length_1: M
+taxonomy_15_upper_length_2: MA
+taxonomy_15_upper_length_3: MAX
+taxonomy_15_upper_length_4: MAX7
+taxonomy_15_upper_length_5: MAX74
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: video_on_screen_display
+taxonomy_4_capital: Video On Screen Display
+taxonomy_4_first_letter: v
+taxonomy_4_first_letter_upper: V
+taxonomy_4_length_1: v
+taxonomy_4_length_2: vi
+taxonomy_4_length_3: vid
+taxonomy_4_length_4: vide
+taxonomy_4_length_5: video
+taxonomy_4_upper: VIDEO_ON_SCREEN_DISPLAY
+taxonomy_4_upper_length_1: V
+taxonomy_4_upper_length_2: VI
+taxonomy_4_upper_length_3: VID
+taxonomy_4_upper_length_4: VIDE
+taxonomy_4_upper_length_5: VIDEO
+taxonomy_5: tssop_28_ep
+taxonomy_5_capital: Tssop 28 Ep
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: ts
+taxonomy_5_length_3: tss
+taxonomy_5_length_4: tsso
+taxonomy_5_length_5: tssop
+taxonomy_5_upper: TSSOP_28_EP
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TS
+taxonomy_5_upper_length_3: TSS
+taxonomy_5_upper_length_4: TSSO
+taxonomy_5_upper_length_5: TSSOP
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus/working.yaml

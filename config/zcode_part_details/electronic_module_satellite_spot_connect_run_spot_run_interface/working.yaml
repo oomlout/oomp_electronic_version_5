@@ -1,0 +1,36 @@
+taxonomy_2: module
+taxonomy_3: satellite
+taxonomy_4: spot_connect
+taxonomy_5: run_spot_run_interface
+name_readable_override: SparkFun Run Spot Run SPOT Connect docking interface (board reference)
+procurement_notes: No verified order assigned. Evidence needed — Module revision, donor order, detailed
+  mating drawing and RF restrictions.
+dimensions_mm:
+  contact_count: 36
+  land_length: 2.7
+  land_width: 0.8
+  contact_pitch: 2
+  paired_spacing: 4.3
+  mount_drill: 2.5
+  alignment_drill: 1.2
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 1015, U4. See queue/601_1100/research.json.
+  dimensions: Four banks centred on X ±23. Bank pairs separated by 4.3 and rows by 2. Three Ø2.5 board holes
+    at (0,30) and (±17,−30) and eight Ø1.2 holes. Display shows only a 56 × 65 × 1.6 example coupon with
+    0.035 lands. No assumed donor outline.
+  orientation: Original R0. Local upper banks have 3 pairs each, lower left 4 pairs and lower right 8 pairs.
+    EAGLE Y up. Lower right is the UART bank.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1015. Approximate display only.
+  land_pattern: Original board data via ranked_intake --batch 601_1100 1015 --pads. No production footprint
+    assigned.
+  board_evidence: SparkFun Run Spot Run U4 SPOT-CONNECT module has 36 named pads plus 11 unnumbered drill
+    features. BT-RX receives SPOT-TX-3V, BT-TX on SPOT-RX-3V, multiple 3.3 V and GPS power nets. No module
+    revision.
+  assembly: Hold assembly. Confirm whether the board receives salvaged hardware. Check antenna clearance,
+    ground straps, power sequencing and UART direction.
+electrical:
+  pinout: BT-RX at +20.85,−18 on SPOT-TX-3V and BT-TX at +25.15,−18 on SPOT-RX-3V. 3.3V@1–4, 3VMSP and BATT
+    on 3.3V, five GND. Separate 1.8V-GPS, 3V-GPS and 3V-PIC. ON/OFF on active-low ON-3V. Remaining pads
+    unrouted.

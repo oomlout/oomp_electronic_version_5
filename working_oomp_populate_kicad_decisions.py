@@ -159,6 +159,8 @@ SCHEMATIC_ONLY = {
 # The recipe is local to this exact ID. An empty order denotes family-level
 # electrical evidence and must be revisited when purchasing data arrives.
 SYMBOL_RECIPES = {
+    'electronic_switch_rotary_encoder_red_green_push_button_through_hole_top_up_ec12plgrsdvf_d_25k_24_32_07_6h_h':
+        ('Top-Up Industry', 'EC12PLGRSDVF-D-25K-24-32/07-6H(H)', None, 'EC12PLGRSDVF-D-25K-24-32/07-6H(H)'),
     'electronic_display_lcd_character_16_by_2_backlight_yellow': (None, None, None, '16x2 parallel reference'),
     'electronic_crystal_smd_5050_8p_surface_mount_saw_resonator_made_in_china_ndr_420_315_8p':
         ('Made in China', 'NDR 420 315 8P', 'C2275', 'NDR 5x5 SAW reference'),

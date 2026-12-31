@@ -1,0 +1,16 @@
+{
+  "rank": 132,
+  "source": "https://jlcpcb.com/partdetail/HOOYA-MSS22C01G2/C18207611",
+  "board_count": 4,
+  "board_review": "Four Crickit ON/OFF placements, Adafruit FeatherWing, Circuit Playground, micro:bit and HAT. Original Eagle SWITCH_DPDT EG1390, value MSS-22C01G2, R90. Local X −2.50, 0, 2.50 with Y +2.80 O1/P1/S1 and −2.80 O2/P2/S2. Six 1.00 × 1.50 SMD pads plus Ø1.00 NPTH at X ±1.50, Y 0. No shell tabs. P1 !TPSEN O1 N$4 via R1 264 kΩ to VIN, P2 ENABLE O2 GND. S1, S2 unrouted. TPS259573 EN divider 1 MΩ/264 kΩ. U1 MIC5225 enable pull R8 264 kΩ on FeatherWing and Circuit Playground, 100 kΩ on micro:bit and HAT. R8 other end N$2 on FeatherWing, VHI on three others.",
+  "assembly": "Unverified on-state mapping and dry-circuit performance. Confirm both simultaneous throws, edge slider clearance and max switched voltage at the enabled rail. Electromechanical alternates require separate board approval. Local EG1390B matches the pad grid but 4 V DC rating may be exceeded on a 5 V control pull-up. G-Switch MS-22C01-G020 sheet A0 lists 1P2T while drawing two poles and gives G020 2.0 mm despite 1.5 mm projection in side view. C&K AYZ0202AGRL has a different land length and hole recommendation.",
+  "missing": "Manufacturer drawing and ratings for HOOYA MSS-22C01G2 with terminal numbering, independent DPDT truth table, actuator height and orientation, peg drawing, board pattern and electrical specification.",
+  "recommendation": "Keep needs_evidence. The four boards explicitly name MSS-22C01G2. Their common EAGLE package name alone cannot establish an EG1390 order.",
+  "verified_local_comparisons": [
+    "config/zcode_part_details/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b/datsheet.pdf",
+    "config/zcode_part_details/electronic_switch_slide_surface_mount_dpdt_g_switch_ms_22c01_g010/datsheet.pdf",
+    "config/zcode_part_details/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl/datsheet.pdf"
+  ],
+  "evidence": "JLCPCB C18207611 lists HOOYA MSS-22C01G2 SMD-6P with no downloadable sheet. The PCB Footprint or Symbol dialog reports that there is currently no library.",
+  "footprint_review": "KiCad JS202011JCQN has 2.4 mm row spacing versus the required 5.6 mm. It cannot replace the board footprint."
+}

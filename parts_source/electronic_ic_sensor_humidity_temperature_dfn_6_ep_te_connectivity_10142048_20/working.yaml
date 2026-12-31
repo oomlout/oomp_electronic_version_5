@@ -1,0 +1,112 @@
+category: ic
+category_name: IC
+datasheet_note: TE HTU31D Rev 4, May 2022, digital section. PDF pp. 3–6 ratings, 7
+  pin map, 8 address, 15 package, 16 marking and thermal rules, 17 copper, 18 handling,
+  19 orders.
+datasheet_url: https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=HTU31_RHT_SENSOR_IC&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=CAT-HSC0007
+dimensions_mm:
+  exposed_pad_length: 2.1
+  exposed_pad_width: 1.2
+  height: 0.9
+  lead_pitch: 0.8
+  length: 2.5
+  port_length: 0.86
+  port_width: 0.66
+  width: 2.5
+distributors: []
+drawing_handoff:
+  assembly: Verify physical orientation, strap, 100 nF bypass and thermal coupling.
+    Solder ground pad for low self-heating boards, reconsider paste on hot boards
+    per p. 16. No board wash or coating without port protection. Use no-clean process.
+  board_evidence: Adafruit HTU31D X1 R180. 1 SDA, 2 GND, 3 ADDR, 4 RESET, 5 VDD, 6
+    SCL agree. Source 2.50 mm row spacing, 1.20 × 2.40 centre land on no net. Its
+    unrotated port artwork above pin 1 disagrees with Table 6. Follow the numbered
+    pins. R400 selected as a documented order, original reel unknown.
+  dimensions: 2.50 ±0.05 mm square and 0.90 ±0.05 mm high DFN. Contacts 0.30 × 0.40
+    mm. EP 1.20 × 2.10 mm with pin 1 chamfer. Port reference 0.86 × 0.66 mm.
+  land_pattern: Figure 15 rotated to Table 6. Six 0.60 × 0.50 mm lands on 0.80 pitch,
+    2.46 mm row spacing. 1.55 × 2.45 mm centre copper. Initial 71 % paste using two
+    1.25 × 1.08 mm windows for designs permitting EP soldering.
+  marking: Laser marking per PDF pp. 15–16. Print fixed first line HTU31. Omit the
+    entire second line including D since it carries the year and day code.
+  model_reference: TE nominal DFN with offset rounded sensing port and chamfered ground.
+    Port depth, inner field, chamfer extent and colours illustrative.
+  orientation: Use Table 6 top view with port above legend. Pins 1 to 3 go up right
+    side, pins 4 to 6 down left. EP chamfer by 1. The source EAGLE footprint needs
+    a half-turn to match the numbering.
+  package_reference: TE HTU31D Rev 4, May 2022, digital section. PDF pp. 3–6 ratings,
+    7 pin map, 8 address, 15 package, 16 marking and thermal rules, 17 copper, 18
+    handling, 19 orders.
+electrical:
+  exposed_pad: Internally connected to GND. Catalogue pad 7 corresponds to unnumbered
+    centre pad.
+  humidity_accuracy: Typically ±2 %RH at 25 °C within rated accuracy range
+  humidity_range: 0 to 100 %RH
+  interface: I²C 0x40 or 0x41 according to IC_Add
+  operating_temperature: −40 to +125 °C
+  supply_voltage: 3.0 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_humidity_temperature_dfn_6_ep_te_connectivity_10142048_20
+  symbol: OOMP_Custom:electronic_ic_sensor_humidity_temperature_dfn_6_ep_te_connectivity_10142048_20
+lcsc_search: 10142048-20
+manufacturer: TE Connectivity
+manufacturers:
+- manufacturer: TE Connectivity
+  part_number: 10142048-20
+name_proper: TE Connectivity 10142048-20 HTU31D digital humidity and temperature sensor,
+  DFN-6 with ground pad, R400
+name_readable: TE Connectivity 10142048-20 HTU31D digital humidity and temperature
+  sensor, DFN-6 with ground pad, R400
+name_readable_override: TE Connectivity 10142048-20 HTU31D digital humidity and temperature
+  sensor, DFN-6 with ground pad, R400
+name_short: TE Connectivity 10142048-20 HTU31D digital humidity and temperature sensor,
+  DFN-6 with ground pad, R400
+part_number_manufacturer: 10142048-20
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: IC_Add
+    number: '3'
+    type: input
+  pin_4:
+    name: RST
+    number: '4'
+    type: input
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: SCL
+    number: '6'
+    type: input
+  pin_7:
+    name: EP_GND
+    number: '7'
+    type: passive
+product_url: https://www.te.com/en/product-CAT-HSC0007.html?&type=products&q=HTU31D
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: te_connectivity
+taxonomy_15: '10142048_20'
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: dfn_6_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_humidity_temperature_dfn_6_ep_te_connectivity_10142048_20/working.yaml

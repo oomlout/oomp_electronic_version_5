@@ -363,12 +363,19 @@ def test_radial_draft_only_stretches_straight_sleeve(monkeypatch):
     draft = dict(id=key, template=template, model=recipes[template]["model"]["relative_path"],
                  bounds_mm=[5., 5., 13.], page=2,
                  marking=dict(policy="illustrative_literal", text="100uF\n16V",
-                              maximum_width_mm=3.9, maximum_height_mm=3.4))
+                              maximum_width_mm=3.4, maximum_height_mm=3.4),
+                 camera_direction=[.32, -3., .5])
     target, recipe = step_recipe.build(draft, recipes)
     assert (target, recipe) == (key, recipes[key])
     assert recipe["model"]["radial_stretch"]["extra_height"] == 6.
     assert recipes[template]["model"]["radial_stretch"]["extra_height"] == 0.
     assert "display_scale_xyz" not in recipe["model"]
+    assert recipe["camera_direction"] == [.32, -3., .5]
+    for direction in ([0, 0, 1], [0, float("nan"), 1], None):
+        with pytest.raises(ValueError, match="camera"):
+            step_recipe.build(dict(draft, camera_direction=direction), {template: recipes[template]})
+    with pytest.raises(ValueError, match="Existing recipe differs"):
+        step_recipe.build(dict(draft, camera_direction=[1., -3., .5]), recipes)
     for bad in [dict(bounds_mm=[5, 5, 11]), dict(model="different.step"),
                 dict(marking=dict(draft["marking"], policy="verified_literal"))]:
         with pytest.raises(ValueError):
@@ -385,7 +392,8 @@ def test_radial_6_3_uses_its_own_sleeve_and_lead_span(monkeypatch):
     draft = dict(id=key, template=template, model=recipes[template]["model"]["relative_path"],
                  bounds_mm=[6.3, 6.3, 13.2], page=5,
                  marking=dict(policy="illustrative_literal", text="100uF\n16V",
-                              maximum_width_mm=4.1, maximum_height_mm=3.4))
+                              maximum_width_mm=4.0, maximum_height_mm=3.4),
+                 camera_direction=[.32, -3., .5])
     target, recipe = step_recipe.build(draft, recipes)
     assert (target, recipe) == (key, recipes[key])
     assert recipe["package"] == "radial_6_3x11_2_pitch2_5"
@@ -407,7 +415,8 @@ def test_radial_10mm_requires_5mm_pitch_and_matching_sleeve(monkeypatch):
     draft = dict(id=key, template=template, model=recipes[template]["model"]["relative_path"],
                  bounds_mm=[10., 10., 22.], page=5,
                  marking=dict(policy="illustrative_literal", text="1000 µF\n25V",
-                              maximum_width_mm=7.2, maximum_height_mm=4.5))
+                              maximum_width_mm=6.8, maximum_height_mm=4.5),
+                 camera_direction=[.32, -3., .5])
     target, recipe = step_recipe.build(draft, recipes)
     assert (target, recipe) == (key, recipes[key])
     assert recipe["package"] == "radial_10x20_pitch5"
@@ -495,22 +504,25 @@ def test_sot23_mosfet_preserves_gsd_and_scales_only_height(monkeypatch):
         step_recipe.build(draft, recipes)
 
 
-def test_legacy_diode_requires_the_reviewed_pdf(monkeypatch, tmp_path):
+@pytest.mark.parametrize("rank,order,page", [("640", "BAT60A", 1), ("1026", "SN74AHC125DR", 18)])
+def test_legacy_marking_requires_the_reviewed_pdf(monkeypatch, tmp_path, rank, order, page):
     monkeypatch.syspath_prepend(str(intake.ROOT / "queue/301_600"))
     import check_scenes
 
-    key = check_scenes.REUSED["640"]
+    key = check_scenes.REUSED[rank]
     recipe = json.loads((intake.ROOT / "source_file/display_render/recipes.json").read_bytes())[key]
     source = intake.ROOT / "parts_source" / key / "datasheet.pdf"
     monkeypatch.setattr(check_scenes, "HERE", tmp_path)
-    local = tmp_path / "evidence/640/datasheet.pdf"
+    local = tmp_path / "evidence" / rank / "datasheet.pdf"
     local.parent.mkdir(parents=True)
     local.write_bytes(source.read_bytes())
     part = dict(product_url="https://example.org")
-    assert check_scenes.marking_evidence("640", recipe, part)["page"] == 1
+    assert check_scenes.marking_evidence(rank, recipe, part)["page"] == page
+    with pytest.raises(ValueError, match=order):
+        check_scenes.marking_evidence(rank, dict(recipe, marking=dict(recipe["marking"], text="wrong")), part)
     local.write_bytes(b"mismatch")
-    with pytest.raises(ValueError, match="BAT60A"):
-        check_scenes.marking_evidence("640", recipe, part)
+    with pytest.raises(ValueError, match=order):
+        check_scenes.marking_evidence(rank, recipe, part)
 
 
 def test_tantalum_requires_matching_case_and_target_marking(monkeypatch):

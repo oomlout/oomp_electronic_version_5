@@ -1,0 +1,298 @@
+id: electronic_ic_interface_obd_to_uart_interpreter_qfn_28_obd_solutions_stn1110_i_mm
+evidence: OBD Solutions STN1110DSG via official ScanTool download linked by https://www.obdsol.com/solutions/chips/stn1110/.
+  Pinout pp. 5–9, supplies p. 23, package and PCB pp. 29–30, order p. 31. Document revision G despite filename. P.
+  30 C04-2124. Pads 0.85 × 0.40 mm on 0.65 mm pitch with 6.00 mm opposing centres. Centre 3.70 mm square chosen for
+  nominal paddle within 4.70 mm maximum. Nine 1 mm square paste windows provide 65.74% coverage, process review required.
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 6.0
+  - 6.0
+  margin: 0.25
+  pads:
+  - - 1
+    - -3.0
+    - -1.95
+    - 0.85
+    - 0.4
+  - - 2
+    - -3.0
+    - -1.3
+    - 0.85
+    - 0.4
+  - - 3
+    - -3.0
+    - -0.65
+    - 0.85
+    - 0.4
+  - - 4
+    - -3.0
+    - 0.0
+    - 0.85
+    - 0.4
+  - - 5
+    - -3.0
+    - 0.65
+    - 0.85
+    - 0.4
+  - - 6
+    - -3.0
+    - 1.3
+    - 0.85
+    - 0.4
+  - - 7
+    - -3.0
+    - 1.95
+    - 0.85
+    - 0.4
+  - - 8
+    - -1.95
+    - 3.0
+    - 0.4
+    - 0.85
+  - - 9
+    - -1.3
+    - 3.0
+    - 0.4
+    - 0.85
+  - - 10
+    - -0.65
+    - 3.0
+    - 0.4
+    - 0.85
+  - - 11
+    - 0.0
+    - 3.0
+    - 0.4
+    - 0.85
+  - - 12
+    - 0.65
+    - 3.0
+    - 0.4
+    - 0.85
+  - - 13
+    - 1.3
+    - 3.0
+    - 0.4
+    - 0.85
+  - - 14
+    - 1.95
+    - 3.0
+    - 0.4
+    - 0.85
+  - - 15
+    - 3.0
+    - 1.95
+    - 0.85
+    - 0.4
+  - - 16
+    - 3.0
+    - 1.3
+    - 0.85
+    - 0.4
+  - - 17
+    - 3.0
+    - 0.65
+    - 0.85
+    - 0.4
+  - - 18
+    - 3.0
+    - -0.0
+    - 0.85
+    - 0.4
+  - - 19
+    - 3.0
+    - -0.65
+    - 0.85
+    - 0.4
+  - - 20
+    - 3.0
+    - -1.3
+    - 0.85
+    - 0.4
+  - - 21
+    - 3.0
+    - -1.95
+    - 0.85
+    - 0.4
+  - - 22
+    - 1.95
+    - -3.0
+    - 0.4
+    - 0.85
+  - - 23
+    - 1.3
+    - -3.0
+    - 0.4
+    - 0.85
+  - - 24
+    - 0.65
+    - -3.0
+    - 0.4
+    - 0.85
+  - - 25
+    - -0.0
+    - -3.0
+    - 0.4
+    - 0.85
+  - - 26
+    - -0.65
+    - -3.0
+    - 0.4
+    - 0.85
+  - - 27
+    - -1.3
+    - -3.0
+    - 0.4
+    - 0.85
+  - - 28
+    - -1.95
+    - -3.0
+    - 0.4
+    - 0.85
+  - - 29
+    - 0
+    - 0
+    - 3.7
+    - 3.7
+  thermal:
+    number: 29
+    drawing_pin: PAD
+    net: VSS
+    windows:
+    - - -1.2
+      - -1.2
+      - 1.0
+      - 1.0
+    - - -1.2
+      - 0.0
+      - 1.0
+      - 1.0
+    - - -1.2
+      - 1.2
+      - 1.0
+      - 1.0
+    - - 0.0
+      - -1.2
+      - 1.0
+      - 1.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 1.0
+    - - 0.0
+      - 1.2
+      - 1.0
+      - 1.0
+    - - 1.2
+      - -1.2
+      - 1.0
+      - 1.0
+    - - 1.2
+      - 0.0
+      - 1.0
+      - 1.0
+    - - 1.2
+      - 1.2
+      - 1.0
+      - 1.0
+    coverage_percent: 65.74
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -2.36
+    - -2.1
+    - 0.33
+symbol:
+  reference: U
+  left:
+  - - 1
+    - ~{VPW_RX}/GP1
+    - input
+  - - 2
+    - PWM_RX/GP0
+    - input
+  - - 3
+    - J1850_BUS+_TX/GP2
+    - output
+  - - 4
+    - ~{J1850_BUS-_TX}/GP3
+    - output
+  - - 5
+    - VSS
+    - power_in
+  - - 6
+    - OSC1
+    - input
+  - - 7
+    - OSC2
+    - output
+  - - 8
+    - ~{ISO_RX}/GP5
+    - input
+  - - 9
+    - ~{SLEEP}/GP18
+    - input
+  - - 10
+    - VDD
+    - power_in
+  - - 11
+    - CAN_RX/GP8
+    - input
+  - - 12
+    - CAN_TX/GP9
+    - open_collector
+  - - 13
+    - UART_RX
+    - input
+  - - 14
+    - UART_TX
+    - open_collector
+  - - 29
+    - VSS
+    - passive
+  right:
+  - - 28
+    - PWM/~{VPW}/GP4
+    - output
+  - - 27
+    - ANALOG_IN
+    - input
+  - - 26
+    - ~{RESET}
+    - input
+  - - 25
+    - AVDD
+    - power_in
+  - - 24
+    - AVSS
+    - power_in
+  - - 23
+    - ~{ISO_L_TX}/GP7
+    - output
+  - - 22
+    - ~{ISO_K_TX}/GP6
+    - output
+  - - 21
+    - ~{UART_RX_LED}/GP25
+    - output
+  - - 20
+    - ~{UART_TX_LED}/GP24
+    - output
+  - - 19
+    - ~{OBD_RX_LED}/~{INT}/GP23
+    - open_collector
+  - - 18
+    - ~{OBD_TX_LED}/~{RST_NVM}/GP22
+    - bidirectional
+  - - 17
+    - VCAP
+    - passive
+  - - 16
+    - VSS
+    - power_in
+  - - 15
+    - ~{PWR_CTRL}/GP19
+    - open_collector

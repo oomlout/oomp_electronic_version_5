@@ -1,0 +1,205 @@
+id: electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr
+evidence: Silicon Laboratories Si4720/21-B20 Rev. 1.0, PDF pp. 5, 24–25 supply and controls, p. 41 pinout,
+  p. 42 order, p. 43 marking, pp. 44–46 package and PCB land pattern. Skyworks SI4721-B20-GMR reel of 2500,
+  discontinued. Figure 27 and Table 23. 0.34 mm square corners, 0.28 × 0.60 lands at 2.71 row spacing for 2.11
+  inner gap and 3.31 span. Side lands have square inner ends instead of drawing radii. 1.73 square ground land.
+  NSMD mask clearance 0.06 mm. 0.125 mm stencil, peripheral 1:1 and single 1.45 square centre aperture, 70.25%
+  paste.
+symbol:
+  reference: U
+  left:
+  - - '1'
+    - NC
+    - no_connect
+  - - '2'
+    - FMI
+    - input
+  - - '3'
+    - RFGND
+    - power_in
+  - - '4'
+    - TXO
+    - output
+  - - '5'
+    - nRST
+    - input
+  - - '6'
+    - nSEN
+    - input
+  - - '7'
+    - SCLK
+    - input
+  - - '8'
+    - SDIO
+    - bidirectional
+  - - '9'
+    - RCLK
+    - input
+  - - '10'
+    - VIO
+    - power_in
+  - - '11'
+    - VDD
+    - power_in
+  right:
+  - - '21'
+    - EP_GND
+    - passive
+  - - '20'
+    - NC
+    - no_connect
+  - - '19'
+    - GPO1
+    - output
+  - - '18'
+    - GPO2/INT
+    - output
+  - - '17'
+    - GPO3/DCLK
+    - bidirectional
+  - - '16'
+    - LIN/DFS
+    - input
+  - - '15'
+    - RIN/DOUT
+    - bidirectional
+  - - '14'
+    - LOUT/DFS
+    - bidirectional
+  - - '13'
+    - ROUT/DIN
+    - bidirectional
+  - - '12'
+    - GND
+    - power_in
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 3.0
+  - 3.0
+  margin: 0.25
+  smd_mask_margin: 0.06
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -1.14
+    - -1.14
+    - 0.23
+  pads:
+  - - 1
+    - -1.265
+    - -1.265
+    - 0.34
+    - 0.34
+  - - 6
+    - -1.265
+    - 1.265
+    - 0.34
+    - 0.34
+  - - 11
+    - 1.265
+    - 1.265
+    - 0.34
+    - 0.34
+  - - 16
+    - 1.265
+    - -1.265
+    - 0.34
+    - 0.34
+  - - 2
+    - -1.355
+    - -0.75
+    - 0.6
+    - 0.28
+  - - 3
+    - -1.355
+    - -0.25
+    - 0.6
+    - 0.28
+  - - 4
+    - -1.355
+    - 0.25
+    - 0.6
+    - 0.28
+  - - 5
+    - -1.355
+    - 0.75
+    - 0.6
+    - 0.28
+  - - 7
+    - -0.75
+    - 1.355
+    - 0.28
+    - 0.6
+  - - 8
+    - -0.25
+    - 1.355
+    - 0.28
+    - 0.6
+  - - 9
+    - 0.25
+    - 1.355
+    - 0.28
+    - 0.6
+  - - 10
+    - 0.75
+    - 1.355
+    - 0.28
+    - 0.6
+  - - 12
+    - 1.355
+    - 0.75
+    - 0.6
+    - 0.28
+  - - 13
+    - 1.355
+    - 0.25
+    - 0.6
+    - 0.28
+  - - 14
+    - 1.355
+    - -0.25
+    - 0.6
+    - 0.28
+  - - 15
+    - 1.355
+    - -0.75
+    - 0.6
+    - 0.28
+  - - 17
+    - 0.75
+    - -1.355
+    - 0.28
+    - 0.6
+  - - 18
+    - 0.25
+    - -1.355
+    - 0.28
+    - 0.6
+  - - 19
+    - -0.25
+    - -1.355
+    - 0.28
+    - 0.6
+  - - 20
+    - -0.75
+    - -1.355
+    - 0.28
+    - 0.6
+  - - 21
+    - 0
+    - 0
+    - 1.73
+    - 1.73
+  thermal:
+    number: 21
+    drawing_pin: 21
+    net: EP_GND
+    windows:
+    - - 0
+      - 0
+      - 1.45
+      - 1.45
+    coverage_percent: 70.25

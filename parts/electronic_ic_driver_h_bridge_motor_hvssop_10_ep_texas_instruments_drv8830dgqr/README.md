@@ -11,7 +11,7 @@ Find this part by its short code **`3SQ21`** or the three words **genuine quantu
 
 ## Drawing and model handoff
 
-- **assembly** — Verify motor stall current, ISENSE resistor and fault pull-up. Recheck address straps, thermal vias, EP soldering and peripheral lead overlap. Select DGQ with leads, not DRC.
+- **assembly** — Verify motor stall current, ISENSE resistor and fault pull-up. Recheck address straps, thermal vias, EP soldering and peripheral lead overlap. Select DGQ with leads, not DRC. R3 at 0.22 ohm gives about 0.91 A typical trip, 0.73 to 1.09 A for 160 to 240 mV. This can exceed the 1 A recommended limit.
 - **board evidence** — SparkFun MiniMoto U1 original MSOP-10-GNDPAD. 0.305 &#x00D7; 0.889 mm leads on 0.50 mm pitch and 4.219 mm centres. Original GND PowerPAD maps to 11 with 2.083 &#x00D7; 2.794 mm after rotation. OUT2/ISENSE/OUT1 1&#x2013;3, VCC 4, GND 5, FAULT 6, A0/A1 7/8 and SDA/SCL 9/10 agree.
 - **dimensions** — DGQ0010E body 3 &#x00D7; 3 mm &#x00B1;0.10. Overall lead span 4.9 &#x00B1;0.15 mm, maximum height 1.1 mm. EP limits 1.63&#x2013;1.83 &#x00D7; 1.90&#x2013;2.10 mm.
 - **land pattern** — KiCad MSOP-10 1.73 &#x00D7; 1.98 mm EP is within the package EP limits. TI example uses larger 2.20 &#x00D7; 3.10 mm copper with 1.83 &#x00D7; 2.10 mask opening and 1.45 &#x00D7; 0.30 leads at 4.40 mm centres. Compare stencil and thermal design independently.

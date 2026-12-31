@@ -1,0 +1,136 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_carbon_dioxide
+taxonomy_5: lga_20_ep
+taxonomy_14: sensirion
+taxonomy_15: scd41_d_r2
+name_readable_override: Sensirion SCD41-D-R2 photoacoustic CO₂ sensor with humidity and temperature, LGA-20
+manufacturer: Sensirion
+part_number_manufacturer: SCD41-D-R2
+product_url: https://sensirion.com/products/catalog/SCD41
+datasheet_url: https://sensirion.com/media/documents/48C4B7FB/67FE0194/CD_DS_SCD4x_Datasheet_D1.pdf
+datasheet_note: Sensirion SCD4x Version 1.7 April 2025. SCD41 range p. 1, power and pin map pp. 4–5, package
+  and land drawing p. 24, reflow and laser marking p. 26, order p. 27.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lga_20_ep_sensirion_scd41_d_r2
+  machine_solder: Sensor:Sensirion_SCD4x-1EP_10.1x10.1mm_P1.25mm_EP4.8x4.8mm
+pins:
+  pin_1:
+    number: '1'
+    name: DNC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: DNC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: DNC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: DNC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: DNC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: VDD
+    type: power_in
+  pin_8:
+    number: '8'
+    name: DNC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: SCL
+    type: input
+  pin_10:
+    number: '10'
+    name: SDA
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: DNC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: DNC
+    type: no_connect
+  pin_13:
+    number: '13'
+    name: DNC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: DNC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: DNC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: DNC
+    type: no_connect
+  pin_17:
+    number: '17'
+    name: DNC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: DNC
+    type: no_connect
+  pin_19:
+    number: '19'
+    name: VDDH
+    type: power_in
+  pin_20:
+    number: '20'
+    name: GND
+    type: power_in
+  pin_21:
+    number: '21'
+    name: EP_GND
+    type: power_in
+dimensions_mm:
+  length: 10.1
+  width: 10.1
+  height: 6.3
+  maximum_height: 6.8
+  lead_pitch: 1.25
+  exposed_pad_length: 4.8
+  exposed_pad_width: 4.8
+electrical:
+  supply_voltage: 2.4 to 5.5 V
+  peak_current: 205 mA maximum at 3.3 V
+  ripple: 30 mV peak-to-peak maximum unloaded
+  interface: I²C, single-shot and periodic modes
+  co2_range: 400 to 5000 ppm specified accuracy range
+  article_number: 3.000.961
+drawing_handoff:
+  package_reference: Sensirion SCD4x Version 1.7 April 2025. SCD41 range p. 1, power and pin map pp. 4–5, package
+    and land drawing p. 24, reflow and laser marking p. 26, order p. 27.
+  dimensions: 10.1 ±0.3 mm square LGA. Nominal height 6.3 mm from 5.5 ±0.3 cap plus 0.8 ±0.2 substrate, worst-case
+    stack 6.8. Twenty lands at 1.25 pitch plus four ground sublands over pad 21.
+  orientation: Top view p. 5. Membrane notch and substrate dot indicate pin 1, upper left. Pin 7 and pin 19
+    must share a rail. Route GND to 6, 20 and 21. DNC lands must be soldered and isolated.
+  marking: Fig. 6 shows SCD41 laser marked on cap sidewall. Model includes only that fixed text as separate
+    side geometry. Do not apply top text or synthesize the serial matrix.
+  model_reference: SCD4x Fig. 3 top view with notched white membrane. Nominal envelope. Cap curves, wall chosen
+    for SCD41 legend and colours illustrative.
+  land_pattern: KiCad SCD4x 1.90 × 0.85 mm leads at 4.15 mm offset and 4.80 mm centre pad. Rev. 1.7 example
+    1.50 × 0.80 at 4.00 offset. Review paste openings and keep Ø0.60 mm around thermal relief free of solder
+    and flux per Fig. 4. At (+2.94,+2.94) nominal radial clearance to rounded paste apertures 10 and 11
+    is only about 0.012 mm. Check stencil tolerance and flux spread or relieve the apertures.
+  board_evidence: Adafruit SCD-41 X1. 1.25 mm pitch 20 terminals and 4.8 mm square P$1 ground matching EP21.
+    VDD7 and VDDH19 share N$3, 6/20 GND, 9 SCL and 10 SDA, remaining pads open. Native symbol omits DNC contacts,
+    custom symbol exposes each pad explicitly.
+  assembly: Confirm 3.3 V peak current and ripple, SDA/SCL pull-ups, airflow, thermal clearance and stencil.
+    Reflow once only, peak at most 245 °C for 30 s. Keep membrane dry and in place. Do not wash.

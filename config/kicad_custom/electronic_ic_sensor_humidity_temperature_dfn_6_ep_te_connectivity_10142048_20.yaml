@@ -1,0 +1,94 @@
+id: electronic_ic_sensor_humidity_temperature_dfn_6_ep_te_connectivity_10142048_20
+evidence: TE HTU31D Rev 4, May 2022, digital section. PDF pp. 3–6 ratings, 7 pin map, 8 address, 15 package,
+  16 marking and thermal rules, 17 copper, 18 handling, 19 orders. Figure 15 rotated to Table 6. Six 0.60 ×
+  0.50 mm lands on 0.80 pitch, 2.46 mm row spacing. 1.55 × 2.45 mm centre copper. Initial 71 % paste using
+  two 1.25 × 1.08 mm windows for designs permitting EP soldering.
+symbol:
+  reference: U
+  left:
+  - - '1'
+    - SDA
+    - bidirectional
+  - - '2'
+    - GND
+    - power_in
+  - - '3'
+    - IC_Add
+    - input
+  - - '4'
+    - RST
+    - input
+  right:
+  - - '7'
+    - EP_GND
+    - passive
+  - - '6'
+    - SCL
+    - input
+  - - '5'
+    - VDD
+    - power_in
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 2.5
+  - 2.5
+  margin: 0.25
+  pin_one:
+    layer: F.Fab
+    dot:
+    - 0.96
+    - 0.84
+    - 0.2
+  pads:
+  - - 1
+    - 1.23
+    - 0.8
+    - 0.6
+    - 0.5
+  - - 2
+    - 1.23
+    - 0.0
+    - 0.6
+    - 0.5
+  - - 3
+    - 1.23
+    - -0.8
+    - 0.6
+    - 0.5
+  - - 4
+    - -1.23
+    - -0.8
+    - 0.6
+    - 0.5
+  - - 5
+    - -1.23
+    - 0.0
+    - 0.6
+    - 0.5
+  - - 6
+    - -1.23
+    - 0.8
+    - 0.6
+    - 0.5
+  - - 7
+    - 0
+    - 0
+    - 1.55
+    - 2.45
+  thermal:
+    number: 7
+    drawing_pin: 7
+    net: EP_GND
+    windows:
+    - - 0
+      - 0.6
+      - 1.25
+      - 1.08
+    - - 0
+      - -0.6
+      - 1.25
+      - 1.08
+    coverage_percent: 71.1

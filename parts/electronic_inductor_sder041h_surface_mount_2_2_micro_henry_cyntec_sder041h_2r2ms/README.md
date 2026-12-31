@@ -11,7 +11,7 @@ Find this part by its short code **`8GTB9X`** or the three words **suit add hip*
 
 ## Drawing and model handoff
 
-- **assembly** — Hold assembly. Check switch waveform, saturation and thermal limits plus terminal contact on both pads.
+- **assembly** — Hold assembly. The TPS62827 at rank 1068 specifies tested combinations with 0.47 &#x00B5;H in Table 8-4. The 4920-07.jpg assembly photo at legacy rank 122 shows L1 marked R47, consistent with 0.47 &#x00B5;H. The 2.2 &#x00B5;H order follows the board file only. Confirm the fitted part and revision. Verify stability with 2.2 &#x00B5;H and account for peak ripple current above load current. Do not assume 4 A board operation. Check thermal limits and contact on both pads.
 - **board evidence** — L1 on adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter. SDER041H-2R2MS on different SRP0415 EAGLE outline. Pads 1.50 by 2.50 at 3.20 centres from N$1 to 3.3V.
 - **dimensions** — Case 4.0 &#x00B1;0.2 square, height 1.8 max. Allow 0.10 additional envelope for terminals. Display uses 4.0 square with terminals and max 1.9 height. Terminal folds, fillets and finish illustrative.
 - **land pattern** — P. 2 4.10 overall, 1.80 gap, 3.60 height, giving 1.15 by 3.60 lands at 2.95 pitch. Different to legacy 3.20-centred SRP0415.

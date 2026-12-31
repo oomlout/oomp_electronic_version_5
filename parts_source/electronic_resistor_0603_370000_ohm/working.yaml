@@ -1,0 +1,77 @@
+category: resistor
+category_name: Resistor
+datasheet_note: KOA Speer RN73H pp. 1–2. RN73H1JTTD3703F100 = 1J 0603, T tin, TD paper
+  tape, 3703 = 370 kΩ, F ±1%, 100 ppm/°C.
+datasheet_url: https://www.koaspeer.com/pdfs/RN73H.pdf
+diagram_evidence: KOA Speer RN73H pp. 1–2. RN73H1JTTD3703F100 = 1J 0603, T tin, TD
+  paper tape, 3703 = 370 kΩ, F ±1%, 100 ppm/°C. Tin over nickel, c and d each 0.30
+  ±0.10 mm. No PCB land pattern given on pp. 1–2. Compare KiCad 1608Metric with 1.075
+  × 1.00 mm EAGLE lands on 1.70 centres.
+dimensions_mm:
+  height: 0.45
+  length: 1.6
+  maximum_height: 0.55
+  width: 0.8
+distributors: []
+drawing_handoff:
+  assembly: Check SD mode thresholds over the pull-up tolerance, footprint overlap
+    and voltage derating. Limit 75 V and 0.1 W, whichever governs.
+  board_evidence: Adafruit MAX98357 stereo R2 370K R90, 0603-NO. Pad 1 SD, pad 2 VDD.
+  dimensions: 1.60 ±0.20 × 0.80 ±0.10 × 0.45 ±0.10 mm.
+  land_pattern: No PCB land pattern given on pp. 1–2. Compare KiCad 1608Metric with
+    1.075 × 1.00 mm EAGLE lands on 1.70 centres.
+  marking: RN73H p. 2 excludes marking for E192 values. 370 kΩ is E192. Leave top
+    blank.
+  marking_source: datsheet.pdf p. 2
+  model_reference: KiCad Resistor_SMD:R_0603_1608Metric. Display height 0.45 mm. Finish
+    and termination relief are illustrative.
+  orientation: Two passive ends. Either orientation is electrically equivalent.
+  package_reference: KOA Speer RN73H1JTTD3703F100 imperial 0603
+  terminals: Tin over nickel, c and d each 0.30 ±0.10 mm.
+electrical:
+  power_rating: 0.100 W at 85 °C in standard mode
+  resistance: 370000 Ω
+  resistance_tolerance: ±1%
+  temperature_coefficient: ±100 ppm/°C
+kicad:
+  allow_project_fallback: false
+  hand_solder: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+  machine_solder: Resistor_SMD:R_0603_1608Metric
+  symbol: Device:R_Small
+lcsc_search: 0603 370kΩ
+manufacturer: KOA Speer
+manufacturers:
+- manufacturer: KOA Speer
+  part_number: RN73H1JTTD3703F100
+name_proper: Resistor 370000 Ohm 0603
+name_readable: Resistor 370000 Ohm 0603
+name_short: Resistor 370000 Ohm 0603
+part_number_manufacturer: RN73H1JTTD3703F100
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: DigiKey lists this exact active RN73H order. A suitable selection
+  for the value and package, original BOM maker unknown.
+product_url: https://www.digikey.co.uk/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD3703F100/10687650
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: resistor
+taxonomy_3: '0603'
+taxonomy_4: 370000_ohm
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_0603_370000_ohm/working.yaml

@@ -13,8 +13,12 @@ dimensions_mm:
   width: 4.0
 distributors: []
 drawing_handoff:
-  assembly: Hold assembly. Check switch waveform, saturation and thermal limits plus
-    terminal contact on both pads.
+  assembly: Hold assembly. The TPS62827 at rank 1068 specifies tested combinations
+    with 0.47 µH in Table 8-4. The 4920-07.jpg assembly photo at legacy rank 122 shows
+    L1 marked R47, consistent with 0.47 µH. The 2.2 µH order follows the board file
+    only. Confirm the fitted part and revision. Verify stability with 2.2 µH and account
+    for peak ripple current above load current. Do not assume 4 A board operation.
+    Check thermal limits and contact on both pads.
   board_evidence: L1 on adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter.
     SDER041H-2R2MS on different SRP0415 EAGLE outline. Pads 1.50 by 2.50 at 3.20 centres
     from N$1 to 3.3V.

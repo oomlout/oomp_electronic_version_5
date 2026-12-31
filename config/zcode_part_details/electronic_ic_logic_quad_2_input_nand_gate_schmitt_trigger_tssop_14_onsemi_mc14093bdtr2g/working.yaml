@@ -1,0 +1,102 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: quad_2_input_nand_gate_schmitt_trigger
+taxonomy_5: tssop_14
+taxonomy_14: onsemi
+taxonomy_15: mc14093bdtr2g
+name_readable_override: onsemi MC14093BDTR2G quad two-input Schmitt NAND, TSSOP-14
+manufacturer: onsemi
+part_number_manufacturer: MC14093BDTR2G
+product_url: https://www.onsemi.com/products/standard-products/logic/logic-gates/mc14093b
+datasheet_url: https://www.onsemi.com/download/data-sheet/pdf/mc14093b-d.pdf
+datasheet_note: onsemi MC14093B/D Rev. 11 August 2025. Pinout, ratings and TSSOP mark p. 1, order p. 2, thresholds
+  pp. 3–4, case 948G outline p. 10.
+kicad:
+  symbol: 4xxx:HEF4093B
+  machine_solder: Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: IN1A
+    type: input
+  pin_2:
+    number: '2'
+    name: IN2A
+    type: input
+  pin_3:
+    number: '3'
+    name: OUTA
+    type: output
+  pin_4:
+    number: '4'
+    name: OUTB
+    type: output
+  pin_5:
+    number: '5'
+    name: IN1B
+    type: input
+  pin_6:
+    number: '6'
+    name: IN2B
+    type: input
+  pin_7:
+    number: '7'
+    name: VSS
+    type: power_in
+  pin_8:
+    number: '8'
+    name: IN1C
+    type: input
+  pin_9:
+    number: '9'
+    name: IN2C
+    type: input
+  pin_10:
+    number: '10'
+    name: OUTC
+    type: output
+  pin_11:
+    number: '11'
+    name: OUTD
+    type: output
+  pin_12:
+    number: '12'
+    name: IN1D
+    type: input
+  pin_13:
+    number: '13'
+    name: IN2D
+    type: input
+  pin_14:
+    number: '14'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 5
+  width: 4.4
+  height: 1.2
+  maximum_height: 1.2
+  overall_width_across_leads: 6.4
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 3.0 to 18 V, absolute maximum 18 V
+  temperature: −55 to +125 °C ambient
+  logic: Four independent two-input NAND gates with Schmitt inputs
+drawing_handoff:
+  package_reference: onsemi MC14093B/D Rev. 11 August 2025. Pinout, ratings and TSSOP mark p. 1, order p. 2,
+    thresholds pp. 3–4, case 948G outline p. 10.
+  dimensions: Case 948G 5.00 × 4.40 mm body at 6.40 mm full span, 1.20 mm maximum height.
+  orientation: Top view pin 1 IN1A. 7 VSS, 14 VDD. KiCad HEF4093B provides gate units and mapped rails only.
+    Apply MC14093B limits and order code.
+  marking: TSSOP-14 diagram p. 1 fixed lines 14 and 093B. Pin 1 lower left. Omit assembly, lot, date and position-variable
+    dot.
+  model_reference: KiCad TSSOP-14_4.4x5mm_P0.65mm. Nominal display shape with schematic mould details. Typography
+    and placement illustrative.
+  land_pattern: Manufacturer p. 10 recommends 1.26 × 0.36 mm lands on 5.80 mm centres. Board uses 5.85 mm centres
+    with matching land size and 0.65 mm pitch.
+  board_evidence: Adafruit power switch IC1 value 4093DT in MC14093B-TSSOP14. All pin groups agree. Gates A
+    and B inputs grounded and outputs open. C uses both inputs tied to N$7, D drives GATE. Pin 7 at GND, 14
+    labelled +18V.
+  assembly: Hold assembly at the indicated +18V rail. 18 V equals the absolute maximum and provides no positive
+    tolerance or transient margin. Verify actual maximum, Schmitt thresholds and gate drive. Never install
+    another family based on symbol name.

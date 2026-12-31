@@ -16,8 +16,8 @@ distributors:
   url: https://jlcpcb.com/partdetail/C54429
 drawing_handoff:
   assembly: Check solder volume and pad overlap before substituting the land pattern.
-    Keep the pressure port clear of coatings, debris and cleaning fluids. Confirm
-    pin 1 and CAP decoupling. R1 is a reel choice.
+    Keep the pressure port shielded from direct light and clear of coatings, debris
+    and cleaning fluids. Confirm pin 1 and CAP decoupling. R1 is a reel choice.
   board_evidence: Adafruit MPL3115A2 IC1. P$1 to P$8 follow VDD, CAP, GND, VDDIO,
     INT2, INT1, SDA and SCL. Both rails use 3.3 V. Original pads are 1.90 × 0.60 mm
     at 1.25 mm pitch on 3.00 mm row centres. KiCad pads are 1.20 × 0.50 mm on 2.30
@@ -29,13 +29,13 @@ drawing_handoff:
     lettering pending a verified exact-order photograph.
   model_reference: NXP 98ASA00260D p. 39. Nominal 5 × 3 × 1.1 mm drawing model with
     metal lid and vent. Base thickness, finish and pin index are illustrative.
-  orientation: Pin 1 VDD, pin 7 serial data (SDL on symbol, SDA in drawing), pin 8
-    SCL.
+  orientation: Pin 1 VDD, pin 7 serial data (SDL in NXP Table 2, SDA_3.3V on the board),
+    pin 8 SCL.
   package_reference: LGA8 1.1 mm nominal height.
 electrical:
   interface: I²C
   interface_supply_voltage: 1.62 to 3.6 V
-  pressure_range: 20 to 110 kPa
+  pressure_range: 20 to 110 kPa operating, 50 to 110 kPa calibrated
   supply_voltage: 1.95 to 3.6 V
 kicad:
   allow_project_fallback: false

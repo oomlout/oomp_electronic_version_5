@@ -1,0 +1,72 @@
+taxonomy_2: sensor
+taxonomy_3: ultrasonic
+taxonomy_4: transmitter
+taxonomy_5: 16_mm_diameter
+taxonomy_6: through_hole
+taxonomy_7: 10_mm_pitch
+taxonomy_8: tct40_16t_interface
+name_readable_override: Zio TCT40-16T ultrasonic transmitter, 10 mm lead pitch (board reference)
+procurement_notes: No verified manufacturer order. Hold assembly. Verify maker, physical lead polarity,
+  case bond, rear mounting and acoustic clearance. Check differential drive, waveform and duty cycle on
+  U3 before applying power. Do not ground either output.
+dimensions_mm:
+  diameter: 16
+  body_height: 12
+  lead_pitch: 10
+  lead_diameter: 1
+  lead_length: 10
+  height: 22
+  board_drill: 1.2
+  board_pad_diameter: 1.8
+  silkscreen_diameter: 16.2
+kicad: {}
+drawing_handoff:
+  package_reference: SparkFun-hosted TCT40-16T/R piezoelectric ceramic ultrasonic sensor drawing p. 1.
+    Open 40 kHz transmitter.
+  dimensions: Diameter 16 mm by 12 mm body. Two diameter 1 mm leads on 10 mm centres project 10 mm for
+    22 mm total height before trimming. Nominal board clearance 0.20 mm across the drill diameter. No
+    lead tolerances published.
+  orientation: Viewed from the component side before rotation, pad 1 on the left is positive in Discretex.
+    Original board uses MR90 on the rear with grille facing away from PCB. No polarity cue shown in sensor
+    drawing.
+  marking: P. 1 photo shows no legible type or polarity mark. Do not apply the T or R suffix to the model.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1067. Dimensioned can and full-length
+    leads per p. 1. Rim radii, mesh, internal profile and material finish illustrative.
+  land_pattern: Original EAGLE Discretex TCT40-16T/R pad centres X = -5 and +5, Y = 0 mm. Diameter 1.20
+    mm drills. Converted copper diameter 1.80 mm. Silkscreen diameter 16.2 mm. No production footprint
+    assigned.
+  board_evidence: sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current
+    U3 TCT40-16T in TCT40-16T_R (2 lands). Original EAGLE TCT40-16T/R transmitter U3, mirrored MR90, Ø1.20
+    mm drills on 10 mm centres. Positive 1 N$25, negative 2 N$24. Neither is grounded. Original Discretex
+    TCT40-16T/R silkscreen marks pin 1 positive. No manufacturer specified. Do not merge the two board
+    values. 1 positive N$25 to U5 UT3232G-S16-R pin 7 DOUT2. 2 negative N$24 to U5 pin 14 DOUT1. Neither
+    lead grounded. Source positions U4 (10, 15.2) and U3 (35.5, 15.2) mm give 25.5 mm axis spacing and
+    9.5 mm nominal can clearance.
+  assembly: Hold assembly. Verify maker, physical lead polarity, case bond, rear mounting and acoustic
+    clearance. Check differential drive, waveform and duty cycle on U3 before applying power. Do not ground
+    either output.
+electrical:
+  pinout: 1 positive N$25 to U5 UT3232G-S16-R pin 7 DOUT2. 2 negative N$24 to U5 pin 14 DOUT1. Neither
+    lead grounded.
+  nominal_frequency_khz: 40
+  frequency_tolerance_khz: 0.5
+  acoustic_response: 117 dB SPL minimum at 40 kHz relative to 0.02 mPa. P. 2 test diagram shows 300 mm
+    spacing to microphone. Drive amplitude unspecified.
+  static_capacitance: 2500 pF +/-30% at 1 kHz, below 1 V
+  drive_limit: P. 4 lists 80 V maximum in both columns. Waveform, duty cycle and peak or RMS basis unspecified.
+    No drive recommendation for the receiver.
+  operating_temperature: -20 to +70 C
+  storage_temperature: -40 to +80 C
+part_number_generic: TCT40-16T
+datasheet_note: SparkFun TCT40-16-T-R.pdf. P. 1 package outline and photo. Pp. 2-3 test diagrams. P. 4
+  Launch-T column. Pp. 5-6 environmental tests. No manufacturer name or lead polarity diagram.
+datasheet_url: https://cdn.sparkfun.com/assets/7/2/0/2/0/TCT40-16-T-R.pdf
+pins:
+  pin_1:
+    number: '1'
+    name: +
+    type: passive
+  pin_2:
+    number: '2'
+    name: '-'
+    type: passive

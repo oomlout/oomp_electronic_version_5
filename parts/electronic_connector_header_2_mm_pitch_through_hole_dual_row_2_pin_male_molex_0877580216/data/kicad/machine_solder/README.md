@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_header_2_mm_pitch_through_hole_dual_row_2_pin_male_molex_0877580216](electronic_connector_header_2_mm_pitch_through_hole_dual_row_2_pin_male_molex_0877580216.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_header_2_mm_pitch_through_hole_dual_row_2_pin_male_molex_0877580216`. [License](../LICENSE.md).

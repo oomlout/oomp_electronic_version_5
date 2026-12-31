@@ -1,0 +1,258 @@
+category: other
+category_name: Other
+datasheet_note: Roving Networks RN-131-DS v3.2r. Photo and specifications pp. 1–3,
+  pin table pp. 5–6, module and pads p. 7, antenna and reflow pp. 8–11, order p. 16.
+datasheet_url: https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/rn-131-ds-v3.2r.pdf
+dimensions_mm:
+  antenna_end_depth: 8.5
+  height: 3.5
+  land_size: 1.2
+  lead_pitch: 2.0
+  length: 20.0
+  width: 37.0
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Isolate 14–16, verify pin 35 NC, boost wiring, ADC voltage,
+    land pattern, stencil and Fig. 5 keepouts. Ground 36–44. Keep metal clear under
+    antenna and overhang as pp. 8–9. Limit reflow to 220 °C, no water wash. Confirm
+    radio approvals and firmware.
+  board_evidence: SparkFun WiFly GSX U1 RN-131G. P$1–44 order, battery, regulator,
+    UART and GND agree. MOSI/CLK/MISO on P$14–16 conflict with Table 5 NC. Board lands
+    1 × 2 with 20 mm across side rows and 28 mm across ends. Manufacturer side separation
+    is 19 mm. Review overlap at every pad.
+  dimensions: 20 × 37 × 3.5 mm module. U.FL centre 2.5 from top and right edges. 44
+    underside terminals. Fig. 5 has 19 × 28 mm between opposite rows. Pitch 2 mm.
+  land_pattern: Figure 5 rotated clockwise, 1.2 mm square copper, 2 mm pitch. Corner
+    separations from pin 1 to 44 are 1.5 by 2.5 mm, 13 to 14 are 1.5 by 1.5 mm. Centre
+    at body centre, lower row 0.5 from edge inferred. Extend embedded partial antenna
+    keepout to 22.6 × 10.5 mm through all layers. Add two Ø2 no-routing and no-exposed-copper
+    areas per Fig. 5 Note 2. Review before PCB layout.
+  marking: Photo p. 1 shows an RN-131C label. Omit all text, certification symbols
+    and trace codes for the G version.
+  model_reference: Figure 4 shield and U.FL geometry. Illustrative substrate and contact
+    relief, shield profile, antenna shape and unprinted paper label guided by the
+    RN-131C photo p. 1.
+  orientation: Top view, antenna at top, U.FL at upper right. Pin 1 upper left below
+    the row of 9 antenna grounds. Count down left then counterclockwise per Fig. 3.
+  package_reference: Roving Networks RN-131-DS v3.2r. Photo and specifications pp.
+    1–3, pin table pp. 5–6, module and pads p. 7, antenna and reflow pp. 8–11, order
+    p. 16.
+electrical:
+  current: 40 mA RX, 210 mA TX per p. 1
+  interface: 2.4 GHz IEEE 802.11 b/g, UART, GPIO, analogue inputs limited to 1.2 V
+  operating_temperature: −30 to +85 °C
+  supply_voltage: VDD-IN 3.3 to 3.7 V with boost disabled. Disconnect VDD-IN with
+    boost enabled. Use battery arrangement per pp. 4–5.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_wifi_802_11_b_g_roving_networks_rn_131g
+  symbol: OOMP_Custom:electronic_module_wifi_802_11_b_g_roving_networks_rn_131g
+lcsc_search: RN-131G
+manufacturer: Roving Networks
+manufacturers:
+- manufacturer: Roving Networks
+  part_number: RN-131G
+name_proper: Roving Networks RN-131G WiFly 2.4 GHz industrial WLAN module with chip
+  antenna and U.FL
+name_readable: Roving Networks RN-131G WiFly 2.4 GHz industrial WLAN module with chip
+  antenna and U.FL
+name_readable_override: Roving Networks RN-131G WiFly 2.4 GHz industrial WLAN module
+  with chip antenna and U.FL
+name_short: Roving Networks RN-131G WiFly 2.4 GHz industrial WLAN module with chip
+  antenna and U.FL
+part_number_manufacturer: RN-131G
+pins:
+  pin_1:
+    name: SENSOR6
+    number: '1'
+    type: input
+  pin_10:
+    name: GPIO13/RTS
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: GPIO12/CTS
+    number: '11'
+    type: bidirectional
+  pin_12:
+    name: UART_RX
+    number: '12'
+    type: input
+  pin_13:
+    name: UART_TX
+    number: '13'
+    type: output
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: NC
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: NC
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: REG_OUT
+    number: '17'
+    type: output
+  pin_18:
+    name: REG_IN
+    number: '18'
+    type: input
+  pin_19:
+    name: GND
+    number: '19'
+    type: power_in
+  pin_2:
+    name: SENSOR4
+    number: '2'
+    type: input
+  pin_20:
+    name: VDD_BATT
+    number: '20'
+    type: power_in
+  pin_21:
+    name: VDD_IN
+    number: '21'
+    type: power_in
+  pin_22:
+    name: DMA_TX
+    number: '22'
+    type: output
+  pin_23:
+    name: DMA_RX
+    number: '23'
+    type: input
+  pin_24:
+    name: GPIO9
+    number: '24'
+    type: bidirectional
+  pin_25:
+    name: GPIO8
+    number: '25'
+    type: bidirectional
+  pin_26:
+    name: GPIO7
+    number: '26'
+    type: bidirectional
+  pin_27:
+    name: GPIO6
+    number: '27'
+    type: bidirectional
+  pin_28:
+    name: GPIO5
+    number: '28'
+    type: bidirectional
+  pin_29:
+    name: GPIO4
+    number: '29'
+    type: bidirectional
+  pin_3:
+    name: SENSOR5
+    number: '3'
+    type: input
+  pin_30:
+    name: SENSOR1
+    number: '30'
+    type: input
+  pin_31:
+    name: SENSOR2
+    number: '31'
+    type: input
+  pin_32:
+    name: SENSOR3
+    number: '32'
+    type: input
+  pin_33:
+    name: SENSE_PWR
+    number: '33'
+    type: power_out
+  pin_34:
+    name: SENSOR0
+    number: '34'
+    type: input
+  pin_35:
+    name: NC
+    number: '35'
+    type: no_connect
+  pin_36:
+    name: GND
+    number: '36'
+    type: power_in
+  pin_37:
+    name: GND
+    number: '37'
+    type: power_in
+  pin_38:
+    name: GND
+    number: '38'
+    type: power_in
+  pin_39:
+    name: GND
+    number: '39'
+    type: power_in
+  pin_4:
+    name: SENSOR7
+    number: '4'
+    type: input
+  pin_40:
+    name: GND
+    number: '40'
+    type: power_in
+  pin_41:
+    name: GND
+    number: '41'
+    type: power_in
+  pin_42:
+    name: GND
+    number: '42'
+    type: power_in
+  pin_43:
+    name: GND
+    number: '43'
+    type: power_in
+  pin_44:
+    name: GND
+    number: '44'
+    type: power_in
+  pin_5:
+    name: ~{RESET}
+    number: '5'
+    type: input
+  pin_6:
+    name: EPC_ANT_A
+    number: '6'
+    type: passive
+  pin_7:
+    name: EPC_ANT_B
+    number: '7'
+    type: passive
+  pin_8:
+    name: SUPERCAP
+    number: '8'
+    type: passive
+  pin_9:
+    name: FORCE_AWAKE
+    number: '9'
+    type: input
+product_url: https://www.microchip.com/en-us/product/RN131
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: roving_networks
+taxonomy_15: rn_131g
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_4: 802_11_b_g
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_wifi_802_11_b_g_roving_networks_rn_131g/working.yaml

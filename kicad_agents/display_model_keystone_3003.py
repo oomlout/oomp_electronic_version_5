@@ -3,7 +3,7 @@ PART = "electronic_battery_holder_cr2032_through_hole_2_leg_keystone_electronics
 PACKAGE = "keystone_3003"
 BOUNDS = [22.61, 19.86, 6.73]
 PAGE = 1
-MATERIALS = {"termination": ("metal", [.67, .66, .65], .31)}
+MATERIALS = {"termination": ("metal", [.37, .37, .36], .36)}
 
 
 def solids():

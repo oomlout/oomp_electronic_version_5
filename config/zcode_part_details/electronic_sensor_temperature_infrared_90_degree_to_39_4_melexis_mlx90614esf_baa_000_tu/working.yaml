@@ -1,0 +1,62 @@
+taxonomy_2: sensor
+taxonomy_3: temperature
+taxonomy_4: infrared_90_degree
+taxonomy_5: to_39_4
+taxonomy_14: melexis
+taxonomy_15: mlx90614esf_baa_000_tu
+name_readable_override: Melexis MLX90614ESF-BAA-000-TU 3 V infrared thermometer, 90° TO-39
+manufacturer: Melexis
+part_number_manufacturer: MLX90614ESF-BAA-000-TU
+product_url: https://www.digikey.co.uk/en/products/detail/melexis-technologies-nv/MLX90614ESF-BAA-000-TU/1647941
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8914/MLX90614ESF-BAA-000-TU.pdf
+datasheet_note: Melexis DOC#3901090614 Rev. 020, 14 July 2025, pp. 2, 6, 9, 15, 37, 47, 50. BAA 3 V single zone
+  90°, E temperature, SF TO39, 000 standard, TU tube.
+kicad:
+  symbol: OOMP_Custom:electronic_sensor_temperature_infrared_90_degree_to_39_4_melexis_mlx90614esf_baa_000_tu
+  machine_solder: Package_TO_SOT_THT:TO-39-4_Window
+pins:
+  pin_1:
+    number: '1'
+    name: SCL
+    type: input
+  pin_2:
+    number: '2'
+    name: SDA/PWM
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: VDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VSS
+    type: power_in
+dimensions_mm:
+  length: 9.12
+  width: 9.12
+  height: 17.1
+  body_height: 4.1
+  can_diameter: 8.2
+  window_diameter: 3.5
+  lead_diameter: 0.45
+  lead_circle: 5.08
+  lead_length: 13.0
+electrical:
+  supply_voltage: 2.6 to 3.6 V, 3 V nominal
+  ambient_temperature: -40 to +85 °C
+  interface: SMBus clock and data or PWM output. Pin 1 has no Axx zener function on this Bxx part.
+  field_of_view: Single zone 90 degrees typical, no gradient compensation
+drawing_handoff:
+  package_reference: TO 39 4
+  dimensions: P. 47 Fig. 41 xxA outline for xxA standard optics. Ø9.12 flange, 8.20 can, 4.10 overall package height
+    plus 13.0 free leads. Aperture Ø3.50. Approximate tab and window recess for display.
+  orientation: P. 6 shows bottom view. Tab lies between VSS 4 and SCL 1. KiCad top view SCL at left, SDA below,
+    VDD at right and VSS above. Rotate 180° to match this board.
+  land_pattern: Ø5.08 pitch circle, Ø0.45 nominal leads. KiCad Ø0.70 drill versus original Ø1.10. Avoid extra electrical
+    contact to the metal can. Confirm optical cone, bypass and thermal isolation.
+  marking: P. 50 Table 20 establishes BAA. Omit all seven variable lot digits. Text location on rim and finish illustrative.
+  model_reference: P. 47 Fig. 41 xxA outline for xxA standard optics. Ø9.12 flange, 8.20 can, 4.10 overall package
+    height plus 13.0 free leads. Aperture Ø3.50. Approximate tab and window recess for display.
+  board_evidence: U1 on sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614.
+    MLX90614 TO39 four 1.10 drills on 5.08 circle. SCL/VZ 1 at +X, PWM/SDA 2 at -Y, 3.3 V 3 at -X, ground 4 at +Y.
+  assembly: Hold assembly. Check 3 V variant, field of view and optical clearance before assembly.

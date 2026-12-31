@@ -1,0 +1,471 @@
+bip_39_2_word_array:
+- talk
+- bridge
+bip_39_2_word_no_space: talkbridge
+bip_39_2_word_space: talk bridge
+bip_39_2_word_underscore: talk_bridge
+bip_39_3_word_array:
+- talk
+- bridge
+- return
+bip_39_3_word_no_space: talkbridgereturn
+bip_39_3_word_space: talk bridge return
+bip_39_3_word_underscore: talk_bridge_return
+bip_39_4_word_array:
+- talk
+- bridge
+- return
+- mercy
+bip_39_4_word_no_space: talkbridgereturnmercy
+bip_39_4_word_space: talk bridge return mercy
+bip_39_4_word_underscore: talk_bridge_return_mercy
+bip_39_full_array:
+- talk
+- bridge
+- return
+- mercy
+- lava
+- casino
+- milk
+- fetch
+- claim
+- blind
+- ugly
+- endorse
+bip_39_full_no_space: talkbridgereturnmercylavacasinomilkfetchclaimblinduglyendorse
+bip_39_full_space: talk bridge return mercy lava casino milk fetch claim blind ugly
+  endorse
+bip_39_full_underscore: talk_bridge_return_mercy_lava_casino_milk_fetch_claim_blind_ugly_endorse
+category: switch
+category_name: Switch
+dimensions_mm:
+  actuator_projection: 0.8
+  actuator_width: 2.2
+  estimated_height: 1.85
+  land_pitch: 5.9
+  outline_depth: 4.2
+  outline_width: 6
+directory: parts/electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Measure initial and steady contact current during battery
+    and USB operation, including MCU PF0 drive or clamp paths. Confirm reliable dry-circuit
+    switching with the supplier or identify a lower-minimum switch. Check actuator
+    clearance, force and rest state.
+  board_evidence: Adafruit Microtouch U2. Binary EAGLE KSSMINI / KSSMINISWITCH, converted
+    board front placement −90°. P$1 LIPO and P$2 REGEN. Two 1.70 × 3.70 mm lands at
+    local X −2.85 and +3.05. Littelfuse C&K KSS sheet pp. 1–3 identifies a mechanically
+    plausible KSS221G LFS (Y39A22110FP) SPST normally open momentary silver variant,
+    2.0 ±0.5 N, 0.30 ±0.15 mm travel. Adafruit's separate NeoKey Trinkey library lists
+    KSS221GLFS only for its BTN_CK_KSS package. Neither proves the original Microtouch
+    order.
+  dimensions: Original silk body 6.0 × 4.2 mm and actuator end Y +2.90. Board centreline
+    2.00 mm from the left edge, X 186.9945 vs 184.9945 mm. Candidate body 5.5 × 3.5
+    mm, total 7.0 × 4.4 × 1.70 mm, nominal housing setback 0.25 mm and tip projects
+    0.65 mm beyond the edge. Candidate tip 2.50 mm wide vs 2.20 mm silk. Vendor p.
+    1 two 1.55 × 3.20 mm pads on 5.75 mm centres would fit within original lands at
+    local X offset +0.10 mm. Check enclosure, actuator height, overtravel and force.
+  land_pattern: Original board data via ranked_intake --batch 601_1100 1003 --pads.
+    No production footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1003. Approximate
+    display only.
+  orientation: Front at −90°. Converted local actuator extends in +Y. Land P$1 at
+    X −2.85, P$2 at +3.05.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 1003, U2. See queue/601_1100/research.json.
+electrical:
+  pinout: P$1 LIPO and P$2 REGEN. REGEN connects LP298XS LDO0 pin 3, ATmega32U4 U$1
+    pin 41 PF0, R6 100 kΩ to ground, R14 10 kΩ to 5V and R16 10 kΩ to VCC. At an illustrative
+    4.2 V LIPO, R6 draws 42 µA. Even with both other rails at zero the resistor paths
+    total just 882 µA. Actual load also depends on MCU state, regulator input, supply
+    rails and population. The KSS minimum is 1 mA for both silver and gold contacts,
+    with maxima of 50 and 10 mA respectively (p. 1). Reliable switching at the board
+    load is unproven.
+id: electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+id_no_class: electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+id_no_size: electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+id_no_type: electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: tactile side actuated kssmini interface switch
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+manufacturers: []
+md5: dd837ae0c5a7dc46e322aa29a2fbb024
+md5_10: dd837ae0c5
+md5_10_upper: DD837AE0C5
+md5_5: dd837
+md5_5_upper: DD837
+md5_6: dd837a
+md5_6_alpha: 8n5h6k
+md5_6_alpha_legacy: 8n5h6
+md5_6_alpha_upper: 8N5H6K
+md5_6_upper: DD837A
+name: Electronic Switch Tactile Surface Mount Side Actuated Kssmini Interface
+name_no_class: Electronic Switch Tactile Surface Mount Side Actuated Kssmini Interface
+name_no_size: Electronic Switch Tactile Surface Mount Side Actuated Kssmini Interface
+name_no_type: Electronic Switch Tactile Surface Mount Side Actuated Kssmini Interface
+name_proper: Microtouch KSSMINI side-actuated switch interface (board reference)
+name_readable: Microtouch KSSMINI side-actuated switch interface (board reference)
+name_readable_override: Microtouch KSSMINI side-actuated switch interface (board reference)
+name_short: Microtouch KSSMINI side-actuated switch interface (board reference)
+name_space: electronic switch tactile surface mount side actuated kssmini interface
+name_upper: ELECTRONIC SWITCH TACTILE SURFACE MOUNT SIDE ACTUATED KSSMINI INTERFACE
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: switch
+      category_name: Switch
+      dimensions_mm:
+        actuator_projection: 0.8
+        actuator_width: 2.2
+        estimated_height: 1.85
+        land_pitch: 5.9
+        outline_depth: 4.2
+        outline_width: 6
+      directory: parts\electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Measure initial and steady contact current during
+          battery and USB operation, including MCU PF0 drive or clamp paths. Confirm
+          reliable dry-circuit switching with the supplier or identify a lower-minimum
+          switch. Check actuator clearance, force and rest state.
+        board_evidence: Adafruit Microtouch U2. Binary EAGLE KSSMINI / KSSMINISWITCH,
+          converted board front placement −90°. P$1 LIPO and P$2 REGEN. Two 1.70 ×
+          3.70 mm lands at local X −2.85 and +3.05. Littelfuse C&K KSS sheet pp. 1–3
+          identifies a mechanically plausible KSS221G LFS (Y39A22110FP) SPST normally
+          open momentary silver variant, 2.0 ±0.5 N, 0.30 ±0.15 mm travel. Adafruit's
+          separate NeoKey Trinkey library lists KSS221GLFS only for its BTN_CK_KSS
+          package. Neither proves the original Microtouch order.
+        dimensions: Original silk body 6.0 × 4.2 mm and actuator end Y +2.90. Board
+          centreline 2.00 mm from the left edge, X 186.9945 vs 184.9945 mm. Candidate
+          body 5.5 × 3.5 mm, total 7.0 × 4.4 × 1.70 mm, nominal housing setback 0.25
+          mm and tip projects 0.65 mm beyond the edge. Candidate tip 2.50 mm wide
+          vs 2.20 mm silk. Vendor p. 1 two 1.55 × 3.20 mm pads on 5.75 mm centres
+          would fit within original lands at local X offset +0.10 mm. Check enclosure,
+          actuator height, overtravel and force.
+        land_pattern: Original board data via ranked_intake --batch 601_1100 1003
+          --pads. No production footprint assigned.
+        marking: No verified fixed lettering. Omit production text.
+        model_reference: kicad_agents/ranked_reference_models.py rank 1003. Approximate
+          display only.
+        orientation: Front at −90°. Converted local actuator extends in +Y. Land P$1
+          at X −2.85, P$2 at +3.05.
+        package_reference: queue/601_1100/oomp_601_1100_full.json rank 1003, U2. See
+          queue/601_1100/research.json.
+      electrical:
+        pinout: P$1 LIPO and P$2 REGEN. REGEN connects LP298XS LDO0 pin 3, ATmega32U4
+          U$1 pin 41 PF0, R6 100 kΩ to ground, R14 10 kΩ to 5V and R16 10 kΩ to VCC.
+          At an illustrative 4.2 V LIPO, R6 draws 42 µA. Even with both other rails
+          at zero the resistor paths total just 882 µA. Actual load also depends on
+          MCU state, regulator input, supply rails and population. The KSS minimum
+          is 1 mA for both silver and gold contacts, with maxima of 50 and 10 mA respectively
+          (p. 1). Reliable switching at the board load is unproven.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: ''
+        symbol: ''
+      lcsc_search: tactile side actuated kssmini interface switch
+      manufacturers: []
+      name: electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+      name_proper: Microtouch KSSMINI side-actuated switch interface (board reference)
+      name_readable: Microtouch KSSMINI side-actuated switch interface (board reference)
+      name_readable_override: Microtouch KSSMINI side-actuated switch interface (board
+        reference)
+      name_short: Microtouch KSSMINI side-actuated switch interface (board reference)
+      name_space: electronic switch tactile surface mount side actuated kssmini interface
+      name_upper: ELECTRONIC SWITCH TACTILE SURFACE MOUNT SIDE ACTUATED KSSMINI INTERFACE
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: false
+        identifiers: []
+        main_image: {}
+        navigation_link: ../../navigation/electronic/switch/tactile/surface_mount/side_actuated/README.md
+        oomp_id: electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+        pins: []
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+        - title: Type
+          value: Switch
+        - title: Package / style
+          value: tactile
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+        summary: Microtouch KSSMINI side-actuated switch interface (board reference)
+          is an OOMP electronic switch definition. It uses the tactile package or
+          form factor.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: switch
+        - level: 3
+          value: tactile
+        - level: 4
+          value: surface_mount
+        - level: 5
+          value: side_actuated
+        - level: 6
+          value: kssmini_interface
+      procurement_notes: No verified order assigned. Exact KSS suffix, enclosure fit,
+        switch force and guaranteed contact operation at low current.
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: switch
+      taxonomy_3: tactile
+      taxonomy_4: surface_mount
+      taxonomy_5: side_actuated
+      taxonomy_6: kssmini_interface
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: false
+  identifiers: []
+  main_image: {}
+  navigation_link: ../../navigation/electronic/switch/tactile/surface_mount/side_actuated/README.md
+  oomp_id: electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+  pins: []
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+  - title: Type
+    value: Switch
+  - title: Package / style
+    value: tactile
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+  summary: Microtouch KSSMINI side-actuated switch interface (board reference) is
+    an OOMP electronic switch definition. It uses the tactile package or form factor.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: switch
+  - level: 3
+    value: tactile
+  - level: 4
+    value: surface_mount
+  - level: 5
+    value: side_actuated
+  - level: 6
+    value: kssmini_interface
+procurement_notes: No verified order assigned. Exact KSS suffix, enclosure fit, switch
+  force and guaranteed contact operation at low current.
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: switch
+taxonomy_2_capital: Switch
+taxonomy_2_first_letter: s
+taxonomy_2_first_letter_upper: S
+taxonomy_2_length_1: s
+taxonomy_2_length_2: sw
+taxonomy_2_length_3: swi
+taxonomy_2_length_4: swit
+taxonomy_2_length_5: switc
+taxonomy_2_upper: SWITCH
+taxonomy_2_upper_length_1: S
+taxonomy_2_upper_length_2: SW
+taxonomy_2_upper_length_3: SWI
+taxonomy_2_upper_length_4: SWIT
+taxonomy_2_upper_length_5: SWITC
+taxonomy_3: tactile
+taxonomy_3_capital: Tactile
+taxonomy_3_first_letter: t
+taxonomy_3_first_letter_upper: T
+taxonomy_3_length_1: t
+taxonomy_3_length_2: ta
+taxonomy_3_length_3: tac
+taxonomy_3_length_4: tact
+taxonomy_3_length_5: tacti
+taxonomy_3_upper: TACTILE
+taxonomy_3_upper_length_1: T
+taxonomy_3_upper_length_2: TA
+taxonomy_3_upper_length_3: TAC
+taxonomy_3_upper_length_4: TACT
+taxonomy_3_upper_length_5: TACTI
+taxonomy_4: surface_mount
+taxonomy_4_capital: Surface Mount
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: su
+taxonomy_4_length_3: sur
+taxonomy_4_length_4: surf
+taxonomy_4_length_5: surfa
+taxonomy_4_upper: SURFACE_MOUNT
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SU
+taxonomy_4_upper_length_3: SUR
+taxonomy_4_upper_length_4: SURF
+taxonomy_4_upper_length_5: SURFA
+taxonomy_5: side_actuated
+taxonomy_5_capital: Side Actuated
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: si
+taxonomy_5_length_3: sid
+taxonomy_5_length_4: side
+taxonomy_5_length_5: side_
+taxonomy_5_upper: SIDE_ACTUATED
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SI
+taxonomy_5_upper_length_3: SID
+taxonomy_5_upper_length_4: SIDE
+taxonomy_5_upper_length_5: SIDE_
+taxonomy_6: kssmini_interface
+taxonomy_6_capital: Kssmini Interface
+taxonomy_6_first_letter: k
+taxonomy_6_first_letter_upper: K
+taxonomy_6_length_1: k
+taxonomy_6_length_2: ks
+taxonomy_6_length_3: kss
+taxonomy_6_length_4: kssm
+taxonomy_6_length_5: kssmi
+taxonomy_6_upper: KSSMINI_INTERFACE
+taxonomy_6_upper_length_1: K
+taxonomy_6_upper_length_2: KS
+taxonomy_6_upper_length_3: KSS
+taxonomy_6_upper_length_4: KSSM
+taxonomy_6_upper_length_5: KSSMI
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface/working.yaml

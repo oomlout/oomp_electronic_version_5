@@ -15,8 +15,11 @@ dimensions_mm:
 distributors: []
 drawing_handoff:
   assembly: Check battery chemistry, float divider, charge current, timer, NTC, startup
-    input margin and panel operating point. Review thermal path and switch routing
-    before assembly.
+    input margin and panel operating point. VIN must exceed float by at least 3.3
+    V at startup and 0.75 V in operation with adequate bootstrap margin. R1 at 0.22
+    ohm sets about 455 mA. Check R6 compensation before relying on the 4.005 V nominal
+    divider setting. BAT monitors battery voltage despite the KiCad output type. Review
+    thermal path and switch routing before assembly.
   board_evidence: SparkFun Sunny Buddy U1 LT3652 MSOP-12_GND. All thirteen connections
     agree including VIN strapped to SHDN, VIN_REG at SET, status outputs on 4/5, BAT
     9, SENSE 10, BOOST 11, SW 12 and GND 13. Grade is unspecified.

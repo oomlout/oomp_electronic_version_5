@@ -1,0 +1,86 @@
+category: resistor
+category_name: Resistor
+datasheet_note: Viking Tech AR Rev. F5 (22 May 2024), PDF pp. 2–3, 10. AR05 = 0805
+  thin film, D ±0.5%, T tape reel, C ±25 ppm/°C, standard power, 6003 = 600 × 10³
+  Ω, N unmarked.
+datasheet_url: https://www.tme.eu/Document/bf44a96e1b73416f868b2cf96e245ffd/AR%20REV%20F5%20%20240522.pdf
+diagram_evidence: Viking Tech AR Rev. F5 (22 May 2024), PDF pp. 2–3, 10. AR05 = 0805
+  thin film, D ±0.5%, T tape reel, C ±25 ppm/°C, standard power, 6003 = 600 × 10³
+  Ω, N unmarked. Two nonpolar end terminations. D1 0.30 ±0.25 mm and D2 0.40 ±0.20
+  mm per PDF p. 2. PDF p. 10 AR05 recommends two 1.00 × 1.35 ±0.20 mm lands separated
+  by a 1.00 mm gap on 2.00 mm centres.
+dimensions_mm:
+  height: 0.55
+  length: 2.0
+  maximum_height: 0.65
+  width: 1.25
+distributors: []
+drawing_handoff:
+  assembly: Review IREF tolerance, voltage and derating at operating temperature.
+    Both Eagle land patterns differ from the recommended pattern. Verify overlap and
+    paste against the chosen 2012Metric footprint.
+  board_evidence: Adafruit 1.27-inch and 1.5-inch colour OLED PCBs each have R4 600K,
+    pad 1 GND to pad 2 IREF. _0805MP has 1.20 × 1.30 mm lands on 2.032 mm centres.
+    0805 R270 has 1.30 × 1.50 mm lands on 1.90 mm centres.
+  dimensions: 2.00 ±0.15 × 1.25 ±0.15 × 0.55 ±0.10 mm.
+  land_pattern: PDF p. 10 AR05 recommends two 1.00 × 1.35 ±0.20 mm lands separated
+    by a 1.00 mm gap on 2.00 mm centres.
+  marking: Viking Tech AR Rev. F5 PDF p. 3 specifies N as the no-marking suffix. Leave
+    the top blank.
+  marking_source: datsheet.pdf p. 3
+  model_reference: KiCad Resistor_SMD:R_0805_2012Metric scaled for 1.25 mm width and
+    0.55 mm height. Termination relief and finish are illustrative.
+  orientation: Two passive ends. Either orientation is electrically equivalent.
+  package_reference: Viking Tech AR05DTC6003N imperial 0805
+  terminals: Two nonpolar end terminations. D1 0.30 ±0.25 mm and D2 0.40 ±0.20 mm
+    per PDF p. 2.
+electrical:
+  maximum_working_voltage: 100 V subject to power limit
+  operating_temperature: -55 to +155 °C
+  power_rating: 0.100 W at 70 °C
+  resistance: 600000 Ω
+  resistance_tolerance: ±0.5%
+  temperature_coefficient: ±25 ppm/°C
+kicad:
+  allow_project_fallback: false
+  hand_solder: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  machine_solder: Resistor_SMD:R_0805_2012Metric
+  symbol: Device:R_Small
+lcsc_search: 0805 600kΩ
+manufacturer: Viking Tech
+manufacturers:
+- manufacturer: Viking Tech
+  part_number: AR05DTC6003N
+name_proper: Resistor 600000 Ohm 0805
+name_readable: Resistor 600000 Ohm 0805
+name_short: Resistor 600000 Ohm 0805
+part_number_manufacturer: AR05DTC6003N
+pins:
+  pin_1:
+    name: Terminal 1
+    number: '1'
+    type: passive
+  pin_2:
+    name: Terminal 2
+    number: '2'
+    type: passive
+procurement_notes: Kynix KY744-AR05DTC6003N lists this exact order, 0805 0.5% TCR25
+  600K. Verify stock before ordering. A compatible catalogue candidate, original BOM
+  maker unknown.
+product_url: https://www.kynix.com/productdetails/60670492/vikingtech/ar05dtc6003n.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: resistor
+taxonomy_3: 0805
+taxonomy_4: 600000_ohm
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_resistor_0805_600000_ohm/working.yaml

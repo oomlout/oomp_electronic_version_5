@@ -2,7 +2,16 @@ import numpy as np
 import json
 import pytest
 from PIL import Image
-from kicad_agents.display_render_radial import prepare_radial, create_radial_textures, write_meshes
+from kicad_agents.display_render_radial import prepare_radial, create_radial_textures, write_meshes, radial_studio
+
+
+def test_radial_view_only_changes_the_requested_camera():
+    default = radial_studio({})
+    direction = [.32, -3., .5]
+    assert radial_studio({'camera_direction': direction}) == dict(default, camera_direction=direction)
+    assert radial_studio({}) == default
+    with pytest.raises(ValueError, match='camera'):
+        radial_studio({'camera_direction': [0, 0, 1]})
 
 
 def test_standard_renderer_rejects_radial_recipe_before_model_loading(tmp_path, monkeypatch):

@@ -41,10 +41,10 @@ Find this part by its short code **`5U9CWW`** or the three words **noble lecture
 
 | Property | Value |
 | --- | --- |
-| Actuation | 2.25 V set and reset per p. 9 pulse test at 20 &#x00B0;C. Initialize to a known position. Use only the specified polarity. |
+| Actuation | 2.25 V set and reset per p. 9 double-coil table at 20 &#x00B0;C. Initialize to a known position. Use only the specified polarity. |
 | Coil | Two polarized 3 VDC coils, each 64.3 &#x03A9; &#x00B1;10% at 20 &#x00B0;C, 140 mW nominal per energized coil. |
 | Contacts | 2 Form C, gold alloy over silver alloy |
-| Rating | 2 A at 30 VDC resistive. Observe load curves and independent power and voltage limits. |
+| Rating | Maximum switching power 30 W DC or 62.5 VA AC. Maximum 2 A, 220 VDC or 250 VAC. Observe all limits and the load curves. At 30 VDC resistive the 30 W limit allows at most 1 A. |
 
 
 

@@ -1,0 +1,182 @@
+category: ic
+category_name: IC
+datasheet_note: InvenSense PS-ITG-3200A-00-01.4 Rev 1.4 via Seeed Studio. Preliminary
+  specification per p. 5. Electrical pp. 7–8, pinout and capacitors pp. 13–14, axes
+  p. 29, package and marking pp. 30–31, dry die pad p. 34.
+datasheet_url: https://files.seeedstudio.com/wiki/Grove-3-Axis_Digital_Gyro/res/ITG-3200.pdf
+dimensions_mm:
+  height: 0.9
+  lead_pitch: 0.5
+  length: 4
+  width: 4
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check top GND pour, mask and stencil for dry centre. Confirm
+    VLOGIC ≤ VDD, axis orientation, CLKIN grounded, and reserved pins 6/7/19/21/22
+    open. Verify X7R ±10% capacitors. C5 must be 2.2 nF 50 V, C4 100 nF 2 V, VDD 100
+    nF 4 V and VLOGIC 10 nF 4 V per p. 14. Verify preliminary data against fitted
+    revision. Rev 1.7 p. 26 requires a dry exposed pad, no traces or vias beneath
+    it, ground-plane shielding and at least 6 mm from high-force components. No top
+    tracks or vias were found under the exposed pad. Check shielding over bottom-layer
+    3.3 V and SCL before releasing this board.
+  board_evidence: SparkFun IMU Digital Combo Board U3 R90. ITG-32001:1 is ITG-3200
+    with EAGLE package option 1:1. CLKIN 1, AD0 9, RESV-G 11 and GND 18 grounded.
+    VLOGIC 8 and VDD 13 at +3.3 V. REGOUT 10 to C4 100 nF on N$3, INT 12 to INT0,
+    CPOUT 20 to C5 2.2 nF on N$2, 23/24 SCL/SDA. Check top GND polygon under sensor.
+  dimensions: 4.00 square ±0.10, height 0.90 ±0.05. Bottom view p. 30 D2 3.00 and
+    E2 2.80. Terminal width 0.25, length 0.40 top and bottom or 0.35 left and right,
+    pitch 0.50 mm.
+  land_pattern: EAGLE has 24 oval lands 0.889 × 0.2794 on variable 0.500 and 0.5254
+    pitch, ±2.0762 centre offset except pin 4 at −2.1016. KiCad InvenSense 0.85 ×
+    0.30 at ±1.95, pitch 0.50. No centre land. Keep exposed die pad unsoldered per
+    p. 34.
+  marking: Page 31 §9.3 specifies InvenSense above ITG-3200, index upper left. Omit
+    lot, foundry, vendor, year, work week and revision.
+  model_reference: Reuse the 4 × 4 QFN display outline checked against p. 30, 3.00
+    × 2.80 exposed pad with 0.16 pin-one chamfer. Lead radii and index illustrative.
+  orientation: Pin 1 CLKIN upper left, count down left edge in top view, then across
+    base. Axes per pp. 13, 29. Board R90.
+  package_reference: PS-ITG-3200A-00-01.4 p. 30, QFN-24. Different reserved pins compared
+    with IMU-3000.
+  secondary_reference: InvenSense Rev 1.7 pp. 14–15, 24–26 and 29, https://www.farnell.com/datasheets/2645523.pdf
+    (queue/601_1100/evidence/1075/farnell.pdf). Page 25 references MPU-30X0. Confirm
+    the land pattern independently.
+electrical:
+  interface: I²C up to 400 kHz. AD0 selects 0x68 low or 0x69 high. No secondary bus.
+  pin_notes: Ground pin 11 and unused CLKIN. Leave 6, 7, 19, 21 and 22 open. Pins
+    2–5 and 14–17 have no internal connection. Grounded AD0 selects 0x68 on the SparkFun
+    board.
+  range: ±2000 °/s at FS_SEL=3. 16-bit digital outputs, 14.375 LSB per °/s typical.
+  supply: VDD 2.1–3.6 V, VLOGIC 1.71 V to VDD. Never exceed VDD.
+  supply_current_ma_typ: 6.5
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm
+  symbol: OOMP_Custom:electronic_ic_sensor_gyroscope_3_axis_qfn_24_invensense_itg_3200
+lcsc_search: ITG-3200
+manufacturer: InvenSense
+manufacturers:
+- manufacturer: InvenSense
+  part_number: ITG-3200
+name_proper: InvenSense ITG-3200 three-axis digital gyroscope, QFN-24
+name_readable: InvenSense ITG-3200 three-axis digital gyroscope, QFN-24
+name_readable_override: InvenSense ITG-3200 three-axis digital gyroscope, QFN-24
+name_short: InvenSense ITG-3200 three-axis digital gyroscope, QFN-24
+part_number_manufacturer: ITG-3200
+pins:
+  pin_1:
+    name: CLKIN
+    number: '1'
+    type: input
+  pin_10:
+    name: REGOUT
+    number: '10'
+    type: passive
+  pin_11:
+    name: RESV-G
+    number: '11'
+    type: passive
+  pin_12:
+    name: INT
+    number: '12'
+    type: output
+  pin_13:
+    name: VDD
+    number: '13'
+    type: power_in
+  pin_14:
+    name: NC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: NC
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: NC
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: NC
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: GND
+    number: '18'
+    type: power_in
+  pin_19:
+    name: RESV
+    number: '19'
+    type: no_connect
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_20:
+    name: CPOUT
+    number: '20'
+    type: passive
+  pin_21:
+    name: RESV
+    number: '21'
+    type: no_connect
+  pin_22:
+    name: RESV
+    number: '22'
+    type: no_connect
+  pin_23:
+    name: SCL
+    number: '23'
+    type: input
+  pin_24:
+    name: SDA
+    number: '24'
+    type: bidirectional
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: NC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: RESV
+    number: '6'
+    type: no_connect
+  pin_7:
+    name: RESV
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: VLOGIC
+    number: '8'
+    type: power_in
+  pin_9:
+    name: AD0
+    number: '9'
+    type: input
+procurement_notes: Farnell 1858279 lists TDK InvenSense ITG-3200, 24-pin QFN. No longer
+  manufactured. Confirm traceability and silicon revision before use.
+product_url: https://de.farnell.com/en-DE/invensense/itg-3200/ic-gyro-tri-axis-2000-deg-s-24qfn/dp/1858279
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: invensense
+taxonomy_15: itg_3200
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gyroscope_3_axis
+taxonomy_5: qfn_24
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gyroscope_3_axis_qfn_24_invensense_itg_3200/working.yaml

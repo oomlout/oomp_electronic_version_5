@@ -1,5 +1,7 @@
 # Component intake, ranks 601–1100
 
+**All 500 ranks reviewed.** The ledger contains 461 ranks with selected orders and 39 board references. The [latest review](../reference_review/996_1100.md) lists the new selections made from board references, reused components and outstanding evidence for ranks 996–1100. See the [earlier review](../reference_review/README.md) for the remaining interfaces. Check each placement’s assembly notes before fitting a candidate.
+
 These 500 candidates follow [301–600](../301_600/README.md). The [original upload](oomp_601_1100_full.json) describes 1,132 placements on 585 boards. [References](references.csv) lists the source checks for each placement. [Progress](progress.csv) records decisions by rank. A pending entry has no approved order or board assignment.
 
 Follow [ranked preparation](../../kicad_agents/RANKED_PREPARATION.md) one rank at a time. Use the source hashes, pin functions and land geometry for each placement. Review unresolved schematic references and assembly variants before substitution. Check earlier orders for reuse. Keep research holds in [research.json](research.json), separate from [prepared orders](orders.json).

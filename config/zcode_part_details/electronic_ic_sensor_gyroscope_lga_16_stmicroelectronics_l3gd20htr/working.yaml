@@ -1,0 +1,117 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gyroscope
+taxonomy_5: lga_16
+taxonomy_14: stmicroelectronics
+taxonomy_15: l3gd20htr
+manufacturer: STMicroelectronics
+part_number_manufacturer: L3GD20HTR
+name_readable_override: STMicroelectronics L3GD20HTR three-axis digital MEMS gyroscope, LGA-16
+product_url: https://www.digikey.com/en/products/detail/stmicroelectronics/L3GD20HTR/4357643
+datasheet_url: https://www.pololu.com/file/0J731/L3GD20H.pdf
+datasheet_note: ST DocID023469 Rev 2 via Pololu, pp. 1, 8–9, 11 and 49–50. Table 1 identifies the L3GD20HTR tape and
+  reel order. Table 2 defines DEN and reserved pins. Figure 26 is the H-specific package.
+dimensions_mm:
+  length: 3
+  width: 3
+  height: 1
+  max_height: 1
+  pitch: 0.5
+  terminal_length: 0.35
+  terminal_width: 0.25
+electrical:
+  full_scale_dps: ±245, ±500 or ±2000
+  supply_voltage_v: 2.2–3.6
+  io_supply_v: 1.71 to VDD + 0.1
+  operating_temperature: −40 to +85 °C
+  supply_current_ma_typ: 5
+  interfaces: I²C and SPI, 16-bit output per axis. CS high for I²C.
+  pin_notes: Ground 8 when DEN unused, ground pins 9–10, tie 11 and 15 to ground or VDD. CAP 14 to GND via 10 nF ±10%,
+    25 V ceramic retaining at least 1 nF at 12 V bias. Bypass 1 with 100 nF and 16 with 100 nF plus 10 µF.
+procurement_notes: Obsolete order listed by DigiKey. Propose TR packaging. Board specifies H, with no pack code. The
+  L3GD20TR 4 × 4 is incompatible.
+drawing_handoff:
+  package_reference: ST DocID023469 Table 64, Figure 26, drawing 7983231_M.
+  dimensions: 3 × 3 ±0.15, maximum height 1.00, pitch 0.5, nominal terminal 0.35 × 0.25. Five terminals each side and
+    three top and bottom.
+  orientation: Pin 1 VDD_IO upper left in top view. Mirror bottom diagram about vertical axis to obtain the footprint.
+    Count down left edge then right along bottom. EAGLE IC2 R90.
+  marking: Index dot at pin 1 per Figure 26. No fixed text verified. Leave text blank pending a reliable marking reference.
+  model_reference: KiCad LGA-16 3×3 3x5 layout. Scale Z from 1.025 to 1.00 mm upper limit. Terminal tips and dot illustrative.
+  land_pattern: EAGLE 0.40 × 0.25 lands at ±1.225 and 0.50 pitch. KiCad centres match, lands are 0.55 × 0.35. Verify
+    stencil and mask bridges before use.
+  board_evidence: Adafruit IC2 LGD20H abbreviated. Original GYRO_L3GD20H device in L3GD20H_LGA16L. Pin 4 SA0 has SAO
+    typo. DEN 8 unused. 8–13 grounded and 1,15,16 high on +3V3 per Table 2. Pin 14 N$3 to C1 0.1 µF to ground conflicts
+    with Table 2 footnote 3. C3 10 µF and C4 100 nF share +3V3.
+  assembly: Hold assembly. Resolve C1 at pin 14 before fitting. EAGLE calls for 100 nF with unspecified voltage rating.
+    ST Table 2 requires 10 nF ±10%, 25 V, retaining at least 1 nF at 12 V. Check separate VDD_IO decoupling, 3 × 3 H
+    package, axis alignment, stencil, device ID and initialization.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_gyroscope_lga_16_stmicroelectronics_l3gd20htr
+  machine_solder: Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: VDD_IO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL/SPC
+    type: input
+  pin_3:
+    number: '3'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: SDO/SA0
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: ~{CS}
+    type: input
+  pin_6:
+    number: '6'
+    name: DRDY/INT2
+    type: output
+  pin_7:
+    number: '7'
+    name: INT1
+    type: output
+  pin_8:
+    number: '8'
+    name: DEN
+    type: input
+  pin_9:
+    number: '9'
+    name: RES_GND
+    type: passive
+  pin_10:
+    number: '10'
+    name: RES_GND
+    type: passive
+  pin_11:
+    number: '11'
+    name: RES_GND_OR_VDD
+    type: passive
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+  pin_14:
+    number: '14'
+    name: CAP
+    type: passive
+  pin_15:
+    number: '15'
+    name: RES_GND_OR_VDD
+    type: passive
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in

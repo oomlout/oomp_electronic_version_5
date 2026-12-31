@@ -1,0 +1,215 @@
+# Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS encoder and decoder, 3 mm QFN-20
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/rf/fm_transceiver/qfn_20_ep/skyworks/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`94QAY`** or the three words **tube deer nasty**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Check 70 &#x00B5;m mask web capability, original land gap, stencil, AC coupling, reference clock, reset and address select. Verify matching and RF layout against AN383 and local transmit rules. Keep NC pins floating. Check old stock and firmware revision before purchase.
+- **board evidence** — SparkFun Qwiic FM Transceiver Si4721 U1 R270. FMI 2, RF ground 3, TXO 4, reset N$1, SEN ADDR, SCLK 7, SDIO 8, RCLK N$2, VIO 10 and VDD 11 on 3.3V, GND 12 and 21, analog ROUT LOUT RIN LIN 13&#x2013;16. Original 0.61 mm lands at &#x00B1;1.335 give 2.06 gap below 2.10 minimum, EP 1.60 square. Revised CAD follows p. 46. Board has no explicit order suffix.
+- **dimensions** — Figure 26 and Table 22. Body 3.00 &#x00D7; 3.00 mm, height 0.55 &#x00B1;0.05 mm. Side terminals 0.25 &#x00D7; 0.40 mm at 0.50 pitch. Four 0.32 square corner terminals on 2.53 mm spacing. Central 1.70 square exposed pad.
+- **land pattern** — Figure 27 and Table 23. 0.34 mm square corners, 0.28 &#x00D7; 0.60 lands at 2.71 row spacing for 2.11 inner gap and 3.31 span. Side lands have square inner ends instead of drawing radii. 1.73 square ground land. NSMD mask clearance 0.06 mm. 0.125 mm stencil, peripheral 1:1 and single 1.45 square centre aperture, 70.25% paste.
+- **marking** — Section 9.3 first line 2120 denotes Si4721 and firmware 2.0. Omit tracking and date rows. Rotate marking clockwise so the 0.50 mm dot is at pin 1 upper left.
+- **model reference** — Figure 26 package outline. Nominal dimensions with illustrative fillets, inset pin indicator, terminal ends and laser typography.
+- **orientation** — Top view p. 41. Pin 1 NC upper left, 6 lower left, 11 lower right, 16 upper right. Unnumbered central GND pad assigned 21 here.
+- **package reference** — Silicon Laboratories Si4720/21-B20 Rev. 1.0, PDF pp. 5, 24&#x2013;25 supply and controls, p. 41 pinout, p. 42 order, p. 43 marking, pp. 44&#x2013;46 package and PCB land pattern. Skyworks SI4721-B20-GMR reel of 2500, discontinued.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Skyworks |
+| OOMP ID | `electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr` |
+| Type | IC |
+| Package / style | qfn 20 ep |
+| Length &#x00D7; width | 3.0 &#x00D7; 3.0 mm |
+| Documented pins | 21 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Frequency | 76&#x2013;108 MHz FM, RDS/RBDS receive and transmit |
+| Ground | 3, 12 and exposed pad 21 to ground plane. Leave 1 and 20 open. |
+| Interface | 2-wire, 3-wire or SPI control plus analog or digital audio |
+| Io voltage | VIO 1.5 to 3.6 V |
+| Operating temperature | &#x2212;20 to +85 &#x00B0;C per p. 42 ordering guide, narrower than distributor listing |
+| Supply voltage | VDD 2.7 to 5.5 V |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Skyworks SI4721-B20-GMR broadcast FM transceiver with RDS/RBDS encoder and decoder, 3 mm QFN-20 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Exposed Pad Length | 1.7 mm |
+| Exposed Pad Width | 1.7 mm |
+| Height | 0.55 mm |
+| Lead Length | 0.4 mm |
+| Lead Pitch | 0.5 mm |
+| Lead Width | 0.25 mm |
+| Length | 3.0 mm |
+| Maximum Height | 0.6 mm |
+| Width | 3.0 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `SI4721-B20-GMR` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | NC | no_connect |
+| 2 | FMI | input |
+| 3 | RFGND | power_in |
+| 4 | TXO | output |
+| 5 | nRST | input |
+| 6 | nSEN | input |
+| 7 | SCLK | input |
+| 8 | SDIO | bidirectional |
+| 9 | RCLK | input |
+| 10 | VIO | power_in |
+| 11 | VDD | power_in |
+| 12 | GND | power_in |
+| 13 | ROUT/DIN | bidirectional |
+| 14 | LOUT/DFS | bidirectional |
+| 15 | RIN/DOUT | bidirectional |
+| 16 | LIN/DFS | input |
+| 17 | GPO3/DCLK | bidirectional |
+| 18 | GPO2/INT | output |
+| 19 | GPO1 | output |
+| 20 | NC | no_connect |
+| 21 | EP_GND | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.digikey.com/en/products/detail/skyworks-solutions-inc/SI4721-B20-GMR/2278322)
+
+
+
+Silicon Laboratories Si4720/21-B20 Rev. 1.0, PDF pp. 5, 24&#x2013;25 supply and controls, p. 41 pinout, p. 42 order, p. 43 marking, pp. 44&#x2013;46 package and PCB land pattern. Skyworks SI4721-B20-GMR reel of 2500, discontinued.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `rf` |
+| 4 | `fm_transceiver` |
+| 5 | `qfn_20_ep` |
+| 14 | `skyworks` |
+| 15 | `si4721_b20_gmr` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_rf_fm_transceiver_qfn_20_ep_skyworks_si4721_b20_gmr)
+
+
+
+[Browse this category](../../navigation/electronic/ic/rf/fm_transceiver/qfn_20_ep/skyworks/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

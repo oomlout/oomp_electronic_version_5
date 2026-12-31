@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_connector_audio_jack_3_5_mm_trrs_right_angle_surface_mount_4ucon_18510](electronic_connector_audio_jack_3_5_mm_trrs_right_angle_surface_mount_4ucon_18510.kicad_mod)
+
+Source: `OOMP_Custom:electronic_connector_audio_jack_3_5_mm_trrs_right_angle_surface_mount_4ucon_18510`. [License](../LICENSE.md).

@@ -1,0 +1,121 @@
+category: display
+category_name: Display
+dimensions_mm:
+  contact_pitch: 0.5
+  contact_span: 2.0
+  estimated_thickness: 3.0
+  outline_height: 40.132
+  outline_width: 35.56
+  pad_length: 1.6
+  pad_width: 0.3
+  row_spacing: 5.134
+  window_height: 26.924
+  window_width: 27.94
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Confirm the actual driver, socket, stack height and flex
+    orientation. Check backlight current limiting and voltage before applying power.
+    The ten solder lands belong to LCD-00570, not the bare panel.
+  board_evidence: U$1 on sparkfun_color_lcdshield_color_lcd_shield. Original binary
+    Eagle library text identifies Nokia 6100 Color LCD SparkFun SKU LCD-00569 with
+    separate mating SMD connector LCD-00570. https://github.com/sparkfun/ColorLCDShield
+    README for LCD-09363 explicitly permits a 132 × 132 panel with either Philips
+    PCF8833 or Epson S1D15G10. Schematic text and converted pad inspection cannot
+    distinguish the fitted controller. Original converted PCB U1 MC34063SMD boosts
+    5 V via L1 and D1. Pin 5 feedback N$9 uses R1 3.3 kohm to ground and R2 15 kohm
+    to VLED. Socket pads 9 and 10 connect directly to GND and VLED respectively.
+  dimensions: Converted Eagle front silkscreen 35.56 × 40.132 panel, 27.94 × 26.924
+    inner window and 5.08 square connector. Two rows of five 0.30 × 1.60 lands at
+    0.50 pitch and 5.134 row spacing. Estimated 3.0 thickness. Flex route and socket
+    heights illustrative.
+  land_pattern: Original board data via ranked_intake --batch 601_1100 1036 --pads.
+    No production footprint assigned. Pins 1 to 5 run in increasing KiCad Y. Opposite
+    pins 6 to 10 run in decreasing Y. The original second row has a 0.008 mm longitudinal
+    offset. Do not substitute a single-row 10-pin FPC.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1036. Approximate
+    display only.
+  orientation: Front R180. In local KiCad coordinates, pin 1 at 24.2554,−44.311 and
+    pin 10 at 29.3894,−44.303. Verify stack and flex face against sample.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 1036, U$1. See queue/601_1100/research.json.
+    Board calculation reference config/zcode_part_details/electronic_ic_power_management_dc_dc_converter_soic_8_onsemi_mc34063adr2g/datsheet.pdf
+    pp. 3, 11. Specific U1 manufacturer unconfirmed.
+electrical:
+  host_backlight: Estimated 6.93 V nominal from 1.25 x (1 + 15/3.3) per onsemi MC34063A
+    p. 11 figure 17. This is a board estimate only. No panel voltage or LED current
+    rating is inferred.
+  host_logic: D8 RESET, D9 CS, D11 DIO, D13 SCK use 1.8 kohm series and 3.3 kohm to
+    ground. A 5 V high gives about 3.24 V unloaded.
+  pinout: 1 VDIGITAL and 6 VDISPLAY on 3.3 V. 2 RESET, 3 DIO, 4 SCK, 5 CS, 7 open,
+    8 GND, 9 LED return, 10 VLED.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: lcd 132 x 132 pixel 10 pin 0 5 mm pitch nokia 6100 interface display
+manufacturers: []
+name_proper: SparkFun Color LCD Shield Nokia 6100 panel interface (board reference)
+name_readable: SparkFun Color LCD Shield Nokia 6100 panel interface (board reference)
+name_readable_override: SparkFun Color LCD Shield Nokia 6100 panel interface (board
+  reference)
+name_short: SparkFun Color LCD Shield Nokia 6100 panel interface (board reference)
+pins:
+  pin_1:
+    name: VDIGITAL
+    number: '1'
+    type: passive
+  pin_10:
+    name: VLED
+    number: '10'
+    type: passive
+  pin_2:
+    name: RESET
+    number: '2'
+    type: passive
+  pin_3:
+    name: DIO
+    number: '3'
+    type: passive
+  pin_4:
+    name: SCK
+    number: '4'
+    type: passive
+  pin_5:
+    name: CS
+    number: '5'
+    type: passive
+  pin_6:
+    name: VDISPLAY
+    number: '6'
+    type: passive
+  pin_7:
+    name: PAD_7
+    number: '7'
+    type: passive
+  pin_8:
+    name: GND
+    number: '8'
+    type: passive
+  pin_9:
+    name: LEDGND
+    number: '9'
+    type: passive
+procurement_notes: No verified order assigned. Evidence needed — Exact LCD-00569 panel
+  vendor, driver variant and flex/socket stack drawing for LCD-00570.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: display
+taxonomy_3: lcd
+taxonomy_4: 132_x_132_pixel
+taxonomy_5: 10_pin
+taxonomy_6: 0_5_mm_pitch
+taxonomy_7: nokia_6100_interface
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_display_lcd_132_x_132_pixel_10_pin_0_5_mm_pitch_nokia_6100_interface/working.yaml

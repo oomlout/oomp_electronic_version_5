@@ -5,7 +5,7 @@ PAGE = 2
 BOUNDS = [16., 16., 6.05]
 MARKING = dict(policy="illustrative_literal", text="PN:1513634-1", physical_aspect=True,
                maximum_width_mm=9.9, maximum_height_mm=1.0, rotation_degrees=270)
-INK = ("plastic", [.012, .013, .014], .39)
+INK = ("plastic", [.49, .50, .48], .45)
 MATERIALS = {"coating": ("plastic", [.042, .043, .041], .52),
              "termination": ("metal", [.71, .68, .61], .31)}
 

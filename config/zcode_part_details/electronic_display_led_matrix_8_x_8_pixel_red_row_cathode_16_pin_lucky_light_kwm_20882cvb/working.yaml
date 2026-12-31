@@ -1,0 +1,121 @@
+taxonomy_2: display
+taxonomy_3: led_matrix
+taxonomy_4: 8_x_8_pixel
+taxonomy_5: red
+taxonomy_6: row_cathode
+taxonomy_7: 16_pin
+taxonomy_14: lucky_light
+taxonomy_15: kwm_20882cvb
+name_readable_override: Lucky Light KWM-20882CVB red 8 × 8 row-cathode LED matrix, 20 mm
+manufacturer: Lucky Light
+part_number_manufacturer: KWM-20882CVB
+product_url: https://www.adafruit.com/product/454
+datasheet_url: https://cdn-shop.adafruit.com/datasheets/454datasheet.pdf
+datasheet_note: Lucky Light W07088C/D Rev. V.2, 14 September 2006, pp. 2–4. Adafruit 454 current common-cathode
+  supplier, previously BetLux. Select CVB, exclude AVB.
+kicad:
+  symbol: OOMP_Custom:electronic_display_led_matrix_8_x_8_pixel_red_row_cathode_16_pin_lucky_light_kwm_20882cvb
+  machine_solder: OOMP_Custom:electronic_display_led_matrix_8_x_8_pixel_red_row_cathode_16_pin_lucky_light_kwm_20882cvb
+pins:
+  pin_1:
+    number: '1'
+    name: K1
+    type: passive
+  pin_2:
+    number: '2'
+    name: K2
+    type: passive
+  pin_3:
+    number: '3'
+    name: K3
+    type: passive
+  pin_4:
+    number: '4'
+    name: K4
+    type: passive
+  pin_5:
+    number: '5'
+    name: A1
+    type: passive
+  pin_6:
+    number: '6'
+    name: A2
+    type: passive
+  pin_7:
+    number: '7'
+    name: A3
+    type: passive
+  pin_8:
+    number: '8'
+    name: A4
+    type: passive
+  pin_9:
+    number: '9'
+    name: K8
+    type: passive
+  pin_10:
+    number: '10'
+    name: K7
+    type: passive
+  pin_11:
+    number: '11'
+    name: K6
+    type: passive
+  pin_12:
+    number: '12'
+    name: K5
+    type: passive
+  pin_13:
+    number: '13'
+    name: A8
+    type: passive
+  pin_14:
+    number: '14'
+    name: A7
+    type: passive
+  pin_15:
+    number: '15'
+    name: A6
+    type: passive
+  pin_16:
+    number: '16'
+    name: A5
+    type: passive
+dimensions_mm:
+  length: 20.0
+  width: 20.0
+  height: 13.3
+  body_height: 5.9
+  lead_length_below_seat: 7.4
+  lead_diameter: 0.45
+  lead_pitch: 2.5
+  row_pitch: 15.0
+  dot_diameter: 1.9
+  pixel_pitch: 2.5
+  drill: 0.8
+electrical:
+  wavelength: 632 nm peak, 624 nm dominant typical
+  forward_voltage: 2.0 V typical, 2.6 V maximum at 20 mA
+  forward_current: 25 mA absolute maximum per dot at 25 °C. Limit current and derate per p. 4.
+  power: 65 mW absolute maximum per dot
+  temperature: −40 to +80 °C
+  polarity: Row cathodes, column anodes
+drawing_handoff:
+  package_reference: 16 PIN
+  dimensions: P. 3 body 20.0 square by 5.9 plus 7.4 leads. Ø1.90 diffusers on 2.50 grid. Black face per p. 2. Ivory
+    moulding and unlit diffuser finish illustrative.
+  orientation: P. 3 pin 1 upper left, 8 lower left, 9 lower right and 16 upper right. Rotate that figure 90° counterclockwise
+    to match the local Eagle package with pin 1 lower left. Preserve underside mirroring on assembly.
+  land_pattern: Eagle dimensions retained. Two rows 15.0 apart, 2.50 pitch and 1.6764 copper with Ø0.80 finished
+    holes for Ø0.45 leads. Verify board-side orientation.
+  marking: P. 3 indicates model number location but no literal legend. No characters on illuminated face. Omit unspecified
+    side lettering.
+  model_reference: P. 3 body 20.0 square by 5.9 plus 7.4 leads. Ø1.90 diffusers on 2.50 grid. Black face per p.
+    2. Ivory moulding and unlit diffuser finish illustrative.
+  board_evidence: LED1 on adafruit_adafruit_led_backpacks_adafruit_min8x8_backpack. Adafruit Mini 8×8 Eagle LED1
+    MR270 underside. Original package SEGMENT_BL-M07C881UR, 20.2 square, 2.50 pitch, 15 spacing, Ø0.80 holes. K1–4
+    on 1–4, A1–4 on 5–8, K8–5 on 9–12 and A8–5 on 13–16. Adafruit product 454 states BetLux was replaced by LuckyLight.
+    KWM-20882CVB p. 3 agrees on all 16 pin functions.
+  assembly: Hold assembly. Current supplier candidate only. Confirm board underside placement MR270, pin 1, visual
+    scan rotation, driver current and lens colour on sample. Original BL-M07C881UR is a separate historical part.
+    Exclude row-anode AVB.

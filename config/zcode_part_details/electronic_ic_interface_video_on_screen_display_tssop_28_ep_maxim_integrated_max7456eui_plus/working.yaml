@@ -1,0 +1,170 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: video_on_screen_display
+taxonomy_5: tssop_28_ep
+taxonomy_14: maxim_integrated
+taxonomy_15: max7456eui_plus
+name_readable_override: Maxim Integrated MAX7456EUI+ monochrome video overlay, TSSOP-28 with exposed pad
+manufacturer: Maxim Integrated
+part_number_manufacturer: MAX7456EUI+
+product_url: https://www.analog.com/en/products/max7456.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7456.pdf
+datasheet_note: Maxim Integrated MAX7456. Ordering p. 1, operating range pp. 2–3, terminals p. 9, grounding
+  p. 42, package drawing 21-0108 Rev. F and U28E-5 p. 43.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_video_on_screen_display_tssop_28_ep_maxim_integrated_max7456eui_plus
+  machine_solder: Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: DVDD
+    type: power_in
+  pin_4:
+    number: '4'
+    name: DGND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: CLKIN
+    type: input
+  pin_6:
+    number: '6'
+    name: XFB
+    type: output
+  pin_7:
+    number: '7'
+    name: CLKOUT
+    type: output
+  pin_8:
+    number: '8'
+    name: nCS
+    type: input
+  pin_9:
+    number: '9'
+    name: SDIN
+    type: input
+  pin_10:
+    number: '10'
+    name: SCLK
+    type: input
+  pin_11:
+    number: '11'
+    name: SDOUT
+    type: output
+  pin_12:
+    number: '12'
+    name: LOS
+    type: open_collector
+  pin_13:
+    number: '13'
+    name: NC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: NC
+    type: no_connect
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: NC
+    type: no_connect
+  pin_17:
+    number: '17'
+    name: nVSYNC
+    type: open_collector
+  pin_18:
+    number: '18'
+    name: nHSYNC
+    type: open_collector
+  pin_19:
+    number: '19'
+    name: nRESET
+    type: input
+  pin_20:
+    number: '20'
+    name: AGND
+    type: power_in
+  pin_21:
+    number: '21'
+    name: AVDD
+    type: power_in
+  pin_22:
+    number: '22'
+    name: VIN
+    type: input
+  pin_23:
+    number: '23'
+    name: PGND
+    type: power_in
+  pin_24:
+    number: '24'
+    name: PVDD
+    type: power_in
+  pin_25:
+    number: '25'
+    name: SAG
+    type: passive
+  pin_26:
+    number: '26'
+    name: VOUT
+    type: output
+  pin_27:
+    number: '27'
+    name: NC
+    type: no_connect
+  pin_28:
+    number: '28'
+    name: NC
+    type: no_connect
+  pin_29:
+    number: '29'
+    name: AGND_EP
+    type: passive
+dimensions_mm:
+  length: 6.4
+  width: 9.7
+  body_length: 9.7
+  body_width: 4.4
+  overall_width_across_leads: 6.4
+  height: 1.0
+  maximum_height: 1.1
+  lead_pitch: 0.65
+  exposed_pad_length: 5.5
+  exposed_pad_width: 3
+electrical:
+  supply_voltage: 4.75 to 5.25 V on all three supplies
+  clock: 27 MHz
+  temperature: −40 to +85 °C
+  interface: PAL or NTSC composite video, serial register control
+drawing_handoff:
+  package_reference: Maxim Integrated MAX7456. Ordering p. 1, operating range pp. 2–3, terminals p. 9, grounding
+    p. 42, package drawing 21-0108 Rev. F and U28E-5 p. 43.
+  dimensions: Drawing 21-0108 Rev. F AET 28-lead row. Body 9.6–9.8 × 4.3–4.5 mm. Lead span 6.25–6.50 mm, EP
+    5.35–5.65 × 2.85–3.15 mm. The p. 43 summary label says 20 but U28E-5, ordering, pinout and AET drawing
+    all specify 28.
+  orientation: Upper left pin 1 NC. Route EP29 to AGND. Never depend on EP as sole ground. Sync outputs and
+    LOS require pull-ups.
+  marking: The AA placeholders on p. 43 are for orientation only. Omit text until the fixed code is verified.
+    Pin 1 indicated by a dot.
+  model_reference: Nominal U28E-5 drawing-based illustration. Lead bends and mould finish approximate. No production
+    text.
+  land_pattern: Stock KiCad footprint cites the same drawing 21-0108. 0.65 mm pitch and 1.475 × 0.40 mm leads
+    on 5.725 mm centres, EP29 2.85 × 5.4 mm within AET drawing limits. Check paste coverage.
+  board_evidence: SparkFun On-Screen Display U3 MAX7456 TSSOP28. All 28 lead assignments match, including 5
+    V rails on 3/21/24, clock 5–7, sync 17/18 and VIN/VOUT 22/26. Board uses ~0.6604 mm pitch and short 0.80
+    × 0.25 mm lands on 5.842 mm centres. No EP land.
+  assembly: Hold assembly on the original PCB. Review traces under the body for shorting, add appropriate analogue
+    ground copper per pp. 9 and 42, and check cumulative pitch mismatch. Verify 27 MHz clock, pull-ups and
+    video termination. JP1 pins 7, 10 and 9 expose LOS, nVSYNC and nHSYNC without pull-ups.
+    Add 1 kΩ to a compatible rail on each used output per p. 9. Connect SAG input 25 to VOUT when unused.

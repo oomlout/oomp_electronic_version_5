@@ -1,0 +1,382 @@
+id: electronic_module_wifi_802_11_b_g_roving_networks_rn_131g
+evidence: Roving Networks RN-131-DS v3.2r. Photo and specifications pp. 1–3, pin table pp. 5–6, module and
+  pads p. 7, antenna and reflow pp. 8–11, order p. 16. Figure 5 rotated clockwise, 1.2 mm square copper, 2
+  mm pitch. Corner separations from pin 1 to 44 are 1.5 by 2.5 mm, 13 to 14 are 1.5 by 1.5 mm. Centre at body
+  centre, lower row 0.5 from edge inferred. Extend embedded partial antenna keepout to 22.6 × 10.5 mm through
+  all layers. Add two Ø2 no-routing and no-exposed-copper areas per Fig. 5 Note 2. Review before PCB layout.
+symbol:
+  reference: U
+  left:
+  - - '1'
+    - SENSOR6
+    - input
+  - - '2'
+    - SENSOR4
+    - input
+  - - '3'
+    - SENSOR5
+    - input
+  - - '4'
+    - SENSOR7
+    - input
+  - - '5'
+    - ~{RESET}
+    - input
+  - - '6'
+    - EPC_ANT_A
+    - passive
+  - - '7'
+    - EPC_ANT_B
+    - passive
+  - - '8'
+    - SUPERCAP
+    - passive
+  - - '9'
+    - FORCE_AWAKE
+    - input
+  - - '10'
+    - GPIO13/RTS
+    - bidirectional
+  - - '11'
+    - GPIO12/CTS
+    - bidirectional
+  - - '12'
+    - UART_RX
+    - input
+  - - '13'
+    - UART_TX
+    - output
+  - - '14'
+    - NC
+    - no_connect
+  - - '15'
+    - NC
+    - no_connect
+  - - '16'
+    - NC
+    - no_connect
+  - - '17'
+    - REG_OUT
+    - output
+  - - '18'
+    - REG_IN
+    - input
+  - - '19'
+    - GND
+    - power_in
+  - - '20'
+    - VDD_BATT
+    - power_in
+  - - '21'
+    - VDD_IN
+    - power_in
+  - - '22'
+    - DMA_TX
+    - output
+  right:
+  - - '44'
+    - GND
+    - power_in
+  - - '43'
+    - GND
+    - power_in
+  - - '42'
+    - GND
+    - power_in
+  - - '41'
+    - GND
+    - power_in
+  - - '40'
+    - GND
+    - power_in
+  - - '39'
+    - GND
+    - power_in
+  - - '38'
+    - GND
+    - power_in
+  - - '37'
+    - GND
+    - power_in
+  - - '36'
+    - GND
+    - power_in
+  - - '35'
+    - NC
+    - no_connect
+  - - '34'
+    - SENSOR0
+    - input
+  - - '33'
+    - SENSE_PWR
+    - power_out
+  - - '32'
+    - SENSOR3
+    - input
+  - - '31'
+    - SENSOR2
+    - input
+  - - '30'
+    - SENSOR1
+    - input
+  - - '29'
+    - GPIO4
+    - bidirectional
+  - - '28'
+    - GPIO5
+    - bidirectional
+  - - '27'
+    - GPIO6
+    - bidirectional
+  - - '26'
+    - GPIO7
+    - bidirectional
+  - - '25'
+    - GPIO8
+    - bidirectional
+  - - '24'
+    - GPIO9
+    - bidirectional
+  - - '23'
+    - DMA_RX
+    - input
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 20.0
+  - 37.0
+  margin: 0.5
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -8.3
+    - -7.5
+    - 0.45
+  outer_copper_keepout:
+  - 0
+  - -15.25
+  - 20.0
+  - 6.5
+  pads:
+  - - 1
+    - -9.5
+    - -7.5
+    - 1.2
+    - 1.2
+  - - 2
+    - -9.5
+    - -5.5
+    - 1.2
+    - 1.2
+  - - 3
+    - -9.5
+    - -3.5
+    - 1.2
+    - 1.2
+  - - 4
+    - -9.5
+    - -1.5
+    - 1.2
+    - 1.2
+  - - 5
+    - -9.5
+    - 0.5
+    - 1.2
+    - 1.2
+  - - 6
+    - -9.5
+    - 2.5
+    - 1.2
+    - 1.2
+  - - 7
+    - -9.5
+    - 4.5
+    - 1.2
+    - 1.2
+  - - 8
+    - -9.5
+    - 6.5
+    - 1.2
+    - 1.2
+  - - 9
+    - -9.5
+    - 8.5
+    - 1.2
+    - 1.2
+  - - 10
+    - -9.5
+    - 10.5
+    - 1.2
+    - 1.2
+  - - 11
+    - -9.5
+    - 12.5
+    - 1.2
+    - 1.2
+  - - 12
+    - -9.5
+    - 14.5
+    - 1.2
+    - 1.2
+  - - 13
+    - -9.5
+    - 16.5
+    - 1.2
+    - 1.2
+  - - 14
+    - -8
+    - 18
+    - 1.2
+    - 1.2
+  - - 15
+    - -6
+    - 18
+    - 1.2
+    - 1.2
+  - - 16
+    - -4
+    - 18
+    - 1.2
+    - 1.2
+  - - 17
+    - -2
+    - 18
+    - 1.2
+    - 1.2
+  - - 18
+    - 0
+    - 18
+    - 1.2
+    - 1.2
+  - - 19
+    - 2
+    - 18
+    - 1.2
+    - 1.2
+  - - 20
+    - 4
+    - 18
+    - 1.2
+    - 1.2
+  - - 21
+    - 6
+    - 18
+    - 1.2
+    - 1.2
+  - - 22
+    - 8
+    - 18
+    - 1.2
+    - 1.2
+  - - 23
+    - 9.5
+    - 16.5
+    - 1.2
+    - 1.2
+  - - 24
+    - 9.5
+    - 14.5
+    - 1.2
+    - 1.2
+  - - 25
+    - 9.5
+    - 12.5
+    - 1.2
+    - 1.2
+  - - 26
+    - 9.5
+    - 10.5
+    - 1.2
+    - 1.2
+  - - 27
+    - 9.5
+    - 8.5
+    - 1.2
+    - 1.2
+  - - 28
+    - 9.5
+    - 6.5
+    - 1.2
+    - 1.2
+  - - 29
+    - 9.5
+    - 4.5
+    - 1.2
+    - 1.2
+  - - 30
+    - 9.5
+    - 2.5
+    - 1.2
+    - 1.2
+  - - 31
+    - 9.5
+    - 0.5
+    - 1.2
+    - 1.2
+  - - 32
+    - 9.5
+    - -1.5
+    - 1.2
+    - 1.2
+  - - 33
+    - 9.5
+    - -3.5
+    - 1.2
+    - 1.2
+  - - 34
+    - 9.5
+    - -5.5
+    - 1.2
+    - 1.2
+  - - 35
+    - 9.5
+    - -7.5
+    - 1.2
+    - 1.2
+  - - 36
+    - 8
+    - -10
+    - 1.2
+    - 1.2
+  - - 37
+    - 6
+    - -10
+    - 1.2
+    - 1.2
+  - - 38
+    - 4
+    - -10
+    - 1.2
+    - 1.2
+  - - 39
+    - 2
+    - -10
+    - 1.2
+    - 1.2
+  - - 40
+    - 0
+    - -10
+    - 1.2
+    - 1.2
+  - - 41
+    - -2
+    - -10
+    - 1.2
+    - 1.2
+  - - 42
+    - -4
+    - -10
+    - 1.2
+    - 1.2
+  - - 43
+    - -6
+    - -10
+    - 1.2
+    - 1.2
+  - - 44
+    - -8
+    - -10
+    - 1.2
+    - 1.2

@@ -1,0 +1,177 @@
+taxonomy_2: module
+taxonomy_3: wifi
+taxonomy_14: atmel
+taxonomy_15: atwinc1500_mr210pa
+manufacturer: Atmel
+part_number_manufacturer: ATWINC1500-MR210PA
+name_readable_override: Atmel ATWINC1500-MR210PA 2.4 GHz 802.11 b/g/n Wi-Fi module with PCB antenna
+product_url: https://ww1.microchip.com/downloads/en/DeviceDoc/atmel-42376-smartconnect-winc1500-mr210pa_datasheet.pdf
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/atmel-42376-smartconnect-winc1500-mr210pa_datasheet.pdf
+datasheet_note: Atmel-42376C, March 2015. Table 1-1 on p. 5 confirms order ATWINC1500-MR210PA. Pinout pp. 7–8,
+  outline p. 9, rails and 4 Mbit flash p. 10, SPI p. 15, power sequence p. 18, land pattern and RF placement
+  pp. 21–22.
+kicad:
+  symbol: OOMP_Custom:electronic_module_wifi_atmel_atwinc1500_mr210pa
+  machine_solder: OOMP_Custom:electronic_module_wifi_atmel_atwinc1500_mr210pa
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GPIO_18
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: I2C_SCL_DBG
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: I2C_SDA_DBG
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: RESET_N
+    type: input
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: NC
+    type: no_connect
+  pin_9:
+    number: '9'
+    name: GND_1
+    type: power_in
+  pin_10:
+    number: '10'
+    name: SPI_CFG
+    type: input
+  pin_11:
+    number: '11'
+    name: WAKE
+    type: input
+  pin_12:
+    number: '12'
+    name: GND_2
+    type: power_in
+  pin_13:
+    number: '13'
+    name: IRQN
+    type: output
+  pin_14:
+    number: '14'
+    name: UART_TXD
+    type: output
+  pin_15:
+    number: '15'
+    name: SPI_RXD/MOSI
+    type: input
+  pin_16:
+    number: '16'
+    name: SPI_SSN
+    type: input
+  pin_17:
+    number: '17'
+    name: SPI_TXD/MISO
+    type: output
+  pin_18:
+    number: '18'
+    name: SPI_SCK
+    type: input
+  pin_19:
+    number: '19'
+    name: UART_RXD
+    type: input
+  pin_20:
+    number: '20'
+    name: VBATT
+    type: power_in
+  pin_21:
+    number: '21'
+    name: GPIO_1
+    type: input
+  pin_22:
+    number: '22'
+    name: CHIP_EN
+    type: input
+  pin_23:
+    number: '23'
+    name: VDDIO
+    type: power_in
+  pin_24:
+    number: '24'
+    name: 1P3V_TP
+    type: no_connect
+  pin_25:
+    number: '25'
+    name: NC
+    type: no_connect
+  pin_26:
+    number: '26'
+    name: GPIO_15
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: GPIO_16
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: GND_3
+    type: power_in
+dimensions_mm:
+  length: 21.72
+  width: 14.73
+  height: 3.353
+  pcb_thickness: 0.813
+  shield_length: 13.66
+  shield_width: 12.7
+  shield_height: 2.54
+  lead_pitch: 1.016
+  land_width: 0.8
+  land_length: 1.9
+electrical:
+  radio: Single-stream 2.4 GHz IEEE 802.11 b/g/n, 20 MHz, PCB antenna. ATWINC1500A with 4 Mbit flash per p.
+    10.
+  supply_voltage: VBATT pin 20 at 3.0–4.2 V and VDDIO pin 23 at 2.7–3.6 V matching host logic. Connect grounds
+    9, 12 and 28.
+  spi: SPI slave mode 0, select low. Tie SPI_CFG to VDDIO via 1 MΩ. Observe all Table 7-2 timing limits including
+    15 ns minimum high and low periods, even though the frequency row lists 48 MHz.
+  sequence: Start VBATT first or with VDDIO, enable CHIP_EN once supplied, then release RESET_N ≥5 ms later.
+    Hold both signals low at startup. Use 1 MΩ pull-downs if tri-stated. Assert reset and disable before VDDIO
+    falls. Drop VBATT last or with VDDIO.
+  reserved: Leave Atmel debug I²C pins 2/3, NC pins 5–8 and 25 and core test point 24 open. GPIO_1 pin 21 is
+    type I in Table 3-1.
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: Atmel-42376C, Figures 3-1, 3-2 and 11-1. MR210PA with PCB antenna.
+  dimensions: Use the 21.72 × 14.73 mm engineering outline over the rounded dimensions on pp. 1 and 5. The
+    0.813 board and 2.54 shield total 3.353 mm.
+  orientation: Top view, antenna to the right. J1 is the leftmost contact of the lower row. Pin numbers follow
+    the J suffix.
+  marking: Figure 1-1 describes the ordering code. No literal printed legend or lot code confirmed. Leave the
+    shield blank.
+  model_reference: Display approximation of Figure 3-2. Simplified castellations, shield tabs and illustrative
+    printed antenna. Film, solder and finishes unverified. Do not copy the antenna for RF design.
+  land_pattern: Atmel p. 21, top view. 28 lands 0.80 × 1.90 on 1.016 pitch with gaps. J1–9 along bottom, J10–19
+    across top and J20–28 on left. No central land shown. CAD keepout covers only the outer copper layers under
+    the module. Extend the metal-free area on the host PCB before layout release.
+  rf_placement: Centre a 22 mm metal-free span along the host board edge under the antenna on every layer,
+    5 mm deep plus any module setback. Keep the antenna over 1.5 mm PCB near the edge. Avoid overhang, shields,
+    metal objects and nearby RF noise sources.
+  board_evidence: Adafruit Feather M0 WiFi X4, EAGLE ATWINC1500_MR210PA R270. J1–J28 centres match the drawing
+    within 0.020 mm after rotation and translation. J4 reset D4, J11 WAKE, J13 IRQ D7, J15 MOSI, J16 CS D8,
+    J17 MISO, J18 SCK, J22 CHIP_EN D2. J9/12/28 ground, J20/23 at 3.3 V. J26/27 indicator nets. Host J10 tied
+    directly to 3.3 V and R4/R9 are 100 kΩ pull-downs. Original lands 0.50 × 1.50 plus 3.70 square MTGND differ
+    from Atmel p. 21.
+  assembly: Assembly hold. Confirm fitted PA revision and firmware, SPI_CFG strap, reset and enable bias, underside
+    and stencil, host all-layer RF clearance and actual PCB thickness. The Feather front restrict box alone
+    does not establish compliance.

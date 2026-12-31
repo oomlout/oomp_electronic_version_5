@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_tft_2_2_inch_240_x_320_pixel_14_pin_tianma_tm022hdh26](electronic_display_tft_2_2_inch_240_x_320_pixel_14_pin_tianma_tm022hdh26.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_tft_2_2_inch_240_x_320_pixel_14_pin_tianma_tm022hdh26`. [License](../LICENSE.md).

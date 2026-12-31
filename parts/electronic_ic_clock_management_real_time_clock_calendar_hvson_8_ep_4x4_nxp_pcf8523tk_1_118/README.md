@@ -41,10 +41,10 @@ Find this part by its short code **`1WITZ`** or the three words **cotton dress s
 
 | Property | Value |
 | --- | --- |
-| Backup current | 150 nA typical at 3 V and 25 &#x00B0;C |
-| Clock operating voltage | 1.0 to 5.5 V |
+| Clock operating voltage | Inactive bus, 1.2 to 5.5 V from &#x2212;40 to +85 &#x00B0;C or 1.0 to 5.5 V from +10 to +85 &#x00B0;C. Allow at least 1.5 V for startup. Power management requires 1.8 to 5.5 V on VDD and VBAT. |
 | Crystal | 32.768 kHz |
-| Interface | I2C up to 1 MHz under specified conditions |
+| Idle supply current | 150 nA typical at 3 V and 25 &#x00B0;C with bus idle, interrupts, CLKOUT and power management disabled. See NXP tables 48&#x2013;49. |
+| Interface | Active I&#x00B2;C requires at least 1.6 V. Fm+ at 1 MHz requires 3.0 V < VDD < 5.5 V. |
 
 
 

@@ -1,0 +1,114 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: mp3_decoder
+taxonomy_5: sop_16
+taxonomy_14: waytronic
+taxonomy_15: wt2003s_16s
+name_readable_override: Waytronic WT2003S-16S SD card MP3 decoder with stereo DAC, SOP-16
+manufacturer: Waytronic
+part_number_manufacturer: WT2003S-16S
+product_url: https://learn.sparkfun.com/tutorials/qwiic-mp3-trigger-hookup-guide/all
+datasheet_url: https://cdn.sparkfun.com/assets/7/c/0/c/6/WT2003S-16S_Chip_V1.03.pdf
+datasheet_note: Waytronic WT2003S-16S V1.03, SD card mode. PDF pp. 20–22 features, terminals and commands.
+  Package drawing p. 35.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_mp3_decoder_sop_16_waytronic_wt2003s_16s
+  machine_solder: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: DACL
+    type: output
+  pin_2:
+    number: '2'
+    name: DACR
+    type: output
+  pin_3:
+    number: '3'
+    name: VSS
+    type: power_in
+  pin_4:
+    number: '4'
+    name: VDDIO
+    type: power_out
+  pin_5:
+    number: '5'
+    name: VDDLDO
+    type: power_in
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: P10
+    type: passive
+  pin_8:
+    number: '8'
+    name: SD_DAT
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: SD_CLK
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SD_CMD
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: DM
+    type: passive
+  pin_12:
+    number: '12'
+    name: DP
+    type: passive
+  pin_13:
+    number: '13'
+    name: ADKEY
+    type: input
+  pin_14:
+    number: '14'
+    name: BUSY
+    type: passive
+  pin_15:
+    number: '15'
+    name: RXD
+    type: input
+  pin_16:
+    number: '16'
+    name: TXD
+    type: output
+dimensions_mm:
+  length: 9.9
+  width: 3.95
+  height: 1.75
+  body_length: 9.9
+  body_width: 3.95
+  overall_width_across_leads: 6.0
+  maximum_height: 1.8
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 3.0 to 5.5 V on VDDLDO for SD version
+  interface: SD, USB, UART at 3.3 V TTL levels, 9600 baud 8N1 example
+  volume: 32 levels
+  uart_frame: 0x7E start, length, command, parameters, checksum, 0xEF end
+drawing_handoff:
+  package_reference: Waytronic WT2003S-16S V1.03, SD card mode. PDF pp. 20–22 features, terminals and commands.
+    Package drawing p. 35.
+  dimensions: 9.90 × 3.95 mm nominal body, 6.00 ±0.30 mm lead span. 1.55 ±0.10 mm mould height and 1.80 mm
+    maximum overall. 1.27 mm pitch.
+  orientation: Top view. Pin 1 DACL by the corner index. Pin 5 VDDLDO supplies the chip. Pin 4 VDDIO is an
+    output. P10 and BUSY described as playback indicators despite input labels. DM and DP have inconsistent
+    directions in the table. Use passive symbol types pending firmware check.
+  marking: The p. 35 package drawing gives a pin 1 dot. Do not turn a chart caption into a package code.
+  model_reference: KiCad SOIC-16 at 3.9 mm wide is within the 3.95 ±0.20 mm mould tolerance. Lead bends and
+    1.75 mm display height illustrative.
+  land_pattern: KiCad SOIC-16 uses 1.95 × 0.60 mm pads centred at ±2.475 mm. Original PCB uses shorter 1.20
+    × 0.60 mm pads at ±2.80 mm. Check solder fillets at the heel.
+  board_evidence: SparkFun Qwiic MP3 Trigger U2. Guide links the WT2003S-16S document. Pin 5 on 3.3 V, 4 on
+    VCCIO, 7 alone on !SDN. PLAYING connects BUSY 14 to U1.1 amplifier shutdown, U4.11 and R10.1.
+    SD 8–10, USB 11/12 and UART 15/16 select the SD-card use case. Do
+    not transfer emulated USB-disk control assumptions.
+  assembly: Confirm SD firmware variant, USB mode, UART protocol and playback signal directions. Check VDDIO
+    headroom and current at the 3.3 V board supply before assembly. Never backfeed pin 4.

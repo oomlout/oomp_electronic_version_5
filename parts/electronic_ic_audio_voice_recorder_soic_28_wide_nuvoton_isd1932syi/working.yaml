@@ -1,0 +1,948 @@
+bip_39_2_word_array:
+- apart
+- road
+bip_39_2_word_no_space: apartroad
+bip_39_2_word_space: apart road
+bip_39_2_word_underscore: apart_road
+bip_39_3_word_array:
+- apart
+- road
+- axis
+bip_39_3_word_no_space: apartroadaxis
+bip_39_3_word_space: apart road axis
+bip_39_3_word_underscore: apart_road_axis
+bip_39_4_word_array:
+- apart
+- road
+- axis
+- moral
+bip_39_4_word_no_space: apartroadaxismoral
+bip_39_4_word_space: apart road axis moral
+bip_39_4_word_underscore: apart_road_axis_moral
+bip_39_full_array:
+- apart
+- road
+- axis
+- moral
+- item
+- chalk
+- kind
+- trip
+- staff
+- arctic
+- brush
+- north
+bip_39_full_no_space: apartroadaxismoralitemchalkkindtripstaffarcticbrushnorth
+bip_39_full_space: apart road axis moral item chalk kind trip staff arctic brush north
+bip_39_full_underscore: apart_road_axis_moral_item_chalk_kind_trip_staff_arctic_brush_north
+category: ic
+category_name: IC
+datasheet_note: Nuvoton ISD1900 Series datasheet Rev. 1.2, 1 February 2023. PDF pp.
+  6–10 pins and modes, p. 21 oscillator, pp. 23–25 limits, p. 28 300-mil SOP-28, p.
+  29 part ISD1932SYI, ordering number I1932SYI. Obsolete per DigiKey.
+datasheet_url: https://www.nuvoton.com/export/resource-files/en-us--DS_ISD1900_DataSheet_EN_Rev1.2.pdf
+dimensions_mm:
+  body_width: 7.52
+  height: 2.56
+  lead_pitch: 1.27
+  lead_thickness: 0.22
+  lead_width: 0.41
+  length: 17.9
+  maximum_height: 2.64
+  overall_width_across_leads: 10.3
+  width: 7.52
+directory: parts/electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+distributors: []
+drawing_handoff:
+  assembly: Check VCCA, VCCD and VCCP decoupling and return routing, 8-ohm speaker
+    load, AGC capacitor, ROSC and mode straps. U1.13 SP- drives the U3 jack sleeve
+    and JP5.2, U1.15 SP+ drives tip/ring and JP5.1. These are differential PWM speaker
+    outputs. Never ground the sleeve or attach an earth-referenced input. Pin 20 reaches
+    JP9.3 without an onboard resistor. Provide a resistor to VSSA or supported clock
+    wiring per pp. 9-10. Check C7 10 uF vs the nominal AGC value of 4.7 uF. Confirm
+    suffix before fitting. The 01 version has AUXOUT on pin 15 and is unsuitable.
+  board_evidence: SparkFun ISD1932 breakout U1 SO-28W. All 28 connections match the
+    PWM variant, including SP- 13, SP+ 15, 5V pins 14, 21, 28, ground 1, 8, 12, 16,
+    differential MIC 18–19, ROSC 20 and MODE 27. Asymmetric board row centres at 4.953
+    and 4.826 mm. Non-reel candidate chosen, original suffix unspecified.
+  dimensions: Section 10.1. SOP-28 body nominal 17.93 × 7.52 mm, 10.31 mm across leads,
+    height 2.56 mm, maximum 2.64 mm. KiCad nominal 17.9 × 10.3 span within limits.
+  land_pattern: KiCad 28W 1.27 pitch on 9.30 mm row centres, 2.05 × 0.60 lands. Confirm
+    solder fillets and courtyard for existing 9.779 mm board rows with 1.524 × 0.762
+    lands.
+  marking: Pin-one dot in Figure 4-1 only. No certified package legend in this datasheet.
+    Omit unverified text.
+  model_reference: KiCad SOIC-28W 7.5 × 17.9 mm, height adjusted to 2.56 mm nominal.
+    Indicator and fillets schematic.
+  orientation: Figure 4-1 top view. Pin 1 VSSD upper left, 14 VCCP lower left, 15
+    SP+ lower right, 28 VCCD upper right.
+  package_reference: Nuvoton ISD1900 Series datasheet Rev. 1.2, 1 February 2023. PDF
+    pp. 6–10 pins and modes, p. 21 oscillator, pp. 23–25 limits, p. 28 300-mil SOP-28,
+    p. 29 part ISD1932SYI, ordering number I1932SYI. Obsolete per DigiKey.
+electrical:
+  interface: Address mode or direct mode with up to eight messages. Active low record,
+    playback and feed-through.
+  operating_temperature: Section 7.1 specifies 0 to +50 °C. Check before using the
+    wider −40 to +85 °C ordering grade on p. 29.
+  output: Differential PWM speaker driver for 8 ohms. No AUXOUT suffix.
+  recording_time: 21.3 to 64 s at 12 to 4 kHz respectively
+  supply_voltage: 2.4 to 5.5 V
+id: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+id_no_class: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+id_no_size: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+id_no_type: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+  symbol: OOMP_Custom:electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+lcsc_search: ISD1932SYI
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+manufacturer: Nuvoton
+manufacturers:
+- manufacturer: Nuvoton
+  part_number: ISD1932SYI
+md5: 0a575c43c7d76c4bdea746d4016474cb
+md5_10: 0a575c43c7
+md5_10_upper: 0A575C43C7
+md5_5: 0a575
+md5_5_upper: 0A575
+md5_6: 0a575c
+md5_6_alpha: eixo
+md5_6_alpha_legacy: eixo
+md5_6_alpha_upper: EIXO
+md5_6_upper: 0A575C
+name: Electronic Ic Audio Voice Recorder Soic 28 Wide Nuvoton Isd1932Syi
+name_no_class: Electronic Ic Audio Voice Recorder Soic 28 Wide Nuvoton Isd1932Syi
+name_no_size: Electronic Ic Audio Voice Recorder Soic 28 Wide Nuvoton Isd1932Syi
+name_no_type: Electronic Ic Audio Voice Recorder Soic 28 Wide Nuvoton Isd1932Syi
+name_proper: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback IC, SOP-28
+name_readable: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback IC, SOP-28
+name_readable_override: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback
+  IC, SOP-28
+name_short: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback IC, SOP-28
+name_space: electronic ic audio voice recorder soic 28 wide nuvoton isd1932syi
+name_upper: ELECTRONIC IC AUDIO VOICE RECORDER SOIC 28 WIDE NUVOTON ISD1932SYI
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: ic
+      category_name: IC
+      datasheet_note: Nuvoton ISD1900 Series datasheet Rev. 1.2, 1 February 2023.
+        PDF pp. 6–10 pins and modes, p. 21 oscillator, pp. 23–25 limits, p. 28 300-mil
+        SOP-28, p. 29 part ISD1932SYI, ordering number I1932SYI. Obsolete per DigiKey.
+      datasheet_url: https://www.nuvoton.com/export/resource-files/en-us--DS_ISD1900_DataSheet_EN_Rev1.2.pdf
+      dimensions_mm:
+        body_width: 7.52
+        height: 2.56
+        lead_pitch: 1.27
+        lead_thickness: 0.22
+        lead_width: 0.41
+        length: 17.9
+        maximum_height: 2.64
+        overall_width_across_leads: 10.3
+        width: 7.52
+      directory: parts\electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+      distributors: []
+      drawing_handoff:
+        assembly: Check VCCA, VCCD and VCCP decoupling and return routing, 8-ohm speaker
+          load, AGC capacitor, ROSC and mode straps. U1.13 SP- drives the U3 jack
+          sleeve and JP5.2, U1.15 SP+ drives tip/ring and JP5.1. These are differential
+          PWM speaker outputs. Never ground the sleeve or attach an earth-referenced
+          input. Pin 20 reaches JP9.3 without an onboard resistor. Provide a resistor
+          to VSSA or supported clock wiring per pp. 9-10. Check C7 10 uF vs the nominal
+          AGC value of 4.7 uF. Confirm suffix before fitting. The 01 version has AUXOUT
+          on pin 15 and is unsuitable.
+        board_evidence: SparkFun ISD1932 breakout U1 SO-28W. All 28 connections match
+          the PWM variant, including SP- 13, SP+ 15, 5V pins 14, 21, 28, ground 1,
+          8, 12, 16, differential MIC 18–19, ROSC 20 and MODE 27. Asymmetric board
+          row centres at 4.953 and 4.826 mm. Non-reel candidate chosen, original suffix
+          unspecified.
+        dimensions: Section 10.1. SOP-28 body nominal 17.93 × 7.52 mm, 10.31 mm across
+          leads, height 2.56 mm, maximum 2.64 mm. KiCad nominal 17.9 × 10.3 span within
+          limits.
+        land_pattern: KiCad 28W 1.27 pitch on 9.30 mm row centres, 2.05 × 0.60 lands.
+          Confirm solder fillets and courtyard for existing 9.779 mm board rows with
+          1.524 × 0.762 lands.
+        marking: Pin-one dot in Figure 4-1 only. No certified package legend in this
+          datasheet. Omit unverified text.
+        model_reference: KiCad SOIC-28W 7.5 × 17.9 mm, height adjusted to 2.56 mm
+          nominal. Indicator and fillets schematic.
+        orientation: Figure 4-1 top view. Pin 1 VSSD upper left, 14 VCCP lower left,
+          15 SP+ lower right, 28 VCCD upper right.
+        package_reference: Nuvoton ISD1900 Series datasheet Rev. 1.2, 1 February 2023.
+          PDF pp. 6–10 pins and modes, p. 21 oscillator, pp. 23–25 limits, p. 28 300-mil
+          SOP-28, p. 29 part ISD1932SYI, ordering number I1932SYI. Obsolete per DigiKey.
+      electrical:
+        interface: Address mode or direct mode with up to eight messages. Active low
+          record, playback and feed-through.
+        operating_temperature: Section 7.1 specifies 0 to +50 °C. Check before using
+          the wider −40 to +85 °C ordering grade on p. 29.
+        output: Differential PWM speaker driver for 8 ohms. No AUXOUT suffix.
+        recording_time: 21.3 to 64 s at 12 to 4 kHz respectively
+        supply_voltage: 2.4 to 5.5 V
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+        symbol: OOMP_Custom:electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+      lcsc_search: ISD1932SYI
+      manufacturer: Nuvoton
+      manufacturers:
+      - manufacturer: Nuvoton
+        part_number: ISD1932SYI
+      name: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+      name_proper: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback IC,
+        SOP-28
+      name_readable: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback
+        IC, SOP-28
+      name_readable_override: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and
+        playback IC, SOP-28
+      name_short: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback IC,
+        SOP-28
+      name_space: electronic ic audio voice recorder soic 28 wide nuvoton isd1932syi
+      name_upper: ELECTRONIC IC AUDIO VOICE RECORDER SOIC 28 WIDE NUVOTON ISD1932SYI
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: ISD1932SYI
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: ISD1932SYI
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/audio/voice_recorder/soic_28_wide/nuvoton/README.md
+        oomp_id: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+        pins:
+        - name: VSSD
+          number: '1'
+          type: power_in
+        - name: S0/nM1
+          number: '2'
+          type: input
+        - name: S1/nM2
+          number: '3'
+          type: input
+        - name: S2/nM3
+          number: '4'
+          type: input
+        - name: S3/nM4
+          number: '5'
+          type: input
+        - name: nPLAYL/FMC1
+          number: '6'
+          type: input
+        - name: E0/nM5
+          number: '7'
+          type: input
+        - name: VSSA
+          number: '8'
+          type: power_in
+        - name: E1/nM6
+          number: '9'
+          type: input
+        - name: E2/nM7
+          number: '10'
+          type: input
+        - name: E3/nM8
+          number: '11'
+          type: input
+        - name: VSSP2
+          number: '12'
+          type: power_in
+        - name: SP-
+          number: '13'
+          type: output
+        - name: VCCP
+          number: '14'
+          type: power_in
+        - name: SP+
+          number: '15'
+          type: output
+        - name: VSSP1
+          number: '16'
+          type: power_in
+        - name: AGC
+          number: '17'
+          type: input
+        - name: MIC+/AnaIn
+          number: '18'
+          type: input
+        - name: MIC-/NC
+          number: '19'
+          type: input
+        - name: ROSC
+          number: '20'
+          type: input
+        - name: VCCA
+          number: '21'
+          type: power_in
+        - name: nLED
+          number: '22'
+          type: output
+        - name: nPLAYE/FMC2
+          number: '23'
+          type: input
+        - name: nREC/nR/P
+          number: '24'
+          type: input
+        - name: nXCLK/FMC3
+          number: '25'
+          type: input
+        - name: nFT
+          number: '26'
+          type: input
+        - name: ADDR/nDRCT
+          number: '27'
+          type: input
+        - name: VCCD
+          number: '28'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: soic 28 wide
+        - title: Length × width
+          value: 17.9 × 7.52 mm
+        - title: Documented pins
+          value: 28
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+        summary: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback IC,
+          SOP-28 is an OOMP electronic ic definition. It uses the soic 28 wide package
+          or form factor. Its listed length and width are 17.9 × 7.52 mm. The definition
+          includes 28 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: audio
+        - level: 4
+          value: voice_recorder
+        - level: 5
+          value: soic_28_wide
+        - level: 14
+          value: nuvoton
+        - level: 15
+          value: isd1932syi
+      pins:
+        pin_1:
+          name: VSSD
+          number: '1'
+          type: power_in
+        pin_10:
+          name: E2/nM7
+          number: '10'
+          type: input
+        pin_11:
+          name: E3/nM8
+          number: '11'
+          type: input
+        pin_12:
+          name: VSSP2
+          number: '12'
+          type: power_in
+        pin_13:
+          name: SP-
+          number: '13'
+          type: output
+        pin_14:
+          name: VCCP
+          number: '14'
+          type: power_in
+        pin_15:
+          name: SP+
+          number: '15'
+          type: output
+        pin_16:
+          name: VSSP1
+          number: '16'
+          type: power_in
+        pin_17:
+          name: AGC
+          number: '17'
+          type: input
+        pin_18:
+          name: MIC+/AnaIn
+          number: '18'
+          type: input
+        pin_19:
+          name: MIC-/NC
+          number: '19'
+          type: input
+        pin_2:
+          name: S0/nM1
+          number: '2'
+          type: input
+        pin_20:
+          name: ROSC
+          number: '20'
+          type: input
+        pin_21:
+          name: VCCA
+          number: '21'
+          type: power_in
+        pin_22:
+          name: nLED
+          number: '22'
+          type: output
+        pin_23:
+          name: nPLAYE/FMC2
+          number: '23'
+          type: input
+        pin_24:
+          name: nREC/nR/P
+          number: '24'
+          type: input
+        pin_25:
+          name: nXCLK/FMC3
+          number: '25'
+          type: input
+        pin_26:
+          name: nFT
+          number: '26'
+          type: input
+        pin_27:
+          name: ADDR/nDRCT
+          number: '27'
+          type: input
+        pin_28:
+          name: VCCD
+          number: '28'
+          type: power_in
+        pin_3:
+          name: S1/nM2
+          number: '3'
+          type: input
+        pin_4:
+          name: S2/nM3
+          number: '4'
+          type: input
+        pin_5:
+          name: S3/nM4
+          number: '5'
+          type: input
+        pin_6:
+          name: nPLAYL/FMC1
+          number: '6'
+          type: input
+        pin_7:
+          name: E0/nM5
+          number: '7'
+          type: input
+        pin_8:
+          name: VSSA
+          number: '8'
+          type: power_in
+        pin_9:
+          name: E1/nM6
+          number: '9'
+          type: input
+      product_url: https://www.digikey.com/en/products/detail/nuvoton-technology-corporation/ISD1932SYI/1964911
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: nuvoton
+      taxonomy_15: isd1932syi
+      taxonomy_2: ic
+      taxonomy_3: audio
+      taxonomy_4: voice_recorder
+      taxonomy_5: soic_28_wide
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+part_number_manufacturer: ISD1932SYI
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: ISD1932SYI
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/audio/voice_recorder/soic_28_wide/nuvoton/README.md
+  oomp_id: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+  pins:
+  - name: VSSD
+    number: '1'
+    type: power_in
+  - name: S0/nM1
+    number: '2'
+    type: input
+  - name: S1/nM2
+    number: '3'
+    type: input
+  - name: S2/nM3
+    number: '4'
+    type: input
+  - name: S3/nM4
+    number: '5'
+    type: input
+  - name: nPLAYL/FMC1
+    number: '6'
+    type: input
+  - name: E0/nM5
+    number: '7'
+    type: input
+  - name: VSSA
+    number: '8'
+    type: power_in
+  - name: E1/nM6
+    number: '9'
+    type: input
+  - name: E2/nM7
+    number: '10'
+    type: input
+  - name: E3/nM8
+    number: '11'
+    type: input
+  - name: VSSP2
+    number: '12'
+    type: power_in
+  - name: SP-
+    number: '13'
+    type: output
+  - name: VCCP
+    number: '14'
+    type: power_in
+  - name: SP+
+    number: '15'
+    type: output
+  - name: VSSP1
+    number: '16'
+    type: power_in
+  - name: AGC
+    number: '17'
+    type: input
+  - name: MIC+/AnaIn
+    number: '18'
+    type: input
+  - name: MIC-/NC
+    number: '19'
+    type: input
+  - name: ROSC
+    number: '20'
+    type: input
+  - name: VCCA
+    number: '21'
+    type: power_in
+  - name: nLED
+    number: '22'
+    type: output
+  - name: nPLAYE/FMC2
+    number: '23'
+    type: input
+  - name: nREC/nR/P
+    number: '24'
+    type: input
+  - name: nXCLK/FMC3
+    number: '25'
+    type: input
+  - name: nFT
+    number: '26'
+    type: input
+  - name: ADDR/nDRCT
+    number: '27'
+    type: input
+  - name: VCCD
+    number: '28'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: soic 28 wide
+  - title: Length × width
+    value: 17.9 × 7.52 mm
+  - title: Documented pins
+    value: 28
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+  summary: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback IC, SOP-28
+    is an OOMP electronic ic definition. It uses the soic 28 wide package or form
+    factor. Its listed length and width are 17.9 × 7.52 mm. The definition includes
+    28 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: audio
+  - level: 4
+    value: voice_recorder
+  - level: 5
+    value: soic_28_wide
+  - level: 14
+    value: nuvoton
+  - level: 15
+    value: isd1932syi
+pins:
+  pin_1:
+    name: VSSD
+    number: '1'
+    type: power_in
+  pin_10:
+    name: E2/nM7
+    number: '10'
+    type: input
+  pin_11:
+    name: E3/nM8
+    number: '11'
+    type: input
+  pin_12:
+    name: VSSP2
+    number: '12'
+    type: power_in
+  pin_13:
+    name: SP-
+    number: '13'
+    type: output
+  pin_14:
+    name: VCCP
+    number: '14'
+    type: power_in
+  pin_15:
+    name: SP+
+    number: '15'
+    type: output
+  pin_16:
+    name: VSSP1
+    number: '16'
+    type: power_in
+  pin_17:
+    name: AGC
+    number: '17'
+    type: input
+  pin_18:
+    name: MIC+/AnaIn
+    number: '18'
+    type: input
+  pin_19:
+    name: MIC-/NC
+    number: '19'
+    type: input
+  pin_2:
+    name: S0/nM1
+    number: '2'
+    type: input
+  pin_20:
+    name: ROSC
+    number: '20'
+    type: input
+  pin_21:
+    name: VCCA
+    number: '21'
+    type: power_in
+  pin_22:
+    name: nLED
+    number: '22'
+    type: output
+  pin_23:
+    name: nPLAYE/FMC2
+    number: '23'
+    type: input
+  pin_24:
+    name: nREC/nR/P
+    number: '24'
+    type: input
+  pin_25:
+    name: nXCLK/FMC3
+    number: '25'
+    type: input
+  pin_26:
+    name: nFT
+    number: '26'
+    type: input
+  pin_27:
+    name: ADDR/nDRCT
+    number: '27'
+    type: input
+  pin_28:
+    name: VCCD
+    number: '28'
+    type: power_in
+  pin_3:
+    name: S1/nM2
+    number: '3'
+    type: input
+  pin_4:
+    name: S2/nM3
+    number: '4'
+    type: input
+  pin_5:
+    name: S3/nM4
+    number: '5'
+    type: input
+  pin_6:
+    name: nPLAYL/FMC1
+    number: '6'
+    type: input
+  pin_7:
+    name: E0/nM5
+    number: '7'
+    type: input
+  pin_8:
+    name: VSSA
+    number: '8'
+    type: power_in
+  pin_9:
+    name: E1/nM6
+    number: '9'
+    type: input
+product_url: https://www.digikey.com/en/products/detail/nuvoton-technology-corporation/ISD1932SYI/1964911
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: nuvoton
+taxonomy_14_capital: Nuvoton
+taxonomy_14_first_letter: n
+taxonomy_14_first_letter_upper: N
+taxonomy_14_length_1: n
+taxonomy_14_length_2: nu
+taxonomy_14_length_3: nuv
+taxonomy_14_length_4: nuvo
+taxonomy_14_length_5: nuvot
+taxonomy_14_upper: NUVOTON
+taxonomy_14_upper_length_1: N
+taxonomy_14_upper_length_2: NU
+taxonomy_14_upper_length_3: NUV
+taxonomy_14_upper_length_4: NUVO
+taxonomy_14_upper_length_5: NUVOT
+taxonomy_15: isd1932syi
+taxonomy_15_capital: Isd1932Syi
+taxonomy_15_first_letter: i
+taxonomy_15_first_letter_upper: I
+taxonomy_15_length_1: i
+taxonomy_15_length_2: is
+taxonomy_15_length_3: isd
+taxonomy_15_length_4: isd1
+taxonomy_15_length_5: isd19
+taxonomy_15_upper: ISD1932SYI
+taxonomy_15_upper_length_1: I
+taxonomy_15_upper_length_2: IS
+taxonomy_15_upper_length_3: ISD
+taxonomy_15_upper_length_4: ISD1
+taxonomy_15_upper_length_5: ISD19
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: audio
+taxonomy_3_capital: Audio
+taxonomy_3_first_letter: a
+taxonomy_3_first_letter_upper: A
+taxonomy_3_length_1: a
+taxonomy_3_length_2: au
+taxonomy_3_length_3: aud
+taxonomy_3_length_4: audi
+taxonomy_3_length_5: audio
+taxonomy_3_upper: AUDIO
+taxonomy_3_upper_length_1: A
+taxonomy_3_upper_length_2: AU
+taxonomy_3_upper_length_3: AUD
+taxonomy_3_upper_length_4: AUDI
+taxonomy_3_upper_length_5: AUDIO
+taxonomy_4: voice_recorder
+taxonomy_4_capital: Voice Recorder
+taxonomy_4_first_letter: v
+taxonomy_4_first_letter_upper: V
+taxonomy_4_length_1: v
+taxonomy_4_length_2: vo
+taxonomy_4_length_3: voi
+taxonomy_4_length_4: voic
+taxonomy_4_length_5: voice
+taxonomy_4_upper: VOICE_RECORDER
+taxonomy_4_upper_length_1: V
+taxonomy_4_upper_length_2: VO
+taxonomy_4_upper_length_3: VOI
+taxonomy_4_upper_length_4: VOIC
+taxonomy_4_upper_length_5: VOICE
+taxonomy_5: soic_28_wide
+taxonomy_5_capital: Soic 28 Wide
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: so
+taxonomy_5_length_3: soi
+taxonomy_5_length_4: soic
+taxonomy_5_length_5: soic_
+taxonomy_5_upper: SOIC_28_WIDE
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SO
+taxonomy_5_upper_length_3: SOI
+taxonomy_5_upper_length_4: SOIC
+taxonomy_5_upper_length_5: SOIC_
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi/working.yaml

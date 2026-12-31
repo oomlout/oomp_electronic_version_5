@@ -201,8 +201,24 @@ def ee2_latching_recipe(draft, recipes):
     return key, result
 
 
+def check_sot23_bounds(dims, native_xy, bounds):
+    """Keep STEP X/Y unscaled. Require drawing maxima unless minima establish a range."""
+    x, y, z = bounds
+    xmax, ymax = dims["overall_width_across_leads_max"], dims["body_length_max"]
+    xmin = dims.get("overall_width_across_leads_min", xmax)
+    ymin = dims.get("body_length_min", ymax)
+    zmin, zmax = dims.get("minimum_height", z), dims["maximum_height"]
+    if (not all(type(t) in (float, int) and math.isfinite(t) and t > 0
+                for t in (xmin, xmax, ymin, ymax, zmin, zmax))
+            or native_xy != (x, y) or z != dims["height"]
+            or not (xmin <= x <= xmax and ymin <= y <= ymax and zmin <= z <= zmax)):
+        raise ValueError("Check SOT-23 span, length and drawing height against limits")
+
+
 def build(draft, recipes):
     base = {"id", "model", "bounds_mm", "page", "marking"}
+    if "camera_direction" in draft and draft.get("id", "").startswith("electronic_capacitor_"):
+        base.add("camera_direction")
     if set(draft) not in (base | {"template"}, base | {"reviewed_step_sha256"},
                           base | {"reviewed_step_sha256", "native_height_mm"}):
         raise ValueError("Supply id, model, bounds_mm, page, marking and either template or reviewed_step_sha256")
@@ -229,6 +245,13 @@ def build(draft, recipes):
         raise ValueError("Check the target category and footprint")
     tantalum = capacitor and part.get("taxonomy_4") == "tantalum"
     radial = capacitor and footprint.startswith("Capacitor_THT:")
+    if "camera_direction" in draft:
+        if not radial or "template" not in draft or draft["camera_direction"] is None:
+            raise ValueError("Only radial sleeve drafts can specify a camera direction")
+        from kicad_agents.display_render_studio import studio_for_recipe
+        camera = studio_for_recipe({}, draft)
+        if camera is None:
+            raise ValueError("Invalid radial camera direction")
     chip = capacitor and part.get("taxonomy_3") == "0402"
     can = capacitor and not (tantalum or radial or chip)
     family = ("axial_resistor" if axial else "radial_aluminum_capacitor" if radial else "tantalum_capacitor" if tantalum else "aluminum_capacitor" if can
@@ -375,10 +398,7 @@ def build(draft, recipes):
                 or any(abs(dims[k] - v) > .001 for k, v in zip(("length", "width", "height"), (x, y, z)))):
             raise ValueError("Check tantalum length, width and height")
     elif mosfet:
-        # The reviewed SOT-23 STEP uses the maximum span and body length.
-        if ((sx, sy) != (x, y) or x != dims["overall_width_across_leads_max"]
-                or y != dims["body_length_max"] or z != dims["height"] or z > dims["maximum_height"]):
-            raise ValueError("Check SOT-23 maximum span, length and drawing height")
+        check_sot23_bounds(dims, (sx, sy), (x, y, z))
     elif (abs(sx - x) > .001 or abs(sy - y) > .001 or z > dims.get("maximum_height", z) + .001
             or abs(z - dims.get("height", z)) > .001
             or abs(x - dims.get("overall_width_across_leads", x)) > .001
@@ -443,6 +463,8 @@ def build(draft, recipes):
             result["disable_bump_for"] = list(donor["disable_bump_for"])
     elif radial:
         result["package"] = f"radial_{diameter:g}x{dims['height']:g}_pitch{pitch:g}".replace(".", "_")
+        if "camera_direction" in draft:
+            result["camera_direction"] = camera["camera_direction"]
     elif can:
         result["package"] = footprint.split(":")[1]
         result["disable_bump_for"] = ["coating"]

@@ -1,0 +1,170 @@
+category: ic
+category_name: IC
+datasheet_note: Sensirion SCD4x Version 1.7 April 2025. SCD41 range p. 1, power and
+  pin map pp. 4–5, package and land drawing p. 24, reflow and laser marking p. 26,
+  order p. 27.
+datasheet_url: https://sensirion.com/media/documents/48C4B7FB/67FE0194/CD_DS_SCD4x_Datasheet_D1.pdf
+dimensions_mm:
+  exposed_pad_length: 4.8
+  exposed_pad_width: 4.8
+  height: 6.3
+  lead_pitch: 1.25
+  length: 10.1
+  maximum_height: 6.8
+  width: 10.1
+distributors: []
+drawing_handoff:
+  assembly: Confirm 3.3 V peak current and ripple, SDA/SCL pull-ups, airflow, thermal
+    clearance and stencil. Reflow once only, peak at most 245 °C for 30 s. Keep membrane
+    dry and in place. Do not wash.
+  board_evidence: Adafruit SCD-41 X1. 1.25 mm pitch 20 terminals and 4.8 mm square
+    P$1 ground matching EP21. VDD7 and VDDH19 share N$3, 6/20 GND, 9 SCL and 10 SDA,
+    remaining pads open. Native symbol omits DNC contacts, custom symbol exposes each
+    pad explicitly.
+  dimensions: 10.1 ±0.3 mm square LGA. Nominal height 6.3 mm from 5.5 ±0.3 cap plus
+    0.8 ±0.2 substrate, worst-case stack 6.8. Twenty lands at 1.25 pitch plus four
+    ground sublands over pad 21.
+  land_pattern: KiCad SCD4x 1.90 × 0.85 mm leads at 4.15 mm offset and 4.80 mm centre
+    pad. Rev. 1.7 example 1.50 × 0.80 at 4.00 offset. Review paste openings and keep
+    Ø0.60 mm around thermal relief free of solder and flux per Fig. 4. At (+2.94,+2.94)
+    nominal radial clearance to rounded paste apertures 10 and 11 is only about 0.012
+    mm. Check stencil tolerance and flux spread or relieve the apertures.
+  marking: Fig. 6 shows SCD41 laser marked on cap sidewall. Model includes only that
+    fixed text as separate side geometry. Do not apply top text or synthesize the
+    serial matrix.
+  model_reference: SCD4x Fig. 3 top view with notched white membrane. Nominal envelope.
+    Cap curves, wall chosen for SCD41 legend and colours illustrative.
+  orientation: Top view p. 5. Membrane notch and substrate dot indicate pin 1, upper
+    left. Pin 7 and pin 19 must share a rail. Route GND to 6, 20 and 21. DNC lands
+    must be soldered and isolated.
+  package_reference: Sensirion SCD4x Version 1.7 April 2025. SCD41 range p. 1, power
+    and pin map pp. 4–5, package and land drawing p. 24, reflow and laser marking
+    p. 26, order p. 27.
+electrical:
+  article_number: 3.000.961
+  co2_range: 400 to 5000 ppm specified accuracy range
+  interface: I²C, single-shot and periodic modes
+  peak_current: 205 mA maximum at 3.3 V
+  ripple: 30 mV peak-to-peak maximum unloaded
+  supply_voltage: 2.4 to 5.5 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Sensor:Sensirion_SCD4x-1EP_10.1x10.1mm_P1.25mm_EP4.8x4.8mm
+  symbol: OOMP_Custom:electronic_ic_sensor_gas_carbon_dioxide_lga_20_ep_sensirion_scd41_d_r2
+lcsc_search: SCD41-D-R2
+manufacturer: Sensirion
+manufacturers:
+- manufacturer: Sensirion
+  part_number: SCD41-D-R2
+name_proper: Sensirion SCD41-D-R2 photoacoustic CO₂ sensor with humidity and temperature,
+  LGA-20
+name_readable: Sensirion SCD41-D-R2 photoacoustic CO₂ sensor with humidity and temperature,
+  LGA-20
+name_readable_override: Sensirion SCD41-D-R2 photoacoustic CO₂ sensor with humidity
+  and temperature, LGA-20
+name_short: Sensirion SCD41-D-R2 photoacoustic CO₂ sensor with humidity and temperature,
+  LGA-20
+part_number_manufacturer: SCD41-D-R2
+pins:
+  pin_1:
+    name: DNC
+    number: '1'
+    type: no_connect
+  pin_10:
+    name: SDA
+    number: '10'
+    type: bidirectional
+  pin_11:
+    name: DNC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: DNC
+    number: '12'
+    type: no_connect
+  pin_13:
+    name: DNC
+    number: '13'
+    type: no_connect
+  pin_14:
+    name: DNC
+    number: '14'
+    type: no_connect
+  pin_15:
+    name: DNC
+    number: '15'
+    type: no_connect
+  pin_16:
+    name: DNC
+    number: '16'
+    type: no_connect
+  pin_17:
+    name: DNC
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: DNC
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: VDDH
+    number: '19'
+    type: power_in
+  pin_2:
+    name: DNC
+    number: '2'
+    type: no_connect
+  pin_20:
+    name: GND
+    number: '20'
+    type: power_in
+  pin_21:
+    name: EP_GND
+    number: '21'
+    type: power_in
+  pin_3:
+    name: DNC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: DNC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: DNC
+    number: '5'
+    type: no_connect
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+  pin_7:
+    name: VDD
+    number: '7'
+    type: power_in
+  pin_8:
+    name: DNC
+    number: '8'
+    type: no_connect
+  pin_9:
+    name: SCL
+    number: '9'
+    type: input
+product_url: https://sensirion.com/products/catalog/SCD41
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sensirion
+taxonomy_15: scd41_d_r2
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: gas_carbon_dioxide
+taxonomy_5: lga_20_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_gas_carbon_dioxide_lga_20_ep_sensirion_scd41_d_r2/working.yaml

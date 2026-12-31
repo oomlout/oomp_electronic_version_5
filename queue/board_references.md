@@ -1,5 +1,10 @@
 # Board reference review
 
+All 1,100 ranks have been reviewed. **1,056 have an order selection and 44 remain board references.** An order selection identifies a catalogue part. The placement record and assembly notes specify any remaining checks before fitting it.
+
+- [Ranks 996–1100](reference_review/996_1100.md) covers the four interfaces matched to named orders, six other reused parts and 13 open interfaces. Check the reversed connector numbering and stencil restrictions before assembly.
+- [Ranks 360–986](reference_review/README.md) covers 31 board references and 74 placements, including the proposed SAM-M8Q lands, missing supplier drawings and electrical exclusions.
+
 The original 24 queue entries cover 70 placements. Each part name opens its catalogue definition. All lengths are in millimetres. The dimensions in the source board records take precedence over the display models. Neither table grants assembly approval.
 
 ## Named candidates

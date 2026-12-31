@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_display_led_matrix_8_x_8_pixel_red_row_cathode_16_pin_lucky_light_kwm_20882cvb](electronic_display_led_matrix_8_x_8_pixel_red_row_cathode_16_pin_lucky_light_kwm_20882cvb.kicad_mod)
+
+Source: `OOMP_Custom:electronic_display_led_matrix_8_x_8_pixel_red_row_cathode_16_pin_lucky_light_kwm_20882cvb`. [License](../LICENSE.md).

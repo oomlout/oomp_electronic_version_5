@@ -1,0 +1,88 @@
+id: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+evidence: Worldsemi WS2811F V2.5. PDF p. 2 pinout, p. 3 electrical limits, p. 4 timing, pp. 5–6 supply examples,
+  p. 6 package, p. 7 FSOP8 revision history. Product lists FSOP8 (23-8). Original Neo RGB STEMMA lands 0.35
+  × 1.02 on 2.00 row spacing and 0.80 pitch. Foot length nominal 0.4. Outer copper ±1.51 vs nominal lead tips
+  ±1.425. Review margins with assembler. KiCad SOT-23-8 at 0.65 pitch is incompatible.
+symbol:
+  reference: U
+  left:
+  - - '1'
+    - OUTR
+    - output
+  - - '2'
+    - OUTG
+    - output
+  - - '3'
+    - OUTB
+    - output
+  - - '4'
+    - GND
+    - power_in
+  right:
+  - - '8'
+    - VDD
+    - power_in
+  - - '7'
+    - NC
+    - no_connect
+  - - '6'
+    - DIN
+    - input
+  - - '5'
+    - DO
+    - output
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 3.25
+  - 1.65
+  margin: 0.25
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -1.25
+    - 0.54
+    - 0.2
+  pads:
+  - - 1
+    - -1.2
+    - 1
+    - 0.35
+    - 1.02
+  - - 2
+    - -0.4
+    - 1
+    - 0.35
+    - 1.02
+  - - 3
+    - 0.4
+    - 1
+    - 0.35
+    - 1.02
+  - - 4
+    - 1.2
+    - 1
+    - 0.35
+    - 1.02
+  - - 5
+    - 1.2
+    - -1
+    - 0.35
+    - 1.02
+  - - 6
+    - 0.4
+    - -1
+    - 0.35
+    - 1.02
+  - - 7
+    - -0.4
+    - -1
+    - 0.35
+    - 1.02
+  - - 8
+    - -1.2
+    - -1
+    - 0.35
+    - 1.02

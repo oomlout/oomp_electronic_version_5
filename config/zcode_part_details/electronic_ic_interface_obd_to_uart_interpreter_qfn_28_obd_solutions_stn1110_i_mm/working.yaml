@@ -1,0 +1,168 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: obd_to_uart_interpreter
+taxonomy_5: qfn_28
+taxonomy_14: obd_solutions
+taxonomy_15: stn1110_i_mm
+name_readable_override: OBD Solutions STN1110-I/MM multiprotocol OBD to UART interpreter, QFN-S 28
+manufacturer: OBD Solutions
+part_number_manufacturer: STN1110-I/MM
+product_url: https://jlcpcb.com/partdetail/JLCPCBAssembly-STN1110_IMM/C9900114113
+datasheet_url: https://www.scantool.net/scantool/downloads/313/stn1110_ds_f.pdf
+datasheet_note: OBD Solutions STN1110DSG via official ScanTool download linked by https://www.obdsol.com/solutions/chips/stn1110/.
+  Pinout pp. 5–9, supplies p. 23, package and PCB pp. 29–30, order p. 31. Document revision G despite filename.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_interface_obd_to_uart_interpreter_qfn_28_obd_solutions_stn1110_i_mm
+  machine_solder: OOMP_Custom:electronic_ic_interface_obd_to_uart_interpreter_qfn_28_obd_solutions_stn1110_i_mm
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: ~{VPW_RX}/GP1
+    type: input
+  pin_2:
+    number: '2'
+    name: PWM_RX/GP0
+    type: input
+  pin_3:
+    number: '3'
+    name: J1850_BUS+_TX/GP2
+    type: output
+  pin_4:
+    number: '4'
+    name: ~{J1850_BUS-_TX}/GP3
+    type: output
+  pin_5:
+    number: '5'
+    name: VSS
+    type: power_in
+  pin_6:
+    number: '6'
+    name: OSC1
+    type: input
+  pin_7:
+    number: '7'
+    name: OSC2
+    type: output
+  pin_8:
+    number: '8'
+    name: ~{ISO_RX}/GP5
+    type: input
+  pin_9:
+    number: '9'
+    name: ~{SLEEP}/GP18
+    type: input
+  pin_10:
+    number: '10'
+    name: VDD
+    type: power_in
+  pin_11:
+    number: '11'
+    name: CAN_RX/GP8
+    type: input
+  pin_12:
+    number: '12'
+    name: CAN_TX/GP9
+    type: open_collector
+  pin_13:
+    number: '13'
+    name: UART_RX
+    type: input
+  pin_14:
+    number: '14'
+    name: UART_TX
+    type: open_collector
+  pin_15:
+    number: '15'
+    name: ~{PWR_CTRL}/GP19
+    type: open_collector
+  pin_16:
+    number: '16'
+    name: VSS
+    type: power_in
+  pin_17:
+    number: '17'
+    name: VCAP
+    type: passive
+  pin_18:
+    number: '18'
+    name: ~{OBD_TX_LED}/~{RST_NVM}/GP22
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: ~{OBD_RX_LED}/~{INT}/GP23
+    type: open_collector
+  pin_20:
+    number: '20'
+    name: ~{UART_TX_LED}/GP24
+    type: output
+  pin_21:
+    number: '21'
+    name: ~{UART_RX_LED}/GP25
+    type: output
+  pin_22:
+    number: '22'
+    name: ~{ISO_K_TX}/GP6
+    type: output
+  pin_23:
+    number: '23'
+    name: ~{ISO_L_TX}/GP7
+    type: output
+  pin_24:
+    number: '24'
+    name: AVSS
+    type: power_in
+  pin_25:
+    number: '25'
+    name: AVDD
+    type: power_in
+  pin_26:
+    number: '26'
+    name: ~{RESET}
+    type: input
+  pin_27:
+    number: '27'
+    name: ANALOG_IN
+    type: input
+  pin_28:
+    number: '28'
+    name: PWM/~{VPW}/GP4
+    type: output
+  pin_29:
+    number: '29'
+    name: VSS
+    type: passive
+dimensions_mm:
+  length: 6.0
+  width: 6.0
+  height: 0.9
+  pitch: 0.65
+  exposed_pad: 3.7
+  terminal_width: 0.38
+  terminal_length: 0.4
+electrical:
+  supply: VDD 3.0–3.6 V, AVDD within 0.3 V of VDD and 3.0–3.6 V.
+  operating_temperature: −40 to +85 °C
+  interface: ELM327-compatible UART and external OBD transceiver interfaces. 16 MHz crystal.
+  power: VCAP to ground with 4.7–10 µF, 16 V ceramic or tantalum, ESR below 5 Ω per p. 10.
+    Verify C4 rating and the recommended trace length of at most 6 mm. Keep VCAP separate from VDD.
+  outputs: CAN_TX, UART_TX, PWR_CTRL and OBD LEDs are open drain. Pin 18 doubles as RST_NVM input. Use pull-ups as specified.
+drawing_handoff:
+  package_reference: STN1110-I/MM QFN-S. Table 1 QFN-S pin column. Pin 12 CAN_TX/GP9 per p. 6, p. 5 drawing duplicates
+    GP8. Pad 29 represents isolated thermal PAD, connect externally to VSS per p. 5.
+  dimensions: 6.00 mm square, 0.90 ±0.10 mm high, 0.65 mm pitch. Exposed metal nominal 3.70 mm square with limits 3.65–4.70
+    mm.
+  orientation: Pin 1 upper left per p. 5, increase down left. Package drawing p. 29 is rotated 180° from this pinout.
+  marking: P. 29 permits a variable visual index. Illustrate the index only. P. 5 is a schematic pinout and does not
+    establish the physical top legend.
+  model_reference: P. 29 C04-124B nominal package. Tip radii, edge finish and index recess illustrative.
+  land_pattern: P. 30 C04-2124. Pads 0.85 × 0.40 mm on 0.65 mm pitch with 6.00 mm opposing centres. Centre 3.70 mm square
+    chosen for nominal paddle within 4.70 mm maximum. Nine 1 mm square paste windows provide 65.74% coverage, process
+    review required.
+  board_evidence: Rank 1005. SparkFun OBD-II UART IC1 SCANTOOL original EAGLE device explicitly names STN1110-QFN. UART
+    13/14, CAN 11/12, 3.3 V 10/25, VCAP 17 and HOST_PRESENT 9. All 28 pad centres agree with p. 30. Original 0.35 mm
+    lands and grounded EXP 1 mm square differ from proposed lands.
+  assembly: Hold assembly. Review thermal paddle, stencil, 16 MHz oscillator, VCAP, CAN and UART pull-ups, input protection,
+    firmware pin remapping and HOST_PRESENT sleep behavior.
+part_number_jlcpcb: C9900114113
+procurement_notes: Tube SKU 365121. Legacy part. Manufacturer recommends STN2100 for new designs. No substitution approved.

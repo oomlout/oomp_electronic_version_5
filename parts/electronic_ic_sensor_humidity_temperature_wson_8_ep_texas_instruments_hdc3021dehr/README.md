@@ -11,7 +11,7 @@ Find this part by its short code **`6V679`** or the three words **quiz rice drip
 
 ## Drawing and model handoff
 
-- **assembly** — Strap both address inputs. Treat ALERT as push-pull. TI p. 4 permits an unsoldered EP, a floating land (preferred) or ground. Compare isolated paste and thermal path. Keep sensing surface free of flux and contaminants. Remove temporary tape after assembly before use.
+- **assembly** — Strap both address inputs. X1.6 goes only to JP1.5. Connect unused nRESET to VDD per TI p. 4. Treat ALERT as push-pull. TI p. 4 permits an unsoldered EP, a floating land (preferred) or ground. Compare isolated paste and thermal path. Keep sensing surface free of flux and contaminants. Remove temporary tape after assembly before use.
 - **board evidence** — Adafruit HDC3021 X1 WSON8 has HDC302X value. SDA, ADDR, ALERT, SCL, VCC, RESET, ADDR1, GND in manufacturer order. Original centre PAD isolated 1.0 &#x00D7; 1.9 mm, narrower than TI. Title selects peelable HDC3021 option.
 - **dimensions** — DEH 2.5 &#x00B1;0.1 mm square, 0.7&#x2013;0.8 mm high after removing cover. Allow 1.04 mm maximum height with tape and room for removal tab.
 - **land pattern** — DEH example pp. 45&#x2013;46 outer 0.60 &#x00D7; 0.25 mm lands at 2.30 mm row spacing. Exposed copper 1.20 &#x00D7; 1.90 with centred 1.13 &#x00D7; 1.71 paste window, nominal 85%. Stencil caption says pad 7 but both drawings identify centre as 9.

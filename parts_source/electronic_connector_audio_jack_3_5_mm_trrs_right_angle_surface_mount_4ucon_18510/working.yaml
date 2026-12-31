@@ -1,0 +1,103 @@
+category: connector
+category_name: Connector
+datasheet_note: 4UCON 18510 B2, 439NH24801, 24 August 2023, sheet 1. Use the rightmost
+  circuit, without shunts 5 and 6.
+datasheet_url: http://www.4uconnector.com/online/object/4udrawing/18510.pdf
+dimensions_mm:
+  axis_height: 2
+  body_height: 4.1
+  body_length: 12
+  body_width: 6.2
+  bore_diameter: 3.6
+  bushing_diameter: 5
+  bushing_length: 2
+  height: 5
+  length: 14
+  locator_diameter: 1.2
+  locator_height: 0.5
+  width: 9.1
+distributors: []
+drawing_handoff:
+  assembly: Hold substitution. Use physical land numbers, not the misleading EAGLE
+    TIP name mapped to sleeve 1. Check channel routing, plug standard, actual collar
+    clearance and 1.30 versus recommended 1.50 locator drill.
+  board_evidence: Rank 52. All eight Adafruit original 4UCONN_18510 packages match
+    the four X positions, with Ø1.30 locator and narrower contact spans. Brain Craft
+    HEADPHONE0 is HEADPHONE in EAGLE. FONA ties 2/3 to HP+ with 1 microphone and 4
+    return. Music Maker leaves 4 open. NeoTrellis uses 1 MIC_IN and 4 AGND. Brain
+    Craft grounds both 1 and 4.
+  dimensions: 12 ±0.3 × 6.2 ±0.3 × 4.1 ±0.3 mm housing. Ø5 collar projects 2 ±0.2.
+    Ø3.6 ±0.05 opening. Axis 2 ±0.2 above PCB. Ø1.2 ±0.1 post 0.50 ±0.2 high. Terminal
+    span 9.1 ±0.5.
+  land_pattern: Component side. Origin at PCB edge on jack axis. +X inward, +Y down.
+    9.8 outer span gives centres Y +3.65 for S and R1, −3.65 for T, −3.20 for R2.
+    Ø1.50 NPTH at (10.50, 0). Omit family pads 5/6. Check plug and collar clearance
+    at edge, including 3.30 × 1.20 central edge detail.
+  marking: No verified fixed text on the black PA10T housing. Omit text. Do not copy
+    drawing callouts.
+  model_reference: B2 sheet 1. Nominal body, bushing, bore, locator and four contact
+    exits. Contact forms, recesses and internal bore depth illustrative.
+  orientation: Mouth at left. Sleeve S = 1, tip T = 2, ring next to tip R1 = 3 and
+    ring next to sleeve R2 = 4. Recommended plug M/G/R/L from sleeve to tip. No detect
+    switch.
+  package_reference: 4UCON 18510 B2, 439NH24801, 24 August 2023, sheet 1. Use the
+    rightmost circuit, without shunts 5 and 6.
+electrical:
+  contact_resistance: 30 mΩ maximum initially, 50 mΩ maximum after test
+  insertion_extraction: 3–30 N
+  insulation: 100 MΩ minimum at DC 500 V
+  operating_temperature: −20 to +70 °C
+  rating: DC 30 V, 0.5 A
+  withstand: AC 500 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_audio_jack_3_5_mm_trrs_right_angle_surface_mount_4ucon_18510
+  symbol: Connector_Audio:AudioJack4
+lcsc_search: '18510'
+manufacturer: 4UCON
+manufacturers:
+- manufacturer: 4UCON
+  part_number: '18510'
+name_proper: 4UCON 18510 unswitched 3.5 mm TRRS right-angle surface-mount jack
+name_readable: 4UCON 18510 unswitched 3.5 mm TRRS right-angle surface-mount jack
+name_readable_override: 4UCON 18510 unswitched 3.5 mm TRRS right-angle surface-mount
+  jack
+name_short: 4UCON 18510 unswitched 3.5 mm TRRS right-angle surface-mount jack
+part_number_manufacturer: '18510'
+pins:
+  pin_R1:
+    name: First_ring_3
+    number: R1
+    type: passive
+  pin_R2:
+    name: Second_ring_4
+    number: R2
+    type: passive
+  pin_S:
+    name: Sleeve_1
+    number: S
+    type: passive
+  pin_T:
+    name: Tip_2
+    number: T
+    type: passive
+procurement_notes: Original manufacturer drawing verified. The current 4UCON keyword
+  search returns zero matches. Verify availability before ordering.
+product_url: http://www.4uconnector.com/online/SearchPro.asp?FormName=ProSearch&FormAction=search&s_GroupNo=&sample=0&s_keyword=18510
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: 4ucon
+taxonomy_15: '18510'
+taxonomy_2: connector
+taxonomy_3: audio_jack
+taxonomy_4: 3_5_mm
+taxonomy_5: trrs
+taxonomy_6: right_angle
+taxonomy_7: surface_mount
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_audio_jack_3_5_mm_trrs_right_angle_surface_mount_4ucon_18510/working.yaml

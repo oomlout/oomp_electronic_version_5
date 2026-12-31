@@ -1,0 +1,209 @@
+category: ic
+category_name: IC
+datasheet_note: Linear Technology LT3754 3754fc. Order, pinout and marking p. 2, operating
+  conditions p. 3, pin functions pp. 8–9, UH outline p. 28.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/3754fc.pdf
+dimensions_mm:
+  exposed_pad_length: 3.45
+  exposed_pad_width: 3.45
+  height: 0.77
+  lead_pitch: 0.5
+  length: 5
+  maximum_height: 0.8
+  width: 5
+distributors: []
+drawing_handoff:
+  assembly: Verify CTRL open-state operation, FAULT pull-up, switching current, OVP
+    and thermal derating. Check LED strings and EP grounding. Confirm E grade over
+    the required temperature range.
+  board_evidence: Adafruit Qualia Driver U1 LT3754 QFN32_5MM. All 33 positions agree.
+    Channels 7/8 and 15/16 at 20V follow p. 8 unused-channel instructions. SYNC grounded.
+    CTRL 29 open in board netlist. EP33 grounded.
+  dimensions: UH nominal 5 × 5 mm body, 0.75 ±0.05 mm height. KiCad model is 0.77
+    mm. Exposed ground pad 3.45 ±0.10 mm square.
+  land_pattern: UH p. 28 shows 0.73 × 0.25 mm lands at 0.50 mm pitch with a 3.45 mm
+    square exposed pad. Source 0.80 × 0.25 mm on 5.00 mm centres and 3.50 mm square
+    ground copper.
+  marking: LT3754 order table p. 2 mark 3754. Leave secondary grade and production
+    codes off. Illustrative lettering.
+  model_reference: KiCad QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm. Nominal display shape
+    with schematic mould details. Typography and placement illustrative.
+  orientation: Pin 1 LED1 upper left. EP33 GND must be soldered. Pins 1–8 and 17–24
+    sink string currents. VOUT monitors the externally boosted node.
+  package_reference: Linear Technology LT3754 3754fc. Order, pinout and marking p.
+    2, operating conditions p. 3, pin functions pp. 8–9, UH outline p. 28.
+electrical:
+  channel_current: 10 to 50 mA per LED string
+  string_voltage: Up to 45 V
+  supply_voltage: 6 to 40 V with separate INTVCC, 4.5 to 13 V with VIN and INTVCC
+    shorted
+  switching_frequency: 100 kHz to 1 MHz
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm
+  symbol: OOMP_Custom:electronic_ic_driver_led_boost_16_channel_qfn_32_ep_analog_devices_lt3754euh_pbf
+lcsc_search: LT3754EUH#PBF
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: LT3754EUH#PBF
+name_proper: Analog Devices LT3754EUH#PBF 16-channel LED driver with boost controller,
+  QFN-32
+name_readable: Analog Devices LT3754EUH#PBF 16-channel LED driver with boost controller,
+  QFN-32
+name_readable_override: Analog Devices LT3754EUH#PBF 16-channel LED driver with boost
+  controller, QFN-32
+name_short: Analog Devices LT3754EUH#PBF 16-channel LED driver with boost controller,
+  QFN-32
+part_number_manufacturer: LT3754EUH#PBF
+pins:
+  pin_1:
+    name: LED1
+    number: '1'
+    type: open_collector
+  pin_10:
+    name: GATE
+    number: '10'
+    type: output
+  pin_11:
+    name: INTVCC
+    number: '11'
+    type: power_out
+  pin_12:
+    name: VIN
+    number: '12'
+    type: power_in
+  pin_13:
+    name: SHDN/UVLO
+    number: '13'
+    type: input
+  pin_14:
+    name: nFAULT
+    number: '14'
+    type: open_collector
+  pin_15:
+    name: SYNC
+    number: '15'
+    type: input
+  pin_16:
+    name: VOUT
+    number: '16'
+    type: input
+  pin_17:
+    name: LED9
+    number: '17'
+    type: open_collector
+  pin_18:
+    name: LED10
+    number: '18'
+    type: open_collector
+  pin_19:
+    name: LED11
+    number: '19'
+    type: open_collector
+  pin_2:
+    name: LED2
+    number: '2'
+    type: open_collector
+  pin_20:
+    name: LED12
+    number: '20'
+    type: open_collector
+  pin_21:
+    name: LED13
+    number: '21'
+    type: open_collector
+  pin_22:
+    name: LED14
+    number: '22'
+    type: open_collector
+  pin_23:
+    name: LED15
+    number: '23'
+    type: open_collector
+  pin_24:
+    name: LED16
+    number: '24'
+    type: open_collector
+  pin_25:
+    name: RT
+    number: '25'
+    type: passive
+  pin_26:
+    name: VC
+    number: '26'
+    type: output
+  pin_27:
+    name: PWM
+    number: '27'
+    type: input
+  pin_28:
+    name: OVPSET
+    number: '28'
+    type: input
+  pin_29:
+    name: CTRL
+    number: '29'
+    type: input
+  pin_3:
+    name: LED3
+    number: '3'
+    type: open_collector
+  pin_30:
+    name: TSET
+    number: '30'
+    type: input
+  pin_31:
+    name: VREF
+    number: '31'
+    type: power_out
+  pin_32:
+    name: ISET
+    number: '32'
+    type: passive
+  pin_33:
+    name: GND
+    number: '33'
+    type: power_in
+  pin_4:
+    name: LED4
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: LED5
+    number: '5'
+    type: open_collector
+  pin_6:
+    name: LED6
+    number: '6'
+    type: open_collector
+  pin_7:
+    name: LED7
+    number: '7'
+    type: open_collector
+  pin_8:
+    name: LED8
+    number: '8'
+    type: open_collector
+  pin_9:
+    name: SENSE
+    number: '9'
+    type: input
+product_url: https://www.analog.com/en/products/lt3754.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: lt3754euh_pbf
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: led_boost_16_channel
+taxonomy_5: qfn_32_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_led_boost_16_channel_qfn_32_ep_analog_devices_lt3754euh_pbf/working.yaml

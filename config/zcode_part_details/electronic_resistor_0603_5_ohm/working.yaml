@@ -1,0 +1,51 @@
+taxonomy_2: resistor
+taxonomy_3: '0603'
+taxonomy_4: 5_ohm
+manufacturer: Stackpole Electronics
+part_number_manufacturer: CSRT0603FT5R00
+product_url: https://www.digikey.co.uk/en/products/detail/stackpole-electronics-inc/CSRT0603FT5R00/16204542
+datasheet_url: https://www.seielect.com/catalog/SEI-CSRT.pdf
+datasheet_note: Stackpole CSRT rev 2026-10-21 pp. 1, 2, 4 and 8. 0603 standard thin film, F tolerance, T paper
+  tape, 5R00 is 5 Ω.
+procurement_notes: DigiKey lists CSRT0603FT5R00 explicitly. Value outside the preferred E24 series in the ordering
+  guide. Confirm availability for production. Avoid milliohm alternatives.
+dimensions_mm:
+  length: 1.6
+  width: 0.8
+  height: 0.45
+  maximum_height: 0.55
+electrical:
+  resistance_tolerance: ±1%
+  power_rating: 0.4 W at 70 °C
+  temperature_coefficient: ±50 ppm/°C
+  resistance: 5 Ω
+pins:
+  pin_1:
+    number: '1'
+    name: Terminal 1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Terminal 2
+    type: passive
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_0603_1608Metric
+  hand_solder: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+drawing_handoff:
+  marking: P. 2 shows R470 as an example only. Omit print until the 5 Ω marking is documented.
+  marking_source: datsheet.pdf p. 2
+  package_reference: Stackpole Electronics CSRT0603FT5R00 imperial 0603
+  dimensions: 1.60 × 0.80 × 0.45 mm, each ±0.10 mm.
+  terminals: Nonpolar matte tin over nickel. Top 0.25 ±0.15 mm and bottom 0.30 ±0.15 mm.
+  land_pattern: Page 4. Gap 0.80, overall 2.40, pad width 1.00 mm. Check against standard KiCad 0603 before
+    layout.
+  board_evidence: Both R2 sites are 0603-NO at R90, 1.075 × 1.00 mm pads on 1.70 centres. One connects DVDD
+    to N$3 and the other VCC to AVDD.
+  assembly: Verify the 0.625 mm board gap, rail drop, inrush and dissipated power for both designs.
+  orientation: Two passive ends. Either orientation is electrically equivalent.
+  model_reference: KiCad Resistor_SMD:R_0603_1608Metric. Display height 0.45 mm. Finish and termination relief
+    are illustrative.
+diagram_evidence: Stackpole CSRT rev 2026-10-21 pp. 1, 2, 4 and 8. 0603 standard thin film, F tolerance, T
+  paper tape, 5R00 is 5 Ω. Nonpolar matte tin over nickel. Top 0.25 ±0.15 mm and bottom 0.30 ±0.15 mm. Page
+  4. Gap 0.80, overall 2.40, pad width 1.00 mm. Check against standard KiCad 0603 before layout.

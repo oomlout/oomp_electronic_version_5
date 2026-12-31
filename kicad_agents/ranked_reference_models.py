@@ -386,6 +386,231 @@ SPECS = {
 }
 
 
+
+def ref_1030():
+    # Adafruit's FPC1441609 sheet pp. 3-4. Unfolded tail, viewer on LCD side.
+    # Positions of the display inset, support holes and flex shoulders estimated.
+    yield "ceramic", box(32.20, 38.20, 2.51, r=.28)
+    yield "coating", box(28.90, 33.50, .41, y=1.20, z=2.51, r=.08)
+    yield "glass", box(26.40, 26.50, .09, y=3.00, z=2.92, r=.10)
+    # Provide an offset neck and two pierced tabs as on the flex drawing.
+    tail = box(27.92, 7.00, .14, y=-26.53, z=.22, r=.72)
+    tail = tail.union(box(21.85, 4.36, .14, x=-3.035, y=-21.18, z=.22, r=.28))
+    for x in (-13.15, 13.15):
+        tail = tail.cut(cylinder(.47, .24, x=x, y=-27.75, z=.17))
+    yield "flex", tail
+    for i in range(16):
+        yield "gold", box(.40, 1.78, .021, 6-.8*i, -29.09, .36, r=.025)
+
+
+SPECS[1030] = (ref_1030, [32.20, 49.13, 3.01])
+
+
+def ref_1066():
+    # SparkFun TCT40-16-T-R p. 1. Nominal full lead length before trim.
+    # Keep the rim split at the four tangents for exact tessellated bounds.
+    rim = cylinder(8, 12, inner=7.15).edges(">Z").fillet(.27).edges("<Z").fillet(.18)
+    for x in (-4, 4):
+        for y in (-4, 4):
+            yield "termination", rim.intersect(box(8, 8, 13, x, y))
+    yield "coating", cylinder(7.15, 9.74)
+    yield "coating", cylinder(7.15, 1.31, z=9.74, inner=6.65)
+    yield "termination", cylinder(7.15, .63, z=11.05, inner=6.65)
+    yield "termination", cylinder(2.3, .69, z=9.74).edges(">Z").fillet(.54)
+    for i in range(-14, 15):
+        span = 2*(6.69**2 - (.46*i)**2)**.5
+        yield "coating", box(span, .09, .09, y=.46*i, z=11.14)
+        yield "coating", box(.09, span, .09, x=.46*i, z=11.23)
+    for x in (-5, 5):
+        yield "termination", cylinder(.5, 10, x, 0, -10).edges("<Z").chamfer(.07)
+
+
+SPECS[1066] = (ref_1066, [16, 16, 22])
+
+
+def ref_1067():
+    # SparkFun TCT40-16-T-R p. 1. Nominal full lead length before trim.
+    # Keep the rim split at the four tangents for exact tessellated bounds.
+    rim = cylinder(8, 12, inner=7.15).edges(">Z").fillet(.27).edges("<Z").fillet(.18)
+    for x in (-4, 4):
+        for y in (-4, 4):
+            yield "termination", rim.intersect(box(8, 8, 13, x, y))
+    yield "coating", cylinder(7.15, 9.74)
+    yield "coating", cylinder(7.15, 1.31, z=9.74, inner=6.65)
+    yield "termination", cylinder(7.15, .63, z=11.05, inner=6.65)
+    yield "termination", cylinder(2.3, .69, z=9.74).edges(">Z").fillet(.54)
+    for i in range(-14, 15):
+        span = 2*(6.69**2 - (.46*i)**2)**.5
+        yield "coating", box(span, .09, .09, y=.46*i, z=11.14)
+        yield "coating", box(.09, span, .09, x=.46*i, z=11.23)
+    for x in (-5, 5):
+        yield "termination", cylinder(.5, 10, x, 0, -10).edges("<Z").chamfer(.07)
+
+
+SPECS[1067] = (ref_1067, [16, 16, 22])
+
+
+
+def ref_1004():
+    # Adafruit 330, 2.8-inch commercial assembly. Housing dimensions are
+    # estimates from 330-03.jpg scaled against its 50 x 45 mm Microtouch PCB.
+    yield "ceramic", box(49, 69, 2.64, r=.61)
+    yield "coating", box(47.5, 65.5, .42, y=.55, z=2.64, r=.29)
+    yield "glass", box(42.67, 56.90, .14, y=1.35, z=3.06, r=.16)
+    # Contact order and tab widths illustrate the board interface only.
+    yield "flex", box(40.9, 9, .15, y=-39, z=.2, r=.24)
+    for i in range(37):
+        yield "gold", box(.6, 3, .025, i-18, -41.91, .35, r=.06)
+
+
+SPECS[1004] = (ref_1004, [49, 78, 3.2])
+
+
+
+def ref_1036():
+    yield "coating", box(35.56, 40.132, 2.88, r=.42)
+    yield "glass", box(27.94, 26.924, .12, y=-3.048, z=2.88, r=.21)
+    yield "flex", box(5.08, .5842, .15, x=8.001, y=20.3581, z=.65)
+    yield "coating", box(5.08, 5.08, 1.18, x=8.001, y=23.1902, z=.13, r=.16)
+    for side in (-1, 1):
+        for j in range(5):
+            yield "gold", box(1.6, .3, .13, 8.0264 + 2.567*side, 22.241+side*(-.004)+j*.5)
+
+
+SPECS[1036] = (ref_1036, [35.56, 45.7962, 3.])
+
+
+def ref_1000():
+    import cadquery as cq
+    yield "coating", box(30.8, 15.65, 12.5, y=-1.825, r=.54)
+    yield "termination", box(30.8, .35, 12.5, y=6.175, r=.1)
+    for x in (-12.5, 12.5):
+        yield "termination", cylinder(2.29, 4.8, x, 11.15, 6.25, 1.34, "XZ")
+        yield "termination", cylinder(1.4, 3, x, -5.08, -3, .65)
+    def shroud(inset):
+        w = 8.128-inset
+        h = 4.4-inset
+        points = [(-w, h), (w, h), (w-1.32, -h), (1.32-w, -h)]
+        return cq.Workplane("XZ", origin=(0, 12.587, 6.25)).polyline(points).close().extrude(6.237).edges("|Y").fillet(1)
+    yield "termination", shroud(0).cut(shroud(.31))
+    insert = shroud(.36)
+    for r in range(3):
+        for i in range(5):
+            x = 2.29*i - (5.46 if r == 1 else 4.32)
+            yield "termination", cylinder(.32, 3, x, 2.54*r-7.62, -3)
+            insert = insert.cut(cylinder(.52, 4, x, 12.8, 8.54-r*2.29, plane="XZ"))
+    yield "coating", insert
+
+
+SPECS[1000] = (ref_1000, [30.8, 22.237, 15.5])
+
+
+
+def ref_1006():
+    shell = box(21.4, 6.05, 3.1, y=3.6, r=.31)
+    yield "termination", shell.cut(box(20.7, 6.1, 2.64, y=3.6, z=.23, r=.24))
+    yield "coating", box(20.6, 1.2, 2.64, y=1.4, z=.23)
+    yield "coating", box(16, 4, .57, y=4, z=1.04, r=.12)
+    for i in range(30):
+        x = .5*i-7.25
+        yield "termination", box(.33, 1.75, .13, x)
+        yield "gold", box(.29, 3.85, .06, x, 3.925, 1.61)
+    for side in (-1, 1):
+        yield "termination", box(1.7, 2.05, .16, side*11.5, 2.475)
+        yield "coating", cylinder(.48, 1.15, side*6.25, 2.125, -1.15)
+        yield "termination", cylinder(.55, 1.15, side*10.825, 5.025, -1.15)
+
+
+SPECS[1006] = (ref_1006, [24.7, 7.5, 4.25])
+
+
+def ref_1016():
+    yield "coating", box(27, 13, 12, y=6.5, r=.51)
+    for x in (-7, 7):
+        yield "termination", cylinder(4.175, 8.2, x, 0, 6, 3.48, "XZ")
+        yield "ceramic" if x < 0 else "red_mask", cylinder(3.46, 8.1, x, 0, 6, 1.72, "XZ")
+        yield "termination", cylinder(1.69, 7.6, x, 0, 6, 1.44, "XZ")
+        yield "termination", box(1.75, .49, 3.5, x, 5.5, -3.5)
+        yield "termination", box(.79, .39, 3.5, x+4, 10.25, -3.5)
+
+
+SPECS[1016] = (ref_1016, [27, 21.2, 15.5])
+
+
+def ref_1015():
+    board = box(56, 65, 1.6, r=1.6)
+    for x, y in ((0, 30), (-17, -30), (17, -30)):
+        board = board.cut(cylinder(1.25, 2, x, y, -.2))
+    for x, ys in ((-23, (-19, -15, 17, 19)), (23, (-19, -7, 17, 19))):
+        for y in ys:
+            board = board.cut(cylinder(.6, 2, x, y, -.2))
+        for y in (16, 18, 20, *range(-20, -12 if x < 0 else -4, 2)):
+            for offset in (-2.15, 2.15):
+                yield "gold", box(2.7, .8, .035, x+offset, y, 1.6)
+    yield "pcb", board
+
+
+SPECS[1015] = (ref_1015, [56, 65, 1.635])
+
+
+def ref_1021():
+    pcb = box(40, 30, 1.6, y=3.4)
+    for x in (-18, 18):
+        pcb = pcb.union(box(4, 5.4, 1.6, x, -14.3))
+        for y in (-15, 15):
+            pcb = pcb.cut(cylinder(1, 2, x, y, -.2))
+    for i in range(8):
+        for y in (13.73, 16.27):
+            x = -7.62+i*2.54
+            pcb = pcb.cut(cylinder(.5, 2, x, y, -.2))
+            yield "gold", cylinder(.889, .035, x, y, 1.6, .5)
+    yield "pcb", pcb
+    yield "coating", box(36, 23.2, 7.2, z=1.6, r=.51)
+    yield "glass", box(30.4, 13.9, .3, z=8.8, r=.15)
+
+
+SPECS[1021] = (ref_1021, [40, 35.4, 9.1])
+
+
+def ref_1003():
+    yield "coating", box(6, 4.2, 1.45, x=.1, z=.17, r=.18)
+    yield "termination", box(5.9, 4.1, .23, x=.1, z=1.62, r=.18)
+    yield "ceramic", box(2.2, .8, 1.07, y=2.5, z=.34, r=.12)
+    for x in (-2.85, 3.05):
+        yield "termination", box(1.7, 3.4, .17, x, r=.07)
+
+
+SPECS[1003] = (ref_1003, [7.6, 5, 1.85])
+
+
+def ref_1020():
+    body = cylinder(4, 1.5, z=.28).intersect(box(7.2, 9, 2))
+    for x in (-2, 2):
+        yield "termination", body.intersect(box(4, 9, 2, x=x))
+    yield "ceramic", cylinder(3.56, .87, z=1.78)
+    yield "glass", cylinder(2.75, 2.75, z=2.65).edges(">Z").fillet(2.62)
+    for x in (-5, 5):
+        for y in (-1.5, 1.5):
+            yield "termination", box(4, 1.55, .28, x, y, r=.23)
+
+
+SPECS[1020] = (ref_1020, [14, 8, 5.4])
+
+
+def ref_1024():
+    shell = box(11.303, 7.366, 2.38, z=.17, r=.23).edges(">Z").chamfer(.19)
+    yield "coating", shell.cut(cylinder(.41, .25, -4.7, -2.74, 2.41))
+    for i in range(9):
+        for side in (-1, 1):
+            x = 1.27*i-5.08
+            foot = box(.43, .85, .19, x, side*4.775)
+            leg = foot.union(box(.43, .2, 1.15, x, side*4.35, .085))
+            yield "termination", leg.union(box(.43, .77, .19, x, side*4.065, 1.17))
+
+
+SPECS[1024] = (ref_1024, [11.303, 10.4, 2.55])
+
+
 def model(rank, key):
     func, bounds = SPECS[rank]
     folder = "parts_source" if key == SAM else "config/zcode_part_details"

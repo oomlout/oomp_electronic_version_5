@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_transmissive_optical_10_mm_gap_through_hole_sharp_gp1a57hrj00f](electronic_sensor_transmissive_optical_10_mm_gap_through_hole_sharp_gp1a57hrj00f.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_transmissive_optical_10_mm_gap_through_hole_sharp_gp1a57hrj00f`. [License](../LICENSE.md).

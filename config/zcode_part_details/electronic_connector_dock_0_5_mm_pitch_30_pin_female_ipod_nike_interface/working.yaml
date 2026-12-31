@@ -1,0 +1,181 @@
+taxonomy_2: connector
+taxonomy_3: dock
+taxonomy_4: 0_5_mm_pitch
+taxonomy_5: 30_pin
+taxonomy_6: female
+taxonomy_7: ipod_nike_interface
+name_readable_override: SparkFun Nike adapter 30-contact iPod dock socket interface (board reference)
+procurement_notes: Legacy source SKU DEV-08035. Cross-reference https://core-electronics.com.au/ipod-connector-female-smd.html.
+  Manufacturer order and mounting drawing still unverified. Hold assembly. Confirm socket drawing, keying,
+  peg sizes and solder-tab fit against a DEV-08035 sample. Check TX/RX convention and 3.3 V levels before
+  connection.
+dimensions_mm:
+  body_width: 21.4
+  body_depth: 6.05
+  contact_pitch: 0.5
+  contact_span: 14.5
+  anchor_pitch: 23.3
+  estimated_height: 3.1
+  land_width: 0.35
+  land_length: 1.75
+  tab_width: 1.4
+  tab_length: 2.05
+  inner_drill: 1.1
+  outer_drill: 1.3
+  inner_drill_spacing: 12.5
+  outer_drill_spacing: 21.65
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 1006, U$2. See queue/601_1100/research.json.
+    Original SparkFun IPOD_CONNECTOR_FEMALE device description specifies DEV-08035, the device-side female
+    socket used to accept accessories. The library explicitly cautions that the symbol and footprint have
+    yet to be proven in production.
+  dimensions: Layer 51 body 21.4 × 6.05. Pin lands 0.35 × 1.75, anchor lands 1.4 × 2.05. Locating drills Ø1.1
+    at X ±6.25 Y 2.125 and Ø1.3 at X ±10.825 Y 5.025. Model estimates height 3.1, tongue, contacts and pegs.
+  orientation: R270. EAGLE pin 1 X −7.25, 30 at +7.25, Y 0. Shell 31/32 at X ±11.65 Y 2.475. Confirm host
+    versus accessory, socket key and numbering.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1006. Approximate display only.
+  land_pattern: Original board data via ranked_intake --batch 601_1100 1006 --pads. No production footprint
+    assigned.
+  board_evidence: SparkFun Nike iPod adapter U$2 is a female dock receptacle R270. Thirty 0.5 mm pitch pins,
+    31/32 shell tabs, four locating holes. TX 12, RX 13 and 3.3 V 18 used. USB data lands 25/27 open. Source
+    U$2 uses IPOD_FEMALE_CONNECTOR. Names follow the source symbol, including SCHROME_OUT and SLUM_OUT. Pins
+    7, 14 and 17 are only numbered there. Pin 2 is named GND but left unwired. Contacts 31/32 are mechanical
+    shell tabs.
+  assembly: Hold assembly. Confirm socket drawing, keying, peg sizes and solder-tab fit against a DEV-08035
+    sample. Check TX/RX convention and 3.3 V levels before connection.
+electrical:
+  pinout: 1/11/15/16/29/30 GND. Pin 12 TX to TXD, 13 RX to USB-RX and 18 to 3.3 V. Pins 2–10, 14, 17, 19–28
+    and 31/32 unconnected. USB 25 and 27 unused.
+  interface: iPod host side. No USB bus, FireWire power or audio paths connected on DEV-08245. Do not power
+    from pin 23 or the FireWire pins.
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: RIGHT_OUT
+    type: passive
+  pin_4:
+    number: '4'
+    name: LEFT_OUT
+    type: passive
+  pin_5:
+    number: '5'
+    name: RIGHT_IN
+    type: passive
+  pin_6:
+    number: '6'
+    name: LEFT_IN
+    type: passive
+  pin_7:
+    number: '7'
+    name: PAD_7
+    type: passive
+  pin_8:
+    number: '8'
+    name: VIDEO_OUT
+    type: passive
+  pin_9:
+    number: '9'
+    name: SCHROME_OUT
+    type: passive
+  pin_10:
+    number: '10'
+    name: SLUM_OUT
+    type: passive
+  pin_11:
+    number: '11'
+    name: GND
+    type: passive
+  pin_12:
+    number: '12'
+    name: TX
+    type: passive
+  pin_13:
+    number: '13'
+    name: RX
+    type: passive
+  pin_14:
+    number: '14'
+    name: PAD_14
+    type: passive
+  pin_15:
+    number: '15'
+    name: GND
+    type: passive
+  pin_16:
+    number: '16'
+    name: GND
+    type: passive
+  pin_17:
+    number: '17'
+    name: PAD_17
+    type: passive
+  pin_18:
+    number: '18'
+    name: 3.3V
+    type: passive
+  pin_19:
+    number: '19'
+    name: FW_12V
+    type: passive
+  pin_20:
+    number: '20'
+    name: FW_12V
+    type: passive
+  pin_21:
+    number: '21'
+    name: ACC_INDICATOR
+    type: passive
+  pin_22:
+    number: '22'
+    name: FW_TPA-
+    type: passive
+  pin_23:
+    number: '23'
+    name: USB_5V
+    type: passive
+  pin_24:
+    number: '24'
+    name: FW_TPA+
+    type: passive
+  pin_25:
+    number: '25'
+    name: USB_D-
+    type: passive
+  pin_26:
+    number: '26'
+    name: FW_TPB-
+    type: passive
+  pin_27:
+    number: '27'
+    name: USB_D+
+    type: passive
+  pin_28:
+    number: '28'
+    name: FW_TPB+
+    type: passive
+  pin_29:
+    number: '29'
+    name: GND
+    type: passive
+  pin_30:
+    number: '30'
+    name: GND
+    type: passive
+  pin_31:
+    number: '31'
+    name: SHELL_31
+    type: passive
+  pin_32:
+    number: '32'
+    name: SHELL_32
+    type: passive

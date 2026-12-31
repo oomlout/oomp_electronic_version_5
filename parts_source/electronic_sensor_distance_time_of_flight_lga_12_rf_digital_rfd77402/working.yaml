@@ -1,0 +1,127 @@
+category: other
+category_name: Other
+datasheet_note: RF Digital RFD77402 datasheet v1.8, 24 July 2017, pp. 5–8, 33–35.
+datasheet_url: https://cdn.sparkfun.com/assets/a/d/3/e/2/Simblee_RFD77402_Datasheet_Rev_1-8__1_.pdf
+dimensions_mm:
+  height: 1.0
+  lead_pitch: 0.75
+  length: 4.8
+  lens_diameter: 0.9
+  lens_spacing: 3.36
+  pad_length: 0.6
+  pad_width: 0.55
+  row_spacing: 2.0
+  width: 2.8
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Original pads are 0.55 by 1.00 on 2.60 mm rows versus recommended
+    0.55 by 0.60 on 2.00 rows. Verify paste, solder mask and orientation. Rail 3.3
+    V is already at maximum, check tolerance, laser safety and optical keepout.
+  board_evidence: U1 on sparkfun_qwiic_distance_rfd77402_rfd77402_to_f_sensor. RFD77402
+    on custom 12-pad footprint, 0.75 pitch and 2.6 row spacing. INT 1, SCL 5, SDA
+    6, 3.3 V 8/10, ground 9/12 and others open. Schematic unavailable.
+  dimensions: P. 33 Figs. 18–19 body 4.80 by 2.80 by 1.00. RX at -1.66, TX at 1.70,
+    both Ø0.90. Lens relief, substrate colour, terminal thickness and optics illustrative.
+  land_pattern: P. 33 Fig. 19 copper coordinates. Width 0.55 by 0.60 on 0.75 pitch.
+    Overall span 2.60 implies 2.00 row centres. Pin 1 lower left chamfer 0.197. Set
+    board mask expansion 0.05 per side for 0.65 by 0.70 openings and verify chamfer
+    clearance.
+  marking: P. 33 pin 1 dot only. No literal package legend established.
+  model_reference: P. 33 Figs. 18–19 body 4.80 by 2.80 by 1.00. RX at -1.66, TX at
+    1.70, both Ø0.90. Lens relief, substrate colour, terminal thickness and optics
+    illustrative.
+  orientation: P. 33 Fig. 18 top with TX to right, RX to left. Pin 1 at upper right
+    by TX, 6 at upper left. Rotate 90° counterclockwise for the p. 6 pin map and source
+    board.
+  package_reference: LGA 12
+electrical:
+  interface: I2C 7-bit address 0x4C, up to 1 MHz. Configure open-drain INT for a 1.8
+    V pull-up.
+  measurement: 100–2000 mm with 90% target reflectivity, dark environment and no cover
+    glass. Up to 10 Hz.
+  operating_temperature: -10 to +60 °C
+  optical: 850 nm VCSEL, 55° field of view, 29° illumination. See pp. 34–35 for cover
+    glass and safety.
+  supply_voltage: 2.7–3.3 V, 3.0 V typical
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_distance_time_of_flight_lga_12_rf_digital_rfd77402
+  symbol: OOMP_Custom:electronic_sensor_distance_time_of_flight_lga_12_rf_digital_rfd77402
+lcsc_search: RFD77402
+manufacturer: RF Digital
+manufacturers:
+- manufacturer: RF Digital
+  part_number: RFD77402
+name_proper: RF Digital Simblee RFD77402 time-of-flight sensor module, 12 pads
+name_readable: RF Digital Simblee RFD77402 time-of-flight sensor module, 12 pads
+name_readable_override: RF Digital Simblee RFD77402 time-of-flight sensor module,
+  12 pads
+name_short: RF Digital Simblee RFD77402 time-of-flight sensor module, 12 pads
+part_number_manufacturer: RFD77402
+pins:
+  pin_1:
+    name: INT
+    number: '1'
+    type: output
+  pin_10:
+    name: VDD
+    number: '10'
+    type: power_in
+  pin_11:
+    name: NC
+    number: '11'
+    type: no_connect
+  pin_12:
+    name: GND
+    number: '12'
+    type: power_in
+  pin_2:
+    name: NC
+    number: '2'
+    type: no_connect
+  pin_3:
+    name: NC
+    number: '3'
+    type: no_connect
+  pin_4:
+    name: NC
+    number: '4'
+    type: no_connect
+  pin_5:
+    name: SCL
+    number: '5'
+    type: input
+  pin_6:
+    name: SDA
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+product_url: https://learn.sparkfun.com/tutorials/qwiic-distance-sensor-rfd77402-hookup-guide/resources-and-going-f
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: rf_digital
+taxonomy_15: rfd77402
+taxonomy_2: sensor
+taxonomy_3: distance
+taxonomy_4: time_of_flight
+taxonomy_5: lga_12
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_distance_time_of_flight_lga_12_rf_digital_rfd77402/working.yaml

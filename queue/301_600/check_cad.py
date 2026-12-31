@@ -47,7 +47,7 @@ def check(ranks, install=False, orders=None, recipes=None):
             if fp:
                 doc = sx.parse(masters.footprint_path(fp).read_text(encoding='utf8'))
                 pads = {str(pad[1]) for pad in sx.children(doc, 'pad') if pad[1]}
-                if ref == '489':
+                if ref in {'489', '1097'}:
                     tabs = [pad for pad in sx.children(doc, 'pad') if pad[1] == "MP"]
                     if len(tabs) != 2 or pins != set('123456'):
                         raise ValueError('Check top-entry JST SH mounting tabs')

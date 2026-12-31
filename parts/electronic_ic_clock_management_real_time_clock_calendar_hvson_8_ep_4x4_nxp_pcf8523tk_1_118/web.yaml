@@ -747,10 +747,12 @@ metadata:
       ground on pin 4 only. Electrically isolate the exposed paddle, internally connected to VSS.
     package_reference: HVSON8 SOT909-1, 12NC 935293573118. Do not select SO8 or TSSOP14.
   electrical:
-    backup_current: 150 nA typical at 3 V and 25 °C
-    clock_operating_voltage: 1.0 to 5.5 V
+    clock_operating_voltage: Inactive bus, 1.2 to 5.5 V from −40 to +85 °C or 1.0 to 5.5 V from +10 to +85 °C. Allow at least
+      1.5 V for startup. Power management requires 1.8 to 5.5 V on VDD and VBAT.
     crystal: 32.768 kHz
-    interface: I2C up to 1 MHz under specified conditions
+    idle_supply_current: 150 nA typical at 3 V and 25 °C with bus idle, interrupts, CLKOUT and power management disabled.
+      See NXP tables 48–49.
+    interface: Active I²C requires at least 1.6 V. Fm+ at 1 MHz requires 3.0 V < VDD < 5.5 V.
   id: electronic_ic_clock_management_real_time_clock_calendar_hvson_8_ep_4x4_nxp_pcf8523tk_1_118
   id_no_class: electronic_ic_clock_management_real_time_clock_calendar_hvson_8_ep_4x4_nxp_pcf8523tk_1_118
   id_no_size: electronic_ic_clock_management_real_time_clock_calendar_hvson_8_ep_4x4_nxp_pcf8523tk_1_118

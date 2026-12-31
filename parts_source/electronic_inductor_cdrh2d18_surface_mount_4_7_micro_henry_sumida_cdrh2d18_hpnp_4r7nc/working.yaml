@@ -1,0 +1,91 @@
+category: inductor
+category_name: Inductor
+datasheet_note: Sumida CDRH2D18/HP, 2022-02-15. PDF p. 1 dimensions and package, p.
+  2 land pattern and connections, p. 3 model row, stamp and current criteria.
+datasheet_url: https://products.sumida.com/products/pdf/CDRH2D18HP_Ver2.0_E.pdf
+dimensions_mm:
+  body_length: 3.0
+  body_width: 3.0
+  electrode_span: 3.3
+  electrode_width: 1.0
+  height: 1.8
+  length: 3.3
+  maximum_diagonal: 4.5
+  maximum_height: 2.0
+  width: 3.65
+distributors: []
+drawing_handoff:
+  assembly: Verify clearance for taller 2.0 mm maximum body and diagonal envelope
+    before fitting. Check boost peak, RMS current, DCR, ambient and thermal rise.
+    The 1.20 A value is not a guaranteed continuous limit over temperature. Account
+    for saturation at 0.90 A at 100 °C.
+  board_evidence: SparkFun LiPower Boost Converter L1 R270 labelled 4.7uH, 1.2A. Original
+    EAGLE CDRH2D09 P$1 N$2, P$2 VIN at X ±1.50 mm. The footprint description also
+    identifies CDRH2D18. Original lands match Sumida p. 2 exactly. The HP order meets
+    both stated values at 20 °C. Original purchasing suffix unknown.
+  dimensions: Body 3.0 ±0.2 mm square excluding terminals, oriented 45° to the land
+    axis. Height 1.8 mm reference, 2.0 maximum. Electrode span 3.3 ±0.2 mm, width
+    1.0 ±0.1 mm, perpendicular diagonal 4.5 mm maximum. Display envelope in terminal
+    axes, nominal Y span estimated from drawing.
+  land_pattern: Sumida p. 2. Copper lands 1.30 mm square, 1.70 mm clear gap, overall
+    4.30 mm, centres X ±1.50 mm. Rectangular fabrication envelope conservatively includes
+    the 4.5 mm maximum cross-axis diagonal.
+  marking: Exact 4R7NC row on p. 3 specifies G. No production codes. Letter orientation
+    and style illustrative.
+  model_reference: Sumida pp. 1–2. Display model with chamfered shield, round ferrite
+    cap and folded contacts in the horizontal land axes. Local radii, top disc, sidewalls,
+    exposed metal and diagonal Y extent approximated from drawing.
+  orientation: Top view, rotate p. 2 counterclockwise 45° for horizontal lands. Use
+    the 4.7 to 15 µH connection drawing. Nonpolar. Number 1 left and 2 right for board
+    reference.
+  package_reference: Sumida CDRH2D18/HP, 2022-02-15. PDF p. 1 dimensions and package,
+    p. 2 land pattern and connections, p. 3 model row, stamp and current criteria.
+electrical:
+  dc_resistance: 140 mΩ maximum, 110 mΩ typical at 20 °C
+  inductance: 4.7 µH ±30% at 100 kHz
+  operating_temperature: −40 to +105 °C including self heating
+  packaging: 7 inch reel, 1000 pieces, MSL 1, heat endurance peak 260 °C. The soldering
+    temperature chart peaks at 245 °C on p. 3.
+  saturation_current: 1.20 A at 20 °C, 0.90 A at 100 °C at 65% retained inductance
+  temperature_rise_current: 1.20 A typical at 40 °C rise from 20 °C ambient
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_inductor_cdrh2d18_surface_mount_4_7_micro_henry_sumida_cdrh2d18_hpnp_4r7nc
+  symbol: Device:L
+lcsc_search: cdrh2d18 4.7uH
+manufacturer: Sumida
+manufacturers:
+- manufacturer: Sumida
+  part_number: CDRH2D18/HPNP-4R7NC
+name_proper: Sumida CDRH2D18/HPNP-4R7NC 4.7 µH shielded high-power inductor
+name_readable: Sumida CDRH2D18/HPNP-4R7NC 4.7 µH shielded high-power inductor
+name_readable_override: Sumida CDRH2D18/HPNP-4R7NC 4.7 µH shielded high-power inductor
+name_short: Sumida CDRH2D18/HPNP-4R7NC 4.7 µH shielded high-power inductor
+part_number_manufacturer: CDRH2D18/HPNP-4R7NC
+pins:
+  pin_1:
+    name: L1
+    number: '1'
+    type: passive
+  pin_2:
+    name: L2
+    number: '2'
+    type: passive
+product_url: https://products.sumida.com/products/pdf/CDRH2D18HP_Ver2.0_E.pdf
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: sumida
+taxonomy_15: cdrh2d18_hpnp_4r7nc
+taxonomy_2: inductor
+taxonomy_3: cdrh2d18
+taxonomy_4: surface_mount
+taxonomy_5: 4_7_micro_henry
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_inductor_cdrh2d18_surface_mount_4_7_micro_henry_sumida_cdrh2d18_hpnp_4r7nc/working.yaml

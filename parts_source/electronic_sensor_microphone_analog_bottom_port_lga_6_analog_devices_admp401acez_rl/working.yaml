@@ -1,0 +1,108 @@
+category: other
+category_name: Other
+datasheet_note: Analog Devices ADMP401 Rev. E, pp. 3, 5–6, 8–9, 11. CE-6-1 LGA_CAV.
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/2/9/7/ADMP401.pdf
+dimensions_mm:
+  board_drill: 0.9
+  ground_ring_inner_diameter: 1.1
+  ground_ring_outer_diameter: 1.68
+  height: 1.0
+  length: 4.72
+  maximum_height: 1.1
+  port_diameter: 0.25
+  width: 3.76
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Require ground continuity on the acoustic ring, which the
+    original Eagle designs omit from their schematics. Check 1.5–3.3 V bias, output
+    AC coupling, acoustic opening and tape orientation at date code 1213.
+  board_evidence: SparkFun MEMS Mic Breakout U2 (1 N$1, 5 VCC) and Top pHAT U2/U3
+    (1 LEFTMIC/RIGHTMIC, 5 MICBIAS, BOM IC-09773) use ADMP401. All Eagle packages
+    have grounded 2/4/6 plus an unnumbered top-copper ring OD 1.70 ID 1.10 around
+    a 0.90 hole. In Eagle orientation with pin 1 upper left, bottom pads 2 and 4 are
+    exchanged relative to the drawing. Both are ground.
+  dimensions: Fig. 11 nominal body 4.72 × 3.76 × 1.00. Lid 4.10 × 3.14. Bottom port
+    Ø0.25. Shield radii, pad thickness and colours illustrative.
+  land_pattern: P. 6 Figs. 4–5 with Fig. 11 references. Round copper Ø0.90 for pins
+    1/5/6 and Ø0.70 for 2/4. Paste Ø0.85 and Ø0.649 respectively. Pin 3 GND annulus
+    Ø1.68/1.10 with orthogonal 0.2032 gaps on Ø1.80/1.30 paste. Keep the acoustic
+    bore clear. Ø0.90 NPTH from SparkFun exceeds Ø0.50 minimum.
+  marking: P. 11 pin 1 dot. No additional package text specified. Direction of tape
+    feed changes at date code 1213.
+  model_reference: Fig. 11 nominal body 4.72 × 3.76 × 1.00. Lid 4.10 × 3.14. Bottom
+    port Ø0.25. Shield radii, pad thickness and colours illustrative.
+  orientation: Top view per Fig. 11. Pin 1 index upper right. Mirror the bottom view
+    horizontally to obtain the component-side pad positions. Ring pin 3 centred 0.94
+    left of body centre.
+  package_reference: LGA 6
+electrical:
+  frequency_response: 60 Hz to 15 kHz at −3 dB
+  lifecycle: Obsolete per Rev. E. Selected -RL, 4500 on 13 inch reel.
+  operating_temperature: −40 to +85 °C
+  output: Single-ended analog, 200 Ω output impedance, 0.8 V typical DC level. Use
+    a DC-blocking output capacitor and local 0.1 µF supply bypass.
+  sensitivity: −42 dBV typical at 1 kHz and 94 dB SPL
+  signal_to_noise_ratio: 62 dBA
+  supply_current: 250 µA maximum at 1.8 V and 25 °C
+  supply_voltage: 1.5–3.3 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_6_analog_devices_admp401acez_rl
+  symbol: OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_6_analog_devices_admp401acez_rl
+lcsc_search: ADMP401ACEZ-RL
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: ADMP401ACEZ-RL
+name_proper: Analog Devices ADMP401ACEZ-RL omnidirectional analog MEMS microphone,
+  bottom port
+name_readable: Analog Devices ADMP401ACEZ-RL omnidirectional analog MEMS microphone,
+  bottom port
+name_readable_override: Analog Devices ADMP401ACEZ-RL omnidirectional analog MEMS
+  microphone, bottom port
+name_short: Analog Devices ADMP401ACEZ-RL omnidirectional analog MEMS microphone,
+  bottom port
+part_number_manufacturer: ADMP401ACEZ-RL
+pins:
+  pin_1:
+    name: OUTPUT
+    number: '1'
+    type: output
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: GND
+    number: '6'
+    type: power_in
+product_url: https://learn.sparkfun.com/tutorials/mems-microphone-hookup-guide/resources-and-going-f
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: admp401acez_rl
+taxonomy_2: sensor
+taxonomy_3: microphone
+taxonomy_4: analog
+taxonomy_5: bottom_port
+taxonomy_6: lga_6
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_sensor_microphone_analog_bottom_port_lga_6_analog_devices_admp401acez_rl/working.yaml

@@ -1,0 +1,130 @@
+category: switch
+category_name: Switch
+datasheet_note: Top-Up Industry Corp. EC12PSD-010-2 version A, 25 May 2017, sheet
+  1. Model EC12PLGRSDVF-D-25K-24-32/07-6H(H). SW02, GR colour table and mounting-side
+  PWB detail. Only the mechanical drawing and terminal circuit apply. The separate
+  electrical sheet linked by the retailer covers a different order.
+datasheet_url: https://www.electronics123.net/amazon/datasheet/Part_5239_EC12PLGRSDVF-D-25K-24-32___07-6H_H_.pdf
+dimensions_mm:
+  above_pcb: 25.0
+  body_depth: 13.2
+  body_height: 7.3
+  body_width: 12.4
+  bushing_diameter: 7.0
+  bushing_height: 5.0
+  encoder_pin_projection: 2.8
+  height: 28.2
+  length: 14.0
+  shaft_diameter: 6.0
+  shaft_projection: 17.7
+  switch_pin_projection: 2.9
+  switch_stroke: 0.5
+  terminal_thickness: 0.3
+  width: 14.8
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify a sample for cathode polarity, isolated encoder
+    common, LED voltages and current limits, encoder pulses and detents, contact and
+    push-switch ratings. Check the mirrored face, retaining slots, board thickness,
+    panel and switch travel. Do not populate both encoder options.
+  board_evidence: SparkFun BOB-11722 U1 ENCODER_2LEDKIT, underside MR0, alternative
+    to the RGB population on the opposite face. The mounting-side drawing maps 4/3/2/1
+    to SW/+R/+G/GND and SWITCH/RED/GREEN/COMMON, with A/C/B on independent nets A/C/B.
+    The original README calls COM-15140 common anode, conflicting with the schematic
+    and this drawing. Verify actual polarity and fitted order.
+  dimensions: Case 12.4 × 13.2 × 7.3, 14 across retaining ears. Shaft tip 25 above
+    PCB. Lead projections 2.8 and 2.9. Display envelope 14 × 14.8 × 28.2 including
+    estimated spring reach.
+  land_pattern: Viewed from mounting side with Y up, four holes at X -3/-1/1/3, Y
+    7 (Ø1.0 +0.2/0) and three at X -2.5/0/2.5, Y -7.5 (Ø1.1 +0.2/0). U1 uses Ø1.1
+    for all seven. Drawing calls for 2.0 × 2.1 mm rectangular openings (+0.1/0) at
+    X ±5.6 (13.2 outside), Y 0 in 1.5 mm PCB. U1 has Ø2.1 round holes at ±5.55. No
+    footprint selected. Check spring clearance and rout corner radii before layout.
+  marking: No fixed product legend visible on the drawing. Omit markings from this
+    illustration pending an exact photograph. A/C/B and terminal numbers are drawing
+    callouts.
+  model_reference: EC12PSD-010-2 sheet 1, LED off. Approximate spring bends and 3.2
+    mm clip projection, formed leads, case folds, collar, shaft taper, 18-tooth profile
+    and frosted shaft appearance. No panel hardware shown.
+  orientation: Shaft toward viewer, mounting side. Upper row 4 3 2 1 from left to
+    right. Lower row A C B from left to right.
+  package_reference: Top-Up EC12PSD-010-2 A, mounting-side view. 6 mm 18-tooth shaft.
+    Tooth count describes the grip only.
+electrical:
+  encoder: A and B share encoder common C, separate from 1. Pulse count, detents and
+    phase sequence unverified.
+  illumination: GR variant. Common cathode 1, green anode 2 and red anode 3. Verify
+    current limits and forward voltages before selecting resistors.
+  switch: Normally open push contact 4 to 1. Nominal 0.5 mm travel (+0/-0.3). Contact
+    rating unverified.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: OOMP_Custom:electronic_switch_rotary_encoder_red_green_push_button_through_hole_top_up_ec12plgrsdvf_d_25k_24_32_07_6h_h
+kicad_assembly_note: Schematic only. EC12PSD-010-2 A p. 1 SW02 GR. 1 common cathode
+  and push return, 2 green, 3 red, 4 NO push. A/C/B separate. Retaining apertures
+  rectangular. Hold assembly. Verify a sample for cathode polarity, isolated encoder
+  common, LED voltages and current limits, encoder pulses and detents, contact and
+  push-switch ratings. Check the mirrored face, retaining slots, board thickness,
+  panel and switch travel. Do not populate both encoder options.
+lcsc_search: EC12PLGRSDVF-D-25K-24-32/07-6H(H)
+manufacturer: Top-Up Industry
+manufacturers:
+- manufacturer: Top-Up Industry
+  part_number: EC12PLGRSDVF-D-25K-24-32/07-6H(H)
+name_proper: Top-Up EC12PL red and green illuminated rotary encoder with push switch
+  and 6 mm knurled shaft
+name_readable: Top-Up EC12PL red and green illuminated rotary encoder with push switch
+  and 6 mm knurled shaft
+name_readable_override: Top-Up EC12PL red and green illuminated rotary encoder with
+  push switch and 6 mm knurled shaft
+name_short: Top-Up EC12PL red and green illuminated rotary encoder with push switch
+  and 6 mm knurled shaft
+part_number_manufacturer: EC12PLGRSDVF-D-25K-24-32/07-6H(H)
+pins:
+  pin_1:
+    name: K_COMMON/SW
+    number: '1'
+    type: passive
+  pin_2:
+    name: A_GREEN
+    number: '2'
+    type: passive
+  pin_3:
+    name: A_RED
+    number: '3'
+    type: passive
+  pin_4:
+    name: SW_NO
+    number: '4'
+    type: passive
+  pin_A:
+    name: A
+    number: A
+    type: passive
+  pin_B:
+    name: B
+    number: B
+    type: passive
+  pin_C:
+    name: ENC_COM
+    number: C
+    type: passive
+product_url: https://www.electronics123.com/shop/components-light-display-269/com-15140-rotary-encoder-illuminated-red-green-11139
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: top_up
+taxonomy_15: ec12plgrsdvf_d_25k_24_32_07_6h_h
+taxonomy_2: switch
+taxonomy_3: rotary_encoder
+taxonomy_4: red_green
+taxonomy_5: push_button
+taxonomy_6: through_hole
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_switch_rotary_encoder_red_green_push_button_through_hole_top_up_ec12plgrsdvf_d_25k_24_32_07_6h_h/working.yaml

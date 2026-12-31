@@ -1,0 +1,168 @@
+taxonomy_2: ic
+taxonomy_3: audio
+taxonomy_4: voice_recorder
+taxonomy_5: soic_28_wide
+taxonomy_14: nuvoton
+taxonomy_15: isd1932syi
+name_readable_override: Nuvoton ISD1932SYI ChipCorder PWM voice recorder and playback IC, SOP-28
+manufacturer: Nuvoton
+part_number_manufacturer: ISD1932SYI
+product_url: https://www.digikey.com/en/products/detail/nuvoton-technology-corporation/ISD1932SYI/1964911
+datasheet_url: https://www.nuvoton.com/export/resource-files/en-us--DS_ISD1900_DataSheet_EN_Rev1.2.pdf
+datasheet_note: Nuvoton ISD1900 Series datasheet Rev. 1.2, 1 February 2023. PDF pp. 6–10 pins and modes, p.
+  21 oscillator, pp. 23–25 limits, p. 28 300-mil SOP-28, p. 29 part ISD1932SYI, ordering number I1932SYI. Obsolete
+  per DigiKey.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_audio_voice_recorder_soic_28_wide_nuvoton_isd1932syi
+  machine_solder: Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: VSSD
+    type: power_in
+  pin_2:
+    number: '2'
+    name: S0/nM1
+    type: input
+  pin_3:
+    number: '3'
+    name: S1/nM2
+    type: input
+  pin_4:
+    number: '4'
+    name: S2/nM3
+    type: input
+  pin_5:
+    number: '5'
+    name: S3/nM4
+    type: input
+  pin_6:
+    number: '6'
+    name: nPLAYL/FMC1
+    type: input
+  pin_7:
+    number: '7'
+    name: E0/nM5
+    type: input
+  pin_8:
+    number: '8'
+    name: VSSA
+    type: power_in
+  pin_9:
+    number: '9'
+    name: E1/nM6
+    type: input
+  pin_10:
+    number: '10'
+    name: E2/nM7
+    type: input
+  pin_11:
+    number: '11'
+    name: E3/nM8
+    type: input
+  pin_12:
+    number: '12'
+    name: VSSP2
+    type: power_in
+  pin_13:
+    number: '13'
+    name: SP-
+    type: output
+  pin_14:
+    number: '14'
+    name: VCCP
+    type: power_in
+  pin_15:
+    number: '15'
+    name: SP+
+    type: output
+  pin_16:
+    number: '16'
+    name: VSSP1
+    type: power_in
+  pin_17:
+    number: '17'
+    name: AGC
+    type: input
+  pin_18:
+    number: '18'
+    name: MIC+/AnaIn
+    type: input
+  pin_19:
+    number: '19'
+    name: MIC-/NC
+    type: input
+  pin_20:
+    number: '20'
+    name: ROSC
+    type: input
+  pin_21:
+    number: '21'
+    name: VCCA
+    type: power_in
+  pin_22:
+    number: '22'
+    name: nLED
+    type: output
+  pin_23:
+    number: '23'
+    name: nPLAYE/FMC2
+    type: input
+  pin_24:
+    number: '24'
+    name: nREC/nR/P
+    type: input
+  pin_25:
+    number: '25'
+    name: nXCLK/FMC3
+    type: input
+  pin_26:
+    number: '26'
+    name: nFT
+    type: input
+  pin_27:
+    number: '27'
+    name: ADDR/nDRCT
+    type: input
+  pin_28:
+    number: '28'
+    name: VCCD
+    type: power_in
+dimensions_mm:
+  length: 17.9
+  width: 7.52
+  overall_width_across_leads: 10.3
+  height: 2.56
+  maximum_height: 2.64
+  body_width: 7.52
+  lead_pitch: 1.27
+  lead_width: 0.41
+  lead_thickness: 0.22
+electrical:
+  supply_voltage: 2.4 to 5.5 V
+  operating_temperature: Section 7.1 specifies 0 to +50 °C. Check before using the wider −40 to +85 °C ordering
+    grade on p. 29.
+  recording_time: 21.3 to 64 s at 12 to 4 kHz respectively
+  output: Differential PWM speaker driver for 8 ohms. No AUXOUT suffix.
+  interface: Address mode or direct mode with up to eight messages. Active low record, playback and feed-through.
+drawing_handoff:
+  package_reference: Nuvoton ISD1900 Series datasheet Rev. 1.2, 1 February 2023. PDF pp. 6–10 pins and modes,
+    p. 21 oscillator, pp. 23–25 limits, p. 28 300-mil SOP-28, p. 29 part ISD1932SYI, ordering number I1932SYI.
+    Obsolete per DigiKey.
+  dimensions: Section 10.1. SOP-28 body nominal 17.93 × 7.52 mm, 10.31 mm across leads, height 2.56 mm, maximum
+    2.64 mm. KiCad nominal 17.9 × 10.3 span within limits.
+  orientation: Figure 4-1 top view. Pin 1 VSSD upper left, 14 VCCP lower left, 15 SP+ lower right, 28 VCCD
+    upper right.
+  marking: Pin-one dot in Figure 4-1 only. No certified package legend in this datasheet. Omit unverified text.
+  model_reference: KiCad SOIC-28W 7.5 × 17.9 mm, height adjusted to 2.56 mm nominal. Indicator and fillets
+    schematic.
+  land_pattern: KiCad 28W 1.27 pitch on 9.30 mm row centres, 2.05 × 0.60 lands. Confirm solder fillets and
+    courtyard for existing 9.779 mm board rows with 1.524 × 0.762 lands.
+  board_evidence: SparkFun ISD1932 breakout U1 SO-28W. All 28 connections match the PWM variant, including
+    SP- 13, SP+ 15, 5V pins 14, 21, 28, ground 1, 8, 12, 16, differential MIC 18–19, ROSC 20 and MODE 27. Asymmetric
+    board row centres at 4.953 and 4.826 mm. Non-reel candidate chosen, original suffix unspecified.
+  assembly: Check VCCA, VCCD and VCCP decoupling and return routing, 8-ohm speaker load, AGC capacitor, ROSC
+    and mode straps. U1.13 SP- drives the U3 jack sleeve and JP5.2, U1.15 SP+ drives tip/ring and JP5.1.
+    These are differential PWM speaker outputs. Never ground the sleeve or attach an earth-referenced input.
+    Pin 20 reaches JP9.3 without an onboard resistor. Provide a resistor to VSSA or supported clock wiring
+    per pp. 9-10. Check C7 10 uF vs the nominal AGC value of 4.7 uF. Confirm suffix before fitting. The 01 version has AUXOUT on pin 15 and is unsuitable.

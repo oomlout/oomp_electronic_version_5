@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_toggle_spdt_through_hole_right_angle_on_on_toptek_mts_102_c3](electronic_switch_toggle_spdt_through_hole_right_angle_on_on_toptek_mts_102_c3.kicad_mod)
+
+Source: `OOMP_Custom:electronic_switch_toggle_spdt_through_hole_right_angle_on_on_toptek_mts_102_c3`. [License](../LICENSE.md).

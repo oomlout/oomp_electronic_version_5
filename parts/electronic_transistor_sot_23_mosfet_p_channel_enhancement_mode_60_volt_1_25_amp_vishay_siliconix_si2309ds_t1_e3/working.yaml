@@ -1,0 +1,665 @@
+bip_39_2_word_array:
+- egg
+- mutual
+bip_39_2_word_no_space: eggmutual
+bip_39_2_word_space: egg mutual
+bip_39_2_word_underscore: egg_mutual
+bip_39_3_word_array:
+- egg
+- mutual
+- lawn
+bip_39_3_word_no_space: eggmutuallawn
+bip_39_3_word_space: egg mutual lawn
+bip_39_3_word_underscore: egg_mutual_lawn
+bip_39_4_word_array:
+- egg
+- mutual
+- lawn
+- paddle
+bip_39_4_word_no_space: eggmutuallawnpaddle
+bip_39_4_word_space: egg mutual lawn paddle
+bip_39_4_word_underscore: egg_mutual_lawn_paddle
+bip_39_full_array:
+- egg
+- mutual
+- lawn
+- paddle
+- depend
+- lyrics
+- key
+- basket
+- keen
+- collect
+- profit
+- swallow
+bip_39_full_no_space: eggmutuallawnpaddledependlyricskeybasketkeencollectprofitswallow
+bip_39_full_space: egg mutual lawn paddle depend lyrics key basket keen collect profit
+  swallow
+bip_39_full_underscore: egg_mutual_lawn_paddle_depend_lyrics_key_basket_keen_collect_profit_swallow
+category: transistor
+category_name: Transistor
+datasheet_note: Vishay Siliconix Si2309DS pp. 1–2. Pb-free T1-E3 order, ratings, G/S/D
+  and A9 mark. Package limits from the separate Vishay Siliconix SOT-23 (TO-236) three-lead
+  outline, document 71196, DWG 5479 Rev K, 9 July 2001, p. 1. https://www.vishay.com/docs/71196/71196.pdf
+datasheet_url: https://us.rs-online.com/m/d/4e827cf14a3f9c7581b6f0b9c5d92531.pdf
+dimensions_mm:
+  body_length_max: 3.04
+  body_length_min: 2.8
+  body_width_max: 1.4
+  body_width_min: 1.2
+  height: 1.12
+  lead_length_max: 0.6
+  lead_length_min: 0.4
+  lead_pitch: 0.95
+  lead_span: 2.5
+  lead_thickness_max: 0.18
+  lead_thickness_min: 0.085
+  lead_width_max: 0.5
+  lead_width_min: 0.35
+  length: 3.0
+  maximum_height: 1.12
+  minimum_height: 0.89
+  outer_pin_pitch: 1.9
+  overall_width_across_leads_max: 2.64
+  overall_width_across_leads_min: 2.1
+  width: 1.3
+directory: parts/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check reverse feed path, body diode, gate limit and USB
+    current.
+  board_evidence: Q1 on sparkfun_red_board_edge_red_board_edge. Si2309DS SOT23-3.
+    Pin 1 GND, 2 5V and 3 USBVCC, consistent with P-channel gate, source and drain.
+    Two bottom pads at 1.90 spacing. Schematic unavailable.
+  dimensions: Vishay 71196 limits in mm. D 2.80–3.04, E 2.10–2.64, E1 1.20–1.40 and
+    A 0.89–1.12. Pitch e 0.95 BSC and e1 1.90 BSC. Lead b 0.35–0.50, c 0.085–0.18
+    and L 0.40–0.60. Verify the installed revision before fabrication.
+  land_pattern: KiCad SOT-23 1.475 by 0.60 pads on 1.875 mm rows versus original 0.90
+    by 0.80 on approximately 2.10 rows. Check overlap and USB current drop.
+  marking: P. 1 A9 marking code. Omit any variable fields. Typography and placement
+    indicative.
+  model_reference: Manufacturer package outline 71196 supplies limits only. KiCad
+    SOT-23 STEP spans 2.50 across leads by 3.00 body length within the drawing limits.
+    Display height scaled to 1.12. The depicted 1.30 body width is illustrative.
+  orientation: Top view with single lead to right. Gate 1 upper left, source 2 lower
+    left, drain 3 right. Check conduction from USBVCC and reverse supply paths.
+  package_reference: SOT-23 (TO-236), three leads. Vishay Siliconix document 71196,
+    drawing 5479 Rev K.
+electrical:
+  drain_current: −1.25 A at 25 °C, −0.85 A at 70 °C for t ≤5 s on FR4. Derate under
+    actual board and thermal conditions.
+  drain_source_voltage: −60 V maximum
+  gate_source_voltage: ±20 V maximum
+  junction_temperature: −55 to +150 °C
+  on_resistance: 340 mΩ max at −10 V, −1.25 A. 550 mΩ max at −4.5 V, −1 A.
+id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+id_no_class: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+id_no_size: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+id_no_type: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23
+  symbol: Transistor_FET:Q_PMOS_GSD
+lcsc_search: SI2309DS-T1-E3
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+manufacturer: Vishay Siliconix
+manufacturers:
+- manufacturer: Vishay Siliconix
+  part_number: SI2309DS-T1-E3
+md5: 46d245f84f63af0ade809979a5b2af6d
+md5_10: 46d245f84f
+md5_10_upper: 46D245F84F
+md5_5: 46d24
+md5_5_upper: 46D24
+md5_6: 46d245
+md5_6_alpha: 2rhadh
+md5_6_alpha_legacy: 2rhad
+md5_6_alpha_upper: 2RHADH
+md5_6_upper: 46D245
+name: Electronic Transistor Sot 23 Mosfet P Channel Enhancement Mode 60 Volt 1 25
+  Amp Vishay Siliconix Si2309Ds T1 E3
+name_no_class: Electronic Transistor Sot 23 Mosfet P Channel Enhancement Mode 60 Volt
+  1 25 Amp Vishay Siliconix Si2309Ds T1 E3
+name_no_size: Electronic Transistor Sot 23 Mosfet P Channel Enhancement Mode 60 Volt
+  1 25 Amp Vishay Siliconix Si2309Ds T1 E3
+name_no_type: Electronic Transistor Sot 23 Mosfet P Channel Enhancement Mode 60 Volt
+  1 25 Amp Vishay Siliconix Si2309Ds T1 E3
+name_proper: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET, SOT-23
+name_readable: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET, SOT-23
+name_readable_override: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET, SOT-23
+name_short: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET, SOT-23
+name_space: electronic transistor sot 23 mosfet p channel enhancement mode 60 volt
+  1 25 amp vishay siliconix si2309ds t1 e3
+name_upper: ELECTRONIC TRANSISTOR SOT 23 MOSFET P CHANNEL ENHANCEMENT MODE 60 VOLT
+  1 25 AMP VISHAY SILICONIX SI2309DS T1 E3
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: transistor
+      category_name: Transistor
+      datasheet_note: Vishay Siliconix Si2309DS pp. 1–2. Pb-free T1-E3 order, ratings,
+        G/S/D and A9 mark. Package limits from the separate Vishay Siliconix SOT-23
+        (TO-236) three-lead outline, document 71196, DWG 5479 Rev K, 9 July 2001,
+        p. 1. https://www.vishay.com/docs/71196/71196.pdf
+      datasheet_url: https://us.rs-online.com/m/d/4e827cf14a3f9c7581b6f0b9c5d92531.pdf
+      dimensions_mm:
+        body_length_max: 3.04
+        body_length_min: 2.8
+        body_width_max: 1.4
+        body_width_min: 1.2
+        height: 1.12
+        lead_length_max: 0.6
+        lead_length_min: 0.4
+        lead_pitch: 0.95
+        lead_span: 2.5
+        lead_thickness_max: 0.18
+        lead_thickness_min: 0.085
+        lead_width_max: 0.5
+        lead_width_min: 0.35
+        length: 3.0
+        maximum_height: 1.12
+        minimum_height: 0.89
+        outer_pin_pitch: 1.9
+        overall_width_across_leads_max: 2.64
+        overall_width_across_leads_min: 2.1
+        width: 1.3
+      directory: parts\electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+      distributors: []
+      drawing_handoff:
+        assembly: Hold assembly. Check reverse feed path, body diode, gate limit and
+          USB current.
+        board_evidence: Q1 on sparkfun_red_board_edge_red_board_edge. Si2309DS SOT23-3.
+          Pin 1 GND, 2 5V and 3 USBVCC, consistent with P-channel gate, source and
+          drain. Two bottom pads at 1.90 spacing. Schematic unavailable.
+        dimensions: Vishay 71196 limits in mm. D 2.80–3.04, E 2.10–2.64, E1 1.20–1.40
+          and A 0.89–1.12. Pitch e 0.95 BSC and e1 1.90 BSC. Lead b 0.35–0.50, c 0.085–0.18
+          and L 0.40–0.60. Verify the installed revision before fabrication.
+        land_pattern: KiCad SOT-23 1.475 by 0.60 pads on 1.875 mm rows versus original
+          0.90 by 0.80 on approximately 2.10 rows. Check overlap and USB current drop.
+        marking: P. 1 A9 marking code. Omit any variable fields. Typography and placement
+          indicative.
+        model_reference: Manufacturer package outline 71196 supplies limits only.
+          KiCad SOT-23 STEP spans 2.50 across leads by 3.00 body length within the
+          drawing limits. Display height scaled to 1.12. The depicted 1.30 body width
+          is illustrative.
+        orientation: Top view with single lead to right. Gate 1 upper left, source
+          2 lower left, drain 3 right. Check conduction from USBVCC and reverse supply
+          paths.
+        package_reference: SOT-23 (TO-236), three leads. Vishay Siliconix document
+          71196, drawing 5479 Rev K.
+      electrical:
+        drain_current: −1.25 A at 25 °C, −0.85 A at 70 °C for t ≤5 s on FR4. Derate
+          under actual board and thermal conditions.
+        drain_source_voltage: −60 V maximum
+        gate_source_voltage: ±20 V maximum
+        junction_temperature: −55 to +150 °C
+        on_resistance: 340 mΩ max at −10 V, −1.25 A. 550 mΩ max at −4.5 V, −1 A.
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: Package_TO_SOT_SMD:SOT-23
+        symbol: Transistor_FET:Q_PMOS_GSD
+      lcsc_search: SI2309DS-T1-E3
+      manufacturer: Vishay Siliconix
+      manufacturers:
+      - manufacturer: Vishay Siliconix
+        part_number: SI2309DS-T1-E3
+      name: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+      name_proper: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET, SOT-23
+      name_readable: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET, SOT-23
+      name_readable_override: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET,
+        SOT-23
+      name_short: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET, SOT-23
+      name_space: electronic transistor sot 23 mosfet p channel enhancement mode 60
+        volt 1 25 amp vishay siliconix si2309ds t1 e3
+      name_upper: ELECTRONIC TRANSISTOR SOT 23 MOSFET P CHANNEL ENHANCEMENT MODE 60
+        VOLT 1 25 AMP VISHAY SILICONIX SI2309DS T1 E3
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: SI2309DS-T1-E3
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: SI2309DS-T1-E3
+        main_image: {}
+        navigation_link: ../../navigation/electronic/transistor/sot_23/mosfet/p_channel/enhancement_mode/60_volt/1_25_amp/vishay_siliconix/README.md
+        oomp_id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+        pins:
+        - name: G
+          number: '1'
+          type: input
+        - name: S
+          number: '2'
+          type: passive
+        - name: D
+          number: '3'
+          type: passive
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+        - title: Type
+          value: Transistor
+        - title: Package / style
+          value: sot 23
+        - title: Length × width
+          value: 3.0 × 1.3 mm
+        - title: Documented pins
+          value: 3
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+        summary: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET, SOT-23 is
+          an OOMP electronic transistor definition. It uses the sot 23 package or
+          form factor. Its listed length and width are 3.0 × 1.3 mm. The definition
+          includes 3 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: transistor
+        - level: 3
+          value: sot_23
+        - level: 4
+          value: mosfet
+        - level: 5
+          value: p_channel
+        - level: 6
+          value: enhancement_mode
+        - level: 7
+          value: 60_volt
+        - level: 8
+          value: 1_25_amp
+        - level: 14
+          value: vishay_siliconix
+        - level: 15
+          value: si2309ds_t1_e3
+      pins:
+        pin_1:
+          name: G
+          number: '1'
+          type: input
+        pin_2:
+          name: S
+          number: '2'
+          type: passive
+        pin_3:
+          name: D
+          number: '3'
+          type: passive
+      product_url: https://www.digikey.co.uk/en/products/detail/vishay-siliconix/SI2309DS-T1-E3/1656343
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: vishay_siliconix
+      taxonomy_15: si2309ds_t1_e3
+      taxonomy_2: transistor
+      taxonomy_3: sot_23
+      taxonomy_4: mosfet
+      taxonomy_5: p_channel
+      taxonomy_6: enhancement_mode
+      taxonomy_7: 60_volt
+      taxonomy_8: 1_25_amp
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+part_number_manufacturer: SI2309DS-T1-E3
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: SI2309DS-T1-E3
+  main_image: {}
+  navigation_link: ../../navigation/electronic/transistor/sot_23/mosfet/p_channel/enhancement_mode/60_volt/1_25_amp/vishay_siliconix/README.md
+  oomp_id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+  pins:
+  - name: G
+    number: '1'
+    type: input
+  - name: S
+    number: '2'
+    type: passive
+  - name: D
+    number: '3'
+    type: passive
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+  - title: Type
+    value: Transistor
+  - title: Package / style
+    value: sot 23
+  - title: Length × width
+    value: 3.0 × 1.3 mm
+  - title: Documented pins
+    value: 3
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+  summary: Vishay Siliconix SI2309DS-T1-E3 −60 V P-channel MOSFET, SOT-23 is an OOMP
+    electronic transistor definition. It uses the sot 23 package or form factor. Its
+    listed length and width are 3.0 × 1.3 mm. The definition includes 3 documented
+    pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: transistor
+  - level: 3
+    value: sot_23
+  - level: 4
+    value: mosfet
+  - level: 5
+    value: p_channel
+  - level: 6
+    value: enhancement_mode
+  - level: 7
+    value: 60_volt
+  - level: 8
+    value: 1_25_amp
+  - level: 14
+    value: vishay_siliconix
+  - level: 15
+    value: si2309ds_t1_e3
+pins:
+  pin_1:
+    name: G
+    number: '1'
+    type: input
+  pin_2:
+    name: S
+    number: '2'
+    type: passive
+  pin_3:
+    name: D
+    number: '3'
+    type: passive
+product_url: https://www.digikey.co.uk/en/products/detail/vishay-siliconix/SI2309DS-T1-E3/1656343
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: vishay_siliconix
+taxonomy_14_capital: Vishay Siliconix
+taxonomy_14_first_letter: v
+taxonomy_14_first_letter_upper: V
+taxonomy_14_length_1: v
+taxonomy_14_length_2: vi
+taxonomy_14_length_3: vis
+taxonomy_14_length_4: vish
+taxonomy_14_length_5: visha
+taxonomy_14_upper: VISHAY_SILICONIX
+taxonomy_14_upper_length_1: V
+taxonomy_14_upper_length_2: VI
+taxonomy_14_upper_length_3: VIS
+taxonomy_14_upper_length_4: VISH
+taxonomy_14_upper_length_5: VISHA
+taxonomy_15: si2309ds_t1_e3
+taxonomy_15_capital: Si2309Ds T1 E3
+taxonomy_15_first_letter: s
+taxonomy_15_first_letter_upper: S
+taxonomy_15_length_1: s
+taxonomy_15_length_2: si
+taxonomy_15_length_3: si2
+taxonomy_15_length_4: si23
+taxonomy_15_length_5: si230
+taxonomy_15_upper: SI2309DS_T1_E3
+taxonomy_15_upper_length_1: S
+taxonomy_15_upper_length_2: SI
+taxonomy_15_upper_length_3: SI2
+taxonomy_15_upper_length_4: SI23
+taxonomy_15_upper_length_5: SI230
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: transistor
+taxonomy_2_capital: Transistor
+taxonomy_2_first_letter: t
+taxonomy_2_first_letter_upper: T
+taxonomy_2_length_1: t
+taxonomy_2_length_2: tr
+taxonomy_2_length_3: tra
+taxonomy_2_length_4: tran
+taxonomy_2_length_5: trans
+taxonomy_2_upper: TRANSISTOR
+taxonomy_2_upper_length_1: T
+taxonomy_2_upper_length_2: TR
+taxonomy_2_upper_length_3: TRA
+taxonomy_2_upper_length_4: TRAN
+taxonomy_2_upper_length_5: TRANS
+taxonomy_3: sot_23
+taxonomy_3_capital: Sot 23
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: so
+taxonomy_3_length_3: sot
+taxonomy_3_length_4: sot_
+taxonomy_3_length_5: sot_2
+taxonomy_3_upper: SOT_23
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SO
+taxonomy_3_upper_length_3: SOT
+taxonomy_3_upper_length_4: SOT_
+taxonomy_3_upper_length_5: SOT_2
+taxonomy_4: mosfet
+taxonomy_4_capital: Mosfet
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mos
+taxonomy_4_length_4: mosf
+taxonomy_4_length_5: mosfe
+taxonomy_4_upper: MOSFET
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOS
+taxonomy_4_upper_length_4: MOSF
+taxonomy_4_upper_length_5: MOSFE
+taxonomy_5: p_channel
+taxonomy_5_capital: P Channel
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: p_
+taxonomy_5_length_3: p_c
+taxonomy_5_length_4: p_ch
+taxonomy_5_length_5: p_cha
+taxonomy_5_upper: P_CHANNEL
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: P_
+taxonomy_5_upper_length_3: P_C
+taxonomy_5_upper_length_4: P_CH
+taxonomy_5_upper_length_5: P_CHA
+taxonomy_6: enhancement_mode
+taxonomy_6_capital: Enhancement Mode
+taxonomy_6_first_letter: e
+taxonomy_6_first_letter_upper: E
+taxonomy_6_length_1: e
+taxonomy_6_length_2: en
+taxonomy_6_length_3: enh
+taxonomy_6_length_4: enha
+taxonomy_6_length_5: enhan
+taxonomy_6_upper: ENHANCEMENT_MODE
+taxonomy_6_upper_length_1: E
+taxonomy_6_upper_length_2: EN
+taxonomy_6_upper_length_3: ENH
+taxonomy_6_upper_length_4: ENHA
+taxonomy_6_upper_length_5: ENHAN
+taxonomy_7: 60_volt
+taxonomy_7_capital: 60 Volt
+taxonomy_7_first_letter: '6'
+taxonomy_7_first_letter_upper: '6'
+taxonomy_7_length_1: '6'
+taxonomy_7_length_2: '60'
+taxonomy_7_length_3: '60_'
+taxonomy_7_length_4: 60_v
+taxonomy_7_length_5: 60_vo
+taxonomy_7_upper: 60_VOLT
+taxonomy_7_upper_length_1: '6'
+taxonomy_7_upper_length_2: '60'
+taxonomy_7_upper_length_3: '60_'
+taxonomy_7_upper_length_4: 60_V
+taxonomy_7_upper_length_5: 60_VO
+taxonomy_8: 1_25_amp
+taxonomy_8_capital: 1.25 Amp
+taxonomy_8_first_letter: '1'
+taxonomy_8_first_letter_upper: '1'
+taxonomy_8_length_1: '1'
+taxonomy_8_length_2: '1_'
+taxonomy_8_length_3: '1_2'
+taxonomy_8_length_4: '1_25'
+taxonomy_8_length_5: '1_25_'
+taxonomy_8_upper: 1_25_AMP
+taxonomy_8_upper_length_1: '1'
+taxonomy_8_upper_length_2: '1_'
+taxonomy_8_upper_length_3: '1_2'
+taxonomy_8_upper_length_4: '1_25'
+taxonomy_8_upper_length_5: '1_25_'
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_25_amp_vishay_siliconix_si2309ds_t1_e3/working.yaml

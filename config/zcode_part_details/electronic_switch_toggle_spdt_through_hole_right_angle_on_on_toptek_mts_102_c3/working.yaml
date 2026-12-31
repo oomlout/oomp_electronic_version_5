@@ -1,0 +1,86 @@
+taxonomy_2: switch
+taxonomy_3: toggle
+taxonomy_4: spdt
+taxonomy_5: through_hole
+taxonomy_6: right_angle
+taxonomy_7: on_on
+taxonomy_14: toptek
+taxonomy_15: mts_102_c3
+name_readable_override: Toptek MTS-102-C3 right-angle SPDT toggle switch, maintained ON-ON, short lever
+manufacturer: Toptek
+part_number_manufacturer: MTS-102-C3
+product_url: https://www.toptek-co.com/public/toggle_switch.pdf
+datasheet_url: https://www.toptek-co.com/public/toggle_switch.pdf
+datasheet_note: Toptek Toggle Switch pp. 2-3. MTS ordering key and AC ratings p. 2. Exact MTS-102-C3 ON-ON, photo
+  and five-hole PCB drawing p. 3 upper left. The MTS-103-C3 pictured alongside has a centre-off position.
+kicad:
+  symbol: OOMP_Custom:electronic_switch_toggle_spdt_through_hole_right_angle_on_on_toptek_mts_102_c3
+  machine_solder: OOMP_Custom:electronic_switch_toggle_spdt_through_hole_right_angle_on_on_toptek_mts_102_c3
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: T1
+    type: passive
+  pin_2:
+    number: '2'
+    name: COM
+    type: passive
+  pin_3:
+    number: '3'
+    name: T2
+    type: passive
+  pin_4:
+    number: '4'
+    name: TAB1
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: TAB2
+    type: no_connect
+dimensions_mm:
+  length: 13.2
+  width: 27.75
+  height: 10.6
+  body_height: 7.9
+  lead_pitch: 4.7
+  anchor_pitch: 5.0
+  row_spacing: 12.7
+  hole_diameter: 1.9
+  tail_length: 2.7
+  lever_diameter: 3
+  lever_length: 6.9
+  bushing_diameter: 6
+  bushing_length: 7.3
+  flange_thickness: 0.5
+electrical:
+  configuration: SPDT maintained ON-ON, short C handle and PC-H terminal 3
+  rating: 3 A at 125 VAC or 1.5 A at 250 VAC. DC switching rating unspecified.
+  contact_resistance: 20 milliohm maximum
+  insulation_resistance: 1000 megohm minimum at 500 VDC
+  dielectric_strength: 1000 VAC for one minute
+  operating_temperature: -25 to +85 C
+  electrical_life_cycles: 10000
+drawing_handoff:
+  package_reference: Toptek MTS-102-C3 p. 3, horizontal PC-H mounting with two front supports and three rear terminals.
+  dimensions: 13.2 mm across, 7.9 mm above PCB and 2.7 mm tails. Lever diameter 3 x 6.9 mm, bushing diameter 6 x
+    7.3 mm. Centred depth 27.75 mm includes half the 1.2 mm formed terminal thickness, 12.95 mm from contact centre
+    to flange face, bushing and lever.
+  orientation: Looking down on F.Cu, handle toward positive KiCad Y. Pins 1, 2 and 3 left to right. Contact 2 is
+    common per SparkFun symbol. Tabs 4 and 5 are mechanical and left unwired. Manufacturer gives no pin numbers
+    or throw direction.
+  marking: No legible fixed case legend in the p. 3 photo. Omit catalogue captions, terminal numbers and variable
+    codes.
+  model_reference: Photo and dimensioned view p. 3. Blue body, formed terminals, metal cover and rounded lever.
+    Handle centred for scale only. Rear moulding depth, terminal bends, clip profiles, colours and finish are illustrative.
+  land_pattern: Five diameter 1.90 mm PTH. Contacts at X -4.70, 0, +4.70 and Y +1.27. Anchors X -2.50 and +2.50
+    at Y +13.97. Toptek p. 3 gives the drills, pitches and 12.70 mm row separation. Original S2 supplies the numbering,
+    origin and 3 mm copper. Rectangular fabrication envelope includes the centred handle.
+  board_evidence: Rank 1007. SparkFun RedBoard Edge DEV-14525 original KiCad RedBoard_Edge.sch S2 field 4 specifies
+    PRT-13888. RedBoard_Edge-cache.lib SWITCH_TOGGLE_SPST_RIGHT_ANGLE shows SPDT wired as SPST. S2 pad 1 unused,
+    2 to J20 VIN0, 3 to D1 anode. TOGGLE_SWITCH-102-C3 has the same five-hole pattern. Nominal centred tip Y 28.42
+    versus 27.97 mm on source F.Fab, an extra 0.45 mm.
+  assembly: Hold assembly. Confirm the DC switching and inrush ratings for VIN, continuity from 2 to each throw,
+    lever direction, support isolation, panel fit and full travel on a sample. Toptek lists AC loads only.
+procurement_notes: Toptek MTS-102-C3 is a compatible-pattern selection. The original manufacturer behind SparkFun
+  PRT-13888 remains unconfirmed.

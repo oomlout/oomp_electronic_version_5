@@ -1,0 +1,73 @@
+category: switch
+category_name: Switch
+dimensions_mm:
+  actuator_projection: 0.8
+  actuator_width: 2.2
+  estimated_height: 1.85
+  land_pitch: 5.9
+  outline_depth: 4.2
+  outline_width: 6
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Measure initial and steady contact current during battery
+    and USB operation, including MCU PF0 drive or clamp paths. Confirm reliable dry-circuit
+    switching with the supplier or identify a lower-minimum switch. Check actuator
+    clearance, force and rest state.
+  board_evidence: Adafruit Microtouch U2. Binary EAGLE KSSMINI / KSSMINISWITCH, converted
+    board front placement −90°. P$1 LIPO and P$2 REGEN. Two 1.70 × 3.70 mm lands at
+    local X −2.85 and +3.05. Littelfuse C&K KSS sheet pp. 1–3 identifies a mechanically
+    plausible KSS221G LFS (Y39A22110FP) SPST normally open momentary silver variant,
+    2.0 ±0.5 N, 0.30 ±0.15 mm travel. Adafruit's separate NeoKey Trinkey library lists
+    KSS221GLFS only for its BTN_CK_KSS package. Neither proves the original Microtouch
+    order.
+  dimensions: Original silk body 6.0 × 4.2 mm and actuator end Y +2.90. Board centreline
+    2.00 mm from the left edge, X 186.9945 vs 184.9945 mm. Candidate body 5.5 × 3.5
+    mm, total 7.0 × 4.4 × 1.70 mm, nominal housing setback 0.25 mm and tip projects
+    0.65 mm beyond the edge. Candidate tip 2.50 mm wide vs 2.20 mm silk. Vendor p.
+    1 two 1.55 × 3.20 mm pads on 5.75 mm centres would fit within original lands at
+    local X offset +0.10 mm. Check enclosure, actuator height, overtravel and force.
+  land_pattern: Original board data via ranked_intake --batch 601_1100 1003 --pads.
+    No production footprint assigned.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1003. Approximate
+    display only.
+  orientation: Front at −90°. Converted local actuator extends in +Y. Land P$1 at
+    X −2.85, P$2 at +3.05.
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 1003, U2. See queue/601_1100/research.json.
+electrical:
+  pinout: P$1 LIPO and P$2 REGEN. REGEN connects LP298XS LDO0 pin 3, ATmega32U4 U$1
+    pin 41 PF0, R6 100 kΩ to ground, R14 10 kΩ to 5V and R16 10 kΩ to VCC. At an illustrative
+    4.2 V LIPO, R6 draws 42 µA. Even with both other rails at zero the resistor paths
+    total just 882 µA. Actual load also depends on MCU state, regulator input, supply
+    rails and population. The KSS minimum is 1 mA for both silver and gold contacts,
+    with maxima of 50 and 10 mA respectively (p. 1). Reliable switching at the board
+    load is unproven.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: ''
+  symbol: ''
+lcsc_search: tactile side actuated kssmini interface switch
+manufacturers: []
+name_proper: Microtouch KSSMINI side-actuated switch interface (board reference)
+name_readable: Microtouch KSSMINI side-actuated switch interface (board reference)
+name_readable_override: Microtouch KSSMINI side-actuated switch interface (board reference)
+name_short: Microtouch KSSMINI side-actuated switch interface (board reference)
+procurement_notes: No verified order assigned. Exact KSS suffix, enclosure fit, switch
+  force and guaranteed contact operation at low current.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: switch
+taxonomy_3: tactile
+taxonomy_4: surface_mount
+taxonomy_5: side_actuated
+taxonomy_6: kssmini_interface
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_switch_tactile_surface_mount_side_actuated_kssmini_interface/working.yaml

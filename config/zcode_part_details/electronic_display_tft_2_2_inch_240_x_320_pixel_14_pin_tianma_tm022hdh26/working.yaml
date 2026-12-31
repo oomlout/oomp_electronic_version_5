@@ -1,0 +1,128 @@
+taxonomy_2: display
+taxonomy_3: tft
+taxonomy_4: 2_2_inch
+taxonomy_5: 240_x_320_pixel
+taxonomy_6: 14_pin
+taxonomy_14: tianma
+taxonomy_15: tm022hdh26
+manufacturer: Shanghai Tianma Micro-Electronics
+part_number_manufacturer: TM022HDH26
+name_readable_override: Tianma TM022HDH26 2.2 inch 240 × 320 SPI TFT LCD with ILI9340C and 14-way flex
+product_url: https://datasheet4u.com/datasheets/Tianma/TM022HDH26/855551
+datasheet_url: https://datasheet4u.com/pdf/855551/TM022HDH26.pdf
+datasheet_note: Shanghai Tianma Micro-Electronics TM022HDH26 preliminary specification V1.0, 21 February 2011
+  via Datasheet4U. Specifications p. 4, terminals p. 5, ratings pp. 6–7, timing pp. 9–14. Mechanical drawing
+  TM022HDH26-00 p. 20. Cover and Adafruit identify TM022HDH26. Confirm the fitted revision.
+kicad:
+  symbol: OOMP_Custom:electronic_display_tft_2_2_inch_240_x_320_pixel_14_pin_tianma_tm022hdh26
+  machine_solder: OOMP_Custom:electronic_display_tft_2_2_inch_240_x_320_pixel_14_pin_tianma_tm022hdh26
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: GND
+    type: power_in
+  pin_2:
+    number: '2'
+    name: RESET
+    type: input
+  pin_3:
+    number: '3'
+    name: SCL
+    type: input
+  pin_4:
+    number: '4'
+    name: D/CX
+    type: input
+  pin_5:
+    number: '5'
+    name: CS
+    type: input
+  pin_6:
+    number: '6'
+    name: SDI
+    type: input
+  pin_7:
+    number: '7'
+    name: SDO
+    type: output
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: VCC
+    type: power_in
+  pin_10:
+    number: '10'
+    name: LEDA
+    type: passive
+  pin_11:
+    number: '11'
+    name: LEDK1
+    type: passive
+  pin_12:
+    number: '12'
+    name: LEDK2
+    type: passive
+  pin_13:
+    number: '13'
+    name: LEDK3
+    type: passive
+  pin_14:
+    number: '14'
+    name: LEDK4
+    type: passive
+dimensions_mm:
+  length: 40.1
+  width: 75.2
+  height: 3.55
+  panel_width: 40.1
+  panel_height: 55.2
+  panel_thickness: 2.35
+  rear_peg_projection: 1.2
+  active_width: 33.84
+  active_height: 45.12
+  viewing_width: 34.84
+  viewing_height: 46.12
+  pixel_pitch: 0.141
+  lead_pitch: 0.8
+  flex_extension: 20.0
+  flex_tip_width: 15.9
+  flex_alignment_pitch: 13.3
+electrical:
+  driver: ILI9340C, four-wire SPI, 8-bit serial transactions. 65K or 262K colours, no touch panel.
+  supply_voltage: Pin 9 feeds both rails. Use the overlap 2.3–3.3 V, 2.8 V typical. Logic alone is listed as
+    1.65–3.3 V and analog as 2.3–3.3 V. VIH ≥0.7 VCC, VIL ≤0.3 VCC.
+  backlight: Common anode 10, four separate cathodes 11–14. At 25 °C each LED is typically 15 mA at 3.2 V,
+    absolute maximum 25 mA per LED. Limit each branch separately. Four at nominal current total 60 mA.
+  timing: At 25 °C, write clock period ≥100 ns and read ≥150 ns. RESET low ≥10 µs. See pp. 12–14 for reset
+    recovery and power sequencing. Enable the backlight after display on.
+  operating_temperature: −20 to +70 °C
+drawing_handoff:
+  package_reference: TM022HDH26-00 p. 20. 2.2 inch portrait module with integral solder flex. Viewing direction
+    6 o’clock.
+  dimensions: Panel 40.10 × 55.20 × 2.35 excluding double-sided tape. Three rear pegs project 1.20. Display
+    envelope 40.10 × 75.20 × 3.55 with 20.00 unfolded flex extension. Active area starts 3.13 from left and
+    2.96 from top.
+  orientation: Viewing face up with the unfolded tail below. Pin 1 leftmost and pin 14 rightmost. The rear
+    view reverses the sequence. PCB lands represent the folded placement.
+  marking: No readable fixed legend established. Omit drawing annotations, temporary film, serial and production
+    text. Screen illustrated off.
+  model_reference: Based on p. 20, viewing face up and flex extended. Simplified rear features, tape, plating,
+    inactive glass, frame, stack and flex openings. Finger width and finish illustrative. Includes three locating
+    pegs. No adhesive or removable film in the envelope. Display only.
+  land_pattern: Host pattern only, matching original U2. Fourteen 0.50 × 3.00 mm lands without paste at 0.80
+    pitch. KiCad local pin 1 at (-5.20,11.184), pin 14 at (5.20,11.184). Ø1 NPTH pair at (±6.65,11.534) and
+    four Ø1 holes on 37 × 46.5 centres. Tianma p. 20 shows 13.30 and 10.40 spans, three rear pegs and no recommended
+    PCB artwork. The printed pitch formula is inconsistent. Fourteen contacts give thirteen 0.80 intervals.
+    Confirm fit and solder process.
+  board_evidence: Adafruit PiTFT 2.2 inch HAT U2 R90, DISP_LCD_TM022HDH26. Pins 1/8 ground, 2 TFT_RST pulled
+    up by R6 (10 kΩ) with supervisor IC1, 3 SPI_SCLK, 4 TFT_DC, 5 SPI_CE0, 6 SPI_MOSI, 7 SPI_MISO, 9 at 3.3
+    V. Pin 10 at 5 V is the backlight anode only. Pins 11–14 have separate 100 Ω resistors R4/R5/R8/R7 respectively
+    to the collector of low-side Q1 MMBT2222.
+  assembly: Assembly hold. Verify the exact panel revision, exposed tail face, bend radius and alignment before
+    soldering. Trial-fit the three Ø1 ±0.10 pegs against the four Ø1 host holes and check adhesive thickness.
+    Confirm the current in each LED over supply and temperature, SPI timing, reset and logic levels. Keep 5
+    V off VCC and logic pins.

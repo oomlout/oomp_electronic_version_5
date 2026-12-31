@@ -1,0 +1,97 @@
+category: connector
+category_name: Connector
+datasheet_note: Molex SD-87758-107 Rev A7 pp. 1–2. Ordering legend 87758-02** plus
+  plating 16 gives 87758-0216, DigiKey 0877580216. Sheet 1 note 6 covers rough edges
+  on cut 2-circuit strips.
+datasheet_url: https://www.molex.com/pdm_docs/sd/877580216_sd.pdf
+dimensions_mm:
+  board_drill: 0.9
+  estimated_cut_width: 2.0
+  height: 8.1
+  insulator_height: 1.5
+  length: 2.0
+  mating_length: 4.0
+  pad_diameter: 1.27
+  pin_width: 0.5
+  pitch: 2.0
+  row_spacing: 2.0
+  solder_tail_length: 2.6
+  width: 4.0
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check cable polarity and recess clearance on the unkeyed
+    header. Confirm the finished hole tolerance and annular ring with the board fabricator.
+    Allow for rough cut edges.
+  board_evidence: Adafruit Feather 32u4 FONA Eagle X5 and X6, deviceset 87758-0216
+    and gates -1/-2, both R270. X5 carries MIC2+/MIC2− and X6 SPEAKER2+/SPEAKER2−
+    on pins 1/2 respectively. Both have 1.27 lands, 0.90 drills on 2.00 spacing. The
+    source value 1x2 refers to two pins. Molex defines two rows and one column.
+  dimensions: Molex 4.00 row depth, 1.50 housing, 4.00 ±0.25 posts and 2.60 ±0.30
+    tails. 8.10 overall. Dimension A not specified for two circuits. Estimated 2.00
+    cut width for display and courtyard based on 2 mm column pitch. Tip tapers and
+    edge grooves illustrative.
+  land_pattern: Sheet 1 recommended finished hole Ø0.90 ±0.05 on 2.00 centres. Ø1.27
+    copper from original board. KiCad generic 2x01 uses a smaller 0.80 hole, so retain
+    the drawing-specific footprint. No separate support legs or mounting holes.
+  marking: No marking evidenced on the two-circuit cut header. Pin 1 on the fabrication
+    layer only.
+  model_reference: Molex 4.00 row depth, 1.50 housing, 4.00 ±0.25 posts and 2.60 ±0.30
+    tails. 8.10 overall. Dimension A not specified for two circuits. Estimated 2.00
+    cut width for display and courtyard based on 2 mm column pitch. Tip tapers and
+    edge grooves illustrative.
+  orientation: View from mating end. Circuit 1 above 2 per sheet 1. The unrotated
+    Eagle package has 1 below 2, a 180° rotation. No polarity key.
+  package_reference: Molex SD-87758-107 Rev A7, 87758-0216 two-circuit vertical male
+    header.
+electrical:
+  board_thickness: 1.60 ±0.10 mm recommended. Product specification PS-87761-100.
+  circuits: 2
+  contacts: 0.50 square phosphor bronze 510. Plating 16 uses 0.38 µm minimum gold
+    in contact area and tin at solder tails over nickel overall.
+  housing: Black UL 94V-0 nylon 46 with 30% glass fill. Unshrouded male contacts,
+    vertical mating.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_header_2_mm_pitch_through_hole_dual_row_2_pin_male_molex_0877580216
+  symbol: Connector_Generic:Conn_02x01
+lcsc_search: 0877580216
+manufacturer: Molex
+manufacturers:
+- manufacturer: Molex
+  part_number: 0877580216
+name_proper: Molex 0877580216 dual-row 2-pin vertical header, 2 mm pitch, selective
+  gold
+name_readable: Molex 0877580216 dual-row 2-pin vertical header, 2 mm pitch, selective
+  gold
+name_readable_override: Molex 0877580216 dual-row 2-pin vertical header, 2 mm pitch,
+  selective gold
+name_short: Molex 0877580216 dual-row 2-pin vertical header, 2 mm pitch, selective
+  gold
+part_number_manufacturer: 0877580216
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://www.digikey.co.uk/en/products/detail/molex/0877580216/3313003
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: molex
+taxonomy_15: 0877580216
+taxonomy_2: connector
+taxonomy_3: header
+taxonomy_4: 2_mm_pitch
+taxonomy_5: through_hole
+taxonomy_6: dual_row
+taxonomy_7: 2_pin
+taxonomy_8: male
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_header_2_mm_pitch_through_hole_dual_row_2_pin_male_molex_0877580216/working.yaml

@@ -1,0 +1,110 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: accelerometer
+taxonomy_5: lga_16
+taxonomy_14: stmicroelectronics
+taxonomy_15: lis331hh
+name_readable_override: STMicroelectronics LIS331HH 3-axis high-g accelerometer, LGA-16
+manufacturer: STMicroelectronics
+part_number_manufacturer: LIS331HH
+product_url: https://github.com/sparkfun/Triple_Axis_Accelerometer_Breakout-LIS331
+datasheet_url: https://media.digikey.com/pdf/Data%20Sheets/ST%20Microelectronics%20PDFS/LIS331HH.pdf
+datasheet_note: STMicroelectronics preliminary Doc ID 16366 Rev 1, October 2009. Features and tray order p.
+  1, pin view and functions pp. 7–8, Fig. 12 package p. 35. DigiKey copy linked by KiCad.
+kicad:
+  symbol: Sensor_Motion:LIS331HH
+  machine_solder: Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y
+pins:
+  pin_1:
+    number: '1'
+    name: Vdd_IO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: SCL/SPC
+    type: input
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: SA0/SDO
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: ~{CS}
+    type: input
+  pin_9:
+    number: '9'
+    name: INT2
+    type: output
+  pin_10:
+    number: '10'
+    name: RES_GND
+    type: passive
+  pin_11:
+    number: '11'
+    name: INT1
+    type: output
+  pin_12:
+    number: '12'
+    name: GND
+    type: passive
+  pin_13:
+    number: '13'
+    name: GND
+    type: passive
+  pin_14:
+    number: '14'
+    name: Vdd
+    type: power_in
+  pin_15:
+    number: '15'
+    name: RES_VDD
+    type: passive
+  pin_16:
+    number: '16'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 3.0
+  width: 3.0
+  height: 1.0
+  height_max: 1.0
+  lead_pitch: 0.5
+electrical:
+  supply_voltage: 2.16 to 3.6 V
+  interface: I²C or SPI
+  operating_temperature: −40 to +85 °C
+  range: ±6, ±12 or ±24 g
+  output_rate: 0.5 Hz to 1 kHz
+drawing_handoff:
+  package_reference: STMicroelectronics preliminary Doc ID 16366 Rev 1, October 2009. Features and tray order
+    p. 1, pin view and functions pp. 7–8, Fig. 12 package p. 35. DigiKey copy linked by KiCad.
+  dimensions: 16-terminal LGA, 3.00 ±0.15 mm square, maximum height 1 mm. Pitch 0.50 mm, five terminals per
+    vertical side and three per horizontal side.
+  orientation: Top view with pin 1 mark upper left. Pin 10 reserved tied low and pin 15 reserved tied high.
+    Pin 7 is an address input in I²C mode and data output for four-wire SPI. KiCad models pin 7 as output.
+  marking: Show Fig. 12 pin 1 marker only. Do not transfer H3D3 text from H3LIS331DL.
+  model_reference: Reuse KiCad 3 × 3 LGA-16 3 × 5 perimeter model at 1.00 mm maximum thickness, scaling native
+    height from 1.025 mm. Index and terminal finishes illustrative.
+  land_pattern: KiCad LGA-16 lands 0.55 × 0.35 mm on 1.225 mm offsets. Board 0.70 × 0.28 at 1.40. Review overlap
+    and paste before assembly.
+  board_evidence: SparkFun Triple Axis Accelerometer Breakout U1, SEN-10345. https://github.com/sparkfun/Triple_Axis_Accelerometer_Breakout-LIS331
+    identifies LIS331HH specifically. 1/14/15 VCC, 5/10/12/13/16 ground, 2/3 open, serial bus 4/6/7/8 and interrupt
+    pins 9/11 agree. Distinct from SEN-14480 H3LIS331DL.
+  assembly: Confirm tray or reel and latest datasheet before purchasing. Review stress relief and stencil.
+    Pull CS high for I²C and set SA0. Check scale factor for LIS331HH.

@@ -1,0 +1,97 @@
+taxonomy_2: sensor
+taxonomy_3: distance
+taxonomy_4: time_of_flight
+taxonomy_5: lga_12
+taxonomy_14: rf_digital
+taxonomy_15: rfd77402
+name_readable_override: RF Digital Simblee RFD77402 time-of-flight sensor module, 12 pads
+manufacturer: RF Digital
+part_number_manufacturer: RFD77402
+product_url: https://learn.sparkfun.com/tutorials/qwiic-distance-sensor-rfd77402-hookup-guide/resources-and-going-f
+datasheet_url: https://cdn.sparkfun.com/assets/a/d/3/e/2/Simblee_RFD77402_Datasheet_Rev_1-8__1_.pdf
+datasheet_note: RF Digital RFD77402 datasheet v1.8, 24 July 2017, pp. 5–8, 33–35.
+kicad:
+  symbol: OOMP_Custom:electronic_sensor_distance_time_of_flight_lga_12_rf_digital_rfd77402
+  machine_solder: OOMP_Custom:electronic_sensor_distance_time_of_flight_lga_12_rf_digital_rfd77402
+pins:
+  pin_1:
+    number: '1'
+    name: INT
+    type: output
+  pin_2:
+    number: '2'
+    name: NC
+    type: no_connect
+  pin_3:
+    number: '3'
+    name: NC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: SCL
+    type: input
+  pin_6:
+    number: '6'
+    name: SDA
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: NC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: VDD
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VDD
+    type: power_in
+  pin_11:
+    number: '11'
+    name: NC
+    type: no_connect
+  pin_12:
+    number: '12'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4.8
+  width: 2.8
+  height: 1.0
+  lead_pitch: 0.75
+  row_spacing: 2.0
+  pad_width: 0.55
+  pad_length: 0.6
+  lens_diameter: 0.9
+  lens_spacing: 3.36
+electrical:
+  supply_voltage: 2.7–3.3 V, 3.0 V typical
+  interface: I2C 7-bit address 0x4C, up to 1 MHz. Configure open-drain INT for a 1.8 V pull-up.
+  measurement: 100–2000 mm with 90% target reflectivity, dark environment and no cover glass. Up to 10 Hz.
+  optical: 850 nm VCSEL, 55° field of view, 29° illumination. See pp. 34–35 for cover glass and safety.
+  operating_temperature: -10 to +60 °C
+drawing_handoff:
+  package_reference: LGA 12
+  dimensions: P. 33 Figs. 18–19 body 4.80 by 2.80 by 1.00. RX at -1.66, TX at 1.70, both Ø0.90. Lens relief, substrate
+    colour, terminal thickness and optics illustrative.
+  orientation: P. 33 Fig. 18 top with TX to right, RX to left. Pin 1 at upper right by TX, 6 at upper left. Rotate
+    90° counterclockwise for the p. 6 pin map and source board.
+  land_pattern: P. 33 Fig. 19 copper coordinates. Width 0.55 by 0.60 on 0.75 pitch. Overall span 2.60 implies 2.00
+    row centres. Pin 1 lower left chamfer 0.197. Set board mask expansion 0.05 per side for 0.65 by 0.70 openings
+    and verify chamfer clearance.
+  marking: P. 33 pin 1 dot only. No literal package legend established.
+  model_reference: P. 33 Figs. 18–19 body 4.80 by 2.80 by 1.00. RX at -1.66, TX at 1.70, both Ø0.90. Lens relief,
+    substrate colour, terminal thickness and optics illustrative.
+  board_evidence: U1 on sparkfun_qwiic_distance_rfd77402_rfd77402_to_f_sensor. RFD77402 on custom 12-pad footprint,
+    0.75 pitch and 2.6 row spacing. INT 1, SCL 5, SDA 6, 3.3 V 8/10, ground 9/12 and others open. Schematic unavailable.
+  assembly: Hold assembly. Original pads are 0.55 by 1.00 on 2.60 mm rows versus recommended 0.55 by 0.60 on 2.00
+    rows. Verify paste, solder mask and orientation. Rail 3.3 V is already at maximum, check tolerance, laser safety
+    and optical keepout.

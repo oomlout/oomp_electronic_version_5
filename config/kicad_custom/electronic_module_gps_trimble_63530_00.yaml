@@ -1,0 +1,253 @@
+id: electronic_module_gps_trimble_63530_00
+evidence: Trimble Copernicus II receiver manual 63530-10 Rev B, PDF pp. 45, 49, 52–54, 88, 90–91. Fig. 7.4 and original
+  SparkFun Eagle. 28 copper lands 1.651 × 0.762 on pitch 1.27 and 18.3642 row spacing. Central front copper keepout.
+  Manually clear solder mask there per Fig. 7.4. Standard 1:1 apertures require stencil review. For 5 ± 1 mil foil
+  see Fig. 7.5 and original Eagle stepped outer toe 0.9652 wide with 0.1016 extension, not generated.
+symbol:
+  reference: U
+  left:
+  - - 1
+    - GND
+    - power_in
+  - - 2
+    - RF_GND
+    - power_in
+  - - 3
+    - RF_IN
+    - input
+  - - 4
+    - RF_GND
+    - power_in
+  - - 5
+    - ~{LNA_XEN}
+    - output
+  - - 6
+    - VBAT
+    - power_in
+  - - 7
+    - OPEN
+    - input
+  - - 8
+    - SHORT
+    - bidirectional
+  - - 9
+    - RESERVED1
+    - no_connect
+  - - 10
+    - RESERVED2
+    - no_connect
+  - - 11
+    - ~{XRESET}
+    - input
+  - - 12
+    - VCC
+    - power_in
+  - - 13
+    - GND
+    - power_in
+  - - 14
+    - GND
+    - power_in
+  right:
+  - - 28
+    - GND
+    - power_in
+  - - 27
+    - GND
+    - power_in
+  - - 26
+    - RESERVED7
+    - no_connect
+  - - 25
+    - RESERVED6
+    - no_connect
+  - - 24
+    - TXD_B
+    - output
+  - - 23
+    - TXD_A
+    - output
+  - - 22
+    - RESERVED5
+    - no_connect
+  - - 21
+    - RXD_A
+    - input
+  - - 20
+    - RXD_B
+    - input
+  - - 19
+    - PPS
+    - output
+  - - 18
+    - RESERVED4
+    - no_connect
+  - - 17
+    - RESERVED3
+    - no_connect
+  - - 16
+    - ~{XSTANDBY}
+    - input
+  - - 15
+    - GND
+    - power_in
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 19.0
+  - 19.0
+  margin: 0.5
+  pads:
+  - - 1
+    - -9.1821
+    - -8.255
+    - 1.651
+    - 0.762
+  - - 2
+    - -9.1821
+    - -6.985
+    - 1.651
+    - 0.762
+  - - 3
+    - -9.1821
+    - -5.715
+    - 1.651
+    - 0.762
+  - - 4
+    - -9.1821
+    - -4.445
+    - 1.651
+    - 0.762
+  - - 5
+    - -9.1821
+    - -3.175
+    - 1.651
+    - 0.762
+  - - 6
+    - -9.1821
+    - -1.905
+    - 1.651
+    - 0.762
+  - - 7
+    - -9.1821
+    - -0.635
+    - 1.651
+    - 0.762
+  - - 8
+    - -9.1821
+    - 0.635
+    - 1.651
+    - 0.762
+  - - 9
+    - -9.1821
+    - 1.905
+    - 1.651
+    - 0.762
+  - - 10
+    - -9.1821
+    - 3.175
+    - 1.651
+    - 0.762
+  - - 11
+    - -9.1821
+    - 4.445
+    - 1.651
+    - 0.762
+  - - 12
+    - -9.1821
+    - 5.715
+    - 1.651
+    - 0.762
+  - - 13
+    - -9.1821
+    - 6.985
+    - 1.651
+    - 0.762
+  - - 14
+    - -9.1821
+    - 8.255
+    - 1.651
+    - 0.762
+  - - 15
+    - 9.1821
+    - 8.255
+    - 1.651
+    - 0.762
+  - - 16
+    - 9.1821
+    - 6.985
+    - 1.651
+    - 0.762
+  - - 17
+    - 9.1821
+    - 5.715
+    - 1.651
+    - 0.762
+  - - 18
+    - 9.1821
+    - 4.445
+    - 1.651
+    - 0.762
+  - - 19
+    - 9.1821
+    - 3.175
+    - 1.651
+    - 0.762
+  - - 20
+    - 9.1821
+    - 1.905
+    - 1.651
+    - 0.762
+  - - 21
+    - 9.1821
+    - 0.635
+    - 1.651
+    - 0.762
+  - - 22
+    - 9.1821
+    - -0.635
+    - 1.651
+    - 0.762
+  - - 23
+    - 9.1821
+    - -1.905
+    - 1.651
+    - 0.762
+  - - 24
+    - 9.1821
+    - -3.175
+    - 1.651
+    - 0.762
+  - - 25
+    - 9.1821
+    - -4.445
+    - 1.651
+    - 0.762
+  - - 26
+    - 9.1821
+    - -5.715
+    - 1.651
+    - 0.762
+  - - 27
+    - 9.1821
+    - -6.985
+    - 1.651
+    - 0.762
+  - - 28
+    - 9.1821
+    - -8.255
+    - 1.651
+    - 0.762
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -7.7
+    - -8.0
+    - 0.42
+  front_copper_keepout:
+  - 0
+  - 0
+  - 16.71
+  - 19.0

@@ -13,7 +13,7 @@ Find this part by its short code **`3363M`** or the three words **execute celery
 
 - **dimensions** — Body 2.9 &#x00D7; 1.6 mm. Height up to 1.3 mm. Pitch 0.95 mm. Typical lead span 2.8 mm.
 - **land pattern** — Recommended pads 0.66 &#x00D7; 1.02 mm on 2.60 mm centres.
-- **marking** — KB33 over variable code illustrated on p. 13.
+- **marking** — KB33 with underbar beneath KB, above variable trace code, illustrated on p. 13.
 - **model reference** — Package_TO_SOT_SMD:SOT-23-5
 - **orientation** — Pin 1 IN shown at upper right with three leads up. Pin 4 is bypass on the fixed device.
 - **package reference** — M5 SOT-23-5, drawing SOT23-5LD-PL-1.

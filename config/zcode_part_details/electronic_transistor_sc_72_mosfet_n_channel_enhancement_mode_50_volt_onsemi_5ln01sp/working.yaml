@@ -1,0 +1,66 @@
+taxonomy_2: transistor
+taxonomy_3: sc_72
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 50_volt
+taxonomy_14: onsemi
+taxonomy_15: 5ln01sp
+name_readable_override: onsemi 5LN01SP 50 V 100 mA enhancement-mode N-channel MOSFET, SPA SC-72
+manufacturer: onsemi
+part_number_manufacturer: 5LN01SP
+product_url: https://www.digikey.com/en/products/detail/onsemi/5LN01SP/4847518
+datasheet_url: https://cdn.sparkfun.com/assets/learn_tutorials/4/2/3/5ln01sp.PDF
+datasheet_note: ON Semiconductor EN6559C, March 2014, PDF p. 1 SC-72 SPA case 7524-007, 500-piece bag order,
+  YB front marking and S-D-G leadout. Page 2 electrical ratings. Obsolete per DigiKey.
+kicad:
+  symbol: OOMP_Custom:electronic_transistor_sc_72_mosfet_n_channel_enhancement_mode_50_volt_onsemi_5ln01sp
+  machine_solder: OOMP_Custom:electronic_transistor_sc_72_mosfet_n_channel_enhancement_mode_50_volt_onsemi_5ln01sp
+pins:
+  pin_1:
+    number: '1'
+    name: S
+    type: passive
+  pin_2:
+    number: '2'
+    name: D
+    type: passive
+  pin_3:
+    number: '3'
+    name: G
+    type: input
+dimensions_mm:
+  length: 4.0
+  width: 2.2
+  height: 18.0
+  body_height: 3.0
+  lead_pitch: 1.3
+  lead_width: 0.4
+  lead_thickness: 0.4
+  lead_length: 15.0
+electrical:
+  vdss: 50 V
+  vgss: ±10 V
+  drain_current: 100 mA DC or 400 mA pulsed at 25 °C, pulse ≤10 µs and duty ≤1%
+  power: 250 mW at 25 °C
+  on_resistance: 7.8 ohm maximum at VGS 4 V and ID 50 mA, 20 ohm maximum at VGS 1.5 V and ID 10 mA
+  gate_threshold: 0.4 to 1.3 V at 100 µA, 10 V drain bias
+drawing_handoff:
+  package_reference: ON Semiconductor EN6559C, March 2014, PDF p. 1 SC-72 SPA case 7524-007, 500-piece bag
+    order, YB front marking and S-D-G leadout. Page 2 electrical ratings. Obsolete per DigiKey.
+  dimensions: Case 7524-007 SPA. Body nominal 4.00 × 2.20 × 3.00 mm. Three 15.0 mm leads at 1.30 mm pitch,
+    nominal 0.40 mm square with 0.50 wide retaining steps.
+  orientation: Face the YB legend with leads down. Source 1 left, drain 2 centre, gate 3 right. Top view footprint
+    with legend facing the lower edge.
+  marking: Page 1 shows YB on the front of the body. Only those two letters are included as physical front
+    lettering. Omit lot code and keep the top unprinted.
+  model_reference: Case 7524-007 with straight full-length leads. Body taper and front lettering YB illustrative.
+    No preforming assumed.
+  land_pattern: New straight-lead layout on 1.30 mm pitch. 1.10 × 1.52 mm lands and 0.80 mm finished holes
+    as engineering choices for 0.40 mm square leads. Verify annulus and fabrication tolerances. No direct footprint
+    swap on the source board.
+  board_evidence: SparkFun Proto Pedal Gyrator EQ Q1 is explicitly 5LN01SP, TO-92-AMMO. Source 1 on N$2, drain
+    2 VCC, gate 3 N$1. Original Ø0.8128 drills on 2.54 pitch. S-D-G is correct but body is SPA SC-72, not TO-92.
+  assembly: Assembly hold for original PCB. Support the leads clear of the case and form the two outer leads
+    from 1.30 to 2.54 mm pitch before insertion. Check standoff, hole fit and polarity on a physical sample.
+    Handle as ESD sensitive and verify bias at minimum supply.

@@ -1,0 +1,193 @@
+category: other
+category_name: Other
+datasheet_note: Trimble Copernicus II receiver manual 63530-10 Rev B, PDF pp. 45,
+  49, 52–54, 88, 90–91.
+datasheet_url: https://cdn.sparkfun.com/datasheets/Sensors/GPS/63530-10_Rev-B_Manual_Copernicus-II.pdf
+dimensions_mm:
+  height: 2.54
+  lead_pitch: 1.27
+  length: 19.0
+  pad_length: 1.651
+  pad_width: 0.762
+  row_spacing: 18.3642
+  width: 19.0
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Do not use reserved breakouts. Tie XSTANDBY high if unused
+    and check RF layout and antenna detection. Verify stencil and ensure bare laminate
+    under module by manually opening mask across the central keepout.
+  board_evidence: U1 on sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout.
+    COPERNICUS 28 pads on 1.27 pitch. RF input 3, LNA 5, VBAT 6, antenna open/short
+    7/8, reset 11, VCC 12, standby 16, PPS 19, RX B/A 20/21, TX A/B 23/24. Eagle deviceset
+    description explicitly identifies Copernicus II GPS and SKU GPS-07951. Trimble
+    ordering table p. 49 specifies 63530-00. Reserved pins 9,10,17,18,22,25,26 go
+    to header nets R1–7.
+  dimensions: Fig. 7.1 shielded 19 × 19 × 2.54 module with 28 castellations on 1.27
+    pitch, nominal 1.14 × 0.76 underside contacts. Shield relief, castellations, finish
+    and substrate thickness illustrative.
+  land_pattern: Fig. 7.4 and original SparkFun Eagle. 28 copper lands 1.651 × 0.762
+    on pitch 1.27 and 18.3642 row spacing. Central front copper keepout. Manually
+    clear solder mask there per Fig. 7.4. Standard 1:1 apertures require stencil review.
+    For 5 ± 1 mil foil see Fig. 7.5 and original Eagle stepped outer toe 0.9652 wide
+    with 0.1016 extension, not generated.
+  marking: Fig. 7.1 pin 1 index only. No variable label text reproduced.
+  model_reference: Fig. 7.1 shielded 19 × 19 × 2.54 module with 28 castellations on
+    1.27 pitch, nominal 1.14 × 0.76 underside contacts. Shield relief, castellations,
+    finish and substrate thickness illustrative.
+  orientation: Fig. 7.1 top view, pin 1 upper left proceeding down, 15 lower right.
+    SparkFun footprint rotated a quarter turn relative to diagram.
+  package_reference: GPS
+electrical:
+  antenna: 50 ohm single-ended RF on pin 3 flanked by RF grounds 2 and 4. LNA_XEN
+    is an active-low external LNA control signal. Provide external OPEN and SHORT
+    detection if used.
+  interface: Two serial ports with TSIP, TAIP and NMEA 0183 v3.0. PPS at 1 Hz.
+  operating_temperature: −40 to +85 °C
+  supply_current: 44 mA typical at 3.0 V
+  supply_voltage: 2.7–3.3 V VCC and VBAT. 50 mV peak-to-peak ripple maximum from 1
+    Hz to 1 MHz.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_module_gps_trimble_63530_00
+  symbol: OOMP_Custom:electronic_module_gps_trimble_63530_00
+lcsc_search: 63530-00
+manufacturer: Trimble
+manufacturers:
+- manufacturer: Trimble
+  part_number: 63530-00
+name_proper: Trimble Copernicus II GPS receiver module 63530-00
+name_readable: Trimble Copernicus II GPS receiver module 63530-00
+name_readable_override: Trimble Copernicus II GPS receiver module 63530-00
+name_short: Trimble Copernicus II GPS receiver module 63530-00
+part_number_manufacturer: 63530-00
+pins:
+  pin_1:
+    name: GND
+    number: '1'
+    type: power_in
+  pin_10:
+    name: RESERVED2
+    number: '10'
+    type: no_connect
+  pin_11:
+    name: ~{XRESET}
+    number: '11'
+    type: input
+  pin_12:
+    name: VCC
+    number: '12'
+    type: power_in
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_14:
+    name: GND
+    number: '14'
+    type: power_in
+  pin_15:
+    name: GND
+    number: '15'
+    type: power_in
+  pin_16:
+    name: ~{XSTANDBY}
+    number: '16'
+    type: input
+  pin_17:
+    name: RESERVED3
+    number: '17'
+    type: no_connect
+  pin_18:
+    name: RESERVED4
+    number: '18'
+    type: no_connect
+  pin_19:
+    name: PPS
+    number: '19'
+    type: output
+  pin_2:
+    name: RF_GND
+    number: '2'
+    type: power_in
+  pin_20:
+    name: RXD_B
+    number: '20'
+    type: input
+  pin_21:
+    name: RXD_A
+    number: '21'
+    type: input
+  pin_22:
+    name: RESERVED5
+    number: '22'
+    type: no_connect
+  pin_23:
+    name: TXD_A
+    number: '23'
+    type: output
+  pin_24:
+    name: TXD_B
+    number: '24'
+    type: output
+  pin_25:
+    name: RESERVED6
+    number: '25'
+    type: no_connect
+  pin_26:
+    name: RESERVED7
+    number: '26'
+    type: no_connect
+  pin_27:
+    name: GND
+    number: '27'
+    type: power_in
+  pin_28:
+    name: GND
+    number: '28'
+    type: power_in
+  pin_3:
+    name: RF_IN
+    number: '3'
+    type: input
+  pin_4:
+    name: RF_GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: ~{LNA_XEN}
+    number: '5'
+    type: output
+  pin_6:
+    name: VBAT
+    number: '6'
+    type: power_in
+  pin_7:
+    name: OPEN
+    number: '7'
+    type: input
+  pin_8:
+    name: SHORT
+    number: '8'
+    type: bidirectional
+  pin_9:
+    name: RESERVED1
+    number: '9'
+    type: no_connect
+product_url: https://learn.sparkfun.com/tutorials/copernicus-ii-hookup-guide/all
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: trimble
+taxonomy_15: '63530_00'
+taxonomy_2: module
+taxonomy_3: gps
+taxonomy_4: ''
+taxonomy_5: ''
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_module_gps_trimble_63530_00/working.yaml

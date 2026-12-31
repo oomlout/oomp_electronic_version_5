@@ -1,0 +1,51 @@
+taxonomy_2: resistor
+taxonomy_3: '0603'
+taxonomy_4: 370000_ohm
+manufacturer: KOA Speer
+part_number_manufacturer: RN73H1JTTD3703F100
+product_url: https://www.digikey.co.uk/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD3703F100/10687650
+datasheet_url: https://www.koaspeer.com/pdfs/RN73H.pdf
+datasheet_note: KOA Speer RN73H pp. 1–2. RN73H1JTTD3703F100 = 1J 0603, T tin, TD paper tape, 3703 = 370 kΩ,
+  F ±1%, 100 ppm/°C.
+procurement_notes: DigiKey lists this exact active RN73H order. A suitable selection for the value and package,
+  original BOM maker unknown.
+dimensions_mm:
+  length: 1.6
+  width: 0.8
+  height: 0.45
+  maximum_height: 0.55
+electrical:
+  resistance_tolerance: ±1%
+  power_rating: 0.100 W at 85 °C in standard mode
+  temperature_coefficient: ±100 ppm/°C
+  resistance: 370000 Ω
+pins:
+  pin_1:
+    number: '1'
+    name: Terminal 1
+    type: passive
+  pin_2:
+    number: '2'
+    name: Terminal 2
+    type: passive
+kicad:
+  symbol: Device:R_Small
+  machine_solder: Resistor_SMD:R_0603_1608Metric
+  hand_solder: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+drawing_handoff:
+  marking: RN73H p. 2 excludes marking for E192 values. 370 kΩ is E192. Leave top blank.
+  marking_source: datsheet.pdf p. 2
+  package_reference: KOA Speer RN73H1JTTD3703F100 imperial 0603
+  dimensions: 1.60 ±0.20 × 0.80 ±0.10 × 0.45 ±0.10 mm.
+  terminals: Tin over nickel, c and d each 0.30 ±0.10 mm.
+  land_pattern: No PCB land pattern given on pp. 1–2. Compare KiCad 1608Metric with 1.075 × 1.00 mm EAGLE lands
+    on 1.70 centres.
+  board_evidence: Adafruit MAX98357 stereo R2 370K R90, 0603-NO. Pad 1 SD, pad 2 VDD.
+  assembly: Check SD mode thresholds over the pull-up tolerance, footprint overlap and voltage derating. Limit
+    75 V and 0.1 W, whichever governs.
+  orientation: Two passive ends. Either orientation is electrically equivalent.
+  model_reference: KiCad Resistor_SMD:R_0603_1608Metric. Display height 0.45 mm. Finish and termination relief
+    are illustrative.
+diagram_evidence: KOA Speer RN73H pp. 1–2. RN73H1JTTD3703F100 = 1J 0603, T tin, TD paper tape, 3703 = 370 kΩ,
+  F ±1%, 100 ppm/°C. Tin over nickel, c and d each 0.30 ±0.10 mm. No PCB land pattern given on pp. 1–2. Compare
+  KiCad 1608Metric with 1.075 × 1.00 mm EAGLE lands on 1.70 centres.

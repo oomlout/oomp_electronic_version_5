@@ -41,7 +41,7 @@ Find this part by its short code **`9HC26`** or the three words **vessel act sal
 
 | Property | Value |
 | --- | --- |
-| Analog supply | 3.1 to 3.46 V AVDD and CPVDD |
+| Analog supply | AVDD 3.0 to 3.46 V in VCOM mode or 3.2 to 3.46 V in VREF mode. CPVDD 3.1 to 3.46 V. |
 | Digital supply | 1.65 to 1.95 V or 3.1 to 3.46 V DVDD |
 | Interface | I2S or left justified |
 | Ldoo | Internal rail decoupling or external 1.8 V supply according to configuration |

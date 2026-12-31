@@ -1,0 +1,85 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: infrared_preamplifier
+taxonomy_5: qfn_8
+taxonomy_14: vishay
+taxonomy_15: vsop38338
+name_readable_override: Vishay VSOP38338 38 kHz AGC3 remote control preamplifier, QFN-8
+manufacturer: Vishay
+part_number_manufacturer: VSOP38338
+product_url: https://www.farnell.com/datasheets/2050171.pdf#page=1
+datasheet_url: https://www.farnell.com/datasheets/2050171.pdf
+datasheet_note: Vishay 82443 Rev. 1.5 via Farnell. 38 kHz order VSOP38338 and external photodiode interface p. 1, ratings
+  p. 2, package, marking and proposed layout p. 4. Adafruit Infrared Transmit and Receive on Circuit Playground Express
+  in C++ p. 4 confirms 38 kHz demodulation.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_infrared_preamplifier_qfn_8_vishay_vsop38338
+  machine_solder: OOMP_Custom:electronic_ic_sensor_infrared_preamplifier_qfn_8_vishay_vsop38338
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: NC
+    type: no_connect
+  pin_2:
+    number: '2'
+    name: VS
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: output
+  pin_4:
+    number: '4'
+    name: NC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: NC
+    type: no_connect
+  pin_6:
+    number: '6'
+    name: GND
+    type: power_in
+  pin_7:
+    number: '7'
+    name: IN
+    type: input
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 2.0
+  width: 2.0
+  height: 0.76
+  pitch: 0.5
+  exposed_pad_length: 1.6
+  exposed_pad_width: 0.9
+  terminal_width: 0.25
+  terminal_length: 0.3
+electrical:
+  supply: 2.5–5.5 V. 0.35 mA typical at 5 V and zero input current.
+  operating_temperature: −25 to +85 °C
+  interface: 38 kHz AGC3 infrared preamplifier. Active low output with 33 kΩ internal pull-up. External PIN photodiode
+    required.
+  input: At least 2.3 mm² photodiode area recommended. Short, shielded path to IN 7.
+drawing_handoff:
+  package_reference: VSOP QFN-8. Vishay drawing 6.550-5314.01-4 issue 2. Pins 1, 4, 5 NC. No electrical function assigned
+    to centre metal by manufacturer.
+  dimensions: 2.0 ±0.1 mm square × 0.76 ±0.05 mm high, 0.50 mm pitch. EP 1.60 ±0.15 × 0.90 ±0.15 mm.
+  orientation: Top view pin 1 lower left. Contact numbers increase to the right along the lower edge. Exposed pad cut
+    adjacent to pin 1.
+  marking: Vishay p. 4 top view shows 3338 above YWW with lower-left dot. Apply only the fixed 3338 example for this
+    38 kHz variant. Omit variable year and week.
+  model_reference: Vishay pp. 1, 4 photo and drawing. Resin tone, standoff, index recess and legend size illustrative.
+  land_pattern: Vishay p. 4 component-side pattern. Two rows on 1.95 mm centres (1.30 mm inner gap) with 0.35 × 0.65
+    mm pads. As drawn, no central copper or paste. Do not infer a ground connection for the unassigned exposed pad.
+  board_evidence: Rank 1025. Circuit Playground Express U1 VSOP383 package has 8 lands on 0.5 mm pitch plus floating
+    0.9 × 1.6 mm THERMAL. VS 2, OUT 3 to REMOTEIN, IN 7 to IR_ANALOGIN, grounds 6 and 8. Library says preamplifier rather
+    than integrated photodiode. IN reaches D3 cathode and PA04, OUT reaches PA12, R8 100 Ω and C1 1 µF supply filter.
+    Original 0.275 × 0.625 mm contacts at same centres with isolated centre pad. Adafruit 38 kHz design guide p. 4 supports
+    the proposed frequency, exact fitted order unknown. https://learn.adafruit.com/infrared-transmit-and-receive-on-circuit-playground-express-in-c-plus-plus-2?view=all
+  assembly: Hold assembly. Verify fitted frequency, D3 responsivity, input shielding and EP treatment. Board uses isolated
+    THERMAL copper with two paste apertures. Manufacturer reference omits this land.
+procurement_notes: VSOP38336 is the 36 kHz variant. Confirm current order and reel size before purchase.

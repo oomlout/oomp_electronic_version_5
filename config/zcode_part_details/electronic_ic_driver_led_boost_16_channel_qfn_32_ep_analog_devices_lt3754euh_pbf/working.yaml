@@ -1,0 +1,179 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: led_boost_16_channel
+taxonomy_5: qfn_32_ep
+taxonomy_14: analog_devices
+taxonomy_15: lt3754euh_pbf
+name_readable_override: Analog Devices LT3754EUH#PBF 16-channel LED driver with boost controller, QFN-32
+manufacturer: Analog Devices
+part_number_manufacturer: LT3754EUH#PBF
+product_url: https://www.analog.com/en/products/lt3754.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/3754fc.pdf
+datasheet_note: Linear Technology LT3754 3754fc. Order, pinout and marking p. 2, operating conditions p. 3,
+  pin functions pp. 8–9, UH outline p. 28.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_led_boost_16_channel_qfn_32_ep_analog_devices_lt3754euh_pbf
+  machine_solder: Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm
+pins:
+  pin_1:
+    number: '1'
+    name: LED1
+    type: open_collector
+  pin_2:
+    number: '2'
+    name: LED2
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: LED3
+    type: open_collector
+  pin_4:
+    number: '4'
+    name: LED4
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: LED5
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: LED6
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: LED7
+    type: open_collector
+  pin_8:
+    number: '8'
+    name: LED8
+    type: open_collector
+  pin_9:
+    number: '9'
+    name: SENSE
+    type: input
+  pin_10:
+    number: '10'
+    name: GATE
+    type: output
+  pin_11:
+    number: '11'
+    name: INTVCC
+    type: power_out
+  pin_12:
+    number: '12'
+    name: VIN
+    type: power_in
+  pin_13:
+    number: '13'
+    name: SHDN/UVLO
+    type: input
+  pin_14:
+    number: '14'
+    name: nFAULT
+    type: open_collector
+  pin_15:
+    number: '15'
+    name: SYNC
+    type: input
+  pin_16:
+    number: '16'
+    name: VOUT
+    type: input
+  pin_17:
+    number: '17'
+    name: LED9
+    type: open_collector
+  pin_18:
+    number: '18'
+    name: LED10
+    type: open_collector
+  pin_19:
+    number: '19'
+    name: LED11
+    type: open_collector
+  pin_20:
+    number: '20'
+    name: LED12
+    type: open_collector
+  pin_21:
+    number: '21'
+    name: LED13
+    type: open_collector
+  pin_22:
+    number: '22'
+    name: LED14
+    type: open_collector
+  pin_23:
+    number: '23'
+    name: LED15
+    type: open_collector
+  pin_24:
+    number: '24'
+    name: LED16
+    type: open_collector
+  pin_25:
+    number: '25'
+    name: RT
+    type: passive
+  pin_26:
+    number: '26'
+    name: VC
+    type: output
+  pin_27:
+    number: '27'
+    name: PWM
+    type: input
+  pin_28:
+    number: '28'
+    name: OVPSET
+    type: input
+  pin_29:
+    number: '29'
+    name: CTRL
+    type: input
+  pin_30:
+    number: '30'
+    name: TSET
+    type: input
+  pin_31:
+    number: '31'
+    name: VREF
+    type: power_out
+  pin_32:
+    number: '32'
+    name: ISET
+    type: passive
+  pin_33:
+    number: '33'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 5
+  width: 5
+  height: 0.77
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad_width: 3.45
+  exposed_pad_length: 3.45
+electrical:
+  supply_voltage: 6 to 40 V with separate INTVCC, 4.5 to 13 V with VIN and INTVCC shorted
+  channel_current: 10 to 50 mA per LED string
+  string_voltage: Up to 45 V
+  switching_frequency: 100 kHz to 1 MHz
+drawing_handoff:
+  package_reference: Linear Technology LT3754 3754fc. Order, pinout and marking p. 2, operating conditions
+    p. 3, pin functions pp. 8–9, UH outline p. 28.
+  dimensions: UH nominal 5 × 5 mm body, 0.75 ±0.05 mm height. KiCad model is 0.77 mm. Exposed ground pad 3.45
+    ±0.10 mm square.
+  orientation: Pin 1 LED1 upper left. EP33 GND must be soldered. Pins 1–8 and 17–24 sink string currents. VOUT
+    monitors the externally boosted node.
+  marking: LT3754 order table p. 2 mark 3754. Leave secondary grade and production codes off. Illustrative
+    lettering.
+  model_reference: KiCad QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm. Nominal display shape with schematic mould
+    details. Typography and placement illustrative.
+  land_pattern: UH p. 28 shows 0.73 × 0.25 mm lands at 0.50 mm pitch with a 3.45 mm square exposed pad. Source
+    0.80 × 0.25 mm on 5.00 mm centres and 3.50 mm square ground copper.
+  board_evidence: Adafruit Qualia Driver U1 LT3754 QFN32_5MM. All 33 positions agree. Channels 7/8 and 15/16
+    at 20V follow p. 8 unused-channel instructions. SYNC grounded. CTRL 29 open in board netlist. EP33 grounded.
+  assembly: Verify CTRL open-state operation, FAULT pull-up, switching current, OVP and thermal derating. Check
+    LED strings and EP grounding. Confirm E grade over the required temperature range.

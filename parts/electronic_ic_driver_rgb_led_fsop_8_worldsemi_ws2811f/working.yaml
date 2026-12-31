@@ -1,0 +1,659 @@
+bip_39_2_word_array:
+- pair
+- future
+bip_39_2_word_no_space: pairfuture
+bip_39_2_word_space: pair future
+bip_39_2_word_underscore: pair_future
+bip_39_3_word_array:
+- pair
+- future
+- salute
+bip_39_3_word_no_space: pairfuturesalute
+bip_39_3_word_space: pair future salute
+bip_39_3_word_underscore: pair_future_salute
+bip_39_4_word_array:
+- pair
+- future
+- salute
+- hospital
+bip_39_4_word_no_space: pairfuturesalutehospital
+bip_39_4_word_space: pair future salute hospital
+bip_39_4_word_underscore: pair_future_salute_hospital
+bip_39_full_array:
+- pair
+- future
+- salute
+- hospital
+- lumber
+- spread
+- beyond
+- ladder
+- whale
+- cliff
+- pen
+- choose
+bip_39_full_no_space: pairfuturesalutehospitallumberspreadbeyondladderwhalecliffpenchoose
+bip_39_full_space: pair future salute hospital lumber spread beyond ladder whale cliff
+  pen choose
+bip_39_full_underscore: pair_future_salute_hospital_lumber_spread_beyond_ladder_whale_cliff_pen_choose
+category: ic
+category_name: IC
+datasheet_note: Worldsemi WS2811F V2.5. PDF p. 2 pinout, p. 3 electrical limits, p.
+  4 timing, pp. 5–6 supply examples, p. 6 package, p. 7 FSOP8 revision history. Product
+  lists FSOP8 (23-8).
+datasheet_url: https://www.world-semi.com/downloads/datasheets/en/ws2811f-2.5.pdf
+dimensions_mm:
+  body_height: 1.0
+  body_width: 1.65
+  height: 1.05
+  lead_pitch: 0.8
+  lead_thickness: 0.15
+  lead_width: 0.35
+  length: 3.25
+  width: 2.85
+directory: parts/electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+distributors: []
+drawing_handoff:
+  assembly: Leave 7 open. Check load drive, logic-level margin at 5 V, supply limiting
+    and bypassing per pp. 3–6, and timing against actual revision. Higher-voltage
+    applications require the external network. Do not apply strip supply directly
+    to logic VDD.
+  board_evidence: Adafruit Neo RGB STEMMA IC1 R90, WS2811 device option F. 1–3 RGB
+    outputs N$7–N$9, 4 GND, 5 DOUT, 6 DIN N$10, 8 5V. Legacy SET 7 is left open, correct
+    for F where this is NC. Distinct from catalogue WS2811 SOP-8 at 1.27 mm pitch.
+  dimensions: 3.25 × 1.65 × 1.00 mm nominal mould over 0.05 mm standoff. Overall span
+    2.85. SOT23-8 heading on p. 6 specifies 0.80 pitch and 0.35 wide terminals.
+  land_pattern: Original Neo RGB STEMMA lands 0.35 × 1.02 on 2.00 row spacing and
+    0.80 pitch. Foot length nominal 0.4. Outer copper ±1.51 vs nominal lead tips ±1.425.
+    Review margins with assembler. KiCad SOT-23-8 at 0.65 pitch is incompatible.
+  marking: Worldsemi product image https://www.world-semi.com/assets/products/ws2811f-fsop8.webp
+    with left notch. Print fixed WS2811F only. Omit second-line numeric field. Notch
+    orientation agrees with p. 6 rotated 180 degrees.
+  model_reference: Worldsemi package p. 6 rotated 180°. Lead forming, mould radius
+    and notch depth illustrative.
+  orientation: Rotate p. 6 top view 180° with notch on left and pin 1 lower left.
+    Pins 1–4 run left to right, 5–8 return opposite.
+  package_reference: Worldsemi WS2811F V2.5. PDF p. 2 pinout, p. 3 electrical limits,
+    p. 4 timing, pp. 5–6 supply examples, p. 6 package, p. 7 FSOP8 revision history.
+    Product lists FSOP8 (23-8).
+electrical:
+  channel_current: 13.5 to 18.5 mA at 5 V per channel
+  din_threshold: High ≥0.7 VDD, low ≤0.3 VDD
+  interface: Single-wire RGB, MSB first. Reset low >350 µs.
+  operating_temperature: −40 to +85 °C
+  supply_voltage: 4.5 to 5.5 V electrical test range, logic VDD
+id: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+id_no_class: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+id_no_size: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+id_no_type: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+  symbol: OOMP_Custom:electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+lcsc_search: WS2811F
+link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+manufacturer: Worldsemi
+manufacturers:
+- manufacturer: Worldsemi
+  part_number: WS2811F
+md5: 9f0bd2fb36f84fa60573e3f9a55e8994
+md5_10: 9f0bd2fb36
+md5_10_upper: 9F0BD2FB36
+md5_5: 9f0bd
+md5_5_upper: 9F0BD
+md5_6: 9f0bd2
+md5_6_alpha: 67emq
+md5_6_alpha_legacy: 67emq
+md5_6_alpha_upper: 67EMQ
+md5_6_upper: 9F0BD2
+name: Electronic Ic Driver Rgb Led Fsop 8 Worldsemi Ws2811F
+name_no_class: Electronic Ic Driver Rgb Led Fsop 8 Worldsemi Ws2811F
+name_no_size: Electronic Ic Driver Rgb Led Fsop 8 Worldsemi Ws2811F
+name_no_type: Electronic Ic Driver Rgb Led Fsop 8 Worldsemi Ws2811F
+name_proper: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80 mm
+  pitch FSOP-8
+name_readable: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80 mm
+  pitch FSOP-8
+name_readable_override: Worldsemi WS2811F three-channel RGB constant-current driver,
+  0.80 mm pitch FSOP-8
+name_short: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80 mm pitch
+  FSOP-8
+name_space: electronic ic driver rgb led fsop 8 worldsemi ws2811f
+name_upper: ELECTRONIC IC DRIVER RGB LED FSOP 8 WORLDSEMI WS2811F
+oomlout_ai_roboclick_1:
+  actions:
+  - command: run_python
+    description: Publish sourced assets and record missing KiCad models.
+    file_output: data/intake_assets.yaml
+    file_python: kicad_agents/zcode_part_assets.py
+    timeout: '3600'
+  description: Publish the YAML part's verified library assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_2:
+  actions:
+  - command: run_python
+    description: Render the intake part's verified KiCad assets.
+    file_output: data/kicad/manifest.yaml
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render verified KiCad assets.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      category: ic
+      category_name: IC
+      datasheet_note: Worldsemi WS2811F V2.5. PDF p. 2 pinout, p. 3 electrical limits,
+        p. 4 timing, pp. 5–6 supply examples, p. 6 package, p. 7 FSOP8 revision history.
+        Product lists FSOP8 (23-8).
+      datasheet_url: https://www.world-semi.com/downloads/datasheets/en/ws2811f-2.5.pdf
+      dimensions_mm:
+        body_height: 1.0
+        body_width: 1.65
+        height: 1.05
+        lead_pitch: 0.8
+        lead_thickness: 0.15
+        lead_width: 0.35
+        length: 3.25
+        width: 2.85
+      directory: parts\electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+      distributors: []
+      drawing_handoff:
+        assembly: Leave 7 open. Check load drive, logic-level margin at 5 V, supply
+          limiting and bypassing per pp. 3–6, and timing against actual revision.
+          Higher-voltage applications require the external network. Do not apply strip
+          supply directly to logic VDD.
+        board_evidence: Adafruit Neo RGB STEMMA IC1 R90, WS2811 device option F. 1–3
+          RGB outputs N$7–N$9, 4 GND, 5 DOUT, 6 DIN N$10, 8 5V. Legacy SET 7 is left
+          open, correct for F where this is NC. Distinct from catalogue WS2811 SOP-8
+          at 1.27 mm pitch.
+        dimensions: 3.25 × 1.65 × 1.00 mm nominal mould over 0.05 mm standoff. Overall
+          span 2.85. SOT23-8 heading on p. 6 specifies 0.80 pitch and 0.35 wide terminals.
+        land_pattern: Original Neo RGB STEMMA lands 0.35 × 1.02 on 2.00 row spacing
+          and 0.80 pitch. Foot length nominal 0.4. Outer copper ±1.51 vs nominal lead
+          tips ±1.425. Review margins with assembler. KiCad SOT-23-8 at 0.65 pitch
+          is incompatible.
+        marking: Worldsemi product image https://www.world-semi.com/assets/products/ws2811f-fsop8.webp
+          with left notch. Print fixed WS2811F only. Omit second-line numeric field.
+          Notch orientation agrees with p. 6 rotated 180 degrees.
+        model_reference: Worldsemi package p. 6 rotated 180°. Lead forming, mould
+          radius and notch depth illustrative.
+        orientation: Rotate p. 6 top view 180° with notch on left and pin 1 lower
+          left. Pins 1–4 run left to right, 5–8 return opposite.
+        package_reference: Worldsemi WS2811F V2.5. PDF p. 2 pinout, p. 3 electrical
+          limits, p. 4 timing, pp. 5–6 supply examples, p. 6 package, p. 7 FSOP8 revision
+          history. Product lists FSOP8 (23-8).
+      electrical:
+        channel_current: 13.5 to 18.5 mA at 5 V per channel
+        din_threshold: High ≥0.7 VDD, low ≤0.3 VDD
+        interface: Single-wire RGB, MSB first. Reset low >350 µs.
+        operating_temperature: −40 to +85 °C
+        supply_voltage: 4.5 to 5.5 V electrical test range, logic VDD
+      kicad:
+        allow_project_fallback: false
+        hand_solder: ''
+        machine_solder: OOMP_Custom:electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+        symbol: OOMP_Custom:electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+      lcsc_search: WS2811F
+      manufacturer: Worldsemi
+      manufacturers:
+      - manufacturer: Worldsemi
+        part_number: WS2811F
+      name: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+      name_proper: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80
+        mm pitch FSOP-8
+      name_readable: Worldsemi WS2811F three-channel RGB constant-current driver,
+        0.80 mm pitch FSOP-8
+      name_readable_override: Worldsemi WS2811F three-channel RGB constant-current
+        driver, 0.80 mm pitch FSOP-8
+      name_short: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80
+        mm pitch FSOP-8
+      name_space: electronic ic driver rgb led fsop 8 worldsemi ws2811f
+      name_upper: ELECTRONIC IC DRIVER RGB LED FSOP 8 WORLDSEMI WS2811F
+      oomlout_ai_roboclick_1:
+        actions:
+        - command: run_python
+          description: Publish sourced assets and record missing KiCad models.
+          file_output: data/intake_assets.yaml
+          file_python: kicad_agents/zcode_part_assets.py
+          timeout: '3600'
+        description: Publish the YAML part's verified library assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_2:
+        actions:
+        - command: run_python
+          description: Render the intake part's verified KiCad assets.
+          file_output: data/kicad/manifest.yaml
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render verified KiCad assets.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      part_number_manufacturer: WS2811F
+      part_page:
+        datasheet_path: data/datasheet.pdf
+        diagrams: []
+        file_previews: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: WS2811F
+        main_image: {}
+        navigation_link: ../../navigation/electronic/ic/driver/rgb_led/fsop_8/worldsemi/README.md
+        oomp_id: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+        pins:
+        - name: OUTR
+          number: '1'
+          type: output
+        - name: OUTG
+          number: '2'
+          type: output
+        - name: OUTB
+          number: '3'
+          type: output
+        - name: GND
+          number: '4'
+          type: power_in
+        - name: DO
+          number: '5'
+          type: output
+        - name: DIN
+          number: '6'
+          type: input
+        - name: NC
+          number: '7'
+          type: no_connect
+        - name: VDD
+          number: '8'
+          type: power_in
+        quick_facts:
+        - title: OOMP ID
+          value: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+        - title: Type
+          value: Ic
+        - title: Package / style
+          value: fsop 8
+        - title: Length × width
+          value: 3.25 × 2.85 mm
+        - title: Documented pins
+          value: 8
+        repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+        summary: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80
+          mm pitch FSOP-8 is an OOMP electronic ic definition. It uses the fsop 8
+          package or form factor. Its listed length and width are 3.25 × 2.85 mm.
+          The definition includes 8 documented pins.
+        taxonomy:
+        - level: 1
+          value: electronic
+        - level: 2
+          value: ic
+        - level: 3
+          value: driver
+        - level: 4
+          value: rgb_led
+        - level: 5
+          value: fsop_8
+        - level: 14
+          value: worldsemi
+        - level: 15
+          value: ws2811f
+      pins:
+        pin_1:
+          name: OUTR
+          number: '1'
+          type: output
+        pin_2:
+          name: OUTG
+          number: '2'
+          type: output
+        pin_3:
+          name: OUTB
+          number: '3'
+          type: output
+        pin_4:
+          name: GND
+          number: '4'
+          type: power_in
+        pin_5:
+          name: DO
+          number: '5'
+          type: output
+        pin_6:
+          name: DIN
+          number: '6'
+          type: input
+        pin_7:
+          name: NC
+          number: '7'
+          type: no_connect
+        pin_8:
+          name: VDD
+          number: '8'
+          type: power_in
+      product_url: https://www.world-semi.com/products/ws2811f.html
+      project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+      regenerate_pngs: false
+      taxonomy_1: electronic
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: worldsemi
+      taxonomy_15: ws2811f
+      taxonomy_2: ic
+      taxonomy_3: driver
+      taxonomy_4: rgb_led
+      taxonomy_5: fsop_8
+      taxonomy_6: ''
+      taxonomy_7: ''
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+      zcode_part_source: config/zcode_part_details/electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f/working.yaml
+    dict_data_files: {}
+    dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
+      mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+    file_output: README.md
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+part_number_manufacturer: WS2811F
+part_page:
+  datasheet_path: data/datasheet.pdf
+  diagrams: []
+  file_previews: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: WS2811F
+  main_image: {}
+  navigation_link: ../../navigation/electronic/ic/driver/rgb_led/fsop_8/worldsemi/README.md
+  oomp_id: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+  pins:
+  - name: OUTR
+    number: '1'
+    type: output
+  - name: OUTG
+    number: '2'
+    type: output
+  - name: OUTB
+    number: '3'
+    type: output
+  - name: GND
+    number: '4'
+    type: power_in
+  - name: DO
+    number: '5'
+    type: output
+  - name: DIN
+    number: '6'
+    type: input
+  - name: NC
+    number: '7'
+    type: no_connect
+  - name: VDD
+    number: '8'
+    type: power_in
+  quick_facts:
+  - title: OOMP ID
+    value: electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+  - title: Type
+    value: Ic
+  - title: Package / style
+    value: fsop 8
+  - title: Length × width
+    value: 3.25 × 2.85 mm
+  - title: Documented pins
+    value: 8
+  repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+  summary: Worldsemi WS2811F three-channel RGB constant-current driver, 0.80 mm pitch
+    FSOP-8 is an OOMP electronic ic definition. It uses the fsop 8 package or form
+    factor. Its listed length and width are 3.25 × 2.85 mm. The definition includes
+    8 documented pins.
+  taxonomy:
+  - level: 1
+    value: electronic
+  - level: 2
+    value: ic
+  - level: 3
+    value: driver
+  - level: 4
+    value: rgb_led
+  - level: 5
+    value: fsop_8
+  - level: 14
+    value: worldsemi
+  - level: 15
+    value: ws2811f
+pins:
+  pin_1:
+    name: OUTR
+    number: '1'
+    type: output
+  pin_2:
+    name: OUTG
+    number: '2'
+    type: output
+  pin_3:
+    name: OUTB
+    number: '3'
+    type: output
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: DO
+    number: '5'
+    type: output
+  pin_6:
+    name: DIN
+    number: '6'
+    type: input
+  pin_7:
+    name: NC
+    number: '7'
+    type: no_connect
+  pin_8:
+    name: VDD
+    number: '8'
+    type: power_in
+product_url: https://www.world-semi.com/products/ws2811f.html
+project_usage_url: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f
+regenerate_pngs: false
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: worldsemi
+taxonomy_14_capital: Worldsemi
+taxonomy_14_first_letter: w
+taxonomy_14_first_letter_upper: W
+taxonomy_14_length_1: w
+taxonomy_14_length_2: wo
+taxonomy_14_length_3: wor
+taxonomy_14_length_4: worl
+taxonomy_14_length_5: world
+taxonomy_14_upper: WORLDSEMI
+taxonomy_14_upper_length_1: W
+taxonomy_14_upper_length_2: WO
+taxonomy_14_upper_length_3: WOR
+taxonomy_14_upper_length_4: WORL
+taxonomy_14_upper_length_5: WORLD
+taxonomy_15: ws2811f
+taxonomy_15_capital: Ws2811F
+taxonomy_15_first_letter: w
+taxonomy_15_first_letter_upper: W
+taxonomy_15_length_1: w
+taxonomy_15_length_2: ws
+taxonomy_15_length_3: ws2
+taxonomy_15_length_4: ws28
+taxonomy_15_length_5: ws281
+taxonomy_15_upper: WS2811F
+taxonomy_15_upper_length_1: W
+taxonomy_15_upper_length_2: WS
+taxonomy_15_upper_length_3: WS2
+taxonomy_15_upper_length_4: WS28
+taxonomy_15_upper_length_5: WS281
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: ic
+taxonomy_2_capital: Ic
+taxonomy_2_first_letter: i
+taxonomy_2_first_letter_upper: I
+taxonomy_2_length_1: i
+taxonomy_2_length_2: ic
+taxonomy_2_length_3: ic
+taxonomy_2_length_4: ic
+taxonomy_2_length_5: ic
+taxonomy_2_upper: IC
+taxonomy_2_upper_length_1: I
+taxonomy_2_upper_length_2: IC
+taxonomy_2_upper_length_3: IC
+taxonomy_2_upper_length_4: IC
+taxonomy_2_upper_length_5: IC
+taxonomy_3: driver
+taxonomy_3_capital: Driver
+taxonomy_3_first_letter: d
+taxonomy_3_first_letter_upper: D
+taxonomy_3_length_1: d
+taxonomy_3_length_2: dr
+taxonomy_3_length_3: dri
+taxonomy_3_length_4: driv
+taxonomy_3_length_5: drive
+taxonomy_3_upper: DRIVER
+taxonomy_3_upper_length_1: D
+taxonomy_3_upper_length_2: DR
+taxonomy_3_upper_length_3: DRI
+taxonomy_3_upper_length_4: DRIV
+taxonomy_3_upper_length_5: DRIVE
+taxonomy_4: rgb_led
+taxonomy_4_capital: Rgb Led
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rg
+taxonomy_4_length_3: rgb
+taxonomy_4_length_4: rgb_
+taxonomy_4_length_5: rgb_l
+taxonomy_4_upper: RGB_LED
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RG
+taxonomy_4_upper_length_3: RGB
+taxonomy_4_upper_length_4: RGB_
+taxonomy_4_upper_length_5: RGB_L
+taxonomy_5: fsop_8
+taxonomy_5_capital: Fsop 8
+taxonomy_5_first_letter: f
+taxonomy_5_first_letter_upper: F
+taxonomy_5_length_1: f
+taxonomy_5_length_2: fs
+taxonomy_5_length_3: fso
+taxonomy_5_length_4: fsop
+taxonomy_5_length_5: fsop_
+taxonomy_5_upper: FSOP_8
+taxonomy_5_upper_length_1: F
+taxonomy_5_upper_length_2: FS
+taxonomy_5_upper_length_3: FSO
+taxonomy_5_upper_length_4: FSOP
+taxonomy_5_upper_length_5: FSOP_
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_driver_rgb_led_fsop_8_worldsemi_ws2811f/working.yaml

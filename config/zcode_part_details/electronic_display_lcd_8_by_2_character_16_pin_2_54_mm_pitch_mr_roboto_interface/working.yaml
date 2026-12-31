@@ -1,0 +1,41 @@
+taxonomy_2: display
+taxonomy_3: lcd
+taxonomy_4: 8_by_2_character
+taxonomy_5: 16_pin
+taxonomy_6: 2_54_mm_pitch
+taxonomy_7: mr_roboto_interface
+name_readable_override: Mr Roboto eight-by-two character LCD interface (board reference)
+procurement_notes: No verified order assigned. Amotec ADM0802A-FSY-YBS/3.3V Rev A p. 1 has the same 36
+  × 30 mounting geometry and 30.4 × 13.9 viewing area. The drawing shows a centred header, but the kit
+  row midpoint is +1.27 mm relative to the mounting pattern. Do not assume a simultaneous fit. The sibling
+  non-kit library references ADM0802A only as an unverified lead. On the kit board NCP1402 drives VCC
+  and Q1 feeds pin 15 directly. Verify converter suffix, header alignment and backlight current limiting.
+  Page 3 specifies VDD 2.7–3.3 V, VF 3.0 V typical and IF 10 mA typical, 15 mA maximum.
+dimensions_mm:
+  outline_width: 40
+  window_width: 30.4
+  window_height: 13.9
+  mount_spacing_x: 36
+  mount_spacing_y: 30
+  mount_drill: 2
+  contact_pitch: 2.54
+  header_drill: 1
+kicad: {}
+drawing_handoff:
+  package_reference: queue/601_1100/oomp_601_1100_full.json rank 1021, U3. See queue/601_1100/research.json.
+  dimensions: Layer 51 window 30.4 × 13.9 inside a 36 × 23.2 bezel. Board drawn across X ±20 and Y −11.6
+    to +18.4, plus lower tabs to Y −15. Lower Ø2 holes sit on that tab edge. Model extends tabs to −17
+    for display only and estimates 1.6 board plus 7.5 bezel.
+  orientation: Original R0. Local two-row holes at Y 13.73 and 16.27 from X −7.62 (pins 1/2) to +10.16
+    (15/16). Four Ø2 mounting holes at X ±18 and Y ±15. Check edge clearance before selecting hardware.
+  marking: No verified fixed lettering. Omit production text.
+  model_reference: kicad_agents/ranked_reference_models.py rank 1021. Approximate display only.
+  land_pattern: Original board data via ranked_intake --batch 601_1100 1021 --pads. No production footprint
+    assigned.
+  board_evidence: Mr Roboto U3 LCD-8x2 uses 8X2-KIT variant of LCD-16X2. Four 2 mm holes at 36 × 30 mm
+    centres and 2 × 8 plated contacts. R/W and DB0–3 grounded, DB4–7 to MOSI/D8/D7/D4. Backlight on 15/16.
+  assembly: Hold assembly. Check offset kit header alignment, 4-bit timing, contrast, logic supply and
+    LED current.
+electrical:
+  pinout: 1 VSS, 2 VDD, 3 VO. 4 RS to SCK, 5 R/W grounded, 6 E to MISO. DB0–3 grounded. DB4–7 to MOSI,
+    D8, D7 and D4. 15 LED anode N$3 and 16 cathode GND.

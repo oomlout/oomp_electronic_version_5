@@ -14,7 +14,7 @@ Find this part by its short code **`7V8ZI`** or the three words **situate cradle
 - **assembly** — Hold assembly. Check mirrored footprint versus sensor top view, vent clearance, I2C address and reflow instructions.
 - **board evidence** — U1 on sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688. BME688LGA. Eight 0.40 square pads, 0.80 pitch, 2.40 row centres. Pads 1/7 ground, 6/8 3.3V, CSB 2, SDI/SDA 3, SCK 4, SDO 5.
 - **dimensions** — P. 53 LGA8 3 by 3 by 0.93 mm nominal including 0.13 substrate, 2.80 cap and 0.35 vent. Illustrative cap wall, substrate metallization and dark marking per p. 55.
-- **land pattern** — P. 54 0.40 square lands at 0.80 pitch on 2.40 row centres. Keep vent open and confirm I2C straps.
+- **land pattern** — P. 54 0.40 square lands at 0.80 pitch on 2.40 row centres. KiCad uses rounded 0.50 &#x00D7; 0.525 lands on 2.375 row centres with matching paste. Check mask and paste or provide Bosch lands before fabrication. Keep vent open and confirm I2C straps.
 - **marking** — P. 55 Table 27 fixed mass production T. Omit lot counter CCC, subcontractor L and sample identifiers.
 - **model reference** — P. 53 LGA8 3 by 3 by 0.93 mm nominal including 0.13 substrate, 2.80 cap and 0.35 vent. Illustrative cap wall, substrate metallization and dark marking per p. 55.
 - **orientation** — Pin 1 clockwise from above. Pin-compatible Sensor:BME680 is a symbol only. Marking view p. 55 has the pin 1 index at lower right.

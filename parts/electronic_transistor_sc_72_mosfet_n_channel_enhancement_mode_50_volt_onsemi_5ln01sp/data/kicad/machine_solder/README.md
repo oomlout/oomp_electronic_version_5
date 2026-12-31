@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_sc_72_mosfet_n_channel_enhancement_mode_50_volt_onsemi_5ln01sp](electronic_transistor_sc_72_mosfet_n_channel_enhancement_mode_50_volt_onsemi_5ln01sp.kicad_mod)
+
+Source: `OOMP_Custom:electronic_transistor_sc_72_mosfet_n_channel_enhancement_mode_50_volt_onsemi_5ln01sp`. [License](../LICENSE.md).

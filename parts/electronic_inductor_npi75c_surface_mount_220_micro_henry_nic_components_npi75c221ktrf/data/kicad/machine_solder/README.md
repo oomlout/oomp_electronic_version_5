@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_npi75c_surface_mount_220_micro_henry_nic_components_npi75c221ktrf](electronic_inductor_npi75c_surface_mount_220_micro_henry_nic_components_npi75c221ktrf.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_npi75c_surface_mount_220_micro_henry_nic_components_npi75c221ktrf`. [License](../LICENSE.md).

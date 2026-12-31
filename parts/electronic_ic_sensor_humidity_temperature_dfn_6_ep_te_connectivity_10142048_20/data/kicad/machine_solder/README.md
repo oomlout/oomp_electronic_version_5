@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_humidity_temperature_dfn_6_ep_te_connectivity_10142048_20](electronic_ic_sensor_humidity_temperature_dfn_6_ep_te_connectivity_10142048_20.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_humidity_temperature_dfn_6_ep_te_connectivity_10142048_20`. [License](../LICENSE.md).

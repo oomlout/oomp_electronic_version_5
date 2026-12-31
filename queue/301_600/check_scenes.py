@@ -20,6 +20,7 @@ PARTS = {int(rank): variants for rank, variants in json.loads((HERE / 'orders.js
 
 REUSED = {"345": "electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq",
           "489": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_6_pin_jst_bm06b_srss_tb",
+          "1097": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_6_pin_jst_bm06b_srss_tb",
           "640": "electronic_diode_schottky_sod_323_infineon_bat60a",
           "1026": "electronic_ic_logic_quad_bus_buffer_tri_state_soic_14_texas_instruments_sn74ahc125dr"}
 
@@ -51,19 +52,19 @@ def marking_evidence(ref, recipe, part):
     if ref in {"640", "1026"}:
         # Legacy recipes pin a review note. Also bind each mark to the
         # exact local manufacturer PDF and its physical order-table page.
-        document, code, page, digest = {
-            "640": ("Infineon BAT60A datasheet, pages 1 and 5", "3", 1,
+        order, document, code, page, digest = {
+            "640": ("BAT60A", "Infineon BAT60A datasheet, pages 1 and 5", "3", 1,
                     "86aba710f6c93de0927f27879d199188f6227d87f497f179ebf7b9d43be654a0"),
-            "1026": ("TI SOIC-14 logic marking and package review", "AHC125", 18,
+            "1026": ("SN74AHC125DR", "TI SOIC-14 logic marking and package review", "AHC125", 18,
                      "565a650f460f381dae21028d75917f873bc96a896090846a3462828e8762f9c3"),
         }[ref]
         pdf = ROOT / "parts_source" / REUSED[ref] / "datasheet.pdf"
         if (ev["document"] != document
                 or recipe["marking"]["text"] != code or sha256(pdf.read_bytes()).hexdigest() != digest
                 or sha256((HERE / "evidence" / ref / "datasheet.pdf").read_bytes()).hexdigest() != digest):
-            raise ValueError(f"Recheck {ref} code and source PDF")
+            raise ValueError(f"Recheck {order} code and source PDF at rank {ref}")
         return dict(ev, page=page, url=part["product_url"], rule=recipe["marking"]["appearance_status"])
-    if ref == "489":
+    if ref in {"489", "1097"}:
         # This earlier recipe cites a review note and describes the page in prose.
         if ev["document"] != "JST SH family drawing, page 3":
             raise ValueError("Recheck JST top-entry page")
@@ -211,7 +212,16 @@ def check(ranks, parts=PARTS):
                          "859": {"integration": 72}, "860": {"integration": 64},
                          "867": {"pcn": 5}, "874": {"revision": 43},
                          "875": {"integration": 106}, "884": {"atmel": 14},
-                         "894": {"package": 1}, "1025": {"guide": 21}}
+                         "894": {"package": 1}, "1008": {"product_sheet": 2}, "1025": {"guide": 21},
+                         "1075": {"farnell": 34}, "1093": {"eol": 1}}
+            if ref == "1097":
+                # The SparkFun host sheet is older than the current JST family PDF.
+                host = HERE / "evidence" / ref / "sparkfun.pdf"
+                proof = json.loads(host.with_suffix(".json").read_bytes())
+                if (proof["heading"] != order or proof["pages"] != 4
+                        or proof["source_url"] != "https://cdn.sparkfun.com/assets/1/9/5/1/8/EM406-SMDConnector-eSH.pdf"
+                        or sha256(host.read_bytes()).hexdigest() != proof["sha256"]):
+                    raise ValueError("Recheck GPS-00579 identification and contact order")
             if ref in auxiliary:
                 for stem, pages in auxiliary[ref].items():
                     aux = HERE / "evidence" / ref / (stem + ".pdf")
