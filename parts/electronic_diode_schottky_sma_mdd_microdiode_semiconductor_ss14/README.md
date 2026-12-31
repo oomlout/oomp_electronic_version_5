@@ -7,7 +7,6 @@ Find this part by its short code **`2NGAZX`** or the three words **dumb pelican 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SS14 SMA on the millimetre mat](data/display_render/mat.png) | ![Diode SS14 SMA studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`9UKV3Q`** or the three words **wise ill snak
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SM4007PL SOD-123FL on the millimetre mat](data/display_render/mat.png) | ![Diode SM4007PL SOD-123FL studio render](data/display_render/render.png) |

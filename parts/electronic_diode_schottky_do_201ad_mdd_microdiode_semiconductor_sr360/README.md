@@ -7,7 +7,6 @@ Find this part by its short code **`1YB6MH`** or the three words **accident buzz
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SR360 DO-201AD on the millimetre mat](data/display_render/mat.png) | ![Diode SR360 DO-201AD studio render](data/display_render/render.png) |

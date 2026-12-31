@@ -7,7 +7,6 @@ Find this part by its short code **`48B87S`** or the three words **hockey issue 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SS54 SMA on the millimetre mat](data/display_render/mat.png) | ![Diode SS54 SMA studio render](data/display_render/render.png) |

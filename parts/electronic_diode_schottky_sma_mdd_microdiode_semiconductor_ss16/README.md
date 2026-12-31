@@ -7,7 +7,6 @@ Find this part by its short code **`2ED0ZC`** or the three words **dice swear vo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SS16 SMA on the millimetre mat](data/display_render/mat.png) | ![Diode SS16 SMA studio render](data/display_render/render.png) |

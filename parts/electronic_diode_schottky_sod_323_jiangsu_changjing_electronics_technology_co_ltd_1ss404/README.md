@@ -7,7 +7,6 @@ Find this part by its short code **`UI2XEG`** or the three words **between reuni
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1SS404 SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode 1SS404 SOD-323 studio render](data/display_render/render.png) |

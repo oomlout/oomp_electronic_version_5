@@ -7,7 +7,6 @@ Find this part by its short code **`4QJFEK`** or the three words **just egg pati
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode B0530W SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode B0530W SOD-123 studio render](data/display_render/render.png) |

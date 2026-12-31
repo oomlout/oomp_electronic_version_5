@@ -7,7 +7,6 @@ Find this part by its short code **`7SQU9Y`** or the three words **sick upper ga
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode M7 SMA on the millimetre mat](data/display_render/mat.png) | ![Diode M7 SMA studio render](data/display_render/render.png) |

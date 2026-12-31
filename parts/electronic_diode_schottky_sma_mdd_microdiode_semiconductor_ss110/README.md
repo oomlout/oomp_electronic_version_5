@@ -7,7 +7,6 @@ Find this part by its short code **`LWJUPJ`** or the three words **about jacket 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SS110 SMA on the millimetre mat](data/display_render/mat.png) | ![Diode SS110 SMA studio render](data/display_render/render.png) |

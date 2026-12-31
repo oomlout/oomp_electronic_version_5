@@ -7,7 +7,6 @@ Find this part by its short code **`2295YH`** or the three words **crumble trans
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SS210 SMA on the millimetre mat](data/display_render/mat.png) | ![Diode SS210 SMA studio render](data/display_render/render.png) |

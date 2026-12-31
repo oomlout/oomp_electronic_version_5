@@ -7,7 +7,6 @@ Find this part by its short code **`9ZABQQ`** or the three words **zone dizzy mo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1N5822 DO-201AD on the millimetre mat](data/display_render/mat.png) | ![Diode 1N5822 DO-201AD studio render](data/display_render/render.png) |

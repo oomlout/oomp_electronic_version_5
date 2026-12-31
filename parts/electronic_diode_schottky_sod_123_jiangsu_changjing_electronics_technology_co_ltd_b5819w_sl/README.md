@@ -7,7 +7,6 @@ Find this part by its short code **`7L198S`** or the three words **second agent 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode B5819W SL SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode B5819W SL SOD-123 studio render](data/display_render/render.png) |

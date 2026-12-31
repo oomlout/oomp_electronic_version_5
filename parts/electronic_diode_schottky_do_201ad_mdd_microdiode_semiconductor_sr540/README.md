@@ -7,7 +7,6 @@ Find this part by its short code **`86N0PC`** or the three words **spike aware f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SR540 DO-201AD on the millimetre mat](data/display_render/mat.png) | ![Diode SR540 DO-201AD studio render](data/display_render/render.png) |

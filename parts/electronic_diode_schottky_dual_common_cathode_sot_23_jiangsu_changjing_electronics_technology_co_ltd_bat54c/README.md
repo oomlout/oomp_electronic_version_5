@@ -7,7 +7,6 @@ Find this part by its short code **`2PNFQI`** or the three words **easily cheese
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BAT54C SOT-23 on the millimetre mat](data/display_render/mat.png) | ![Diode BAT54C SOT-23 studio render](data/display_render/render.png) |

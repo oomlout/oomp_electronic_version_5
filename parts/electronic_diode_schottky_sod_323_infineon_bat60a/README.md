@@ -7,7 +7,6 @@ Find this part by its short code **`9PRL4P`** or the three words **weekend also 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BAT60A SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode BAT60A SOD-323 studio render](data/display_render/render.png) |

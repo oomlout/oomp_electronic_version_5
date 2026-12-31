@@ -7,7 +7,6 @@ Find this part by its short code **`3GQUSM`** or the three words **flee jeans bl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 10A10 R-6 on the millimetre mat](data/display_render/mat.png) | ![Diode 10A10 R-6 studio render](data/display_render/render.png) |

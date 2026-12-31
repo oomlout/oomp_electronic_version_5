@@ -7,7 +7,6 @@ Find this part by its short code **`6ISE2D`** or the three words **poet crack po
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SS34 SMA on the millimetre mat](data/display_render/mat.png) | ![Diode SS34 SMA studio render](data/display_render/render.png) |
