@@ -1,6 +1,6 @@
 # Mounting Hole 0.7 mm Round Unplated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/0_7_mm/round/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`BUXGYZ`** or the three words **anchor melt border**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`BUXGYZ`** or the three words **anchor melt b
 | Type | Mounting Hole |
 | Package / style | 0 7 mm |
 | Nominal size | 0.7 &#x00D7; 0.7 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`BUXGYZ`** or the three words **anchor melt b
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_0_7_mm_round_unplated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/0_7_mm/round/README.md)
 
 
 ---

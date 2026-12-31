@@ -1,0 +1,95 @@
+category: other
+category_name: Other
+datasheet_note: Omron G5LE family pp. 1–2, standard SPDT outline and contacts. This
+  PDF lists only DC5, DC12 and DC24. DC3 order and coil data from DigiKey 1815676.
+datasheet_url: https://cdn.sparkfun.com/assets/b/f/0/7/8/DS-16888-Omron_Relay_G5LE-1_DC3.pdf
+dimensions_mm:
+  body_height: 19.0
+  height: 22.5
+  length: 22.5
+  row_pitch: 12.0
+  terminal_length: 3.5
+  terminal_pitch: 12.2
+  width: 16.5
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Confirm coil tolerance and driver dissipation at 3.3 V,
+    offset of pad 1, flyback path, load rating, isolation, creepage and clearance.
+    Obsolete candidate, original board does not identify the coil suffix.
+  board_evidence: U$1 on adafruit_adafruit_power_relay_feather_wing_pcb_adafruit_power_relay_wing.
+    G5LE-1 five 1.30 drills. Pad 1 common, coil 2 to 3.3 V and 5 switched, contacts
+    3 NO and 4 NC per Omron p. 2. Rows 12.0 mm apart and coil to contact 12.2 mm.
+    Original pad 1 sits 0.25 mm off row midpoint.
+  dimensions: Omron p. 2 standard G5LE-1 maximum body envelope 22.5 by 16.5 by 19.0.
+    3.50 lead reach yields 22.50 overall. Feet, blade profiles and corner details
+    approximate for display.
+  land_pattern: P. 2 Ø1.30 holes, 12.00 row spacing, 2.00 common to coil offset then
+    12.20 to contacts. KiCad rotated 90° to match the board except the 0.25 mm common
+    terminal offset.
+  marking: P. 1 requires voltage written as 3 VDC on case. Show only that fixed voltage.
+    Placement and cover colour illustrative. Omit approvals, maker logo and date.
+  model_reference: Omron p. 2 standard G5LE-1 maximum body envelope 22.5 by 16.5 by
+    19.0. 3.50 lead reach yields 22.50 overall. Feet, blade profiles and corner details
+    approximate for display.
+  orientation: Bottom-view terminals reflected to top. With common 1 at left, coil
+    2 and NO 3 below, NC 4 and coil 5 above.
+  package_reference: THROUGH HOLE
+electrical:
+  coil: 3 VDC, 133 mA, 22.5 Ω. Must operate 2.25 V, must release 0.30 V per DigiKey
+    1815676.
+  contacts: Non-latching SPDT, 10 A. Check voltage, load type, duty and approvals
+    before use.
+  life_cycle: Obsolete per DigiKey 1815676
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Relay_THT:Relay_SPDT_Omron-G5LE-1
+  symbol: Relay:G5LE-1
+lcsc_search: G5LE-1 DC3
+manufacturer: Omron
+manufacturers:
+- manufacturer: Omron
+  part_number: G5LE-1 DC3
+name_proper: Omron G5LE-1 DC3 SPDT power relay, 3 V coil
+name_readable: Omron G5LE-1 DC3 SPDT power relay, 3 V coil
+name_readable_override: Omron G5LE-1 DC3 SPDT power relay, 3 V coil
+name_short: Omron G5LE-1 DC3 SPDT power relay, 3 V coil
+part_number_manufacturer: G5LE-1 DC3
+pins:
+  pin_1:
+    name: COM
+    number: '1'
+    type: passive
+  pin_2:
+    name: COIL1
+    number: '2'
+    type: passive
+  pin_3:
+    name: 'NO'
+    number: '3'
+    type: passive
+  pin_4:
+    name: NC
+    number: '4'
+    type: passive
+  pin_5:
+    name: COIL2
+    number: '5'
+    type: passive
+product_url: https://www.digikey.co.uk/en/products/detail/aratas-formerly-omron-components/G5LE-1-DC3/1815676
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: omron
+taxonomy_15: g5le_1_dc3
+taxonomy_2: relay
+taxonomy_3: power
+taxonomy_4: spdt
+taxonomy_5: non_latching
+taxonomy_6: 3_volt
+taxonomy_7: through_hole
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_relay_power_spdt_non_latching_3_volt_through_hole_omron_g5le_1_dc3/working.yaml

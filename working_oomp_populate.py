@@ -105,6 +105,8 @@ def main(**kwargs):
         if kwargs.get("check_definition"):
             if not configured:
                 raise ValueError(f"No config/zcode_part_details definition for {exact_part_id}")
+            from kicad_agents.cad_custom import registered_selection
+            registered_selection(exact_part_id, configured[0]["kicad"])
             return
     extras = []
     for option in options:

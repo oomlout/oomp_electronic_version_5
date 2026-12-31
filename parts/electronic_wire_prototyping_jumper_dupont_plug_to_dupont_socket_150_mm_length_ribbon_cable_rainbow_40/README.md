@@ -1,6 +1,6 @@
 # Wire Jumper Dupont Plug To Dupont Socket 150 Mm Length Ribbon Cable Rainbow 40 PROTOTYPING
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/wire/prototyping/jumper/dupont_plug/to_dupont_socket/150_mm_length/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`62K34S`** or the three words **oppose screen arrive**.
 
@@ -23,6 +23,7 @@ Find this part by its short code **`62K34S`** or the three words **oppose screen
 | Type | Wire |
 | Package / style | prototyping |
 | Nominal size | 150 &#x00D7; 2.0 mm |
+
 
 
 
@@ -114,6 +115,8 @@ Find this part by its short code **`62K34S`** or the three words **oppose screen
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_wire_prototyping_jumper_dupont_plug_to_dupont_socket_150_mm_length_ribbon_cable_rainbow_40)
 
 
+
+[Browse this category](../../navigation/electronic/wire/prototyping/jumper/dupont_plug/to_dupont_socket/150_mm_length/README.md)
 
 
 ---

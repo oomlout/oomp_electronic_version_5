@@ -1,6 +1,6 @@
 # Mounting Hole 2 mm x 4 mm Slot Plated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/2_mm_x_4_mm/slot/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`HO21ND`** or the three words **arrive park hybrid**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`HO21ND`** or the three words **arrive park h
 | Type | Mounting Hole |
 | Package / style | 2 mm x 4 mm |
 | Nominal size | 2.0 &#x00D7; 4.0 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`HO21ND`** or the three words **arrive park h
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_2_mm_x_4_mm_slot_plated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/2_mm_x_4_mm/slot/README.md)
 
 
 ---

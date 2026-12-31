@@ -1,6 +1,6 @@
 # Mounting Hole 3 mm x 5 mm Slot Plated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/3_mm_x_5_mm/slot/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`JQGPNO`** or the three words **asthma grape episode**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`JQGPNO`** or the three words **asthma grape 
 | Type | Mounting Hole |
 | Package / style | 3 mm x 5 mm |
 | Nominal size | 3.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`JQGPNO`** or the three words **asthma grape 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_3_mm_x_5_mm_slot_plated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/3_mm_x_5_mm/slot/README.md)
 
 
 ---

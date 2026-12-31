@@ -33,6 +33,7 @@ Find this part by its short code **`5GHUOS`** or the three words **message brand
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

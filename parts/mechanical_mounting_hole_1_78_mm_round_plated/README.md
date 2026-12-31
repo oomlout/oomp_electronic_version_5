@@ -1,6 +1,6 @@
 # Mounting Hole 1.78 mm Round Plated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/1_78_mm/round/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`NQJ5QB`** or the three words **axis correct join**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`NQJ5QB`** or the three words **axis correct 
 | Type | Mounting Hole |
 | Package / style | 1 78 mm |
 | Nominal size | 1.78 &#x00D7; 1.78 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`NQJ5QB`** or the three words **axis correct 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_1_78_mm_round_plated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/1_78_mm/round/README.md)
 
 
 ---

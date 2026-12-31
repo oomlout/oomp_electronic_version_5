@@ -1,0 +1,129 @@
+category: power_management
+category_name: Power management
+datasheet_note: Linear Technology LT3652 3652fe. Order and mark p. 2, limits pp. 3–5,
+  pins pp. 7–8, MSE12 outline p. 24.
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/3652fe.pdf
+dimensions_mm:
+  exposed_pad_length: 2.845
+  exposed_pad_width: 1.651
+  height: 0.95
+  lead_pitch: 0.65
+  length: 4.039
+  maximum_height: 1.1
+  overall_width_across_leads: 4.9
+  width: 3
+distributors: []
+drawing_handoff:
+  assembly: Check battery chemistry, float divider, charge current, timer, NTC, startup
+    input margin and panel operating point. Review thermal path and switch routing
+    before assembly.
+  board_evidence: SparkFun Sunny Buddy U1 LT3652 MSOP-12_GND. All thirteen connections
+    agree including VIN strapped to SHDN, VIN_REG at SET, status outputs on 4/5, BAT
+    9, SENSE 10, BOOST 11, SW 12 and GND 13. Grade is unspecified.
+  dimensions: MSE12 4.039 × 3 mm nominal, 4.9 mm lead span, 1.10 mm maximum mounted
+    height. The KiCad model is 0.95 mm tall.
+  land_pattern: KiCad and manufacturer EP 1.651 × 2.845 mm, 0.65 mm pitch. Source
+    board EP rotated 90 degrees with normalized dimensions matching. Board leads 0.889
+    × 0.42 mm on 4.20 mm centres.
+  marking: LT3652 order table p. 2 specifies 3652 on EMSE. Omit secondary trace codes.
+    Pin 1 lower left for display.
+  model_reference: KiCad MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm. Nominal display
+    shape with schematic mould details. Typography and placement illustrative.
+  orientation: VIN pin 1 upper left, SW pin 12 upper right. Exposed ground 13 must
+    be soldered.
+  package_reference: Linear Technology LT3652 3652fe. Order and mark p. 2, limits
+    pp. 3–5, pins pp. 7–8, MSE12 outline p. 24.
+electrical:
+  charge_current: Externally set up to 2 A
+  float_voltage: Up to 14.4 V, 3.3 V feedback reference
+  input_voltage: 4.95 to 32 V operating, check startup headroom separately
+  temperature: −40 to +125 °C junction, apply E-grade test conditions
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm
+  symbol: Battery_Management:LT3652EMSE
+lcsc_search: LT3652EMSE#PBF
+manufacturer: Analog Devices
+manufacturers:
+- manufacturer: Analog Devices
+  part_number: LT3652EMSE#PBF
+name_proper: Analog Devices LT3652EMSE#PBF solar input battery charger, MSOP-12 with
+  exposed ground
+name_readable: Analog Devices LT3652EMSE#PBF solar input battery charger, MSOP-12
+  with exposed ground
+name_readable_override: Analog Devices LT3652EMSE#PBF solar input battery charger,
+  MSOP-12 with exposed ground
+name_short: Analog Devices LT3652EMSE#PBF solar input battery charger, MSOP-12 with
+  exposed ground
+part_number_manufacturer: LT3652EMSE#PBF
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power_in
+  pin_10:
+    name: SENSE
+    number: '10'
+    type: input
+  pin_11:
+    name: BOOST
+    number: '11'
+    type: input
+  pin_12:
+    name: SW
+    number: '12'
+    type: output
+  pin_13:
+    name: GND
+    number: '13'
+    type: power_in
+  pin_2:
+    name: VIN_REG
+    number: '2'
+    type: input
+  pin_3:
+    name: nSHDN
+    number: '3'
+    type: input
+  pin_4:
+    name: nCHRG
+    number: '4'
+    type: open_collector
+  pin_5:
+    name: nFAULT
+    number: '5'
+    type: open_collector
+  pin_6:
+    name: TIMER
+    number: '6'
+    type: output
+  pin_7:
+    name: VFB
+    number: '7'
+    type: input
+  pin_8:
+    name: NTC
+    number: '8'
+    type: input
+  pin_9:
+    name: BAT
+    number: '9'
+    type: output
+product_url: https://www.analog.com/en/products/lt3652.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: analog_devices
+taxonomy_15: lt3652emse_pbf
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: solar_battery_charger
+taxonomy_5: msop_12_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_solar_battery_charger_msop_12_ep_analog_devices_lt3652emse_pbf/working.yaml

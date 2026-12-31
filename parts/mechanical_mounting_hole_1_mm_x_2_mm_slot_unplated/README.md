@@ -1,6 +1,6 @@
 # Mounting Hole 1 mm x 2 mm Slot Unplated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/1_mm_x_2_mm/slot/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5V2PWD`** or the three words **north category begin**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`5V2PWD`** or the three words **north categor
 | Type | Mounting Hole |
 | Package / style | 1 mm x 2 mm |
 | Nominal size | 1.0 &#x00D7; 2.0 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`5V2PWD`** or the three words **north categor
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_1_mm_x_2_mm_slot_unplated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/1_mm_x_2_mm/slot/README.md)
 
 
 ---

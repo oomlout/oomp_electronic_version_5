@@ -1,6 +1,6 @@
 # Mounting Hole 0.8 mm Round Plated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/0_8_mm/round/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`1OWHVP`** or the three words **clip swing wise**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`1OWHVP`** or the three words **clip swing wi
 | Type | Mounting Hole |
 | Package / style | 0 8 mm |
 | Nominal size | 0.8 &#x00D7; 0.8 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`1OWHVP`** or the three words **clip swing wi
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_0_8_mm_round_plated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/0_8_mm/round/README.md)
 
 
 ---

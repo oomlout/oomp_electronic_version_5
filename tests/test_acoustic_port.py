@@ -52,6 +52,18 @@ def test_ics40180_stencil_reductions():
             assert (x > 0, y > 0) == (i in (0, 3), i < 2)
 
 
+def test_admp401_stencil_overprint_keeps_copper_unchanged():
+    fp = microphone(outer=1.68, paste_inner=1.30, paste_outer=1.80)
+    default = microphone(outer=1.68, paste_inner=1.30)
+    assert sx.children(fp, "pad") == sx.children(default, "pad")
+    windows = sx.children(fp, "fp_poly")
+    assert len(windows) == 4
+    for window in windows:
+        radii = [math.hypot(float(x), float(y) - .71)
+                 for _, x, y in sx.children(sx.child(window, "pts"), "xy")]
+        assert (min(radii), max(radii)) == pytest.approx((.65, .90), abs=1e-6)
+
+
 def test_clear_port_and_four_paste_openings():
     fp = microphone()
     _, _, ring, hole = sx.children(fp, "pad")
@@ -79,6 +91,7 @@ def test_clear_port_and_four_paste_openings():
 @pytest.mark.parametrize("changes", [dict(hole=0), dict(hole=1.025), dict(inner=1.8),
                                      dict(paste_gap=.8), dict(paste_gap=0), dict(ground=1),
                                      dict(y=0), dict(x=1), dict(ground=True), dict(extra=4),
+                                     dict(paste_outer=2.2), dict(paste_outer=1.10, paste_inner=1.2),
                                      dict(paste_inner=1.), dict(paste_inner=1.625), dict(paste_axes='other')])
 def test_bad_ring(changes):
     with pytest.raises(ValueError):

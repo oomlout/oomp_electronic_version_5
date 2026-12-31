@@ -1,0 +1,96 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SLVSEF9I revised March 2024. Options, bottom view and functions
+  p. 3, order and marking p. 27, DMQ0006A outline, lands and stencil pp. 32–34.
+datasheet_url: https://www.ti.com/lit/gpn/TPS62827
+dimensions_mm:
+  height: 0.9
+  lead_pitch: 0.5
+  length: 1.5
+  maximum_height: 1
+  width: 1.5
+distributors: []
+drawing_handoff:
+  assembly: Verify FB divider for 3.3 V, EN drive and PG pull-up. Check inductor saturation,
+    thermal limits, input ripple and compact switch loop. Confirm PSM operation is
+    wanted.
+  board_evidence: Adafruit TPS62827 3.3 V Buck IC2 original TPS6282X VSON_6. EAGLE
+    P$1–6 correspond to EN, PGOOD, FB, GND, SW, VIN in order and board lands match
+    TI. Title supports adjustable 4 A TPS62827 over fixed TPS6282533.
+  dimensions: 1.50 ±0.05 mm square. Height 0.80–1.00 mm. Six unequal leads, no exposed
+    centre pad.
+  land_pattern: TI p. 33 DMQ0006A top land layout. Three 0.60 × 0.25 mm pads at x
+    −0.65, three 1.00 × 0.20 mm pads at x +0.45. NSMD, R0.05, 0.50 mm pitch. Review
+    mask clearance with fabricator.
+  marking: TI p. 27 code EH for TPS62827DMQR. Typeface and placement illustrative.
+    Exclude lot codes.
+  model_reference: Drawing model of DMQ0006A with asymmetric lead lengths and orientation
+    dot. Use nominal height, approximate mould and toe details.
+  orientation: Top view pin 1 EN upper left, PG and FB below. Long terminals 4 GND,
+    5 SW and 6 VIN run up right side. Mirror p. 3 bottom view.
+  package_reference: TI SLVSEF9I revised March 2024. Options, bottom view and functions
+    p. 3, order and marking p. 27, DMQ0006A outline, lands and stencil pp. 32–34.
+electrical:
+  input_voltage: 2.4 to 5.5 V
+  mode: PSM/PWM, active high enable, open-drain PG
+  output_current: 4 A maximum
+  output_voltage: 0.6 to 4 V adjustable
+  switching_frequency: 2.2 MHz
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_adjustable_vson_hr_6_texas_instruments_tps62827dmqr
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_adjustable_vson_hr_6_texas_instruments_tps62827dmqr
+lcsc_search: TPS62827DMQR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TPS62827DMQR
+name_proper: Texas Instruments TPS62827DMQR adjustable 4 A buck converter, VSON-HR-6
+name_readable: Texas Instruments TPS62827DMQR adjustable 4 A buck converter, VSON-HR-6
+name_readable_override: Texas Instruments TPS62827DMQR adjustable 4 A buck converter,
+  VSON-HR-6
+name_short: Texas Instruments TPS62827DMQR adjustable 4 A buck converter, VSON-HR-6
+part_number_manufacturer: TPS62827DMQR
+pins:
+  pin_1:
+    name: EN
+    number: '1'
+    type: input
+  pin_2:
+    name: PG
+    number: '2'
+    type: open_collector
+  pin_3:
+    name: FB
+    number: '3'
+    type: input
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: SW
+    number: '5'
+    type: power_out
+  pin_6:
+    name: VIN
+    number: '6'
+    type: power_in
+product_url: https://www.ti.com/product/TPS62827
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tps62827dmqr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter_adjustable
+taxonomy_5: vson_hr_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_buck_converter_adjustable_vson_hr_6_texas_instruments_tps62827dmqr/working.yaml

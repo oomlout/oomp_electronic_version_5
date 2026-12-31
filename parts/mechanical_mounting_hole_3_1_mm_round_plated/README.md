@@ -1,6 +1,6 @@
 # Mounting Hole 3.1 mm Round Plated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/3_1_mm/round/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`20SEGS`** or the three words **critic mixture awkward**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`20SEGS`** or the three words **critic mixtur
 | Type | Mounting Hole |
 | Package / style | 3 1 mm |
 | Nominal size | 3.1 &#x00D7; 3.1 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`20SEGS`** or the three words **critic mixtur
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_3_1_mm_round_plated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/3_1_mm/round/README.md)
 
 
 ---

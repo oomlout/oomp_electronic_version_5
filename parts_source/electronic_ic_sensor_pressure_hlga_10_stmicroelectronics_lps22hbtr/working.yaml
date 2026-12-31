@@ -1,0 +1,121 @@
+category: ic
+category_name: IC
+datasheet_note: ST DocID027083 Rev 6 (June 2017). Exact order in Table 1 p. 1. Pin
+  definition and limits pp. 8–11. Fig. 23 p. 47 package outline.
+datasheet_url: https://www.st.com/resource/en/datasheet/lps22hb.pdf
+dimensions_mm:
+  height: 0.76
+  lead_pitch: 0.5
+  length: 2.0
+  maximum_height: 0.8
+  terminal_length: 0.275
+  terminal_width: 0.25
+  width: 2.0
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check vent location, address, WHO_AM_I, filter settings
+    and land dimensions. Do not use 0.6 mm LPS25 land pattern. Confirm HB-compatible
+    firmware before substitution.
+  board_evidence: Rank 1013. Adafruit LPS22 U$2 uses 2 × 2 mm HLGA-10 footprint on
+    0.50 mm pitch. VDDIO/VDD 1/10 at 3.3 V, CS 6, INT 7, SDO/ADR 5, grounds 3/8/9.
+    Source LPS2X_LPS22 gives no suffix. Official KiCad and Adafruit land centres match,
+    0.50 mm pitch. Adafruit lands 0.300 × 0.275 mm compared to KiCad 0.425 × 0.350
+    mm. The board identifies the family only. This is an exact catalogue candidate.
+  dimensions: 2 × 2 mm, ±0.10 mm per side. Height 0.76 mm typical and 0.80 mm maximum.
+    Pitch 0.50 mm. Top 1.14 × 1.10 mm exposed sensing area, right setback 0.245 mm
+    and bottom setback 0.19 mm.
+  land_pattern: Use the KiCad ten-pad HLGA pattern. Pin 1 left upper pair, 2 left
+    below it, 3–5 bottom, 6–7 right, 8–10 top. Keep sensing area clear of contamination.
+  marking: Fig. 23 shows a pin 1 dot. Production text unverified. Omit lettering,
+    lot codes and logo.
+  model_reference: ST drawing-based illustration with ten terminals and exposed sensing
+    area. Installed STEP omits sensing area. Recess depth, material colour, index
+    size and lead thickness illustrative.
+  orientation: Pin 1 dot upper left viewed from top. Mirror the bottom drawing. Ground
+    reserved pin 3 and pins 8 and 9. Pressure opening faces away from the PCB.
+  package_reference: ST HLGA-10L. Fig. 23 p. 47. 2 × 2 mm.
+electrical:
+  interface: I2C or SPI, 24-bit pressure
+  io_voltage: 1.7 V to VDD + 0.1 V
+  operating_temperature: −40 to +85 °C
+  output_data_rate: 1 to 75 Hz
+  pressure_range: 260 to 1260 hPa absolute
+  supply_voltage: 1.7 to 3.6 V
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_LGA:ST_HLGA-10_2x2mm_P0.5mm_LayoutBorder3x2y
+  symbol: Sensor_Pressure:LPS22HB
+lcsc_search: LPS22HBTR
+manufacturer: STMicroelectronics
+manufacturers:
+- manufacturer: STMicroelectronics
+  part_number: LPS22HBTR
+name_proper: STMicroelectronics LPS22HBTR digital barometric pressure sensor, 2 ×
+  2 mm HLGA-10
+name_readable: STMicroelectronics LPS22HBTR digital barometric pressure sensor, 2
+  × 2 mm HLGA-10
+name_readable_override: STMicroelectronics LPS22HBTR digital barometric pressure sensor,
+  2 × 2 mm HLGA-10
+name_short: STMicroelectronics LPS22HBTR digital barometric pressure sensor, 2 × 2
+  mm HLGA-10
+part_number_manufacturer: LPS22HBTR
+pins:
+  pin_1:
+    name: VDD_IO
+    number: '1'
+    type: power_in
+  pin_10:
+    name: VDD
+    number: '10'
+    type: power_in
+  pin_2:
+    name: SCL/SPC
+    number: '2'
+    type: input
+  pin_3:
+    name: RES_GND
+    number: '3'
+    type: power_in
+  pin_4:
+    name: SDA/SDI/SDO
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: SDO/SA0
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: ~{CS}
+    number: '6'
+    type: input
+  pin_7:
+    name: INT_DRDY
+    number: '7'
+    type: output
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: GND
+    number: '9'
+    type: power_in
+procurement_notes: Tape and reel. Original fitted order and board revision unconfirmed.
+product_url: https://www.st.com/resource/en/datasheet/lps22hb.pdf#page=1
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: stmicroelectronics
+taxonomy_15: lps22hbtr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: hlga_10
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_pressure_hlga_10_stmicroelectronics_lps22hbtr/working.yaml

@@ -58,6 +58,25 @@ def test_pdf_repeat_and_reuse(tmp_path, drawing):
                            reuse=stage / "capture.json", root=tmp_path)
 
 
+def test_reuse_original_yaml_receipt(tmp_path, drawing):
+    old = evidence.stage_pdf(tmp_path / "old", drawing, "A", LISTING, URL)
+    old.pop("pages")
+    old["acquisition_method"] = "chrome_browser_download"
+    receipt = tmp_path / "capture.yaml"
+    receipt.write_text(yaml.safe_dump(old), encoding="utf8")
+    def reuse():
+        return evidence.stage_pdf(tmp_path / "new", drawing, "B", LISTING + "2",
+                                  reuse=receipt, root=tmp_path)
+    record = reuse()
+    assert record["pages"] == 1 and record["reused_from"] == "capture.yaml"
+    assert record["acquisition_method"] == old["acquisition_method"]
+    assert record["captured_utc"] == old["captured_utc"]
+    for changes in ({"pages": 2}, {"sha256": "0" * 64}, {"acquisition_method": ""}):
+        receipt.write_text(yaml.safe_dump(old | changes), encoding="utf8")
+        with pytest.raises(ValueError):
+            reuse()
+
+
 @pytest.mark.parametrize("content", [b"<html>PDF viewer</html>", b"%PDF-1.4 truncated"])
 def test_no_html_or_incomplete_pdf(tmp_path, content):
     pytest.importorskip("pymupdf")
@@ -211,6 +230,43 @@ def test_b3s_first_use_keeps_native_switch_and_ivory_plunger(monkeypatch):
         SimpleNamespace(hexdigest=lambda: draft["reviewed_step_sha256"]) if b == header else digest(b)))
     assert step_recipe.build(draft, recipes) == (key, recipes[key])
     assert recipes[key]["model"]["role_by_source_colour"]["0.895,0.891,0.813"] == "ceramic"
+
+
+def test_legacy_lcsc_receipt_requires_exact_product_selector():
+    import runpy
+    check = runpy.run_path(str(intake.ROOT / "queue/project_candidates_2026_12_26/verify.py"))["reviewed_urls"]
+    row = json.loads((intake.ROOT / "queue/601_1100/evidence/642/datasheet.json").read_bytes())
+    row["family_sheet_listing"] = ""
+    part = {"part_number_jlcpcb": "C150492"}
+    assert check(row, part)
+    assert not check(row, {"part_number_jlcpcb": "C15"})
+    for field in ("listing", "source_url", "family_sheet_listing"):
+        assert not check({**row, field: row[field] + "?extra=1"}, part)
+    assert not check({**row, "source_url": row["source_url"].replace("lcsc.com", "example.org")}, part)
+
+
+def test_ee2_double_coil_rejects_wrong_geometry_or_legend(monkeypatch):
+    import importlib.util
+    queue = intake.ROOT / "queue/301_600"
+    monkeypatch.syspath_prepend(str(queue))
+    spec = importlib.util.spec_from_file_location("relay_step", queue / "step_recipe.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    recipes = json.loads((intake.ROOT / "source_file/display_render/recipes.json").read_bytes())
+    key, = [k for k, v in recipes.items() if v.get("represented_mpn") == "EE2-3TNUH-L"]
+    recipe = recipes[key]
+    model = recipe["model"]
+    draft = dict(id=key, model=model["relative_path"], bounds_mm=[7.5, 15, 10], page=11,
+                 marking=dict(policy="illustrative_literal", text="EE2-3TNUH"),
+                 reviewed_step_sha256=model["sha256"])
+    # Offline tests run without the KiCad model tree. The finish check reads the actual STEP.
+    monkeypatch.setattr(module, "reviewed_model", lambda *_: model)
+    assert module.build(draft, recipes) == (key, recipe)
+    for delta in [dict(bounds_mm=[15, 7.5, 10]), dict(native_height_mm=10),
+                  dict(marking=dict(policy="verified_literal", text="EE2-3NUH")),
+                  dict(reviewed_step_sha256="0" * 64)]:
+        with pytest.raises(ValueError):
+            module.build(draft | delta, recipes)
 
 
 def test_step_draft_matches_reviewed_part_and_strips_donor_fields(monkeypatch):

@@ -1,6 +1,6 @@
 # Mounting Hole 0.8 mm x 1.6 mm Slot Unplated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/0_8_mm_x_1_6_mm/slot/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`8SGHPE`** or the three words **throw fault empower**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`8SGHPE`** or the three words **throw fault e
 | Type | Mounting Hole |
 | Package / style | 0 8 mm x 1 6 mm |
 | Nominal size | 0.8 &#x00D7; 1.6 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`8SGHPE`** or the three words **throw fault e
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_0_8_mm_x_1_6_mm_slot_unplated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/0_8_mm_x_1_6_mm/slot/README.md)
 
 
 ---

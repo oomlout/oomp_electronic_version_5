@@ -1,6 +1,6 @@
 # Mounting Hole 2 mm Round Plated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/2_mm/round/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5A8G5W`** or the three words **manual impulse else**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`5A8G5W`** or the three words **manual impuls
 | Type | Mounting Hole |
 | Package / style | 2 mm |
 | Nominal size | 2.0 &#x00D7; 2.0 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`5A8G5W`** or the three words **manual impuls
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_2_mm_round_plated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/2_mm/round/README.md)
 
 
 ---

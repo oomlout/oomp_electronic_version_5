@@ -1,0 +1,102 @@
+category: ic
+category_name: IC
+datasheet_note: TI ISO154x revised December 2022, ISO1540 pin functions p. 4, ratings
+  pp. 6–12, DR order and mark p. 29, D0008A outline and lands pp. 33–35.
+datasheet_url: https://www.ti.com/lit/gpn/ISO1540
+dimensions_mm:
+  height: 1.75
+  lead_pitch: 1.27
+  length: 4.9
+  overall_width_across_leads: 6
+  width: 3.9
+distributors: []
+drawing_handoff:
+  assembly: Check independent pull-ups, low-level thresholds, clock stretching, domain
+    supplies and clearances. Isolation rating does not qualify the assembled PCB for
+    hazardous voltages.
+  board_evidence: Adafruit ISO1540 X1 original EAGLE ISO154X in SOIC8_150MIL. All
+    eight pad functions agree. Separate VCC1/GND1 and VCC2/GND2 domains, clocks 3/6
+    and data 2/7. Board title supports ISO1540, DR reel choice not encoded.
+  dimensions: D0008A narrow SOIC, nominal 4.9 × 3.9 mm body, nominal 6 mm lead span
+    and 1.75 mm maximum height.
+  land_pattern: TI example 1.55 × 0.60 mm lands on 5.4 mm row centres. Board 2.20
+    × 0.60 on 5.20 mm centres. KiCad 1.95 × 0.60 on 4.95 mm centres. All 1.27 mm pitch.
+  marking: TI addendum p. 29 lists IS1540 for ISO1540DR. Set with pin 1 lower left,
+    omit secondary lot and trace codes.
+  model_reference: KiCad SOIC-8_3.9x4.9mm_P1.27mm. Nominal display shape with schematic
+    mould details. Typography and placement illustrative.
+  orientation: Top view pin 1 is VCC1, upper left. SCL is bidirectional on ISO1540,
+    unlike ISO1541.
+  package_reference: TI ISO154x revised December 2022, ISO1540 pin functions p. 4,
+    ratings pp. 6–12, DR order and mark p. 29, D0008A outline and lands pp. 33–35.
+electrical:
+  interface: Bidirectional open-drain clock and data up to 1 MHz
+  isolation_test: 2500 Vrms for 1 minute per UL 1577
+  supply_per_side: 3.0 to 5.5 V
+  temperature: −40 to +125 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  symbol: Isolator:ISO1540
+lcsc_search: ISO1540DR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: ISO1540DR
+name_proper: Texas Instruments ISO1540DR bidirectional isolated I²C interface, SOIC-8
+name_readable: Texas Instruments ISO1540DR bidirectional isolated I²C interface, SOIC-8
+name_readable_override: Texas Instruments ISO1540DR bidirectional isolated I²C interface,
+  SOIC-8
+name_short: Texas Instruments ISO1540DR bidirectional isolated I²C interface, SOIC-8
+part_number_manufacturer: ISO1540DR
+pins:
+  pin_1:
+    name: VCC1
+    number: '1'
+    type: power_in
+  pin_2:
+    name: SDA1
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: SCL1
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND1
+    number: '4'
+    type: power_in
+  pin_5:
+    name: GND2
+    number: '5'
+    type: power_in
+  pin_6:
+    name: SCL2
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: SDA2
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCC2
+    number: '8'
+    type: power_in
+product_url: https://www.ti.com/product/ISO1540
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: iso1540dr
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: i2c_isolator_bidirectional
+taxonomy_5: soic_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_interface_i2c_isolator_bidirectional_soic_8_texas_instruments_iso1540dr/working.yaml

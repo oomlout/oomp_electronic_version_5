@@ -1,0 +1,95 @@
+category: ic
+category_name: IC
+datasheet_note: TI SNIS236 January 2024. Features p. 1, pins p. 5, limits p. 6, YBG
+  outline and lands pp. 42–44, order and marking p. 45.
+datasheet_url: https://www.ti.com/lit/gpn/TMP119
+dimensions_mm:
+  ball_diameter: 0.25
+  ball_pitch: 0.4
+  height: 0.48
+  length: 0.95
+  maximum_height: 0.525
+  width: 1.488
+distributors: []
+drawing_handoff:
+  assembly: Confirm fine-pitch assembly and inspection, supply at temperature, ADD0
+    wiring, SDA and ALERT pull-ups and local thermal gradients.
+  board_evidence: Adafruit TMP119 X2. EAGLE package name DSBGA-9 is misleading. Exactly
+    six pads A1 through C2 match the TI locations and functions including ADDR on
+    C1 and INT on C2. No third column.
+  dimensions: YBG 0.92–0.98 × 1.458–1.518 mm. Height 0.435–0.525 mm. Six balls 0.23–0.27
+    mm diameter, standoff 0.16–0.22 mm.
+  land_pattern: Two columns and three rows at 0.40 mm pitch. Board centres x ±0.20
+    mm, y −0.40/0/+0.40 mm, Ø0.23 mm pads. Use six-ball YBG land pattern.
+  marking: TI p. 45 TMP119AIYBGR fixed OQ. Display lettering and position illustrative,
+    omit lot codes.
+  model_reference: Drawing-based YBG chip-scale package with nominal silicon and solder
+    ball geometry. Standoff, edge finish and A1 indicium illustrated.
+  orientation: Top view A1 SDA at upper left and A2 SCL upper right. B1 V+ and B2
+    GND at middle row. ADD0 C1 and ALERT C2 below.
+  package_reference: TI SNIS236 January 2024. Features p. 1, pins p. 5, limits p.
+    6, YBG outline and lands pp. 42–44, order and marking p. 45.
+electrical:
+  interface: I²C / SMBus, open-drain ALERT
+  resolution: 16 bits, 0.0078125 °C per LSB
+  supply_voltage: 1.7 to 5.5 V at −55 to +70 °C, 1.8 to 5.5 V through +150 °C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_BGA:Texas_DSBGA-6_0.95x1.488mm_Layout2x3_P0.4mm
+  symbol: Sensor_Temperature:TMP119AIYBGR
+lcsc_search: TMP119AIYBGR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: TMP119AIYBGR
+name_proper: Texas Instruments TMP119AIYBGR precision digital temperature sensor,
+  DSBGA-6
+name_readable: Texas Instruments TMP119AIYBGR precision digital temperature sensor,
+  DSBGA-6
+name_readable_override: Texas Instruments TMP119AIYBGR precision digital temperature
+  sensor, DSBGA-6
+name_short: Texas Instruments TMP119AIYBGR precision digital temperature sensor, DSBGA-6
+part_number_manufacturer: TMP119AIYBGR
+pins:
+  pin_A1:
+    name: SDA
+    number: A1
+    type: bidirectional
+  pin_A2:
+    name: SCL
+    number: A2
+    type: input
+  pin_B1:
+    name: V+
+    number: B1
+    type: power_in
+  pin_B2:
+    name: GND
+    number: B2
+    type: power_in
+  pin_C1:
+    name: ADD0
+    number: C1
+    type: input
+  pin_C2:
+    name: ALERT
+    number: C2
+    type: open_collector
+product_url: https://www.ti.com/product/TMP119
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: tmp119aiybgr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: temperature_digital
+taxonomy_5: dsbga_6
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_temperature_digital_dsbga_6_texas_instruments_tmp119aiybgr/working.yaml

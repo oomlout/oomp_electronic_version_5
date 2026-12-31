@@ -1,0 +1,84 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SNVS769J pp. 3–5, 22 and 41. LM2940C temperature grade and NDE0003B.
+  Tab is the additional GND terminal in the pin table.
+datasheet_url: https://www.ti.com/lit/gpn/LM2940-N
+dimensions_mm:
+  body_length: 8.64
+  height: 4.57
+  lead_pitch: 2.54
+  length: 28.7
+  mounting_hole_diameter: 3.84
+  width: 10.16
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check regulator tab isolation, input headroom, output capacitor
+    ESR and dissipation.
+  board_evidence: IC2 on sparkfun_raspi_robot_raspi_robot_board. LM2940CT-5.0 TO220-IGO
+    three 1.00 drills, 2.54 pitch. Named pads IN/VIN, GND and OUT/VCC in 1/2/3 order.
+  dimensions: Package at rest, dimensioned from NDE0003B with unbent leads. Hole centre
+    to tips 25.91 mm. Mould taper, rear step and index approximate. Do not use this
+    pose to infer mounted height.
+  land_pattern: KiCad vertical 2.54 mm pitch, 1.10 mm drills. Check 0.94 × 0.56 mm
+    maximum lead cross section and finished hole tolerances. Legacy 1.00 mm holes
+    are tight. Verify finished drill.
+  marking: TI p. 22 gives LM2940CT and -5.0 P+. Placement illustrative. Omit factory
+    date and lot.
+  model_reference: Package at rest, dimensioned from NDE0003B with unbent leads. Hole
+    centre to tips 25.91 mm. Mould taper, rear step and index approximate. Do not
+    use this pose to infer mounted height.
+  orientation: Viewed from the marked face with tab above, 1 input left, 2 ground
+    centre, 3 output right. Tab grounded. Display rotated 90° CCW.
+  package_reference: TO 220 3
+electrical:
+  input_voltage: 6 to 26 V recommended
+  operating_temperature: 0 to 125 C
+  output_capacitor: 22 uF minimum, observe ESR limits over operating temperature
+  output_current: 1 A with adequate thermal margin
+  output_voltage: 5 V nominal
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_THT:TO-220-3_Vertical
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm2940ct_5_0_nopb
+lcsc_search: LM2940CT-5.0/NOPB
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LM2940CT-5.0/NOPB
+name_proper: Texas Instruments LM2940CT-5.0/NOPB 5 V low-dropout regulator, TO-220-3
+name_readable: Texas Instruments LM2940CT-5.0/NOPB 5 V low-dropout regulator, TO-220-3
+name_readable_override: Texas Instruments LM2940CT-5.0/NOPB 5 V low-dropout regulator,
+  TO-220-3
+name_short: Texas Instruments LM2940CT-5.0/NOPB 5 V low-dropout regulator, TO-220-3
+part_number_manufacturer: LM2940CT-5.0/NOPB
+pins:
+  pin_1:
+    name: IN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: OUT
+    number: '3'
+    type: power_out
+product_url: https://www.ti.com/product/LM2940-N
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lm2940ct_5_0_nopb
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_5: to_220_3
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm2940ct_5_0_nopb/working.yaml

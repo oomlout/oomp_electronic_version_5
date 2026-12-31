@@ -1,0 +1,106 @@
+category: amplifier
+category_name: Amplifier
+datasheet_note: TI SNAS545D revised August 2023. Pins p. 3, conditions pp. 4–5, order
+  and marking p. 22, eight-pin P package p. 33.
+datasheet_url: https://www.ti.com/lit/gpn/lm386
+dimensions_mm:
+  lead_pitch: 2.54
+  length: 9.27
+  maximum_length: 10.16
+  maximum_seated_height: 5.08
+  maximum_width: 6.6
+  minimum_length: 9.02
+  minimum_width: 6.1
+  row_spacing: 7.62
+  width: 6.35
+distributors: []
+drawing_handoff:
+  assembly: Check VIN within 4–12 V, speaker impedance and required output power before
+    selecting -1 over -3 or -4. Verify gain network, grounding, decoupling and drill
+    fit.
+  board_evidence: SparkFun FabFM U1 EAGLE LM386 DIP08. Gain on 1/8, 2 and 4 grounded,
+    3 input, 5 output, 6 VIN and 7 open. Standard -1 variant selected as candidate.
+    The board omits voltage and power suffixes.
+  dimensions: TI P drawing 9.02–10.16 × 6.10–6.60 mm body. KiCad display length 9.27
+    within limits. Maximum seated height 5.08 mm, leads at least 3.18 mm below seat.
+  land_pattern: Board Ø0.8128 mm drills on matching 2.54 mm pitch and 7.62 mm rows.
+    KiCad default DIP-8 Ø0.80 mm drills.
+  marking: TI p. 22 lists LM and 386N-1 for LM386N-1/NOPB. Two-line arrangement and
+    orientation illustrative. Omit trace codes.
+  model_reference: KiCad DIP-8. Overall 6.98 mm model height includes below-board
+    leads. Keep seated dimensions separate.
+  orientation: Pin 1 GAIN by dot. BP pin 7 is a bypass node, never drive it from another
+    output.
+  package_reference: TI SNAS545D revised August 2023. Pins p. 3, conditions pp. 4–5,
+    order and marking p. 22, eight-pin P package p. 33.
+electrical:
+  output_power: 325 mW typical at 6 V into 8 Ω at 10% THD
+  supply_voltage: 4 to 12 V
+  temperature: 0 to +70 °C
+  voltage_gain: 20 to 200 V/V
+kicad:
+  allow_project_fallback: false
+  hand_solder: Package_DIP:DIP-8_W7.62mm
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  symbol: Amplifier_Audio:LM386
+lcsc_search: LM386N-1/NOPB
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LM386N-1/NOPB
+name_proper: Texas Instruments LM386N-1/NOPB mono audio power amplifier, PDIP-8
+name_readable: Texas Instruments LM386N-1/NOPB mono audio power amplifier, PDIP-8
+name_readable_override: Texas Instruments LM386N-1/NOPB mono audio power amplifier,
+  PDIP-8
+name_short: Texas Instruments LM386N-1/NOPB mono audio power amplifier, PDIP-8
+part_number_manufacturer: LM386N-1/NOPB
+pins:
+  pin_1:
+    name: GAIN
+    number: '1'
+    type: passive
+  pin_2:
+    name: IN-
+    number: '2'
+    type: input
+  pin_3:
+    name: IN+
+    number: '3'
+    type: input
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: VOUT
+    number: '5'
+    type: output
+  pin_6:
+    name: VS
+    number: '6'
+    type: power_in
+  pin_7:
+    name: BYPASS
+    number: '7'
+    type: output
+  pin_8:
+    name: GAIN
+    number: '8'
+    type: passive
+product_url: https://www.ti.com/product/LM386
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lm386n_1_nopb
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: audio_power_mono
+taxonomy_5: dip_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_amplifier_audio_power_mono_dip_8_texas_instruments_lm386n_1_nopb/working.yaml

@@ -1,6 +1,6 @@
 # Mounting Hole 1.2 mm x 2.4 mm Slot Unplated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/1_2_mm_x_2_4_mm/slot/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`3HDNQS`** or the three words **flock basket okay**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`3HDNQS`** or the three words **flock basket 
 | Type | Mounting Hole |
 | Package / style | 1 2 mm x 2 4 mm |
 | Nominal size | 1.2 &#x00D7; 2.4 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`3HDNQS`** or the three words **flock basket 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_1_2_mm_x_2_4_mm_slot_unplated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/1_2_mm_x_2_4_mm/slot/README.md)
 
 
 ---

@@ -1,0 +1,90 @@
+category: connector
+category_name: Connector
+datasheet_note: WAGO 2060 series via TME. Ratings, materials and conductor data p.
+  1. Exact 2060-403/998-404 order, photograph, outline and land pattern p. 2 right
+  column.
+datasheet_url: https://www.tme.eu/Document/455756ed9966e25dd6d4e79374fd1934/2060_Series_Data_Sheet.pdf
+dimensions_mm:
+  height: 4.5
+  length: 13.1
+  pitch: 4
+  poles: 3
+  width: 11.9
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify push direction, paired joints, shortened land offsets
+    and wiring ratings. Apply board-level relay and spacing limits.
+  board_evidence: Rank 1028. Adafruit mini relay X5 original EAGLE schematic and board
+    both specify 2060-403/998-404. Library device maps P1.1/P1.2 to L1.1/L1.2, similarly
+    2 and 3, resolving naming discrepancy. Paired lands route NC, COM and NO at 4
+    mm pitch. Existing 2060-452 has two positions. L1.2 and L2.2 have original X −4.525
+    mm versus −4.625 mm at L3.2. New pattern uses −4.625 mm throughout per p. 2.
+  dimensions: 13.1 mm overall depth including tabs, 11.5 mm housing, 11.9 mm wide,
+    4.5 mm high. Three wire entries at 4 mm pitch.
+  land_pattern: Page 2 rotated 180° about Z. Pads 6 × 2 at entry side and 3.5 × 2
+    mm at rear on 9.25 mm centres, 14 mm total span. Both lands common per pole.
+  marking: Page 2 photograph does not resolve the exact moulded legend. No lettering
+    in display.
+  model_reference: WAGO pp. 1–2 with simplified funnels, springs, push keys, tin tabs
+    and fillets. Colour indicative.
+  orientation: Wire entry from right along negative X, buttons above, L1 upper row
+    in PCB top view following EAGLE. No intrinsic polarity.
+  package_reference: WAGO 2060 series p. 2 three-pole drawing.
+electrical:
+  conductors: 0.20–0.75 mm² solid or fine stranded, 24–18 AWG
+  contacts: Tin plated. Two tails per pole.
+  insulation: Glass reinforced PPA, UL 94 V0, −35 °C to +105 °C
+  nominal_voltage_v_iec_overvoltage_iii_pollution_2: 160
+  rated_current_a: 9
+  strip_length_mm: 6–7
+  voltage_ratings: 2.5 kV surge. 250 V under UL 1977.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_connector_terminal_block_4_mm_surface_mount_3_pin_right_angle_push_in_wago_2060_403_998_404
+  symbol: OOMP_Custom:electronic_connector_terminal_block_4_mm_surface_mount_3_pin_right_angle_push_in_wago_2060_403_998_404
+lcsc_search: 2060-403/998-404
+manufacturer: WAGO
+manufacturers:
+- manufacturer: WAGO
+  part_number: 2060-403/998-404
+name_proper: WAGO 2060-403/998-404, 3-pole 4 mm horizontal push-in SMT terminal block,
+  light grey
+name_readable: WAGO 2060-403/998-404, 3-pole 4 mm horizontal push-in SMT terminal
+  block, light grey
+name_readable_override: WAGO 2060-403/998-404, 3-pole 4 mm horizontal push-in SMT
+  terminal block, light grey
+name_short: WAGO 2060-403/998-404, 3-pole 4 mm horizontal push-in SMT terminal block,
+  light grey
+part_number_manufacturer: 2060-403/998-404
+pins:
+  pin_1:
+    name: L1
+    number: '1'
+    type: passive
+  pin_2:
+    name: L2
+    number: '2'
+    type: passive
+  pin_3:
+    name: L3
+    number: '3'
+    type: passive
+procurement_notes: Light grey, 750 pieces per reel.
+product_url: https://www.tme.eu/en/details/2060-403_0998-404/led-connectors/wago/2060-403-998-404/
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: wago
+taxonomy_15: '2060_403_998_404'
+taxonomy_2: connector
+taxonomy_3: terminal_block
+taxonomy_4: 4_mm
+taxonomy_5: surface_mount
+taxonomy_6: 3_pin
+taxonomy_7: right_angle_push_in
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_connector_terminal_block_4_mm_surface_mount_3_pin_right_angle_push_in_wago_2060_403_998_404/working.yaml

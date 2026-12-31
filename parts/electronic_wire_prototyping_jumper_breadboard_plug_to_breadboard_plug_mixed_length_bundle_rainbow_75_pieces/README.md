@@ -1,6 +1,6 @@
 # Wire Jumper Breadboard Plug To Breadboard Plug Mixed Length Bundle Rainbow 75 Pieces PROTOTYPING
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/wire/prototyping/jumper/breadboard_plug/to_breadboard_plug/mixed_length/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`7A5NIS`** or the three words **rival axis matter**.
 
@@ -23,6 +23,7 @@ Find this part by its short code **`7A5NIS`** or the three words **rival axis ma
 | Type | Wire |
 | Package / style | prototyping |
 | Nominal size | 150 &#x00D7; 2.0 mm |
+
 
 
 
@@ -114,6 +115,8 @@ Find this part by its short code **`7A5NIS`** or the three words **rival axis ma
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_wire_prototyping_jumper_breadboard_plug_to_breadboard_plug_mixed_length_bundle_rainbow_75_pieces)
 
 
+
+[Browse this category](../../navigation/electronic/wire/prototyping/jumper/breadboard_plug/to_breadboard_plug/mixed_length/README.md)
 
 
 ---

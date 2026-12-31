@@ -1,0 +1,120 @@
+category: other
+category_name: Other
+datasheet_note: YAGEO Group KEMET R7002_EC2_EE2 2026-07-15 pp. 1–4, 6, 8–9, 11 and
+  16. Table 1 EE2-3(1)NUH-L with T selects the 3 V double-coil latching minimum footprint
+  on 500-piece reels.
+datasheet_url: https://www.yageogroup.com/content/datasheet/asset/file/KEM_R7002_EC2_EE2
+dimensions_mm:
+  height: 10.0
+  length: 7.5
+  row_pitch: 6.29
+  terminal_pitch: 2.54
+  width: 15.0
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check set/reset polarity, pulse width, 3.3 V drive against
+    coil limits, contact ratings and solder land overlap. Initialize the relay to
+    a known state and confirm flyback protection.
+  board_evidence: Rank 1017. Adafruit latching relay X3 RELAY_EE2_LATCH has ten lands,
+    two coils with 1 and 6 to 3.3 V. Original EAGLE SET 1/12 and RESET 6/7. COM1 on
+    9, NO1 on 8, 10 on N$28. Other pole 3–5 unused. Existing EE2-3NUH-L is non-latching.
+    Lands 1.25 × 2.50 mm, rows 6.30 mm, first interval 5.13 mm. No exact fitted order
+    proved.
+  dimensions: 7.5 × 15 × 10 mm maxima per p. 2. Coil to NC gap 5.08 mm.
+  land_pattern: Page 6 double-coil NUH lands 1.11 × 2.00 mm, row centres 6.29 mm,
+    intervals 5.08/2.54/2.54/2.54. Matches KiCad.
+  marking: Page 11 EE2 top view locates the part number and direction mark. Illustrate
+    EE2-3TNUH from pp. 1 and 4 without the reel suffix. Exact print layout unverified.
+    Omit certification, country, logo and date.
+  model_reference: KiCad EE2 NUH DoubleCoil STEP, 10 terminals, direction mark on
+    1/12 end. Lettering illustrative.
+  orientation: Pin 1 positive upper left on KiCad footprint, 12 negative. Set 1+/12−
+    and reset 6+/7−. Bottom view on p. 3 depicts reset. Poles NC/COM/NO are 10/9/8
+    and 3/4/5.
+  package_reference: EE2 NUH 10-terminal double-coil latching, -L reel. Exclude non-latching,
+    S, NU and NUX.
+electrical:
+  actuation: 2.25 V set and reset per p. 9 pulse test at 20 °C. Initialize to a known
+    position. Use only the specified polarity.
+  coil: Two polarized 3 VDC coils, each 64.3 Ω ±10% at 20 °C, 140 mW nominal per energized
+    coil.
+  contacts: 2 Form C, gold alloy over silver alloy
+  rating: 2 A at 30 VDC resistive. Observe load curves and independent power and voltage
+    limits.
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Relay_SMD:Relay_DPDT_Kemet_EE2_NUH_DoubleCoil
+  symbol: Relay:EE2-3TNUH
+lcsc_search: EE2-3TNUH-L
+manufacturer: KEMET
+manufacturers:
+- manufacturer: KEMET
+  part_number: EE2-3TNUH-L
+name_proper: KEMET EE2-3TNUH-L 3 V double-coil latching DPDT signal relay, minimum-footprint
+  SMD
+name_readable: KEMET EE2-3TNUH-L 3 V double-coil latching DPDT signal relay, minimum-footprint
+  SMD
+name_readable_override: KEMET EE2-3TNUH-L 3 V double-coil latching DPDT signal relay,
+  minimum-footprint SMD
+name_short: KEMET EE2-3TNUH-L 3 V double-coil latching DPDT signal relay, minimum-footprint
+  SMD
+part_number_manufacturer: EE2-3TNUH-L
+pins:
+  pin_1:
+    name: SET+
+    number: '1'
+    type: passive
+  pin_10:
+    name: NC1
+    number: '10'
+    type: passive
+  pin_12:
+    name: SET-
+    number: '12'
+    type: passive
+  pin_3:
+    name: NC2
+    number: '3'
+    type: passive
+  pin_4:
+    name: COM2
+    number: '4'
+    type: passive
+  pin_5:
+    name: NO2
+    number: '5'
+    type: passive
+  pin_6:
+    name: RESET+
+    number: '6'
+    type: passive
+  pin_7:
+    name: RESET-
+    number: '7'
+    type: passive
+  pin_8:
+    name: NO1
+    number: '8'
+    type: passive
+  pin_9:
+    name: COM1
+    number: '9'
+    type: passive
+product_url: https://www.digikey.co.uk/en/products/detail/kemet/EE2-3TNUH-L/4291076
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: kemet
+taxonomy_15: ee2_3tnuh_l
+taxonomy_2: relay
+taxonomy_3: signal
+taxonomy_4: dpdt
+taxonomy_5: double_coil_latching
+taxonomy_6: 3_volt
+taxonomy_7: surface_mount
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_relay_signal_dpdt_double_coil_latching_3_volt_surface_mount_kemet_ee2_3tnuh_l/working.yaml

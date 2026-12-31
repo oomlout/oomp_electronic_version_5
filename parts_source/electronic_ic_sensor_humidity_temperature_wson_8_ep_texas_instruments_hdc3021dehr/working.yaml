@@ -1,0 +1,116 @@
+category: ic
+category_name: IC
+datasheet_note: TI SNAS778D revised July 2024. Pin functions p. 4, layout pp. 35–37,
+  DEH0008A-C01 pp. 44–46, unprotected family cavity p. 41, order and mark p. 50.
+datasheet_url: https://www.ti.com/lit/gpn/HDC3021
+dimensions_mm:
+  exposed_pad_length: 1.9
+  exposed_pad_width: 1.2
+  height: 0.75
+  lead_pitch: 0.5
+  length: 2.5
+  maximum_covered_height: 1.04
+  maximum_uncovered_height: 0.8
+  width: 2.5
+distributors: []
+drawing_handoff:
+  assembly: Strap both address inputs. Treat ALERT as push-pull. TI p. 4 permits an
+    unsoldered EP, a floating land (preferred) or ground. Compare isolated paste and
+    thermal path. Keep sensing surface free of flux and contaminants. Remove temporary
+    tape after assembly before use.
+  board_evidence: Adafruit HDC3021 X1 WSON8 has HDC302X value. SDA, ADDR, ALERT, SCL,
+    VCC, RESET, ADDR1, GND in manufacturer order. Original centre PAD isolated 1.0
+    × 1.9 mm, narrower than TI. Title selects peelable HDC3021 option.
+  dimensions: DEH 2.5 ±0.1 mm square, 0.7–0.8 mm high after removing cover. Allow
+    1.04 mm maximum height with tape and room for removal tab.
+  land_pattern: DEH example pp. 45–46 outer 0.60 × 0.25 mm lands at 2.30 mm row spacing.
+    Exposed copper 1.20 × 1.90 with centred 1.13 × 1.71 paste window, nominal 85%.
+    Stencil caption says pad 7 but both drawings identify centre as 9.
+  marking: TI p. 50 fixed P H for HDC3021DEHR. Illustrative spacing on clear area
+    outside opening. Production and date codes excluded.
+  model_reference: Post-assembly illustration with peelable cover removed. Cavity
+    based on family section p. 41. Aperture finish and ink position illustrative.
+  orientation: Top view pin 1 SDA upper left, 4 SCL lower left, 5 VDD lower right.
+    Pad 9 is optional thermal contact, separate from pin 7 ADDR1 per outline and stencil
+    figures.
+  package_reference: TI SNAS778D revised July 2024. Pin functions p. 4, layout pp.
+    35–37, DEH0008A-C01 pp. 44–46, unprotected family cavity p. 41, order and mark
+    p. 50.
+electrical:
+  interface: I²C addresses 0x44 to 0x47, push-pull ALERT
+  relative_humidity: 0 to 100% RH, ±0.5% RH typical
+  supply_voltage: 1.62 to 5.5 V
+  temperature: −40 to +125 °C, ±0.1 °C typical
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: OOMP_Custom:electronic_ic_sensor_humidity_temperature_wson_8_ep_texas_instruments_hdc3021dehr
+  symbol: OOMP_Custom:electronic_ic_sensor_humidity_temperature_wson_8_ep_texas_instruments_hdc3021dehr
+lcsc_search: HDC3021DEHR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: HDC3021DEHR
+name_proper: Texas Instruments HDC3021DEHR humidity and temperature sensor with removable
+  tape, WSON-8
+name_readable: Texas Instruments HDC3021DEHR humidity and temperature sensor with
+  removable tape, WSON-8
+name_readable_override: Texas Instruments HDC3021DEHR humidity and temperature sensor
+  with removable tape, WSON-8
+name_short: Texas Instruments HDC3021DEHR humidity and temperature sensor with removable
+  tape, WSON-8
+part_number_manufacturer: HDC3021DEHR
+pins:
+  pin_1:
+    name: SDA
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: ADDR
+    number: '2'
+    type: input
+  pin_3:
+    name: ALERT
+    number: '3'
+    type: output
+  pin_4:
+    name: SCL
+    number: '4'
+    type: input
+  pin_5:
+    name: VDD
+    number: '5'
+    type: power_in
+  pin_6:
+    name: nRESET
+    number: '6'
+    type: input
+  pin_7:
+    name: ADDR1
+    number: '7'
+    type: input
+  pin_8:
+    name: GND
+    number: '8'
+    type: power_in
+  pin_9:
+    name: EP
+    number: '9'
+    type: passive
+product_url: https://www.ti.com/product/HDC3021
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: hdc3021dehr
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: wson_8_ep
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_sensor_humidity_temperature_wson_8_ep_texas_instruments_hdc3021dehr/working.yaml

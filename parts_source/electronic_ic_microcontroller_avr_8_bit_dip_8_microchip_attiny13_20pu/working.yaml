@@ -1,0 +1,99 @@
+category: mcu
+category_name: MCU
+datasheet_note: Atmel 2535J AVR August 2010 pp. 2, 117, 160 and 161. ATtiny13-20PU
+  matte tin, industrial grade, 8P3.
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/doc2535.pdf
+dimensions_mm:
+  height: 6.98
+  lead_pitch: 2.54
+  length: 9.27
+  row_spacing: 7.62
+  width: 7.874
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Check operating voltage, fuses, timer and firmware against
+    selected revision. Confirm finished drill and socket.
+  board_evidence: U2 on sparkfun_through_hole_christmas_kit_christmas_kit. ATTINY13DIP
+    at 2.54 pitch with 7.62 rows and 0.8128 drills. RESET 1, PB3 LED3, PB4 open, GND
+    4, PB0/1 LEDs, SCK 7, VCC 8. Source omits revision and speed grade.
+  dimensions: Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm display
+    height including tails. Row spacing 7.62, pitch 2.54 mm.
+  land_pattern: Use KiCad DIP-8 with 7.62 mm row centres and 2.54 mm pitch. Confirm
+    socket and lead fit.
+  marking: P. 161 shows orientation and package only. Fixed text unverified. Omit
+    lettering.
+  model_reference: Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm
+    display height including tails. Row spacing 7.62, pitch 2.54 mm.
+  orientation: Pin 1 PB5 at indexed end, numbering counterclockwise from upper left
+    in top view.
+  package_reference: DIP 8
+electrical:
+  clock: 20 MHz maximum at suitable supply
+  flash: 1 KB
+  supply_voltage: 2.7 to 5.5 V, observe speed curve p.117
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  symbol: MCU_Microchip_ATtiny:ATtiny13-20P
+lcsc_search: ATTINY13-20PU
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: ATTINY13-20PU
+name_proper: Microchip ATtiny13-20PU 1 KB AVR, DIP-8
+name_readable: Microchip ATtiny13-20PU 1 KB AVR, DIP-8
+name_readable_override: Microchip ATtiny13-20PU 1 KB AVR, DIP-8
+name_short: Microchip ATtiny13-20PU 1 KB AVR, DIP-8
+part_number_manufacturer: ATTINY13-20PU
+pins:
+  pin_1:
+    name: PB5/~{RESET}/ADC0
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: PB3/CLKI/ADC3
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: PB4/ADC2
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: PB0/MOSI/AIN0/OC0A
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: PB1/MISO/AIN1/OC0B/INT0
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: PB2/SCK/ADC1/T0
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/ATTINY13-20PU/1008447
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: attiny13_20pu
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: avr_8_bit
+taxonomy_5: dip_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_avr_8_bit_dip_8_microchip_attiny13_20pu/working.yaml

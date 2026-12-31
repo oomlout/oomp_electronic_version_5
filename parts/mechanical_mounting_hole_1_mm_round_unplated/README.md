@@ -1,6 +1,6 @@
 # Mounting Hole 1 mm Round Unplated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/1_mm/round/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`9J8S2G`** or the three words **violin thunder ring**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`9J8S2G`** or the three words **violin thunde
 | Type | Mounting Hole |
 | Package / style | 1 mm |
 | Nominal size | 1.0 &#x00D7; 1.0 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`9J8S2G`** or the three words **violin thunde
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_1_mm_round_unplated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/1_mm/round/README.md)
 
 
 ---

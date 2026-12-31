@@ -1,0 +1,99 @@
+category: mcu
+category_name: MCU
+datasheet_note: Atmel 2586Q August 2013, pinout p.2, speed p.163, matte tin code p.206,
+  8P3 p.207.
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588882179665772544-C89852.pdf
+dimensions_mm:
+  height: 6.98
+  lead_pitch: 2.54
+  length: 9.27
+  row_spacing: 7.62
+  width: 7.874
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Verify 0.8128 mm drills or socket, fuse settings, firmware
+    and supply versus clock.
+  board_evidence: IC1 on adafruit_tv_b_gone_kit_tv_b_gone_3. Source ATTINY85V-10P,
+    no XML identity comparison. DIP8 7.62 rows and 2.54 pitch. RESET 1, XTAL 2/3,
+    GND 4, MOSI/MISO/SCK 5/6/7, VCC 8. PU is the matte tin DIP option per p.206. SOIC-8
+    ATTINY85-20SU is a different speed and body.
+  dimensions: Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm display
+    height including tails. Row spacing 7.62, pitch 2.54 mm.
+  land_pattern: Use standard 7.62 mm KiCad DIP-8. Check finished drill for formed
+    leads.
+  marking: P.207 identifies index and outline. Exact fixed stamp unverified. Leave
+    display lettering blank.
+  model_reference: Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm
+    display height including tails. Row spacing 7.62, pitch 2.54 mm.
+  orientation: Top view with notch left, PB5 pin one at lower left.
+  package_reference: DIP 8
+electrical:
+  clock: 10 MHz maximum at suitable supply
+  flash: 8 KB
+  supply_voltage: 1.8 to 5.5 V, observe speed curve p.163
+  temperature: -40 to +85 C
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  symbol: MCU_Microchip_ATtiny:ATtiny85V-10P
+lcsc_search: ATTINY85V-10PU
+manufacturer: Microchip
+manufacturers:
+- manufacturer: Microchip
+  part_number: ATTINY85V-10PU
+name_proper: Microchip ATtiny85V-10PU 8 KB AVR, PDIP-8
+name_readable: Microchip ATtiny85V-10PU 8 KB AVR, PDIP-8
+name_readable_override: Microchip ATtiny85V-10PU 8 KB AVR, PDIP-8
+name_short: Microchip ATtiny85V-10PU 8 KB AVR, PDIP-8
+part_number_manufacturer: ATTINY85V-10PU
+pins:
+  pin_1:
+    name: ~{RESET}/PB5
+    number: '1'
+    type: bidirectional
+  pin_2:
+    name: XTAL1/PB3
+    number: '2'
+    type: bidirectional
+  pin_3:
+    name: XTAL2/PB4
+    number: '3'
+    type: bidirectional
+  pin_4:
+    name: GND
+    number: '4'
+    type: power_in
+  pin_5:
+    name: AREF/PB0
+    number: '5'
+    type: bidirectional
+  pin_6:
+    name: PB1
+    number: '6'
+    type: bidirectional
+  pin_7:
+    name: PB2
+    number: '7'
+    type: bidirectional
+  pin_8:
+    name: VCC
+    number: '8'
+    type: power_in
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/ATTINY85V-10PU/735471
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: microchip
+taxonomy_15: attiny85v_10pu
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: avr_8_bit
+taxonomy_5: dip_8
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_microcontroller_avr_8_bit_dip_8_microchip_attiny85v_10pu/working.yaml

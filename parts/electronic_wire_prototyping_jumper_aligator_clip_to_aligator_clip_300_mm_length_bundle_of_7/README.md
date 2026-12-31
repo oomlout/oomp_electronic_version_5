@@ -1,6 +1,6 @@
 # Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7 PROTOTYPING
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/wire/prototyping/jumper/aligator_clip/to_aligator_clip/300_mm_length/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`6NPT0A`** or the three words **primary drip atom**.
 
@@ -23,6 +23,7 @@ Find this part by its short code **`6NPT0A`** or the three words **primary drip 
 | Type | Wire |
 | Package / style | prototyping |
 | Nominal size | 300 &#x00D7; 2.0 mm |
+
 
 
 
@@ -114,6 +115,8 @@ Find this part by its short code **`6NPT0A`** or the three words **primary drip 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_wire_prototyping_jumper_aligator_clip_to_aligator_clip_300_mm_length_bundle_of_7)
 
 
+
+[Browse this category](../../navigation/electronic/wire/prototyping/jumper/aligator_clip/to_aligator_clip/300_mm_length/README.md)
 
 
 ---

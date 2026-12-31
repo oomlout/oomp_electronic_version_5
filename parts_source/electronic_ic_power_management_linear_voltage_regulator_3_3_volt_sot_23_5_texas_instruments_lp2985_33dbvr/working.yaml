@@ -1,0 +1,91 @@
+category: power_management
+category_name: Power management
+datasheet_note: TI SLVS522S pp. 3–4, 20, 33, 40–41. LP2985 standard grade, DBV0005A.
+datasheet_url: https://www.ti.com/lit/gpn/LP2985
+dimensions_mm:
+  height: 1.45
+  lead_pitch: 0.95
+  length: 2.9
+  maximum_height: 1.45
+  overall_width_across_leads: 2.8
+  width: 1.6
+distributors: []
+drawing_handoff:
+  assembly: Hold assembly. Confirm bypass may float, output capacitor stability and
+    thermal limits.
+  board_evidence: IC2 on adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard.
+    LP2985-3.3V SOT23-5L at 0.95 pitch. VIN and enable tied VCC, pin 2 ground, pin
+    4 BYP open, pin 5 +3V3.
+  dimensions: DBV body 2.90 by 1.60, lead span 2.80 nominal. Limit STEP height to
+    1.45 mm per p. 40. Ink positioning illustrative.
+  land_pattern: SOT-23-5 0.95 pitch. Check copper against p. 41 DBV layout and allow
+    for input and output decoupling.
+  marking: P. 33 permits LPFG or LPFL. Illustrate the documented LPFG version, no
+    production codes.
+  model_reference: DBV body 2.90 by 1.60, lead span 2.80 nominal. Limit STEP height
+    to 1.45 mm per p. 40. Ink positioning illustrative.
+  orientation: Pin 1 VIN, 3 ON/OFF high to enable, 4 BYPASS for optional low noise
+    capacitor, 5 VOUT.
+  package_reference: SOT 23 5
+electrical:
+  capacitors: Input 1 uF minimum, output 2.2 uF minimum legacy or 1 uF effective minimum
+    new chip. Check ESR per die revision.
+  input_voltage: 2.2 to 16 V legacy or 2.5 to 16 V new chip, subject to output plus
+    dropout
+  junction_temperature: -40 to +125 C
+  output_current: 150 mA maximum
+  output_voltage: 3.3 V nominal
+kicad:
+  allow_project_fallback: false
+  hand_solder: ''
+  machine_solder: Package_TO_SOT_SMD:SOT-23-5
+  symbol: Regulator_Linear:LP2985-3.3
+lcsc_search: LP2985-33DBVR
+manufacturer: Texas Instruments
+manufacturers:
+- manufacturer: Texas Instruments
+  part_number: LP2985-33DBVR
+name_proper: Texas Instruments LP2985-33DBVR 3.3 V low-noise regulator, SOT-23-5
+name_readable: Texas Instruments LP2985-33DBVR 3.3 V low-noise regulator, SOT-23-5
+name_readable_override: Texas Instruments LP2985-33DBVR 3.3 V low-noise regulator,
+  SOT-23-5
+name_short: Texas Instruments LP2985-33DBVR 3.3 V low-noise regulator, SOT-23-5
+part_number_manufacturer: LP2985-33DBVR
+pins:
+  pin_1:
+    name: VIN
+    number: '1'
+    type: power_in
+  pin_2:
+    name: GND
+    number: '2'
+    type: power_in
+  pin_3:
+    name: ON/OFF
+    number: '3'
+    type: input
+  pin_4:
+    name: BYPASS
+    number: '4'
+    type: bidirectional
+  pin_5:
+    name: VOUT
+    number: '5'
+    type: power_out
+product_url: https://www.ti.com/product/LP2985
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: texas_instruments
+taxonomy_15: lp2985_33dbvr
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_3_3_volt
+taxonomy_5: sot_23_5
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+zcode_part_source: config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_texas_instruments_lp2985_33dbvr/working.yaml

@@ -16,7 +16,8 @@ def reviewed_model(draft, footprint):
     can = re.fullmatch(r"(Capacitor_SMD):(CP_Elec_[0-9.]+x[0-9.]+)", footprint)
     axial = re.fullmatch(r"(Resistor_THT):(R_Axial_DIN0207_L6\.3mm_D2\.5mm_P10\.16mm_Horizontal)", footprint)
     b3s = re.fullmatch(r"(Button_Switch_SMD):(SW_SPST_B3S-1000)", footprint)
-    match = match or can or axial or b3s
+    relay = re.fullmatch(r"(Relay_SMD):(Relay_DPDT_Kemet_EE2_NUH_DoubleCoil)", footprint)
+    match = match or can or axial or b3s or relay
     if not match or draft["model"] != f"{match[1]}.3dshapes/{match[2]}.step":
         raise ValueError("Review the footprint and its matching KiCad STEP")
     path = draft["model"]
@@ -45,6 +46,9 @@ def reviewed_model(draft, footprint):
         bounds[2] = height
     roles = {"0.148,0.145,0.145": "coating", "0.824,0.820,0.781": "termination",
              "0.691,0.664,0.598": "pin_indicator"}
+    if relay:
+        roles = {"0.895,0.891,0.813": "coating", "0.824,0.820,0.781": "termination",
+                 "0.250,0.262,0.281": "pin_indicator"}
     if can:
         roles = {"0.824,0.820,0.781": "termination", "0.148,0.145,0.145": "ceramic"}
     if axial:
@@ -158,12 +162,53 @@ def mm3z_recipe(draft, recipes):
     return key, result
 
 
+def ee2_latching_recipe(draft, recipes):
+    """The ten-terminal NUH body has separate set and reset coils."""
+    key = draft["id"]
+    record = catalogue_record("", key)
+    part = yaml.safe_load((ROOT / record).read_bytes())
+    notes = part["drawing_handoff"]
+    pdf = record.with_name("datsheet.pdf")
+    digest = sha256((ROOT / pdf).read_bytes()).hexdigest()
+    expected = dict(zip("1 3 4 5 6 7 8 9 10 12".split(),
+                        "SET+ NC2 COM2 NO2 RESET+ RESET- NO1 COM1 NC1 SET-".split()))
+    pins = list(part["pins"].values())
+    footprint = part["kicad"]["machine_solder"]
+    if (part["part_number_manufacturer"] != "EE2-3TNUH-L" or part["manufacturer"] != "KEMET"
+            or part["kicad"]["symbol"] != "Relay:EE2-3TNUH"
+            or footprint != "Relay_SMD:Relay_DPDT_Kemet_EE2_NUH_DoubleCoil"
+            or len(pins) != 10 or any(p["type"] != "passive" for p in pins)
+            or {p["number"]: p["name"] for p in pins} != expected
+            or draft.get("reviewed_step_sha256") != "e538d1b2ba393cd765361203d3e9465be75befe583a3648b75f6b7bb1933eb47"
+            or digest != "ac3c165c04b3334bd66a1f3084609f31276546dc2917095b384bd2511eecd90b"
+            or draft["bounds_mm"] != [7.5, 15, 10] or "native_height_mm" in draft
+            or [part["dimensions_mm"][k] for k in ("length", "width", "height")] != draft["bounds_mm"]
+            or draft["page"] != 11
+            or draft["marking"] != {"policy": "illustrative_literal", "text": "EE2-3TNUH"}):
+        raise ValueError("Review the EE2 dual-coil order, pin map, drawing and legend")
+    evidence = dict(file=pdf.as_posix(), source_record=record.as_posix(), sha256=digest,
+                    document=part["datasheet_note"], page=11, rule=notes["marking"])
+    marking = dict(draft["marking"], font_file="arialbd.ttf", evidence=evidence,
+                   appearance_status=notes["marking"], maximum_width_mm=8.2, maximum_height_mm=1.35,
+                   rotation_degrees=90, physical_aspect=True)
+    result = dict(schema_version=1, family="relay", package="ee2_nuh_double_coil",
+                  model=reviewed_model(draft, footprint), represented_manufacturer=part["manufacturer"],
+                  represented_mpn=part["part_number_manufacturer"], marking=marking,
+                  appearance_status=notes["model_reference"],
+                  output=dict(pixels=1400, samples=256, thumbnail_pixels=512))
+    if key in recipes and recipes[key] != result:
+        raise ValueError(f"Existing recipe differs for {key}. Review it separately.")
+    return key, result
+
+
 def build(draft, recipes):
     base = {"id", "model", "bounds_mm", "page", "marking"}
     if set(draft) not in (base | {"template"}, base | {"reviewed_step_sha256"},
                           base | {"reviewed_step_sha256", "native_height_mm"}):
         raise ValueError("Supply id, model, bounds_mm, page, marking and either template or reviewed_step_sha256")
     key = draft["id"]
+    if key == "electronic_relay_signal_dpdt_double_coil_latching_3_volt_surface_mount_kemet_ee2_3tnuh_l":
+        return ee2_latching_recipe(draft, recipes)
     if key == "electronic_diode_schottky_sod_323_toshiba_cus08f30_h3f":
         return cus08f30_recipe(draft, recipes)
     if key.startswith("electronic_diode_zener_sod_323_onsemi_mm3z"):

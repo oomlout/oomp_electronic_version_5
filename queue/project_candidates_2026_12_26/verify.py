@@ -2,6 +2,7 @@
 import argparse
 import csv
 import hashlib
+import re
 from pathlib import Path
 import sys
 from collections import Counter
@@ -31,6 +32,25 @@ def check_pdf(path, receipt):
     with pymupdf.open(stream=raw, filetype="pdf") as doc:
         require(doc.page_count and not doc.needs_pass, f"Cannot read {path}")
         doc.load_page(doc.page_count - 1)
+
+
+def reviewed_urls(receipt, part):
+    """Allow only verified public product selectors in saved URLs."""
+    if part.get("manufacturer") == "4UCON" and part.get("part_number_manufacturer") == "18510":
+        from kicad_agents.ranked_evidence import _check_pdf_sources
+        if receipt["family_sheet_listing"] or receipt["source_url"] != "http://www.4uconnector.com/online/object/4udrawing/18510.pdf":
+            return False
+        _check_pdf_sources("18510", receipt["listing"], receipt["source_url"], receipt["sha256"])
+        return True
+    if any("?" in receipt[k] for k in ("listing", "family_sheet_listing")):
+        return False
+    url = receipt["source_url"]
+    if "?" not in url:
+        return True
+    match = re.fullmatch(
+        r"https://datasheet\.lcsc\.com/datasheet/pdf/[a-f0-9]{32}\.pdf\?productCode=(C[0-9]+)", url)
+    return bool(match and match[1] == part.get("part_number_jlcpcb")
+                and receipt["listing"] == f"https://www.lcsc.com/product-detail/{match[1]}.html")
 
 
 def verify(write=False):
@@ -84,7 +104,7 @@ def verify(write=False):
                     records[0]["source_url"] == part["datasheet_url"], f"Sources differ at {n}")
             for rec in records:
                 require(rec["rank"] == str(n) and rec["source_url"] and rec["acquisition_method"], key)
-                require(all("?" not in rec[f] for f in ("source_url", "listing", "family_sheet_listing")),
+                require(reviewed_urls(rec, part),
                         f"Review URL query before saving {key}")
                 path = source / rec["file"]
                 if write or path.is_file() or rec["file"] == "datsheet.pdf":

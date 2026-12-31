@@ -1,6 +1,6 @@
 # Mounting Hole 2.3 mm Round Unplated
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/mechanical/mounting_hole/2_3_mm/round/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`4JV4OV`** or the three words **input drift better**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`4JV4OV`** or the three words **input drift b
 | Type | Mounting Hole |
 | Package / style | 2 3 mm |
 | Nominal size | 2.3 &#x00D7; 2.3 mm |
+
 
 
 
@@ -118,6 +119,8 @@ Find this part by its short code **`4JV4OV`** or the three words **input drift b
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/mechanical_mounting_hole_2_3_mm_round_unplated)
 
 
+
+[Browse this category](../../navigation/mechanical/mounting_hole/2_3_mm/round/README.md)
 
 
 ---
