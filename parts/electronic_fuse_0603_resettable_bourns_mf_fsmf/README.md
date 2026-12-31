@@ -7,7 +7,6 @@ Find this part by its short code **`4Y2R4D`** or the three words **learn crime c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse MF-FSMF 0603 on the millimetre mat](data/display_render/mat.png) | ![Fuse MF-FSMF 0603 studio render](data/display_render/render.png) |

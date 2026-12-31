@@ -7,7 +7,6 @@ Find this part by its short code **`354NJS`** or the three words **explain examp
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse SMD1812P110TF 1812 on the millimetre mat](data/display_render/mat.png) | ![Fuse SMD1812P110TF 1812 studio render](data/display_render/render.png) |

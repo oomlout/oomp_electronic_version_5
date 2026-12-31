@@ -7,7 +7,6 @@ Find this part by its short code **`5T938Y`** or the three words **neutral seaso
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse Resettable 0805 on the millimetre mat](data/display_render/mat.png) | ![Fuse Resettable 0805 studio render](data/display_render/render.png) |

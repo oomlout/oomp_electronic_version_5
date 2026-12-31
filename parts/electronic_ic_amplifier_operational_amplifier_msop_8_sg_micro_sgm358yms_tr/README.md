@@ -7,7 +7,6 @@ Find this part by its short code **`78IMD`** or the three words **ride riot inpu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Amplifier Operational Amplifier MSOP_8 on the millimetre mat](data/display_render/mat.png) | ![IC Amplifier Operational Amplifier MSOP_8 studio render](data/display_render/render.png) |

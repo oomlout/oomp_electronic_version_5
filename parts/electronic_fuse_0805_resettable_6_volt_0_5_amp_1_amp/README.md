@@ -7,7 +7,6 @@ Find this part by its short code **`6T289C`** or the three words **purpose refor
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse Resettable 6 Volt 0 5 Amp 1 Amp 0805 on the millimetre mat](data/display_render/mat.png) | ![Fuse Resettable 6 Volt 0 5 Amp 1 Amp 0805 studio render](data/display_render/render.png) |

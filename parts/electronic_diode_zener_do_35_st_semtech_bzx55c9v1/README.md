@@ -7,7 +7,6 @@ Find this part by its short code **`3S5QZJ`** or the three words **genius juice 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZX55C9V1 DO-35 on the millimetre mat](data/display_render/mat.png) | ![Diode BZX55C9V1 DO-35 studio render](data/display_render/render.png) |

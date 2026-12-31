@@ -7,7 +7,6 @@ Find this part by its short code **`6M1ZCW`** or the three words **practice slus
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZT52C3V9 SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode BZT52C3V9 SOD-123 studio render](data/display_render/render.png) |

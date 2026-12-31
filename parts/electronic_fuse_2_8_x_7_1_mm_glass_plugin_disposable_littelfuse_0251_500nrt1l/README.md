@@ -7,7 +7,6 @@ Find this part by its short code **`2BZUAS`** or the three words **design ghost 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse 0251.500NRT1L 2 8 X 7 1 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png) | ![Fuse 0251.500NRT1L 2 8 X 7 1 MM GLASS PLUGIN studio render](data/display_render/render.png) |

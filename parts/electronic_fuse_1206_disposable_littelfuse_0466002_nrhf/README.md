@@ -7,7 +7,6 @@ Find this part by its short code **`4S6M5J`** or the three words **kind physical
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse 0466002.NRHF 1206 on the millimetre mat](data/display_render/mat.png) | ![Fuse 0466002.NRHF 1206 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`1EGJE`** or the three words **catalog gift o
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC GS321A-TR SOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC GS321A-TR SOT 23 5 studio render](data/display_render/render.png) |

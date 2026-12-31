@@ -7,7 +7,6 @@ Find this part by its short code **`ODIQVF`** or the three words **bacon squeeze
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse 5G.3000210000S1 5 2 X 20 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png) | ![Fuse 5G.3000210000S1 5 2 X 20 MM GLASS PLUGIN studio render](data/display_render/render.png) |

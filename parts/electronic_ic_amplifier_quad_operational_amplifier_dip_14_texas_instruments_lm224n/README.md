@@ -7,7 +7,6 @@ Find this part by its short code **`3GN9T`** or the three words **flavor track h
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC LM224N DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC LM224N DIP 14 studio render](data/display_render/render.png) |

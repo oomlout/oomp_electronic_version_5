@@ -7,7 +7,6 @@ Find this part by its short code **`6ITXKN`** or the three words **poet icon bli
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1N4731A DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode 1N4731A DO-41 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`27U3LO`** or the three words **decide rain i
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZX55C7V5 DO-35 on the millimetre mat](data/display_render/mat.png) | ![Diode BZX55C7V5 DO-35 studio render](data/display_render/render.png) |

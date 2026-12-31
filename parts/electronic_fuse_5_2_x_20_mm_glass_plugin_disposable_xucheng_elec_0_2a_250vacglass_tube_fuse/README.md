@@ -7,7 +7,6 @@ Find this part by its short code **`323EQV`** or the three words **example alcoh
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse 0.2A 250VACGlass Tube Fuse 5 2 X 20 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png) | ![Fuse 0.2A 250VACGlass Tube Fuse 5 2 X 20 MM GLASS PLUGIN studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`7OTVVU`** or the three words **shallow pelic
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse 7A 250VACGlass Tube Fuse 5 2 X 20 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png) | ![Fuse 7A 250VACGlass Tube Fuse 5 2 X 20 MM GLASS PLUGIN studio render](data/display_render/render.png) |

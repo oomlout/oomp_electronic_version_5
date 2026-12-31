@@ -7,7 +7,6 @@ Find this part by its short code **`4BIZYY`** or the three words **huge shuffle 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode PSM712-LF-T7 SOT-23 on the millimetre mat](data/display_render/mat.png) | ![Diode PSM712-LF-T7 SOT-23 studio render](data/display_render/render.png) |

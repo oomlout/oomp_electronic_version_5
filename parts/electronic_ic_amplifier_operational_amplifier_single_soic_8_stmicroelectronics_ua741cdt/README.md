@@ -7,7 +7,6 @@ Find this part by its short code **`V9M5`** or the three words **bind beach ente
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC UA741CDT SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC UA741CDT SOIC 8 studio render](data/display_render/render.png) |

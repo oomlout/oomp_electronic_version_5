@@ -7,7 +7,6 @@ Find this part by its short code **`3R5PAQ`** or the three words **gasp shaft ri
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1N4148WS SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode 1N4148WS SOD-323 studio render](data/display_render/render.png) |

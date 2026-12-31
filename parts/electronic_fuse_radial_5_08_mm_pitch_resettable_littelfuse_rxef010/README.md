@@ -7,7 +7,6 @@ Find this part by its short code **`5HELNX`** or the three words **milk enable t
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse RXEF010 RADIAL 5 08 MM PITCH on the millimetre mat](data/display_render/mat.png) | ![Fuse RXEF010 RADIAL 5 08 MM PITCH studio render](data/display_render/render.png) |

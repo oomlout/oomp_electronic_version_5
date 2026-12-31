@@ -7,7 +7,6 @@ Find this part by its short code **`7RCDMG`** or the three words **short viable 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode MMSZ5248BS SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode MMSZ5248BS SOD-323 studio render](data/display_render/render.png) |

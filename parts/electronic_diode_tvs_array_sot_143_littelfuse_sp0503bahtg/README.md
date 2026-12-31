@@ -7,7 +7,6 @@ Find this part by its short code **`1B4PAN`** or the three words **canoe hockey 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SP0503BAHTG SOT-143 on the millimetre mat](data/display_render/mat.png) | ![Diode SP0503BAHTG SOT-143 studio render](data/display_render/render.png) |

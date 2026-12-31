@@ -7,7 +7,6 @@ Find this part by its short code **`83T0P`** or the three words **soul unhappy g
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC LMV321-TR SOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC LMV321-TR SOT 23 5 studio render](data/display_render/render.png) |

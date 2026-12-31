@@ -7,7 +7,6 @@ Find this part by its short code **`1E8CGM`** or the three words **cat bid click
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse 5F.2000210000R1 5 2 X 20 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png) | ![Fuse 5F.2000210000R1 5 2 X 20 MM GLASS PLUGIN studio render](data/display_render/render.png) |

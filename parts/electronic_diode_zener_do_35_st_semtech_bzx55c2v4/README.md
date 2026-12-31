@@ -7,7 +7,6 @@ Find this part by its short code **`7AE4FY`** or the three words **river gun tra
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZX55C2V4 DO-35 on the millimetre mat](data/display_render/mat.png) | ![Diode BZX55C2V4 DO-35 studio render](data/display_render/render.png) |

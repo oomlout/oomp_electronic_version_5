@@ -7,7 +7,6 @@ Find this part by its short code **`7AA98`** or the three words **rival slice be
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AD8694ARUZ-REEL TSSOP 14 on the millimetre mat](data/display_render/mat.png) | ![IC AD8694ARUZ-REEL TSSOP 14 studio render](data/display_render/render.png) |

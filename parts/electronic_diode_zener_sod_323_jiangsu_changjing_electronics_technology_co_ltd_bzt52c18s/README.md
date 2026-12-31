@@ -7,7 +7,6 @@ Find this part by its short code **`4LF74B`** or the three words **into canoe de
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZT52C18S SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode BZT52C18S SOD-323 studio render](data/display_render/render.png) |

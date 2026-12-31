@@ -7,7 +7,6 @@ Find this part by its short code **`50XNXN`** or the three words **liar kiwi els
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SMBJ6.5CA SMB on the millimetre mat](data/display_render/mat.png) | ![Diode SMBJ6.5CA SMB studio render](data/display_render/render.png) |

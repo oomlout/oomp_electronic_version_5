@@ -7,7 +7,6 @@ Find this part by its short code **`AOBJDP`** or the three words **always smooth
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse Resettable 6 Volt 2 Amp 4 Amp 1210 on the millimetre mat](data/display_render/mat.png) | ![Fuse Resettable 6 Volt 2 Amp 4 Amp 1210 studio render](data/display_render/render.png) |

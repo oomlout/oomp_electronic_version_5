@@ -7,7 +7,6 @@ Find this part by its short code **`66OMLE`** or the three words **ozone door ki
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse SMD0402-004-12 0402 on the millimetre mat](data/display_render/mat.png) | ![Fuse SMD0402-004-12 0402 studio render](data/display_render/render.png) |

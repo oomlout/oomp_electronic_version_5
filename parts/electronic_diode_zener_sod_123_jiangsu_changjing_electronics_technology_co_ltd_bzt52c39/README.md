@@ -7,7 +7,6 @@ Find this part by its short code **`5PCOYO`** or the three words **mutual metal 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZT52C39 SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode BZT52C39 SOD-123 studio render](data/display_render/render.png) |

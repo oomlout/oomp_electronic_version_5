@@ -7,7 +7,6 @@ Find this part by its short code **`7Y9H7R`** or the three words **slim forward 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode ESDA6V1-5SC6 SOT-23-6 on the millimetre mat](data/display_render/mat.png) | ![Diode ESDA6V1-5SC6 SOT-23-6 studio render](data/display_render/render.png) |

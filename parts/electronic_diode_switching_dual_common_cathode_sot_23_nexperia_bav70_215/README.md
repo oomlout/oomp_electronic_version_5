@@ -7,7 +7,6 @@ Find this part by its short code **`5CQJ2S`** or the three words **matrix raven 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BAV70,215 SOT-23 on the millimetre mat](data/display_render/mat.png) | ![Diode BAV70,215 SOT-23 studio render](data/display_render/render.png) |

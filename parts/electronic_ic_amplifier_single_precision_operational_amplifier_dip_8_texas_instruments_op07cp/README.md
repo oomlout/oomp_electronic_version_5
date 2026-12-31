@@ -7,7 +7,6 @@ Find this part by its short code **`9IS1T`** or the three words **village despai
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC OP07CP DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC OP07CP DIP 8 studio render](data/display_render/render.png) |

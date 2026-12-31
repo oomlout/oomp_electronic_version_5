@@ -7,7 +7,6 @@ Find this part by its short code **`6869G`** or the three words **panel sad cage
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TS912BIDT SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC TS912BIDT SOIC 8 studio render](data/display_render/render.png) |

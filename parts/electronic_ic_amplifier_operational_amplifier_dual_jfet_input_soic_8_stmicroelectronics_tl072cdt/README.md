@@ -7,7 +7,6 @@ Find this part by its short code **`18OIX`** or the three words **cabin junk kee
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TL072CDT SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC TL072CDT SOIC 8 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`75GL5M`** or the three words **resemble fade
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BAV99,215 SOT-23 on the millimetre mat](data/display_render/mat.png) | ![Diode BAV99,215 SOT-23 studio render](data/display_render/render.png) |

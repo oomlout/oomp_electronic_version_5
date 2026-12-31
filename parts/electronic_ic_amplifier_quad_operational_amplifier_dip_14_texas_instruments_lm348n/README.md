@@ -7,7 +7,6 @@ Find this part by its short code **`6N4KI`** or the three words **pretty train p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC LM348N DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC LM348N DIP 14 studio render](data/display_render/render.png) |

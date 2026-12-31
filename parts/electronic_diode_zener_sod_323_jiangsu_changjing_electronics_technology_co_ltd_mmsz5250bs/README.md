@@ -7,7 +7,6 @@ Find this part by its short code **`NKDODP`** or the three words **awkward dange
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode MMSZ5250BS SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode MMSZ5250BS SOD-323 studio render](data/display_render/render.png) |

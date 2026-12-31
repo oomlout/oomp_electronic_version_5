@@ -7,7 +7,6 @@ Find this part by its short code **`310IDF`** or the three words **eternal team 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1N4742A DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode 1N4742A DO-41 studio render](data/display_render/render.png) |

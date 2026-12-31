@@ -7,7 +7,6 @@ Find this part by its short code **`4AV0S`** or the three words **hotel wise ama
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TL064IDRG4 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC TL064IDRG4 SOIC 14 studio render](data/display_render/render.png) |

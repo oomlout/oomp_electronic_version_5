@@ -7,7 +7,6 @@ Find this part by its short code **`3Y4HH`** or the three words **gown immune he
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TLC2274IDR SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC TLC2274IDR SOIC 14 studio render](data/display_render/render.png) |

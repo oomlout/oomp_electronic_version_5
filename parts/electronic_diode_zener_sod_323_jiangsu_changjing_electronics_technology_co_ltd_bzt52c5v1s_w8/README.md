@@ -7,7 +7,6 @@ Find this part by its short code **`5ADDEH`** or the three words **maple define 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZT52C5V1S W8 SOD-323 on the millimetre mat](data/display_render/mat.png) | ![Diode BZT52C5V1S W8 SOD-323 studio render](data/display_render/render.png) |

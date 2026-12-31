@@ -7,7 +7,6 @@ Find this part by its short code **`7F950J`** or the three words **salad blouse 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode MMSZ5248B SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode MMSZ5248B SOD-123 studio render](data/display_render/render.png) |

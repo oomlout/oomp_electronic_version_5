@@ -7,7 +7,6 @@ Find this part by its short code **`2956T`** or the three words **degree categor
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TL062CDT SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC TL062CDT SOIC 8 studio render](data/display_render/render.png) |

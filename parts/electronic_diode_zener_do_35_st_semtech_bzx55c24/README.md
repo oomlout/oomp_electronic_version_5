@@ -7,7 +7,6 @@ Find this part by its short code **`72XTVX`** or the three words **rely voyage s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZX55C24 DO-35 on the millimetre mat](data/display_render/mat.png) | ![Diode BZX55C24 DO-35 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`98W7QK`** or the three words **undo vague mi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZT52C8V2 WD SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode BZT52C8V2 WD SOD-123 studio render](data/display_render/render.png) |

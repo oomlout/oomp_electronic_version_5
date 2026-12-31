@@ -7,7 +7,6 @@ Find this part by its short code **`7JO3R`** or the three words **scrap dilemma 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC LMV324IPWR TSSOP 14 on the millimetre mat](data/display_render/mat.png) | ![IC LMV324IPWR TSSOP 14 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`647YE`** or the three words **orphan demand 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AD8495ARMZ MSOP 8 on the millimetre mat](data/display_render/mat.png) | ![IC AD8495ARMZ MSOP 8 studio render](data/display_render/render.png) |

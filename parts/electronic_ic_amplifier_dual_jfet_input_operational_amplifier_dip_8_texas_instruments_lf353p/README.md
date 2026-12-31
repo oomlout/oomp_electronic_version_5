@@ -7,7 +7,6 @@ Find this part by its short code **`70W1A`** or the three words **reduce enact r
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC LF353P DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC LF353P DIP 8 studio render](data/display_render/render.png) |

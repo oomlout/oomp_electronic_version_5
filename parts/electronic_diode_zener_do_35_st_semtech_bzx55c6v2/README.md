@@ -7,7 +7,6 @@ Find this part by its short code **`7ZI2SR`** or the three words **smile health 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZX55C6V2 DO-35 on the millimetre mat](data/display_render/mat.png) | ![Diode BZX55C6V2 DO-35 studio render](data/display_render/render.png) |

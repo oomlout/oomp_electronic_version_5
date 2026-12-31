@@ -7,7 +7,6 @@ Find this part by its short code **`97KWHZ`** or the three words **ugly innocent
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZT52C9V1 SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode BZT52C9V1 SOD-123 studio render](data/display_render/render.png) |

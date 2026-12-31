@@ -7,7 +7,6 @@ Find this part by its short code **`7KEJCH`** or the three words **sea holiday d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode BZT52C15 SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode BZT52C15 SOD-123 studio render](data/display_render/render.png) |

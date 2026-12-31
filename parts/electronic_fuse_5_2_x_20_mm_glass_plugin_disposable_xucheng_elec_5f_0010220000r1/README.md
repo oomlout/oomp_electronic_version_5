@@ -7,7 +7,6 @@ Find this part by its short code **`6R9VZG`** or the three words **pudding major
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse 5F.0010220000R1 5 2 X 20 MM GLASS PLUGIN on the millimetre mat](data/display_render/mat.png) | ![Fuse 5F.0010220000R1 5 2 X 20 MM GLASS PLUGIN studio render](data/display_render/render.png) |

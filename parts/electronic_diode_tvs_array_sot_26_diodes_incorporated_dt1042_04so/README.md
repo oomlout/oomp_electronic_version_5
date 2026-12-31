@@ -7,7 +7,6 @@ Find this part by its short code **`7AD21H`** or the three words **river devote 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode DT1042-04SO SOT-26 on the millimetre mat](data/display_render/mat.png) | ![Diode DT1042-04SO SOT-26 studio render](data/display_render/render.png) |

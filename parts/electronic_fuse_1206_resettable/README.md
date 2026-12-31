@@ -7,7 +7,6 @@ Find this part by its short code **`8YX7KZ`** or the three words **tourist celer
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse Resettable 1206 on the millimetre mat](data/display_render/mat.png) | ![Fuse Resettable 1206 studio render](data/display_render/render.png) |

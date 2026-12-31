@@ -7,7 +7,6 @@ Find this part by its short code **`318EWW`** or the three words **evidence burs
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode P6SMB6.8CA/TR13 SMB on the millimetre mat](data/display_render/mat.png) | ![Diode P6SMB6.8CA/TR13 SMB studio render](data/display_render/render.png) |

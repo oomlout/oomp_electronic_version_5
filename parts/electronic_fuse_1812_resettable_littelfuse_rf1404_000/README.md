@@ -7,7 +7,6 @@ Find this part by its short code **`8VIDZR`** or the three words **toddler repea
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse RF1404-000 1812 on the millimetre mat](data/display_render/mat.png) | ![Fuse RF1404-000 1812 studio render](data/display_render/render.png) |

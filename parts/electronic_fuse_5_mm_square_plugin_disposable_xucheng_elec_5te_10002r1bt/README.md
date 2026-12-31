@@ -7,7 +7,6 @@ Find this part by its short code **`3CE5ZV`** or the three words **fiber pumpkin
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Fuse 5TE.10002R1BT 5 MM SQUARE PLUGIN on the millimetre mat](data/display_render/mat.png) | ![Fuse 5TE.10002R1BT 5 MM SQUARE PLUGIN studio render](data/display_render/render.png) |

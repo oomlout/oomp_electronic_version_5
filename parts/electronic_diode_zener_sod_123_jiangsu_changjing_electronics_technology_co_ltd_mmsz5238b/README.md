@@ -7,7 +7,6 @@ Find this part by its short code **`4VQMID`** or the three words **laptop tone p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode MMSZ5238B SOD-123 on the millimetre mat](data/display_render/mat.png) | ![Diode MMSZ5238B SOD-123 studio render](data/display_render/render.png) |
