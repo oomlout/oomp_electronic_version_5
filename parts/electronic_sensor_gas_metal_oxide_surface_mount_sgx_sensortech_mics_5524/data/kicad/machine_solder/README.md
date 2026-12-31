@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_gas_metal_oxide_surface_mount_sgx_sensortech_mics_5524](electronic_sensor_gas_metal_oxide_surface_mount_sgx_sensortech_mics_5524.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_gas_metal_oxide_surface_mount_sgx_sensortech_mics_5524`. [License](../LICENSE.md).

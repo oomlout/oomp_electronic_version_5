@@ -1,6 +1,6 @@
 # G-Switch GT-TC026X-HXXX-LX surface-mount tactile switch
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/through_hole/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7HJCNH`** or the three words **say boost split**.
 
@@ -35,6 +35,7 @@ Find this part by its short code **`7HJCNH`** or the three words **say boost spl
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -56,6 +57,12 @@ Find this part by its short code **`7HJCNH`** or the three words **say boost spl
 | 3 | contact_B | passive |
 | 4 | contact_B | passive |
 
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
 
 
 
@@ -120,6 +127,7 @@ Find this part by its short code **`7HJCNH`** or the three words **say boost spl
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -132,6 +140,8 @@ Find this part by its short code **`7HJCNH`** or the three words **say boost spl
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_tactile_through_hole_gt_tc026x_hxxx_lx)
 
 
+
+[Browse this category](../../navigation/electronic/switch/tactile/through_hole/README.md)
 
 
 ---

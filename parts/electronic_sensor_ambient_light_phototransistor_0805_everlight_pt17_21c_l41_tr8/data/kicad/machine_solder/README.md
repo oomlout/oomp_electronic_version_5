@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_ambient_light_phototransistor_0805_everlight_pt17_21c_l41_tr8](electronic_sensor_ambient_light_phototransistor_0805_everlight_pt17_21c_l41_tr8.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_ambient_light_phototransistor_0805_everlight_pt17_21c_l41_tr8`. [License](../LICENSE.md).

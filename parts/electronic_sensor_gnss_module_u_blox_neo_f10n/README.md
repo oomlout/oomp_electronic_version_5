@@ -1,6 +1,6 @@
 # Sensor Module U Blox Neo F10N GNSS
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/gnss/module/u_blox/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`EYTZDV`** or the three words **apple dirt undo**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`EYTZDV`** or the three words **apple dirt un
 | Package / style | gnss |
 | Nominal size | 12.2 &#x00D7; 16.0 mm |
 | Documented pins | 24 |
+
 
 
 
@@ -157,6 +158,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_gnss_module_u_blox_neo_f10n)
 
 
+
+[Browse this category](../../navigation/electronic/sensor/gnss/module/u_blox/README.md)
 
 
 ---

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_tactile_through_hole_12_mm_illuminated_red_sparkfun_com_10442](electronic_switch_tactile_through_hole_12_mm_illuminated_red_sparkfun_com_10442.kicad_mod)
+
+Source: `OOMP_Custom:electronic_switch_tactile_through_hole_12_mm_illuminated_red_sparkfun_com_10442`. [License](../LICENSE.md).

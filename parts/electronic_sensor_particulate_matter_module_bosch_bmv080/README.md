@@ -1,6 +1,6 @@
 # Sensor Module Bosch BMV080 PARTICULATE MATTER
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/particulate_matter/module/bosch/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`9Q402V`** or the three words **weird wrap open**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`9Q402V`** or the three words **weird wrap op
 | Package / style | particulate matter |
 | Nominal size | 20.0 &#x00D7; 5.5 mm |
 | Documented pins | 13 |
+
 
 
 
@@ -146,6 +147,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_particulate_matter_module_bosch_bmv080)
 
 
+
+[Browse this category](../../navigation/electronic/sensor/particulate_matter/module/bosch/README.md)
 
 
 ---

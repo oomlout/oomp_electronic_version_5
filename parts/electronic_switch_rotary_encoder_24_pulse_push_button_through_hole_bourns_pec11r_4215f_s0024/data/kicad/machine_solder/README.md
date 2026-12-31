@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_rotary_encoder_24_pulse_push_button_through_hole_bourns_pec11r_4215f_s0024](electronic_switch_rotary_encoder_24_pulse_push_button_through_hole_bourns_pec11r_4215f_s0024.kicad_mod)
+
+Source: `OOMP_Custom:electronic_switch_rotary_encoder_24_pulse_push_button_through_hole_bourns_pec11r_4215f_s0024`. [License](../LICENSE.md).

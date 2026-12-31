@@ -1,6 +1,6 @@
 # Switch Surface Mount Ck PTS636 TACTILE
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/tactile/surface_mount/ck/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`62VKQE`** or the three words **orange name retire**.
 
@@ -34,6 +34,7 @@ Find this part by its short code **`62VKQE`** or the three words **orange name r
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |
@@ -48,14 +49,11 @@ Find this part by its short code **`62VKQE`** or the three words **orange name r
 
 
 
-
-
 ## Datasheet
 
+[View the datasheet](data/datasheet.pdf)
 
-[Online datasheet or drawing](https://www.datasheetarchive.com/datasheet/PTS636%20SK25F%20SMTR%20LFS/C%26K?term=PTS636&version=1)
 
-This record has no local PDF. The link opens the external source.
 
 
 
@@ -114,6 +112,7 @@ This record has no local PDF. The link opens the external source.
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -126,6 +125,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_tactile_surface_mount_ck_pts636)
 
 
+
+[Browse this category](../../navigation/electronic/switch/tactile/surface_mount/ck/README.md)
 
 
 ---

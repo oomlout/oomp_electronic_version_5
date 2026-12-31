@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_microphone_analog_bottom_port_lga_6_knowles_sph8878lr5h_1](electronic_sensor_microphone_analog_bottom_port_lga_6_knowles_sph8878lr5h_1.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_6_knowles_sph8878lr5h_1`. [License](../LICENSE.md).

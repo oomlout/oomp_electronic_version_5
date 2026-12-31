@@ -1,0 +1,12 @@
+# KiCad assets: electronic_switch_rotary_encoder_24_pulse_rgb_push_button_through_hole_top_up_ec12plrgbsdvbf_d_25k_24_24c_8ru_r
+
+- [Symbol](electronic_switch_rotary_encoder_24_pulse_rgb_push_button_through_hole_top_up_ec12plrgbsdvbf_d_25k_24_24c_8ru_r.kicad_sym) — `OOMP_Custom:electronic_switch_rotary_encoder_24_pulse_rgb_push_button_through_hole_top_up_ec12plrgbsdvbf_d_25k_24_24c_8ru_r`
+- [Machine Solder](machine_solder/electronic_switch_rotary_encoder_24_pulse_rgb_push_button_through_hole_top_up_ec12plrgbsdvbf_d_25k_24_24c_8ru_r.kicad_mod) — `OOMP_Custom:electronic_switch_rotary_encoder_24_pulse_rgb_push_button_through_hole_top_up_ec12plrgbsdvbf_d_25k_24_24c_8ru_r`
+
+## Review
+
+- Official hand_solder footprint unavailable: not selected
+
+Silkscreen code: `4USH7R`. Source provenance: [manifest](manifest.yaml).
+
+Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

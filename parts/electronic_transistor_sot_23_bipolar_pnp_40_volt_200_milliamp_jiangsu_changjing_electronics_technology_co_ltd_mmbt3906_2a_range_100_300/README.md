@@ -35,6 +35,7 @@ Find this part by its short code **`2SMV2P`** or the three words **element chalk
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_rotary_through_hole_1_pole_10_position_taiwan_alpha_sr2512f_0110_16f2b_c9_s_k](electronic_switch_rotary_through_hole_1_pole_10_position_taiwan_alpha_sr2512f_0110_16f2b_c9_s_k.kicad_mod)
+
+Source: `OOMP_Custom:electronic_switch_rotary_through_hole_1_pole_10_position_taiwan_alpha_sr2512f_0110_16f2b_c9_s_k`. [License](../LICENSE.md).

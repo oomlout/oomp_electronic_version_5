@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_microphone_analog_top_port_lga_4_knowles_spw2430hr5h_b](electronic_sensor_microphone_analog_top_port_lga_4_knowles_spw2430hr5h_b.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_microphone_analog_top_port_lga_4_knowles_spw2430hr5h_b`. [License](../LICENSE.md).

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b](electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b`. [License](../LICENSE.md).

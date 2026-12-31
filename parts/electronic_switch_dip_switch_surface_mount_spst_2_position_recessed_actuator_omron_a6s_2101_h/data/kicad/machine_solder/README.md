@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_dip_switch_surface_mount_spst_2_position_recessed_actuator_omron_a6s_2101_h](electronic_switch_dip_switch_surface_mount_spst_2_position_recessed_actuator_omron_a6s_2101_h.kicad_mod)
+
+Source: `Button_Switch_SMD:SW_DIP_SPSTx02_Slide_Omron_A6S-210x_W8.9mm_P2.54mm`. [License](../LICENSE.md).

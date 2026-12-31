@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_stomp_3pdt_latching_through_hole_taiwan_alpha_sf17010f_0302_21r_l](electronic_switch_stomp_3pdt_latching_through_hole_taiwan_alpha_sf17010f_0302_21r_l.kicad_mod)
+
+Source: `OOMP_Custom:electronic_switch_stomp_3pdt_latching_through_hole_taiwan_alpha_sf17010f_0302_21r_l`. [License](../LICENSE.md).

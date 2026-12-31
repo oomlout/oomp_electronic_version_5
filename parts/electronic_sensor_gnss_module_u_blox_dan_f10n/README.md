@@ -1,6 +1,6 @@
 # Sensor Module U Blox Dan F10N GNSS
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/gnss/module/u_blox/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`5M4M0W`** or the three words **morning conduct club**.
 
@@ -21,6 +21,7 @@ Find this part by its short code **`5M4M0W`** or the three words **morning condu
 | Package / style | gnss |
 | Nominal size | 20.0 &#x00D7; 20.0 mm |
 | Documented pins | 56 |
+
 
 
 
@@ -193,6 +194,8 @@ Find this part by its short code **`5M4M0W`** or the three words **morning condu
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_gnss_module_u_blox_dan_f10n)
 
 
+
+[Browse this category](../../navigation/electronic/sensor/gnss/module/u_blox/README.md)
 
 
 ---

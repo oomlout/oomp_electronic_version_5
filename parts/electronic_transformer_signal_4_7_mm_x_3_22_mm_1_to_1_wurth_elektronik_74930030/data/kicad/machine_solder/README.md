@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transformer_signal_4_7_mm_x_3_22_mm_1_to_1_wurth_elektronik_74930030](electronic_transformer_signal_4_7_mm_x_3_22_mm_1_to_1_wurth_elektronik_74930030.kicad_mod)
+
+Source: `OOMP_Custom:electronic_transformer_signal_4_7_mm_x_3_22_mm_1_to_1_wurth_elektronik_74930030`. [License](../LICENSE.md).

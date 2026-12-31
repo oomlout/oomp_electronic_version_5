@@ -1,0 +1,200 @@
+# Alpha & Omega AONR21307 30 V P-channel MOSFET DFN3x3A-8L
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/transistor/dfn_3_mm_x_3_mm_8/mosfet/p_channel/enhancement_mode/30_volt/alpha_and_omega_semiconductor/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`81Z9CV`** or the three words **solar maid coast**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Check gate drive, source polarity, drain current and thermal copper. Treat 5678 as one common drain. Confirm shared metal and stencil against PO-00047.
+- **board evidence** — Guide 70. Three POWERDI3333 boards combine 5678 and use source pins 1&#x2013;3 on VBUS or VBUS1. Rotate clockwise 90&#x00B0; for left source row. Their rectangular 2.35 &#x00D7; 2.25 drain and 0.70 &#x00D7; 0.42 lands differ from AOS. No drop-in signoff.
+- **dimensions** — Nominal 3 &#x00D7; 3 mm mould. E1 and lateral drain extension D4 give a 3.2 mm envelope. 0.80 &#x00B1;0.10 high. Pitch 0.65.
+- **land pattern** — PO-00047 top view. Source and gate lands 0.35 &#x00D7; 0.50. Single shaped 5678 drain with 2.45 mm spine, four 0.40 mm fingers and two 0.38 &#x00D7; 0.43 ears. Verify stencil and thermals.
+- **marking** — 21307 per AOS PD-02823 page 1. Omit logo and FAYWLT production fields. Datasheet p. 1 gives the orientation.
+- **marking source** — https://www.aosmd.com/sites/default/files/res/markings/AONR21307.pdf
+- **model reference** — AOS DFN3x3A_8L_EP1_P drawing PO-00047. Connected drain with side extensions and four fingers. Mould and index treatment illustrative.
+- **orientation** — Top view as PD-02823. Index and source 1 lower left. Three sources 1&#x2013;3 and gate 4 along bottom. Drain fingers 5&#x2013;8 at top.
+- **package reference** — https://www.aosmd.com/sites/default/files/res/packaging_information/DFN3x3A_8L_EP1_P.pdf
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Alpha & Omega Semiconductor |
+| OOMP ID | `electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aonr21307` |
+| Type | Transistor |
+| Package / style | dfn 3 mm x 3 mm 8 |
+| Length &#x00D7; width | 3.2 &#x00D7; 3.2 mm |
+| Documented pins | 5 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Continuous drain current | &#x2212;24 A at 25 &#x00B0;C case with thermal constraints, see page 1 |
+| Drain source voltage | &#x2212;30 V |
+| Gate source voltage | &#x00B1;25 V |
+| Junction temperature | &#x2212;55 to +150 &#x00B0;C |
+| On resistance | 11 m&#x03A9; maximum at &#x2212;10 V gate drive, 18.5 m&#x03A9; at &#x2212;4.5 V |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Alpha & Omega AONR21307 30 V P-channel MOSFET DFN3x3A-8L A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Body Length | 3.0 mm |
+| Body Width | 3.0 mm |
+| Height | 0.8 mm |
+| Lead Pitch | 0.65 mm |
+| Length | 3.2 mm |
+| Maximum Height | 0.9 mm |
+| Width | 3.2 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `AONR21307` |
+| JLCPCB | [`C3277813`](https://jlcpcb.com/partdetail/C3277813) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | S | passive |
+| 2 | S | passive |
+| 3 | S | passive |
+| 4 | G | input |
+| 5678 | D | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+AOS AONR21307 Rev 1.1 October 2023. Order, absolute limits and pinout p. 1, electrical p. 2. Separate AOS PO-00047 version I and PD-02823 version A in queue/next_300/evidence/070.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aonr21307)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `transistor` |
+| 3 | `dfn_3_mm_x_3_mm_8` |
+| 4 | `mosfet` |
+| 5 | `p_channel` |
+| 6 | `enhancement_mode` |
+| 7 | `30_volt` |
+| 14 | `alpha_and_omega_semiconductor` |
+| 15 | `aonr21307` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aonr21307.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aonr21307.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aonr21307)
+
+
+
+[Browse this category](../../navigation/electronic/transistor/dfn_3_mm_x_3_mm_8/mosfet/p_channel/enhancement_mode/30_volt/alpha_and_omega_semiconductor/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

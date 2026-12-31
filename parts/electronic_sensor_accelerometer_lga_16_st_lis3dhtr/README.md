@@ -1,4 +1,4 @@
-# Sensor Lga 16 St LIS3DHTR ACCELEROMETER
+# Sensor LIS3DHTR ACCELEROMETER
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/accelerometer/lga_16/st/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
@@ -6,7 +6,7 @@ Find this part by its short code **`5XJMTH`** or the three words **object cry fi
 
 
 
-![Sensor Lga 16 St LIS3DHTR ACCELEROMETER pinout](data/working_svg_square_pins.svg)
+![Sensor LIS3DHTR ACCELEROMETER pinout](data/working_svg_square_pins.svg)
 
 
 
@@ -32,6 +32,7 @@ The catalogue KiCad symbol identifies the LIS3DH measurement ranges and digital 
 | --- | --- |
 | Full scale ranges | &#x00B1;2, &#x00B1;4, &#x00B1;8 or &#x00B1;16 g |
 | Interface | I2C or SPI |
+
 
 
 

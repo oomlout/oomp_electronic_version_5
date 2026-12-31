@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000](electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000`. [License](../LICENSE.md).

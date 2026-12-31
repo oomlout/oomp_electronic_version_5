@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu](electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu`. [License](../LICENSE.md).

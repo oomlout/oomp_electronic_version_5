@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_dip_switch_surface_mount_spst_6_position_recessed_actuator_nidec_components_chs_06b](electronic_switch_dip_switch_surface_mount_spst_6_position_recessed_actuator_nidec_components_chs_06b.kicad_mod)
+
+Source: `Button_Switch_SMD:SW_DIP_SPSTx06_Slide_Copal_CHS-06B_W7.62mm_P1.27mm`. [License](../LICENSE.md).

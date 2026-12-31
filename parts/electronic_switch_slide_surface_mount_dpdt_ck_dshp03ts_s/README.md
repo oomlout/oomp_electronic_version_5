@@ -1,6 +1,6 @@
 # DSHP03TS-S three independent SPST switches
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/slide/surface_mount/dpdt/ck/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`536QQR`** or the three words **list excuse novel**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`536QQR`** or the three words **list excuse n
 | Type | Switch |
 | Package / style | slide |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -117,6 +118,8 @@ Find this part by its short code **`536QQR`** or the three words **list excuse n
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s)
 
 
+
+[Browse this category](../../navigation/electronic/switch/slide/surface_mount/dpdt/ck/README.md)
 
 
 ---

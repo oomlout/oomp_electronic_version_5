@@ -1,6 +1,6 @@
 # Sensor 6 Pin MQ
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/mq/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5OV41U`** or the three words **mushroom series edge**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`5OV41U`** or the three words **mushroom seri
 | Type | Sensor |
 | Package / style | mq |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -114,6 +115,8 @@ Find this part by its short code **`5OV41U`** or the three words **mushroom seri
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_mq_6_pin)
 
 
+
+[Browse this category](../../navigation/electronic/sensor/mq/README.md)
 
 
 ---

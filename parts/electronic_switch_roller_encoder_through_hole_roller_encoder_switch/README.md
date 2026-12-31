@@ -1,6 +1,6 @@
 # Roller encoder with push switch
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/roller_encoder/through_hole/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`7USXYS`** or the three words **sing popular oil**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`7USXYS`** or the three words **sing popular 
 | Type | Switch |
 | Package / style | roller encoder |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -115,6 +116,8 @@ Find this part by its short code **`7USXYS`** or the three words **sing popular 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_roller_encoder_through_hole_roller_encoder_switch)
 
 
+
+[Browse this category](../../navigation/electronic/switch/roller_encoder/through_hole/README.md)
 
 
 ---

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_rotary_encoder_12_pulse_5_way_through_hole_adafruit_5001](electronic_switch_rotary_encoder_12_pulse_5_way_through_hole_adafruit_5001.kicad_mod)
+
+Source: `OOMP_Custom:electronic_switch_rotary_encoder_12_pulse_5_way_through_hole_adafruit_5001`. [License](../LICENSE.md).

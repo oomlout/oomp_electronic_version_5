@@ -1,6 +1,6 @@
 # Sensor Lga 20 Ams CCS811B Jopr AIR QUALITY
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/air_quality/lga_20/ams/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/air_quality/lga_20/ams/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`5F6D6S`** or the three words **memory oak manual**.
 
@@ -19,8 +19,9 @@ Find this part by its short code **`5F6D6S`** or the three words **memory oak ma
 | OOMP ID | `electronic_sensor_air_quality_lga_20_ams_ccs811b_jopr` |
 | Type | Sensor |
 | Package / style | air quality |
-| Nominal size | 3.0 &#x00D7; 3.0 mm |
-| Documented pins | 20 |
+| Nominal size | 4.0 &#x00D7; 2.7 mm |
+| Documented pins | 11 |
+
 
 
 
@@ -38,8 +39,9 @@ Find this part by its short code **`5F6D6S`** or the three words **memory oak ma
 
 | Measurement | Value |
 | --- | ---: |
-| Length | 3.0 mm |
-| Width | 3.0 mm |
+| Height | 1.1 mm |
+| Length | 4.0 mm |
+| Width | 2.7 mm |
 
 
 
@@ -50,29 +52,29 @@ Find this part by its short code **`5F6D6S`** or the three words **memory oak ma
 
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | 1 | signal |
-| 2 | 2 | signal |
-| 3 | 3 | signal |
-| 4 | 4 | signal |
-| 5 | 5 | signal |
-| 6 | 6 | signal |
-| 7 | 7 | signal |
-| 8 | 8 | signal |
-| 9 | 9 | signal |
-| 10 | 10 | signal |
-| 11 | 11 | signal |
-| 12 | 12 | signal |
-| 13 | 13 | signal |
-| 14 | 14 | signal |
-| 15 | 15 | signal |
-| 16 | 16 | signal |
-| 17 | 17 | signal |
-| 18 | 18 | signal |
-| 19 | 19 | signal |
-| 20 | 20 | signal |
+| 1 | ADDR | signal |
+| 2 | nRESET | signal |
+| 3 | nINT | signal |
+| 4 | PWM | signal |
+| 5 | Sense | signal |
+| 6 | VDD | power |
+| 7 | nWAKE | signal |
+| 8 | AUX | signal |
+| 9 | SDA | signal |
+| 10 | SCL | signal |
+| 11 | GND | gnd |
 
 
 
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://cdn-shop.adafruit.com/product-files/3566/3566_datasheet.pdf)
+
+This record has no local PDF. The link opens the external source.
 
 
 
@@ -123,9 +125,14 @@ Find this part by its short code **`5F6D6S`** or the three words **memory oak ma
 | **Diagram contact sheet**<br>Component drawings together in one image. | <img src="data/working_svg_contact_sheet.png" alt="Diagram contact sheet" width="160"> | [PNG](data/working_svg_contact_sheet.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_sensor_air_quality_lga_20_ams_ccs811b_jopr.kicad_sym) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |

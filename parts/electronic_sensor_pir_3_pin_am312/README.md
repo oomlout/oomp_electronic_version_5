@@ -1,6 +1,6 @@
 # Sensor 3 Pin AM312 PIR
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/pir/3_pin/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`7V0ZVM`** or the three words **siren unusual speak**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`7V0ZVM`** or the three words **siren unusual
 | Type | Sensor |
 | Package / style | pir |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -112,6 +113,7 @@ This record has no local PDF. The link opens the external source.
 | **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Hc sr312 reference** | — | [PDF](data/hc_sr312_reference.pdf) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
@@ -124,6 +126,8 @@ This record has no local PDF. The link opens the external source.
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_pir_3_pin_am312)
 
 
+
+[Browse this category](../../navigation/electronic/sensor/pir/3_pin/README.md)
 
 
 ---

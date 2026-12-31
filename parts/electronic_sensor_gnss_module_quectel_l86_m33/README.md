@@ -1,6 +1,6 @@
 # Sensor Module Quectel L86 M33 GNSS
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/gnss/module/quectel/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/gnss/module/quectel/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`69LYXZ`** or the three words **party type enrich**.
 
@@ -20,7 +20,8 @@ Find this part by its short code **`69LYXZ`** or the three words **party type en
 | Type | Sensor |
 | Package / style | gnss |
 | Nominal size | 18.4 &#x00D7; 18.4 mm |
-| Documented pins | 18 |
+| Documented pins | 12 |
+
 
 
 
@@ -38,6 +39,7 @@ Find this part by its short code **`69LYXZ`** or the three words **party type en
 
 | Measurement | Value |
 | --- | ---: |
+| Height | 6.95 mm |
 | Length | 18.4 mm |
 | Width | 18.4 mm |
 
@@ -50,27 +52,30 @@ Find this part by its short code **`69LYXZ`** or the three words **party type en
 
 | Pin | Name | Type |
 | ---: | --- | --- |
-| 1 | 1 | signal |
-| 2 | 2 | signal |
-| 3 | 3 | signal |
-| 4 | 4 | signal |
-| 5 | 5 | signal |
-| 6 | 6 | signal |
-| 7 | 7 | signal |
-| 8 | 8 | signal |
-| 9 | 9 | signal |
-| 10 | 10 | signal |
-| 11 | 11 | signal |
-| 12 | 12 | signal |
-| 13 | 13 | signal |
-| 14 | 14 | signal |
-| 15 | 15 | signal |
-| 16 | 16 | signal |
-| 17 | 17 | signal |
-| 18 | 18 | signal |
+| 1 | RXD1 | signal |
+| 2 | TXD1 | signal |
+| 3 | GND | gnd |
+| 4 | VCC | power |
+| 5 | V_BCKP | power |
+| 6 | 1PPS | signal |
+| 7 | FORCE_ON | signal |
+| 8 | AADET_N | signal |
+| 9 | NC | no_connect |
+| 10 | RESET | signal |
+| 11 | EX_ANT | signal |
+| 12 | GND | gnd |
 
 
 
+
+
+
+## Datasheet
+
+
+[Online datasheet or drawing](https://www.quectel.com/content/uploads/2021/03/Quectel_L86_Hardware_Design_V1.3.pdf)
+
+This record has no local PDF. The link opens the external source.
 
 
 

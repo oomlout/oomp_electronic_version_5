@@ -1,3 +1,5 @@
 # Machine Solder
 
-No verified official master is available. See [../manifest.yaml](../manifest.yaml). No pad geometry has been guessed.
+[electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8](electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8`. [License](../LICENSE.md).

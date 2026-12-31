@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_ultraviolet_photodiode_surface_mount_genicom_guva_s12sd](electronic_sensor_ultraviolet_photodiode_surface_mount_genicom_guva_s12sd.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_ultraviolet_photodiode_surface_mount_genicom_guva_s12sd`. [License](../LICENSE.md).

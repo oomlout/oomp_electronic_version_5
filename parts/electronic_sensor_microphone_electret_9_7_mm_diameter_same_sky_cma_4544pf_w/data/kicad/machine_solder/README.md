@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_microphone_electret_9_7_mm_diameter_same_sky_cma_4544pf_w](electronic_sensor_microphone_electret_9_7_mm_diameter_same_sky_cma_4544pf_w.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_microphone_electret_9_7_mm_diameter_same_sky_cma_4544pf_w`. [License](../LICENSE.md).

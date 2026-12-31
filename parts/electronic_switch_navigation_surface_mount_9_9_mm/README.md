@@ -1,6 +1,6 @@
 # Five-way navigation switch 9.9 mm
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/navigation/surface_mount/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`5D20SE`** or the three words **maximum loop battle**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`5D20SE`** or the three words **maximum loop 
 | Type | Switch |
 | Package / style | navigation |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -115,6 +116,8 @@ Find this part by its short code **`5D20SE`** or the three words **maximum loop 
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_navigation_surface_mount_9_9_mm)
 
 
+
+[Browse this category](../../navigation/electronic/switch/navigation/surface_mount/README.md)
 
 
 ---

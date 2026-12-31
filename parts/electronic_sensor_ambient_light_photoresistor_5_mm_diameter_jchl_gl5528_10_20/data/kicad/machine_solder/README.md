@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_ambient_light_photoresistor_5_mm_diameter_jchl_gl5528_10_20](electronic_sensor_ambient_light_photoresistor_5_mm_diameter_jchl_gl5528_10_20.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_ambient_light_photoresistor_5_mm_diameter_jchl_gl5528_10_20`. [License](../LICENSE.md).

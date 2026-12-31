@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_sensor_microphone_analog_bottom_port_lga_8_vesper_vm2020aa](electronic_sensor_microphone_analog_bottom_port_lga_8_vesper_vm2020aa.kicad_mod)
+
+Source: `OOMP_Custom:electronic_sensor_microphone_analog_bottom_port_lga_8_vesper_vm2020aa`. [License](../LICENSE.md).

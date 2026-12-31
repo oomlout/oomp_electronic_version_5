@@ -1,6 +1,6 @@
 # LTR-507ALS-01 ambient light and proximity sensor
 
-[Catalogue](../../navigation/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/sensor/light_proximity/ch_6/liteon/README.md) · [At a glance](#at-a-glance) · [Files](#files)
 
 Find this part by its short code **`3AQUCN`** or the three words **fee enroll course**.
 
@@ -20,6 +20,7 @@ Find this part by its short code **`3AQUCN`** or the three words **fee enroll co
 | Type | Sensor |
 | Package / style | light proximity |
 | Nominal size | 10.0 &#x00D7; 5.0 mm |
+
 
 
 
@@ -116,6 +117,8 @@ Find this part by its short code **`3AQUCN`** or the three words **fee enroll co
 [View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_sensor_light_proximity_ch_6_liteon_ltr_507als_01)
 
 
+
+[Browse this category](../../navigation/electronic/sensor/light_proximity/ch_6/liteon/README.md)
 
 
 ---

@@ -1,0 +1,12 @@
+# KiCad assets: electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon3414
+
+- [Symbol](electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon3414.kicad_sym) — `OOMP_Custom:electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon3414`
+- [Machine Solder](machine_solder/electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon3414.kicad_mod) — `OOMP_Custom:electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon3414`
+
+## Review
+
+- Official hand_solder footprint unavailable: not selected
+
+Silkscreen code: `5BAR1T`. Source provenance: [manifest](manifest.yaml).
+
+Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

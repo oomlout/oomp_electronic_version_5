@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_reed_spst_normally_open_through_hole_sparkfun_com_10601](electronic_switch_reed_spst_normally_open_through_hole_sparkfun_com_10601.kicad_mod)
+
+Source: `OOMP_Custom:electronic_switch_reed_spst_normally_open_through_hole_sparkfun_com_10601`. [License](../LICENSE.md).

@@ -1,0 +1,201 @@
+# On Shine IL-1305 three-way surface-mount navigation switch with push select
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/switch/navigation/surface_mount/3_way/on_shine/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`60YZSS`** or the three words **omit rich cross**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Use drawing limit 10 mA at 5 V DC. SparkFun 1.2 VA claim conflicts. Confirm isolated land, clearance through &#x00B1;25&#x00B0; and push travel at enclosure edge.
+- **board evidence** — MP3 Trigger S1 SWCH-08301. Original EAGLE device names COM-08184. All five lands and both holes match. 1 SW1, T SW2, 2 SW3, C GND. Left pad NC has no symbol connection.
+- **dimensions** — Base 11.8 wide. Neutral paddle span approximately 14.9 mm, overall depth 11.8. Seating height 2.3 plus 0.6 posts. Outer radius 7.7, actuator thickness 1.8.
+- **land pattern** — P1 land pattern. Two &#x00D8;1.1 NPTH 5 apart, origin midway. Three 1.9 &#x00D7; 1.8 lands on 2.5 pitch at Y3.8 and 1.6 &#x00D7; 1.5 lands at X &#x00B1;5.4 Y&#x2212;0.95. Top view Y down.
+- **marking** — SparkFun photos 08184-2 and -3 show stamped ribs and moulded grip only. No legible text or logo. Leave unlettered.
+- **model reference** — IL-1305 p1 and both product views. Black arc lever and lower case, silver cap. Approximate serrations, latches, cap ribs and internal pivot.
+- **orientation** — Lever toward top, 1/T/2 left to right along bottom. C right. Left side land isolated per source board. Confirm case continuity before connection.
+- **package reference** — On Shine IL-1305 p1 lever switch with push. CCW closes 1 to C and CW closes 2 to C. Inward press closes T to C.
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | On Shine Enterprise |
+| OOMP ID | `electronic_switch_navigation_surface_mount_3_way_on_shine_il_1305` |
+| Type | Switch |
+| Package / style | navigation |
+| Length &#x00D7; width | 14.9 &#x00D7; 11.8 mm |
+| Documented pins | 5 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Current rating ma | 10 |
+| Lever force gf | 70 &#x00B1;50 |
+| Life cycles | 100000 |
+| Push force gf | 200 &#x00B1;100 |
+| Push travel min mm | 0.9 |
+| Voltage rating vdc | 5 |
+
+
+
+
+
+## Engineering drawings
+
+
+[![On Shine IL-1305 three-way surface-mount navigation switch with push select A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Actuator Radius | 7.7 mm |
+| Actuator Thickness | 1.8 mm |
+| Base Width | 11.8 mm |
+| Body Height | 2.3 mm |
+| Height | 2.9 mm |
+| Length | 14.9 mm |
+| Pitch | 2.5 mm |
+| Post Diameter | 1.0 mm |
+| Post Length | 0.6 mm |
+| Width | 11.8 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `IL-1305` |
+| SparkFun | [`COM-08184`](https://www.sparkfun.com/catalogsearch/result/?q=COM-08184) |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | CCW | passive |
+| 2 | CW | passive |
+| C | Common | passive |
+| NC | Isolated | no_connect |
+| T | Push | passive |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf)
+
+
+
+On Shine Enterprise IL-1305 p1, drawing I-L15-AD-01A-A in SparkFun COM-08184 sheet. Full arc paddle and three rear contacts in photos 08184-2 and -3. Reject provisional KPL-1305A and six-terminal IL-1512.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_switch_navigation_surface_mount_3_way_on_shine_il_1305)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `switch` |
+| 3 | `navigation` |
+| 4 | `surface_mount` |
+| 5 | `3_way` |
+| 14 | `on_shine` |
+| 15 | `il_1305` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_switch_navigation_surface_mount_3_way_on_shine_il_1305.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_switch_navigation_surface_mount_3_way_on_shine_il_1305.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_switch_navigation_surface_mount_3_way_on_shine_il_1305)
+
+
+
+[Browse this category](../../navigation/electronic/switch/navigation/surface_mount/3_way/on_shine/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

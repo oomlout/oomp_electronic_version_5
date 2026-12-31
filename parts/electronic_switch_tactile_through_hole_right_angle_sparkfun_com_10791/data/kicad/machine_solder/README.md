@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_switch_tactile_through_hole_right_angle_sparkfun_com_10791](electronic_switch_tactile_through_hole_right_angle_sparkfun_com_10791.kicad_mod)
+
+Source: `OOMP_Custom:electronic_switch_tactile_through_hole_right_angle_sparkfun_com_10791`. [License](../LICENSE.md).
