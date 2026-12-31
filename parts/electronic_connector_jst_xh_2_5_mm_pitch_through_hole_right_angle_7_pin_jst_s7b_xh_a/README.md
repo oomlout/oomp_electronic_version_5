@@ -7,7 +7,6 @@ Find this part by its short code **`4BZUWD`** or the three words **humor inch de
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh S7B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh S7B-XH-A studio render](data/display_render/render.png) |

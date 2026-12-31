@@ -7,7 +7,6 @@ Find this part by its short code **`1IO7YT`** or the three words **cheap genius 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh S11B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh S11B-XH-A studio render](data/display_render/render.png) |

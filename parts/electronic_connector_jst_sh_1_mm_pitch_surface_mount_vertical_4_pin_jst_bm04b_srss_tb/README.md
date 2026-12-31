@@ -7,7 +7,6 @@ Find this part by its short code **`7J0EAY`** or the three words **science lawn 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Sh BM04B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh BM04B-SRSS-TB studio render](data/display_render/render.png) |

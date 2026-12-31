@@ -7,7 +7,6 @@ Find this part by its short code **`1OS77R`** or the three words **clip come wal
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Sh BM15B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh BM15B-SRSS-TB studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`2XXEJS`** or the three words **enter enlist 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Sh SM05B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh SM05B-SRSS-TB studio render](data/display_render/render.png) |

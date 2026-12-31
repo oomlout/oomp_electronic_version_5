@@ -7,7 +7,6 @@ Find this part by its short code **`860JOQ`** or the three words **spend lion au
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Sh BM09B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh BM09B-SRSS-TB studio render](data/display_render/render.png) |

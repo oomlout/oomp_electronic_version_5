@@ -7,7 +7,6 @@ Find this part by its short code **`56EUXP`** or the three words **lucky punch f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B4B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B4B-XH-A studio render](data/display_render/render.png) |

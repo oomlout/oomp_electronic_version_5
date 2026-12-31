@@ -7,7 +7,6 @@ Find this part by its short code **`948LDC`** or the three words **trust hire ep
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B6B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B6B-XH-A studio render](data/display_render/render.png) |

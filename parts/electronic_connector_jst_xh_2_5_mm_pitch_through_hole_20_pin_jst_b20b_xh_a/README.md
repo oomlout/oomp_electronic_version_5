@@ -7,7 +7,6 @@ Find this part by its short code **`6A8C8N`** or the three words **patient into 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B20B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B20B-XH-A studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`8DHF9A`** or the three words **stove arm eas
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Sh BM11B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh BM11B-SRSS-TB studio render](data/display_render/render.png) |

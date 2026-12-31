@@ -7,7 +7,6 @@ Find this part by its short code **`8X5Z9E`** or the three words **tool category
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Sh SM04B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh SM04B-SRSS-TB studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`9DSEXB`** or the three words **vacant speak 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Sh BM12B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh BM12B-SRSS-TB studio render](data/display_render/render.png) |

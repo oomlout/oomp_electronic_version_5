@@ -7,7 +7,6 @@ Find this part by its short code **`UUSXKV`** or the three words **bicycle roman
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B8B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B8B-XH-A studio render](data/display_render/render.png) |

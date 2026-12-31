@@ -7,7 +7,6 @@ Find this part by its short code **`Y0WWSA`** or the three words **blouse simple
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B10B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B10B-XH-A studio render](data/display_render/render.png) |

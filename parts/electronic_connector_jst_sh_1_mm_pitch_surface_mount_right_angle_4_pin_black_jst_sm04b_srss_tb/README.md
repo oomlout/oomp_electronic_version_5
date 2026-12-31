@@ -7,7 +7,6 @@ Find this part by its short code **`1M2BBQ`** or the three words **citizen rando
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Black Qwiic 4-pin right-angle connector (SparkFun PRT-14417) on the millimetre mat](data/display_render/mat.png) | ![Black Qwiic 4-pin right-angle connector (SparkFun PRT-14417) studio render](data/display_render/render.png) |

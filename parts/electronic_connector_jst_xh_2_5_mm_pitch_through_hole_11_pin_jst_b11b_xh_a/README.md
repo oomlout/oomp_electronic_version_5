@@ -7,7 +7,6 @@ Find this part by its short code **`7IQ2UF`** or the three words **scheme switch
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B11B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B11B-XH-A studio render](data/display_render/render.png) |

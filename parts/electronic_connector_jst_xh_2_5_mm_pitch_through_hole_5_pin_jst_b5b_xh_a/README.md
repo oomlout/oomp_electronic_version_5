@@ -7,7 +7,6 @@ Find this part by its short code **`84JJ3E`** or the three words **space bus tog
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B5B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B5B-XH-A studio render](data/display_render/render.png) |

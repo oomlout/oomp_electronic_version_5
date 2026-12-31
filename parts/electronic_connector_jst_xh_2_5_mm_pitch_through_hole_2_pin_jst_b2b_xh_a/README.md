@@ -7,7 +7,6 @@ Find this part by its short code **`5YAWDM`** or the three words **obtain lyrics
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B2B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B2B-XH-A studio render](data/display_render/render.png) |

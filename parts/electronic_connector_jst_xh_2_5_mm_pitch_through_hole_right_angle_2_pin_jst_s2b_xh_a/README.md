@@ -7,7 +7,6 @@ Find this part by its short code **`7D3SYB`** or the three words **royal swing m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh S2B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh S2B-XH-A studio render](data/display_render/render.png) |

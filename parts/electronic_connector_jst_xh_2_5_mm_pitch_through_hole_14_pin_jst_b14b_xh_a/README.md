@@ -7,7 +7,6 @@ Find this part by its short code **`8QDGCI`** or the three words **thank insane 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B14B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B14B-XH-A studio render](data/display_render/render.png) |

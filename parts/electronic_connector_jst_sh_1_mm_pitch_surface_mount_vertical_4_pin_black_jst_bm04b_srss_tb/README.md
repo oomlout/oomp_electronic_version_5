@@ -7,7 +7,6 @@ Find this part by its short code **`8BNUWS`** or the three words **stem proof ba
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Black Qwiic 4-pin vertical connector (SparkFun PRT-16766) on the millimetre mat](data/display_render/mat.png) | ![Black Qwiic 4-pin vertical connector (SparkFun PRT-16766) studio render](data/display_render/render.png) |

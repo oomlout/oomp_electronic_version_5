@@ -7,7 +7,6 @@ Find this part by its short code **`6U5L6S`** or the three words **quality unusu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh S13B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh S13B-XH-A studio render](data/display_render/render.png) |

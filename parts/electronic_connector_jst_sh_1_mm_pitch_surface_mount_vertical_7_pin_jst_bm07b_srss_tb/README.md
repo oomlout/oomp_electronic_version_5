@@ -7,7 +7,6 @@ Find this part by its short code **`4WL1YJ`** or the three words **laundry regre
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Sh BM07B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh BM07B-SRSS-TB studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`2Q1HPT`** or the three words **easy gather h
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Sh SM03B-SRSS-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Sh SM03B-SRSS-TB studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`3YL68U`** or the three words **grain better 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh S12B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh S12B-XH-A studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`9KEXHQ`** or the three words **vivid million
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh S9B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh S9B-XH-A studio render](data/display_render/render.png) |

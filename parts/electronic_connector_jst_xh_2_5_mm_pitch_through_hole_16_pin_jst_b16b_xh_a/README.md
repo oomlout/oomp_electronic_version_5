@@ -7,7 +7,6 @@ Find this part by its short code **`15IEUM`** or the three words **budget hill p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Xh B16B-XH-A on the millimetre mat](data/display_render/mat.png) | ![Connector JST Xh B16B-XH-A studio render](data/display_render/render.png) |
