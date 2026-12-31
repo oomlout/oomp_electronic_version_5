@@ -7,7 +7,6 @@ Find this part by its short code **`5OF5WQ`** or the three words **muscle dilemm
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Inductor CMI201209X5R6KT 0805 on the millimetre mat](data/display_render/mat.png) | ![Inductor CMI201209X5R6KT 0805 studio render](data/display_render/render.png) |

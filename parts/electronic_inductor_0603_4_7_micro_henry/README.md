@@ -7,7 +7,6 @@ Find this part by its short code **`8ZRFKM`** or the three words **toy unfair ar
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Inductor SDFL1608Q4R7KTF 0603 on the millimetre mat](data/display_render/mat.png) | ![Inductor SDFL1608Q4R7KTF 0603 studio render](data/display_render/render.png) |

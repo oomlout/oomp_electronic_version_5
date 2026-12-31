@@ -7,7 +7,6 @@ Find this part by its short code **`9MOXKM`** or the three words **walnut magic 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Inductor SDFL2012S100KTF 0805 on the millimetre mat](data/display_render/mat.png) | ![Inductor SDFL2012S100KTF 0805 studio render](data/display_render/render.png) |

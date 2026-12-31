@@ -7,7 +7,6 @@ Find this part by its short code **`I2D2SS`** or the three words **art together 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Inductor CMI321609U2R2KT 1206 on the millimetre mat](data/display_render/mat.png) | ![Inductor CMI321609U2R2KT 1206 studio render](data/display_render/render.png) |

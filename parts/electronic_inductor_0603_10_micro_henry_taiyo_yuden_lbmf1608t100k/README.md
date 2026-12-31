@@ -7,7 +7,6 @@ Find this part by its short code **`RNI9XH`** or the three words **beauty lawn e
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Inductor 10 Micro Henry Taiyo Yuden LBMF1608T100K 0603 on the millimetre mat](data/display_render/mat.png) | ![Inductor 10 Micro Henry Taiyo Yuden LBMF1608T100K 0603 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`2QBRT`** or the three words **ecology absorb
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Si7211-B-00-IV analog Hall sensor on the millimetre mat](data/display_render/mat.png) | ![Si7211-B-00-IV analog Hall sensor studio render](data/display_render/render.png) |

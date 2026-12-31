@@ -7,7 +7,6 @@ Find this part by its short code **`8M519`** or the three words **system fitness
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Timer 555 Timer SOIC_8 on the millimetre mat](data/display_render/mat.png) | ![IC Timer 555 Timer SOIC_8 studio render](data/display_render/render.png) |

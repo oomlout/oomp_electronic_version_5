@@ -7,7 +7,6 @@ Find this part by its short code **`8M90TY`** or the three words **system west h
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Inductor 33 Nano Henry 0603 on the millimetre mat](data/display_render/mat.png) | ![Inductor 33 Nano Henry 0603 studio render](data/display_render/render.png) |

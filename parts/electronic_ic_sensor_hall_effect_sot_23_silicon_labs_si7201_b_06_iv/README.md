@@ -7,7 +7,6 @@ Find this part by its short code **`4WFMD`** or the three words **laugh suffer l
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Si7201-B-06-IV digital Hall sensor on the millimetre mat](data/display_render/mat.png) | ![Si7201-B-06-IV digital Hall sensor studio render](data/display_render/render.png) |

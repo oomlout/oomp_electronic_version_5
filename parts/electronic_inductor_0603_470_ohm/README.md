@@ -7,7 +7,6 @@ Find this part by its short code **`ZT2JOJ`** or the three words **bonus urban w
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Inductor 470 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Inductor 470 Ohm 0603 studio render](data/display_render/render.png) |

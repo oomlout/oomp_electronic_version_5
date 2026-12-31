@@ -7,7 +7,6 @@ Find this part by its short code **`4HPJKX`** or the three words **indoor wish d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Inductor SDFL1608S100KTF 0603 on the millimetre mat](data/display_render/mat.png) | ![Inductor SDFL1608S100KTF 0603 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`2W5XKU`** or the three words **enforce docto
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Inductor CMI201209U2R2KT 0805 on the millimetre mat](data/display_render/mat.png) | ![Inductor CMI201209U2R2KT 0805 studio render](data/display_render/render.png) |
