@@ -7,7 +7,6 @@ Find this part by its short code **`4FFKTS`** or the three words **immense agent
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green Clear 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Green Clear 0805 studio render](data/display_render/render.png) |

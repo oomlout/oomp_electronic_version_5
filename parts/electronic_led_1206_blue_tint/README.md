@@ -7,7 +7,6 @@ Find this part by its short code **`4INBZG`** or the three words **inherit femal
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue Tint 1206 on the millimetre mat](data/display_render/mat.png) | ![LED Blue Tint 1206 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`8T9N7I`** or the three words **tide vacuum t
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Tint 5_MM on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Tint 5_MM studio render](data/display_render/render.png) |

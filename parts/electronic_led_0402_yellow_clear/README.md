@@ -7,7 +7,6 @@ Find this part by its short code **`2W7I8B`** or the three words **enforce lengt
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Clear 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Clear 0402 studio render](data/display_render/render.png) |

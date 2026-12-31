@@ -7,7 +7,6 @@ Find this part by its short code **`7GKKCZ`** or the three words **sand ocean ca
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue Tint 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Blue Tint 0402 studio render](data/display_render/render.png) |

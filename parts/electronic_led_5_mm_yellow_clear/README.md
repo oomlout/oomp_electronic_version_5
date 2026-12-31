@@ -7,7 +7,6 @@ Find this part by its short code **`9BKHGJ`** or the three words **upon close cl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Clear 5_MM on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Clear 5_MM studio render](data/display_render/render.png) |

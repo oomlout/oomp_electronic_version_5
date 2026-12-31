@@ -7,7 +7,6 @@ Find this part by its short code **`2N2ZMY`** or the three words **dry mandate r
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red Clear 0603 on the millimetre mat](data/display_render/mat.png) | ![LED Red Clear 0603 studio render](data/display_render/render.png) |

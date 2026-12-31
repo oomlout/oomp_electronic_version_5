@@ -7,7 +7,6 @@ Find this part by its short code **`59MFQD`** or the three words **manage wall p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Green 0805 studio render](data/display_render/render.png) |

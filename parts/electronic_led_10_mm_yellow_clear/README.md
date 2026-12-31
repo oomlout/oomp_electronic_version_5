@@ -7,7 +7,6 @@ Find this part by its short code **`68WQNU`** or the three words **parade unknow
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Clear 10_MM on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Clear 10_MM studio render](data/display_render/render.png) |

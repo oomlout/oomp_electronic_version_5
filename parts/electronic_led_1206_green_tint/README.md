@@ -7,7 +7,6 @@ Find this part by its short code **`6RE1SY`** or the three words **age life flas
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green Tint 1206 on the millimetre mat](data/display_render/mat.png) | ![LED Green Tint 1206 studio render](data/display_render/render.png) |

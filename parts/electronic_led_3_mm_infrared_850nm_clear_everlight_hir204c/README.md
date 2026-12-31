@@ -7,7 +7,6 @@ Find this part by its short code **`37U9IC`** or the three words **fame sausage 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED HIR204C 3 MM on the millimetre mat](data/display_render/mat.png) | ![LED HIR204C 3 MM studio render](data/display_render/render.png) |

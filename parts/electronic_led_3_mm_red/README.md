@@ -7,7 +7,6 @@ Find this part by its short code **`5XKSGO`** or the three words **object goat c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red 3_MM on the millimetre mat](data/display_render/mat.png) | ![LED Red 3_MM studio render](data/display_render/render.png) |

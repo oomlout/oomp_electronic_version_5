@@ -7,7 +7,6 @@ Find this part by its short code **`9TEF3X`** or the three words **wine rigid su
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Red 0805 studio render](data/display_render/render.png) |

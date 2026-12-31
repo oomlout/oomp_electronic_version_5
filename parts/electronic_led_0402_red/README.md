@@ -7,7 +7,6 @@ Find this part by its short code **`85JDPX`** or the three words **special slab 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Red 0402 studio render](data/display_render/render.png) |

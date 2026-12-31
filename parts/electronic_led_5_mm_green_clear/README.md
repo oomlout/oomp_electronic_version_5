@@ -7,7 +7,6 @@ Find this part by its short code **`TVQVBX`** or the three words **best cook tow
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green Clear 5_MM on the millimetre mat](data/display_render/mat.png) | ![LED Green Clear 5_MM studio render](data/display_render/render.png) |

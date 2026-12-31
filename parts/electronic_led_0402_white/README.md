@@ -7,7 +7,6 @@ Find this part by its short code **`21V31B`** or the three words **cruel provide
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED White 0402 on the millimetre mat](data/display_render/mat.png) | ![LED White 0402 studio render](data/display_render/render.png) |

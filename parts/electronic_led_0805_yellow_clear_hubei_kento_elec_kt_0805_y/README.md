@@ -7,7 +7,6 @@ Find this part by its short code **`WZ5JSO`** or the three words **blast soul ta
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED KT-0805Y 0805 on the millimetre mat](data/display_render/mat.png) | ![LED KT-0805Y 0805 studio render](data/display_render/render.png) |

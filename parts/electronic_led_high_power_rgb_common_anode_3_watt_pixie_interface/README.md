@@ -48,7 +48,9 @@ Find this part by its short code **`51OI9J`** or the three words **life ritual f
 
 [All views](data/drawings/contact_sheet.png) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 

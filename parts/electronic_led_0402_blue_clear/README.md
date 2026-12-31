@@ -7,7 +7,6 @@ Find this part by its short code **`9FXJ0Z`** or the three words **velvet advanc
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue Clear 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Blue Clear 0402 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`7242RW`** or the three words **reject donate
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green 0603 on the millimetre mat](data/display_render/mat.png) | ![LED Green 0603 studio render](data/display_render/render.png) |

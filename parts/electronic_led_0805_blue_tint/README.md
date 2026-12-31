@@ -7,7 +7,6 @@ Find this part by its short code **`2YW0ZC`** or the three words **equal shallow
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue Tint 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Blue Tint 0805 studio render](data/display_render/render.png) |

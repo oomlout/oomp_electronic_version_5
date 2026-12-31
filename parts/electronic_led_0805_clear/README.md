@@ -7,7 +7,6 @@ Find this part by its short code **`GEM5VC`** or the three words **arm husband f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Clear 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Clear 0805 studio render](data/display_render/render.png) |

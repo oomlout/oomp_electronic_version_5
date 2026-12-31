@@ -7,7 +7,6 @@ Find this part by its short code **`3JXXOD`** or the three words **force propert
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Blue 0805 studio render](data/display_render/render.png) |

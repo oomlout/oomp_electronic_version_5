@@ -7,7 +7,6 @@ Find this part by its short code **`7UG67B`** or the three words **simple pepper
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED XL-1010RGBC-2812B 1010 on the millimetre mat](data/display_render/mat.png) | ![LED XL-1010RGBC-2812B 1010 studio render](data/display_render/render.png) |

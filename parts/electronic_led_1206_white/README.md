@@ -7,7 +7,6 @@ Find this part by its short code **`3JOPHN`** or the three words **foot cute hea
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED White 1206 on the millimetre mat](data/display_render/mat.png) | ![LED White 1206 studio render](data/display_render/render.png) |

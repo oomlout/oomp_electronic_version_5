@@ -7,7 +7,6 @@ Find this part by its short code **`25XWUK`** or the three words **danger trash 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red Tint 1206 on the millimetre mat](data/display_render/mat.png) | ![LED Red Tint 1206 studio render](data/display_render/render.png) |

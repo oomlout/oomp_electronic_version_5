@@ -7,7 +7,6 @@ Find this part by its short code **`4NTWOT`** or the three words **jazz sun code
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Tint 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Tint 0402 studio render](data/display_render/render.png) |

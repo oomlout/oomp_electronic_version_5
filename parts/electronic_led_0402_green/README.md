@@ -7,7 +7,6 @@ Find this part by its short code **`9VDCFP`** or the three words **woman venue s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Green 0402 studio render](data/display_render/render.png) |

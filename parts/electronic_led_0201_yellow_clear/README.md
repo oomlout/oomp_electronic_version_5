@@ -7,7 +7,6 @@ Find this part by its short code **`5N9VAH`** or the three words **mouse remembe
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Clear 0201 on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Clear 0201 studio render](data/display_render/render.png) |

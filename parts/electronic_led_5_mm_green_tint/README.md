@@ -7,7 +7,6 @@ Find this part by its short code **`3YVCGZ`** or the three words **grant ranch d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green Tint 5_MM on the millimetre mat](data/display_render/mat.png) | ![LED Green Tint 5_MM studio render](data/display_render/render.png) |

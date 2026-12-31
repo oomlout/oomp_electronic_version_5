@@ -7,7 +7,6 @@ Find this part by its short code **`9CVJWU`** or the three words **used over ale
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue Clear 10_MM on the millimetre mat](data/display_render/mat.png) | ![LED Blue Clear 10_MM studio render](data/display_render/render.png) |

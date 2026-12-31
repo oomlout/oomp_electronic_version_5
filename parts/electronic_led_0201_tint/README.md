@@ -7,7 +7,6 @@ Find this part by its short code **`989U9B`** or the three words **uncle grief f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Tint 0201 on the millimetre mat](data/display_render/mat.png) | ![LED Tint 0201 studio render](data/display_render/render.png) |

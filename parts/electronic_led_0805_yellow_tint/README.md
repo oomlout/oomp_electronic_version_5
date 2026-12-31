@@ -7,7 +7,6 @@ Find this part by its short code **`7O9X6E`** or the three words **seven keep ro
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Tint 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Tint 0805 studio render](data/display_render/render.png) |

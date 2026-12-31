@@ -7,7 +7,6 @@ Find this part by its short code **`V0UIZY`** or the three words **bid raccoon r
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED SK6812MINI-E 3.2 x 2.8 mm reverse mount on the millimetre mat](data/display_render/mat.png) | ![LED SK6812MINI-E 3.2 x 2.8 mm reverse mount studio render](data/display_render/render.png) |

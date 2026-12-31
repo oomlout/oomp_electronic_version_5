@@ -7,7 +7,6 @@ Find this part by its short code **`7A0KYG`** or the three words **ritual drum n
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Clear 5_MM on the millimetre mat](data/display_render/mat.png) | ![LED Clear 5_MM studio render](data/display_render/render.png) |

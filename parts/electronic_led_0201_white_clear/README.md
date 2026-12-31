@@ -7,7 +7,6 @@ Find this part by its short code **`23A09R`** or the three words **culture robus
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED White Clear 0201 on the millimetre mat](data/display_render/mat.png) | ![LED White Clear 0201 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`1R3MEL`** or the three words **coconut gaze 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Clear 3_MM on the millimetre mat](data/display_render/mat.png) | ![LED Clear 3_MM studio render](data/display_render/render.png) |

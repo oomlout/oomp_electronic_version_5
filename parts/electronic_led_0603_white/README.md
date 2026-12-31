@@ -7,7 +7,6 @@ Find this part by its short code **`26YBVT`** or the three words **deal prevent 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED White 0603 on the millimetre mat](data/display_render/mat.png) | ![LED White 0603 studio render](data/display_render/render.png) |

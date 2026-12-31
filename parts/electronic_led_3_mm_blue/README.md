@@ -7,7 +7,6 @@ Find this part by its short code **`4GRUSH`** or the three words **include popul
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue 3_MM on the millimetre mat](data/display_render/mat.png) | ![LED Blue 3_MM studio render](data/display_render/render.png) |

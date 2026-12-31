@@ -7,7 +7,6 @@ Find this part by its short code **`7I5KUC`** or the three words **scare over ra
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED White Clear 0603 on the millimetre mat](data/display_render/mat.png) | ![LED White Clear 0603 studio render](data/display_render/render.png) |

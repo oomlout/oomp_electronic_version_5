@@ -7,7 +7,6 @@ Find this part by its short code **`2TKWTT`** or the three words **embark materi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED KT-0805G 0805 on the millimetre mat](data/display_render/mat.png) | ![LED KT-0805G 0805 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`9VMB9P`** or the three words **wood frozen i
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue Clear 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Blue Clear 0805 studio render](data/display_render/render.png) |

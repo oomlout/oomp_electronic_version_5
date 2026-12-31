@@ -7,7 +7,6 @@ Find this part by its short code **`ODY4HB`** or the three words **bacon top dep
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Yellow 0402 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`71I94Q`** or the three words **refuse snap c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue 1206 on the millimetre mat](data/display_render/mat.png) | ![LED Blue 1206 studio render](data/display_render/render.png) |

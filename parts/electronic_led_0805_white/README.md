@@ -7,7 +7,6 @@ Find this part by its short code **`3UHZ4Q`** or the three words **glad slot bro
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED White 0805 on the millimetre mat](data/display_render/mat.png) | ![LED White 0805 studio render](data/display_render/render.png) |

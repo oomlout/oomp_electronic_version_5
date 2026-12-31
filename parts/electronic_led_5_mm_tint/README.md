@@ -7,7 +7,6 @@ Find this part by its short code **`TMPVOV`** or the three words **bench search 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Tint 5_MM on the millimetre mat](data/display_render/mat.png) | ![LED Tint 5_MM studio render](data/display_render/render.png) |

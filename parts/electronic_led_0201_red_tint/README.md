@@ -7,7 +7,6 @@ Find this part by its short code **`5TPAOI`** or the three words **next family a
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red Tint 0201 on the millimetre mat](data/display_render/mat.png) | ![LED Red Tint 0201 studio render](data/display_render/render.png) |

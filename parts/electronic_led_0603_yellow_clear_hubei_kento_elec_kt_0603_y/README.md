@@ -7,7 +7,6 @@ Find this part by its short code **`63VDVJ`** or the three words **orient dial s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED KT-0603Y 0603 on the millimetre mat](data/display_render/mat.png) | ![LED KT-0603Y 0603 studio render](data/display_render/render.png) |

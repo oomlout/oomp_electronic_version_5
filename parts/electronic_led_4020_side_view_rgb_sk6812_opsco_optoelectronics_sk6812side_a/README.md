@@ -7,7 +7,6 @@ Find this part by its short code **`7NO3JD`** or the three words **session album
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED SK6812SIDE-A 4020 SIDE VIEW on the millimetre mat](data/display_render/mat.png) | ![LED SK6812SIDE-A 4020 SIDE VIEW studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`2192RP`** or the three words **crouch cover 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red Clear 1206 on the millimetre mat](data/display_render/mat.png) | ![LED Red Clear 1206 studio render](data/display_render/render.png) |

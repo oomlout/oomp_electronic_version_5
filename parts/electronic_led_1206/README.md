@@ -7,7 +7,6 @@ Find this part by its short code **`3TS42Z`** or the three words **ginger region
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED  1206 on the millimetre mat](data/display_render/mat.png) | ![LED  1206 studio render](data/display_render/render.png) |

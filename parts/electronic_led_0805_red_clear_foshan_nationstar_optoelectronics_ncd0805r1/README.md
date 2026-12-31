@@ -7,7 +7,6 @@ Find this part by its short code **`3LNTGV`** or the three words **fox issue clo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED NCD0805R1 0805 on the millimetre mat](data/display_render/mat.png) | ![LED NCD0805R1 0805 studio render](data/display_render/render.png) |

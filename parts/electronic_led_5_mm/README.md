@@ -7,7 +7,6 @@ Find this part by its short code **`4GYQ5D`** or the three words **income salmon
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED  5_MM on the millimetre mat](data/display_render/mat.png) | ![LED  5_MM studio render](data/display_render/render.png) |

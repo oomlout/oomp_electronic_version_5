@@ -7,7 +7,6 @@ Find this part by its short code **`5DRNAT`** or the three words **measure museu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue Tint 3_MM on the millimetre mat](data/display_render/mat.png) | ![LED Blue Tint 3_MM studio render](data/display_render/render.png) |

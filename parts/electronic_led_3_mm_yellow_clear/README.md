@@ -7,7 +7,6 @@ Find this part by its short code **`5YR88Y`** or the three words **ocean bracket
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Clear 3_MM on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Clear 3_MM studio render](data/display_render/render.png) |

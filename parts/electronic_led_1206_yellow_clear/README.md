@@ -7,7 +7,6 @@ Find this part by its short code **`8OKDUK`** or the three words **teach civil m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Clear 1206 on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Clear 1206 studio render](data/display_render/render.png) |

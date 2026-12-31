@@ -7,7 +7,6 @@ Find this part by its short code **`1CQXGR`** or the three words **cargo pencil 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED SZYY0402B 0402 on the millimetre mat](data/display_render/mat.png) | ![LED SZYY0402B 0402 studio render](data/display_render/render.png) |

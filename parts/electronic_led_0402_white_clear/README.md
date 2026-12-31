@@ -7,7 +7,6 @@ Find this part by its short code **`4ALDSJ`** or the three words **host invite c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED White Clear 0402 on the millimetre mat](data/display_render/mat.png) | ![LED White Clear 0402 studio render](data/display_render/render.png) |

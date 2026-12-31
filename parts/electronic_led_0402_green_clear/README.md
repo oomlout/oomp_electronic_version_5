@@ -7,7 +7,6 @@ Find this part by its short code **`2E9S7G`** or the three words **dice flag unc
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green Clear 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Green Clear 0402 studio render](data/display_render/render.png) |

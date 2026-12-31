@@ -7,7 +7,6 @@ Find this part by its short code **`EKKZPX`** or the three words **apart work tw
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red 0201 on the millimetre mat](data/display_render/mat.png) | ![LED Red 0201 studio render](data/display_render/render.png) |

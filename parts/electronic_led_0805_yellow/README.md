@@ -7,7 +7,6 @@ Find this part by its short code **`3LZ1PX`** or the three words **frame dice fi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Yellow 0805 studio render](data/display_render/render.png) |

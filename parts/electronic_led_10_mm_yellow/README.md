@@ -7,7 +7,6 @@ Find this part by its short code **`7PEM8U`** or the three words **shell tube cl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow 10_MM on the millimetre mat](data/display_render/mat.png) | ![LED Yellow 10_MM studio render](data/display_render/render.png) |

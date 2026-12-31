@@ -7,7 +7,6 @@ Find this part by its short code **`9YKFPN`** or the three words **young chicken
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red Clear 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Red Clear 0402 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`5IMA5L`** or the three words **miracle crash
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED  0805 on the millimetre mat](data/display_render/mat.png) | ![LED  0805 studio render](data/display_render/render.png) |

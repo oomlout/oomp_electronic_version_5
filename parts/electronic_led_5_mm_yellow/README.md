@@ -7,7 +7,6 @@ Find this part by its short code **`4MJT4O`** or the three words **isolate mixtu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow 5_MM on the millimetre mat](data/display_render/mat.png) | ![LED Yellow 5_MM studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`81NB5J`** or the three words **soda pear eit
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue 5_MM on the millimetre mat](data/display_render/mat.png) | ![LED Blue 5_MM studio render](data/display_render/render.png) |

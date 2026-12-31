@@ -7,7 +7,6 @@ Find this part by its short code **`7VVFJN`** or the three words **skate same wo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED KT-1206Y 1206 on the millimetre mat](data/display_render/mat.png) | ![LED KT-1206Y 1206 studio render](data/display_render/render.png) |

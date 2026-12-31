@@ -7,7 +7,6 @@ Find this part by its short code **`1K5IOW`** or the three words **child sort be
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green Tint 0402 on the millimetre mat](data/display_render/mat.png) | ![LED Green Tint 0402 studio render](data/display_render/render.png) |

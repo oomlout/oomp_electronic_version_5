@@ -7,7 +7,6 @@ Find this part by its short code **`2JQ8FB`** or the three words **donor hockey 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Tint 0603 on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Tint 0603 studio render](data/display_render/render.png) |

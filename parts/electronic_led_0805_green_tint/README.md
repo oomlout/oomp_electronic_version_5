@@ -7,7 +7,6 @@ Find this part by its short code **`16I8NM`** or the three words **bundle birth 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Green Tint 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Green Tint 0805 studio render](data/display_render/render.png) |

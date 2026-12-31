@@ -7,7 +7,6 @@ Find this part by its short code **`98ZV4S`** or the three words **unfair loyal 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Yellow Tint 1206 on the millimetre mat](data/display_render/mat.png) | ![LED Yellow Tint 1206 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`4OL7JF`** or the three words **job cliff scr
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue 10_MM on the millimetre mat](data/display_render/mat.png) | ![LED Blue 10_MM studio render](data/display_render/render.png) |

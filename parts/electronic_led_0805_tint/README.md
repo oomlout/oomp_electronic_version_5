@@ -7,7 +7,6 @@ Find this part by its short code **`4JQQRM`** or the three words **innocent much
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Tint 0805 on the millimetre mat](data/display_render/mat.png) | ![LED Tint 0805 studio render](data/display_render/render.png) |

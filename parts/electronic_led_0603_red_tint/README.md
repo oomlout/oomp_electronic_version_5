@@ -7,7 +7,6 @@ Find this part by its short code **`23ZGQC`** or the three words **current seat 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Red Tint 0603 on the millimetre mat](data/display_render/mat.png) | ![LED Red Tint 0603 studio render](data/display_render/render.png) |
