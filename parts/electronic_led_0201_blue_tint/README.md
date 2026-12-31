@@ -7,7 +7,6 @@ Find this part by its short code **`62QKMU`** or the three words **option sight 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![LED Blue Tint 0201 on the millimetre mat](data/display_render/mat.png) | ![LED Blue Tint 0201 studio render](data/display_render/render.png) |
