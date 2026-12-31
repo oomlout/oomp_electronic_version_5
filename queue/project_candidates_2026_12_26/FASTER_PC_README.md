@@ -1,5 +1,11 @@
 # Render on another Windows PC
 
+For the current catalogue, run [action_render_missing.bat](../../action_render_missing.bat)
+in the Git clone on the render PC. Both render launchers pull the current branch
+with `git pull --ff-only --no-autostash` before setup and stop if the update fails.
+The six-part ZIP below contains a fixed snapshot. Without a `.git` folder the
+launcher skips the pull, even when extracted inside another repository.
+
 This snapshot renders six individually prepared, hash-pinned candidate recipes.
 It does not install or approve them. The other candidates still need evidence,
 recipe corrections or separate investigation and are not included.
