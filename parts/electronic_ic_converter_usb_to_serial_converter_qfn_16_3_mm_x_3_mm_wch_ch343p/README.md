@@ -7,7 +7,6 @@ Find this part by its short code **`7O6ZT`** or the three words **seven addict h
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CH343P QFN 16 3 MM X 3 MM on the millimetre mat](data/display_render/mat.png) | ![IC CH343P QFN 16 3 MM X 3 MM studio render](data/display_render/render.png) |

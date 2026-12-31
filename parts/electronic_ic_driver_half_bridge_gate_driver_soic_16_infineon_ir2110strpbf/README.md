@@ -7,7 +7,6 @@ Find this part by its short code **`1KOMH`** or the three words **choose stem fo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR2110STRPBF SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC IR2110STRPBF SOIC 16 studio render](data/display_render/render.png) |

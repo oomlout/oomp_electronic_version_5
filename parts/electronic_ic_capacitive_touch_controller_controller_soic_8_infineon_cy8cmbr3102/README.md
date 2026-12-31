@@ -7,7 +7,6 @@ Find this part by its short code **`9066V`** or the three words **traffic dress 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Capacitive Touch Controller Controller SOIC_8 on the millimetre mat](data/display_render/mat.png) | ![IC Capacitive Touch Controller Controller SOIC_8 studio render](data/display_render/render.png) |

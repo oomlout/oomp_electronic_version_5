@@ -7,7 +7,6 @@ Find this part by its short code **`2LWGS`** or the three words **drift smooth a
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC ST232CDR SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC ST232CDR SOIC 16 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`4A1NZ`** or the three words **horror first w
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TJA1020T/CM,118 SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC TJA1020T/CM,118 SOIC 8 studio render](data/display_render/render.png) |

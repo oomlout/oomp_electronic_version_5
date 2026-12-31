@@ -7,7 +7,6 @@ Find this part by its short code **`9UXJS`** or the three words **witness index 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR2110PBF DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC IR2110PBF DIP 14 studio render](data/display_render/render.png) |

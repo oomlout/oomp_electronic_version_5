@@ -7,7 +7,6 @@ Find this part by its short code **`5AQZV`** or the three words **march genuine 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC DS90LV032ATMX/NOPB SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC DS90LV032ATMX/NOPB SOIC 16 studio render](data/display_render/render.png) |

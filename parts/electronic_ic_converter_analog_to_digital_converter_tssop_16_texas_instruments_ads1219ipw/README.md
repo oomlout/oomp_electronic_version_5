@@ -7,7 +7,6 @@ Find this part by its short code **`1L3QW`** or the three words **chunk degree c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Converter Analog To Digital Converter TSSOP_16 on the millimetre mat](data/display_render/mat.png) | ![IC Converter Analog To Digital Converter TSSOP_16 studio render](data/display_render/render.png) |

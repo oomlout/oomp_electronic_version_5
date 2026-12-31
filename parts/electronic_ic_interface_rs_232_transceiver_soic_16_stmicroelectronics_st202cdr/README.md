@@ -7,7 +7,6 @@ Find this part by its short code **`7BK5S`** or the three words **roof attend bl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC ST202CDR SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC ST202CDR SOIC 16 studio render](data/display_render/render.png) |

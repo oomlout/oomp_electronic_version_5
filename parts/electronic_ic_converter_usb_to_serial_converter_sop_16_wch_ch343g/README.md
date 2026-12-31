@@ -7,7 +7,6 @@ Find this part by its short code **`87VYZ`** or the three words **sport coast sw
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Converter Usb To Serial Converter SOP_16 on the millimetre mat](data/display_render/mat.png) | ![IC Converter Usb To Serial Converter SOP_16 studio render](data/display_render/render.png) |

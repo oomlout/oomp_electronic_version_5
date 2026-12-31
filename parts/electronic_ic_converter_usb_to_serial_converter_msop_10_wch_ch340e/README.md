@@ -7,7 +7,6 @@ Find this part by its short code **`36G25`** or the three words **fabric solar f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![CH340E USB to serial converter MSOP-10 on the millimetre mat](data/display_render/mat.png) | ![CH340E USB to serial converter MSOP-10 studio render](data/display_render/render.png) |

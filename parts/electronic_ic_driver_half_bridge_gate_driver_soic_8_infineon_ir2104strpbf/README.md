@@ -7,7 +7,6 @@ Find this part by its short code **`92U5X`** or the three words **trim immune go
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR2104STRPBF SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC IR2104STRPBF SOIC 8 studio render](data/display_render/render.png) |

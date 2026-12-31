@@ -7,7 +7,6 @@ Find this part by its short code **`3RP15`** or the three words **gauge stable f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CP2102-GMR QFN 28 5 MM X 5 MM on the millimetre mat](data/display_render/mat.png) | ![IC CP2102-GMR QFN 28 5 MM X 5 MM studio render](data/display_render/render.png) |

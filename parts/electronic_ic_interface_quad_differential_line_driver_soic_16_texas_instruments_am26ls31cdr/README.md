@@ -7,7 +7,6 @@ Find this part by its short code **`8YVX8`** or the three words **total valley d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AM26LS31CDR SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC AM26LS31CDR SOIC 16 studio render](data/display_render/render.png) |

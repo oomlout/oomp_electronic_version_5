@@ -7,7 +7,6 @@ Find this part by its short code **`52JQQ`** or the three words **limit process 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SL2.1A SOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC SL2.1A SOP 16 studio render](data/display_render/render.png) |

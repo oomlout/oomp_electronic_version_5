@@ -7,7 +7,6 @@ Find this part by its short code **`9L432`** or the three words **volcano manual
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR2113PBF DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC IR2113PBF DIP 14 studio render](data/display_render/render.png) |

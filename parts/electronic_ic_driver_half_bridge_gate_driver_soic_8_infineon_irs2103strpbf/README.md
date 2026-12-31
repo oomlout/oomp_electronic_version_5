@@ -7,7 +7,6 @@ Find this part by its short code **`8UGW0`** or the three words **tired siege de
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IRS2103STRPBF SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC IRS2103STRPBF SOIC 8 studio render](data/display_render/render.png) |

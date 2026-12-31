@@ -7,7 +7,6 @@ Find this part by its short code **`52O1V`** or the three words **link foam taxi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR2153PBF DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC IR2153PBF DIP 8 studio render](data/display_render/render.png) |

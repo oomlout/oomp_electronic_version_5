@@ -7,7 +7,6 @@ Find this part by its short code **`6XYFI`** or the three words **rapid nerve ma
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![USB-Serial CH340C SOP-16 on the millimetre mat](data/display_render/mat.png) | ![USB-Serial CH340C SOP-16 studio render](data/display_render/render.png) |

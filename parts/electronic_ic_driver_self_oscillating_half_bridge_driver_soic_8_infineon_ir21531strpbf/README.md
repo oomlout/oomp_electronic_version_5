@@ -7,7 +7,6 @@ Find this part by its short code **`2I3RE`** or the three words **dizzy clump me
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR21531STRPBF SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC IR21531STRPBF SOIC 8 studio render](data/display_render/render.png) |

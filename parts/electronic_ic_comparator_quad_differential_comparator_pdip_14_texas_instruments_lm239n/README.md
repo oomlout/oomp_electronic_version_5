@@ -7,7 +7,6 @@ Find this part by its short code **`1R9Z7`** or the three words **code ginger so
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC LM239N PDIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC LM239N PDIP 14 studio render](data/display_render/render.png) |

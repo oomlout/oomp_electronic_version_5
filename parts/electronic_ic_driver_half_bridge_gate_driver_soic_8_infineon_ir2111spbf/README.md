@@ -7,7 +7,6 @@ Find this part by its short code **`6MEFW`** or the three words **predict shaft 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR2111SPBF SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC IR2111SPBF SOIC 8 studio render](data/display_render/render.png) |

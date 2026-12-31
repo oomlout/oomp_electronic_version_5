@@ -7,7 +7,6 @@ Find this part by its short code **`7SD43`** or the three words **shy seek serie
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC ST232EBDR SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC ST232EBDR SOIC 16 studio render](data/display_render/render.png) |

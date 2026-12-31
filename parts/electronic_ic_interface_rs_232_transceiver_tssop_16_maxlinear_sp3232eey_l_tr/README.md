@@ -7,7 +7,6 @@ Find this part by its short code **`8YV3V`** or the three words **total sound su
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SP3232EEY-L/TR TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC SP3232EEY-L/TR TSSOP 16 studio render](data/display_render/render.png) |

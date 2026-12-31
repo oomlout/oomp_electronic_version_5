@@ -7,7 +7,6 @@ Find this part by its short code **`8OJ20`** or the three words **taxi video bus
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Converter Usb To Serial Converter QFN_24 on the millimetre mat](data/display_render/mat.png) | ![IC Converter Usb To Serial Converter QFN_24 studio render](data/display_render/render.png) |

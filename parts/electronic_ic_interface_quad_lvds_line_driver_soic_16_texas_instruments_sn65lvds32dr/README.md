@@ -7,7 +7,6 @@ Find this part by its short code **`1M0B`** or the three words **abuse coil vict
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![SN65LVDS32DR quad LVDS line receiver SOIC-16 on the millimetre mat](data/display_render/mat.png) | ![SN65LVDS32DR quad LVDS line receiver SOIC-16 studio render](data/display_render/render.png) |

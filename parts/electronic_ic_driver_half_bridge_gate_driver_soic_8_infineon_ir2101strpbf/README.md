@@ -7,7 +7,6 @@ Find this part by its short code **`7WHB8`** or the three words **skin cry autum
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR2101STRPBF SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC IR2101STRPBF SOIC 8 studio render](data/display_render/render.png) |

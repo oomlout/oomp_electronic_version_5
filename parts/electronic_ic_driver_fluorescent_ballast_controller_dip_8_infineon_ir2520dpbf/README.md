@@ -7,7 +7,6 @@ Find this part by its short code **`3HH4L`** or the three words **flock panic fr
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR2520DPBF DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC IR2520DPBF DIP 8 studio render](data/display_render/render.png) |

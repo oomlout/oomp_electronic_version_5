@@ -7,7 +7,6 @@ Find this part by its short code **`87UBO`** or the three words **spoon tuition 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TJA1050T/CM,118 SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC TJA1050T/CM,118 SOIC 8 studio render](data/display_render/render.png) |

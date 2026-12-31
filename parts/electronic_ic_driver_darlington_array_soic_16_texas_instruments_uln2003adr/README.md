@@ -7,7 +7,6 @@ Find this part by its short code **`27N8P`** or the three words **december opera
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC ULN2003ADR SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC ULN2003ADR SOIC 16 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`45C47`** or the three words **heart lucky sp
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC ADM202EARNZ-REEL SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC ADM202EARNZ-REEL SOIC 16 studio render](data/display_render/render.png) |

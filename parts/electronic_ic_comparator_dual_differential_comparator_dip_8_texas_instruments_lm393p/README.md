@@ -7,7 +7,6 @@ Find this part by its short code **`3MNVU`** or the three words **fringe clip op
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC LM393P DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC LM393P DIP 8 studio render](data/display_render/render.png) |

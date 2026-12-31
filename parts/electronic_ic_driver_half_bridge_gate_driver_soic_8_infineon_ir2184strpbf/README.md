@@ -7,7 +7,6 @@ Find this part by its short code **`67Z42`** or the three words **panda orchard 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC IR2184STRPBF SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC IR2184STRPBF SOIC 8 studio render](data/display_render/render.png) |

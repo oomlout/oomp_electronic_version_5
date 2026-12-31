@@ -7,7 +7,6 @@ Find this part by its short code **`61M6S`** or the three words **online gorilla
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN75176BP DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC SN75176BP DIP 8 studio render](data/display_render/render.png) |

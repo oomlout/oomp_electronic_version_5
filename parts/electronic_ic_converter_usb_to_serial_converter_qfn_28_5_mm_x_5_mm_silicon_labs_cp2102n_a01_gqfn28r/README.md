@@ -7,7 +7,6 @@ Find this part by its short code **`6GM4V`** or the three words **pitch spare vi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![USB-Serial CP2102N-A01-GQFN28R on the millimetre mat](data/display_render/mat.png) | ![USB-Serial CP2102N-A01-GQFN28R studio render](data/display_render/render.png) |
