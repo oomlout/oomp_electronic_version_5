@@ -15,6 +15,8 @@ Find this part by its short code **`6VX7KP`** or the three words **race yellow a
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
+
+
 <details>
 <summary>Model sources, markings and limitations</summary>
 

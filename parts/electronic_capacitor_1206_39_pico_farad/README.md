@@ -15,6 +15,8 @@ Find this part by its short code **`96OACZ`** or the three words **twin entry ca
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
+
+
 <details>
 <summary>Model sources, markings and limitations</summary>
 

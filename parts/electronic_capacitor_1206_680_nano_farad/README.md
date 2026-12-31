@@ -15,6 +15,8 @@ Find this part by its short code **`4O3XPU`** or the three words **jeans hunt el
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
+
+
 <details>
 <summary>Model sources, markings and limitations</summary>
 
