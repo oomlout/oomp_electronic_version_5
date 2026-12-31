@@ -7,7 +7,6 @@ Find this part by its short code **`25C5B`** or the three words **damage invest 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74F04DR SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74F04DR SOIC 14 studio render](data/display_render/render.png) |

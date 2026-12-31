@@ -7,7 +7,6 @@ Find this part by its short code **`6ALP4`** or the three words **pattern name c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC07AD,118 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC07AD,118 SOIC 14 studio render](data/display_render/render.png) |

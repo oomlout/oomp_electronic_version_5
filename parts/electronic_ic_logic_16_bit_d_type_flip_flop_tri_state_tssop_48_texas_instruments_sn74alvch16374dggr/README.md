@@ -7,7 +7,6 @@ Find this part by its short code **`C8DT`** or the three words **anger process f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74ALVCH16374DGGR TSSOP 48 on the millimetre mat](data/display_render/mat.png) | ![IC SN74ALVCH16374DGGR TSSOP 48 studio render](data/display_render/render.png) |

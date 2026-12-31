@@ -7,7 +7,6 @@ Find this part by its short code **`40YPP`** or the three words **grunt over fin
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC08N DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC08N DIP 14 studio render](data/display_render/render.png) |

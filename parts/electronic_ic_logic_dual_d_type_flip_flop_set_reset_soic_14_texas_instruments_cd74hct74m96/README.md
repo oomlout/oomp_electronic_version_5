@@ -7,7 +7,6 @@ Find this part by its short code **`9PDUY`** or the three words **weather swap m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74HCT74M96 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC CD74HCT74M96 SOIC 14 studio render](data/display_render/render.png) |

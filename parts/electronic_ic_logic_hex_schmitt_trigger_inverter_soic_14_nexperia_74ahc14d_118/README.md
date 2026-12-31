@@ -7,7 +7,6 @@ Find this part by its short code **`8J3FZ`** or the three words **survey acciden
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74AHC14D,118 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74AHC14D,118 SOIC 14 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`39MQ`** or the three words **across orchard 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74HC4514M96 SOIC 24 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC CD74HC4514M96 SOIC 24 300MIL studio render](data/display_render/render.png) |

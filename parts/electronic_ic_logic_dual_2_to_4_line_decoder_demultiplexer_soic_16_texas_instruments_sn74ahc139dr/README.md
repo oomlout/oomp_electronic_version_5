@@ -7,7 +7,6 @@ Find this part by its short code **`4YXB9`** or the three words **legal ankle fi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74AHC139DR SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC SN74AHC139DR SOIC 16 studio render](data/display_render/render.png) |

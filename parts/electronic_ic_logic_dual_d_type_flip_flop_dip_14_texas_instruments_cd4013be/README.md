@@ -7,7 +7,6 @@ Find this part by its short code **`7XZ7T`** or the three words **slide rough do
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4013BE DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC CD4013BE DIP 14 studio render](data/display_render/render.png) |

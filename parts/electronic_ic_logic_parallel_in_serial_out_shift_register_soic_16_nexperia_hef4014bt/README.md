@@ -7,7 +7,6 @@ Find this part by its short code **`59PGF`** or the three words **mandate ill wa
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC HEF4014BT SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4014BT SOIC 16 studio render](data/display_render/render.png) |

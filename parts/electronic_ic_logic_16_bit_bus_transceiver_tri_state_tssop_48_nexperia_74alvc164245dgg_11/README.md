@@ -7,7 +7,6 @@ Find this part by its short code **`956J5`** or the three words **tumble skin gu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74ALVC164245DGG:11 TSSOP 48 on the millimetre mat](data/display_render/mat.png) | ![IC 74ALVC164245DGG:11 TSSOP 48 studio render](data/display_render/render.png) |

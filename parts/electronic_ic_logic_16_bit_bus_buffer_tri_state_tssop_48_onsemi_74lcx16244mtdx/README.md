@@ -7,7 +7,6 @@ Find this part by its short code **`3ZIC9`** or the three words **great feel ins
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LCX16244MTDX TSSOP 48 on the millimetre mat](data/display_render/mat.png) | ![IC 74LCX16244MTDX TSSOP 48 studio render](data/display_render/render.png) |

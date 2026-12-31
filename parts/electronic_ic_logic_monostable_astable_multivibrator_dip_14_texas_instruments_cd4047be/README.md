@@ -7,7 +7,6 @@ Find this part by its short code **`2PZF`** or the three words **acid leopard wa
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4047BE DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC CD4047BE DIP 14 studio render](data/display_render/render.png) |

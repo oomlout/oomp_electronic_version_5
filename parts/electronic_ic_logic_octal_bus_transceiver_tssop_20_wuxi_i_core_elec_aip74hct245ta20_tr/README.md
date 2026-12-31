@@ -7,7 +7,6 @@ Find this part by its short code **`4YX0S`** or the three words **leg word breez
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AiP74HCT245TA20.TR TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC AiP74HCT245TA20.TR TSSOP 20 studio render](data/display_render/render.png) |

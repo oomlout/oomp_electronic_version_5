@@ -7,7 +7,6 @@ Find this part by its short code **`4WTBX`** or the three words **law advance en
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC273PWR TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC273PWR TSSOP 20 studio render](data/display_render/render.png) |

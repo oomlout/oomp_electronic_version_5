@@ -7,7 +7,6 @@ Find this part by its short code **`58H8D`** or the three words **mail impose dr
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVX3245MTCX TSSOP 24 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVX3245MTCX TSSOP 24 studio render](data/display_render/render.png) |

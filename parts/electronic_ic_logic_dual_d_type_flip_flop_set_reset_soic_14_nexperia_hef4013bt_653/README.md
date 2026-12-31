@@ -7,7 +7,6 @@ Find this part by its short code **`6H1UT`** or the three words **planet essay i
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC HEF4013BT,653 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4013BT,653 SOIC 14 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`6A1DX`** or the three words **path found kno
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4067BM96 SOIC 24 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC CD4067BM96 SOIC 24 300MIL studio render](data/display_render/render.png) |

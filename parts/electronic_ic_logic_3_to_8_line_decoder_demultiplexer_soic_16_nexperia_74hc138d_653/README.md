@@ -7,7 +7,6 @@ Find this part by its short code **`4KXAN`** or the three words **install erase 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC138D,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC138D,653 SOIC 16 studio render](data/display_render/render.png) |

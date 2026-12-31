@@ -7,7 +7,6 @@ Find this part by its short code **`9R4A8`** or the three words **wheat romance 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74F74DR SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74F74DR SOIC 14 studio render](data/display_render/render.png) |

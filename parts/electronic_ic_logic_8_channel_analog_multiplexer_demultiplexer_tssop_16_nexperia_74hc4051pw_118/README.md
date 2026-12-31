@@ -7,7 +7,6 @@ Find this part by its short code **`62C11`** or the three words **opinion kite g
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC4051PW,118 TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC4051PW,118 TSSOP 16 studio render](data/display_render/render.png) |

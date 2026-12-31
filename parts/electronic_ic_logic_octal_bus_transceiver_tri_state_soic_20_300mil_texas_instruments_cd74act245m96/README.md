@@ -7,7 +7,6 @@ Find this part by its short code **`2JH7F`** or the three words **donate yard se
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74ACT245M96 SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC CD74ACT245M96 SOIC 20 300MIL studio render](data/display_render/render.png) |

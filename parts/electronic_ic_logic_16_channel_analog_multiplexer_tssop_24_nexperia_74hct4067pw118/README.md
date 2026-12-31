@@ -7,7 +7,6 @@ Find this part by its short code **`711M9`** or the three words **reflect clog i
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HCT4067PW,118 TSSOP 24 on the millimetre mat](data/display_render/mat.png) | ![IC 74HCT4067PW,118 TSSOP 24 studio render](data/display_render/render.png) |

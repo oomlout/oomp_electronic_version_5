@@ -7,7 +7,6 @@ Find this part by its short code **`6914U`** or the three words **parent paper q
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74ALVC164245DGGR TSSOP 48 on the millimetre mat](data/display_render/mat.png) | ![IC SN74ALVC164245DGGR TSSOP 48 studio render](data/display_render/render.png) |

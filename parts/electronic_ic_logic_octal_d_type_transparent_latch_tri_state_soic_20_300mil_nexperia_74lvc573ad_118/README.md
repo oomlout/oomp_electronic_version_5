@@ -7,7 +7,6 @@ Find this part by its short code **`2Y2X6`** or the three words **entire clean p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC573AD,118 SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC573AD,118 SOIC 20 300MIL studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`4T43X`** or the three words **kite vacant el
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HCT123D,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74HCT123D,653 SOIC 16 studio render](data/display_render/render.png) |

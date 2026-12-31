@@ -7,7 +7,6 @@ Find this part by its short code **`61IB7`** or the three words **onion shy stan
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC374DWR SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC374DWR SOIC 20 300MIL studio render](data/display_render/render.png) |

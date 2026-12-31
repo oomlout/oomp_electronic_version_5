@@ -7,7 +7,6 @@ Find this part by its short code **`NP01`** or the three words **awkward verb hu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC14AD,118 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC14AD,118 SOIC 14 studio render](data/display_render/render.png) |

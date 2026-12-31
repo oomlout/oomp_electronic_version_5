@@ -7,7 +7,6 @@ Find this part by its short code **`6IDW4`** or the three words **plug trade ath
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC4245APW,118 TSSOP 24 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC4245APW,118 TSSOP 24 studio render](data/display_render/render.png) |

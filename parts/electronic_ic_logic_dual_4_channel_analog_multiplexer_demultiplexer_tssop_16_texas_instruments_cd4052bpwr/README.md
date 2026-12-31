@@ -7,7 +7,6 @@ Find this part by its short code **`9WNTV`** or the three words **worth escape s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4052BPWR TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD4052BPWR TSSOP 16 studio render](data/display_render/render.png) |

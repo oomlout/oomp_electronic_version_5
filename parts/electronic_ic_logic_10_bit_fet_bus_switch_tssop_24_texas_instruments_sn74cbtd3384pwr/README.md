@@ -7,7 +7,6 @@ Find this part by its short code **`WNBT`** or the three words **blame valid ene
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74CBTD3384PWR TSSOP 24 on the millimetre mat](data/display_render/mat.png) | ![IC SN74CBTD3384PWR TSSOP 24 studio render](data/display_render/render.png) |

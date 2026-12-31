@@ -7,7 +7,6 @@ Find this part by its short code **`9XUKO`** or the three words **yard aware che
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC237D,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC237D,653 SOIC 16 studio render](data/display_render/render.png) |

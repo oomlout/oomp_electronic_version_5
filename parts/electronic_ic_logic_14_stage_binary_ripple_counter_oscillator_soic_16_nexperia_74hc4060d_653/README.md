@@ -7,7 +7,6 @@ Find this part by its short code **`61I1M`** or the three words **onion rubber m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC4060D,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC4060D,653 SOIC 16 studio render](data/display_render/render.png) |

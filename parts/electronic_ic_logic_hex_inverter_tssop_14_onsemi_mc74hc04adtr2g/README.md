@@ -7,7 +7,6 @@ Find this part by its short code **`7V31G`** or the three words **sister donkey 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC MC74HC04ADTR2G TSSOP 14 on the millimetre mat](data/display_render/mat.png) | ![IC MC74HC04ADTR2G TSSOP 14 studio render](data/display_render/render.png) |

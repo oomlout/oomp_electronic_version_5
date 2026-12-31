@@ -7,7 +7,6 @@ Find this part by its short code **`93ERA`** or the three words **trouble recipe
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4511BE DIP 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD4511BE DIP 16 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`5D551`** or the three words **maze acquire l
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48 on the millimetre mat](data/display_render/mat.png) | ![SN74LVCR162245DGGR asynchronous 16-bit bus transceiver TSSOP-48 studio render](data/display_render/render.png) |

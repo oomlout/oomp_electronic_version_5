@@ -7,7 +7,6 @@ Find this part by its short code **`89PZW`** or the three words **stadium page b
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74F373D SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC 74F373D SOIC 20 300MIL studio render](data/display_render/render.png) |

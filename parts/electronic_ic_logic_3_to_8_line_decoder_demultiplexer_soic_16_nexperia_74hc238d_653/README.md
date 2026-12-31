@@ -7,7 +7,6 @@ Find this part by its short code **`3RB1`** or the three words **actor gun enric
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC238D,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC238D,653 SOIC 16 studio render](data/display_render/render.png) |

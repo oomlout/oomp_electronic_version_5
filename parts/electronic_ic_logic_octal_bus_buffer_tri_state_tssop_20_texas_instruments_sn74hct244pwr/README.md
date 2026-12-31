@@ -7,7 +7,6 @@ Find this part by its short code **`1LU4Z`** or the three words **circle grief s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HCT244PWR TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HCT244PWR TSSOP 20 studio render](data/display_render/render.png) |

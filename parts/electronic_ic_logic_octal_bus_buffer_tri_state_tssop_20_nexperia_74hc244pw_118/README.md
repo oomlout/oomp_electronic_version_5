@@ -7,7 +7,6 @@ Find this part by its short code **`79R1Q`** or the three words **ripple scrap m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC244PW,118 TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC244PW,118 TSSOP 20 studio render](data/display_render/render.png) |

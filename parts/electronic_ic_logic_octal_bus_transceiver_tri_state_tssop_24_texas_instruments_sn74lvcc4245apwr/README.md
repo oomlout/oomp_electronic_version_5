@@ -7,7 +7,6 @@ Find this part by its short code **`4PSG3`** or the three words **jump acoustic 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74LVCC4245APWR TSSOP 24 on the millimetre mat](data/display_render/mat.png) | ![IC SN74LVCC4245APWR TSSOP 24 studio render](data/display_render/render.png) |

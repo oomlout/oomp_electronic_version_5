@@ -7,7 +7,6 @@ Find this part by its short code **`4KPC7`** or the three words **inspire any to
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC LM393DR2G SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC LM393DR2G SOIC 8 studio render](data/display_render/render.png) |

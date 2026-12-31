@@ -7,7 +7,6 @@ Find this part by its short code **`7CKLP`** or the three words **rough sponsor 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HCT08DR SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HCT08DR SOIC 14 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`9QFL4`** or the three words **west spy chimn
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HCT14DR SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HCT14DR SOIC 14 studio render](data/display_render/render.png) |

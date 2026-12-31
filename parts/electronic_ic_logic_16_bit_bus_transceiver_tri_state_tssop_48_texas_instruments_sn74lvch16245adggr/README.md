@@ -7,7 +7,6 @@ Find this part by its short code **`9JXTG`** or the three words **visit stumble 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74LVCH16245ADGGR TSSOP 48 on the millimetre mat](data/display_render/mat.png) | ![IC SN74LVCH16245ADGGR TSSOP 48 studio render](data/display_render/render.png) |

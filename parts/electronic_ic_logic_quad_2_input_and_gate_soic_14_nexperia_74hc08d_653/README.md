@@ -7,7 +7,6 @@ Find this part by its short code **`2C9QJ`** or the three words **desk venture s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC08D,653 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC08D,653 SOIC 14 studio render](data/display_render/render.png) |

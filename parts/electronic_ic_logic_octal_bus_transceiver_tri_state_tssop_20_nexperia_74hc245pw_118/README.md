@@ -7,7 +7,6 @@ Find this part by its short code **`6NVPS`** or the three words **print crater c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC245PW,118 TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC245PW,118 TSSOP 20 studio render](data/display_render/render.png) |

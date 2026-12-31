@@ -7,7 +7,6 @@ Find this part by its short code **`5LHQV`** or the three words **month mouse sn
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74LV123APWR TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC SN74LV123APWR TSSOP 16 studio render](data/display_render/render.png) |

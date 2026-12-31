@@ -7,7 +7,6 @@ Find this part by its short code **`L8CK`** or the three words **audit umbrella 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC174DR SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC174DR SOIC 16 studio render](data/display_render/render.png) |

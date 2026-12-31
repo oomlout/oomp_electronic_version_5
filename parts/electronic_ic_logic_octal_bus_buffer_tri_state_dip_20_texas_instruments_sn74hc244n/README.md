@@ -7,7 +7,6 @@ Find this part by its short code **`6A3RE`** or the three words **path rough pol
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC244N DIP 20 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC244N DIP 20 studio render](data/display_render/render.png) |

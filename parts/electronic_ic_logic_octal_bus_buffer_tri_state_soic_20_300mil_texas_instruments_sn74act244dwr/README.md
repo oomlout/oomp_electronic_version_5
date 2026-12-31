@@ -7,7 +7,6 @@ Find this part by its short code **`588LH`** or the three words **maid before ho
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74ACT244DWR SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74ACT244DWR SOIC 20 300MIL studio render](data/display_render/render.png) |

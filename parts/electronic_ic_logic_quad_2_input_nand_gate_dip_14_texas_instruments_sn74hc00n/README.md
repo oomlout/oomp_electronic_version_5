@@ -7,7 +7,6 @@ Find this part by its short code **`8XR6J`** or the three words **topic learn sp
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC00N DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC00N DIP 14 studio render](data/display_render/render.png) |

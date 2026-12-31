@@ -7,7 +7,6 @@ Find this part by its short code **`1XGVF`** or the three words **cousin pipe sk
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC HEF4021BT,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4021BT,653 SOIC 16 studio render](data/display_render/render.png) |

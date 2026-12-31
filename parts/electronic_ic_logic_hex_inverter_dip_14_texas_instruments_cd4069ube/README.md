@@ -7,7 +7,6 @@ Find this part by its short code **`75API`** or the three words **rescue glove p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4069UBE DIP 14 on the millimetre mat](data/display_render/mat.png) | ![IC CD4069UBE DIP 14 studio render](data/display_render/render.png) |

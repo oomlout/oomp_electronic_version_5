@@ -7,7 +7,6 @@ Find this part by its short code **`XTG5`** or the three words **blossom one hav
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74F373DWR SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74F373DWR SOIC 20 300MIL studio render](data/display_render/render.png) |

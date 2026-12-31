@@ -7,7 +7,6 @@ Find this part by its short code **`81SDG`** or the three words **soft hundred c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC574AD,118 SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC574AD,118 SOIC 20 300MIL studio render](data/display_render/render.png) |

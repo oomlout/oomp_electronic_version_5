@@ -7,7 +7,6 @@ Find this part by its short code **`4DRP7`** or the three words **icon mesh tag*
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74CB3Q3257DBQR SSOP 16 4 4MM on the millimetre mat](data/display_render/mat.png) | ![IC SN74CB3Q3257DBQR SSOP 16 4 4MM studio render](data/display_render/render.png) |

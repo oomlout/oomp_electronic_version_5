@@ -7,7 +7,6 @@ Find this part by its short code **`803WM`** or the three words **snack taste ma
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74ABT162244DGGR TSSOP 48 on the millimetre mat](data/display_render/mat.png) | ![IC SN74ABT162244DGGR TSSOP 48 studio render](data/display_render/render.png) |

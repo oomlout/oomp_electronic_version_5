@@ -7,7 +7,6 @@ Find this part by its short code **`9YF9G`** or the three words **you file clog*
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74LVCH16245ADLR SSOP 48 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74LVCH16245ADLR SSOP 48 300MIL studio render](data/display_render/render.png) |

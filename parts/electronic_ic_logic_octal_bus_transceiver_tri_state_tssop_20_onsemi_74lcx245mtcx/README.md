@@ -7,7 +7,6 @@ Find this part by its short code **`94T6L`** or the three words **tube pupil kid
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LCX245MTCX TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC 74LCX245MTCX TSSOP 20 studio render](data/display_render/render.png) |

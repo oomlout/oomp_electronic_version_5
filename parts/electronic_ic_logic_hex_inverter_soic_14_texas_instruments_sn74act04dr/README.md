@@ -7,7 +7,6 @@ Find this part by its short code **`10BL2`** or the three words **border tag rab
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74ACT04DR SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC SN74ACT04DR SOIC 14 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`325GN`** or the three words **example float 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74ACT244MTCX TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC 74ACT244MTCX TSSOP 20 studio render](data/display_render/render.png) |

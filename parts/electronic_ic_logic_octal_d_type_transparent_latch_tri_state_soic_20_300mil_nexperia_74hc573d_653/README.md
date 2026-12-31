@@ -7,7 +7,6 @@ Find this part by its short code **`8C0A3`** or the three words **stereo person 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC573D,653 SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC 74HC573D,653 SOIC 20 300MIL studio render](data/display_render/render.png) |

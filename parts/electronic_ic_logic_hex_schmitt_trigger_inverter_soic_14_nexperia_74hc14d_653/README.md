@@ -7,7 +7,6 @@ Find this part by its short code **`8QTLZ`** or the three words **then add sligh
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC14D,653 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC14D,653 SOIC 14 studio render](data/display_render/render.png) |

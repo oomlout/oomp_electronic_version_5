@@ -7,7 +7,6 @@ Find this part by its short code **`9K6Z2`** or the three words **vital engine r
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC HEF4069UBT,653 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4069UBT,653 SOIC 14 studio render](data/display_render/render.png) |

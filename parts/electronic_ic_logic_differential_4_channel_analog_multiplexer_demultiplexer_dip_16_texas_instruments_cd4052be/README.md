@@ -7,7 +7,6 @@ Find this part by its short code **`9E6W2`** or the three words **valid brand pa
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4052BE DIP 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD4052BE DIP 16 studio render](data/display_render/render.png) |

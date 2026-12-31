@@ -7,7 +7,6 @@ Find this part by its short code **`61L1D`** or the three words **online current
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HCT245D,653 SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC 74HCT245D,653 SOIC 20 300MIL studio render](data/display_render/render.png) |

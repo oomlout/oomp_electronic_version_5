@@ -7,7 +7,6 @@ Find this part by its short code **`2SDCW`** or the three words **electric pink 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74HC30M96 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC CD74HC30M96 SOIC 14 studio render](data/display_render/render.png) |

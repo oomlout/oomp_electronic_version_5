@@ -7,7 +7,6 @@ Find this part by its short code **`29HSP`** or the three words **deliver carpet
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC2G14GW,125 SOT 363 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC2G14GW,125 SOT 363 studio render](data/display_render/render.png) |

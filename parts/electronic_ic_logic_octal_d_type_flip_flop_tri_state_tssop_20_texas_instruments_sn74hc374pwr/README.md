@@ -7,7 +7,6 @@ Find this part by its short code **`9P2QH`** or the three words **weasel boat gl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC374PWR TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC374PWR TSSOP 20 studio render](data/display_render/render.png) |

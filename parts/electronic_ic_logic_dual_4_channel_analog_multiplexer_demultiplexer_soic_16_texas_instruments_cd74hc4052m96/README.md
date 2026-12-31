@@ -7,7 +7,6 @@ Find this part by its short code **`1DRNN`** or the three words **casino improve
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74HC4052M96 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD74HC4052M96 SOIC 16 studio render](data/display_render/render.png) |

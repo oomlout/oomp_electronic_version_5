@@ -7,7 +7,6 @@ Find this part by its short code **`664G6`** or the three words **owner awake re
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC HEF4027BT,653 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC HEF4027BT,653 SOIC 16 studio render](data/display_render/render.png) |

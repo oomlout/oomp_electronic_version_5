@@ -7,7 +7,6 @@ Find this part by its short code **`621DK`** or the three words **open slim autu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74LVTH16245ADLR SSOP 48 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74LVTH16245ADLR SSOP 48 300MIL studio render](data/display_render/render.png) |

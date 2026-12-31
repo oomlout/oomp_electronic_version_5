@@ -7,7 +7,6 @@ Find this part by its short code **`8FVG0`** or the three words **success pole a
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC4040DR SOIC 16 208MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC4040DR SOIC 16 208MIL studio render](data/display_render/render.png) |

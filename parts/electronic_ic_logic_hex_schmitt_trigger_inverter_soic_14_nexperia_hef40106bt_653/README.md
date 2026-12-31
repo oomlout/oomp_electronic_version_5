@@ -7,7 +7,6 @@ Find this part by its short code **`FPUT`** or the three words **arctic lunch ep
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC HEF40106BT,653 SOIC 14 on the millimetre mat](data/display_render/mat.png) | ![IC HEF40106BT,653 SOIC 14 studio render](data/display_render/render.png) |

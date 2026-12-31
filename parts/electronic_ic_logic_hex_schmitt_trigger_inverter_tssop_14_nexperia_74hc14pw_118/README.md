@@ -7,7 +7,6 @@ Find this part by its short code **`166D1`** or the three words **bulk cup gold*
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HC14PW,118 TSSOP 14 on the millimetre mat](data/display_render/mat.png) | ![IC 74HC14PW,118 TSSOP 14 studio render](data/display_render/render.png) |

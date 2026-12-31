@@ -7,7 +7,6 @@ Find this part by its short code **`6KDHE`** or the three words **portion delive
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74HCT373MTCX TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC 74HCT373MTCX TSSOP 20 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`97EES`** or the three words **typical horror
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC244APW,118 TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC244APW,118 TSSOP 20 studio render](data/display_render/render.png) |

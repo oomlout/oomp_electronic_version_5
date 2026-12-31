@@ -7,7 +7,6 @@ Find this part by its short code **`4I3J1`** or the three words **inflict cream 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74HC541DWR SOIC 20 300MIL on the millimetre mat](data/display_render/mat.png) | ![IC SN74HC541DWR SOIC 20 300MIL studio render](data/display_render/render.png) |

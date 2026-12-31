@@ -7,7 +7,6 @@ Find this part by its short code **`4G64C`** or the three words **improve dawn c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74LVC16244ADGG,118 TSSOP 48 on the millimetre mat](data/display_render/mat.png) | ![IC 74LVC16244ADGG,118 TSSOP 48 studio render](data/display_render/render.png) |

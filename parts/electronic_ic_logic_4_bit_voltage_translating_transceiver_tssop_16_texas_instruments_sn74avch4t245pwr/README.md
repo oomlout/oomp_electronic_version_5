@@ -7,7 +7,6 @@ Find this part by its short code **`7HP1D`** or the three words **scale abandon 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74AVCH4T245PWR TSSOP 16 on the millimetre mat](data/display_render/mat.png) | ![IC SN74AVCH4T245PWR TSSOP 16 studio render](data/display_render/render.png) |

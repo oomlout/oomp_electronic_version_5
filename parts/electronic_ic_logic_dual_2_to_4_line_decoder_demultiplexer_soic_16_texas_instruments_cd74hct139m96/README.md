@@ -7,7 +7,6 @@ Find this part by its short code **`7GWF3`** or the three words **satoshi jump z
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD74HCT139M96 SOIC 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD74HCT139M96 SOIC 16 studio render](data/display_render/render.png) |

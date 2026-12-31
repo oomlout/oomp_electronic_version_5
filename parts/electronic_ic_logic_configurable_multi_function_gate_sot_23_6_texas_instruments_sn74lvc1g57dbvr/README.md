@@ -7,7 +7,6 @@ Find this part by its short code **`76SPF`** or the three words **return update 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SN74LVC1G57DBVR SOT 23 6 on the millimetre mat](data/display_render/mat.png) | ![IC SN74LVC1G57DBVR SOT 23 6 studio render](data/display_render/render.png) |

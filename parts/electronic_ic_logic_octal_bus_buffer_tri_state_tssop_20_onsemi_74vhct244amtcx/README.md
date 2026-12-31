@@ -7,7 +7,6 @@ Find this part by its short code **`7SXYW`** or the three words **siege average 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC 74VHCT244AMTCX TSSOP 20 on the millimetre mat](data/display_render/mat.png) | ![IC 74VHCT244AMTCX TSSOP 20 studio render](data/display_render/render.png) |

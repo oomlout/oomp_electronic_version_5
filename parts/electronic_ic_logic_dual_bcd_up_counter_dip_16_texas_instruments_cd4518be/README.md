@@ -7,7 +7,6 @@ Find this part by its short code **`47TFA`** or the three words **hire pizza sat
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CD4518BE DIP 16 on the millimetre mat](data/display_render/mat.png) | ![IC CD4518BE DIP 16 studio render](data/display_render/render.png) |
