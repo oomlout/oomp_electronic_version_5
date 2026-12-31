@@ -1,3 +1,6 @@
+# Keep the bytes of uploaded ranked guides stable for batch provenance.
+/queue/*/oomp*full.json -text
+
 # These text files are hashed as render inputs. Keep their bytes stable across
 # Windows and Unix checkouts so existing provenance manifests remain valid.
 /queue/project_candidates_2026_12_26/photo_markings.md text eol=lf
@@ -9,6 +12,7 @@
 parts/**/data/kicad/**/*.kicad_mod text eol=lf
 parts/**/data/kicad/*.kicad_sym text eol=lf
 parts/**/data/kicad_models/**/*.step -text
+/source_file/display_render/kicad-10.0.5/**/*.step -text
 parts/**/data/kicad_models/**/*.stp -text
 /kicad_agents/display_render.py text eol=lf
 /kicad_agents/display_render_led_10mm.py text eol=lf
@@ -128,6 +132,9 @@ kicad_agents/component_records/DISPLAY_RENDER_SAMSUNG_0603_BATCH05_EVIDENCE.md t
 /kicad_agents/mat_blender_jst_ph.py -text
 /kicad_agents/mat_blender_wide_connector.py text eol=lf
 /kicad_agents/mat_render_action.py text eol=lf
+/kicad_agents/pinout_*.py text eol=lf
+/kicad_agents/mat_blender.py text eol=lf
+parts/**/data/display_render/pinout.blend binary
 /kicad_agents/mat_package.py text eol=lf
 /kicad_agents/display_render_jst_ph_sm4_2p.py -text
 /kicad_agents/display_render_jst_ph_sm4_2p_queue.py -text

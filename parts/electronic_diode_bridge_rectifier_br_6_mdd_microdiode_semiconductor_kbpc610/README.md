@@ -9,7 +9,6 @@ Find this part by its short code **`2Y16MG`** or the three words **enter token m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode KBPC610 BR-6 on the millimetre mat](data/display_render/mat.png) | ![Diode KBPC610 BR-6 studio render](data/display_render/render.png) |

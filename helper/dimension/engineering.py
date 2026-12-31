@@ -4,6 +4,7 @@ from math import isfinite
 import re
 
 from helper.dimension.a4 import Sheet, DETAIL, fit_scale, ratio
+from helper.dimension import can_envelope
 from helper.label.layout import bip39, md5_6
 
 
@@ -31,6 +32,16 @@ def measures(part):
 
 def size_text(v):
     return f"{v:.2f}" if v == round(v, 2) else f"{v:g}"
+
+
+def _body_limits(d):
+    return (all(0 < d.get("minimum_" + k, 0) <= d.get("maximum_" + k, 0)
+                for k in ("length", "width")) and "maximum_seated_height" in d
+            and "length" not in d and "width" not in d)
+
+
+def has_envelope(part, d):
+    return {"length", "width"} <= d.keys() or can_envelope.supported(part, d) or _body_limits(d)
 
 
 def view(sheet, width, height, title):
@@ -67,7 +78,11 @@ def identification(part):
 
 def _envelope(s, part, d, cx, cy, max_w, max_h):
     """Length runs across the page. Do not imply registration to PCB axes."""
-    l, w, h = d["length"], d["width"], d.get("height")
+    if can_envelope.supported(part, d):
+        return can_envelope.draw(s, part, d, cx, cy-5, max_w, max_h)
+    limited = _body_limits(d)
+    l, w = (d["maximum_length"], d["maximum_width"]) if limited else (d["length"], d["width"])
+    h = d.get("height") or d.get("maximum_seated_height") or d.get("maximum_height")
     round_can = l == w == d.get("diameter")
     axial = part.get("taxonomy_2") == "resistor" and w == d.get("diameter")
     if axial:
@@ -89,19 +104,30 @@ def _envelope(s, part, d, cx, cy, max_w, max_h):
         if terminal and 2*terminal < l and part.get("taxonomy_2") in ("capacitor", "resistor"):
             for x in (left+scale*terminal, right-scale*terminal):
                 s.line(x, top, x, bottom, DETAIL)
-        s.horizontal(left, right, top, top-9, size_text(l))
-        s.vertical(top, bottom, right, right+10, ("Ø" if axial else "") + size_text(w))
+        if limited:
+            # Inner dashed rectangle is the lower body bound, not another feature.
+            a, b = d["minimum_length"]*scale/2, d["minimum_width"]*scale/2
+            mid = (top+bottom)/2
+            s.path(f"M{cx-a:g} {mid-b:g}h{2*a:g}v{2*b:g}h{-2*a:g}Z", 0.23, dash="2 1")
+        s.horizontal(left, right, top, top-9, size_text(l) + (" MAX" if limited else ""))
+        s.vertical(top, bottom, right, right+10, ("Ø" if axial else "") + size_text(w)
+                   + (" MAX" if limited else ""))
     if h and not axial:
         y = bottom+18
         s.rect(left, y, width, h*scale)
         if round_can:
             s.axis(cx, y-3, cx, y+h*scale+3)
-        s.vertical(y, y+h*scale, right, right+10, size_text(h))
+        s.vertical(y, y+h*scale, right, right+10, size_text(h) + ("" if "height" in d else " MAX"))
     return ratio(scale)
 
 
 def _dimensions_table(s, d, x, y, width):
     keys = [k for k in d if k not in ("length", "width", "height")]
+    if _body_limits(d):
+        keys = ["minimum_length", "minimum_width", "maximum_seated_height", "lead_pitch", "row_spacing"]
+        keys = [k for k in keys if k in d]
+    elif "terminal_span_max" in d and "base_length" in d:
+        keys = [k for k in ("diameter", "height", "terminal_span_max", "lead_width", "terminal_gap") if k in d]
     if not keys:
         keys = list(d)
     for i, key in enumerate(keys[:5]):
@@ -110,6 +136,14 @@ def _dimensions_table(s, d, x, y, width):
         s.text(x, row, compact(label, int((width-18)/1.95)), 3.35)
         s.text(x+width, row, size_text(d[key]), 3.6, mono=True, anchor="end")
         s.line(x, row+1.9, x+width, row+1.9, 0.14, "#a2a8ab")
+
+
+def _note(part, d):
+    if _body_limits(d):
+        return "Solid outline at maximum size. Dashed outline at minimum size."
+    if can_envelope.supported(part, d):
+        return "Square base in plan. Terminal span shown at maximum."
+    return part.get("drawing_note")
 
 
 def dimensions(part, land=None):
@@ -124,7 +158,7 @@ def dimensions(part, land=None):
         s.caption(132, 75, "PCB   /   front")
         s.text(204, 75, ratio(pcb_scale), 3.4, mono=True, anchor="end")
         land.draw(s, 168, 99, pcb_scale, False)
-    s.text(6, 128, "Reference only. Check part notes for estimates and limits.", 3.35)
+    s.text(6, 128, _note(part, d) or "Reference only. Check part notes for estimates and limits.", 3.35)
     return view(s, 212, 144, part["id"])
 
 
@@ -187,8 +221,8 @@ def engineering_sheet(part, land, pin_warning=False):
         brand="OOMP Electronics", title=compact(order, 24),
         subtitle=compact(f"{family}    /    {maker}" if maker else family, 46),
         scale=scale, code=md5_6(part), phrase=bip39(part),
-        notes=["Includes estimates. Check part notes for limits." if any("estimat" in k for k in d)
-               else "Reference only. See part notes for estimates and limits.",
+        notes=[_note(part, d) or ("Includes estimates. Check part notes for limits." if any("estimat" in k for k in d)
+               else "Reference only. See part notes for estimates and limits."),
                "Check the supplier drawing before fabrication.",
                "PCB and envelope views have independent orientations." if land else
                "Envelope only. No PCB pattern shown.",

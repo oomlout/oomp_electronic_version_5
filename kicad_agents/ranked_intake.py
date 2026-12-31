@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter, defaultdict
 import csv
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -26,9 +27,60 @@ def batch_folder(root, name):
     return folder
 
 
+def ranked_batches(root, batch=None):
+    """Read registered queues and reject accidental reimports, including across batches."""
+    if batch:
+        folders = [batch_folder(root, batch)]
+    else:
+        folders = sorted({p.parent for p in (root / "queue").glob("*/oomp*full.json")})
+    if not folders:
+        raise ValueError("No ranked guides found in queue/")
+    ranks, sites, batches = {}, {}, {}
+    for folder in folders:
+        if len(list(folder.glob("oomp*full.json"))) != 1:
+            raise ValueError(f"{folder.name}: expected one ranked guide")
+        for name in ("progress.csv", "references.csv"):
+            if not (folder / name).is_file():
+                raise ValueError(f"{folder.name}: missing {name}. Finish registering the batch first.")
+        jobs = load_jobs(folder)
+        for rank, (_, row, placements) in jobs.items():
+            if rank in ranks:
+                raise ValueError(f"Rank {rank} occurs in {ranks[rank]} and {folder.name}")
+            ranks[rank] = folder.name
+            if row["status"] not in ("pending", "research", STATUS, "scene prepared"):
+                raise ValueError(f"{folder.name} rank {rank}: unknown status {row['status']!r}")
+            for audit, _ in placements:
+                site = audit["board"], audit["reference"]
+                if site in sites:
+                    raise ValueError(f"Duplicate placement {site} at ranks {sites[site]} and {rank}")
+                sites[site] = rank
+        if not jobs:
+            raise ValueError(f"{folder.name}: empty guide")
+        batches[folder] = jobs
+    return dict(sorted(batches.items(), key=lambda item: min(item[1])))
+
+
+def check_guide(folder, path):
+    manifest = folder / "ranked_batch.json"
+    if manifest.exists():
+        meta = json.loads(manifest.read_bytes())
+        if (meta.get("version") != 1 or meta.get("batch") != folder.name
+                or meta.get("sha256") != hashlib.sha256(path.read_bytes()).hexdigest()):
+            raise ValueError(f"Check the original upload and manifest for {folder.name}")
+
+
+def progress_row(row, note=""):
+    return dict(rank=row["rank"], component=row["component"], placements=row["placements"],
+                status="research" if note else "pending", order="", catalogue_id="",
+                symbol="", footprint="", model="", policy="", marking="", page="",
+                marking_notes="", board_review=note or row["verify"], assembly="", definition="",
+                datasheet="", sha256="", scene_xyz_mm="")
+
+
 def load_jobs(folder):
     """Join on every board and reference. Equal placement counts can hide swapped rows."""
     guide_path, = folder.glob("oomp*full.json")
+    check_guide(folder, guide_path)
     guide = json.loads(guide_path.read_bytes())
     ledger = read_csv(folder / "progress.csv")
     audit = read_csv(folder / "references.csv")
@@ -187,6 +239,9 @@ def leads(root, terms, step=None):
                     captures.append([meta["heading"], capture.relative_to(root).as_posix()])
     result = dict(exact_recipe_orders=[], related_orders=[], local_leads=sorted(paths)[:10],
                   local_lead_count=len(paths), capture_records=captures[:10])
+    from kicad_agents.evidence_registry import INDEX, find
+    if tokens and (root / INDEX).exists():
+        result["pdf_groups"] = find(root, terms, limit=3)
     templates = []
     for key, recipe in recipes.items():
         order = recipe.get("represented_mpn") or ""
@@ -206,30 +261,32 @@ def leads(root, terms, step=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("rank", type=int, nargs="?", help="Defaults to first pending rank")
-    parser.add_argument("--batch", help="Limit to one queue. Otherwise follow ranks 301–600 then 601–1100.")
+    parser.add_argument("--batch", help="Limit to one queue. Otherwise follow all ranked guides in rank order.")
     parser.add_argument("--summary", action="store_true")
     parser.add_argument("--pads", action="store_true", help="Show every physical pad and net at every site")
     parser.add_argument("--match", action="append", help="Order or family search, repeatable")
     parser.add_argument("--step", help="Exact KiCad STEP filename to look up reviewed examples")
     args = parser.parse_args()
-    batch = args.batch or ("601_1100" if (args.rank or 0) >= 601 else "301_600")
-    folder = batch_folder(ROOT, batch)
-    jobs = load_jobs(folder)
+    try:
+        batches = ranked_batches(ROOT, args.batch)
+    except (KeyError, ValueError, OSError) as exc:
+        parser.error(str(exc))
+    folders = {n: folder for folder, batch in batches.items() for n in batch}
+    jobs = {n: batches[folders[n]][n] for n in sorted(folders)}
     totals = summary(jobs)
-    if (not args.batch and args.rank is None and not args.summary
-            and totals["next_pending"] is None):
-        folder = batch_folder(ROOT, "601_1100")
-        jobs = load_jobs(folder)
-        totals = summary(jobs)
     rank = totals["next_pending"] if args.rank is None else args.rank
     if args.summary or rank is None:
         result = totals
+        if not args.batch:
+            result["batches"] = {f.name: summary(batch) for f, batch in batches.items()}
     else:
         if rank not in jobs:
-            parser.error(f"Rank {rank} is outside {folder.name}")
+            parser.error(f"Rank {rank} was not found in the selected queues")
+        folder = folders[rank]
         result = brief(jobs[rank], folder, args.pads)
-        if args.match or args.step:
-            result["leads_only"] = leads(ROOT, args.match or [], args.step)
+        result["batch"] = folder.name
+    if args.match or args.step:
+        result["leads_only"] = leads(ROOT, args.match or [], args.step)
     print(json.dumps(result, ensure_ascii=False, indent=None if args.pads else 2))
 
 

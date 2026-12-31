@@ -7,7 +7,6 @@ Find this part by its short code **`4VZ4VS`** or the three words **later diagram
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1N4007G DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode 1N4007G DO-41 studio render](data/display_render/render.png) |

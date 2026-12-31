@@ -1,5 +1,9 @@
 # Display models, package markings and studio renders
 
+Show the [tabletop pinout](PINOUT_RENDER.md) first, the mat second and the
+marked studio close-up third. Lead with the mat if the pinout is unavailable. Run the [delivery check](DISPLAY_RENDER_TERRA_RUNBOOK.md#mat-delivery-check)
+after publishing a reviewed bundle.
+
 For connectors, LEDs, diodes, crystals, switches and sensors, start with
 [the backlog agent handoff](DISPLAY_RENDER_BACKLOG_AGENT.md). It includes a
 read-only model probe, six additional tinted LED candidates and exact commands

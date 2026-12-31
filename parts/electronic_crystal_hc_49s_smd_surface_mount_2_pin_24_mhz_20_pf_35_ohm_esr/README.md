@@ -7,7 +7,6 @@ Find this part by its short code **`7UDCER`** or the three words **simple corn m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Crystal 24 MHz 20 pF HC_49S_SMD 2-pin on the millimetre mat](data/display_render/mat.png) | ![Crystal 24 MHz 20 pF HC_49S_SMD 2-pin studio render](data/display_render/render.png) |

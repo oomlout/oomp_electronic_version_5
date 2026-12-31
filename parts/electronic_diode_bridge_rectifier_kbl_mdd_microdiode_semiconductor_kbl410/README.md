@@ -9,7 +9,6 @@ Find this part by its short code **`9OHRCC`** or the three words **way shrug cra
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode KBL410 KBL on the millimetre mat](data/display_render/mat.png) | ![Diode KBL410 KBL studio render](data/display_render/render.png) |

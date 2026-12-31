@@ -10,7 +10,7 @@ import traceback
 def defer_render_action(action):
     # Keep the saved recipe usable by the separate render process.
     return (os.environ.get('_OOMP_DEFER_3D') == '1' and
-            Path(str(action.get('file_python', ''))).name == 'mat_render_action.py')
+            Path(str(action.get('file_python', ''))).name in ('mat_render_action.py', 'pinout_render_action.py'))
 
 
 def _verified_redirect(folder):

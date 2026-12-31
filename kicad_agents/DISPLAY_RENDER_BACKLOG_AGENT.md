@@ -9,8 +9,9 @@ This correction applies to recent backfill renders, not products that already
 had a render before backfill. Resume the category order below after the audit.
 
 Complete the LED pass, then the diode pass, before resuming connectors. Group
-each pass by physical package. Add the measuring-mat main image to newly
-created renders and new intake parts. Use the [Terra goal](DISPLAY_RENDER_TERRA_PROMPT.md)
+each pass by physical package. For new renders and intake parts, show the
+[tabletop pinout](PINOUT_RENDER.md) first where supported, followed by
+the measuring mat and studio close-up. Use the [Terra goal](DISPLAY_RENDER_TERRA_PROMPT.md)
 for queue order and the [mat delivery check](DISPLAY_RENDER_TERRA_RUNBOOK.md#mat-delivery-check)
 for every delivered part.
 

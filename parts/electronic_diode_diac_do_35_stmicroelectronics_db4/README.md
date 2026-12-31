@@ -7,7 +7,6 @@ Find this part by its short code **`3YGJYN`** or the three words **grace foil ri
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode DB4 DO-35 on the millimetre mat](data/display_render/mat.png) | ![Diode DB4 DO-35 studio render](data/display_render/render.png) |

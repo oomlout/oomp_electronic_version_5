@@ -7,7 +7,6 @@ Find this part by its short code **`56BSIN`** or the three words **admit kid bru
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SF36 DO-201AD on the millimetre mat](data/display_render/mat.png) | ![Diode SF36 DO-201AD studio render](data/display_render/render.png) |

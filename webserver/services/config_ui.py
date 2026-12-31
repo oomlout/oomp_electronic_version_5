@@ -79,6 +79,9 @@ DEFAULT_IMAGE_SERVING_CONFIG = {
 
 DEFAULT_UI_CONFIG = {
     "preview_priority": [
+        "data/display_render/pinout.png",
+        "data/display_render/mat.png",
+        "data/display_render/render.png",
         "3dpr.png",
         "3dpr.jpg",
         "3dpr.webp",

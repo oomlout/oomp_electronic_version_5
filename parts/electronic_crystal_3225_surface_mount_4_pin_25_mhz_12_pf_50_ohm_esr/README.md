@@ -7,7 +7,6 @@ Find this part by its short code **`45ONTD`** or the three words **hedgehog liar
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Crystal 25 MHz 12 pF 3225 4-pin on the millimetre mat](data/display_render/mat.png) | ![Crystal 25 MHz 12 pF 3225 4-pin studio render](data/display_render/render.png) |

@@ -202,6 +202,7 @@ def composite_sources_valid(manifest, recipe, studio):
 def apply_extras(extras_dict, recipes_override=None):
     from kicad_agents.display_render_studio import studio_for_recipe
     from kicad_agents.mat_render_action import current
+    from kicad_agents.pinout_render_action import current as pinout_current
     recipes = json.loads((ROOT / 'source_file/display_render/recipes.json').read_text(encoding='utf-8'))
     if recipes_override:
         recipes.update(recipes_override)
@@ -281,6 +282,9 @@ def apply_extras(extras_dict, recipes_override=None):
             'model_source': recipe['model']['source_url'],
             'license': recipe['model']['license'],
         }
+        if pinout_current(folder):
+            extras_dict[part_id]['display_render'].update(
+                pinout_image='data/display_render/pinout.png', pinout_preview='data/display_render/pinout_preview.webp')
         if current(folder):
             extras_dict[part_id]['display_render'].update(
                 mat_image='data/display_render/mat.png', mat_preview='data/display_render/mat_preview.webp')

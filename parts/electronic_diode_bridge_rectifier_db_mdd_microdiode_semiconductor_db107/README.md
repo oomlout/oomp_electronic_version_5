@@ -7,7 +7,6 @@ Find this part by its short code **`11H11Y`** or the three words **boy hill grai
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode DB107 DB on the millimetre mat](data/display_render/mat.png) | ![Diode DB107 DB studio render](data/display_render/render.png) |

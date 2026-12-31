@@ -7,7 +7,6 @@ Find this part by its short code **`7FTJFE`** or the three words **salt false so
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode HER303 DO-201AD on the millimetre mat](data/display_render/mat.png) | ![Diode HER303 DO-201AD studio render](data/display_render/render.png) |

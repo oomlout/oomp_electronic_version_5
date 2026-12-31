@@ -7,7 +7,6 @@ Find this part by its short code **`88DLAR`** or the three words **spray wait ma
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode HER204 DO-15 on the millimetre mat](data/display_render/mat.png) | ![Diode HER204 DO-15 studio render](data/display_render/render.png) |

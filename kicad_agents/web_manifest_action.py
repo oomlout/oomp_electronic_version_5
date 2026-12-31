@@ -309,6 +309,14 @@ def build_web_manifest(details: dict) -> dict:
             files_for_primary = files
     else:
         files_for_primary = files
+    pinout = 'data/display_render/pinout_preview.webp'
+    if any(item['path'] == pinout for item in files_for_primary):
+        if not __package__:
+            import sys
+            sys.path.insert(0, str(REPOSITORY_ROOT))
+        from kicad_agents.pinout_render_action import current as pinout_current
+        if not pinout_current(part_directory / 'data/display_render'):
+            files_for_primary = [item for item in files_for_primary if item['path'] != pinout]
     part_id = str(working.get("id") or working.get("name") or part_directory.name)
     part_kind = "project" if working.get("taxonomy_1") == "oomp" and working.get("taxonomy_2") == "project" else "navigation" if working.get("taxonomy_1") == "navigation" else "component"
     taxonomy = _taxonomy(working)

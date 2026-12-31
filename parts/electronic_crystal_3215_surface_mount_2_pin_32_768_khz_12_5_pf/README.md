@@ -7,7 +7,6 @@ Find this part by its short code **`927D4H`** or the three words **trial stone a
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Crystal 32.768 kHz 12.5 pF 3215 2-pin on the millimetre mat](data/display_render/mat.png) | ![Crystal 32.768 kHz 12.5 pF 3215 2-pin studio render](data/display_render/render.png) |

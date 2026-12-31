@@ -9,7 +9,6 @@ Find this part by its short code **`1I6FNH`** or the three words **charge mounta
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode KBU808 KBU on the millimetre mat](data/display_render/mat.png) | ![Diode KBU808 KBU studio render](data/display_render/render.png) |

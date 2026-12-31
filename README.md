@@ -61,13 +61,17 @@ Start with the [most used parts needing work](report/part_priorities.md) or filt
 
 Run `python action_make_all.py` in the repository’s Python environment. It builds the components, packages the combined KiCad libraries once, refreshes catalogue navigation and regenerates the helper documentation. Dedicated [studio renders](kicad_agents/DISPLAY_RENDER_AGENT.md) remain a separate workflow.
 
-**Build without 3D and sync to GitHub.** Double-click [action_make_all_no_render.bat](action_make_all_no_render.bat). It keeps labels, engineering drawings, 2D KiCad previews, part pages and shared indexes. It leaves existing render files in place and skips Blender, OpenSCAD and KiCad 3D exports. Source models can still be collected. Run [action_render_missing.bat](action_render_missing.bat) separately to queue supported missing studio and mat views in `queue/gpu_renders/`. A regular Make All can rebuild deferred KiCad 3D previews.
+**Build without 3D and sync to GitHub.** Double-click [action_make_all_no_render.bat](action_make_all_no_render.bat). It keeps labels, engineering drawings, 2D KiCad previews, part pages and shared indexes. It leaves existing render files in place and skips Blender, OpenSCAD and KiCad 3D exports. Source models can still be collected. Run [action_render_missing.bat](action_render_missing.bat) separately to queue missing studio, mat and supported [tabletop pinout](kicad_agents/PINOUT_RENDER.md) views in `queue/gpu_renders/`. A regular Make All can rebuild deferred KiCad 3D previews.
 
 The no-render launcher calls [action_commit_in_stages.ps1](action_commit_in_stages.ps1) every **250 completed parts**, including parts that completed with a CAD review. The last sync includes the remainder, navigation, shared KiCad libraries, updated helper documentation and drawing coverage. It pushes the current branch to `origin`, including any unpushed commits. Checkpoints select generated files for completed parts, including `parts_source/<id>/working.yaml`. Existing unstaged edits to those outputs can be included. Unrelated staged files stay staged. A sync failure stops the run.
 
 For a local build without Git operations, run `action_make_all_no_render.bat --sync-every 0`. Single-part runs such as `action_make_all_no_render.bat --part electronic_resistor_0603_10000_ohm` also stay local.
 
 **Rendering on a second PC.** Run [action_render_missing.bat](action_render_missing.bat) from the clone on that PC. It runs `git pull --ff-only --no-autostash` on the current branch before scanning, including for `--dry-run`. If the update fails, the launcher stops before starting any jobs. An extracted folder without `.git` uses its local files. Only changes pushed to the upstream branch reach the other PC.
+
+Part pages and web previews show the tabletop pinout first, the measuring mat second and the studio close-up third. When a pinout is unavailable, the mat leads.
+
+The catalogue queue scans all catalogue recipes, including published parts with missing or outdated pinouts. See `review.json` in the run folder for recipes that need a renderer or source review. It reuses valid studio and mat pairs and stages the results in `queue/gpu_renders/` for review. Both launchers report the available render devices and prefer GPU rendering. Blender uses the CPU if it cannot find a compatible GPU. Some specialist studio renderers only support CPU rendering.
 
 Use `action_render_missing.bat --preflight --limit 1` to test Python dependencies, Blender and one queued part without rendering. Run it without arguments to process the backlog. The [six-part launcher](action_render_run.bat) runs a fixed snapshot. Both launchers check their own Python environments and retry incomplete installs. See the [render PC setup guide](queue/project_candidates_2026_12_26/FASTER_PC_README.md).
 
@@ -121,9 +125,9 @@ These occupy taxonomy levels 3, 4, 5, 14 and 15. Levels 6–13 stay empty. The p
 [mcu]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/README.md
 [cap]: parts/electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej/README.md
 [res]: parts/electronic_resistor_1206_10000_ohm/README.md
-[mcu-photo]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/data/display_render/preview.webp
-[cap-photo]: parts/electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej/data/display_render/preview.webp
-[res-photo]: parts/electronic_resistor_1206_10000_ohm/data/display_render/preview.webp
+[mcu-photo]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/data/display_render/pinout_preview.webp
+[cap-photo]: parts/electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej/data/display_render/mat_preview.webp
+[res-photo]: parts/electronic_resistor_1206_10000_ohm/data/display_render/mat_preview.webp
 [pins]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/README.md#pins
 [cad]: parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au/data/kicad/README.md
 [polarity]: parts/electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej/README.md#pins

@@ -54,7 +54,8 @@ def inspect_part(directory, sourced):
     def present(*paths):
         return "present" if any(p.is_file() for p in paths) else "missing"
 
-    row = dict(id=directory.name, source="intake" if sourced else "legacy", built=built,
+    legacy_sheet = str(manifest.get("definition", "")).startswith("parts_source/")
+    row = dict(id=directory.name, source="intake" if sourced and not legacy_sheet else "legacy", built=built,
                cad=status, identification=view("identification", "part_id"),
                pins=view("pins", "square_pins"), placement=view("placement", "assembly"),
                pad_map=view("pad_map", "assembly_pins"), dimensions=view("dimensions", "dimensioned"),

@@ -45,6 +45,8 @@ TITLES = {
     "data/drawings/pads": "KiCad footprint coordinates in mm",
     "data/drawings/contact_sheet": "Engineering drawing contact sheet",
     "data/drawings/manifest": "Drawing sources and limitations",
+    "data/display_render/pinout": "Pinout and scale reference",
+    "data/display_render/pinout_manifest": "Pinout sources and scene settings",
     "data/display_render/mat": "Measuring-mat render",
     "data/display_render/mat_manifest": "Measuring-mat render settings",
     "data/display_render/render": "Studio render",
@@ -106,8 +108,9 @@ def _row_details(stem, files):
             title = "KiCad symbol, " + path.name.removeprefix("kicad_symbol_").replace("_square", " (square view)").replace("_", " ")
         return (2, stem), title, ""
 
-    if stem in {"data/display_render/mat", "data/display_render/render"}:
-        return (0, stem), title, ""
+    views = ("data/display_render/pinout", "data/display_render/mat", "data/display_render/render")
+    if stem in views:
+        return (0, views.index(stem)), title, ""
     if stem.startswith(("data/display_render/", "data/model_3d")):
         return (3, stem), title, ""
     return (4, stem), title, ""
@@ -133,8 +136,8 @@ def file_table(paths):
         if name.endswith("_300.png"):
             stem = stem.removesuffix("_300")
             previews[stem] = name
-        elif name == "data/display_render/mat_preview.webp":
-            stem = "data/display_render/mat"
+        elif name in ("data/display_render/mat_preview.webp", "data/display_render/pinout_preview.webp"):
+            stem = stem.removesuffix("_preview")
             previews[stem] = name
         elif name == "data/display_render/preview.webp":
             stem = "data/display_render/render"

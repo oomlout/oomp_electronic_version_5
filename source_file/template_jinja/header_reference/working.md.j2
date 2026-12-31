@@ -18,9 +18,16 @@ Long single-row 2.54 mm breakaway header with equal 6.25 mm exposed pins on both
 Straight single-row 2.54 mm breakaway header. This reference model uses a 2.54 mm square insulator, 0.64 mm square contacts, 6.1 mm mating ends and 3 mm tails.
 {% endif %}
 
-{% if p.display_render is defined and p.display_render %}
-{% set mat = p.mat_render_file | default(p.display_render.mat_image | default('')) %}
-{% if mat %}
+{% if p.display_render is defined and p.display_render -%}
+{% set pinout = p.pinout_render_file | default(p.display_render.pinout_image | default('')) -%}
+{% if pinout -%}
+![{{ p.name_short }} pinout and scale reference]({{ pinout }})
+
+[Blender scene](data/display_render/pinout.blend) · [Pin labels and scale](data/display_render/pinout_manifest.json)
+{% endif %}
+
+{% set mat = p.mat_render_file | default(p.display_render.mat_image | default('')) -%}
+{% if mat -%}
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![{{ p.name_short }} on the millimetre mat]({{ mat }}) | ![{{ p.name_short }} studio render]({{ p.display_render.image }}) |

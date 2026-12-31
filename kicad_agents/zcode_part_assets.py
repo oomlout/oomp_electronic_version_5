@@ -171,7 +171,7 @@ def existing_render(previous, directory):
           or not (directory / 'data/display_render/render.png').is_file()):
         return {'status': 'deferred'}
     result = result.copy()
-    for key in ('mat_image', 'mat_preview'):
+    for key in ('mat_image', 'mat_preview', 'pinout_image', 'pinout_preview'):
         if result.get(key) and not (directory / result[key]).is_file():
             result.pop(key)
     return result
@@ -195,6 +195,10 @@ def render_intake_with_mat(working, report, directory):
         from kicad_agents.mat_render_action import build as render_mat
         render_mat(directory)
         result['mat_image'] = 'data/display_render/mat.png'
+        from kicad_agents.pinout_render_action import build as render_pinout
+        if (data / 'kicad').is_dir() and render_pinout(directory):
+            result['pinout_image'] = 'data/display_render/pinout.png'
+            result['pinout_preview'] = 'data/display_render/pinout_preview.webp'
     if result['status'] == 'placeholder':
         from kicad_agents.intake_mat_render import build as render_intake_mat
         render_intake_mat(directory, working)

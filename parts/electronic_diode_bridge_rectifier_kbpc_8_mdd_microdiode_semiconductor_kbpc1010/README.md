@@ -9,7 +9,6 @@ Find this part by its short code **`5ZSXAA`** or the three words **often badge p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode KBPC1010 KBPC-8 on the millimetre mat](data/display_render/mat.png) | ![Diode KBPC1010 KBPC-8 studio render](data/display_render/render.png) |

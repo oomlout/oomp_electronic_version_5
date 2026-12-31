@@ -7,7 +7,6 @@ Find this part by its short code **`5H1OPN`** or the three words **middle dinner
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1N5401 DO-201AD on the millimetre mat](data/display_render/mat.png) | ![Diode 1N5401 DO-201AD studio render](data/display_render/render.png) |

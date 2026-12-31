@@ -21,6 +21,10 @@ JST_PH_BLENDER_SCRIPT = Path(__file__).with_name('mat_blender_jst_ph.py')
 WIDE_CONNECTOR_BLENDER_SCRIPT = Path(__file__).with_name('mat_blender_wide_connector.py')
 PACKAGE_SCRIPT = Path(__file__).with_name('mat_package.py')
 OUTPUTS = ('mat.png', 'mat_preview.webp')
+# Device selection leaves the scene, framing and material inputs unchanged.
+PREVIOUS_DEVICE_ACTION = '00f9228f4140595affbef6dd3e09d2b225c99bf6cb5e36b58fffc744e97046f4'
+# Before accepting mat_blender.py with either checkout line ending.
+PREVIOUS_EOL_ACTION = '16c67348fdd32ea79e07db7b9d2cf3ca00bd579f5c40aee753cfffc9f4edb096'
 PREVIOUS_ACTION = 'cca7b88b3832fd13bc55fd6885ba7a5f6d42b99ecafee41122520bb924880922'
 PREVIOUS_SELECTION_ACTION = 'f763f166578f867030e76c2e3276e11b7741f7c9a6be128cb0116599ecc769b8'
 PREVIOUS_CLEARANCE_ACTION = 'db5d0e8929249a261b8bc8d6a79e9c21beeba8635387dc895c8ae9374bc49e67'
@@ -47,6 +51,13 @@ IDC_BOX_HEADER_MODEL = 'kicad_agents/display_model_idc_box_header.py'
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def matches_text_hash(path, recorded):
+    """Compare the live text with manifests from LF and CRLF checkouts."""
+    content = path.read_bytes().replace(b'\r\n', b'\n')
+    return any(hashlib.sha256(data).hexdigest() == recorded
+               for data in (content, content.replace(b'\n', b'\r\n')))
 
 
 def footprint_extent(folder):
@@ -96,6 +107,14 @@ def current(folder):
         manifest = json.loads(path.read_bytes())
         expected = inputs(folder)
         recorded = manifest['inputs']
+        if not isinstance(recorded, dict):
+            return False
+        if recorded.get('mat_render_action.py') in (PREVIOUS_EOL_ACTION, PREVIOUS_DEVICE_ACTION):
+            expected['mat_render_action.py'] = recorded['mat_render_action.py']
+        for source in (BLENDER_SCRIPT, folder / 'manifest.json'):
+            old = recorded.get(source.name)
+            if old != expected[source.name] and matches_text_hash(source, old):
+                expected[source.name] = old
         if recorded != expected:
             studio = json.loads((folder / 'manifest.json').read_bytes())
             if (not studio.get('model', {}).get('adapter_sha256') and
@@ -175,6 +194,7 @@ def build(directory):
                         'kicad_agents.mat_package', str(directory), str(scratch)], cwd=ROOT, check=True)
         renderer = renderer_for(folder)
         subprocess.run([blender_path(), '-b', str(SCENE), '--python-exit-code', '1',
+                        '-P', str(Path(__file__).with_name('render_device.py')),
                         '-P', str(renderer), '--', str(scratch), str(pixels)], check=True)
         with Image.open(scratch / 'mat.png') as image:
             if image.size != (pixels, pixels):

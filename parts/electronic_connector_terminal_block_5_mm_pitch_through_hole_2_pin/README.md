@@ -9,7 +9,6 @@ Find this part by its short code **`7O963F`** or the three words **seven forget 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector Terminal Block WJ127-5.0-02P-14-00A on the millimetre mat](data/display_render/mat.png) | ![Connector Terminal Block WJ127-5.0-02P-14-00A studio render](data/display_render/render.png) |

@@ -6,6 +6,35 @@ with `git pull --ff-only --no-autostash` before setup and stop if the update fai
 The six-part ZIP below contains a fixed snapshot. Without a `.git` folder the
 launcher skips the pull, even when extracted inside another repository.
 
+The catalogue queue also builds a [tabletop pinout](../../kicad_agents/PINOUT_RENDER.md)
+when it can match the reviewed package to the symbol and machine footprint.
+Keep the PNG, WebP, packed Blender scene and pinout manifest with the studio
+and mat files when returning results. The fixed ZIP retains its original scripts.
+
+The catalogue scan includes older recipes outside the recent intake list.
+It records unsupported studio adapters and missing or changed marking
+evidence in `review.json` and excludes those jobs from the automatic queue.
+The worker checks source hashes again before rendering. For TSSOP-14,
+the checkout includes the unchanged [KiCad 10.0.5 STEP file](https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/10.0.5/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step)
+under `source_file/display_render/kicad-10.0.5/` (© 2025 KiCad, CC BY-SA 4.0
+with the KiCad library exception). Only recipes matching its hash use it.
+
+Show the pinout first on part pages and web previews, followed by the mat
+and studio view. Lead with the mat if a pinout is unavailable. For published
+parts with a verified studio and mat pair, the worker stages copies of those files
+and generates the missing or outdated pinout in `queue/gpu_renders/`.
+It leaves `parts/` unchanged. See the `pinout` group in `discovery.json`
+under the printed `C:\oomp_render\run-*` directory. New parts and damaged
+bundles take priority over these additions. Already current results are reused.
+
+Sync the generator scripts and device helper with the checkout. A Make All
+checkpoint that selects only generated part outputs does not transfer new
+Python files. Both updated launchers report the standard studio backend and
+the Cycles device during preflight and at startup. Blender tries OptiX,
+CUDA, HIP, oneAPI and Metal, then reports a CPU fallback if none is available.
+This affects only the worker process. Standard Mitsuba studios use CUDA when
+available. Legacy CPU-only adapters and geometry preparation still use CPU.
+
 ## Check the render PC
 
 Install 64-bit Python 3.12 with the Windows `py` launcher, Blender 5.3 and
@@ -18,7 +47,8 @@ repository in PowerShell. Neither command renders images.
 | Six fixed parts | `.\action_render_run.bat --preflight` | `tmp\intake_render_env` under the checkout |
 
 Run the same launcher without arguments to render. The catalogue's `--dry-run`
-only lists work and skips dependency checks. Both launchers in the updated
+lists work without rendering or installing packages. If Pillow or PyYAML is
+missing from the system Python, run preflight first to prepare the isolated environment. Both launchers in the updated
 checkout test imports and retry interrupted installs from
 [`requirements-intake-render.txt`](../../requirements-intake-render.txt).
 If setup fails, check the first pip error and internet access, then rerun.

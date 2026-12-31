@@ -9,7 +9,6 @@ Find this part by its short code **`68DL0M`** or the three words **panic tower c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode W06 DIP-4 on the millimetre mat](data/display_render/mat.png) | ![Diode W06 DIP-4 studio render](data/display_render/render.png) |

@@ -15,8 +15,8 @@ procurement identity, footprints, compatibility links, or component population.
 The [current Terra goal](DISPLAY_RENDER_TERRA_PROMPT.md) covers LEDs, then
 diodes, then connectors, then the remaining backlog. It uses repeatable batches
 of up to five exact IDs. The 0603 resistor examples below illustrate individual
-review stages. Each newly created render includes the approved measuring-mat main
-image. Skip products that already have a render; do not add a mat to them.
+review stages. Show the tabletop pinout first where supported, followed by
+the measuring mat and studio close-up. Skip products that already have a render.
 
 Do not change the shared studio or renderer during this routine batch. These are
 shared inputs and changing them makes other renders stale. Report an implementation
@@ -112,12 +112,13 @@ isolates the housing or pins without inspecting the geometry. Compare its bounds
 final image, and investigate if the rendering setup or script has changed.
 
 For a newly created backfill render, start from its validated studio bundle.
-Build the mat and refresh that part's catalogue page
+Build the mat and [tabletop pinout](PINOUT_RENDER.md), then refresh that part's catalogue page
 with normal repository Python from the checkout root. In PowerShell, set
 `$id` to the exact catalogue ID and run each step after the previous one succeeds.
 
 ```powershell
 python -m kicad_agents.mat_render_action --part $id
+python -m kicad_agents.pinout_render_action --part $id
 ```
 
 Open `parts/<id>/data/display_render/mat.png` and `mat_preview.webp`. Compare
@@ -128,7 +129,11 @@ part on that grid. Lay radial LEDs on their sides. Use the approved scene and
 its size-dependent camera framing. Small bridge rectifiers and 2.54 mm
 right-angle headers use the tighter crop that shows the package and ruler.
 Use the 120 mm grid when a long housing needs the extended mat for clearance.
-After visual review, refresh the metadata, README and web manifest.
+Inspect the pin names, numbering direction, polarity, marking and scale object in
+`pinout.png` and check the crop of `pinout_preview.webp`. Verify that the
+short link contains six characters after `oom.lt/`, the four words match the
+catalogue, and the reference length is visible on the object. Record the reason
+for a skipped layout. After visual review, refresh the metadata, README and web manifest.
 
 ```powershell
 python -m kicad_agents.publish_display_render $id
@@ -142,18 +147,27 @@ from pathlib import Path
 import re
 import sys
 import yaml
+import json
 from kicad_agents.mat_render_action import current
+from kicad_agents.pinout_render_action import complete as pinout_complete
 
 part = Path("parts") / sys.argv[1]
 folder = part / "data/display_render"
 assert current(folder), "Stale mat inputs or artifacts"
 readme = (part / "README.md").read_text(encoding="utf-8")
-first = re.search(r"!\[[^\]]*\]\(([^)]+)\)", readme)
-assert first and first[1] == "data/display_render/mat.png", "README main image"
-assert "](data/display_render/render.png)" in readme, "Missing plain studio link"
+images = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", readme)
 web = yaml.safe_load((part / "web.yaml").read_bytes())
-assert web["primary_assets"][0]["path"] == "data/display_render/mat_preview.webp", "Web main image"
-print("Verified mat delivery for", part.name)
+recipe = json.loads((folder / "manifest.json").read_bytes())["recipe"]
+assert pinout_complete(folder, recipe), "Missing or stale pinout"
+views = ["mat.png", "render.png"]
+previews = ["mat_preview.webp", "preview.webp"]
+if (folder / "pinout_manifest.json").is_file():
+    views.insert(0, "pinout.png")
+    previews.insert(0, "pinout_preview.webp")
+    assert "](data/display_render/pinout.blend)" in readme
+assert images[:len(views)] == ["data/display_render/" + name for name in views]
+assert [row["path"] for row in web["primary_assets"][:len(previews)]] == ["data/display_render/" + name for name in previews]
+print("Verified catalogue views for", part.name)
 '@ | python - $id
 ```
 

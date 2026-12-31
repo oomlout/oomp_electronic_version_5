@@ -35,6 +35,12 @@ def render_component(directory, working, template_name):
             from .mat_render_action import current
         else:
             from mat_render_action import current
+        if not __package__:
+            import sys
+            sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from kicad_agents.pinout_render_action import current as pinout_current
+        part["pinout_render_file"] = ("data/display_render/pinout.png"
+                                      if pinout_current(directory / "data/display_render") else "")
         part["mat_render_file"] = "data/display_render/mat.png" if current(directory / "data/display_render") else ""
     if part.get("intake_render", {}).get("mat_image"):
         if not __package__:

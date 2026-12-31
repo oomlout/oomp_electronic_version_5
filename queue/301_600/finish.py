@@ -11,6 +11,7 @@ import yaml
 
 from check_scenes import HERE, RECIPES, ROOT, REUSED, catalogue_record, marking_evidence
 from progress import indexes, placement_notes, replace_file
+from kicad_agents.ranked_work import registration
 
 
 def check_listing(folder, meta, recipe):
@@ -99,7 +100,7 @@ def append_recipe(raw, key, recipe):
     return updated
 
 
-def finish(requests, record=False, step_draft=None, drawing_id=None, reviewed_listing=False, variants=()):
+def finish(requests, record=False, step_draft=None, drawing_id=None, reviewed_listing=False, variants=(), worker=None):
     if variants and (len(requests) != 1 or reviewed_listing or step_draft):
         raise ValueError("Review variants for one PDF-backed rank at a time")
     extra_orders = {}
@@ -184,10 +185,7 @@ def finish(requests, record=False, step_draft=None, drawing_id=None, reviewed_li
     if not record:
         print("Dry run. Selected entries checked. No queue or recipe writes.")
         return
-    lock = HERE / "finish.lock"
-    with lock.open("x") as stream:
-        stream.write(str(os.getpid()))
-    try:
+    with registration(ROOT, HERE, proposed, worker):
         for path, before in snapshot.items():
             if path.read_bytes() != before:
                 raise RuntimeError(f"{path} changed during validation. Retry with a single writer.")
@@ -202,14 +200,13 @@ def finish(requests, record=False, step_draft=None, drawing_id=None, reviewed_li
         for path, data in outputs.items():
             replace_file(path, data)
         print("Recorded", counts)
-    finally:
-        lock.unlink()
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--part", nargs=2, action="append", required=True, metavar=("RANK", "MPN"))
     parser.add_argument("--record", action="store_true", help="Record after all checks succeed")
+    parser.add_argument("--worker", help="Owner of a submitted research claim")
     draft = parser.add_mutually_exclusive_group()
     draft.add_argument("--step-draft", type=Path, help="One reviewed simple IC STEP recipe in YAML")
     draft.add_argument("--drawing-id", help="Check a registered drawing studio adapter by exact ID")
@@ -219,4 +216,4 @@ if __name__ == "__main__":
                         metavar=("SUFFIX", "MPN", "DRAWING_ID"),
                         help="Manually reviewed additional drawing for the same PDF-backed rank")
     args = parser.parse_args()
-    finish(args.part, args.record, args.step_draft, args.drawing_id, args.reviewed_listing, args.variant)
+    finish(args.part, args.record, args.step_draft, args.drawing_id, args.reviewed_listing, args.variant, args.worker)

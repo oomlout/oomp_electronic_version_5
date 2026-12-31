@@ -9,7 +9,6 @@ Find this part by its short code **`9N617S`** or the three words **warm demise t
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode KBL406 KBL on the millimetre mat](data/display_render/mat.png) | ![Diode KBL406 KBL studio render](data/display_render/render.png) |

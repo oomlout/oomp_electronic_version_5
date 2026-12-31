@@ -7,7 +7,6 @@ Find this part by its short code **`7I95PU`** or the three words **scatter confi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Crystal 12 MHz 20 pF 3225 4-pin on the millimetre mat](data/display_render/mat.png) | ![Crystal 12 MHz 20 pF 3225 4-pin studio render](data/display_render/render.png) |

@@ -266,24 +266,21 @@ def _is_previewable_file(file: dict[str, Any]) -> bool:
 def _build_preview_items(
     files: list[dict[str, Any]],
     preview_file: str | None,
+    preview_priority: list[str] | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, int]]:
     preview_candidates = [file for file in files if _is_previewable_file(file)]
     if not preview_candidates:
         return [], {}
 
-    ordered_candidates = list(preview_candidates)
+    # Keep the selected cover first and follow it with explicitly ranked
+    # paths. Other images and documents retain their original file order.
+    ranks = {path: i for i, path in enumerate(preview_priority or []) if "/" in path}
     if preview_file:
-        preview_match = next(
-            (file for file in preview_candidates if file["relative_path"] == preview_file),
-            None,
-        )
-        if preview_match is not None:
-            ordered_candidates = [preview_match]
-            ordered_candidates.extend(
-                file
-                for file in preview_candidates
-                if file["relative_path"] != preview_file
-            )
+        ranks[preview_file] = -1
+    ordered_candidates = sorted(
+        preview_candidates,
+        key=lambda file: ranks.get(file["relative_path"], len(preview_priority or [])),
+    )
 
     items = []
     index_by_relative_path: dict[str, int] = {}
@@ -408,7 +405,7 @@ def populate_part_assets(
         for index, file in enumerate(image_files)
     }
     preview_file = _pick_preview_file(files, preview_priority)
-    preview_items, preview_index_by_relative_path = _build_preview_items(files, preview_file)
+    preview_items, preview_index_by_relative_path = _build_preview_items(files, preview_file, preview_priority)
     part.update(
         {
             "files": files,

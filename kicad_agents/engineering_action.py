@@ -15,6 +15,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from helper.dimension import engineering as draw
+from helper.dimension import reviewed
 from helper.dimension.land_pattern import LandPattern
 from kicad_agents.contact_sheet import build_contact_sheet
 from kicad_agents.kicad_render_action import find_inkscape, run_command, write_changed
@@ -82,7 +83,7 @@ def prepare(part, footprint=None, status="missing"):
         elif "pins" not in views or land.numbers != {str(p["number"]) for p in pins.values()}:
             gaps["pinout"] = "PCB numbers and documented pins differ. Keep the views separate."
     d = draw.measures(part)
-    if {"length", "width"} <= d.keys():
+    if draw.has_envelope(part, d):
         views["dimensions"] = draw.dimensions(part, land)
         views["a4"] = draw.engineering_sheet(part, land, "pinout" in gaps)
     else:
@@ -120,8 +121,14 @@ def build(directory, force=False):
                      Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
     if part.setdefault("id", directory.name) != directory.name:
         raise ValueError("Part ID does not match folder")
-    if not part.get("zcode_part_source"):
-        raise ValueError("Use the dedicated legacy drawing action for this part")
+    definition = part.get("zcode_part_source")
+    if not definition:
+        review = reviewed.reviewed_dimensions(part)
+        if not review:
+            raise ValueError("Use the dedicated legacy drawing action for this part")
+        # Never inherit generated fallback dimensions from a classic record.
+        part = dict(part, dimensions_mm=review["dimensions_mm"], drawing_note=review["note"])
+        definition = f"parts_source/{directory.name}/working.yaml"
     assets, units, source, status = sources(directory, part)
     variant = next((k for k in ("machine_solder", "hand_solder") if k in assets), None)
     views, gaps, coordinates = prepare(part, assets.get(variant), status)
@@ -160,9 +167,12 @@ def build(directory, force=False):
                 and (target/name).is_file() and digest((target/name).read_bytes()) == sha):
             (target/name).unlink()
     manifest = dict(id=directory.name, inputs=signature, views=list(views), footprint=variant,
-                    definition=part["zcode_part_source"], cad_manifest_sha256=source if assets else None,
+                    definition=definition, cad_manifest_sha256=source if assets else None,
                     cad_status=status, symbols=[p.name for p in units], gaps=gaps, outputs=outputs,
                     reference="dimensions_mm and KiCad front view have independent axes. See drawing_handoff in working.yaml for estimates and assembly restrictions. Pad centres use the footprint origin, +X right, +Y down. Pad and drill sizes precede rotation.")
+    if not part.get("zcode_part_source"):
+        manifest.update(dimension_source=reviewed.SOURCE, reference=review["reference"] + " " + review["note"]
+                        + " PCB and body axes are independent. Pad centres use KiCad +X right, +Y down.")
     write_changed(path, json.dumps(manifest, indent=2, sort_keys=True)+"\n")
     return manifest
 

@@ -7,7 +7,6 @@ Find this part by its short code **`DVA8TW`** or the three words **antenna wonde
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1N5404 DO-201AD on the millimetre mat](data/display_render/mat.png) | ![Diode 1N5404 DO-201AD studio render](data/display_render/render.png) |

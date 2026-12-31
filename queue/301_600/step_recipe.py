@@ -6,6 +6,7 @@ import re
 import yaml
 
 from check_scenes import ROOT, catalogue_record
+from kicad_agents.marking_rules import cfr25_bands, mm3z_code
 
 
 def reviewed_model(draft, footprint):
@@ -68,26 +69,6 @@ def reviewed_model(draft, footprint):
     return model
 
 
-def cfr25_bands(part):
-    """Yageo CFR-25JB-52, V.3 pp. 2–3, 14. Whole ohms from 10 to 10M."""
-    value = part["electrical"]["resistance_ohm"]
-    if type(value) is not int or not 10 <= value <= 10_000_000:
-        raise ValueError("Check CFR-25 resistance")
-    exponent = len(str(value)) - 2
-    digits, rest = divmod(value, 10**exponent)
-    unit, suffix = ((1_000_000, "M") if value >= 1_000_000 else
-                    (1000, "K") if value >= 1000 else (1, "R"))
-    order = f"CFR-25JB-52-{value // unit}{suffix}"
-    if (rest or value % unit or part["manufacturer"] != "YAGEO"
-            or part["part_number_manufacturer"] != order
-            or part["taxonomy_4"] != f"{value}_ohm"
-            or part["electrical"]["tolerance_percent"] != 5
-            or part["electrical"]["rated_power_w"] != .25):
-        raise ValueError("Check CFR-25 order, power, resistance and tolerance")
-    colours = "black brown red orange yellow green blue violet grey white".split()
-    return [colours[digits // 10], colours[digits % 10], colours[exponent], "gold"]
-
-
 def cus08f30_recipe(draft, recipes):
     """Reuse the USC body and cathode stripe with the CUS08F30 print and lands."""
     key = draft["id"]
@@ -132,7 +113,7 @@ def mm3z_recipe(draft, recipes):
     digest = sha256((ROOT / pdf).read_bytes()).hexdigest()
     order = part["part_number_manufacturer"]
     # Reviewed rows in MM3Z2V4T1/D Rev. 15, p. 3. Never infer the code from voltage.
-    code = {"MM3Z12VT1G": "0N", "MM3Z5V6T1G": "0C"}.get(order)
+    code = mm3z_code(part, digest)
     if (not code or part["manufacturer"] != "onsemi"
             or key != "electronic_diode_zener_sod_323_onsemi_" + order.lower()
             or draft.get("template") != template or draft["page"] != 3

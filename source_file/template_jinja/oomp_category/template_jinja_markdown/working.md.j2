@@ -12,9 +12,16 @@ Find this part by its short code **`{{ p.md5_6_alpha_upper }}`** or the three wo
 > **Package review required before layout or assembly.** {{ p.package_warning }}
 
 {% endif -%}
-{% if p.display_render is defined and p.display_render %}
-{% set mat = p.mat_render_file | default(p.display_render.mat_image | default('')) %}
-{% if mat %}
+{% if p.display_render is defined and p.display_render -%}
+{% set pinout = p.pinout_render_file | default(p.display_render.pinout_image | default('')) -%}
+{% if pinout -%}
+![{{ p.name_short }} pinout and scale reference]({{ pinout }})
+
+[Blender scene](data/display_render/pinout.blend) · [Pin labels and scale](data/display_render/pinout_manifest.json)
+{% endif %}
+
+{% set mat = p.mat_render_file | default(p.display_render.mat_image | default('')) -%}
+{% if mat -%}
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![{{ p.name_short }} on the millimetre mat]({{ mat }}) | ![{{ p.name_short }} studio render]({{ p.display_render.image }}) |

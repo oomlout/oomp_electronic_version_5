@@ -1161,3 +1161,17 @@ Run summary: {"stage": "action_regenerate_all", "run": "C:\\gh\\oomp_electronic_
 Run summary: {"stage": "action_regenerate_all", "run": "C:\\gh\\oomp_electronic_version_5\\logs\\action_make_all\\2026-12-31_13-55-41_689218.log", "log": "C:\\gh\\oomp_electronic_version_5\\logs\\action_make_all\\2026-12-31_13-55-41_689218.log", "totals": {"completed": 1, "failed": 0, "aliases": 0, "reviews": 0, "skipped": 0, "warnings": 0}, "failed": [], "retry_ids": [], "verified_aliases": [], "reviews": [], "skipped": [], "warnings": []}
 
 Run summary: {"stage": "action_regenerate_all", "run": "C:\\gh\\oomp_electronic_version_5\\logs\\action_make_all\\2026-12-31_13-56-13_690877.log", "log": "C:\\gh\\oomp_electronic_version_5\\logs\\action_make_all\\2026-12-31_13-56-13_690877.log", "totals": {"completed": 1, "failed": 0, "aliases": 0, "reviews": 0, "skipped": 0, "warnings": 0}, "failed": [], "retry_ids": [], "verified_aliases": [], "reviews": [], "skipped": [], "warnings": []}
+[2026-12-31T18:40:13.035941+00:00] kicad_render_action
+Error type: RuntimeError
+Error message: kicad-cli plotted no footprint for variant 'machine_solder'.
+Traceback:
+Traceback (most recent call last):
+  File "C:\gh\oomp_electronic_version_5\kicad_agents\kicad_render_action.py", line 797, in main
+    build(json.loads(arguments.kwargs))
+  File "C:\gh\oomp_electronic_version_5\kicad_agents\kicad_render_action.py", line 734, in build
+    footprint_svg = render_footprint(
+                    ^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_version_5\kicad_agents\kicad_render_action.py", line 247, in render_footprint
+    raise RuntimeError(
+RuntimeError: kicad-cli plotted no footprint for variant 'machine_solder'.
+

@@ -7,7 +7,6 @@ Find this part by its short code **`494YEM`** or the three words **home click ro
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode ES2JB SMB on the millimetre mat](data/display_render/mat.png) | ![Diode ES2JB SMB studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`JOX0OK`** or the three words **asthma cheese
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode DB107S DBS on the millimetre mat](data/display_render/mat.png) | ![Diode DB107S DBS studio render](data/display_render/render.png) |

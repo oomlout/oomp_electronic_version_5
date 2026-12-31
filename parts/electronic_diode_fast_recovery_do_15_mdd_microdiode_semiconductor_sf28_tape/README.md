@@ -7,7 +7,6 @@ Find this part by its short code **`9XDQVQ`** or the three words **wrist grit va
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SF28 Tape DO-15 on the millimetre mat](data/display_render/mat.png) | ![Diode SF28 Tape DO-15 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`1P1AFA`** or the three words **clock owner w
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector USB-C TYPE-C-31-M-12 on the millimetre mat](data/display_render/mat.png) | ![Connector USB-C TYPE-C-31-M-12 studio render](data/display_render/render.png) |

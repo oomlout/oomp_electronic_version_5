@@ -7,7 +7,6 @@ Find this part by its short code **`3Q61MI`** or the three words **garbage camp 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1N4001 DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode 1N4001 DO-41 studio render](data/display_render/render.png) |

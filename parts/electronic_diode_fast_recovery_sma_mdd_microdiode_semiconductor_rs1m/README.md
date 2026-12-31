@@ -7,7 +7,6 @@ Find this part by its short code **`7PQLIE`** or the three words **shield song m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode RS1M (SMTonly) SMA on the millimetre mat](data/display_render/mat.png) | ![Diode RS1M (SMTonly) SMA studio render](data/display_render/render.png) |

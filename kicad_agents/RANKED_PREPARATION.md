@@ -1,5 +1,7 @@
 # Preparing ranked project parts
 
+Follow [ingestion tools](INGESTION_TOOLS.md) to import the next full JSON, claim parallel research, find local PDFs, prepare a family draft and check drawing inputs. One coordinator records reviewed decisions. For assigned ranks append `--worker NAME` to the final recording command after submission.
+
 Prepare the inputs for [automatic engineering drawings](ENGINEERING_DRAWINGS.md) without running the drawing action. Use physical length, width and known height in `dimensions_mm`, complete pin numbers and names, and verified KiCad selections. Put estimates, package limits and the mounting face in `drawing_handoff`. Leave unavailable measurements absent. The new views do not require `diagram_evidence`.
 
 Use this path when the assignment asks for catalogue and display preparation without renders. Work from the electronics repository root in UTF-8 PowerShell. Use one writer. Leave the project checkout, publication, library packaging and image generation alone. A prepared scene is a candidate for later rendering. Board substitution and visual approval require separate reviews.
@@ -8,18 +10,20 @@ Use this path when the assignment asks for catalogue and display preparation wit
 
 ## Start or resume
 
-See the [board reference review](../queue/board_references.md) for the 24 older holds. A `catalogue reference` has a local definition and an approximate display model. Its source board measurements, rejected alternatives and unresolved questions stay in `research.json` and the evidence folder. The per-batch `board_parts.json` maps catalogue IDs to designators. These rows count separately from prepared orders and retain their assembly holds. Use `--pads` for the per-board electrical connections. Never put an inferred manufacturer code into the order ledger.
+See the [board reference reviews](../queue/reference_review/README.md) for unresolved interfaces. A `catalogue reference` has a local definition and an approximate display model. Its source board measurements, rejected alternatives and unresolved questions stay in `research.json` and the evidence folder. The per-batch `board_parts.json` maps catalogue IDs to designators. These rows count separately from prepared orders and retain their assembly holds. Use `--pads` for the per-board electrical connections. Never put an inferred manufacturer code into the order ledger.
 
 When exact evidence arrives, keep the original review under the rank's evidence folder. Remove that rank from both `board_parts.json` and `research.json` together, rebuild progress, then follow the usual order checks and recording steps. Keep the reference definition available for old links. Confirm the new placement coverage against the review, particularly for multi-colour and stacked assemblies.
 
-Continue through 301–600 before [601–1100](../queue/601_1100/README.md). The no-argument intake command advances when the first queue has no pending ranks. The summary defaults to 301–600. For the new queue use `--batch 601_1100` for the summary and every evidence command, and `queue/601_1100/run.py finish` for registration.
+Start with the combined summary. It discovers each `queue/<batch>/oomp*full.json` with its progress and placement ledgers. The reader checks for repeated ranks and repeated board/designator pairs across queues before picking the lowest pending rank. If registration is incomplete, repair the named ledger before resuming. Keep unrelated uploads outside these ranked folders.
+
+Use `--batch 601_1100` to inspect one batch in isolation. This skips cross-batch comparisons. Queues created by `kicad_agents.ranked_batch` include a launcher and a checksum of the original upload.
 
 ```powershell
 python -B -X utf8 -m kicad_agents.ranked_intake --summary
 python -B -X utf8 -m kicad_agents.ranked_intake
 ```
 
-The second command picks the first pending rank. A rank on research hold keeps its place. Supply a rank to reopen it. The tool checks each board and reference against the saved intake and placement audit. It reads the previous checks, so a changed project checkout still needs its own source audit. Add `--batch next_300` for the previous queue. The reader expects the same guide, progress and references format in future batches.
+The second command picks the first pending rank. A rank on research hold keeps its place. Supply a rank to reopen it. The tool checks each board and reference against the saved intake and placement audit. It reads the previous checks, so a changed project checkout still needs its own source audit. The brief includes the batch name. A null `next_pending` means the queue has no untouched requests. Look separately at research, board references and publication. You can still use `--match` or `--step` when every rank has a decision.
 
 ```powershell
 python -B -X utf8 -m kicad_agents.ranked_intake 565 --pads --match PDS560-13
@@ -49,12 +53,12 @@ Check Downloads for the actual PDF, including any numbered copy. Verify the orde
 
 If tab export or the browser asset bundle times out, return to the manufacturer's visible document list. Identify the exact datasheet row and its single PDF link. In the in-app browser, use the link locator's `downloadMedia({timeout: 120000})` and keep its returned path and the link's full URL. For rank 580 the MCP4728 Data Sheet row saved DS22187E this way. Check Downloads before retrying. Validate the local PDF, page count, document number and order before importing. A viewer URL, an HTML response or an empty download is insufficient.
 
-Set `$rank`, `$order`, `$listing`, `$pdfUrl` and `$download` from the assignment and observed browser result. Use the physical PDF page index starting at 1. The tools need PyMuPDF, PyYAML and Pillow. For ranks 1–99 use the three-digit evidence reference.
+Set `$batch` to the batch name from the brief. Set `$rank`, `$order`, `$listing`, `$pdfUrl` and `$download` from the assignment and observed browser result. Use the physical PDF page index starting at 1. The tools need PyMuPDF, PyYAML and Pillow. For ranks 1–99 use the three-digit evidence reference.
 
 ```powershell
-python -B -X utf8 -m kicad_agents.ranked_evidence $rank pdf $download --order $order --listing $listing --url $pdfUrl
+python -B -X utf8 -m kicad_agents.ranked_evidence --batch $batch $rank pdf $download --order $order --listing $listing --url $pdfUrl
 if ($LASTEXITCODE) { throw 'Check the downloaded document' }
-$sheet = "tmp/301_600/$rank/datsheet.pdf"
+$sheet = "tmp/$batch/$rank/datsheet.pdf"
 python -B -X utf8 -m kicad_agents.cad_research inspect $sheet --find marking --find ordering
 ```
 
@@ -65,8 +69,8 @@ For earlier project candidates, `--reuse` also accepts the original `config/zcod
 Capture original photos with the browser where possible. The photo command writes to the queue evidence folder. Use a distinct role for a conflicting board image. Add `--screenshot` only for a screenshot and give the page URL in that case.
 
 ```powershell
-python -B -X utf8 -m kicad_agents.ranked_evidence $rank photo $imageFile --url $imageUrl --role photo
-python -B -X utf8 -m kicad_agents.ranked_evidence $rank photo $boardPhoto --url $boardUrl --role reference
+python -B -X utf8 -m kicad_agents.ranked_evidence --batch $batch $rank photo $imageFile --url $imageUrl --role photo
+python -B -X utf8 -m kicad_agents.ranked_evidence --batch $batch $rank photo $boardPhoto --url $boardUrl --role reference
 ```
 
 ### 4UCON member drawings
@@ -84,7 +88,7 @@ Follow the single-file schema. Include the full manufacturer order code, package
 Use the create-only `zcode_part_details.py add` command for a new definition. With the printed ID in `$id`, attach the inspected drawing. It checks the order and both URLs before copying the catalogue's deliberately spelled `datsheet.pdf` and the queue's `datasheet.json`. A retry accepts identical bytes and refuses replacements. If an evidence file differs, inspect it and reconcile the records separately.
 
 ```powershell
-python -B -X utf8 -m kicad_agents.ranked_evidence $rank attach $id
+python -B -X utf8 -m kicad_agents.ranked_evidence --batch $batch $rank attach $id
 if ($LASTEXITCODE) { throw 'Check the capture and definition' }
 python -B -X utf8 action_generate.py --exact --check --filter $id
 if ($LASTEXITCODE) { throw 'Fix the exact definition before proceeding' }
@@ -104,13 +108,21 @@ For simple ICs with a standard KiCad STEP, use [the SO8 example](../queue/301_60
 python -B -X utf8 queue/301_600/finish.py --part 564 'PCT2075D,118' --step-draft queue/301_600/example_so8.yaml
 ```
 
-For a new entry, copy the example to `tmp/301_600/<rank>/step.yaml`. Replace every field. Use an existing reviewed template ID and independently verify its STEP path, pin count, pitch, lead form, index and package drawing. Check the model bounds in millimetres along X, Y and Z. For the supported upright SO packages these are span across leads, body length and height. The tool discards template scale and marking. Only a documented height adjustment is supported. Use the manual path for custom adapters, auxiliary marking regions, rotated models, special finishes and unusual lead geometry.
+For a new entry, copy the example to `tmp/<batch>/<rank>/step.yaml`. Replace every field. Use an existing reviewed template ID and independently verify its STEP path, pin count, pitch, lead form, index and package drawing. Check the model bounds in millimetres along X, Y and Z. For the supported upright SO packages these are span across leads, body length and height. The tool discards template scale and marking. Only a documented height adjustment is supported. Use the manual path for custom adapters, auxiliary marking regions, rotated models, special finishes and unusual lead geometry.
 
 Enter fixed lettering only, quoted as text. Record the evidence rule in the part definition and the physical page in the draft. Specify measured placement and rotation relative to pin one. Exclude dates, serials, tracking and lot characters. For an illustration with no text use `marking: {policy: unmarked_illustration, text: ""}` and explain the evidence or uncertainty. Blank artwork does not prove a physically unmarked package.
 
 ```powershell
-$draft = "tmp/301_600/$rank/step.yaml"
-python -B -X utf8 queue/301_600/finish.py --part $rank $order --step-draft $draft
+$draft = "tmp/$batch/$rank/step.yaml"
+switch ($batch) {
+    '301_600'  { python -B -X utf8 queue/301_600/finish.py --part $rank $order --step-draft $draft }
+    '601_1100' { python -B -X utf8 queue/601_1100/run.py finish --part $rank $order --step-draft $draft }
+    default    {
+        if (!(Test-Path "queue/$batch/ranked_batch.json")) { throw "Check the registration instructions for $batch" }
+        python -B -X utf8 "queue/$batch/run.py" finish --part $rank $order --step-draft $draft
+    }
+}
+if ($LASTEXITCODE) { throw 'Resolve the dry check before recording' }
 ```
 
 Inspect the result and original evidence. When satisfied, run the same command with `--record`. It checks the proposed recipe in isolation before adding it to the registry, recording the rank and refreshing the indexes. An interrupted write can leave a valid recipe ahead of the ledger. Rerun the same draft unchanged. Conflicting recipes stop the operation. The preview checks selected evidence only. Recording checks the full evidence indexes.
@@ -138,6 +150,31 @@ For already registered recipes omit `--step-draft`. Repeat `--part` to check sev
 Use the manual review path for a single exact order. See [Adafruit 2765](../queue/601_1100/evidence/620/listing.json). Save the product listing and its linked drawing with the in-app browser as separate captures. Use the photo importer with roles `product` and `pinout` and the respective URLs. Inspect the actual saved pixels. If a full-page capture of a standalone image is blank, recapture the visible viewport. The importer rejects nearly uniform screenshots. Retain the photos and cite the diagram in `datasheet_note`. Keep the PDF URL absent, the page null and any missing mechanical details explicit. Check all pad coordinates and holes against the source boards. Record assumptions and any fit hold in the handoff.
 
 After reviewing a custom drawing with the listing studio adapter, pass `--reviewed-listing` together with `--drawing-id` on both the dry check and the recording. This requires a matching `listing.json`, the local listing and diagram JPEGs and their capture metadata. It applies only to a plain top with no literal marking. The normal PDF checks apply when this flag is absent.
+
+## Verify the handoff
+
+Run these from the electronics root. They print JSON and do not write reports, generate images or update Git. Use the fast first command at a handoff. Use the second after registration or a build. The final example lists the first five IDs and their ranks from a reported group.
+
+```powershell
+python -B -X utf8 -m kicad_agents.ranked_status
+python -B -X utf8 -m kicad_agents.ranked_status --evidence --publication
+python -B -X utf8 -m kicad_agents.ranked_status --publication --show a4_review --limit 5
+```
+
+Count a placement once per board and designator. A rank can cover multiple variants, and several ranks can reuse one part. Report rank counts, placements and distinct catalogue IDs separately. Groups can overlap. A successful command means the audit ran. Read its groups before declaring the work complete.
+
+| Finding | What to do |
+| --- | --- |
+| `reused_id` | Keep one part and the separate placement reviews. |
+| `same_order_multiple_ids` | Compare maker, full suffix, package and finish before adding another part. Equal codes alone do not justify a merge. |
+| `board_reference` | Keep the assembly hold. Never fill a missing order or footprint from a visual match. |
+| `listing_only` | Check the saved listing, photographs and limitations. The recorded hash covers the definition. A PDF is not expected. |
+| `missing_source`, `source_hash_changed`, `missing_receipt`, `receipt_review` | Reconcile the local evidence, order and physical page before reuse. Preserve the old receipt. The original next_300 queue uses its own receipt conventions and [source checks](../queue/next_300/check_sources.py). |
+| `pdf_not_published` | Check the queue evidence, source owner and reviewed shared sheet before downloading anything. A saved PDF may still be absent from the generated page. |
+| `not_built`, missing files or `a4_review` | Check the source dimensions and drawing manifest gaps. Only rebuild affected parts when authorised. Missing dimensions may be deliberate. |
+| `navigation_missing`, `package_missing` or missing packaged CAD | Wait for the active build to finish its shared stages. Rerun the check before scheduling a single refresh. Do not start another full build during ingestion. |
+
+The publication check compares local outputs, navigation links and KiCad manifest membership. It skips renders. It cannot establish image quality, mechanical fit, board compatibility, GitHub publication or the freshness of files already present.
 
 ## What to report
 

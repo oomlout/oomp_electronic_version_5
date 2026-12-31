@@ -14,6 +14,7 @@ import shutil
 import subprocess
 import tempfile
 
+from kicad_agents import pinout_render_action as pinout
 from kicad_agents.required_render_adapter import adapter_provenance_valid, required_adapter
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -384,7 +385,7 @@ def validate_standard_bundle(part_id, recipe, folder):
 
 
 def _validate_bundle(part_id, recipe, folder, *, specialist):
-    """Check recipe, evidence, source, geometry, both views and hashes."""
+    """Check recipe, evidence, source, geometry, available views and hashes."""
     from kicad_agents.display_render import locate_model
     from kicad_agents.display_render_studio import studio_for_recipe
     from kicad_agents.mat_render_action import current
@@ -440,6 +441,8 @@ def _validate_bundle(part_id, recipe, folder, *, specialist):
     if manifest.get('reused_image') or manifest.get('composite'):
         raise ValueError('This dispatch requires independently rendered studio views')
     validate_images(folder, manifest, recipe)
+    if not pinout.complete(folder, recipe):
+        raise ValueError('Pinout view is absent or stale')
     if not current(folder):
         raise ValueError('Measuring-mat view is absent or stale')
     from PIL import Image
@@ -453,18 +456,19 @@ def _validate_bundle(part_id, recipe, folder, *, specialist):
 
 
 def install_bundle(staged, destination, validate):
-    """Replace just the six generated artifacts; roll back on any failure."""
+    """Replace just the generated artifacts; roll back on any failure."""
     staged, destination = Path(staged), Path(destination)
     validate(staged)
+    files = ARTIFACTS + (pinout.ARTIFACTS if (staged / pinout.MANIFEST).is_file() else ())
     destination.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='.specialist-backup-', dir=destination.parent) as tmp:
         backup = Path(tmp)
-        for name in ARTIFACTS:
+        for name in files:
             if (destination / name).exists():
                 shutil.copy2(destination / name, backup / name)
         installed = []
         try:
-            for name in ARTIFACTS:
+            for name in files:
                 # Copy to the destination volume first so replacement is atomic.
                 intermediate = backup / ('new-' + name)
                 shutil.copy2(staged / name, intermediate)
@@ -510,4 +514,5 @@ def dispatch(part_id, recipe, destination, python):
         if digest(source) != expected_hash:
             raise ValueError('Specialist adapter changed while rendering')
         subprocess.run([str(python), '-c', 'from kicad_agents.mat_render_action import build; import sys; build(sys.argv[1])', str(part_dir)], cwd=ROOT, check=True, timeout=1800)
+        pinout.build(part_dir)
         install_bundle(staging, destination, validate)

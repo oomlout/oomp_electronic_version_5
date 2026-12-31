@@ -7,7 +7,6 @@ Find this part by its short code **`1MVXHR`** or the three words **clarify gentl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector Terminal Block 19936 on the millimetre mat](data/display_render/mat.png) | ![Connector Terminal Block 19936 studio render](data/display_render/render.png) |

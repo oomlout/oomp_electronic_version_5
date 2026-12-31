@@ -2,6 +2,8 @@
 
 ## Build and inspect
 
+Before building a ranked definition use [the drawing input check](INGESTION_TOOLS.md#make-and-review-one-definition) to review the envelope, pins, mounting information and candidate KiCad selections.
+
 Run from the repository root with the normal KiCad and Inkscape tools installed.
 
 1. Edit the source definition under `config/zcode_part_details/<id>/working.yaml`. Check the exact manufacturer order, pin numbering, drawing page, units, tolerances and mounting face. Keep the source PDF with the definition.

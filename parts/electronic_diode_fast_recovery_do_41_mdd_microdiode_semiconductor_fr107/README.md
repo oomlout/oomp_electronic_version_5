@@ -7,7 +7,6 @@ Find this part by its short code **`5YAE8D`** or the three words **obtain illega
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode FR107 DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode FR107 DO-41 studio render](data/display_render/render.png) |

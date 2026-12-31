@@ -4,16 +4,23 @@ from hashlib import sha256
 from importlib import import_module
 import json
 import os
+import re
 from pathlib import Path
 import sys
 
 import yaml
 
 HERE = Path(__file__).resolve().parent
-if os.environ.get("OOMP_RANKED_BATCH") == "601_1100":
-    HERE = HERE.parent / "601_1100"
+batch = os.environ.get("OOMP_RANKED_BATCH", HERE.name)
+if batch not in ("301_600", "601_1100") and not (
+        re.fullmatch(r"[1-9][0-9]*_[1-9][0-9]*", batch)
+        and (HERE.parent / batch / "ranked_batch.json").is_file()):
+    raise ValueError(f"Unsupported ranked writer batch {batch!r}. Check the batch launcher.")
+HERE = HERE.parent / batch
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT))
+from kicad_agents.ranked_intake import check_guide
+check_guide(HERE, HERE / f"oomp_{batch}_full.json")
 RECIPES = ROOT / "source_file/display_render/recipes.json"
 PARTS = {int(rank): variants for rank, variants in json.loads((HERE / 'orders.json').read_bytes()).items()}
 

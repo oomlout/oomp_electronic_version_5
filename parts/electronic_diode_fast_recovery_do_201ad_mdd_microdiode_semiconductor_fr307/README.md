@@ -7,7 +7,6 @@ Find this part by its short code **`9OVNRN`** or the three words **weapon when y
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode FR307 DO-201AD on the millimetre mat](data/display_render/mat.png) | ![Diode FR307 DO-201AD studio render](data/display_render/render.png) |

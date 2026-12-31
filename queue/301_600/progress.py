@@ -11,6 +11,7 @@ import yaml
 
 from check_scenes import HERE, ROOT, PARTS, RECIPES, variants, REUSED, catalogue_record, marking_evidence
 from kicad_agents.ranked_references import STATUS, mappings, reference_fields
+from kicad_agents.ranked_intake import progress_row
 
 
 def placement_notes(folder, ref, key, part):
@@ -48,11 +49,7 @@ def records(registry=PARTS, recipes=None):
         if row["rank"] != i or counts[i] != row["placements"]:
             raise ValueError(f"Rank or reference count mismatch at {i}")
         note = notes.get(str(i), "")
-        result = dict(rank=i, component=row["component"], placements=counts[i],
-                      status="research" if note else "pending", order="", catalogue_id="",
-                      symbol="", footprint="", model="", policy="", marking="", page="",
-                      marking_notes="", board_review=note or row["verify"], assembly="", definition="",
-                      datasheet="", sha256="", scene_xyz_mm="")
+        result = progress_row(row, note)
         if str(i) in board_parts:
             result.update(reference_fields(ROOT, row, board_parts[str(i)]))
         if i in registry:
@@ -205,7 +202,10 @@ def replace_file(path, data):
 
 
 if __name__ == "__main__":
-    outputs, counts = indexes()
-    for path, data in outputs.items():
-        replace_file(path, data)
+    from kicad_agents.ranked_work import writer_lock
+    with writer_lock(ROOT):
+        current = json.loads((HERE / "orders.json").read_bytes())
+        outputs, counts = indexes({int(key): v for key, v in current.items()})
+        for path, data in outputs.items():
+            replace_file(path, data)
     print(counts)

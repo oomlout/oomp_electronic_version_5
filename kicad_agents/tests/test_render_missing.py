@@ -50,6 +50,36 @@ class MissingRenders(unittest.TestCase):
         self.assertEqual(groups["pending"], ["electronic_new", self.key, "electronic_variant"])
         self.assertEqual(groups["no_recipe"], ["electronic_draft"])
 
+    def test_older_catalogue_parts_and_repairs_are_discovered(self):
+        key = "electronic_older"
+        record = self.root / "parts_source" / key / "working.yaml"
+        record.parent.mkdir(parents=True)
+        record.touch()
+        self.recipe["package"] = "bga_144"
+        recipes = {key: self.recipe, self.key: self.recipe}
+        published = self.root / "parts" / self.key / runner.DISPLAY
+        self.bundle(published)
+        groups = runner.discover(self.root, recipes)
+        self.assertEqual(groups["pending"], [key])
+        self.assertEqual(groups["published"], [self.key])
+        (published / "mat.png").unlink()
+        self.assertEqual(runner.discover(self.root, recipes)["refresh"], [self.key])
+        self.assertTrue((published / "render.png").is_file())
+
+    def test_discovery_defers_unknown_renderer_and_changed_evidence(self):
+        bad = dict(self.recipe, marking={"evidence": {"file": "record.md", "sha256": "stale"}})
+        drawing = dict(self.recipe, model={"relative_path": "kicad_agents/display_model_unknown.py"})
+        recipes = {"missing": drawing, "bad": bad, "ok": self.recipe}
+        groups = {"pending": ["missing", "ok"], "refresh": ["bad"], "pinout": []}
+        (self.root / "record.md").write_text("changed")
+        with patch.object(runner, "ROOT", self.root):
+            review = runner.filter_jobs(groups, recipes)
+        self.assertEqual(groups["pending"], ["ok"])
+        self.assertEqual(groups["refresh"], [])
+        self.assertEqual(groups["review"], ["bad", "missing"])
+        self.assertIn("Source hash mismatch", review["bad"])
+        self.assertIn("no registered renderer", review["missing"])
+
     def test_skips_completed_detects_damage_stale_and_protects_published(self):
         def status(recipe):
             return next(name for name, ids in runner.discover(self.root, {self.key: recipe}).items() if ids)
@@ -65,6 +95,43 @@ class MissingRenders(unittest.TestCase):
         published.mkdir(parents=True)
         (published / "render.png").touch()
         self.assertEqual(status(self.recipe), "published")
+
+    def test_only_matching_archived_step_is_selected(self):
+        archive = self.root / "source_file/display_render/kicad-10.0.5"
+        archive.mkdir(parents=True)
+        step = archive / "test.step"
+        step.write_bytes(b"reviewed")
+        self.recipe["model"]["sha256"] = runner.digest(step)
+        proof = self.root / "record.md"
+        proof.write_text("evidence")
+        self.recipe["marking"] = {"evidence": {"file": proof.name, "sha256": runner.digest(proof)}}
+        with patch.object(runner, "ROOT", self.root), patch("kicad_agents.display_render.locate_model") as locate:
+            self.assertEqual(runner.check_inputs(self.key, self.recipe), archive)
+            locate.assert_not_called()
+            step.write_bytes(b"changed")
+            locate.return_value = step
+            with self.assertRaisesRegex(ValueError, "Source hash mismatch"):
+                runner.check_inputs(self.key, self.recipe)
+            locate.assert_called_once_with(step.name)
+
+    def test_registered_drawing_without_separate_queue_must_match_recipe(self):
+        source = self.root / "kicad_agents/model.py"
+        source.parent.mkdir()
+        source.write_bytes(b"reviewed")
+        relative = source.relative_to(self.root).as_posix()
+        model = {"relative_path": relative, "sha256": runner.digest(source), "studio_bridge_sha256": "bridge"}
+        proof = {"file": relative, "sha256": runner.digest(source)}
+        recipe = dict(self.recipe, model=model, marking={"evidence": proof})
+        with (patch.object(runner, "ROOT", self.root),
+              patch.dict(runner._REVIEWED_LED_RENDERERS, {self.key: "display_render_test"}),
+              patch("importlib.import_module") as load):
+            load.return_value.PART = self.key
+            load.return_value.recipe.return_value = recipe
+            runner.check_inputs(self.key, recipe)
+            load.assert_called_once_with("kicad_agents.display_render_test")
+            load.return_value.recipe.return_value = {}
+            with self.assertRaisesRegex(ValueError, "Registered drawing differs"):
+                runner.check_inputs(self.key, recipe)
 
     def test_install_only_generated_outputs_and_restore_if_move_fails(self):
         staged, backup = self.root / "stage", self.root / "previous"

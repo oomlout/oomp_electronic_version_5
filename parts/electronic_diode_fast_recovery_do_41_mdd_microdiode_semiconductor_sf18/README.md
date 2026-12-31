@@ -7,7 +7,6 @@ Find this part by its short code **`67BNSQ`** or the three words **page town con
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode SF18 DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode SF18 DO-41 studio render](data/display_render/render.png) |

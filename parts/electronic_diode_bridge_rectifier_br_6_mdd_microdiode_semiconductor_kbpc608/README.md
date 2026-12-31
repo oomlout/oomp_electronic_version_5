@@ -9,7 +9,6 @@ Find this part by its short code **`3SER2G`** or the three words **genre tornado
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode KBPC608 BR-6 on the millimetre mat](data/display_render/mat.png) | ![Diode KBPC608 BR-6 studio render](data/display_render/render.png) |

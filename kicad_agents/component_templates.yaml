@@ -1,0 +1,33 @@
+# Example IDs are for inspection only. No ratings, dimensions or print are inherited.
+resistor:
+  family: resistor
+  packages: ['0402', '0603', '0805', '1206']
+  symbol: Device:R_Small
+  pins: [Terminal 1, Terminal 2]
+  review: [resistance, tolerance, power, temperature coefficient, marking threshold]
+  example: electronic_resistor_0603_0_012_ohm
+axial:
+  family: resistor
+  packages: [quarter_watt_through_hole]
+  symbol: Device:R_Small
+  pins: [Terminal 1, Terminal 2]
+  review: [power, tolerance, lead diameter, formed pitch, body diameter, band sequence]
+  example: electronic_resistor_quarter_watt_through_hole_2000000_ohm_yageo_cfr_25jb_52_2m
+mlcc:
+  family: capacitor
+  packages: ['0402', '0603', '0805', '1206']
+  symbol: Device:C
+  pins: [Terminal 1, Terminal 2]
+  review: [capacitance, tolerance, dielectric, rated voltage, maximum height, termination]
+  example: electronic_capacitor_0402_15_pico_farad_yageo_cc0402jrnpo9bn150
+ic:
+  family: ic
+  review: [function and subtype, order suffix, pin 1, exposed pad, pitch, recommended lands, fixed print]
+  example: electronic_ic_sensor_temperature_digital_soic_8_nxp_pct2075d_118
+zener:
+  family: diode
+  packages: [sod_323]
+  pins: [K, A]
+  symbol: Device:D_Zener
+  review: [zener voltage, test current, power, cathode, recommended lands, package code and dot]
+  example: electronic_diode_zener_sod_323_onsemi_mm3z12vt1g

@@ -11,6 +11,7 @@ import working_oomp_metadata
 import working_drawer_labels
 from shared_datasheets import reviewed_sheet
 from component_taxonomy import package_token, validate_ic_taxonomy
+from helper.dimension.reviewed import reviewed_dimensions
 
 
 DATA_DIRECTORY = "data"
@@ -358,6 +359,16 @@ def add_part_build_actions(part, count):
         "file_test": f"{DATA_DIRECTORY}/kicad/manifest.yaml" if _library_gate_current(part) else "",
         "retries_until_complete": 0,
     }
+    if part.get("display_render"):
+        # The pinout needs the generated symbol and machine-solder footprint.
+        count += 1
+        part[f"oomlout_ai_roboclick_{count}"] = {
+            "actions": [{"command": "run_python", "file_python": "kicad_agents/pinout_render_action.py",
+                         "file_output": "data/display_render/pinout.png", "timeout": "2400"}],
+            "description": "Render the marked package with pin names and a scale reference.",
+            "file_test": "",
+            "retries_until_complete": 0,
+        }
     file_copies = part.get("file_copy", [])
     if len(file_copies) > 0:
         copy_actions = []
@@ -494,9 +505,8 @@ def add_part_build_actions(part, count):
 
 def add_engineering_action(part, count):
     """Build reference views for sourced definitions after their CAD is published."""
-    # Legacy component generators may supply default dimensions. Keep their
-    # dedicated drawing path and never use those defaults for envelopes.
-    if not part.get("zcode_part_source"):
+    # Classic drawings stay in place. Only reviewed older records get both.
+    if not part.get("zcode_part_source") and not reviewed_dimensions(part):
         return count
     count += 1
     part[f"oomlout_ai_roboclick_{count}"] = {
@@ -720,12 +730,13 @@ def create_generic(**kwargs):
                     "convert_to_png": False,
                     "dict_data_files_exists": {
                         "mat_render_file": "data/display_render/mat.png",
+                        "pinout_render_file": "data/display_render/pinout.png",
                         **({"intake_render_file": "data/intake_render/render.png",
                             "drawing_contact_file": "data/drawings/contact_sheet.png",
                             "engineering_sheet_file": "data/drawings/a4.pdf",
                             "pad_map_file": "data/drawings/pad_map.svg",
                             "pin_schedule_file": "data/drawings/pins.svg"}
-                           if part.get("zcode_part_source") else {}),
+                           if part.get("zcode_part_source") or reviewed_dimensions(part) else {}),
                     },
                 }
             )

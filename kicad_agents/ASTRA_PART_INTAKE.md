@@ -1,5 +1,7 @@
 # Astra catalogue intake
 
+Before downloading or creating a definition, [search the shared PDF registry and check for an existing order](INGESTION_TOOLS.md#look-for-existing-evidence-first). Use the family draft and drawing checks where applicable.
+
 For published parts, follow [Engineering drawings](ENGINEERING_DRAWINGS.md). Make All generates each supported view automatically after KiCad. Check the A4 sheet, the logical pins against the front pad map, and the drawing manifest before marking artwork reviewed. Record any gap separately from CAD status and assembly approval.
 
 When the assignment is preparation only for a ranked JSON queue, follow [ranked preparation](RANKED_PREPARATION.md). That path uses saved evidence and the in-app browser, checks geometry without rendering and defers publication. The image and publication instructions below apply to a full build.
@@ -8,8 +10,13 @@ For `--requests`, follow [the request inbox workflow](../REQUEST_PART.md#electro
 Use each JSON request as the assignment and progress record. Apply the component
 checks below. Skip ranked selection, family expansion and the historical ledger.
 
-For each newly added part, deliver the OOMP millimetre mat as the main image
-alongside the reviewed studio close-up. Lay radial LEDs on their sides on the
+For full builds with a detailed studio recipe, inspect the third
+[tabletop pinout render](PINOUT_RENDER.md) after generating KiCad files.
+Verify pin order, polarity, scale and markings before publication. Record
+any unsupported layout. Provisional renders retain the two existing views.
+
+For each newly added part, show the tabletop pinout first where supported,
+followed by the OOMP millimetre mat and reviewed studio close-up. Lay radial LEDs on their sides on the
 mat and inspect framing and scale. The detailed intake path builds the mat via
 `zcode_part_assets.py`. Complete the detailed render and mat before marking
 an intake part complete. If the new intake's mat fails, retry the intake action;

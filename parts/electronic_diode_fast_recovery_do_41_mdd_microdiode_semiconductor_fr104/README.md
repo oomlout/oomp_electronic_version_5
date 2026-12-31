@@ -7,7 +7,6 @@ Find this part by its short code **`95HQNY`** or the three words **tunnel motor 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode FR104 DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode FR104 DO-41 studio render](data/display_render/render.png) |

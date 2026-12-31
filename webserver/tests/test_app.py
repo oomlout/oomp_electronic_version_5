@@ -1349,6 +1349,23 @@ class WebserverAppTests(unittest.TestCase):
             self.assertGreaterEqual(summary.changed, 1)
             self.assertEqual(updated_name, "Wire Clip Updated")
 
+    def test_component_cover_and_gallery_order(self) -> None:
+        config = config_ui.load_ui_config(Path(__file__).parents[1] / "config_ui.yaml")
+        priority = config["preview_priority"]
+        with tempfile.TemporaryDirectory() as directory:
+            part = Path(directory) / "parts/electronic_test"
+            write_yaml(part / "working.yaml", {"name_proper": "Test part"})
+            write_image(part / "working_svg_square_pins.png")
+            views = ["data/display_render/" + name for name in ("pinout.png", "mat.png", "render.png")]
+            for path in reversed(views):
+                write_image(part / path)
+            for i, path in enumerate(views):
+                record = load_part_record(part, part.parent, priority)
+                self.assertEqual(record["preview_file"], path)
+                gallery = populate_part_assets(record, priority)["preview_items"]
+                self.assertEqual([item["relative_path"] for item in gallery[:len(views)-i]], views[i:])
+                (part / path).unlink()
+
     def test_preview_priority_prefers_yaml_order(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)

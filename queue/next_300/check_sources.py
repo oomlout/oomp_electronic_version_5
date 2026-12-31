@@ -41,11 +41,11 @@ def geometry(pads):
 
 
 @lru_cache(None)
-def load_board(name, guide_path=HERE / "oomp_next_300_full.json"):
+def load_board(name, guide_path=HERE / "oomp_next_300_full.json", project=PROJECT):
     if not re.fullmatch(r"[a-z0-9_]+", name):
         raise ValueError(name)
     board = read_guide(guide_path)["evidence"][name]
-    data = PROJECT / "parts" / name
+    data = project / "parts" / name
     normalized = data / "oomp_normalized"
     eagle = board["format"] == "eagle"
     base = normalized / "original" if normalized.exists() else data / "data/original"
@@ -57,13 +57,13 @@ def load_board(name, guide_path=HERE / "oomp_next_300_full.json"):
         # In a source-only project checkout the generated parts tree may be
         # absent. The source copy is usable under the same guide hash check.
         if not local.is_file():
-            local = PROJECT / "config" / "part_details" / name / "original" / key
+            local = project / "config" / "part_details" / name / "original" / key
         actual = digest(local)
         hashes.append("match" if actual and actual == board["original_sha256"].get(key) else "different" if actual else "missing")
         paths.append(local)
     pcb = normalized / "original_converted/working.kicad_pcb" if normalized.exists() else base / "kicad_file.kicad_pcb"
     if not pcb.is_file():
-        original = PROJECT / "config" / "part_details" / name
+        original = project / "config" / "part_details" / name
         pcb = original / ("original_converted" if eagle else "original") / "working.kicad_pcb"
     converted = digest(pcb)
     pcb_status = "match" if converted and converted == board.get("pcb_sha256") else "different" if converted else "missing"
@@ -80,14 +80,14 @@ def load_board(name, guide_path=HERE / "oomp_next_300_full.json"):
     return (*hashes, pcb_status, elements, parts)
 
 
-def review(guide_path=HERE / "oomp_next_300_full.json", first=1):
+def review(guide_path=HERE / "oomp_next_300_full.json", first=1, project=PROJECT):
     guide = read_guide(guide_path)
     seen = set()
     for rank, row in enumerate(guide["components"], first):
         if rank != row["rank"]:
             raise ValueError("Rank order changed")
         for board, refs in row["where_used"].items():
-            brd, sch, pcb, elements, parts = load_board(board, guide_path)
+            brd, sch, pcb, elements, parts = load_board(board, guide_path, project)
             for ref in refs:
                 e = guide["evidence"][board]["references"][ref]
                 if e["rank"] != rank or (board, ref) in seen:

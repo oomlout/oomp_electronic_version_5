@@ -56,6 +56,7 @@ def main():
     import PIL  # noqa: F401
     import yaml  # noqa: F401
     from kicad_agents.intake_render import blender_path
+    from kicad_agents.render_device import report_devices
     from kicad_agents.specialized_render_dispatch import REGISTRY, validate_bundle
     # Validate imports that the bundle checker loads only after rendering.
     from kicad_agents.display_render import locate_model  # noqa: F401
@@ -70,6 +71,8 @@ def main():
     blender = Path(blender_path())
     if not blender.is_file():
         raise FileNotFoundError(f'Blender executable not found: {blender}')
+    os.environ['OOMP_RENDER_BACKEND'] = 'auto_cuda'
+    report_devices(blender)
     recipes = json.loads((ROOT / 'source_file/display_render/recipes.json').read_bytes())
     for part in PARTS:
         recipe = recipes[part]
@@ -91,7 +94,6 @@ def main():
     selected = PARTS[:args.limit] if args.limit else PARTS
     OUT.mkdir(parents=True, exist_ok=True)
     env = os.environ.copy()
-    env['OOMP_RENDER_BACKEND'] = 'scalar'
     env['OOMP_DETAILED_RENDER_PYTHON'] = sys.executable
     outcomes = []
     for number, part in enumerate(selected, 1):
@@ -112,6 +114,9 @@ def main():
                     run_phase([sys.executable, '-c',
                                'from kicad_agents.mat_render_action import build; import sys; build(sys.argv[1])',
                                str(folder)], 'Measuring mat', number, len(selected), env, log)
+                    run_phase([sys.executable, '-c',
+                               'from kicad_agents.pinout_render_action import build; import sys; build(sys.argv[1])',
+                               str(folder)], 'Pinout', number, len(selected), env, log)
                 validate_bundle(part, recipe, display)
                 status = 'rendered_and_validated'
             print(f'{part}: {status}', flush=True)

@@ -54,6 +54,10 @@ python -B -X utf8 action_generate.py --filter $id --exact --check
 python -B -X utf8 action_make_all.py --part $id --defer-kicad-package --defer-navigation
 ```
 
+For newly built detailed views with matching KiCad data, also inspect the
+[tabletop pinout](PINOUT_RENDER.md) and check the third website thumbnail.
+Preserve the existing review status of earlier pairs.
+
 Compare `parts/<id>/data/display_render/manifest.json` → `marking.text` and `mat_manifest.json` → `marking` to the register. Check that the mat is current for that studio manifest. If a detailed studio view exists but its mat is absent or stale, run `python -B -X utf8 -m kicad_agents.mat_render_action --part $id` and republish only that part. Keep provisional files until their replacements pass. Check that the README leads with the detailed mat and links to the studio close-up, and that web.yaml selects the matching mat thumbnail.
 
 Inspect the actual surfaces in both views, including multiline spacing and visible fine strokes. Measure against the 1 mm grid and the independent package drawing. Log source, dimensions, views, page selection and any remaining limitation. A successful build alone proves neither legibility nor physical scale.

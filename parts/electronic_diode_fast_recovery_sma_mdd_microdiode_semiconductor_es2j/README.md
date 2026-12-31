@@ -7,7 +7,6 @@ Find this part by its short code **`4KJUTF`** or the three words **inside club g
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode ES2J SMA on the millimetre mat](data/display_render/mat.png) | ![Diode ES2J SMA studio render](data/display_render/render.png) |

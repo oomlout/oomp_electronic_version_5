@@ -7,7 +7,6 @@ Find this part by its short code **`7K6IXM`** or the three words **scrub choose 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode HER107 DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode HER107 DO-41 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`7ILSRL`** or the three words **scheme conduc
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector Terminal Block 17582 on the millimetre mat](data/display_render/mat.png) | ![Connector Terminal Block 17582 studio render](data/display_render/render.png) |

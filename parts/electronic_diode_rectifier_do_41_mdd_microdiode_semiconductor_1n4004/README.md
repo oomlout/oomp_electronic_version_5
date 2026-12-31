@@ -7,7 +7,6 @@ Find this part by its short code **`48HIMJ`** or the three words **hold install 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode 1N4004 DO-41 on the millimetre mat](data/display_render/mat.png) | ![Diode 1N4004 DO-41 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`8112NH`** or the three words **soccer buddy 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode US1M SMA on the millimetre mat](data/display_render/mat.png) | ![Diode US1M SMA studio render](data/display_render/render.png) |

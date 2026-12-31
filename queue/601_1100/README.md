@@ -6,7 +6,7 @@ These 500 candidates follow [301–600](../301_600/README.md). The [original upl
 
 Follow [ranked preparation](../../kicad_agents/RANKED_PREPARATION.md) one rank at a time. Use the source hashes, pin functions and land geometry for each placement. Review unresolved schematic references and assembly variants before substitution. Check earlier orders for reuse. Keep research holds in [research.json](research.json), separate from [prepared orders](orders.json).
 
-Run from the electronics root. The intake command without a rank finishes pending work in 301–600 first. For this queue, specify the batch when saving evidence and use the local launcher for checks.
+Run from the electronics root. The intake command without a rank selects the lowest pending rank across the registered guides. For this queue, specify the batch when saving evidence and use the local launcher for checks.
 
 ```powershell
 python -B -X utf8 -m kicad_agents.ranked_intake --batch 601_1100 --summary

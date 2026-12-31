@@ -9,36 +9,12 @@ from unittest.mock import patch
 
 from PIL import Image
 
-from kicad_agents import mat_package, mat_render_action as mat
+from kicad_agents import mat_package, mat_render_action as mat, pinout_render_action as pinout
 from kicad_agents.publish_reviewed_display import validate, validate_images
 from kicad_agents.render_missing import (
     RADIAL, RECIPES, ROOT, _REVIEWED_LED_RENDERERS, digest, read, required_adapter,
 )
 from kicad_agents.specialized_render_dispatch import validate_bundle, validate_standard_bundle
-
-# Select devices only in this Blender process. Leave the user's saved preferences alone.
-BLENDER_SETUP = """
-import bpy, os, sys
-sys.dont_write_bytecode = True
-scene = bpy.context.scene
-if scene.render.engine == 'CYCLES' and os.environ.get('OOMP_RENDER_BACKEND') != 'scalar':
-    prefs = bpy.context.preferences.addons['cycles'].preferences
-    for backend in ('OPTIX', 'CUDA'):
-        try:
-            prefs.compute_device_type = backend
-            prefs.refresh_devices()
-        except (TypeError, RuntimeError):
-            continue
-        if any(device.type == backend for device in prefs.devices):
-            for device in prefs.devices:
-                device.use = device.type == backend
-            scene.cycles.device = 'GPU'
-            print('Measuring mat GPU:', backend)
-            break
-    else:
-        scene.cycles.device = 'CPU'
-"""
-
 
 def prepare(part, manifest, scratch):
     """Reuse the pinned mat worker with the same geometry used in the studio."""
@@ -81,7 +57,7 @@ def validate_radial(folder, manifest, recipe):
     validate_images(folder, manifest, recipe)
 
 
-def build(folder):
+def build(folder, *, pinout_only=False):
     part = folder.parents[1]
     key = part.name
     manifest = read(folder / "manifest.json")
@@ -89,6 +65,15 @@ def build(folder):
     if (manifest["part_id"] != key or manifest["recipe"] != recipe
             or manifest["purpose"] != "display_only"):
         raise ValueError("Studio selected a different part or recipe")
+    if pinout_only:
+        # A verified studio/mat pair was copied into the staging directory.
+        # Reuse the same adapter-aware mesh preparation as a new render.
+        with tempfile.TemporaryDirectory(dir=folder) as temp:
+            scratch = Path(temp)
+            prepare(part, manifest, scratch)
+            if not pinout.build(part, prepared=scratch):
+                raise ValueError("Requested pinout could not be built")
+        return
     reviewed = key in _REVIEWED_LED_RENDERERS and not required_adapter(recipe)
     if reviewed:
         validate(key, folder, _REVIEWED_LED_RENDERERS[key] + "_queue")
@@ -103,7 +88,7 @@ def build(folder):
         scratch = Path(temp)
         source = prepare(part, manifest, scratch)
         subprocess.run([mat.blender_path(), "-b", str(mat.SCENE), "--python-exit-code", "1",
-                        "--python-expr", BLENDER_SETUP,
+                        "-P", str(Path(__file__).with_name("render_device.py")),
                         "-P", str(mat.renderer_for(folder)), "--", str(scratch), str(pixels)], check=True)
         with Image.open(scratch / "mat.png") as image:
             if image.size != (pixels, pixels):
@@ -111,6 +96,7 @@ def build(folder):
             size = recipe["output"]["thumbnail_pixels"]
             image.thumbnail((size, size), Image.Resampling.LANCZOS)
             image.convert("RGB").save(scratch / "mat_preview.webp", quality=90, method=6)
+        pinout.build(part, prepared=scratch)
         record = {"part_id": key, "inputs": inputs, "view": read(scratch / "view.json"),
                   "marking": manifest["marking"]["text"],
                   "artifacts": {name: digest(scratch / name) for name in mat.OUTPUTS}}
@@ -128,4 +114,4 @@ def build(folder):
 
 
 if __name__ == "__main__":
-    build(Path(sys.argv[1]))
+    build(Path(sys.argv[1]), pinout_only="--pinout-only" in sys.argv)

@@ -32,9 +32,18 @@ def validate(part_id, folder, queue=None):
     geometry = m['model']
     if queue:
         check(re.fullmatch(r'display_render_\w+_queue', queue), 'Use the basename of a reviewed queue module')
-        module = import_module('kicad_agents.' + queue)
-        check(module.PART == part_id, 'Queue selects another part')
-        expected = module.prepare(recipes)
+        if ('studio_bridge_sha256' in recipe['model']
+                and not (ROOT / 'kicad_agents' / (queue + '.py')).is_file()):
+            from kicad_agents.intake_render import _REVIEWED_LED_RENDERERS
+            name = queue.removesuffix('_queue')
+            check(_REVIEWED_LED_RENDERERS.get(part_id) == name, 'Unregistered drawing adapter')
+            module = import_module('kicad_agents.' + name)
+            check(module.PART == part_id, 'Drawing selects another part')
+            expected = module.recipe()
+        else:
+            module = import_module('kicad_agents.' + queue)
+            check(module.PART == part_id, 'Queue selects another part')
+            expected = module.prepare(recipes)
         adapter = Path(module.__file__).with_name(queue.removesuffix('_queue') + '.py')
         # These reviewed header queues share one renderer per batch. Select
         # only the exact known queue/implementation pair, retaining the same

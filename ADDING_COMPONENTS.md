@@ -1,8 +1,12 @@
 # Adding components
 
+Start with [ingestion tools](kicad_agents/INGESTION_TOOLS.md) for full JSON uploads, research assignments, local PDF discovery, family templates, taxonomy suggestions, drawing checks and package marking rules.
+
 To queue a part from another project, follow [Request a part](REQUEST_PART.md). The [inbox](queue/requests/) holds requests awaiting separate review.
 
 For ranked project queues with generation deferred, start with [ranked preparation](kicad_agents/RANKED_PREPARATION.md). For full ingestion and publication with Astra, use the [Astra intake guide](kicad_agents/ASTRA_PART_INTAKE.md).
+
+For a read-only check of all ranked queues, run `python -B -X utf8 -m kicad_agents.ranked_status --evidence --publication`. Follow the [handoff checklist](kicad_agents/RANKED_PREPARATION.md#verify-the-handoff) to distinguish repeated orders, board references, missing evidence and stale shared indexes.
 
 For **new components**, follow the [single-file part intake guide](config/zcode_part_details/README.md).
 Each new part owns one YAML definition and may include its source PDF in the same folder.
@@ -17,7 +21,10 @@ For display-only studio images using KiCad geometry and verified package marking
 read [the display-render agent instructions](kicad_agents/DISPLAY_RENDER_AGENT.md).
 The first reviewed recipe is a 10 kOhm 0603 resistor. Models are referenced from
 KiCad, with temporary tessellation and no persistent STL or duplicate CAD export.
-Rendering is an explicit per-part command, separate from ordinary generation.
+After the reviewed studio render, Make All builds the measuring mat and the
+[tabletop pinout view](kicad_agents/PINOUT_RENDER.md) for supported packages.
+Show the pinout first in the README and website previews, then the mat and
+studio close-up. If there is no pinout, lead with the mat.
 
 For loose crimp contacts and empty cable housings, use the
 [crimp connector agent instructions](kicad_agents/CRIMP_CONNECTOR_AGENT.md).

@@ -5,7 +5,9 @@
 Find this part by its short code **`6CI9EV`** or the three words **pencil high pave**.
 
 
+![Connector Header 2.54 mm pitch through hole right angle short pin 20 pin pinout and scale reference](data/display_render/pinout.png)
 
+[Blender scene](data/display_render/pinout.blend) · [Pin labels and scale](data/display_render/pinout_manifest.json)
 
 
 | Millimetre mat | Studio close-up |
@@ -13,12 +15,6 @@ Find this part by its short code **`6CI9EV`** or the three words **pencil high p
 | ![Connector Header 2.54 mm pitch through hole right angle short pin 20 pin on the millimetre mat](data/display_render/mat.png) | ![Connector Header 2.54 mm pitch through hole right angle short pin 20 pin studio render](data/display_render/render.png) |
 
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
-
-
-
-![Connector Header 2.54 mm pitch through hole right angle short pin 20 pin pinout and scale reference](data/display_render/pinout.png)
-
-[Blender scene](data/display_render/pinout.blend) · [Pin labels and scale](data/display_render/pinout_manifest.json)
 
 
 <details>
@@ -137,8 +133,8 @@ Model credit: 2017 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
-| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Pinout and scale reference** | <img src="data/display_render/pinout_preview.webp" alt="Pinout and scale reference" width="160"> | [BLEND](data/display_render/pinout.blend) · [PNG](data/display_render/pinout.png) · [Preview](data/display_render/pinout_preview.webp) |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
 | **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |

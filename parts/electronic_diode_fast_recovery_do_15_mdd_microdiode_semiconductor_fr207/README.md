@@ -7,7 +7,6 @@ Find this part by its short code **`8K4M9V`** or the three words **swap toast ex
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Diode FR207 DO-15 on the millimetre mat](data/display_render/mat.png) | ![Diode FR207 DO-15 studio render](data/display_render/render.png) |
