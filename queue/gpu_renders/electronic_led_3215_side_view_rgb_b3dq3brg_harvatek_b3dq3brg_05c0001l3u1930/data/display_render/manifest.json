@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_3215_side_view_rgb_b3dq3brg_harvatek_b3dq3brg_05c0001l3u1930",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "b3dq3brg",
+    "represented_manufacturer": "Harvatek",
+    "represented_mpn": "B3DQ3BRG-05C0001L3U1930",
+    "model": {
+      "relative_path": "kicad_agents/display_model_b3dq3brg.py",
+      "sha256": "e9d202375d5f33bf99d3b2995a5e4c8605bb4e0c88097ecd1b5ba1711e90d057",
+      "source_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2614/B3DQ3BRG-05C000113U1930.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        1.5,
+        3.2,
+        1.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination",
+        "substrate",
+        "mask",
+        "lens",
+        "driver",
+        "emitter"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_led_3215_side_view_rgb_b3dq3brg_harvatek_b3dq3brg_05c0001l3u1930/datsheet.pdf",
+        "sha256": "7778b872747dd90619dafb411de401fa64ef3421f071ab31df6e99f9b2e1941b",
+        "document": "Harvatek preliminary 29 Dec 2021 pp. 4, 7\u20139 and 11. DigiKey links the PDF and explicitly lists B3DQ3BRG-05C000113U1930 as an alias. See queue/601_1100/evidence/892/guides.json. Board rail is outside specification.",
+        "page": 7,
+        "source_record": "config/zcode_part_details/electronic_led_3215_side_view_rgb_b3dq3brg_harvatek_b3dq3brg_05c0001l3u1930/working.yaml",
+        "rule": "Use the small pin 4 circle in the package and tape drawings. No verified lettering. DigiKey illustration filename refers to a different device and is unsuitable as marking evidence."
+      },
+      "appearance_status": "Use the small pin 4 circle in the package and tape drawings. No verified lettering. DigiKey illustration filename refers to a different device and is unsuitable as marking evidence."
+    },
+    "appearance_status": "Clear curved lens with illustrative die sizes, contact wraps and finish per drawing. Display only. X = 1.50 and Y = 3.20.",
+    "disable_bump_for": [
+      "termination",
+      "substrate",
+      "mask",
+      "lens",
+      "driver",
+      "emitter"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "8ff3d30c1966ed885d2f9729ea6bacf92526aaf3fac7fe72c1bf1998337e38cb",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "3cb80fe6049a6c4d135590d1c5b58b2f45b943baf2a714138f25ccd914fb6be3",
+  "model": {
+    "relative_path": "kicad_agents/display_model_b3dq3brg.py",
+    "sha256": "e9d202375d5f33bf99d3b2995a5e4c8605bb4e0c88097ecd1b5ba1711e90d057",
+    "actual_bounds_mm": [
+      1.5,
+      3.1999999999999997,
+      1.0
+    ],
+    "source_face_colours": {
+      "mask": 2,
+      "termination": 6,
+      "driver": 2,
+      "substrate": 1,
+      "emitter": 3,
+      "lens": 1
+    },
+    "triangle_count": 17008,
+    "source_header": "\"\"\"Harvatek B3DQ3BRG pp. 7 and 11. Beam +X, DI at +Y, face mark by DO.\"\"\"\nPART = \"electronic_led_3215_side_view_rgb_b3dq3brg_harvatek_b3dq3brg_05c0001l3u1930\"\nPACKAGE = \"b3dq3brg\"\nPAGE = 7\nBOUNDS = [1.5, 3.2, 1.0]\nMATERIALS = {\n    \"termination\": (\"metal\", [.88, .64, .24], .30),\n    \"substrate\": (\"plastic\", [.84, .83, .76], .39),\n    \"mask\": (\"plastic\", [.024, .29, .067], .35),\n    \"lens\": (\"lens\", [.98, .98, .97], .13),\n    \"driver\": (\"plastic\", [.04, .035, .05], .32),\n    \"emitter\": (\"metal\", [.44, .48, .58], .26),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h)\n\n    def bore(y, z, r):\n        return cq.Workplane(\"YZ\", origin=(-.3, y, z)).circle(r).extrude(.6)\n\n    board = box(0, 0, .5, .48, 3.2, 1.)\n    for sign in (-1, 1):\n        band = box(.233, sign*1.1, .5, .014, .19, 1.)\n        board = board.cut(band)\n        yield \"mask\", band.val()\n        for z in (.1875, .8125):\n            corner = bore(sign*1.6, round(z), .18)\n            pad = box(0, sign*1.42, z, .48, .36, .375)\n            board = board.cut(pad)\n            face = pad.cut(corner)\n            if sign == -1 and z > .5:\n                dot = bore(-1.38, .73, .049).intersect(box(.235, -1.38, .73, .01, .12, .12))\n                yield \"driver\", dot.val()\n                face = face.cut(dot)\n            yield \"termination\", face.val()\n        pad = box(-.232, sign*.45, .20, .016, .40, .40)\n        board = board.cut(pad)\n        yield \"termination\", pad.val()\n    yield \"substrate\", board.val()\n    lens = (cq.Workplane(\"XY\").moveTo(.24, -1.).threePointArc((1.26, 0), (.24, 1.))\n            .close().extrude(1.).edges(\">Z or <Z\").fillet(.014))\n    for role, y, z, w, d in ((\"driver\", -.23, .42, .53, .60),\n                              (\"emitter\", .32, .41, .16, .18),\n                              (\"emitter\", .51, .65, .21, .16),\n                              (\"emitter\", .59, .25, .21, .16)):\n        chip = box(.271, y, z, .062, w, d)\n        lens = lens.cut(chip)\n        yield role, chip.val()\n    yield \"lens\", lens.val()\n",
+    "generator_sha256": "e9d202375d5f33bf99d3b2995a5e4c8605bb4e0c88097ecd1b5ba1711e90d057",
+    "adapter_sha256": "7db541f25d30d4c11985a69c8d48c4e3746d35cd75f061f1be35b718d01365de"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "7778b872747dd90619dafb411de401fa64ef3421f071ab31df6e99f9b2e1941b"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 5.04,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.84,
+            0.83,
+            0.76
+          ]
+        },
+        "alpha": 0.39,
+        "int_ior": 1.52
+      },
+      "mask": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.024,
+            0.29,
+            0.067
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.52
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.98,
+            0.98,
+            0.97
+          ]
+        },
+        "roughness": 0.13,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      },
+      "driver": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.04,
+            0.035,
+            0.05
+          ]
+        },
+        "alpha": 0.32,
+        "int_ior": 1.52
+      },
+      "emitter": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.44,
+            0.48,
+            0.58
+          ]
+        },
+        "roughness": 0.26,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 3.1999999999999997,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "mask",
+      "termination",
+      "driver",
+      "substrate",
+      "emitter",
+      "lens"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e7de1b420138b87e564eaac9f7f97d0c4cba5e90fb10cd7bbf58490d5f84c5ab",
+      "bytes": 110960
+    },
+    "preview.webp": {
+      "sha256": "e1b0c240f0dff7140665de0b49377700c58a8b2fe3bf201664930dc142bba1cd",
+      "bytes": 3764
+    }
+  }
+}

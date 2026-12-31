@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_resistor_sixth_watt_through_hole_330_ohm_yageo_cfr_12jt_52_330r",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "resistor",
+    "package": "cfr_12jt",
+    "represented_manufacturer": "YAGEO",
+    "represented_mpn": "CFR-12JT-52-330R",
+    "model": {
+      "relative_path": "kicad_agents/display_model_yageo_cfr12_330r.py",
+      "sha256": "ae6301a4698068b25aa7cdf6c335cfb908de0a26b0907cf99475d3a81c9750b7",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/f0f3a83063ebf64abe482cdf33f1844a.pdf?productCode=C1367399",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.53,
+        1.9,
+        4.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "body",
+        "orange",
+        "brown",
+        "gold",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_resistor_sixth_watt_through_hole_330_ohm_yageo_cfr_12jt_52_330r/datsheet.pdf",
+        "sha256": "76319a6451937e7734a6833f620890256273d6d5bc18237e5425bb0e07a2a143",
+        "document": "Yageo CFR V.3 pp. 2\u20134,14. Family sheet reused from rank 658. LCSC C1370734 exact listing. Original kit order and tolerance unspecified.",
+        "page": 14,
+        "source_record": "config/zcode_part_details/electronic_resistor_sixth_watt_through_hole_330_ohm_yageo_cfr_12jt_52_330r/working.yaml",
+        "rule": "Geometry carries four rings per p.14. Orange / orange / brown / gold gives 33 \u00d7 10 \u03a9 \u00b15%. No lettering. LCSC provides no exact unit photo."
+      },
+      "appearance_status": "Geometry carries four rings per p.14. Orange / orange / brown / gold gives 33 \u00d7 10 \u03a9 \u00b15%. No lettering. LCSC provides no exact unit photo."
+    },
+    "appearance_status": "Nominal dimensions from p.3. Turned profile, curved leads and physical bands. Tan lacquer and band spacing illustrative.",
+    "disable_bump_for": [
+      "body",
+      "orange",
+      "brown",
+      "gold",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "f2142c8678a720eb696ad98647ec5736a914954a9b3d2e019a3e18f8ff9379e2",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "82cf2fa06883fcd65f62ce555a2be5820eb301b0463387fcb78381933e87e3a4",
+  "model": {
+    "relative_path": "kicad_agents/display_model_yageo_cfr12_330r.py",
+    "sha256": "ae6301a4698068b25aa7cdf6c335cfb908de0a26b0907cf99475d3a81c9750b7",
+    "actual_bounds_mm": [
+      5.529860131900367,
+      1.9,
+      4.899953128056822
+    ],
+    "source_face_colours": {
+      "orange": 2,
+      "brown": 1,
+      "gold": 1,
+      "body": 5,
+      "termination": 2
+    },
+    "triangle_count": 54590,
+    "source_header": "\"\"\"Yageo CFR-12J, pages 3 and 14. All four bands are physical surfaces.\"\"\"\nPART = \"electronic_resistor_sixth_watt_through_hole_330_ohm_yageo_cfr_12jt_52_330r\"\nPACKAGE = \"cfr_12jt\"\nBOUNDS = [5.53, 1.9, 4.9]\nPAGE = 14\nMATERIALS = {\"body\": (\"plastic\", [.65, .42, .22], .46),\n             \"orange\": (\"plastic\", [.98, .18, .012], .39),\n             \"brown\": (\"plastic\", [.155, .035, .009], .42),\n             \"gold\": (\"metal\", [.83, .54, .16], .37),\n             \"termination\": (\"metal\", [.72, .70, .67], .29)}\n\n\ndef solids():\n    import cadquery as cq\n\n    profile = [(-1.7, 0), (-1.7, .69), (-1.58, .88), (-1.44, .95), (-1., .95),\n               (-.79, .84), (.79, .84), (1., .95), (1.44, .95), (1.58, .88),\n               (1.7, .69), (1.7, 0)]\n    # Split the turned surface into colour regions without coplanar overpainting.\n    body = (cq.Workplane(\"XY\").polyline(profile).close().revolve(360, (0, 0), (1, 0))\n            .edges(\"%Circle\").fillet(.068).translate((0, 0, .95)))\n    for x, colour in [(-1.21, \"orange\"), (-.55, \"orange\"), (.11, \"brown\"), (1.21, \"gold\")]:\n        band = cq.Workplane(\"XY\", origin=(x, 0, .95)).box(.247, 2.1, 2.1)\n        yield colour, body.intersect(band).val()\n        body = body.cut(band)\n    for solid in body.solids().vals():\n        yield \"body\", solid\n    path = (cq.Workplane(\"XZ\").moveTo(1.7, .95).lineTo(2.09, .95)\n            .radiusArc((2.54, .50), .45).lineTo(2.54, -3.))\n    wire = cq.Workplane(\"YZ\", origin=(1.70, 0., .95)).circle(.225).sweep(path)\n    yield \"termination\", wire.val()\n    yield \"termination\", wire.mirror(\"YZ\").val()\n",
+    "generator_sha256": "ae6301a4698068b25aa7cdf6c335cfb908de0a26b0907cf99475d3a81c9750b7",
+    "adapter_sha256": "884a501ddd0bc02098b0938bae8b8a3f24ea83c05abe78092d837f82e06d060f"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "76319a6451937e7734a6833f620890256273d6d5bc18237e5425bb0e07a2a143"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.92,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "body": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.65,
+            0.42,
+            0.22
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      },
+      "orange": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.98,
+            0.18,
+            0.012
+          ]
+        },
+        "alpha": 0.39,
+        "int_ior": 1.52
+      },
+      "brown": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.155,
+            0.035,
+            0.009
+          ]
+        },
+        "alpha": 0.42,
+        "int_ior": 1.52
+      },
+      "gold": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.83,
+            0.54,
+            0.16
+          ]
+        },
+        "roughness": 0.37,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 5.529860131900367,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "orange",
+      "brown",
+      "gold",
+      "body",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "965b30b5c3c0264fe573f19afc5404b8b245fa9ade1f0734a5f499266af05898",
+      "bytes": 126417
+    },
+    "preview.webp": {
+      "sha256": "83b475309f29d287c6de0b437b8511e87b150d8fce93009c45fc54e48b508064",
+      "bytes": 4486
+    }
+  }
+}

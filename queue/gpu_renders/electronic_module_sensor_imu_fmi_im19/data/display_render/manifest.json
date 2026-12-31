@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_sensor_imu_fmi_im19",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "im19",
+    "represented_manufacturer": "Feyman (FMI)",
+    "represented_mpn": "IM19",
+    "model": {
+      "relative_path": "kicad_agents/display_model_im19.py",
+      "sha256": "e30ea6871f5b70c0c6fd0fd1a5244d095a65c97d7ee6224bf1024f55470be287",
+      "source_url": "https://cdn.sparkfun.com/assets/6/c/c/a/0/IM19_Product_Integration_Guide_v1.4.1.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        14.8,
+        18.4,
+        3.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "pcb",
+        "shield",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "FMI\nIM19",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_sensor_imu_fmi_im19/datsheet.pdf",
+        "sha256": "466336f4506efa26af2add6866bdc9e1ce318cc3c7cf4b2b4d03d355ae5589d2",
+        "document": "FMI IM19 Product Integration Guide v1.4.1 pp. 3\u20135, linked by SparkFun U2 IC-26590. GPS-29469 provides a photo of the IM19 family only, not the module order.",
+        "page": 5,
+        "source_record": "config/zcode_part_details/electronic_module_sensor_imu_fmi_im19/working.yaml",
+        "rule": "GPS-29469 product.jpg shows FMI and IM19 running downwards when pin one is upper left. Secondary PN appears revision II. Omit revision, lot, serial and matrix."
+      },
+      "appearance_status": "GPS-29469 product.jpg shows FMI and IM19 running downwards when pin one is upper left. Secondary PN appears revision II. Omit revision, lot, serial and matrix.",
+      "physical_aspect": true,
+      "maximum_width_mm": 4.62,
+      "maximum_height_mm": 4.95,
+      "rotation_degrees": 270,
+      "offset_x_mm": -3.04,
+      "offset_y_mm": 4.4
+    },
+    "appearance_status": "Parametric p. 5 with approximate metal cover, label, castellations and base per product photo. Offset reference.png shows bare lands. Other side carries LG290P.",
+    "disable_bump_for": [
+      "pcb",
+      "shield",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7693758c502125b935d76ef9d2c995b3055f9f1cda2a106956c5ba3c2ae2062a",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "3b8bc7af1ff68cc21594368610c6fbed0b22fa09becbf4163bfc1e17aea0fb81",
+  "model": {
+    "relative_path": "kicad_agents/display_model_im19.py",
+    "sha256": "e30ea6871f5b70c0c6fd0fd1a5244d095a65c97d7ee6224bf1024f55470be287",
+    "actual_bounds_mm": [
+      14.8,
+      18.4,
+      3.1999999999999997
+    ],
+    "source_face_colours": {
+      "termination": 21,
+      "pcb": 1,
+      "shield": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 15700,
+    "source_header": "\"\"\"FMI IM19 guide section 2.4. Upper-left pin one, positive X up.\"\"\"\nPART = \"electronic_module_sensor_imu_fmi_im19\"\nPACKAGE = \"im19\"\nBOUNDS = [14.8, 18.4, 3.2]\nPAGE = 5\nMARKING = dict(policy=\"verified_literal\", text=\"FMI\\nIM19\", physical_aspect=True,\n               maximum_width_mm=4.62, maximum_height_mm=4.95, rotation_degrees=270,\n               offset_x_mm=-3.04, offset_y_mm=4.4)\nINK = (\"plastic\", [.034, .032, .033], .49)\nMATERIALS = {\n    \"pcb\": (\"plastic\", [.01, .124, .044], .39),\n    \"shield\": (\"metal\", [.65, .64, .62], .33),\n    \"coating\": (\"plastic\", [.88, .86, .81], .6),\n    \"termination\": (\"metal\", [.78, .59, .25], .32),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"termination\", block(.52, 1.52, 0, 3, 3, .035).val()\n    pcb = block(0, 0, .035, 14.8, 18.4, .765)\n    for side in (-1, 1):\n        for index in range(10):\n            y = (4.5 - index) * 1.27\n            drill = cq.Workplane(\"XY\", origin=(side*7.4, y, 0)).circle(.24).extrude(.81)\n            pad = block(side*7, y, 0, .8, .8, .8)\n            pcb = pcb.cut(pad)\n            yield \"termination\", pad.cut(drill).val()\n    yield \"pcb\", pcb.val()\n    cover = block(0, 0, .8, 13.39, 18.1, 2.34)\n    yield \"shield\", cover.edges(\"|Z\").fillet(.28).edges(\">Z\").fillet(.14).val()\n    label = block(0, 0, 3.14, 12.58, 16.17, .058)\n    yield \"coating\", label.edges(\"|Z\").fillet(.86).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-5., 6.98, 3.198)).circle(.4).extrude(.002).val()\n",
+    "generator_sha256": "e30ea6871f5b70c0c6fd0fd1a5244d095a65c97d7ee6224bf1024f55470be287",
+    "adapter_sha256": "8ccd9cf6dd0e331f07e6ed2f03908e4432812abb1a3789e1e3f18b5fd4a42e3f"
+  },
+  "marking": {
+    "text": "FMI\nIM19",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "466336f4506efa26af2add6866bdc9e1ce318cc3c7cf4b2b4d03d355ae5589d2"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.59,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.88,
+              0.86,
+              0.81
+            ]
+          },
+          "alpha": 0.6,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.034,
+              0.032,
+              0.033
+            ]
+          },
+          "alpha": 0.49,
+          "int_ior": 1.52
+        }
+      },
+      "pcb": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.01,
+            0.124,
+            0.044
+          ]
+        },
+        "alpha": 0.39,
+        "int_ior": 1.52
+      },
+      "shield": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.65,
+            0.64,
+            0.62
+          ]
+        },
+        "roughness": 0.33,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 18.4,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "pcb",
+      "shield",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "56a418e29f6e7534fbe8ecc4459a77db428ee23c54c053f381be4b2b8f34915d",
+      "bytes": 210820
+    },
+    "preview.webp": {
+      "sha256": "348ecb94599d97cb9c15b0dc25a24ee33a3f4e026a1249bb3dc0d40b686518e8",
+      "bytes": 7724
+    }
+  }
+}

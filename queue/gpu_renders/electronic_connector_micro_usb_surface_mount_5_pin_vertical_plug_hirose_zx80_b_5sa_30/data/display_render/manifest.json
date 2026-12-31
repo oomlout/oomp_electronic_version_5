@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_micro_usb_surface_mount_5_pin_vertical_plug_hirose_zx80_b_5sa_30",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "zx80_b_5sa_30",
+    "represented_manufacturer": "Hirose Electric",
+    "represented_mpn": "ZX80-B-5SA(30)",
+    "model": {
+      "relative_path": "kicad_agents/display_model_hirose_zx80_b_5sa_30.py",
+      "sha256": "0025ac308069409dfa95d8178f72b0cd0b7298732f9282ba8c36f462fc02c0b3",
+      "source_url": "https://www.hirose.com/product/download/?distributor=digikey&type=specSheet&lang=en&num=ZX80-B-5SA(30)",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        20.55,
+        6.3,
+        14.15
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "contact"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_micro_usb_surface_mount_5_pin_vertical_plug_hirose_zx80_b_5sa_30/datsheet.pdf",
+        "sha256": "8f3856c00c83a7793a977f9d6fb76e52e11849886807621eab0767b6c2e21b2b",
+        "document": "Hirose CL0242-0019-7-30. Specification ELC-126145-30-00 p1 gives ratings. Companion drawing EDC-126145-30-00 pp1\u20132 gives dimensions, footprint and plating. https://www.hirose.com/api/v1/products/CL0242-0019-7-30/documents/drawing_2d/content?lang=EN",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_micro_usb_surface_mount_5_pin_vertical_plug_hirose_zx80_b_5sa_30/working.yaml",
+        "rule": "Hirose p1 HRS and variable cavity mark face the board. No visible fixed legend on the exposed faces of SparkFun BOB-10031 photo 10031-01a. Omit hidden tooling marks."
+      },
+      "appearance_status": "Hirose p1 HRS and variable cavity mark face the board. No visible fixed legend on the exposed faces of SparkFun BOB-10031 photo 10031-01a. Omit hidden tooling marks."
+    },
+    "appearance_status": "Hirose p1 and SparkFun assembly photo. Approximate flange ribs, shell seams, retention springs, contact bends and tongue. Hirose product image is a family montage.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "contact"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "803072e59cb327b61842acc7f35f8e59439d2101069777f3dc4e21022dec8e21",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "6fe39203b3530846cb55ad65a607da5d06917e901a8b88311eba7973b963c0c9",
+  "model": {
+    "relative_path": "kicad_agents/display_model_hirose_zx80_b_5sa_30.py",
+    "sha256": "0025ac308069409dfa95d8178f72b0cd0b7298732f9282ba8c36f462fc02c0b3",
+    "actual_bounds_mm": [
+      20.55,
+      6.3,
+      14.15
+    ],
+    "source_face_colours": {
+      "coating": 7,
+      "termination": 19,
+      "contact": 5
+    },
+    "triangle_count": 5088,
+    "source_header": "\"\"\"Hirose ZX80-B-5SA(30), EDC-126145-30-00 p1. Seating plane at Z=0.\"\"\"\nPART = \"electronic_connector_micro_usb_surface_mount_5_pin_vertical_plug_hirose_zx80_b_5sa_30\"\nPACKAGE = \"zx80_b_5sa_30\"\nBOUNDS = [20.55, 6.30, 14.15]\nPAGE = 1\nMATERIALS = {\"coating\": (\"plastic\", [.013, .012, .015], .40),\n             \"termination\": (\"metal\", [.72, .70, .67], .28),\n             \"contact\": (\"metal\", [.93, .58, .19], .24)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\").box(w, d, h).translate((x, y, z))\n\n    # The screw cutouts open outwards. Axis of the mating shell is (0, 0).\n    base = box(0, .37, .60, 20.55, 6.30, 1.20)\n    for sign in (-1, 1):\n        cut = cq.Workplane(\"XY\", origin=(8.275 * sign, .37, -.2)).circle(1.6).extrude(1.6)\n        base = base.cut(cut).cut(box(9.5 * sign, .37, .6, 2.45, 3.2, 1.6))\n    base = base.cut(box(0, -2.2, .6, 5.9, 2.55, 1.6))\n    yield \"coating\", base.edges(\"|Z\").fillet(.18).val()\n    yield \"coating\", box(0, .22, 4.15, 8.55, 4.20, 5.9).edges(\"|Z\").fillet(.22).val()\n    for sign in (-1, 1):\n        for y, span in ((1.29, .7), (-1.86, 1.0)):\n            tab = box(sign * 3.325, y, -.575, .2, span, 1.15)\n            yield \"termination\", tab.edges(\"|X and <Z\").fillet(.12).val()\n        yield \"termination\", box(sign * 3.325, .05, 4.18, .2, 4.08, 5.95).val()\n        for y in (-1.2, 1.94):\n            yield \"coating\", box(sign * 4.45, y, 1.85, .4, 1.04, 1.30).val()\n\n    def profile(inset, z, h):\n        w, r = 3.41 - inset, .92 - inset\n        pts = [(-w, -r), (w, -r), (w, .12), (w - .8, r),\n               (-w + .8, r), (-w, .12)]\n        return cq.Workplane(\"XY\", origin=(0, 0, z)).polyline(pts).close().extrude(h)\n\n    shell = profile(0, 7.1, 5.9).edges(\"|Z\").fillet(.16).cut(profile(.17, 7., 6.2))\n    for x in (-1.65, 1.65):\n        shell = shell.cut(box(x, -.88, 10.95, .86, .55, 2.65))\n        yield \"termination\", box(x, -.85, 10.95, .61, .15, 2.65).val()\n    yield \"termination\", shell.val()\n    yield \"coating\", box(0, -.46, 10, 5.95, .58, 5.8).edges(\"|Z\").fillet(.1).val()\n    for x in (-1.3, -.65, 0, .65, 1.3):\n        yield \"termination\", box(x, -1.74, .08, .15, 1.36, .16).val()\n        yield \"termination\", box(x, -1.12, .68, .15, .15, 1.18).val()\n        yield \"contact\", box(x, -.10, 10.03, .22, .14, 5.65).val()\n",
+    "generator_sha256": "0025ac308069409dfa95d8178f72b0cd0b7298732f9282ba8c36f462fc02c0b3",
+    "adapter_sha256": "c668a0127323971fc98af617f366e0fbd67835830a07e7c0eb3425ed33bfed42"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "8f3856c00c83a7793a977f9d6fb76e52e11849886807621eab0767b6c2e21b2b"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "contact": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.93,
+            0.58,
+            0.19
+          ]
+        },
+        "roughness": 0.24,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 20.55,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "contact"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "62b80e7fa56358dee53549941a2261a1d9354b3778b9a408d30446ffb598bfea",
+      "bytes": 231215
+    },
+    "preview.webp": {
+      "sha256": "8b27e8564a41e6a9b5f2c7736e6a97b0d588eb6cc6191512d595ae80493dfb35",
+      "bytes": 5970
+    }
+  }
+}

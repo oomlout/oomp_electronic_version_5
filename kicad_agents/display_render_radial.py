@@ -23,7 +23,7 @@ from helper.render.radial.sleeve import (
     write_meshes, replace_grooved_top, prepare_radial,
 )
 from helper.render.radial.textures import create_textures, create_radial_textures
-from helper.render.radial.scene import render_scene
+from helper.render.radial.scene import render_scene, render_variant
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,7 +39,7 @@ RENDER_SOURCES = {
     "helper/three_d/kicad_step/step.py": "7a59f0f0298664a765178d02bc93ded1753feac857d5b43b9f94101a7bf59ea3",
     "helper/render/radial/working.py": "52c3380a7568c2033a4dc6389edf12dc1bd7b4ac2fcae1b1d05b494acc006c35",
     "helper/render/radial/textures.py": "dcbeda9c8d54ccba1915ca6178a87462a6965b0da27ead64e42f501d9891f15f",
-    "helper/render/radial/scene.py": "6a434b3e578aa4d4cddc4b817e111c4c252bf2fb00e882de39cdf6ee6de834a4",
+    "helper/render/radial/scene.py": "52e8189e7a5138fda976a51147b009d964b3beb3704b5f35a0a163b434bad1b9",
     "helper/render/radial/sleeve.py": "a4cabce99f8d976af2c6f433ca22ff348d0c3b04829e2ef3298a99d0d332f2ac"
 }
 
@@ -90,6 +90,7 @@ def generate(part_id, *, model_root=None, output=None, pixels=None, samples=None
     runtime = {name: version(name) for name in ('cadquery', 'cadquery-ocp', 'mitsuba', 'drjit', 'numpy', 'Pillow', 'opencv-python-headless')}
     axial = recipe.get('family') == 'axial_resistor'
     inputs = {'recipe': recipe, 'studio': studio, 'pixels': pixels, 'samples': samples,
+              'variant': render_variant(),
               'renderer_sha256': digest(__file__), 'marking_code_sha256': RENDER_SOURCES['helper/render/studio/markings.py'],
               'font_sha256': digest(find_font(recipe['marking']['font_file'])) if text and not axial else None,
               'runtime': runtime}
@@ -144,6 +145,7 @@ def generate(part_id, *, model_root=None, output=None, pixels=None, samples=None
         manifest['model']['source_bounds_mm'] = source_bounds
         manifest['model']['display_scale_xyz'] = recipe['model']['display_scale_xyz']
     (destination / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
+    print(f"Studio backend: {settings['variant']}", flush=True)
     print(f'Rendered {destination} ({settings["seconds"]} seconds)', flush=True)
 
 

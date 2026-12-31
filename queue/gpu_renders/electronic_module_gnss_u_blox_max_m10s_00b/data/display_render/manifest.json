@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_gnss_u_blox_max_m10s_00b",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "max_m10s_00b",
+    "represented_manufacturer": "u-blox",
+    "represented_mpn": "MAX-M10S-00B",
+    "model": {
+      "relative_path": "kicad_agents/display_model_max_m10s_00b.py",
+      "sha256": "1f0ea702a3f132e603dd3aef94016a2be7eec7214aaabc5b436eb41ca1aacf0f",
+      "source_url": "https://github.com/Xinyuan-LilyGO/documentation/blob/master/public/datasheet/MAX-M10S_DataSheet_UBX-20035208.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        10.1,
+        9.7,
+        2.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "carrier",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "MAX-M10S",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_gnss_u_blox_max_m10s_00b/datsheet.pdf",
+        "sha256": "e36d9c8585809c0dc486804d2634c66cd1888ad71af0f28ce0b830ffa8df6bec",
+        "document": "u-blox UBX-20035208 R08 30-Jan-2026 pp. 9, 11-12, 17, 20-21. Compare SparkFun advance R02 pp. 8-9 in queue/301_600/evidence/470/early.pdf.",
+        "page": 20,
+        "source_record": "config/zcode_part_details/electronic_module_gnss_u_blox_max_m10s_00b/working.yaml",
+        "rule": "Figure 6 right column MAX-M10S only. Omit second line, revision, QR and logo. Dot represents pin 1."
+      },
+      "appearance_status": "Figure 6 right column MAX-M10S only. Omit second line, revision, QR and logo. Dot represents pin 1.",
+      "maximum_width_mm": 5.82,
+      "maximum_height_mm": 0.95,
+      "rotation_degrees": 90,
+      "offset_x_mm": 3.26,
+      "offset_y_mm": 0.54,
+      "physical_aspect": true
+    },
+    "appearance_status": "Figure 4 and table 21. Eighteen 0.4 mm castellations, terminal width 0.7 at ends, 0.8 internal. Shield seams and finish approximate.",
+    "disable_bump_for": [
+      "carrier",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7d8c4dddf63e814e385b8dddaf5ea9ae24dbc1d26e820a301ea63a8fd923ed92",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "be1d6ef38c344d5f9ac188d6bf7982026bc78467af0be924411853e2fe6d4043",
+  "model": {
+    "relative_path": "kicad_agents/display_model_max_m10s_00b.py",
+    "sha256": "1f0ea702a3f132e603dd3aef94016a2be7eec7214aaabc5b436eb41ca1aacf0f",
+    "actual_bounds_mm": [
+      10.1,
+      9.7,
+      2.5
+    ],
+    "source_face_colours": {
+      "termination": 18,
+      "carrier": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 25956,
+    "source_header": "\"\"\"u-blox UBX-20035208 R08, figures 4 and 6. Pin 1 at lower left.\"\"\"\nPART = \"electronic_module_gnss_u_blox_max_m10s_00b\"\nPACKAGE = \"max_m10s_00b\"\nBOUNDS = [10.1, 9.7, 2.5]\nPAGE = 20\nMARKING = dict(policy=\"verified_literal\", text=\"MAX-M10S\", maximum_width_mm=5.82,\n               maximum_height_mm=.95, rotation_degrees=90, offset_x_mm=3.26,\n               offset_y_mm=.54, physical_aspect=True)\nMATERIALS = {\"carrier\": (\"plastic\", [.018, .058, .038], .42),\n             \"coating\": (\"metal\", [.58, .55, .49], .34),\n             \"termination\": (\"metal\", [.80, .49, .14], .31),\n             \"pin_indicator\": (\"plastic\", [.014, .015, .016], .45)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    base = box(0, 0, .025, 10.1, 9.7, .71)\n    for side in (-1, 1):\n        for i in range(-4, 5):\n            x = i * 1.1\n            w = .7 if abs(i) == 4 else .8\n            bore = cq.Workplane(\"XY\", origin=(x, side * 4.85, -.1))\n            base = base.cut(bore.circle(.23).extrude(1.))\n            land = box(x, side*4.35, 0, w, 1., .025)\n            land = land.union(box(x, side*4.35, .735, w, 1., .025))\n            barrel = bore.circle(.23).extrude(1.).intersect(box(x, side*4.6, 0, w, .50, .76))\n            yield \"termination\", land.union(barrel).cut(bore.circle(.20).extrude(1.)).val()\n    yield \"carrier\", base.val()\n    cover = box(0, 0, .76, 9.08, 9.10, 1.734).edges(\"|Z\").fillet(.32).edges(\">Z\").fillet(.36)\n    for side in (-1, 1):\n        for x in (-1.58, 1.58):\n            cover = cover.cut(box(x, side*4.42, .75, 1.55, .55, .29))\n    yield \"coating\", cover.val()\n    dot = cq.Workplane(\"XY\", origin=(-3.52, -3.14, 2.494)).circle(.32).extrude(.006)\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "1f0ea702a3f132e603dd3aef94016a2be7eec7214aaabc5b436eb41ca1aacf0f",
+    "adapter_sha256": "2befc3c6c735a44932c6a6757190e40ce9f9a9c22cbc843ab2f975382fc7f1ad"
+  },
+  "marking": {
+    "text": "MAX-M10S",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e36d9c8585809c0dc486804d2634c66cd1888ad71af0f28ce0b830ffa8df6bec"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.88,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.58,
+              0.55,
+              0.49
+            ]
+          },
+          "roughness": 0.34,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "carrier": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.018,
+            0.058,
+            0.038
+          ]
+        },
+        "alpha": 0.42,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 10.1,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "carrier",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "d231b50ddefcbeec637da8ade1f290a73ded5d8dcee59228bdb6389bc6b72538",
+      "bytes": 220597
+    },
+    "preview.webp": {
+      "sha256": "b2e586d63daeef72734a6ea34325b37b624c659b6b8eb330bfcd407eaf87675f",
+      "bytes": 7698
+    }
+  }
+}

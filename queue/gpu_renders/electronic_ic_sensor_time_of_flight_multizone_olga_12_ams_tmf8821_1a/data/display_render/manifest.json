@@ -10,9 +10,9 @@
     "represented_mpn": "TMF8821-1A",
     "model": {
       "relative_path": "kicad_agents/display_model_tmf8821_1a.py",
-      "sha256": "708c86a1009a9596e82b49fca38ac9b13efc3d720704a031f20571c75fabbaf6",
-      "source_url": "https://ams-osram.com/products/sensor-solutions/direct-time-of-flight-sensors-dtof/ams-tmf8821-configurable-4x4-multi-zone-time-of-flight-sensor",
-      "copyright": "OOMP listing-based illustration",
+      "sha256": "b6d39b7d043fb1dcea243b3f14b2260ed4ddb5af8192d99ff774fadcfbb5e08d",
+      "source_url": "https://look.ams-osram.com/m/52236c476132a095/original/TMF8820-21-28-Multizone-Time-of-Flight-Sensor.pdf",
+      "copyright": "OOMP drawing-based display illustration",
       "license": "Project source, display only",
       "expected_bounds_mm": [
         4.6,
@@ -27,19 +27,17 @@
         "pin_indicator",
         "termination"
       ],
-      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba",
-      "listing_bridge_sha256": "5d52b0c4db5c68da9eee67298da523939a84a988231e4578a3eee39118ac2c20"
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
     },
     "marking": {
       "policy": "unmarked_illustration",
       "text": "",
       "font_file": "arialbd.ttf",
       "evidence": {
-        "file": "config/zcode_part_details/electronic_ic_sensor_time_of_flight_multizone_olga_12_ams_tmf8821_1a/working.yaml",
-        "sha256": "b88227d9a99b56ab6cfb35cf5d8d3b4b540563f0abbafc9f11b99274aa13801d",
-        "document": "ams DS000693 v7-00 pp. 7\u201310 and 94. Read online at https://www.scribd.com/document/888915203/TMF882X-DS000693-7-00 . No local PDF. Manufacturer link https://look.ams-osram.com/m/52236c476132a095/original/TMF8820-21-28-Multizone-Time-of-Flight-Sensor.pdf . Product page confirms 4000 per reel Q65114A1279.",
-        "page": null,
-        "url": "https://ams-osram.com/products/sensor-solutions/direct-time-of-flight-sensors-dtof/ams-tmf8821-configurable-4x4-multi-zone-time-of-flight-sensor",
+        "file": "config/zcode_part_details/electronic_ic_sensor_time_of_flight_multizone_olga_12_ams_tmf8821_1a/datsheet.pdf",
+        "sha256": "17e76fe9962c9da2483a8e7eead8032c8938b3c47177ffd4e7c623cd96c2dda7",
+        "document": "ams OSRAM DS000693 v8-00, 2023-Aug-02. PDF pages 7\u201311, 95 (printed pages 6\u201310, 94), ordering information, pinout and Fig. 153. Product page confirms 4000 per reel Q65114A1279.",
+        "page": 95,
         "source_record": "config/zcode_part_details/electronic_ic_sensor_time_of_flight_multizone_olga_12_ams_tmf8821_1a/working.yaml",
         "rule": "Fig. 153 note 6. Only 8-digit bottom-side trace code, variable and omitted. Use pin 1 feature only."
       },
@@ -59,7 +57,7 @@
       "thumbnail_pixels": 480
     }
   },
-  "input_fingerprint": "7fb2593f74b7d65a7936c71e2e75ca96008da98429bad2983ca37506cf8f8e4c",
+  "input_fingerprint": "6ec34fe962b13dba06268b5982aafe593929bc2e7ac4ddcbba9c61910b4f4dc7",
   "runtime": {
     "cadquery": "2.8.0",
     "cadquery-ocp": "7.9.3.1.1",
@@ -69,10 +67,10 @@
     "Pillow": "13.0.0",
     "opencv-python-headless": "5.1.0.95"
   },
-  "recipe_sha256": "79cdc830a2af303b2cba79c25abb04bb74dabff69405818067ed8b4a1fee9abd",
+  "recipe_sha256": "ac1fa0db6a11cff361c2c5ea4f0148d38f28fc757060252380e4bef4036dbded",
   "model": {
     "relative_path": "kicad_agents/display_model_tmf8821_1a.py",
-    "sha256": "708c86a1009a9596e82b49fca38ac9b13efc3d720704a031f20571c75fabbaf6",
+    "sha256": "b6d39b7d043fb1dcea243b3f14b2260ed4ddb5af8192d99ff774fadcfbb5e08d",
     "actual_bounds_mm": [
       4.6,
       2.0,
@@ -86,9 +84,9 @@
       "pin_indicator": 1
     },
     "triangle_count": 36332,
-    "source_header": "\"\"\"DS000693 v7, Figure 153. VCSEL left and pin 1 lower left. No trace code.\"\"\"\nPART = \"electronic_ic_sensor_time_of_flight_multizone_olga_12_ams_tmf8821_1a\"\nMPN = \"TMF8821-1A\"\nPACKAGE = \"ams_olga12\"\nREVIEWED_FOOTPRINT = \"Sensor_Distance:AMS_OLGA12\"\nONLINE_DRAWING = \"https://www.scribd.com/document/888915203/TMF882X-DS000693-7-00\"\nBOUNDS = [4.6, 2., 1.4]\nMATERIALS = {\"substrate\": (\"plastic\", [.070, .056, .050], .48),\n             \"coating\": (\"plastic\", [.021, .019, .021], .35),\n             \"lens\": (\"lens\", [.067, .037, .068], .14),\n             \"pin_indicator\": (\"plastic\", [.007, .006, .008], .52),\n             \"termination\": (\"metal\", [.75, .43, .09], .35)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in range(6):\n        for y in (-.675, .675):\n            yield \"termination\", box(.82*x-2.05, y, 0, .35, .5, .022).edges(\"|Z\").fillet(.024).val()\n    yield \"substrate\", box(0, 0, .022, 4.6, 2., .178).val()\n    shell = box(0, 0, .2, 4.6, 2., 1.2).edges(\"|Z\").fillet(.09).edges(\">Z\").fillet(.043)\n    for x, w, d, edge in ((-1.235, 1.03, 1.154, .165), (1.119, 1.168, 1.304, .196)):\n        shell = shell.cut(box(x, 0, 1.32, w, d, .2).edges(\"|Z\").fillet(.20))\n        hole = box(x, 0, 1.205, w-edge*2, d-edge*2, .21).edges(\"|Z\").fillet(.124)\n        shell = shell.cut(hole)\n        yield \"lens\", box(x, 0, 1.205, w-edge*2, d-edge*2, .092).edges(\"|Z\").fillet(.124).edges(\">Z\").fillet(.025).val()\n    dot = cq.Workplane(\"XY\", origin=(-1.972, -.739, 1.37)).circle(.107)\n    yield \"coating\", shell.cut(dot.extrude(.09)).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-1.972, -.739, 1.37)).circle(.107).extrude(.009).val()\n",
-    "generator_sha256": "708c86a1009a9596e82b49fca38ac9b13efc3d720704a031f20571c75fabbaf6",
-    "adapter_sha256": "e33231ab777c974f20562e776e1101d5ad9fc940e41333f6d263051b59e67bad"
+    "source_header": "\"\"\"DS000693 v8, Figure 153. VCSEL left and pin 1 lower left. No trace code.\"\"\"\nPART = \"electronic_ic_sensor_time_of_flight_multizone_olga_12_ams_tmf8821_1a\"\nMPN = \"TMF8821-1A\"\nPACKAGE = \"ams_olga12\"\nPAGE = 95\nBOUNDS = [4.6, 2., 1.4]\nMATERIALS = {\"substrate\": (\"plastic\", [.070, .056, .050], .48),\n             \"coating\": (\"plastic\", [.021, .019, .021], .35),\n             \"lens\": (\"lens\", [.067, .037, .068], .14),\n             \"pin_indicator\": (\"plastic\", [.007, .006, .008], .52),\n             \"termination\": (\"metal\", [.75, .43, .09], .35)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in range(6):\n        for y in (-.675, .675):\n            yield \"termination\", box(.82*x-2.05, y, 0, .35, .5, .022).edges(\"|Z\").fillet(.024).val()\n    yield \"substrate\", box(0, 0, .022, 4.6, 2., .178).val()\n    shell = box(0, 0, .2, 4.6, 2., 1.2).edges(\"|Z\").fillet(.09).edges(\">Z\").fillet(.043)\n    for x, w, d, edge in ((-1.235, 1.03, 1.154, .165), (1.119, 1.168, 1.304, .196)):\n        shell = shell.cut(box(x, 0, 1.32, w, d, .2).edges(\"|Z\").fillet(.20))\n        hole = box(x, 0, 1.205, w-edge*2, d-edge*2, .21).edges(\"|Z\").fillet(.124)\n        shell = shell.cut(hole)\n        yield \"lens\", box(x, 0, 1.205, w-edge*2, d-edge*2, .092).edges(\"|Z\").fillet(.124).edges(\">Z\").fillet(.025).val()\n    dot = cq.Workplane(\"XY\", origin=(-1.972, -.739, 1.37)).circle(.107)\n    yield \"coating\", shell.cut(dot.extrude(.09)).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-1.972, -.739, 1.37)).circle(.107).extrude(.009).val()\n",
+    "generator_sha256": "b6d39b7d043fb1dcea243b3f14b2260ed4ddb5af8192d99ff774fadcfbb5e08d",
+    "adapter_sha256": "5cd55cd4583412a9bb64d7bd75d2c2eee9ac96cb981e6ed7b5a5a9d95cc271bc"
   },
   "marking": {
     "text": "",
@@ -100,7 +98,7 @@
         512
       ]
     },
-    "evidence_sha256": "b88227d9a99b56ab6cfb35cf5d8d3b4b540563f0abbafc9f11b99274aa13801d"
+    "evidence_sha256": "17e76fe9962c9da2483a8e7eead8032c8938b3c47177ffd4e7c623cd96c2dda7"
   },
   "studio": {
     "schema_version": 1,
@@ -182,7 +180,7 @@
   },
   "render": {
     "variant": "cuda_ad_rgb",
-    "seconds": 2.18,
+    "seconds": 2.14,
     "samples": 256,
     "pixels": 1400,
     "materials": {
@@ -307,12 +305,12 @@
   "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
   "artifacts": {
     "render.png": {
-      "sha256": "eb7be52b1e6e1894cf126d378d908029d02472a14323217dac4b72eada303ad0",
-      "bytes": 184897
+      "sha256": "50cecff18776d9d08342e22bd1846be8196198927c6bcf22973c77657f2091b5",
+      "bytes": 184037
     },
     "preview.webp": {
-      "sha256": "ec8abab36b6c93d9f5d2866175eaec84bcc604c3ebf57da0d28c5970722c2303",
-      "bytes": 4960
+      "sha256": "b21996b23f27125f59166ced7129fb89af71064769e26e4c92f444fe5af56834",
+      "bytes": 4924
     }
   }
 }

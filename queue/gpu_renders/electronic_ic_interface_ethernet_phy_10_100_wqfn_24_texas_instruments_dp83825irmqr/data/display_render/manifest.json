@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "rmq0024a",
+    "represented_manufacturer": "Texas Instruments",
+    "represented_mpn": "DP83825IRMQR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_dp83825irmqr.py",
+      "sha256": "c7b07d3e29e7309acd01dfe9c3ea8caa2020db12d1c24a0cd31a404ab03634f8",
+      "source_url": "https://www.ti.com/lit/gpn/DP83825I",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        3.0,
+        0.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "825I",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr/datsheet.pdf",
+        "sha256": "ec16ad2e7f01ede18aea5fbc39349cf4e6bceabc3541e6d3d43fc7bf17e3cb06",
+        "document": "TI DP83825I Rev. C pp. 3\u20135, 92, 96\u201398 and LCSC C783599. SparkFun specifies the I datasheet. RMQR 3000-piece reel candidate.",
+        "page": 92,
+        "source_record": "config/zcode_part_details/electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr/working.yaml",
+        "rule": "825I at upper left, upright to right of pin 1 dot per C783599 and p. 92. Omit logo and trace lines."
+      },
+      "appearance_status": "825I at upper left, upright to right of pin 1 dot per C783599 and p. 92. Omit logo and trace lines.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.19,
+      "maximum_height_mm": 0.36,
+      "offset_x_mm": -0.31,
+      "offset_y_mm": 0.86
+    },
+    "appearance_status": "TI p. 96 nominal terminals and maximum height. KiCad RMQ STEP absent locally. Approximate mold radii, index, EP chamfer and termination finish.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "356d2c39ab07b1304472575486c5c78e65463beddecb7c333cdd0bf776f653de",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "5fdd6880d135654d93455a7054b899515963c95cde8dfbf782747bbc52b8a574",
+  "model": {
+    "relative_path": "kicad_agents/display_model_dp83825irmqr.py",
+    "sha256": "c7b07d3e29e7309acd01dfe9c3ea8caa2020db12d1c24a0cd31a404ab03634f8",
+    "actual_bounds_mm": [
+      3.0,
+      3.0,
+      0.8
+    ],
+    "source_face_colours": {
+      "termination": 25,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 31888,
+    "source_header": "\"\"\"DP83825I RMQ0024A, TI 4221088/B. Pin one upper left.\"\"\"\nPART = \"electronic_ic_interface_ethernet_phy_10_100_wqfn_24_texas_instruments_dp83825irmqr\"\nPACKAGE = \"rmq0024a\"\nBOUNDS = [3., 3., .80]\nPAGE = 92\nMARKING = dict(policy=\"verified_literal\", text=\"825I\", physical_aspect=True,\n               maximum_width_mm=1.19, maximum_height_mm=.36,\n               offset_x_mm=-.31, offset_y_mm=.86)\nINK = (\"plastic\", [.33, .32, .29], .48)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.017, .016, .020], .46),\n    \"termination\": (\"metal\", [.74, .61, .40], .32),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    body = box(0, 0, .025, 3, 3, .775).edges(\"|Z\").fillet(.04).edges(\">Z\").fillet(.032)\n    for sign in (-1, 1):\n        v = sign * 1.375\n        for u in (-.9, -.5, 0., .5, .9):\n            width = .20 if u else .40\n            for x, y, w, d in ((v, u, .25, width), (u, v, width, .25)):\n                pad = box(x, y, 0, w, d, .125).edges(\"|Z\").fillet(.015)\n                body = body.cut(pad)\n                yield \"termination\", pad.val()\n        for col in (-1, 1):\n            corner = box(col*1.325, sign*1.325, 0, .25, .25, .025)\n            yield \"termination\", corner.edges(\"|Z\").fillet(.038).val()\n    yield \"termination\", box(0, 0, 0, 1.9, 1.9, .025).edges(\"|Z and <X and >Y\").chamfer(.245).val()\n    dot = cq.Workplane(\"XY\", origin=(-1.15, 1.1, .79)).circle(.10).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "c7b07d3e29e7309acd01dfe9c3ea8caa2020db12d1c24a0cd31a404ab03634f8",
+    "adapter_sha256": "795b9cc3e06384d7ecd0e0968d605d919fcd337a83c6df04e845e030ea16a05c"
+  },
+  "marking": {
+    "text": "825I",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "ec16ad2e7f01ede18aea5fbc39349cf4e6bceabc3541e6d3d43fc7bf17e3cb06"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 5.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.017,
+              0.016,
+              0.02
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.33,
+              0.32,
+              0.29
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 3.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e8cb226384d386d691c898a15f7fda6969aed10ffaf8b3931f05f4a22ddbd7c7",
+      "bytes": 179248
+    },
+    "preview.webp": {
+      "sha256": "53eaebb04085127d7462658c3832ca74799f6d8f889dcffdfc2bce322d66dc9e",
+      "bytes": 5254
+    }
+  }
+}

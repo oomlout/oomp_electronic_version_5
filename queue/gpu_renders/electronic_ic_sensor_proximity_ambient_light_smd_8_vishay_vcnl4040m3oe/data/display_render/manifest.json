@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_proximity_ambient_light_smd_8_vishay_vcnl4040m3oe",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "vcnl4040m3oe",
+    "represented_manufacturer": "Vishay",
+    "represented_mpn": "VCNL4040M3OE",
+    "model": {
+      "relative_path": "kicad_agents/display_model_vcnl4040m3oe.py",
+      "sha256": "fc059f6e563a5678bcf59f1ed6eeb104a594ace0e712dcc4ea5f5e588992686b",
+      "source_url": "https://www.vishay.com/docs/84274/vcnl4040.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.0,
+        2.0,
+        1.1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "base",
+        "die",
+        "emitter",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_proximity_ambient_light_smd_8_vishay_vcnl4040m3oe/datsheet.pdf",
+        "sha256": "bb692575a801725eb389730d28e6aa9ef443b374a17a8036e369778d565c78a1",
+        "document": "Vishay 84274 Rev 2.0 pp. 1\u20133, 7, 14, 16. Tape and reel MOQ 2500. Exclude -H5 interposer with 3.65 mm height.",
+        "page": 14,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_proximity_ambient_light_smd_8_vishay_vcnl4040m3oe/working.yaml",
+        "rule": "P. 1 shows two optical windows and no top lettering. Omit production identifiers."
+      },
+      "appearance_status": "P. 1 shows two optical windows and no top lettering. Omit production identifiers."
+    },
+    "appearance_status": "Figs. 14\u201315 and p. 1 photo. Window depths, die detail, metal cutouts and layer split approximate.",
+    "disable_bump_for": [
+      "coating",
+      "base",
+      "die",
+      "emitter",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1e619a8098fa45ffc0a441c1b3238ae24e0e80a21d6eb8e7cc9188a9d3dc35bf",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "05750ad4dbc3923bc7808c69b4e1028da362d83baa4879fe5ae0bd8ec2013544",
+  "model": {
+    "relative_path": "kicad_agents/display_model_vcnl4040m3oe.py",
+    "sha256": "fc059f6e563a5678bcf59f1ed6eeb104a594ace0e712dcc4ea5f5e588992686b",
+    "actual_bounds_mm": [
+      4.0,
+      2.0,
+      1.1
+    ],
+    "source_face_colours": {
+      "base": 1,
+      "coating": 1,
+      "emitter": 1,
+      "die": 1,
+      "termination": 10
+    },
+    "triangle_count": 2692,
+    "source_header": "\"\"\"Vishay 84274 Fig. 14 rotated CCW. Standard VCNL4040 without interposer.\"\"\"\nPART = \"electronic_ic_sensor_proximity_ambient_light_smd_8_vishay_vcnl4040m3oe\"\nPACKAGE = \"vcnl4040m3oe\"\nPAGE = 14\nBOUNDS = [4., 2., 1.1]\nMATERIALS = {\n    \"coating\": (\"plastic\", [.015, .013, .015], .43),\n    \"base\": (\"plastic\", [.032, .024, .027], .50),\n    \"die\": (\"metal\", [.084, .065, .084], .22),\n    \"emitter\": (\"metal\", [.35, .233, .130], .33),\n    \"termination\": (\"metal\", [.87, .52, .16], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w,d,h,centered=(True,True,False))\n\n    def disc(x, z, radius, h):\n        return cq.Workplane(\"XY\", origin=(x,0,z)).circle(radius).extrude(h)\n\n    yield \"base\", box(0,0,.018,4,2,.35).edges(\"|Z\").fillet(.02).val()\n    cap = box(0,0,.368,4,2,.732).edges(\"|Z\").fillet(.02)\n    sensor = disc(1.45,.96,.55,.16).cut(box(2.37,0,.95,1,2,.19))\n    yield \"coating\", cap.cut(disc(-1.15,.72,.60,.4)).cut(sensor).val()\n    yield \"emitter\", disc(-1.15,.72,.39,.007).val()\n    yield \"die\", box(1.40,0,.96,.62,.73,.012).val()\n    for y in (-.13,.10):\n        yield \"termination\", box(1.41,y,.972,.60,.018,.004).val()\n    for i in range(4):\n        for side in (-1,1):\n            land = box((i-1.5)*1.075,side*.70,0,.675,.50,.018)\n            if i < 2:\n                land = land.cut(disc(-1.15,-.01,.55,.04))\n            yield \"termination\", land.val()\n",
+    "generator_sha256": "fc059f6e563a5678bcf59f1ed6eeb104a594ace0e712dcc4ea5f5e588992686b",
+    "adapter_sha256": "7cbc27ab9aac7698ff6c92c8b82a429a9edf53214e97fe9aa4f47fa0cb9b3efe"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "bb692575a801725eb389730d28e6aa9ef443b374a17a8036e369778d565c78a1"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.13,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "base": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.032,
+            0.024,
+            0.027
+          ]
+        },
+        "alpha": 0.5,
+        "int_ior": 1.52
+      },
+      "die": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.084,
+            0.065,
+            0.084
+          ]
+        },
+        "roughness": 0.22,
+        "metallic": 1.0
+      },
+      "emitter": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.35,
+            0.233,
+            0.13
+          ]
+        },
+        "roughness": 0.33,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 4.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "base",
+      "coating",
+      "emitter",
+      "die",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "37064fcd1b2f1405503534d5456812d4d7c41649d15ded233ae75a5084f1cb91",
+      "bytes": 171182
+    },
+    "preview.webp": {
+      "sha256": "223fc0510fd7a708150682008366d9427b513e0ad597246788692e8f866c48f4",
+      "bytes": 4974
+    }
+  }
+}

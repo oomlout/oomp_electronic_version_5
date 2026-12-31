@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_potentiometer_trimmer_surface_mount_100_kilo_ohm_bourns_tc33x_2_104e",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "potentiometer",
+    "package": "tc33x_104",
+    "represented_manufacturer": "Bourns",
+    "represented_mpn": "TC33X-2-104E",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tc33x_104.py",
+      "sha256": "42119f2f1b29a03e687738bcafe28cf2d936efc4fd4c65ac45b239132996d048",
+      "source_url": "https://www.bourns.com/docs/Product-Datasheets/TC33.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.8,
+        3.0,
+        1.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "pin_indicator",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_potentiometer_trimmer_surface_mount_100_kilo_ohm_bourns_tc33x_2_104e/datsheet.pdf",
+        "sha256": "b13258ee9f777b70198554ad4ed43cab2167b2bdf31bdcbe52c4956bfff1adbf",
+        "document": "TC33 rev. 08/19 page 1 right column TC33X-2, page 2 resistance code and ordering. LCSC C719186 top and underside in queue/601_1100/evidence/668/.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_potentiometer_trimmer_surface_mount_100_kilo_ohm_bourns_tc33x_2_104e/working.yaml",
+        "rule": "Manufacturer specifies part marking code without a readable example. C719186 photos show no legible legend on either face. Omit text pending evidence. 104 is an order code."
+      },
+      "appearance_status": "Manufacturer specifies part marking code without a readable example. C719186 photos show no legible legend on either face. Omit text pending evidence. 104 is an order code."
+    },
+    "appearance_status": "Drawing and C719186 photos. Ceramic base, dark track, silver rotor with recessed cross and central eyelet. Shown at a single setting. Rotor pressings, track, film thicknesses and clips illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "935f91bfe0882a5906efaff24da790ae4228808943be2ec59bd7ae310d16e44d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "840a3bcad02329bc0058d1a4a7825d13f4a8772096defa4d3a4c1eb5ab0265da",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tc33x_104.py",
+    "sha256": "42119f2f1b29a03e687738bcafe28cf2d936efc4fd4c65ac45b239132996d048",
+    "actual_bounds_mm": [
+      3.8000000000000003,
+      3.0000000000000004,
+      1.2000000000000002
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 7,
+      "pin_indicator": 1
+    },
+    "triangle_count": 27144,
+    "source_header": "\"\"\"TC33X-2, Bourns drawing p. 1. Map the top view to KiCad pad orientation.\"\"\"\nPART = \"electronic_potentiometer_trimmer_surface_mount_100_kilo_ohm_bourns_tc33x_2_104e\"\nPACKAGE = \"tc33x_104\"\nBOUNDS = [3.8, 3.0, 1.2]\nPAGE = 1\nMATERIALS = {\"coating\": (\"plastic\", [.84, .81, .74], .52),\n             \"pin_indicator\": (\"plastic\", [.022, .021, .019], .58),\n             \"termination\": (\"metal\", [.71, .69, .64], .28)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\").box(w, d, h).translate((x, y, z))\n\n    def ring(z, h, r, bore):\n        return (cq.Workplane(\"XY\", origin=(0, .10, z))\n                .circle(r).circle(bore).extrude(h))\n\n    def orient(item):\n        return item.rotate((0, 0, 0), (0, 0, 1), -90).val()\n\n    bore = cq.Workplane(\"XY\").center(0, .10).circle(.20).extrude(2)\n    base = box(0, 0, .32, 3, 3.56, .40).edges(\"|Z\").fillet(.14)\n    yield \"coating\", orient(base.cut(bore))\n    for x in (-.86, .86):\n        clip = (box(x, -1.45, .06, .92, .90, .12)\n                .union(box(x, -1.84, .35, .65, .12, .56))\n                .union(box(x, -1.60, .58, .65, .60, .12)))\n        yield \"termination\", orient(clip.edges(\"|X\").fillet(.035))\n    foot = ring(0, .12, .75, .2).union(box(0, 1, .06, 1.5, 1.35, .12))\n    foot = foot.union(box(0, 1.64, .06, .56, .28, .12))\n    yield \"termination\", orient(foot)\n    yield \"termination\", orient(box(0, 1.84, .57, .56, .12, 1.14).edges(\"|X\").fillet(.04))\n    track = ring(.52, .20, 1.29, .55).cut(box(0, -1.1, .65, .82, 1, .5))\n    yield \"pin_indicator\", orient(track)\n    yield \"termination\", orient(ring(.12, .72, .51, .20).edges(\">Z\").fillet(.07))\n    cup = ring(.72, .35, 1, .76)\n    yield \"termination\", orient(cup)\n    rotor = (ring(1.07, .13, 1.50, .68)\n             .intersect(box(0, .04, 1.13, 3.1, 2.68, .4))\n             .union(box(0, -1.30, 1.135, 1.30, .42, .13)))\n    for w, d in ((2.10, .50), (.50, 2.10)):\n        rotor = rotor.cut(box(0, .10, 1.13, w, d, .60))\n    yield \"termination\", orient(rotor.edges(\"|Z\").fillet(.018))\n",
+    "generator_sha256": "42119f2f1b29a03e687738bcafe28cf2d936efc4fd4c65ac45b239132996d048",
+    "adapter_sha256": "393657f4d0a9fddcec95b06c8e1e7546e61bb3edcc96aeaef8fb4c11457ac9fe"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b13258ee9f777b70198554ad4ed43cab2167b2bdf31bdcbe52c4956bfff1adbf"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.99,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 3.8000000000000003,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5668a311ecf15be0ea3315fd8f3bfd8a7139c4a07b250e819e172edc5796c359",
+      "bytes": 211206
+    },
+    "preview.webp": {
+      "sha256": "9c24be2c4105e233f7e6a0b481a8b7cb2f7a532c34998ec9c208f1862b3f07ac",
+      "bytes": 6122
+    }
+  }
+}

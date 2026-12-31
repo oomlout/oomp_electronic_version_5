@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "same_sky_sds_50j",
+    "represented_manufacturer": "Same Sky",
+    "represented_mpn": "SDS-50J",
+    "model": {
+      "relative_path": "kicad_agents/display_model_same_sky_sds_50j.py",
+      "sha256": "bdd7c0f1f73c376f6e8658f623c0e286ce7b732106e3f35922efd265faa4ce9b",
+      "source_url": "https://www.sameskydevices.com/product/resource/sds-j.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        20.0,
+        15.8,
+        24.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "insert",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j/datsheet.pdf",
+        "sha256": "36d47f490f1d73719ebf3bc2ba5d8d6835ff206a2082e0ee9bb1750e38063a6a",
+        "document": "Same Sky (formerly CUI Devices) SDS-J 09/12/2024. Series data p. 1, SDS-50J only, lower drawing p. 3.",
+        "page": 3,
+        "source_record": "config/zcode_part_details/electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j/working.yaml",
+        "rule": "No fixed printed legend established. Omit drawing callouts and contact numbers."
+      },
+      "appearance_status": "No fixed printed legend established. Omit drawing callouts and contact numbers."
+    },
+    "appearance_status": "SDS-50J p. 3, approximate cavity, contact section, rear cover, shield, posts and tail bends. Drawing-based display only.",
+    "disable_bump_for": [
+      "coating",
+      "insert",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "758b506f7359f24ad90b10cf531ebe0dcda774e9530e8a7b1c5439d91f763104",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "24e178ad1db7da4f04600e2eec0cf36d5853b457a2c7099473fe5e0e45808269",
+  "model": {
+    "relative_path": "kicad_agents/display_model_same_sky_sds_50j.py",
+    "sha256": "bdd7c0f1f73c376f6e8658f623c0e286ce7b732106e3f35922efd265faa4ce9b",
+    "actual_bounds_mm": [
+      20.0,
+      15.8,
+      24.6
+    ],
+    "source_face_colours": {
+      "coating": 3,
+      "insert": 2,
+      "termination": 13
+    },
+    "triangle_count": 12336,
+    "source_header": "\"\"\"SDS-50J, right-angle socket. Mating face toward -Y, earth tabs in front.\"\"\"\nPART = \"electronic_connector_din_5_pin_180_degree_through_hole_right_angle_same_sky_sds_50j\"\nPACKAGE = \"same_sky_sds_50j\"\nBOUNDS = [20., 15.8, 24.6]\nPAGE = 3\nMATERIALS = {\n    \"coating\": (\"plastic\", [.021, .022, .024], .43),\n    \"insert\": (\"plastic\", [.037, .038, .041], .49),\n    \"termination\": (\"metal\", [.74, .72, .70], .31),\n}\n\n\ndef solids():\n    import cadquery as cq\n    from math import radians, sin, cos\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def cyl(x, y, z, r, d):\n        return cq.Workplane(\"XZ\", origin=(x, y, z)).circle(r).extrude(-d)\n\n    face = box(0, -7, 3.5, 20, 1.8, 21.1).edges(\"|Y\").fillet(.15)\n    back = box(0, -.98, 3.5, 19.5, 10.24, 8).union(cyl(0, -6.1, 13.5, 8, 10.24))\n    body = face.union(back).cut(cyl(0, -8, 13.5, 6.25, 9))\n    for a in [90, 205, 335]:\n        x, z = 9.5*cos(radians(a)), 13.5 + 9.5*sin(radians(a))\n        body = body.cut(cyl(x, -8, z, .8, 6.1))\n    yield \"coating\", body.val()\n    yield \"insert\", box(0, 4.89, 4.2, 18, 1.5, 9.27).union(cyl(0, 4.14, 13.5, 7.95, 1.5)).val()\n\n    insert = cyl(0, -7.75, 13.5, 4.95, 8.75).cut(box(0, -3.5, 17.32, 2, 9, 2))\n    for a in [0, 45, 90, 135, 180]:\n        x, z = 3.5*cos(radians(a)), 13.5 - 3.5*sin(radians(a))\n        insert = insert.cut(cyl(x, -8, z, .767, 8.6))\n        yield \"termination\", cyl(x, -7.2, z, .76, 7.7).cut(cyl(x, -7.3, z, .69, 7.5)).val()\n    yield \"insert\", insert.val()\n    yield \"termination\", box(0, -6.55, 4.6, 5.5, 2.7, .5).val()\n    for x in [-2.5, 2.5]:\n        yield \"termination\", box(x, -5.4, 0, .5, .8, 4.6).edges(\"<Z\").chamfer(.15).val()\n    for x, y in [(-7.5, 4.6), (0, 4.6), (7.5, 4.6), (-5, 7.1), (5, 7.1)]:\n        yield \"termination\", box(x, y, 0, .44, .76, 10.6).union(\n            box(x, (y+4.75)/2, 10.6, .44, y-3.15, .5)).val()\n    for x in [-7.5, 7.5]:\n        yield \"coating\", cq.Workplane(\"XY\", origin=(x, -.4, 1.75)).circle(1.1).extrude(1.75).val()\n",
+    "generator_sha256": "bdd7c0f1f73c376f6e8658f623c0e286ce7b732106e3f35922efd265faa4ce9b",
+    "adapter_sha256": "6a4f59180eaa0dea3770aa8b01fdafcb908cb80dc9073084911d751c10fe1995"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "36d47f490f1d73719ebf3bc2ba5d8d6835ff206a2082e0ee9bb1750e38063a6a"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.21,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "insert": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.037,
+            0.038,
+            0.041
+          ]
+        },
+        "alpha": 0.49,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 24.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "insert",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "284bb41725571504d9f434ad4df57d8c5d07f61bac5e5e6f3bdf8ed16d60a744",
+      "bytes": 199973
+    },
+    "preview.webp": {
+      "sha256": "7e684d1df3af91e5574280976025bb2106d6a788c32f64cfb3ac05eefc7513b8",
+      "bytes": 4660
+    }
+  }
+}

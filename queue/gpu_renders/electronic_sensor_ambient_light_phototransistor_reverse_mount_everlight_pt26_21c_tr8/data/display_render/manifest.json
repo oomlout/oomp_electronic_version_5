@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_ambient_light_phototransistor_reverse_mount_everlight_pt26_21c_tr8",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "sensor",
+    "package": "pt26_21c_tr8",
+    "represented_manufacturer": "Everlight",
+    "represented_mpn": "PT26-21C/TR8",
+    "model": {
+      "relative_path": "kicad_agents/display_model_pt26_21c_tr8.py",
+      "sha256": "f6f47a2b89dee2f9ca08554f072130e1b77e3c0fa2e0f8a9e75b920cb1b3c5be",
+      "source_url": "https://everlightamericas.com/datasheets/DPT-0000247.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.2,
+        1.6,
+        1.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "lens",
+        "collector"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_ambient_light_phototransistor_reverse_mount_everlight_pt26_21c_tr8/datsheet.pdf",
+        "sha256": "a96a39076c6e3137ea80d97a79db22ad8855ba9c7ed72e35de083a5138f0de29",
+        "document": "Everlight DPT-0000247 Rev 6 pp. 1\u20133. PT26-21C/TR8 drawing and header control over inconsistent B in prose. Adafruit badge photos in queue/301_600/evidence/523.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_sensor_ambient_light_phototransistor_reverse_mount_everlight_pt26_21c_tr8/working.yaml",
+        "rule": "P. 2 collector mark and source_photo.png support green rear tab pointing toward 2. No lettering."
+      },
+      "appearance_status": "P. 2 collector mark and source_photo.png support green rear tab pointing toward 2. No lettering."
+    },
+    "appearance_status": "Lens profile, green ink edges, wrap thickness and finishes illustrative. pinout.png confirms sensor window.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "lens",
+      "collector"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "9b4d92896802860b8b27acad48b6891590f42757f66c918e91201d84c7a4fe36",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "781006631006c69947e74c7bec6ae3651d6585108de068bb68386e33be55f885",
+  "model": {
+    "relative_path": "kicad_agents/display_model_pt26_21c_tr8.py",
+    "sha256": "f6f47a2b89dee2f9ca08554f072130e1b77e3c0fa2e0f8a9e75b920cb1b3c5be",
+    "actual_bounds_mm": [
+      3.2,
+      1.6,
+      1.9
+    ],
+    "source_face_colours": {
+      "lens": 1,
+      "coating": 1,
+      "termination": 2,
+      "collector": 1
+    },
+    "triangle_count": 6306,
+    "source_header": "\"\"\"Everlight PT26-21C/TR8, viewed from the solder side of the PCB.\"\"\"\nPART = \"electronic_sensor_ambient_light_phototransistor_reverse_mount_everlight_pt26_21c_tr8\"\nPACKAGE = \"pt26_21c_tr8\"\nBOUNDS = [3.2, 1.6, 1.9]\nPAGE = 2\nMATERIALS = {\n    \"coating\": (\"plastic\", [.87, .82, .66], .30),\n    \"termination\": (\"metal\", [.74, .73, .69], .28),\n    \"lens\": (\"lens\", [.68, .64, .54], .16),\n    \"collector\": (\"plastic\", [.008, .29, .15], .34),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, 0, z)).box(w, d, h, centered=(True, True, False))\n\n    # Dome faces down through the PCB. Its apex is the origin in Z.\n    dome = cq.Workplane(\"XY\", origin=(0, 0, .8)).sphere(.8)\n    stem = cq.Workplane(\"XY\", origin=(0, 0, .8)).circle(.8).extrude(.75)\n    yield \"lens\", stem.union(dome).val()\n    board = box(0, 1.55, 3.1, 1.6, .30)\n    yield \"coating\", board.val()\n    for side in (-1, 1):\n        wrap = box(1.3 * side, 1.5, .6, 1.6, .40)\n        yield \"termination\", wrap.cut(board).val()\n    # Back face, collector tab points to terminal 2.\n    symbol = box(-.22, 1.85, 1., .92, .008).union(box(.58, 1.85, .60, .38, .008))\n    yield \"collector\", symbol.val()\n",
+    "generator_sha256": "f6f47a2b89dee2f9ca08554f072130e1b77e3c0fa2e0f8a9e75b920cb1b3c5be",
+    "adapter_sha256": "25baaa0cbcb9a0e0ed2fe02ffc805e03d033c21aca0691abc15c27b15894ec2c"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "a96a39076c6e3137ea80d97a79db22ad8855ba9c7ed72e35de083a5138f0de29"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.67,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.68,
+            0.64,
+            0.54
+          ]
+        },
+        "roughness": 0.16,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      },
+      "collector": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.008,
+            0.29,
+            0.15
+          ]
+        },
+        "alpha": 0.34,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 3.2,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "lens",
+      "coating",
+      "termination",
+      "collector"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c2a98a3f72ed57a65cf6fed6a4edd1514c326857eb58755477edd511fd8b0846",
+      "bytes": 112464
+    },
+    "preview.webp": {
+      "sha256": "7390e6e5b05c97957efa11f7ff51c9e054516009d16612f6db3c45c2c49f9029",
+      "bytes": 3924
+    }
+  }
+}

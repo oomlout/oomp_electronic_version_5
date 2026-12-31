@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_optocoupler_dual_phototransistor_soic_8_vishay_ild213t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "ild213t_soic8",
+    "represented_manufacturer": "Vishay",
+    "represented_mpn": "ILD213T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ild213t.py",
+      "sha256": "fae2294a4f626cbcf260c35854dab4838a2226867e158f83dbd3b2840f1c45c0",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/943ba57031b8f8d8b03588758f80a79c.pdf?productCode=C435834",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        6.1,
+        5.84,
+        3.32
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "D213",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_optocoupler_dual_phototransistor_soic_8_vishay_ild213t/datsheet.pdf",
+        "sha256": "e5b7524a06d3153c97e16adf530503df175d5bbb6b091827fb92303cb5e798fe",
+        "document": "Vishay 83647 rev 2.1 pp. 1\u20132, 6\u20137 and LCSC C435834. EAGLE device ILD213T plus variant -IDL213T. Correct order ILD213T per Vishay ordering table and matching pinout.",
+        "page": 6,
+        "source_record": "config/zcode_part_details/electronic_ic_optocoupler_dual_phototransistor_soic_8_vishay_ild213t/working.yaml",
+        "rule": "C435834 photo D213 above trace line, index lower left before rotation. See p. 6 for format. Omit lot line and T suffix."
+      },
+      "appearance_status": "C435834 photo D213 above trace line, index lower left before rotation. See p. 6 for format. Omit lot line and T suffix.",
+      "maximum_width_mm": 1.95,
+      "maximum_height_mm": 0.61,
+      "rotation_degrees": 270,
+      "offset_x_mm": 0.55
+    },
+    "appearance_status": "Vishay p. 6 and C435834. Tall mould with bevel. Lead bends, index, finish and typography illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1594c554fb1e125aeb39389134cdca1b375ae4918bb4ffb4d8501c7a7c1582c6",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b190d4a5908db021798382779a7e3fd83391aed18804db4a105e16c2e0f5ae49",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ild213t.py",
+    "sha256": "fae2294a4f626cbcf260c35854dab4838a2226867e158f83dbd3b2840f1c45c0",
+    "actual_bounds_mm": [
+      6.1,
+      5.84,
+      3.32
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 8
+    },
+    "triangle_count": 24666,
+    "source_header": "\"\"\"Vishay 83647 p. 6, dual tall SOIC-8 in KiCad top orientation.\"\"\"\nPART = \"electronic_ic_optocoupler_dual_phototransistor_soic_8_vishay_ild213t\"\nPACKAGE = \"ild213t_soic8\"\nPAGE = 6\nBOUNDS = [6.1, 5.84, 3.32]\nMARKING = dict(policy=\"verified_literal\", text=\"D213\", maximum_width_mm=1.95,\n               maximum_height_mm=.61, rotation_degrees=270, offset_x_mm=.55)\nINK = (\"plastic\", [.52, .47, .42], .50)\nMATERIALS = {\"coating\": (\"plastic\", [.021, .019, .022], .44),\n             \"termination\": (\"metal\", [.72, .70, .69], .30)}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = (cq.Workplane(\"XY\", origin=(0, 0, .15)).rect(3.57, 5.49)\n            .workplane(offset=1.40).rect(3.91, 5.84)\n            .workplane(offset=.20).rect(3.91, 5.84)\n            .workplane(offset=1.57).rect(3.55, 5.48).loft(ruled=True))\n    bevel = (cq.Workplane(\"XZ\", origin=(0, 3, 0))\n             .polyline([(-2, 2.71), (-2, 3.5), (-1.21, 3.5)]).close().extrude(6))\n    index = cq.Workplane(\"XY\", origin=(-.97, 2.04, 3.27)).circle(.24).extrude(.12)\n    yield \"coating\", body.cut(bevel).cut(index).edges(\"%Circle\").fillet(.015).val()\n    profile = [(1.92, 1.75), (2.42, 1.75), (2.71, .20), (3.05, .20),\n               (3.05, 0), (2.54, 0), (2.25, 1.55), (1.92, 1.55)]\n    for y in (1.905, .635, -.635, -1.905):\n        for side in (-1, 1):\n            outline = [(side*x, z) for x, z in profile]\n            lead = cq.Workplane(\"XZ\", origin=(0, y+.205, 0)).polyline(outline).close().extrude(.41)\n            yield \"termination\", lead.edges(\"|Y\").fillet(.075).val()\n",
+    "generator_sha256": "fae2294a4f626cbcf260c35854dab4838a2226867e158f83dbd3b2840f1c45c0",
+    "adapter_sha256": "38f2c507da951d9e899bacd774d5d7bcc8d42c9bff420addbc367e70377c75fd"
+  },
+  "marking": {
+    "text": "D213",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e5b7524a06d3153c97e16adf530503df175d5bbb6b091827fb92303cb5e798fe"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.63,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.021,
+              0.019,
+              0.022
+            ]
+          },
+          "alpha": 0.44,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.52,
+              0.47,
+              0.42
+            ]
+          },
+          "alpha": 0.5,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 6.1,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e57f0770d6c065eeeb0b647ee7c27e9c9f0826ee190f8f092aaedc82030913fb",
+      "bytes": 226463
+    },
+    "preview.webp": {
+      "sha256": "9ef2a812c6d060f2f92312c4490ed8f73b83bc485d0544561dd9a2371d66b915",
+      "bytes": 6070
+    }
+  }
+}

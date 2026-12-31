@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_dc_power_jack_surface_mount_right_angle_adam_tech_adc_028_1_t_r_pa10t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "adc_028_1_pa10t",
+    "represented_manufacturer": "Adam Tech",
+    "represented_mpn": "ADC-028-1-T/R-PA10T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_adc_028_1_pa10t.py",
+      "sha256": "2c42ce469e5d7791befe41cf3ae7bcdaeec2b2e81e0ac4123afaeb84ab50e9d1",
+      "source_url": "https://app.adam-tech.com/products/download/data_sheet/203723/adc-028-x-t-r-pa10t-data-sheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        14.7,
+        12.5,
+        12.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "centre"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_dc_power_jack_surface_mount_right_angle_adam_tech_adc_028_1_t_r_pa10t/datsheet.pdf",
+        "sha256": "b76063fee25b31cf401826dfcc6f79072704055f5df8daba481becb374b415bb",
+        "document": "Adam Tech ADC-028-X-T/R-PA10T 2018-11-27 p. 1. ADC-028-1-T/R-PA10T order table. Tape and reel p. 2. DigiKey lists a normally closed switch.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_dc_power_jack_surface_mount_right_angle_adam_tech_adc_028_1_t_r_pa10t/working.yaml",
+        "rule": "No fixed package text established on p. 1. Omit code, reference and manufacturing marks."
+      },
+      "appearance_status": "No fixed package text established on p. 1. Omit code, reference and manufacturing marks."
+    },
+    "appearance_status": "Black PA10T, silver tabs and CuSn centre pin. P. 1. Approximate latch profiles, spring, rear cover and bends.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "centre"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "190e1cbb60d89c0be2e7e614f3d6435929f55684c9326886ec49d587dbdc87ef",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "83bb6590e7e35a8c6950646541d7ae1c8880fc34441325d8a26234b0d4567f0c",
+  "model": {
+    "relative_path": "kicad_agents/display_model_adc_028_1_pa10t.py",
+    "sha256": "2c42ce469e5d7791befe41cf3ae7bcdaeec2b2e81e0ac4123afaeb84ab50e9d1",
+    "actual_bounds_mm": [
+      14.700000000000003,
+      12.5,
+      12.200000000000001
+    ],
+    "source_face_colours": {
+      "ceramic": 4,
+      "centre": 2,
+      "termination": 13
+    },
+    "triangle_count": 20894,
+    "source_header": "\"\"\"Adam Tech ADC-028-1-T/R-PA10T. Face toward -X. PCB seating plane Z=0.\"\"\"\nPART = \"electronic_connector_dc_power_jack_surface_mount_right_angle_adam_tech_adc_028_1_t_r_pa10t\"\nPACKAGE = \"adc_028_1_pa10t\"\nPAGE = 1\nBOUNDS = [14.70, 12.5, 12.2]\nSTUDIO_TURN = True  # Entry at negative X.\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.013, .013, .015], .27),\n    \"termination\": (\"metal\", [.79, .78, .75], .20),\n    \"centre\": (\"metal\", [.65, .64, .61], .22),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x - 7.35, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def axial(x, r, length):\n        return cq.Workplane(\"YZ\", origin=(x - 7.35, 0, 6.5)).circle(r).extrude(length)\n\n    body = box(6.55, 0, 0, 13.10, 9., 11.).edges(\"|X\").fillet(.40)\n    body = body.cut(axial(-.1, 3.20, 9.45)).cut(box(5.15, 0, 1.1, 8.6, 4.65, 3.0))\n    yield \"ceramic\", body.val()\n    yield \"ceramic\", box(13.49, 0, .18, .78, 8.30, 10.28).edges(\"|X\").fillet(.22).val()\n    yield \"centre\", axial(1.45, 1., 8.55).edges(\"<X\").fillet(.90).val()\n    yield \"centre\", axial(13.80, 1.28, .90).edges(\">X\").fillet(.23).val()\n    for x, r in ((5., .70), (9.50, .80)):\n        peg = cq.Workplane(\"XY\", origin=(x - 7.35, 0, -1.2)).circle(r).extrude(1.20)\n        yield \"ceramic\", peg.edges(\"<Z\").chamfer(.33).val()\n    for x in (5., 11.15):\n        for side in (-1, 1):\n            yield \"termination\", box(x, side * 5.36, 0, 1.5, 1.78, .23).edges(\"|Z\").fillet(.12).val()\n            yield \"termination\", box(x, side * 4.61, .16, 1.5, .28, 2.30).val()\n            yield \"termination\", box(x, side * 4.49, 2.24, 1.5, .51, .23).val()\n    spring = [(1.2, 1.3), (1.9, 2.75), (4.97, 4.15), (7.10, 2.85), (9.4, 3.18),\n              (9.4, 3.), (7.10, 2.64), (4.97, 3.94), (2.05, 2.60), (1.4, 1.3)]\n    yield \"termination\", (cq.Workplane(\"XZ\", origin=(-7.35, 1.2, 0))\n                          .polyline(spring).close().extrude(2.4).val())\n",
+    "generator_sha256": "2c42ce469e5d7791befe41cf3ae7bcdaeec2b2e81e0ac4123afaeb84ab50e9d1",
+    "adapter_sha256": "8b3fadf97b69882dda97e8219a884848cefbaf7dade70736a98aa451efbd5704"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b76063fee25b31cf401826dfcc6f79072704055f5df8daba481becb374b415bb"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.61,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.79,
+            0.78,
+            0.75
+          ]
+        },
+        "roughness": 0.2,
+        "metallic": 1.0
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.013,
+            0.013,
+            0.015
+          ]
+        },
+        "alpha": 0.27,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "centre": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.65,
+            0.64,
+            0.61
+          ]
+        },
+        "roughness": 0.22,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 14.700000000000003,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "centre",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "28e7c5ac700b4478903f826a501d55858eff8f2ca7eae81f1ccfee5697c2047f",
+      "bytes": 205720
+    },
+    "preview.webp": {
+      "sha256": "886112ddf023816b1e5a3dbd2e79ce4169ad8b2765200fb317f6f603421f615a",
+      "bytes": 4584
+    }
+  }
+}

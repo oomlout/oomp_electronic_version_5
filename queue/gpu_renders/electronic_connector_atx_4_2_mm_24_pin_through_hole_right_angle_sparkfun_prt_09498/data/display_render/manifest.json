@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_atx_4_2_mm_24_pin_through_hole_right_angle_sparkfun_prt_09498",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "sparkfun_prt_09498",
+    "represented_manufacturer": "SparkFun",
+    "represented_mpn": "PRT-09498",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sparkfun_prt_09498.py",
+      "sha256": "21d3bb11d84ff3cddb71edd4b5e8892120907e11921ac6e27a64a018dd01a170",
+      "source_url": "https://cdn.sparkfun.com/assets/0/c/6/1/e/ATX-RA.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        51.8,
+        20.0,
+        14.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_atx_4_2_mm_24_pin_through_hole_right_angle_sparkfun_prt_09498/datsheet.pdf",
+        "sha256": "2e9cbadce77792290157825ed3ad64af4a370993386b1f38847684fd763ca7c1",
+        "document": "SparkFun PRT-09498 retail order. Linked 4UCON 07821 Rev A0, file 272, 24 position row. Do not infer Molex manufacture from series or KiCad footprint.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_atx_4_2_mm_24_pin_through_hole_right_angle_sparkfun_prt_09498/working.yaml",
+        "rule": "No fixed lettering identified in drawing or photos 09498-01 and 09498-02. Leave plain."
+      },
+      "appearance_status": "No fixed lettering identified in drawing or photos 09498-01 and 09498-02. Leave plain."
+    },
+    "appearance_status": "07821 elevation, white nylon per SparkFun photos. Pegged drawing version. Cavity keys, contact section, latch, snap profile and internal details illustrative. No installed STEP.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "0fa9f2bce29d4a1a7df390df3ed00c49a38cdb58681c781e6a2581dfd12ec69b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "6983f1626e888e5c9bd75131941a42627b8d1075b6eed2e1561111670fb7d6b4",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sparkfun_prt_09498.py",
+    "sha256": "21d3bb11d84ff3cddb71edd4b5e8892120907e11921ac6e27a64a018dd01a170",
+    "actual_bounds_mm": [
+      51.8,
+      20.0,
+      14.8
+    ],
+    "source_face_colours": {
+      "ceramic": 4,
+      "termination": 24
+    },
+    "triangle_count": 11204,
+    "source_header": "\"\"\"PRT-09498. 4UCON 07821 A0. Mating face -Y, pin 1 right from front.\n\nPegs per drawing. SparkFun photos appear pegless. Cavities are schematic.\n\"\"\"\nPART = \"electronic_connector_atx_4_2_mm_24_pin_through_hole_right_angle_sparkfun_prt_09498\"\nPACKAGE = \"sparkfun_prt_09498\"\nBOUNDS = [51.8, 20., 14.8]\nPAGE = 1\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.805, .782, .689], .33),\n    \"termination\": (\"metal\", [.66, .64, .61], .26),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    # PCB top z=0. Face y=0. Dimensions of latch, peg barb and keys approximate.\n    shell = box(0, 6.3, 0, 51.8, 12.6, 10).edges(\"|Y\").fillet(.29)\n    latch = [(0, 10), (3, 11.3), (3.8, 11.3), (3.8, 10)]\n    yield \"ceramic\", cq.Workplane(\"YZ\", origin=(-1.7, 0, 0)).polyline(latch).close().extrude(3.4).val()\n    for x in (-23.1, 23.1):\n        peg = cq.Workplane(\"XY\", origin=(x, 6.6, -3.1)).circle(1.44).extrude(3.1)\n        peg = peg.union(cq.Workplane(\"XY\", origin=(x, 6.6, -3.1)).circle(1.59).extrude(.91).edges(\"<Z\").chamfer(.54))\n        for solid in peg.cut(box(x, 6.6, -3.2, .63, 4, 3.1)).solids().vals():\n            yield \"ceramic\", solid\n    # Two tail rows. Outside bend radius 1.22, lead section 1.20 square.\n    cuts = []\n    for i in range(12):\n        x = (i-5.5)*4.2\n        for row, (z, y) in enumerate(((2.9, 13.9), (7.1, 19.4))):\n            k = .8 if ((i % 4 in (1, 2)) ^ bool(row)) else .02\n            cut = [(-1.85, 1.85), (1.85, 1.85), (1.85, -1.85+k),\n                   (1.85-k, -1.85), (k-1.85, -1.85), (-1.85, -1.85+k)]\n            cuts.append(cq.Workplane(\"XZ\", origin=(x, 10.4, z)).polyline(cut).close().extrude(10.5).val())\n            bend = (cq.Workplane(\"YZ\", origin=(x-.6, 0, 0))\n                    .moveTo(2, z+.6).lineTo(y-.62, z+.6)\n                    .radiusArc((y+.6, z-.62), 1.22).lineTo(y+.6, -3.5)\n                    .lineTo(y-.6, -3.5).lineTo(y-.6, z-.62)\n                    .radiusArc((y-.62, z-.6), -.02).lineTo(2, z-.6).close()\n                    .extrude(1.2).edges(\"<Z\").chamfer(.26).edges(\"<Y\").chamfer(.27))\n            yield \"termination\", bend.val()\n    yield \"ceramic\", shell.val().cut(*cuts)\n",
+    "generator_sha256": "21d3bb11d84ff3cddb71edd4b5e8892120907e11921ac6e27a64a018dd01a170",
+    "adapter_sha256": "f8320ce66876f52d94985a0f49df7d4264b7b4e7dc15ca68580e02c21bbacffc"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "2e9cbadce77792290157825ed3ad64af4a370993386b1f38847684fd763ca7c1"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 4.01,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 51.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "164d2fe8e0bcd8752b3a90da01be17143977f89d0c84b4652a1ef3de6dd38d17",
+      "bytes": 194587
+    },
+    "preview.webp": {
+      "sha256": "aa860e45f7c9c7172b552c2fdec64373d48a7d28a74272ad0e41663eddb0d0da",
+      "bytes": 5456
+    }
+  }
+}

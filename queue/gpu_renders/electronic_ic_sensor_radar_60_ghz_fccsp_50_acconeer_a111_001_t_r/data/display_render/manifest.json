@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_radar_60_ghz_fccsp_50_acconeer_a111_001_t_r",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "a111_fccsp50",
+    "represented_manufacturer": "Acconeer",
+    "represented_mpn": "A111-001-T&R",
+    "model": {
+      "relative_path": "kicad_agents/display_model_a111.py",
+      "sha256": "43e6eb0b8a8cfe8c9e437b2bc976b7dfc2f7f0d9abbdae2b81dc3ff461c7f715",
+      "source_url": "https://www.mouser.com/datasheet/2/1126/A111_datasheet-2933990.pdf?googsrc=ai-uk",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.2,
+        5.5,
+        0.88
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "antenna",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "acconeer",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_radar_60_ghz_fccsp_50_acconeer_a111_001_t_r/datsheet.pdf",
+        "sha256": "5792b7b5b6bbf7605203f79954fc14c9bdd78329ef63f2a0505db618180f4361",
+        "document": "A111 v2.9 pp. 5, 7\u201310, 22\u201323, 31\u201333. Reel option selected vs TY tray. SparkFun SEN-16826.",
+        "page": 5,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_radar_60_ghz_fccsp_50_acconeer_a111_001_t_r/working.yaml",
+        "rule": "Page 5 shows lower-case acconeer logo clockwise in board orientation. Illustrative plain lettering. No XX product code or YYYY lot inferred from placeholders or board photo."
+      },
+      "appearance_status": "Page 5 shows lower-case acconeer logo clockwise in board orientation. Illustrative plain lettering. No XX product code or YYYY lot inferred from placeholders or board photo.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.1,
+      "maximum_height_mm": 0.39,
+      "rotation_degrees": 270,
+      "offset_y_mm": 1.26
+    },
+    "appearance_status": "Figures 11.2\u20134, 0.23 ball exposure within mechanical table range. Folded antenna silhouettes and colours approximate.",
+    "disable_bump_for": [
+      "coating",
+      "antenna",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "da71b9c536ebff8fe2870ade436c7fd737ef8b97c2db7f637bfb7768d3a81559",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "4740bb5fe0fc24f2a7298af3cd88541e3488830819603fb4133a96b44cc46951",
+  "model": {
+    "relative_path": "kicad_agents/display_model_a111.py",
+    "sha256": "43e6eb0b8a8cfe8c9e437b2bc976b7dfc2f7f0d9abbdae2b81dc3ff461c7f715",
+    "actual_bounds_mm": [
+      5.2,
+      5.5,
+      0.88
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "pin_indicator": 1,
+      "antenna": 2,
+      "termination": 50
+    },
+    "triangle_count": 297062,
+    "source_header": "\"\"\"Acconeer A111 v2.9, nominal fcCSP and schematic antenna silhouettes.\"\"\"\nPART = \"electronic_ic_sensor_radar_60_ghz_fccsp_50_acconeer_a111_001_t_r\"\nPACKAGE = \"a111_fccsp50\"\nBOUNDS = [5.2, 5.5, .88]\nPAGE = 5\nMARKING = dict(policy=\"illustrative_literal\", text=\"acconeer\", physical_aspect=True,\n               maximum_width_mm=2.1, maximum_height_mm=.39, rotation_degrees=270,\n               offset_y_mm=1.26)\nINK = (\"metal\", [.56, .51, .43], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.017, .035, .032], .36),\n    \"antenna\": (\"metal\", [.046, .058, .048], .39),\n    \"termination\": (\"metal\", [.67, .68, .68], .28),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    board = cq.Workplane(\"XY\", origin=(0, 0, .23)).box(5.2, 5.5, .648, centered=(True, True, False))\n    yield \"coating\", board.edges().fillet(.035).val()\n    face = cq.Workplane(\"XY\", origin=(0, 0, .878))\n    triangle = [(-2.41, 2.56), (-2.07, 2.56), (-2.41, 2.22)]\n    yield \"pin_indicator\", face.polyline(triangle).close().extrude(.002).val()\n    for side in (-1, 1):\n        outline = [(1, -.11), (1.39, -.11), (1.39, -.72), (1.86, -.72),\n                   (1.86, .72), (1.39, .72), (1.39, .11), (1, .11)]\n        strip = face.polyline([(side*x, y) for x, y in outline]).close()\n        yield \"antenna\", strip.extrude(.002).val()\n    for j, columns in enumerate((\"23456789\", \"1290\", \"1290\", \"1290\", \"1290\",\n                                 \"1290\", \"10\", \"1290\", \"12356890\", \"23456789\")):\n        for digit in columns:\n            x = ((int(digit) or 10) - 5.5) * .5\n            ball = cq.Workplane(\"XY\", origin=(x, (4.5-j)*.5, .15)).sphere(.15)\n            yield \"termination\", ball.cut(board).val()\n",
+    "generator_sha256": "43e6eb0b8a8cfe8c9e437b2bc976b7dfc2f7f0d9abbdae2b81dc3ff461c7f715",
+    "adapter_sha256": "1e5ab77b38ce0f161a2e8229cd7e759e6b191d63c52d1fa74af8de57705dc77b"
+  },
+  "marking": {
+    "text": "acconeer",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5792b7b5b6bbf7605203f79954fc14c9bdd78329ef63f2a0505db618180f4361"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.23,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.017,
+              0.035,
+              0.032
+            ]
+          },
+          "alpha": 0.36,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.56,
+              0.51,
+              0.43
+            ]
+          },
+          "roughness": 0.47,
+          "metallic": 1.0
+        }
+      },
+      "antenna": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.046,
+            0.058,
+            0.048
+          ]
+        },
+        "roughness": 0.39,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 5.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "pin_indicator",
+      "antenna",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "371455d6054139d1b5e2da83f25bf7908b71d79c596322759efc955610152972",
+      "bytes": 178907
+    },
+    "preview.webp": {
+      "sha256": "0fec962ef253cd2e880f08d4dd76bfcd043d0b8fb38f22650da889aea6d2ab72",
+      "bytes": 5004
+    }
+  }
+}

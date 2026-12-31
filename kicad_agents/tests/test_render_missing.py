@@ -202,6 +202,28 @@ class MissingRenders(unittest.TestCase):
         rows = (self.root / "results.jsonl").read_text().splitlines()
         self.assertEqual([json.loads(row)["status"] for row in rows], ["failed", "rendered"])
 
+    def test_radial_backend_selection(self):
+        from helper.render.radial.scene import render_variant
+        from types import SimpleNamespace
+
+        devices = SimpleNamespace(CUDA="CUDA", LLVM="LLVM")
+        available = {"CUDA", "LLVM"}
+        dr = SimpleNamespace(JitBackend=devices, has_backend=available.__contains__)
+        with patch.dict("sys.modules", drjit=dr), patch.dict(runner.os.environ):
+            for mode in ("auto", "auto_cuda", "cuda"):
+                runner.os.environ["OOMP_RENDER_BACKEND"] = mode
+                self.assertEqual(render_variant(), "cuda_ad_rgb")
+            runner.os.environ["OOMP_RENDER_BACKEND"] = "scalar"
+            self.assertEqual(render_variant(), "scalar_rgb")
+            available.remove("CUDA")
+            runner.os.environ["OOMP_RENDER_BACKEND"] = "cuda"
+            with self.assertRaises(RuntimeError):
+                render_variant()
+            runner.os.environ["OOMP_RENDER_BACKEND"] = "auto"
+            self.assertEqual(render_variant(), "llvm_ad_rgb")
+            available.clear()
+            self.assertEqual(render_variant(), "scalar_rgb")
+
     def test_routes_radial_standard_registered_and_rejects_unknown_drawing(self):
         path = self.root / "out"
         self.assertEqual(runner.studio_args(self.key, self.recipe, path), ["display_render", self.key, "--output", str(path)])

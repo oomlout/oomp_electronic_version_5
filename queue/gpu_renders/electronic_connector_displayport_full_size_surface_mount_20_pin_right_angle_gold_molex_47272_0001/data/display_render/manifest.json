@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_displayport_full_size_surface_mount_20_pin_right_angle_gold_molex_47272_0001",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "molex_47272_0001",
+    "represented_manufacturer": "Molex",
+    "represented_mpn": "472720001",
+    "model": {
+      "relative_path": "kicad_agents/display_model_molex_47272_0001.py",
+      "sha256": "3ff64b51ddd04de7173ce718a6d1cecaad5ca8f615d114778c935597cda6e91b",
+      "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/472/47272/472720001_sd.pdf?inline",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        17.79,
+        14.89,
+        8.75
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "finish"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_displayport_full_size_surface_mount_20_pin_right_angle_gold_molex_47272_0001/datsheet.pdf",
+        "sha256": "50d5e01331a9e3c4235cc231b23bf773a77c4350ac7e0b43589b654c56f0a871",
+        "document": "SD-47272-001 Rev E sheet 1 order 472720001 (0472720001), without cover or Mylar. Electrical specification PS-47272-001 is separate.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_displayport_full_size_surface_mount_20_pin_right_angle_gold_molex_47272_0001/working.yaml",
+        "rule": "YYMMDDS format on shell drawing. C587824 photo shows date/lot trace near tails. No fixed lettering reproduced."
+      },
+      "appearance_status": "YYMMDDS format on shell drawing. C587824 photo shows date/lot trace near tails. No fixed lettering reproduced."
+    },
+    "appearance_status": "Parametric keyed nickel shell and gold contacts. Estimate relief, latch windows, insulator, internal springs and lead bends.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "finish"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "557efdc6d861b2eaf885f38a1f3ba4b09d6064c3eeecaa10bec1e8251136dff1",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "1438c4fc78d966f5dd6cea0b8c5abd9f77b7a00cff5a6dfefd0b230bc9e83911",
+  "model": {
+    "relative_path": "kicad_agents/display_model_molex_47272_0001.py",
+    "sha256": "3ff64b51ddd04de7173ce718a6d1cecaad5ca8f615d114778c935597cda6e91b",
+    "actual_bounds_mm": [
+      17.790000000000003,
+      14.89,
+      8.75
+    ],
+    "source_face_colours": {
+      "termination": 30,
+      "coating": 3,
+      "finish": 20
+    },
+    "triangle_count": 38596,
+    "source_header": "\"\"\"Display geometry in mm. See the definition for measured and estimated details.\"\"\"\nPART = \"electronic_connector_displayport_full_size_surface_mount_20_pin_right_angle_gold_molex_47272_0001\"\nPACKAGE = \"molex_47272_0001\"\nBOUNDS = [17.79, 14.89, 8.75]\nPAGE = 1\nMATERIALS = {\n    'coating': ('plastic', [0.018, 0.019, 0.024], 0.39),\n    'termination': ('metal', [0.7, 0.69, 0.66], 0.31),\n    'finish': ('metal', [0.94, 0.61, 0.185], 0.245),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def disc(x, y, z, r, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).circle(r).extrude(h)\n\n    shell = box(0, 3.04, 2.1, 16.9, 14.1, 6.5).edges('|Y').fillet(.53)\n    cavity = cq.Workplane('XZ', origin=(0, 6, 0)).polyline([\n        (-8.05,4.16), (-6.41,2.52), (8.05,2.52), (8.05,8.17), (-8.05,8.17)\n    ]).close().extrude(11)\n    shell = shell.cut(cavity).cut(box(0, 8.35, 2, 15.9, 4, 5.8))\n    for s in (-1, 1):\n        for x in (1.74, 3.96, 6.06):\n            shell = shell.cut(box(x*s, -.09, 8, .53, 3.1, 1))\n        shell = shell.cut(box(2.85*s, -1.8, 8, 2.75, .8, 1))\n        yield 'termination', box(2.85*s, -.68, 7.85, 1.7, 2.65, .31).edges('|X').fillet(.14).val()\n        yield 'termination', box(8.56*s, -4.01, 3.1, .67, .58, 4.3).edges('|Z').fillet(.22).val()\n        for y,d in ((.9,1), (7.68,1.5)):\n            yield 'termination', box(s*8.25, y, 0, .32, d, 2.5).edges('<Z').chamfer(.1).val()\n    yield 'termination', shell.val()\n    yield 'termination', box(0, -4.02, 8.39, 14, .56, .36).edges('|X').fillet(.14).val()\n    yield 'coating', box(0, 7.27, 2.1, 15.85, 2.53, 5.66).edges().fillet(.12).val()\n    yield 'coating', box(0, 1.69, 4.92, 10.88, 8.65, 1.02).edges().fillet(.14).val()\n    yield 'coating', disc(0, 0, .1, .6, 2.1).edges('<Z').chamfer(.11).val()\n    for i in range(20):\n        x = 5.5-.5*i\n        yield 'finish', box(x, 1.65, 4.82 if i%2 else 5.94, .34, 7.9, .1).val()\n        yield 'termination', box(x, 9.53, 2.1, .22, 2.12, .21).edges('|X').fillet(.07).val()\n",
+    "generator_sha256": "3ff64b51ddd04de7173ce718a6d1cecaad5ca8f615d114778c935597cda6e91b",
+    "adapter_sha256": "f8dbbf0673f7db92fec33522bb7d5601d6648964eeec5a661628e532ec7edecf"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "50d5e01331a9e3c4235cc231b23bf773a77c4350ac7e0b43589b654c56f0a871"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.88,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "finish": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.94,
+            0.61,
+            0.185
+          ]
+        },
+        "roughness": 0.245,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 17.790000000000003,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "finish"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a85518692a180333fc209b9498bad90e90b9d3e3fe5830ca94dae522b662af63",
+      "bytes": 350160
+    },
+    "preview.webp": {
+      "sha256": "004e7f40b5b8a3381e0911a03831d28805f9c6dcf5777d70137e1c5bd0d9dfc7",
+      "bytes": 7300
+    }
+  }
+}

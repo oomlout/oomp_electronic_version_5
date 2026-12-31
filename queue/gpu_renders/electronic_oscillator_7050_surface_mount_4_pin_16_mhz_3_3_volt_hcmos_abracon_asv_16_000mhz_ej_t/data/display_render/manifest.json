@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_oscillator_7050_surface_mount_4_pin_16_mhz_3_3_volt_hcmos_abracon_asv_16_000mhz_ej_t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "oscillator",
+    "package": "abracon_asv_16",
+    "represented_manufacturer": "Abracon",
+    "represented_mpn": "ASV-16.000MHZ-EJ-T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_abracon_asv_16.py",
+      "sha256": "9363a320ec4577913b2fbcaf8be975b3d9e11b8b60ede56efd4c1743dbbb7030",
+      "source_url": "https://abracon.com/Oscillators/ASV.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.0,
+        5.08,
+        1.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_oscillator_7050_surface_mount_4_pin_16_mhz_3_3_volt_hcmos_abracon_asv_16_000mhz_ej_t/datsheet.pdf",
+        "sha256": "1e9c5f54ef800f33c4d11970d5f281a4f4d0c36f8fc59bcbf636a5e6dc3d2b8e",
+        "document": "Abracon ASV revised 09.02.14 pp. 1\u20134 and exact DigiKey listing 675507. E temperature, J stability, standard 15 pF load and T reel. Candidate for XTAL-11225.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_oscillator_7050_surface_mount_4_pin_16_mhz_3_3_volt_hcmos_abracon_asv_16_000mhz_ej_t/working.yaml",
+        "rule": "Index per p. 4 and KiCad lid. No fixed lettering verified. ASV in sheet header is illustrative, DigiKey family image is representative."
+      },
+      "appearance_status": "Index per p. 4 and KiCad lid. No fixed lettering verified. ASV in sheet header is illustrative, DigiKey family image is representative."
+    },
+    "appearance_status": "KiCad ASV STEP 7 \u00d7 5.08 with 1.84 reduced to 1.80 by removing 0.04 from straight ceramic section. Lead finish and seal colour approximate.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7071a72f59907245528ee26b7fe2fba0a0fa28a966cdf951a73f4b4b8efd2887",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "f91d4aafafe2c2e6fe25d92d9987fdb7c97df9909081d6cf51af2ad49135b6d8",
+  "model": {
+    "relative_path": "kicad_agents/display_model_abracon_asv_16.py",
+    "sha256": "9363a320ec4577913b2fbcaf8be975b3d9e11b8b60ede56efd4c1743dbbb7030",
+    "actual_bounds_mm": [
+      7.0,
+      5.08,
+      1.8
+    ],
+    "source_face_colours": {
+      "termination": 5,
+      "ceramic": 1,
+      "coating": 1
+    },
+    "triangle_count": 60888,
+    "source_header": "\"\"\"Abracon ASV, KiCad ASV-4Pin STEP with the ceramic section shortened by 40 \u00b5m.\"\"\"\nfrom hashlib import sha256\n\nfrom helper.three_d.kicad_step.step import locate_model\n\nPART = \"electronic_oscillator_7050_surface_mount_4_pin_16_mhz_3_3_volt_hcmos_abracon_asv_16_000mhz_ej_t\"\nPACKAGE = \"abracon_asv_16\"\nPAGE = 4\nBOUNDS = [7., 5.08, 1.8]\nSTEP = \"Oscillator.3dshapes/Oscillator_SMD_Abracon_ASV-4Pin_7.0x5.1mm.step\"\nDIGEST = \"719d103957ab4de573f5e7c45943a4fcf4a7dcb8cd55dc9ee0be623f7a2a5884\"\nMATERIALS = {\"coating\": (\"metal\", [.43, .41, .37], .35),\n             \"ceramic\": (\"plastic\", [.027, .024, .023], .37),\n             \"termination\": (\"metal\", [.83, .52, .16], .27)}\n\n\ndef solids():\n    import cadquery as cq\n    path = locate_model(STEP)\n    if sha256(path.read_bytes()).hexdigest() != DIGEST:\n        raise ValueError(\"Review the changed ASV STEP before separating metal from ceramic\")\n    shape = cq.importers.importStep(str(path)).val()\n    if len(shape.Faces()) != 176 or not shape.isValid():\n        raise ValueError(\"Check ASV shape and face boundaries\")\n\n    def slab(low, high):\n        return shape.intersect(cq.Solid.makeBox(8, 6, high-low, cq.Vector(-4, -3, low)))\n\n    # The bottom face contains four separate pad outlines and the ceramic.\n    base = slab(-.1, 1.)\n    pads = [f for f in shape.Faces() if f.BoundingBox().zmax < .001 and 1 < f.Area() < 1.3]\n    if len(pads) != 4:\n        raise ValueError(\"Expected four ASV terminal profiles\")\n    for face in pads:\n        post = cq.Solid.extrudeLinear(face.outerWire(), [], cq.Vector(0, 0, .4))\n        lead = base.intersect(post)\n        base = base.cut(post)\n        yield \"termination\", lead\n    yield \"ceramic\", base\n    yield \"termination\", slab(1.04, 1.14).translate((0, 0, -.04))\n    yield \"coating\", slab(1.14, 2.).translate((0, 0, -.04))\n",
+    "generator_sha256": "9363a320ec4577913b2fbcaf8be975b3d9e11b8b60ede56efd4c1743dbbb7030",
+    "adapter_sha256": "7c138df436f435f1d89d154bdd0cf85782d23015502947fefd238424ecc336b7"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "1e9c5f54ef800f33c4d11970d5f281a4f4d0c36f8fc59bcbf636a5e6dc3d2b8e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.85,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 7.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "932809ca6ab310182aab8663cca17af52816bad3b4b1c1e9f0e7aa82679e9fe5",
+      "bytes": 269534
+    },
+    "preview.webp": {
+      "sha256": "e9b424b1d76a757523a897914aad2fb4812f8be1ea442edff8e023ceda04452e",
+      "bytes": 9486
+    }
+  }
+}

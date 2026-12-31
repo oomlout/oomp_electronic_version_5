@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_microphone_analog_bottom_port_lga_6_knowles_sph8878lr5h_1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "sensor",
+    "package": "sph8878lr5h_1",
+    "represented_manufacturer": "Knowles",
+    "represented_mpn": "SPH8878LR5H-1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_knowles_sph8878.py",
+      "sha256": "5fbe73b370d9f22860a1c308a0faa6d313424c062b9a0b11e1e7c2eebf839252",
+      "source_url": "https://cdn.sparkfun.com/assets/0/5/8/b/1/SPH8878LR5H-1_Lovato_DS.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.65,
+        3.5,
+        1.26
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "index"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_microphone_analog_bottom_port_lga_6_knowles_sph8878lr5h_1/datsheet.pdf",
+        "sha256": "2383168e7abd75d7b7d835fbd4a9f808237ab32d4d5f783b7b9957140b8f013e",
+        "document": "Knowles SPH8878LR5H-1 Lovato rev A pp. 2\u20133, 6\u20137 via SparkFun BOB-19389. Photo shows metal lid. Reel suffix -6 on p. 7 is separate from model.",
+        "page": 6,
+        "source_record": "config/zcode_part_details/electronic_sensor_microphone_analog_bottom_port_lga_6_knowles_sph8878lr5h_1/working.yaml",
+        "rule": "Page 7 shows date, internal code, factory and job matrix. Omit traceability content. Pin-one indicator only, approximate."
+      },
+      "appearance_status": "Page 7 shows date, internal code, factory and job matrix. Omit traceability content. Pin-one indicator only, approximate."
+    },
+    "appearance_status": "Use p. 6 cap 2.432 \u00d7 3.282 and BOB-19389 photo for warm metal finish. Fillets, metallization thickness and indicator stylised.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "index"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "11d857758fe2106b48b538cfd87d7a05db69e00765c41b620236e36eec23d535",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "2232fb3ec8c60c3767f4b005d4e6ee71108f990f3c93a23dbe467c2231c55dc8",
+  "model": {
+    "relative_path": "kicad_agents/display_model_knowles_sph8878.py",
+    "sha256": "5fbe73b370d9f22860a1c308a0faa6d313424c062b9a0b11e1e7c2eebf839252",
+    "actual_bounds_mm": [
+      2.65,
+      3.5,
+      1.26
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "index": 1,
+      "coating": 1,
+      "termination": 6
+    },
+    "triangle_count": 10564,
+    "source_header": "\"\"\"SPH8878LR5H-1, page 6, +Y towards outputs. Traceability codes omitted.\"\"\"\nPART = \"electronic_sensor_microphone_analog_bottom_port_lga_6_knowles_sph8878lr5h_1\"\nPACKAGE = \"sph8878lr5h_1\"\nPAGE = 6\nBOUNDS = [2.65, 3.50, 1.26]\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.165, .064, .033], .50),\n    \"coating\": (\"metal\", [.80, .58, .33], .40),\n    \"termination\": (\"metal\", [.89, .65, .22], .24),\n    \"index\": (\"plastic\", [.079, .062, .052], .50),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def plane(z, x=0, y=0):\n        return cq.Workplane(\"XY\", origin=(x, y, z))\n\n    base = plane(.01).rect(2.65, 3.50).extrude(.24)\n    bore = plane(0, 0, -.71).circle(.325/2).extrude(.3)\n    yield \"ceramic\", base.cut(bore).val()\n    cap = (plane(.25).rect(2.432, 3.282).extrude(1.01)\n           .edges(\"|Z\").fillet(.279).edges(\">Z\").fillet(.25))\n    dot = plane(1.255, -.67, .99).circle(.069).extrude(.005)\n    yield \"index\", dot.val()\n    yield \"coating\", cap.cut(dot).val()\n    for x in (-.8175, .8175):\n        for y, h in ((1.344, .482), (.5415, .523)):\n            yield \"termination\", plane(0, x, y).rect(.685, h).extrude(.01).val()\n    yield \"termination\", plane(0, 0, .953).circle(.20).extrude(.01).val()\n    yield \"termination\", plane(0, 0, -.71).circle(1.625/2).circle(1.025/2).extrude(.01).val()\n",
+    "generator_sha256": "5fbe73b370d9f22860a1c308a0faa6d313424c062b9a0b11e1e7c2eebf839252",
+    "adapter_sha256": "9d7ded50df17c000b6749c84a9f35f2e390243a8562e1da1ee2412d00c8e50df"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "2383168e7abd75d7b7d835fbd4a9f808237ab32d4d5f783b7b9957140b8f013e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "index": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.079,
+            0.062,
+            0.052
+          ]
+        },
+        "alpha": 0.5,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 3.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "index",
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "6eeed60d62620ee6e1c753395097d72a611d8dd41939c2bd92bb9185b2596e42",
+      "bytes": 213024
+    },
+    "preview.webp": {
+      "sha256": "20f8cbc7f9861ae9465d526cdc4c77d5b164dda3b091ffb8c97377e3a067f9a2",
+      "bytes": 6198
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_rtd_converter_tqfn_20_analog_devices_max31865atp_plus",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "max31865atp",
+    "represented_manufacturer": "Analog Devices",
+    "represented_mpn": "MAX31865ATP+",
+    "model": {
+      "relative_path": "kicad_agents/display_model_max31865atp.py",
+      "sha256": "2ff4cdfc63a661bc7c508bcba2580ad1dcfa59693162cb8ee152719918be4018",
+      "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX31865.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.0,
+        5.0,
+        0.75
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "M31865\n+",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_rtd_converter_tqfn_20_analog_devices_max31865atp_plus/datsheet.pdf",
+        "sha256": "88f540410eb8c2ac4c051594c92927fc8c5876446bec1c2448934fc2605395f7",
+        "document": "Maxim MAX31865 pp. 1\u20132, 8, 25. ADI 21-0140 AM pp. 1\u20132 package.pdf, 90-0010 C footprint.pdf and Adafruit 3328-10 photo.jpg and 3648-11 reference.jpg in queue/301_600/evidence/560/.",
+        "page": 25,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_rtd_converter_tqfn_20_analog_devices_max31865atp_plus/working.yaml",
+        "rule": "M31865 and lower left plus from both photos. Exclude date, lot and country of origin. p. 25 ordering table."
+      },
+      "appearance_status": "M31865 and lower left plus from both photos. Exclude date, lot and country of origin. p. 25 ordering table.",
+      "physical_aspect": true,
+      "maximum_width_mm": 3.18,
+      "maximum_height_mm": 0.75,
+      "text_regions_mm": [
+        [
+          "M31865",
+          0.0,
+          1.53,
+          3.18,
+          0.73
+        ],
+        [
+          "+",
+          -1.31,
+          -1.72,
+          0.43,
+          0.43
+        ]
+      ]
+    },
+    "appearance_status": "Drawing-based T2055+5 in place of missing 3.25 EP STEP. Chamfer per p. 1, edges and lettering illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "16be419d21efc894a1fbd4de2eebed3f495ea2b26f4562b5c1f4d2d43bf0eefd",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b5abb31bb7784e11bec62e469b985e2978e1fd0fe9e7b37c2e68771bffefcfce",
+  "model": {
+    "relative_path": "kicad_agents/display_model_max31865atp.py",
+    "sha256": "2ff4cdfc63a661bc7c508bcba2580ad1dcfa59693162cb8ee152719918be4018",
+    "actual_bounds_mm": [
+      5.0,
+      5.0,
+      0.75
+    ],
+    "source_face_colours": {
+      "termination": 21,
+      "coating": 1
+    },
+    "triangle_count": 944,
+    "source_header": "\"\"\"Maxim T2055+5. Use the code-specific terminal length in 21-0140 AM.\"\"\"\nPART = \"electronic_ic_sensor_rtd_converter_tqfn_20_analog_devices_max31865atp_plus\"\nPACKAGE = \"max31865atp\"\nPAGE = 25\nBOUNDS = [5., 5., .75]\nMARKING = dict(policy=\"verified_literal\", text=\"M31865\\n+\", physical_aspect=True,\n               maximum_width_mm=3.18, maximum_height_mm=.75,\n               text_regions_mm=[[\"M31865\", 0., 1.53, 3.18, .73], [\"+\", -1.31, -1.72, .43, .43]])\nINK = (\"plastic\", [.143, .125, .095], .53)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.018, .016, .019], .49),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = cq.Workplane(\"XY\", origin=(0, 0, .02)).rect(5, 5).extrude(.73).edges(\">Z\").fillet(.034)\n    paddle = (cq.Workplane(\"XY\").polyline([(-1.625, -1.275), (-1.275, -1.625), (1.625, -1.625),\n                                           (1.625, 1.625), (-1.625, 1.625)]).close().extrude(.20))\n    body = body.cut(paddle)\n    yield \"termination\", paddle.val()\n    for angle in range(0, 360, 90):\n        for i in range(-2, 3):\n            lead = (cq.Workplane(\"XY\").center(.65*i, -2.3).rect(.3, .4).extrude(.2)\n                    .rotate((0, 0, 0), (0, 0, 1), angle))\n            body = body.cut(lead)\n            yield \"termination\", lead.val()\n    yield \"coating\", body.val()\n",
+    "generator_sha256": "2ff4cdfc63a661bc7c508bcba2580ad1dcfa59693162cb8ee152719918be4018",
+    "adapter_sha256": "3aa83309373aa6995320d535e84e5b7bd2ffa66a978b4bd80d581bec6910850b"
+  },
+  "marking": {
+    "text": "M31865\n+",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "88f540410eb8c2ac4c051594c92927fc8c5876446bec1c2448934fc2605395f7"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.81,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.018,
+              0.016,
+              0.019
+            ]
+          },
+          "alpha": 0.49,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.143,
+              0.125,
+              0.095
+            ]
+          },
+          "alpha": 0.53,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "622549e3dcb3a3db0b526b8a3fb610d2dea803a324bfbf43ad3054d6569481ea",
+      "bytes": 164232
+    },
+    "preview.webp": {
+      "sha256": "bb2555254479459666d3cf68acbad786f79e537eae0afd213353d70c7d8bd0f0",
+      "bytes": 5018
+    }
+  }
+}

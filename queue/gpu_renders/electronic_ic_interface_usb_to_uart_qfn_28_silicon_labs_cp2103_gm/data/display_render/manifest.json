@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "cp2103_gm_qfn28",
+    "represented_manufacturer": "Silicon Labs",
+    "represented_mpn": "CP2103-GM",
+    "model": {
+      "relative_path": "kicad_agents/display_model_cp2103_gm.py",
+      "sha256": "a67988d5b9556e10486579c07e17a2da02bdbd27dc3b8d9d9028bfef26693032",
+      "source_url": "https://www.silabs.com/documents/public/data-sheets/CP2103.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.0,
+        5.0,
+        0.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "SILABS\nCP2103",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm/datsheet.pdf",
+        "sha256": "1b1ae8e977966c3319a3f6dbf5f522e8453d042de90cb6c369e8a54c0fb26f77",
+        "document": "Silicon Labs CP2103 Rev. 1.0 pp. 1, 8\u201311, 16. QTE Technologies CP2103-GM product photo in queue/301_600/evidence/597/.",
+        "page": 10,
+        "source_record": "config/zcode_part_details/electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm/working.yaml",
+        "rule": "QTE photo.jpg shows SILABS above CP2103 with index at upper left. Omit variable lower rows. Datasheet does not prescribe typography."
+      },
+      "appearance_status": "QTE photo.jpg shows SILABS above CP2103 with index at upper left. Omit variable lower rows. Datasheet does not prescribe typography.",
+      "physical_aspect": true,
+      "maximum_width_mm": 3.05,
+      "maximum_height_mm": 1.5,
+      "offset_y_mm": 0.93
+    },
+    "appearance_status": "Fig. 3 detail 1 with both ground lands. Nominal 0.55 \u00d7 0.25 leads. Index, edge finish and mould radii illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a5afb94490359a2b6f39dd70842c1187694a54d5efb2d428697a9907b70e421c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ffd8c59bef735994cce3998ee7003ee45d222e48be83f27a9c5dbaa96b5607d5",
+  "model": {
+    "relative_path": "kicad_agents/display_model_cp2103_gm.py",
+    "sha256": "a67988d5b9556e10486579c07e17a2da02bdbd27dc3b8d9d9028bfef26693032",
+    "actual_bounds_mm": [
+      5.0,
+      5.0,
+      0.9
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "pin_indicator": 1,
+      "termination": 30
+    },
+    "triangle_count": 23664,
+    "source_header": "\"\"\"Silicon Labs CP2103 Rev. 1.0, Fig. 3 option 1, both SGND contacts.\"\"\"\nPART = \"electronic_ic_interface_usb_to_uart_qfn_28_silicon_labs_cp2103_gm\"\nPACKAGE = \"cp2103_gm_qfn28\"\nPAGE = 10\nBOUNDS = [5., 5., .9]\nMARKING = dict(policy=\"verified_literal\", text=\"SILABS\\nCP2103\", physical_aspect=True,\n               maximum_width_mm=3.05, maximum_height_mm=1.50, offset_y_mm=.93)\nINK = (\"plastic\", [.49, .47, .44], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, w, d):\n        return cq.Workplane(\"XY\", origin=(x, y, 0)).box(w, d, .25, centered=(True, True, False))\n\n    body = cq.Workplane(\"XY\", origin=(0, 0, .07)).rect(5, 5).extrude(.83)\n    body = body.edges(\"|Z\").fillet(.04).edges(\">Z\").fillet(.036)\n    lands = [box(0, 0, 3.15, 3.15).val(), box(-2.1025, 2.1025, .435, .435).val()]\n    for i in range(-3, 4):\n        land = box(-2.225, i*.5, .55, .25).edges(\"|Z and >X\").fillet(.12).val()\n        for angle in (0, 90, 180, 270):\n            lands.append(land.rotate((0, 0, 0), (0, 0, 1), angle))\n    dot = cq.Workplane(\"XY\", origin=(-1.92, 1.4, .89)).circle(.156).extrude(.01)\n    yield \"coating\", body.cut(cq.Compound.makeCompound(lands)).cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n    for land in lands:\n        yield \"termination\", land\n",
+    "generator_sha256": "a67988d5b9556e10486579c07e17a2da02bdbd27dc3b8d9d9028bfef26693032",
+    "adapter_sha256": "0bbef9973980d6c0e422dd71716c6888ae22e234ab8d28075c3accacb937fe4a"
+  },
+  "marking": {
+    "text": "SILABS\nCP2103",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "1b1ae8e977966c3319a3f6dbf5f522e8453d042de90cb6c369e8a54c0fb26f77"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.42,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.49,
+              0.47,
+              0.44
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "d6ce34a54f9bcc00557cf28d82ac07136c559c7a948856d730f0ebdb1cba7d5a",
+      "bytes": 199095
+    },
+    "preview.webp": {
+      "sha256": "b9784051186d004fd261bbcb08bb64019e6fc9b4dbf363cc6f32e94ea799e398",
+      "bytes": 6986
+    }
+  }
+}

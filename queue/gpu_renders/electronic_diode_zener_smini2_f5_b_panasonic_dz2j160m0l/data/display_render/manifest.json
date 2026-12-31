@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_diode_zener_smini2_f5_b_panasonic_dz2j160m0l",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "diode",
+    "package": "dz2j160m0l",
+    "represented_manufacturer": "Panasonic",
+    "represented_mpn": "DZ2J160M0L",
+    "model": {
+      "relative_path": "kicad_agents/display_model_dz2j160m0l.py",
+      "sha256": "860df4b2756dca22f001491b2c6aafabfef58f730e91ad34932807db39bd804c",
+      "source_url": "https://pdf.datasheet.world/df4d3b70/panasonic.co.jp/DZ2J160M0L.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.5,
+        1.25,
+        0.7
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "XU",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_diode_zener_smini2_f5_b_panasonic_dz2j160m0l/datsheet.pdf",
+        "sha256": "25f4629b46bf4380454f2560f85a146b6f3ffea092b5129fecd8bd6b64a417e0",
+        "document": "Panasonic TT4-EA-11558 Rev. 4 pp. 1 and 4. M rank, embossed reel of 3000. XJ belongs to the wider unranked range.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_diode_zener_smini2_f5_b_panasonic_dz2j160m0l/working.yaml",
+        "rule": "P. 1 rank M row XU. Cathode stripe per drawing. Omit lot codes."
+      },
+      "appearance_status": "P. 1 rank M row XU. Cathode stripe per drawing. Omit lot codes.",
+      "physical_aspect": true,
+      "maximum_width_mm": 0.85,
+      "maximum_height_mm": 0.56,
+      "offset_x_mm": 0.14
+    },
+    "appearance_status": "P. 4 5 degree draft, 0.13 terminal gauge, nominal envelope. Stripe tone and font illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "faffa978401b7ffc557dde51c29a99d66d480d2d7df227410769fc8dbf213f15",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "dab5fd33fb4c9a23e67034d6310c921ca6f5b68a8c42758a7a84760baf15396e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_dz2j160m0l.py",
+    "sha256": "860df4b2756dca22f001491b2c6aafabfef58f730e91ad34932807db39bd804c",
+    "actual_bounds_mm": [
+      2.5,
+      1.25,
+      0.7
+    ],
+    "source_face_colours": {
+      "termination": 2,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 56,
+    "source_header": "\"\"\"Panasonic SMini2-F5-B with unequal flat leads and a cathode stripe.\"\"\"\nPART = \"electronic_diode_zener_smini2_f5_b_panasonic_dz2j160m0l\"\nPACKAGE = \"dz2j160m0l\"\nBOUNDS = [2.5, 1.25, .70]\nPAGE = 1\nMARKING = dict(policy=\"verified_literal\", text=\"XU\", physical_aspect=True,\n               maximum_width_mm=.85, maximum_height_mm=.56, offset_x_mm=.14)\nINK = (\"plastic\", [.74, .71, .63], .51)\nMATERIALS = {\"coating\": (\"plastic\", [.021, .022, .024], .44),\n             \"termination\": (\"metal\", [.56, .53, .50], .32),\n             \"pin_indicator\": INK}\n\n\ndef solids():\n    import cadquery as cq\n    for side, w in ((-1, .50), (1, .35)):\n        yield \"termination\", cq.Workplane(\"XY\", origin=(side*.975, 0, .065)).box(.55, w, .13).val()\n    body = (cq.Workplane(\"XY\", origin=(0, 0, .025)).rect(1.7, 1.25)\n            .extrude(.105).faces(\">Z\").workplane().rect(1.7, 1.25).extrude(.568, taper=5))\n    yield \"coating\", body.val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-.51, 0, .699)).box(.09, 1.14, .002).val()\n",
+    "generator_sha256": "860df4b2756dca22f001491b2c6aafabfef58f730e91ad34932807db39bd804c",
+    "adapter_sha256": "bd2dd33711f7679941f632a613c210ee653a9ccff4a1211070d0976d4fadeca3"
+  },
+  "marking": {
+    "text": "XU",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "25f4629b46bf4380454f2560f85a146b6f3ffea092b5129fecd8bd6b64a417e0"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.77,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.021,
+              0.022,
+              0.024
+            ]
+          },
+          "alpha": 0.44,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.74,
+              0.71,
+              0.63
+            ]
+          },
+          "alpha": 0.51,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 2.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e1e05697d10df2808b11cf5f449d13ed239e6cd9e99e3dbb26870579f476180e",
+      "bytes": 140928
+    },
+    "preview.webp": {
+      "sha256": "a3b2954ca1ca64284484b108091b56725571e7d7b1af9c7fa434d5e6cc22a786",
+      "bytes": 4822
+    }
+  }
+}

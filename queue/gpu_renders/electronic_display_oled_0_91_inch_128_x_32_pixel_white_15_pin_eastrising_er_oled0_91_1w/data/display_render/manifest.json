@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "display",
+    "package": "er_oled0_91_1w",
+    "represented_manufacturer": "EastRising",
+    "represented_mpn": "ER-OLED0.91-1W",
+    "model": {
+      "relative_path": "kicad_agents/display_model_er_oled0_91_1w.py",
+      "sha256": "a0a49b8d063795f6f31efbba57c2fb1772f24a8b2a4d7f631d907134a5da2a9b",
+      "source_url": "https://cdn.sparkfun.com/assets/d/a/8/d/2/SparkFun_TeensyView_ER-OLED0.91-1_Datasheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        46.3,
+        11.5,
+        1.45
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "lens",
+        "termination",
+        "trace",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w/datsheet.pdf",
+        "sha256": "c592b402021b8c8f2d3ce66ce7f116b8f0724b7c58b3d0e67731dee258d2d79c",
+        "document": "SparkFun TeensyView product 14048 specifies white, 128 \u00d7 32 and SSD1306 and links EastRising Rev 1.0. White ordering p. 2, panel and pinout pp. 4\u20137, internal pump p. 9, voltages p. 11. WiseChip UG-2832TSWGG01 drawing rules out the legacy footprint name.",
+        "page": 5,
+        "source_record": "config/zcode_part_details/electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w/working.yaml",
+        "rule": "Show unpowered black display. Sample pixels on p. 2 are demo content. No verified fixed flex text for this revision. SparkFun board photo shows plain copper tail."
+      },
+      "appearance_status": "Show unpowered black display. Sample pixels on p. 2 are demo content. No verified fixed flex text for this revision. SparkFun board photo shows plain copper tail."
+    },
+    "appearance_status": "Unfolded panel per p. 5. Approximate glass layers, adhesive, neck transitions, traces and finishes. Installed bend radius and folded envelope not specified.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "lens",
+      "termination",
+      "trace",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "fb6861a9a6813b9b887c15c9bb12cd5e35b27c28f682b12abfac509c799baf5b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c10a2eb5aa3d9f98cb8859c61f56dab136d991a8df822b9255dc5d7aada618b9",
+  "model": {
+    "relative_path": "kicad_agents/display_model_er_oled0_91_1w.py",
+    "sha256": "a0a49b8d063795f6f31efbba57c2fb1772f24a8b2a4d7f631d907134a5da2a9b",
+    "actual_bounds_mm": [
+      46.3,
+      11.5,
+      1.45
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "coating": 1,
+      "lens": 1,
+      "trace": 15,
+      "termination": 15,
+      "pin_indicator": 1
+    },
+    "triangle_count": 3664,
+    "source_header": "\"\"\"EastRising ER-OLED0.91-1W, unfolded. See outline p. 5. Display illustration only.\"\"\"\nPART = \"electronic_display_oled_0_91_inch_128_x_32_pixel_white_15_pin_eastrising_er_oled0_91_1w\"\nPACKAGE = \"er_oled0_91_1w\"\nBOUNDS = [46.30, 11.50, 1.45]\nPAGE = 5\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.025, .031, .036], .23),\n    \"coating\": (\"plastic\", [.004, .004, .006], .16),\n    \"lens\": (\"plastic\", [.01, .014, .018], .09),\n    \"termination\": (\"metal\", [.83, .47, .15], .32),\n    \"trace\": (\"plastic\", [.35, .095, .005], .40),\n    \"pin_indicator\": (\"plastic\", [.50, .16, .012], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    length, depth, height = BOUNDS\n    x, y, w, d, cap_w, cap_d, px, py, ax, ay = -8.15, 0, 30, 11.5, 26.6, 11.5, -9.858, .858, 22.384, 5.584\n    yield \"ceramic\", box(x, y, 0, w, d, .64).edges(\"|Z\").fillet(.06).val()\n    lid = box(x-(w-cap_w)/2, y+(d-cap_d)/2, .64, cap_w, cap_d, height-.64)\n    window = box(px, py, height-.06, ax, ay, .10)\n    yield \"coating\", lid.edges(\">Z\").fillet(.04).cut(window).val()\n    yield \"lens\", box(px, py, height-.06, ax, ay, .058).val()\n    flex = box(15, 0, .66, 16.3, 8, .1).union(box(19.75, 0, .66, 6.8, 11.25, .1))\n    for y in (-4.625, 4.625):\n        flex = flex.cut(cq.Workplane(\"XY\", origin=(17.35, y, .60)).circle(.40).extrude(.20))\n    # Use the neck width to fan the fifteen conductors out to the fingers.\n    for i in range(15):\n        y = (i-7)*.65\n        path = [(7.1, y*.60), (12.2, y*.60), (16.0, y*.78), (18.2, y), (22.25, y)]\n        outline = [(x, a-.065) for x, a in path] + [(x, a+.065) for x, a in reversed(path)]\n        line = cq.Workplane(\"XY\", origin=(0, 0, .76)).polyline(outline).close().extrude(.006)\n        yield \"trace\", line.val()\n        yield \"termination\", box(22.25, (i-7)*.65, .64, 1.8, .35, .02).val()\n    yield \"pin_indicator\", flex.edges(\"|Z\").fillet(.12).val()\n",
+    "generator_sha256": "a0a49b8d063795f6f31efbba57c2fb1772f24a8b2a4d7f631d907134a5da2a9b",
+    "adapter_sha256": "c3141d12013b168dcc62df14a62c85322bf5b88b5d24f42c416600162100a952"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c592b402021b8c8f2d3ce66ce7f116b8f0724b7c58b3d0e67731dee258d2d79c"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.55,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lens": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.01,
+            0.014,
+            0.018
+          ]
+        },
+        "alpha": 0.09,
+        "int_ior": 1.52
+      },
+      "trace": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.35,
+            0.095,
+            0.005
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 46.3,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "lens",
+      "trace",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "55795d9dc3595e191485a2c3af012cc8a186e1268eeda6769ef300e2032a2910",
+      "bytes": 134267
+    },
+    "preview.webp": {
+      "sha256": "ef18c0347f5b2cdc1f89afc14058ed953d14bdc5117be830b0609e3c69a601e1",
+      "bytes": 4380
+    }
+  }
+}

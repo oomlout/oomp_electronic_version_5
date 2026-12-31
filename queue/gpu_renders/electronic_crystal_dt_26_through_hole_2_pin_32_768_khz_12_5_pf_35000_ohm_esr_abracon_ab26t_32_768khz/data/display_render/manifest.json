@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_35000_ohm_esr_abracon_ab26t_32_768khz",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "crystal",
+    "package": "ab26t_horizontal",
+    "represented_manufacturer": "Abracon",
+    "represented_mpn": "AB26T-32.768KHZ",
+    "model": {
+      "relative_path": "kicad_agents/display_model_abracon_ab26t.py",
+      "sha256": "e38ef1f3d5e78b31659de07ea326106508b2554a1bf07b8422510e59f5386f13",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/8be71f1297a4322247df0f8154a89171.pdf?productCode=C568378",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.8,
+        9.93,
+        4.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_35000_ohm_esr_abracon_ab26t_32_768khz/datsheet.pdf",
+        "sha256": "094585d3e710fc2ef69851f656b6abe449124dc4df0c3ebf29541d0daa1453e3",
+        "document": "Abracon AB26T revision 06.29.10 via C568378. Page 1 ratings, options and outline. Page 2 forming precautions. DigiKey 675227 family image in queue/601_1100/evidence/647/photo.jpg. Distinct from the vertical 50 k\u03a9 YXC house choice.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_35000_ohm_esr_abracon_ab26t_32_768khz/working.yaml",
+        "rule": "No readable lettering in DigiKey family photo. AB26T on datasheet header graphic alone cannot establish a fixed marking. Leave blank, opposite face unverified."
+      },
+      "appearance_status": "No readable lettering in DigiKey family photo. AB26T on datasheet header graphic alone cannot establish a fixed marking. Leave blank, opposite face unverified."
+    },
+    "appearance_status": "P. 1 cylinder, DigiKey photo for seam and finish. Leads spread after 1.6 mm straight, right angle 3.6 mm from body. Example requires about 7 mm wire for 2.1 mm trimmed tails. Check supplied length and board thickness.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "980d33fb0938e74290c67b995ffb75ba9414bdb869510aeceb902be86bc16abd",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "2ef255ca8d10546ca587cdeff50e268539e53c06b019619a1fd690d59519612c",
+  "model": {
+    "relative_path": "kicad_agents/display_model_abracon_ab26t.py",
+    "sha256": "e38ef1f3d5e78b31659de07ea326106508b2554a1bf07b8422510e59f5386f13",
+    "actual_bounds_mm": [
+      2.8,
+      9.929959593660106,
+      4.199673641100857
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "ceramic": 1,
+      "termination": 4
+    },
+    "triangle_count": 65496,
+    "source_header": "\"\"\"AB26T horizontal installation, formed and trimmed leads. Maximum can envelope.\"\"\"\nPART = \"electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_35000_ohm_esr_abracon_ab26t_32_768khz\"\nPACKAGE = \"ab26t_horizontal\"\nPAGE = 1\nBOUNDS = [2.8, 9.93, 4.2]\nMATERIALS = {\n    \"coating\": (\"metal\", [.64, .62, .56], .23),\n    \"ceramic\": (\"plastic\", [.057, .032, .024], .39),\n    \"termination\": (\"metal\", [.64, .64, .62], .25),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def disc(start, length, radius):\n        return cq.Workplane(\"XZ\", origin=(0, start, 1.05)).circle(radius).extrude(-length)\n\n    can = disc(3.6, 6.2, 1.05).edges(\">Y\").fillet(.14)\n    can = can.cut(disc(3.54, .22, .88)).edges(\"<Y\").fillet(.07)\n    yield \"coating\", can.val()\n    yield \"ceramic\", disc(3.71, .05, .88).val()\n    for side in (-1, 1):\n        # Round transition between spread and bend, no change in wire diameter.\n        x = side * 1.27\n        lead = (cq.Workplane(\"YZ\", origin=(x, 0, 0)).moveTo(0, -2.10)\n                .lineTo(0, .65).tangentArcPoint((.40, .40)))\n        yield \"termination\", cq.Workplane(\"XY\", origin=(x, 0, -2.1)).circle(.13).sweep(lead).val()\n        spread = (cq.Workplane(\"XY\", origin=(0, 0, 1.05)).moveTo(x, .40).lineTo(x, .42)\n                  .tangentArcPoint((-.435*side, .79)).tangentArcPoint((-.435*side, .79))\n                  .lineTo(.40*side, 3.71))\n        wire = cq.Workplane(\"XZ\", origin=(x, .40, 1.05)).circle(.13).sweep(spread)\n        yield \"termination\", wire.val()\n",
+    "generator_sha256": "e38ef1f3d5e78b31659de07ea326106508b2554a1bf07b8422510e59f5386f13",
+    "adapter_sha256": "4150bb9fbcc2943a86b6e287f9ac23bb9598e1233adf9401efdac880ca3a125b"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "094585d3e710fc2ef69851f656b6abe449124dc4df0c3ebf29541d0daa1453e3"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 4.82,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 9.929959593660106,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "be80e7696e8b478a501207eb2fccb8104d79ac8fc94a6465efbe6e1a0065fee1",
+      "bytes": 129870
+    },
+    "preview.webp": {
+      "sha256": "d6672d72340882111c3b5a51aefa9c09769d8dc2c18f32bfb89019e2ac7caed4",
+      "bytes": 3716
+    }
+  }
+}

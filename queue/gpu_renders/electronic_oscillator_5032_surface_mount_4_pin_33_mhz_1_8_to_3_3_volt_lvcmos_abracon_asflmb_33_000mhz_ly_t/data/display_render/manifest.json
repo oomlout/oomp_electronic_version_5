@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_oscillator_5032_surface_mount_4_pin_33_mhz_1_8_to_3_3_volt_lvcmos_abracon_asflmb_33_000mhz_ly_t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "oscillator",
+    "package": "abracon_asflmb_33",
+    "represented_manufacturer": "Abracon",
+    "represented_mpn": "ASFLMB-33.000MHZ-LY-T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_abracon_asflmb_33.py",
+      "sha256": "5297db0a973816afd4a028e55b527d2d7fece92de22abe00c0041b55777f9a84",
+      "source_url": "https://abracon.com/Oscillators/ASFLMB.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5,
+        3.2,
+        0.85
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "resin",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_oscillator_5032_surface_mount_4_pin_33_mhz_1_8_to_3_3_volt_lvcmos_abracon_asflmb_33_000mhz_ly_t/datsheet.pdf",
+        "sha256": "6474865f8ec6befa744dd835d222a1379c965da48e116cb14d5c415f2a81ea62",
+        "document": "Abracon ASFLMB Rev I pp. 1, 6\u20137, exact order on DigiKey 2624034. L industrial, Y \u00b110 ppm, standard 15 pF and T reel. Candidate for generic 33 MHz XTAL-11986.",
+        "page": 7,
+        "source_record": "config/zcode_part_details/electronic_oscillator_5032_surface_mount_4_pin_33_mhz_1_8_to_3_3_volt_lvcmos_abracon_asflmb_33_000mhz_ly_t/working.yaml",
+        "rule": "Pin 1 dot per p. 7. No exact text verified. DigiKey ASFLMB5 family photo is for construction only. Do not infer a blank production lid."
+      },
+      "appearance_status": "Pin 1 dot per p. 7. No exact text verified. DigiKey ASFLMB5 family photo is for construction only. Do not infer a blank production lid."
+    },
+    "appearance_status": "Plastic case and four pads with distinctive 1 per p. 7. Subtle edge breaks and dot depth illustrative.",
+    "disable_bump_for": [
+      "resin",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a7a14052504ba9d9abda0cc5de878e9f1ac9a0eeb9ed174f59e2acfcf18436e8",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "8cadb7fa8d672f87dbe3f23aaae184b34bf64ca085d088de665b0f2c762a8bc2",
+  "model": {
+    "relative_path": "kicad_agents/display_model_abracon_asflmb_33.py",
+    "sha256": "5297db0a973816afd4a028e55b527d2d7fece92de22abe00c0041b55777f9a84",
+    "actual_bounds_mm": [
+      5.0,
+      3.2,
+      0.85
+    ],
+    "source_face_colours": {
+      "resin": 1,
+      "termination": 4
+    },
+    "triangle_count": 12312,
+    "source_header": "\"\"\"Abracon ASFLMB Rev I p. 7. Open standby runs the oscillator.\"\"\"\nPART = \"electronic_oscillator_5032_surface_mount_4_pin_33_mhz_1_8_to_3_3_volt_lvcmos_abracon_asflmb_33_000mhz_ly_t\"\nPACKAGE = \"abracon_asflmb_33\"\nPAGE = 7\nBOUNDS = [5, 3.2, .85]\nMATERIALS = {\"resin\": (\"plastic\", [.025, .022, .023], .46),\n             \"termination\": (\"metal\", [.82, .58, .26], .33)}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = (cq.Workplane(\"XY\", origin=(0, 0, .025)).box(5, 3.2, .825, centered=(True, True, False))\n            .edges().fillet(.04))\n    yield \"resin\", body.faces(\">Z\").workplane().center(-2.21, -1.31).hole(.2, .042).val()\n    pad = [(-.6, -.45), (.6, -.45), (.6, .45), (-.6, .45)]\n    for x in (-1.27, 1.27):\n        for y in (-1.05, 1.05):\n            points = pad\n            if x < 0 and y < 0:\n                points = [pad[0], pad[1], (.6, .25), (.4, .45), (-.7, .45), (-.7, .25), (-.6, .25)]\n            yield \"termination\", cq.Workplane(\"XY\", origin=(x, y, 0)).polyline(points).close().extrude(.025).val()\n",
+    "generator_sha256": "5297db0a973816afd4a028e55b527d2d7fece92de22abe00c0041b55777f9a84",
+    "adapter_sha256": "d90a75b084d371bce1668da4e26356b85427de3a36e12cf1d3a2c6dd6d058b8d"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6474865f8ec6befa744dd835d222a1379c965da48e116cb14d5c415f2a81ea62"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.48,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "resin": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.025,
+            0.022,
+            0.023
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "resin",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f7883e271e47ced0cb3d462a7bc1107c3508b2506f2e2b4de663d398e25e1fa2",
+      "bytes": 128747
+    },
+    "preview.webp": {
+      "sha256": "cbfbea4a6bba273f3c99b01bfd5a7168552ce0ee25cf422bc9de402ce6fe102b",
+      "bytes": 3362
+    }
+  }
+}

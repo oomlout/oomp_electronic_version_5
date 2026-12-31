@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_microphone_analog_bottom_port_lga_8_vesper_vm2020aa",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "sensor",
+    "package": "vm2020",
+    "represented_manufacturer": "Vesper",
+    "represented_mpn": "VM2020AA",
+    "model": {
+      "relative_path": "kicad_agents/display_model_vm2020.py",
+      "sha256": "8d747af07c5b6a0374183ece94f7c2ecf59c32b56326964b9ac996946e2d005d",
+      "source_url": "https://cdn.sparkfun.com/assets/5/6/9/4/b/VM2020_Datasheet-3.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.76,
+        2.95,
+        1.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "index"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "VM2020",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_microphone_analog_bottom_port_lga_8_vesper_vm2020aa/datsheet.pdf",
+        "sha256": "e3e4b9c4a906d47d5b3511b40729305823f4a3a3eb16ed1488732da1de56a67f",
+        "document": "Vesper VM2020 R0.0.1 pp. 1, 3, 6\u20138. VM2020AA reel of 5000. SparkFun BOB-21537 assembly evidence.",
+        "page": 8,
+        "source_record": "config/zcode_part_details/electronic_sensor_microphone_analog_bottom_port_lga_8_vesper_vm2020aa/working.yaml",
+        "rule": "P. 8 VM2020 below logo with index upper left when upright. No trace code. SparkFun shows lid colour only."
+      },
+      "appearance_status": "P. 8 VM2020 below logo with index upper left when upright. No trace code. SparkFun shows lid colour only.",
+      "rotation_degrees": 270,
+      "offset_x_mm": -0.08,
+      "maximum_width_mm": 1.08,
+      "maximum_height_mm": 0.23,
+      "physical_aspect": true
+    },
+    "appearance_status": "P. 6 bottom mirrored. Metal cap colour and bend, substrate split and index size estimated.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "index"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "bdbd4ce5025d603ed4bb9a7f2c18e68c5a8e21518713bf06f31980579c420332",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "82a1546b1d5d9d92196822bcfcd4fa888a22500d4189891871a4bc22944ea6fe",
+  "model": {
+    "relative_path": "kicad_agents/display_model_vm2020.py",
+    "sha256": "8d747af07c5b6a0374183ece94f7c2ecf59c32b56326964b9ac996946e2d005d",
+    "actual_bounds_mm": [
+      3.76,
+      2.95,
+      1.3000000000000003
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "index": 1,
+      "coating": 1,
+      "termination": 8
+    },
+    "triangle_count": 13764,
+    "source_header": "\"\"\"Vesper VM2020 R0.0.1 p. 6, top view pin one at upper right.\"\"\"\nPART = \"electronic_sensor_microphone_analog_bottom_port_lga_8_vesper_vm2020aa\"\nPACKAGE = \"vm2020\"\nPAGE = 8\nBOUNDS = [3.76, 2.95, 1.3]\nMARKING = dict(policy=\"verified_literal\", text=\"VM2020\", rotation_degrees=270,\n               offset_x_mm=-.08, maximum_width_mm=1.08, maximum_height_mm=.23,\n               physical_aspect=True)\nINK = (\"plastic\", [.16, .125, .095], .46)\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.103, .063, .048], .45),\n    \"coating\": (\"metal\", [.78, .69, .51], .40),\n    \"termination\": (\"metal\", [.89, .65, .22], .24),\n    \"index\": INK,\n}\nLANDS = [(1, 1.35, .965, .65), (2, .25, 1.015, .46), (3, -1.39, 1.015, .46),\n         (4, -1.39, -1.015, .46), (5, .25, -1.015, .46), (6, 1.35, -.965, .65),\n         (7, 1.35, 0., .60)]\n\n\ndef solids():\n    import cadquery as cq\n\n    def plane(z, x=0, y=0):\n        return cq.Workplane(\"XY\", origin=(x, y, z))\n\n    base = plane(.01).rect(3.76, 2.95).extrude(.25)\n    yield \"ceramic\", base.cut(plane(0, -.75).circle(.125).extrude(.30)).val()\n    cap = plane(.26).rect(3.46, 2.65).extrude(1.04).edges(\"|Z\").fillet(.24).edges(\">Z\").fillet(.14)\n    dot = plane(1.295, 1.26, .89).circle(.16).extrude(.005)\n    yield \"index\", dot.val()\n    yield \"coating\", cap.cut(dot).val()\n    for _, x, y, d in LANDS:\n        yield \"termination\", plane(0, x, y).circle(d/2).extrude(.01).val()\n    yield \"termination\", plane(0, -.75).circle(.78).circle(.48).extrude(.01).val()\n",
+    "generator_sha256": "8d747af07c5b6a0374183ece94f7c2ecf59c32b56326964b9ac996946e2d005d",
+    "adapter_sha256": "53cea74f87c5ba339c8ba4414d2f1ef83e228b9c58766b1779caf019a3d1ee5c"
+  },
+  "marking": {
+    "text": "VM2020",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e3e4b9c4a906d47d5b3511b40729305823f4a3a3eb16ed1488732da1de56a67f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.64,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.78,
+              0.69,
+              0.51
+            ]
+          },
+          "roughness": 0.4,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.16,
+              0.125,
+              0.095
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        }
+      },
+      "index": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.16,
+            0.125,
+            0.095
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 3.76,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "index",
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "fe54bd13e7e6c76c35c66a1c53963a8b62afc19e04f087553e084e540bef8891",
+      "bytes": 192980
+    },
+    "preview.webp": {
+      "sha256": "ac691a8a2d2a75fce064c600d08f485cc32a554323528a151a4bae8bb45ca46d",
+      "bytes": 5490
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_tilt_optical_lga_6_rohm_rpi_1031",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "sensor",
+    "package": "rpi_1031",
+    "represented_manufacturer": "ROHM",
+    "represented_mpn": "RPI-1031",
+    "model": {
+      "relative_path": "kicad_agents/display_model_rpi_1031.py",
+      "sha256": "96bd1db0327c00421b94a3d31d24ee5a0b17939ad0692bf5c463e0740393fbce",
+      "source_url": "https://media.digikey.com/pdf/Data%20Sheets/Rohm%20PDFs/RPI-1031.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.9,
+        3.9,
+        2.4
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "housing",
+        "coating",
+        "pin_indicator",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_tilt_optical_lga_6_rohm_rpi_1031/datsheet.pdf",
+        "sha256": "fcbc74c81e2bc8933064d8e439ff45c3903c6fc5c31969e783aad69f9fcbc327",
+        "document": "ROHM RPI-1031 via DigiKey p. 1 dimensions, internal connection diagram, characteristics and Fig. 10. Exact listing image and separate Z1 comparison under queue/301_600/evidence/585/.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_sensor_tilt_optical_lga_6_rohm_rpi_1031/working.yaml",
+        "rule": "ROHM dimensions identify the top rows as calendar stamp and company check. Omit both variable codes. Retain upper-right dot. DigiKey image photo.jpg shows the dot. reference.jpg is Z1 comparison only."
+      },
+      "appearance_status": "ROHM dimensions identify the top rows as calendar stamp and company check. Omit both variable codes. Retain upper-right dot. DigiKey image photo.jpg shows the dot. reference.jpg is Z1 comparison only."
+    },
+    "appearance_status": "ROHM p. 1 outline and package thumbnail. Dark body, pale cap. Layer split, colour, index size and underside recess depth illustrative. Internal mechanism omitted.",
+    "disable_bump_for": [
+      "housing",
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d4cf7ec09451bac98214691113c387353d3387df1daa19dfee133ba8d21e9181",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "6c8cf542c382b827090b2088cbabdef0f8759e5f2b3fda20fede5d86880ebcef",
+  "model": {
+    "relative_path": "kicad_agents/display_model_rpi_1031.py",
+    "sha256": "96bd1db0327c00421b94a3d31d24ee5a0b17939ad0692bf5c463e0740393fbce",
+    "actual_bounds_mm": [
+      3.9,
+      3.9,
+      2.4000000000000004
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "pin_indicator": 1,
+      "housing": 1,
+      "termination": 6
+    },
+    "triangle_count": 9836,
+    "source_header": "\"\"\"ROHM RPI-1031, dimensions on page 1. Top view pin 1 at upper right.\"\"\"\nPART = \"electronic_sensor_tilt_optical_lga_6_rohm_rpi_1031\"\nPACKAGE = \"rpi_1031\"\nBOUNDS = [3.9, 3.9, 2.4]\nPAGE = 1\nMATERIALS = {\n    \"housing\": (\"plastic\", [.018, .016, .021], .42),\n    \"coating\": (\"plastic\", [.81, .78, .68], .41),\n    \"pin_indicator\": (\"plastic\", [.012, .011, .014], .49),\n    \"termination\": (\"metal\", [.74, .72, .70], .29),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def base(z):\n        return cq.Workplane(\"XY\", origin=(0, 0, z)).rect(3.9, 3.9)\n\n    lid = base(2.12).extrude(.28).edges(\"|Z\").fillet(.04).edges(\">Z\").fillet(.024)\n    index = cq.Workplane(\"XY\", origin=(1.15, 1.15, 2.39)).circle(.18).extrude(.01)\n    yield \"coating\", lid.cut(index).val()\n    yield \"pin_indicator\", index.val()\n    body = base(.03).extrude(2.09).edges(\"|Z\").fillet(.04)\n    pocket = cq.Workplane(\"XY\", origin=(0, -.65, 0)).circle(.4).extrude(.11)\n    yield \"housing\", body.cut(pocket).val()\n    for x in (-1.175, 1.175):\n        for y in (-1.4, 0, 1.4):\n            yield \"termination\", cq.Workplane(\"XY\", origin=(x, y, 0)).rect(1.35, .9).extrude(.03).val()\n",
+    "generator_sha256": "96bd1db0327c00421b94a3d31d24ee5a0b17939ad0692bf5c463e0740393fbce",
+    "adapter_sha256": "21573c5c5f8a2f61c5bcaedc3c4695f9ff47bd4de1f3daf4625dbf24492433df"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "fcbc74c81e2bc8933064d8e439ff45c3903c6fc5c31969e783aad69f9fcbc327"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.66,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "housing": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.018,
+            0.016,
+            0.021
+          ]
+        },
+        "alpha": 0.42,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 3.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "pin_indicator",
+      "housing",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b15ac2871964c2a97fa4a9daf04d3c727556c8808017e568358ed2edcf6dc06e",
+      "bytes": 145278
+    },
+    "preview.webp": {
+      "sha256": "9d13276793fc555bff9dd534b2f1f2384ed09b3060bbd17f892c254fcf6231b9",
+      "bytes": 4100
+    }
+  }
+}

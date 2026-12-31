@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_rf_hoperf_rfm22b_433_s2",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "rfm22b_s2",
+    "represented_manufacturer": "HopeRF",
+    "represented_mpn": "RFM22B-433-S2",
+    "model": {
+      "relative_path": "kicad_agents/display_model_rfm22b433s2.py",
+      "sha256": "44a5b3de1c734a9c0d0da53615d67dbc540fb0e9852b559acb14ce6e06da6c8e",
+      "source_url": "https://www.rhydolabz.com/documents/31/RFM22B.pdf?srsltid=AY6E963oZDPGWPcLepxMwkfd08qcxhatS_RVHJLAwij0UnQxKxu8XZCO",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        16.0,
+        16.0,
+        1.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "coating",
+        "termination",
+        "metal_cap",
+        "solder",
+        "ceramic",
+        "chip",
+        "legend",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "RF22S",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_rf_hoperf_rfm22b_433_s2/datsheet.pdf",
+        "sha256": "c6f56fd868eeee9853d1120d5614a9c4b024e827fbcc06d1a69d484e5f5494d3",
+        "document": "HopeRF RFM22B/23B v1.1 pp.1,61\u201362,65,69. Maritex order, SOS photo, SparkFun WRL-10154 and RFM22 Shield board images. 433 band for nominal 434 MHz projects.",
+        "page": 65,
+        "source_record": "config/zcode_part_details/electronic_module_rf_hoperf_rfm22b_433_s2/working.yaml",
+        "rule": "RF22S on controller per SOS and SparkFun images, rotated 180\u00b0 with respect to p.61. Add U1 and X2 by geometry. Omit lot, uncertain switch and variable crystal markings."
+      },
+      "appearance_status": "RF22S on controller per SOS and SparkFun images, rotated 180\u00b0 with respect to p.61. Add U1 and X2 by geometry. Omit lot, uncertain switch and variable crystal markings.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.76,
+      "maximum_height_mm": 0.62,
+      "rotation_degrees": 180,
+      "offset_x_mm": -1.0,
+      "offset_y_mm": -4.67
+    },
+    "appearance_status": "Use p.65 board and crystal envelopes with populated layout guided by photos. Passives, traces, mask, solder, lettering and pin dot approximate.",
+    "disable_bump_for": [
+      "substrate",
+      "coating",
+      "termination",
+      "metal_cap",
+      "solder",
+      "ceramic",
+      "chip",
+      "legend",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7337fb3ce7c7f14417e88854b7d8a2f556e538d0b74b8460216b404dd603ad60",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "cf590253cab6c2f51f5d8cf16e482b4cddfdb307b016ba45422e7f9b81023a2e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_rfm22b433s2.py",
+    "sha256": "44a5b3de1c734a9c0d0da53615d67dbc540fb0e9852b559acb14ce6e06da6c8e",
+    "actual_bounds_mm": [
+      16.00000000000001,
+      16.0,
+      1.9
+    ],
+    "source_face_colours": {
+      "termination": 19,
+      "substrate": 1,
+      "coating": 1,
+      "pin_indicator": 1,
+      "solder": 63,
+      "chip": 14,
+      "metal_cap": 1,
+      "ceramic": 25,
+      "legend": 2
+    },
+    "triangle_count": 49934,
+    "source_header": "\"\"\"HopeRF RFM22B-S2 p.65, ANT upper left. Layout from WRL-10154 and SOS.\"\"\"\nPART = \"electronic_module_rf_hoperf_rfm22b_433_s2\"\nPACKAGE = \"rfm22b_s2\"\nBOUNDS = [16., 16., 1.9]\nPAGE = 65\nMARKING = dict(policy=\"verified_literal\", text=\"RF22S\", physical_aspect=True,\n               maximum_width_mm=2.76, maximum_height_mm=.62, rotation_degrees=180,\n               offset_x_mm=-1., offset_y_mm=-4.67)\nINK = (\"plastic\", [.45, .44, .41], .48)\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.012, .127, .049], .37),\n    \"coating\": (\"plastic\", [.016, .015, .019], .51),\n    \"termination\": (\"metal\", [.84, .53, .14], .32),\n    \"metal_cap\": (\"metal\", [.66, .59, .45], .36),\n    \"solder\": (\"metal\", [.67, .64, .60], .38),\n    \"ceramic\": (\"plastic\", [.45, .32, .21], .48),\n    \"chip\": (\"plastic\", [.025, .021, .024], .49),\n    \"legend\": (\"plastic\", [.83, .82, .76], .51),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    board = box(0, 0, .01, 16, 16, .98)\n    cuts = []\n    for sign in (-1, 1):\n        for y in range(-7, 8, 2):\n            copper = box(sign * 7.5, y, 0, 1., 1.3, 1.)\n            cuts.append(copper.val())\n            drill = cq.Workplane(\"XY\", origin=(sign * 8., y, 0)).circle(.5).extrude(1)\n            yield \"termination\", copper.cut(drill).val()\n    yield \"substrate\", board.cut(cq.Compound.makeCompound(cuts)).val()\n    radio = box(-1., -4.15, .99, 4., 4., .91).edges().fillet(.08)\n    dot = cq.Workplane(\"XY\", origin=(.37, -2.82, 1.88)).circle(.17).extrude(.02)\n    yield \"coating\", radio.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n    for s in (-1, 1):\n        for n in range(5):\n            u = (n - 2) * .65\n            yield \"solder\", box(-1. + u, -4.15 + s * 2.12, .99, .28, .24, .14).val()\n            yield \"solder\", box(-1. + s * 2.12, -4.15 + u, .99, .24, .28, .14).val()\n    for y in (-4.48, 4.90):\n        yield \"termination\", box(3.84, y, .99, 1.25, 3.55, .016).val()\n    yield \"chip\", box(3.84, .75, .99, 3.2, 5., .36).val()\n    yield \"termination\", box(3.84, .75, 1.35, 3.2, 5., .08).edges(\"|Z\").fillet(.32).val()\n    yield \"metal_cap\", box(3.84, .75, 1.43, 3., 4.8, .47).edges(\"|Z\").fillet(.31).edges(\">Z\").fillet(.08).val()\n    yield \"chip\", box(-3.57, 3.18, .99, 1.45, 2.12, .68).val()\n    for x in (-4.49, -2.65):\n        for y in (2.53, 3.18, 3.83):\n            yield \"solder\", box(x, y, .99, .43, .29, .24).val()\n    for j, (x, ys) in enumerate([\n            (-5.95, (6.8, 5.76, 4.72, 3.68, 2.64, 1.6, .56, -4.29, -5.36, -6.44)),\n            (-4.2, (6.8, 5.76, .85, -.24, -4.29, -5.36, -6.44)),\n            (-2.39, (6., 5., .69, -.38)), (-.62, (6.91, 5.89, 4.88, 3.86, 2.84, 1.8, .75, -.39)),\n            (1.02, (6.91, 5.89, 4.88, 3.86, 2.84, 1.8, .75, -.39))]):\n        for k, y in enumerate(ys):\n            yield \"solder\", box(x, y, .99, 1.4, .68, .41).edges(\"|Z\").fillet(.05).val()\n            role = \"chip\" if (k + j) % 3 == 0 else \"ceramic\"\n            yield role, box(x, y, 1.4, .86, .68, .04).val()\n    for text, x, y, angle in [(\"U1\", -1., -7.35, 180), (\"X2\", 2.51, 4.61, 90)]:\n        label = cq.Workplane(\"XY\").text(text, .78, .017, font=\"Arial\", kind=\"bold\")\n        yield \"legend\", label.rotate((0, 0, 0), (0, 0, 1), angle).translate((x, y, .99)).val()\n",
+    "generator_sha256": "44a5b3de1c734a9c0d0da53615d67dbc540fb0e9852b559acb14ce6e06da6c8e",
+    "adapter_sha256": "00aed817d3de542e2ef801a0e8326705199a18c6f2be7dcf856d5c45b4553b8b"
+  },
+  "marking": {
+    "text": "RF22S",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c6f56fd868eeee9853d1120d5614a9c4b024e827fbcc06d1a69d484e5f5494d3"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.96,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.015,
+              0.019
+            ]
+          },
+          "alpha": 0.51,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.44,
+              0.41
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.127,
+            0.049
+          ]
+        },
+        "alpha": 0.37,
+        "int_ior": 1.52
+      },
+      "metal_cap": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.66,
+            0.59,
+            0.45
+          ]
+        },
+        "roughness": 0.36,
+        "metallic": 1.0
+      },
+      "solder": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.67,
+            0.64,
+            0.6
+          ]
+        },
+        "roughness": 0.38,
+        "metallic": 1.0
+      },
+      "chip": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.025,
+            0.021,
+            0.024
+          ]
+        },
+        "alpha": 0.49,
+        "int_ior": 1.52
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.83,
+            0.82,
+            0.76
+          ]
+        },
+        "alpha": 0.51,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 16.00000000000001,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating",
+      "pin_indicator",
+      "solder",
+      "chip",
+      "metal_cap",
+      "ceramic",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "200951a0309918b438b117c4d3748b5433f90bac9a8665817a0dee86946bb79e",
+      "bytes": 369437
+    },
+    "preview.webp": {
+      "sha256": "29f1a5cc67cf5405a40159e9b04444bc52e83094bffe3fd55e1c0d114a3c11ab",
+      "bytes": 14328
+    }
+  }
+}

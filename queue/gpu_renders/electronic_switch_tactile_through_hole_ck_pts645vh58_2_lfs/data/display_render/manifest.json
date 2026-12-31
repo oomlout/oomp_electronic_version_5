@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_tactile_through_hole_ck_pts645vh58_2_lfs",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "pts645vh58_2_lfs",
+    "represented_manufacturer": "C&K",
+    "represented_mpn": "PTS645VH58-2 LFS",
+    "model": {
+      "relative_path": "kicad_agents/display_model_pts645vh58.py",
+      "sha256": "383f43cbcf017939cee817b2e3409f1f84f249b9e4b57ef291aeff79cc64c084",
+      "source_url": "https://www.littelfuse.com/assetdocs/littelfuse-ck-tactile-pts645v-series-datasheet?assetguid=5014fb06-c6ac-482c-8b16-1ea09e49f7c0",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        8.5,
+        10.0,
+        11.1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "actuator",
+        "termination",
+        "frame"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_tactile_through_hole_ck_pts645vh58_2_lfs/datsheet.pdf",
+        "sha256": "bccac5c79c0d937b367d30908b0ea26aaa93a0083228421ad221ca4f73e54362",
+        "document": "Littelfuse C&K PTS645V series rev MI 08/18/26 pp. 1, 3\u20134. DigiKey 1146783 listing and photo in queue/601_1100/evidence/661/.",
+        "page": 3,
+        "source_record": "config/zcode_part_details/electronic_switch_tactile_through_hole_ck_pts645vh58_2_lfs/working.yaml",
+        "rule": "DigiKey 1146783 photo shows a dark round plunger and plain metal face, no readable text. Leave unseen surfaces blank in illustration."
+      },
+      "appearance_status": "DigiKey 1146783 photo shows a dark round plunger and plain metal face, no readable text. Leave unseen surfaces blank in illustration."
+    },
+    "appearance_status": "Drawing pp. 3\u20134 and photo. Show 5.8 option with formed retaining clips, bracket and four stakes. Face thickness, edge radii, stem taper and hidden details approximate. Envelope includes tabs.",
+    "disable_bump_for": [
+      "coating",
+      "actuator",
+      "termination",
+      "frame"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "0607278dabfbbcf070e57db05e9fa74b0529d3a9e69acecbb4fd04d113c60c6a",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "55f7c5a70906dd877947e5390757cc54641dee9faa938ee0318bd80f2cea6791",
+  "model": {
+    "relative_path": "kicad_agents/display_model_pts645vh58.py",
+    "sha256": "383f43cbcf017939cee817b2e3409f1f84f249b9e4b57ef291aeff79cc64c084",
+    "actual_bounds_mm": [
+      8.5,
+      10.0,
+      11.100000000000001
+    ],
+    "source_face_colours": {
+      "coating": 5,
+      "termination": 2,
+      "frame": 6,
+      "actuator": 1
+    },
+    "triangle_count": 47108,
+    "source_header": "\"\"\"C&K PTS645V, THT view page 3, option 58 page 4. Actuator faces +Y.\"\"\"\nPART = \"electronic_switch_tactile_through_hole_ck_pts645vh58_2_lfs\"\nPACKAGE = \"pts645vh58_2_lfs\"\nPAGE = 3\nBOUNDS = [8.5, 10., 11.1]\nMATERIALS = {\"coating\": (\"plastic\", [.016, .014, .017], .52),\n             \"actuator\": (\"plastic\", [.048, .041, .044], .45),\n             \"termination\": (\"metal\", [.69, .67, .64], .34),\n             \"frame\": (\"metal\", [.58, .57, .55], .33)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def face(x, y, z, radius, depth):\n        return cq.Workplane(\"XZ\", origin=(x, y, z)).circle(radius).extrude(depth)\n\n    yield \"coating\", (cq.Workplane(\"XY\", origin=(0, .65, 4.05)).box(6., 3.46, 6.)\n                      .edges(\"|Y\").fillet(.28).val())\n    plate = cq.Workplane(\"XY\", origin=(0, 2.5, 4.05)).box(7.1, .24, 6.2)\n    plate = plate.edges(\"|Y\").fillet(.18).cut(face(0, 2.72, 4.05, 1.87, .5))\n    for x in (-2.25, 2.25):\n        for z in (1.82, 6.28):\n            plate = plate.cut(face(x, 2.72, z, .62, .5))\n            yield \"coating\", face(x, 2.86, z, .60, .52).edges(\">Y\").fillet(.18).val()\n        yield \"termination\", (cq.Workplane(\"XY\", origin=(x, 0, -3.3))\n                              .rect(.7, .3).extrude(4.4).edges(\"<Z and |Y\").fillet(.28).val())\n    yield \"frame\", plate.val()\n    yield \"actuator\", (face(0, 5.8, 4.05, 1.75, 3.48)\n                       .edges(\">Y\").fillet(.12).val())\n    yield \"frame\", cq.Workplane(\"XY\", origin=(0, -.82, 7.10)).box(7.5, 6.54, .10).val()\n    for sign in (-1, 1):\n        side = [(2.45, 7.15), (-3.07, 7.15), (-4.2, 3.00), (-4.2, 0.),\n                (-2.1, 0.), (-1.7, .50), (.72, .50), (.72, 1.04),\n                (-1.2, 2.54), (-1.2, 4.05), (2.45, 4.05)]\n        yield \"frame\", (cq.Workplane(\"YZ\", origin=(3.45*sign, 0, 0))\n                        .polyline(side).close().extrude(.30*sign).val())\n        hook = [(3.35, .25), (3.65, .25), (3.65, -.87), (4.25, -2.04),\n                (3.65, -3.18), (3.65, -3.95), (3.35, -3.95), (3.35, -3.10),\n                (3.91, -2.04), (3.35, -.94)]\n        yield \"frame\", (cq.Workplane(\"XZ\", origin=(0, -2.05, 0))\n                        .polyline([(x*sign, z) for x, z in hook]).close().extrude(1.).val())\n",
+    "generator_sha256": "383f43cbcf017939cee817b2e3409f1f84f249b9e4b57ef291aeff79cc64c084",
+    "adapter_sha256": "c60aa01ecd40f16602f765a48ef78dbf4e43e33406025cba0ecd1588d3d23ff8"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "bccac5c79c0d937b367d30908b0ea26aaa93a0083228421ad221ca4f73e54362"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.23,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "actuator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.048,
+            0.041,
+            0.044
+          ]
+        },
+        "alpha": 0.45,
+        "int_ior": 1.52
+      },
+      "frame": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.58,
+            0.57,
+            0.55
+          ]
+        },
+        "roughness": 0.33,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 11.100000000000001,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "frame",
+      "actuator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "2de4940178247b08adfa228d5f95c1886cb8cf395a2708fac5f3894c620326b9",
+      "bytes": 146143
+    },
+    "preview.webp": {
+      "sha256": "d31b8a604b4eeed504a970831d3f0809ed85d1d604fc771f2f2a813e659a94ca",
+      "bytes": 4372
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_fpc_0_5_mm_pitch_surface_mount_4_pin_right_angle_top_contact_slide_lock_4ucon_08644",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "fpc_08644",
+    "represented_manufacturer": "4UCON",
+    "represented_mpn": "08644",
+    "model": {
+      "relative_path": "kicad_agents/display_model_fpc_08644.py",
+      "sha256": "0b09a68d9787c390df9b525db2adc1ce91f68ce9f4c4b8446a1066bcce0c69ab",
+      "source_url": "https://cdn-shop.adafruit.com/product-files/334/08644.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.5,
+        5.15,
+        2.04
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "ceramic"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_surface_mount_4_pin_right_angle_top_contact_slide_lock_4ucon_08644/datsheet.pdf",
+        "sha256": "9263a08c09ad6d3dc8bc10b9bed4f8bd31372ba8e1d30863939724fad5188c80",
+        "document": "Drawing 08644 B0 file 594DG30602 (15 July 2013), sheets 1 and 3, four-way row. Adafruit 334 is the breakout carrying the drawing, not the loose order. 4UCON series 0501 item 08644, tube MOQ 2000 per http://www.4uconnector.com/online/SearchPro.asp?FormName=ProSearch&FormAction=search&s_GroupNo=&sample=0&s_keyword=08644",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_surface_mount_4_pin_right_angle_top_contact_slide_lock_4ucon_08644/working.yaml",
+        "rule": "No fixed text legible in 334 photo. Illustrate without print. Use specified ivory PA9T and black PPS even though the breakout looks pale throughout."
+      },
+      "appearance_status": "No fixed text legible in 334 photo. Illustrate without print. Use specified ivory PA9T and black PPS even though the breakout looks pale throughout."
+    },
+    "appearance_status": "Closed slider and four upper springs. Slot, bends, wall thicknesses and fillets estimated. Sheet 1 projection 0.80 mm.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "ceramic"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "8b0b9994c1ad3ff93e54c087feb497f93bd5902dd44b07141237f48ae7373e08",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "92eb5366fb030bfbb5217736a44f2a344704b57da550ba3e2c53b44f07ffc6e8",
+  "model": {
+    "relative_path": "kicad_agents/display_model_fpc_08644.py",
+    "sha256": "0b09a68d9787c390df9b525db2adc1ce91f68ce9f4c4b8446a1066bcce0c69ab",
+    "actual_bounds_mm": [
+      7.5,
+      5.15,
+      2.04
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "termination": 10,
+      "coating": 5
+    },
+    "triangle_count": 2352,
+    "source_header": "\"\"\"Display geometry in mm. See the definition for measured and estimated details.\"\"\"\nPART = \"electronic_connector_fpc_0_5_mm_pitch_surface_mount_4_pin_right_angle_top_contact_slide_lock_4ucon_08644\"\nPACKAGE = \"fpc_08644\"\nBOUNDS = [7.5, 5.15, 2.04]\nPAGE = 1\nMATERIALS = {\n    'coating': ('plastic', [0.018, 0.019, 0.024], 0.39),\n    'termination': ('metal', [0.7, 0.69, 0.66], 0.31),\n    'ceramic': ('plastic', [0.86, 0.833, 0.749], 0.4),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def disc(x, y, z, r, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).circle(r).extrude(h)\n\n    # Closed position with slot on the -Y edge.\n    base = box(0,  .175, .04, 6.2, 3.2, 2.)\n    base = base.cut(box(0, -.51, .48, 2.62, 3.49, 1.19))\n    yield \"ceramic\", base.edges(\"|Z\").fillet(.05).val()\n    for side in (-1, 1):\n        yield \"termination\", box(side*2.6,-.175,0,1.80,1.49,.12).val()\n        yield \"termination\", box(side*3.15,-.31,.12,.19,2.41,1.91).val()\n        yield \"termination\", box(side*2.65,-.31,1.94,1.18,2.41,.10).val()\n        yield \"coating\", box(side*2.52,-2.,.13,2.46,1.15,1.77).edges(\"|Z\").fillet(.09).val()\n        yield \"coating\", box(side*3.61,-.26,.28,.28,2.57,1.42).val()\n    yield \"coating\", box(0,-1.87,.54,2.62,1.41,.44).val()\n    for x in (-.75,-.25,.25,.75):\n        path = [(-1.68,1.3), (1.26,1.3), (1.43,.28), (1.7,0),\n                (2.575,0), (2.575,.14), (1.76,.14), (1.59,.34), (1.38,1.49), (-1.68,1.49)]\n        yield \"termination\", cq.Workplane(\"YZ\", origin=(x-.1,0,0)).polyline(path).close().extrude(.2).val()\n",
+    "generator_sha256": "0b09a68d9787c390df9b525db2adc1ce91f68ce9f4c4b8446a1066bcce0c69ab",
+    "adapter_sha256": "275fe8fe48913d8e238fbac11741de0ea6a69141f8bfec3e71effb69f2e130ea"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "9263a08c09ad6d3dc8bc10b9bed4f8bd31372ba8e1d30863939724fad5188c80"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.04,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 7.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e1738389e6fe57f961b25ff3fd1a818bbeebc4d3e6a79234f3c82fcf2d4831db",
+      "bytes": 191443
+    },
+    "preview.webp": {
+      "sha256": "3d85e1dd7a009dbab6c4acae432faf509b7b75ca88b1fb93140f192deca1c3a5",
+      "bytes": 4642
+    }
+  }
+}

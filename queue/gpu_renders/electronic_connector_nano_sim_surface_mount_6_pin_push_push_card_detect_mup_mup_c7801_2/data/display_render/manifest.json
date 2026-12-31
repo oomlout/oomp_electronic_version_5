@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_nano_sim_surface_mount_6_pin_push_push_card_detect_mup_mup_c7801_2",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "mup_c7801_2",
+    "represented_manufacturer": "MUP Industrial",
+    "represented_mpn": "MUP-C7801-2",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mup_c7801_2.py",
+      "sha256": "c9288e182f1118aa5d2e02016d16ebc4b564f3e5e20a9daa44d7948c232f2fa6",
+      "source_url": "https://www.minyx.eu/data/files/1389-nas01-minyx-datassheety-helios-mup-foto-ds-a8371-c7801-2-datasheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        13.0,
+        14.45,
+        1.35
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_nano_sim_surface_mount_6_pin_push_push_card_detect_mup_mup_c7801_2/datsheet.pdf",
+        "sha256": "2632e20f93edc8f5f6be7ebe7e8e246f0f96343f35664c796ae9a31b576005d8",
+        "document": "MUP-C7801-2 sample approval rev 1.1 dated May 31 2021 pp. 4\u20136, 8 via Minyx. Two A8371 photos saved at queue/601_1100/evidence/672/. Candidate from MUP-C7801 family named in SparkFun package.",
+        "page": 8,
+        "source_record": "config/zcode_part_details/electronic_connector_nano_sim_surface_mount_6_pin_push_push_card_detect_mup_mup_c7801_2/working.yaml",
+        "rule": "MUP logo shown in drawing but absent on Minyx A8371 top photo. Leave lid blank pending exact lot confirmation."
+      },
+      "appearance_status": "MUP logo shown in drawing but absent on Minyx A8371 top photo. Leave lid blank pending exact lot confirmation."
+    },
+    "appearance_status": "Drawing page 8 and photographs. Model empty socket, five inspection holes and stamped reliefs. Side clips, ejector and contacts illustrative. Keep lid spring area free.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "af3c6891ace247a759703bff8492b41621f84a2a108bdcf015a5823c57d12929",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ef2c61f17b71ee3e4752c1c0dc9b0351c457aaeb0503052995d2b09d573a692f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mup_c7801_2.py",
+    "sha256": "c9288e182f1118aa5d2e02016d16ebc4b564f3e5e20a9daa44d7948c232f2fa6",
+    "actual_bounds_mm": [
+      13.0,
+      14.45,
+      1.35
+    ],
+    "source_face_colours": {
+      "termination": 17,
+      "ceramic": 4,
+      "coating": 3
+    },
+    "triangle_count": 16612,
+    "source_header": "\"\"\"MUP-C7801-2 \u00a74, empty socket without posts. Entry faces -Y.\"\"\"\nPART = \"electronic_connector_nano_sim_surface_mount_6_pin_push_push_card_detect_mup_mup_c7801_2\"\nPACKAGE = \"mup_c7801_2\"\nBOUNDS = [13.0, 14.45, 1.35]\nPAGE = 8\nMATERIALS = {\"coating\": (\"metal\", [.54, .51, .48], .35),\n             \"ceramic\": (\"plastic\", [.012, .014, .021], .44),\n             \"termination\": (\"metal\", [.71, .50, .22], .31)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def window(x, y, w, d):\n        return box(x, y, 1.12, w, d, .4).edges(\"|Z\").fillet(min(.11, w/3))\n\n    lid = box(0, 0, 1.24, 12.20, 13.50, .11).edges(\"|Z\").fillet(.11)\n    base = box(0, 0, .03, 11.98, 13.50, .24)\n    for x in (-3.82, -1.28, 1.26):\n        for y in (-5.15, 1.70):\n            base = base.cut(box(x, y, 0, 1.28, 2.58, .50))\n            if y < 0 or x < 0:\n                lid = lid.cut(cq.Workplane(\"XY\", origin=(x, y, 1.1)).circle(.48).extrude(.4))\n            bend = [(-1.37, .10), (-1.37, .21), (.53, .60), (.83, .55),\n                    (1.02, .35), (.90, .34), (.69, .46), (.53, .49)]\n            yield \"termination\", (cq.Workplane(\"YZ\", origin=(x-.30, y, 0))\n                                  .polyline(bend).close().extrude(.60).val())\n    yield \"ceramic\", base.val()\n    yield \"ceramic\", box(0, 6.06, .27, 11.98, 1.38, .97).val()\n    yield \"ceramic\", box(-5.75, -.69, .27, .48, 12.12, .97).val()\n    yield \"ceramic\", box(4.75, -.69, .27, 2.48, 12.12, .97).val()\n    for x in (-4.82, -3.55, -2.28, -1.01, .26, 1.53, 2.48):\n        tail = box(x, 7.13, 0, .30, 1.14, .13).union(box(x, 6.83, .12, .30, .22, .35))\n        yield \"termination\", tail.edges(\"|X\").fillet(.03).val()\n    for s in (-1, 1):\n        wall = box(6.045*s, 0, .13, .11, 13.34, 1.11)\n        for y in (-4.1, 4.1):\n            wall = wall.cut(box(s*6, y, .35, .45, 1.75, .48))\n        yield \"coating\", wall.val()\n        for y in (-6., 6.):\n            yield \"termination\", box(6.245*s, y, 0, .51, 1.41, .13).edges(\"|Z\").fillet(.08).val()\n        cut = window(1.21+s*.91, 3.72, .24, 3.28)\n        lid = lid.cut(cut.rotate((1.21+s*.91, 3.72, 0), (1.21+s*.91, 3.72, 1), -s*14))\n        lid = lid.cut(window(4.47+s*.77, -3.73, .24, 4.08))\n    for opening in [(4.45, 2.59, .64, 3.32), (1.21, 5.16, 1.61, 1.01),\n                    (1.21, 2.52, .62, 1.61), (4.47, -2.60, 1.52, 1.94)]:\n        lid = lid.cut(window(*opening))\n    yield \"coating\", lid.val()\n",
+    "generator_sha256": "c9288e182f1118aa5d2e02016d16ebc4b564f3e5e20a9daa44d7948c232f2fa6",
+    "adapter_sha256": "75d24d0f63c6a95eed599864365ae021d074c5d7372a4dc66863ca2a83487dec"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "2632e20f93edc8f5f6be7ebe7e8e246f0f96343f35664c796ae9a31b576005d8"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.61,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 14.45,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "36434f196959f766b6888e117654d9a88f505fc19dea5a07e37b8c7a8254b301",
+      "bytes": 194221
+    },
+    "preview.webp": {
+      "sha256": "ecbb6565613e19eebc395bc44cc6b52ee6cb432b19d307c98123d32a14937910",
+      "bytes": 6718
+    }
+  }
+}

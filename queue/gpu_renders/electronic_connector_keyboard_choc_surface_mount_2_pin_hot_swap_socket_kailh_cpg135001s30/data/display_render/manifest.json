@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_keyboard_choc_surface_mount_2_pin_hot_swap_socket_kailh_cpg135001s30",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "kailh_cpg135001s30",
+    "represented_manufacturer": "Kailh",
+    "represented_mpn": "CPG135001S30",
+    "model": {
+      "relative_path": "kicad_agents/display_model_kailh_cpg135001s30.py",
+      "sha256": "64580ec92866a16509b8c4bdb7eb00ca7d464f58459268344cd85fb8e6d0a515",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/8bc9869b8e0e960a003e86530a848555.pdf?productCode=C5333465",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        13.15,
+        6.85,
+        3.05
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "Kailh",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_keyboard_choc_surface_mount_2_pin_hot_swap_socket_kailh_cpg135001s30/datsheet.pdf",
+        "sha256": "c94a6b45abbbdd456fcc1549a60b4454ad897c027f04dafb26d5797e76061f93",
+        "document": "Kailh CPG135001S30 LCSC C5333465. Outline and PCB layout p. 1. KH-PS-1702-35 Rev B pp. 4\u20136. LCSC lists unavailable and not recommended for new designs.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_keyboard_choc_surface_mount_2_pin_hot_swap_socket_kailh_cpg135001s30/working.yaml",
+        "rule": "Kailh p. 1 confirmed on C5333465 photo. Moulded name reads bottom to top at centre."
+      },
+      "appearance_status": "Kailh p. 1 confirmed on C5333465 photo. Moulded name reads bottom to top at centre.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.34,
+      "maximum_height_mm": 0.88,
+      "rotation_degrees": 90,
+      "offset_y_mm": 0.32
+    },
+    "appearance_status": "Adapted MX contact construction with Choc body and centres. Black nylon, tin solder area, selective gold. Spring shape, mould relief and bends approximate.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "2d9c50ad172bff4190dd72391386b962a03aa4d6b1e27e61a5b6ec5650af91c5",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "f1d29b302c7127a380f2ba546083505bb19d8177dc5788a6e4fb008bfc7b72d5",
+  "model": {
+    "relative_path": "kicad_agents/display_model_kailh_cpg135001s30.py",
+    "sha256": "64580ec92866a16509b8c4bdb7eb00ca7d464f58459268344cd85fb8e6d0a515",
+    "actual_bounds_mm": [
+      13.15,
+      6.85,
+      3.05
+    ],
+    "source_face_colours": {
+      "coating": 3,
+      "termination": 2,
+      "pin_indicator": 4
+    },
+    "triangle_count": 13216,
+    "source_header": "\"\"\"Kailh PG1350 socket. Outer face per CPG135001S30 p. 1.\"\"\"\nPART = \"electronic_connector_keyboard_choc_surface_mount_2_pin_hot_swap_socket_kailh_cpg135001s30\"\nPACKAGE = \"kailh_cpg135001s30\"\nPAGE = 1\nBOUNDS = [13.15, 6.85, 3.05]\nMARKING = dict(policy=\"verified_literal\", text=\"Kailh\", physical_aspect=True,\n               maximum_width_mm=2.34, maximum_height_mm=.88,\n               rotation_degrees=90, offset_y_mm=.32)\nMATERIALS = {\"coating\": (\"plastic\", [.019, .019, .024], .42),\n             \"termination\": (\"metal\", [.65, .62, .59], .28),\n             \"pin_indicator\": (\"metal\", [.78, .54, .17], .27)}\nINK = (\"plastic\", [.058, .052, .064], .40)\n\n\ndef solids():\n    import cadquery as cq\n\n    body = (cq.Workplane(\"XY\", origin=(0, 0, 1.25)).moveTo(-4.775, .48)\n            .lineTo(-4.025, 1.225).lineTo(-2.05, 1.225)\n            .threePointArc((-.9, 1.6), (0, 2.95)).lineTo(.5, 3.425)\n            .lineTo(4.775, 3.425).lineTo(4.775, -.68)\n            .lineTo(4.21, -1.225).lineTo(1.18, -1.225)\n            .threePointArc((.38, -1.56), (0, -2.42))\n            .lineTo(0, -2.67).lineTo(-.755, -3.425).lineTo(-4.025, -3.425)\n            .lineTo(-4.775, -2.675).close().extrude(1.8))\n    for s in (-1, 1):\n        x, y = s*2.5, s*1.1\n        hole = cq.Workplane(\"XY\", origin=(x, y, -.1)).rect(1.74, 1.10).extrude(3.5)\n        ring = cq.Workplane(\"XY\", origin=(x, y, 0)).circle(1.45).extrude(1.25)\n        yield \"coating\", ring.edges(\"<Z\").chamfer(.14).cut(hole).val()\n        cut = cq.Workplane(\"XY\").box(4.10, 2.14, 1.75).translate((s*3.71, y, 2.62))\n        body = body.cut(hole).cut(cut)\n        profile = [(s*u, z) for u, z in [(2.94, 2.82), (4.91, 2.82), (4.91, 1.26),\n                   (6.575, 1.26), (6.575, 1.46), (5.11, 1.46), (5.11, 3.02), (2.94, 3.02)]]\n        leg = cq.Workplane(\"XZ\", origin=(0, y+.84, 0)).polyline(profile).close().extrude(1.68)\n        yield \"termination\", leg.edges(\"|Y\").fillet(.065).val()\n        for side in (-1, 1):\n            leaf = [(y+side*d, z) for d, z in [(.44, .49), (.17, 1.03), (.37, 2.61),\n                                               (.75, 2.89), (.82, 2.78), (.48, 2.53),\n                                               (.30, 1.05), (.54, .56)]]\n            spring = cq.Workplane(\"YZ\", origin=(x-.6, 0, 0)).polyline(leaf).close().extrude(1.20)\n            yield \"pin_indicator\", spring.edges(\"|X\").fillet(.025).val()\n    yield \"coating\", body.edges(\">Z\").fillet(.047).val()\n",
+    "generator_sha256": "64580ec92866a16509b8c4bdb7eb00ca7d464f58459268344cd85fb8e6d0a515",
+    "adapter_sha256": "fd884cd60ce6d7f0d45bdf8ccf6ac0a09dceb4772e83bbc2b0ccf74a0c154cc4"
+  },
+  "marking": {
+    "text": "Kailh",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c94a6b45abbbdd456fcc1549a60b4454ad897c027f04dafb26d5797e76061f93"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.65,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.42,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.058,
+              0.052,
+              0.064
+            ]
+          },
+          "alpha": 0.4,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 13.15,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e3996e802bf2337ef5d4571cc6e30e750f1eeea7b2820d5877af99f5817437c0",
+      "bytes": 173923
+    },
+    "preview.webp": {
+      "sha256": "2bd47bd229dcb6488d7a563e5e14c7dcf76b9308641c3e04327261b51b5a1994",
+      "bytes": 5120
+    }
+  }
+}

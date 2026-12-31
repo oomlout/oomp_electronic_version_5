@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_wifi_espressif_esp32_wroom_32d_n4",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "esp32_wroom_32d_n4",
+    "represented_manufacturer": "Espressif",
+    "represented_mpn": "ESP32-WROOM-32D-N4",
+    "model": {
+      "relative_path": "kicad_agents/display_model_esp32_wroom_32d_n4.py",
+      "sha256": "8910f963ea76f19a0a4a4db0d82036aefa87c88e26b3cb777270d506879ff9af",
+      "source_url": "https://documentation.espressif.com/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        18.0,
+        25.5,
+        3.1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "carrier",
+        "coating",
+        "trace",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "ESP32-WROOM-32D",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_wifi_espressif_esp32_wroom_32d_n4/datsheet.pdf",
+        "sha256": "6654f7a5a5fe4a08d2e8d0352acb3a90ea833079d7d7840e062966574025e16b",
+        "document": "Espressif ESP32-WROOM-32D and ESP32-WROOM-32U v2.8 pp. 3, 8\u201310, 26, 36, 40. Table 1 covers the standard 4 MB 32D. LCSC C473012 identifies the N4 order. Saved photo at queue/601_1100/evidence/606/photo.jpg.",
+        "page": 36,
+        "source_record": "config/zcode_part_details/electronic_module_wifi_espressif_esp32_wroom_32d_n4/working.yaml",
+        "rule": "C473012 front photo shows ESP32-WROOM-32D upright below the brand. Omit branding, approvals, QR and variable codes. No memory suffix on the shield."
+      },
+      "appearance_status": "C473012 front photo shows ESP32-WROOM-32D upright below the brand. Omit branding, approvals, QR and variable codes. No memory suffix on the shield.",
+      "physical_aspect": true,
+      "maximum_width_mm": 12.3,
+      "maximum_height_mm": 1.07,
+      "offset_x_mm": 0.0,
+      "offset_y_mm": 2.35,
+      "photograph_url": "https://assets.lcsc.com/images/lcsc/900x900/20230108_Espressif-Systems-ESP32-WROOM-32D-N4_C473012_front.jpg"
+    },
+    "appearance_status": "No exact KiCad STEP installed. Fig. 8 shield, carrier, underside ground and castellations. Approximate antenna trace under dark solder mask, plating and corner radii. Display only.",
+    "disable_bump_for": [
+      "carrier",
+      "coating",
+      "trace",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "173e327a5646b3ce0eb414a938a63911b8ec663cb85fa7653d00b847cb965784",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "d29f1cce0764e14809593e46a83325e5549d335b12134dee2233a79e9b475ecd",
+  "model": {
+    "relative_path": "kicad_agents/display_model_esp32_wroom_32d_n4.py",
+    "sha256": "8910f963ea76f19a0a4a4db0d82036aefa87c88e26b3cb777270d506879ff9af",
+    "actual_bounds_mm": [
+      18.0,
+      25.5,
+      3.0999999999999996
+    ],
+    "source_face_colours": {
+      "carrier": 1,
+      "termination": 39,
+      "coating": 1,
+      "trace": 1
+    },
+    "triangle_count": 38616,
+    "source_header": "\"\"\"ESP32-WROOM-32D, Espressif v2.8 figure 8. Antenna at top, mm.\"\"\"\nPART = \"electronic_module_wifi_espressif_esp32_wroom_32d_n4\"\nPACKAGE = \"esp32_wroom_32d_n4\"\nBOUNDS = [18., 25.5, 3.1]\nPAGE = 36\nMARKING = dict(policy=\"verified_literal\", text=\"ESP32-WROOM-32D\", physical_aspect=True,\n               maximum_width_mm=12.3, maximum_height_mm=1.07, offset_x_mm=0., offset_y_mm=2.35,\n               photograph_url=\"https://assets.lcsc.com/images/lcsc/900x900/20230108_Espressif-Systems-ESP32-WROOM-32D-N4_C473012_front.jpg\")\nINK = (\"plastic\", [.75, .73, .69], .48)\nMATERIALS = {\"carrier\": (\"plastic\", [.018, .017, .022], .44),\n             \"coating\": (\"metal\", [.39, .38, .36], .39),\n             \"trace\": (\"plastic\", [.041, .039, .044], .42),\n             \"termination\": (\"metal\", [.83, .49, .14], .31)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    edges = [(side*9., 6.43-1.27*i, -side, 0) for side in (-1, 1) for i in range(14)]\n    edges.extend(((i-4.5)*1.27, -12.75, 0, 1) for i in range(10))\n    holes = [(x,y) for x,y,_,_ in edges]\n    clearance = cq.Workplane(\"XY\").pushPoints(holes).circle(.31).extrude(.8, combine=False)\n    yield \"carrier\", box(0, 0, .025, 18., 25.5, .75).cut(clearance).val()\n    for x, y, dx, dy in edges:\n        def land(length, z, h):\n            return box(x+dx*length/2, y+dy*length/2, z,\n                       length if dx else .9, .9 if dx else length, h)\n\n        bore = cq.Workplane(\"XY\", origin=(x, y, -.01)).circle(.275).extrude(.82)\n        shell = cq.Workplane(\"XY\", origin=(x, y, .025)).circle(.31).extrude(.75)\n        yield \"termination\", (land(.85, 0, .025).union(land(.45, .775, .025))\n                              .union(shell.intersect(land(.45, .025, .75))).cut(bore).val())\n    yield \"termination\", box(-1.50, -2.46, 0, 3.6, 3.6, .025).val()\n    lid = box(0, -3.06, .8, 15.8, 17.6, 2.3).edges(\"|Z\").fillet(.26).edges(\">Z\").fillet(.14)\n    vent = cq.Workplane(\"XY\", origin=(-5.85, -10.2, 2.8)).circle(.25).extrude(.40)\n    yield \"coating\", lid.cut(vent).val()\n\n    # Continuous masked meander. The shape is illustrative and has no RF function.\n    trace = [(-6.9, 7.27), (-6.9, 11.86), (-4.60, 11.86), (-4.60, 9.1),\n             (-2.25, 9.1), (-2.25, 11.86), (.1, 11.86), (.1, 9.1),\n             (2.45, 9.1), (2.45, 11.86), (6.9, 11.86), (6.9, 6.24)]\n    track = box(4.57, 8.88, .775, .68, 5.28, .021)\n    for (x, y), (u, v) in zip(trace, trace[1:]):\n        track = track.union(box((x+u)/2, (y+v)/2, .775, abs(x-u)+.68, abs(y-v)+.68, .021))\n    yield \"trace\", track.val()\n",
+    "generator_sha256": "8910f963ea76f19a0a4a4db0d82036aefa87c88e26b3cb777270d506879ff9af",
+    "adapter_sha256": "756bebb768978624efd5b8c33160a7ce886e945a0dcd2209ad912a6e154b100c"
+  },
+  "marking": {
+    "text": "ESP32-WROOM-32D",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6654f7a5a5fe4a08d2e8d0352acb3a90ea833079d7d7840e062966574025e16b"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.53,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.39,
+              0.38,
+              0.36
+            ]
+          },
+          "roughness": 0.39,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.75,
+              0.73,
+              0.69
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      },
+      "carrier": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.018,
+            0.017,
+            0.022
+          ]
+        },
+        "alpha": 0.44,
+        "int_ior": 1.52
+      },
+      "trace": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.041,
+            0.039,
+            0.044
+          ]
+        },
+        "alpha": 0.42,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 25.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "carrier",
+      "termination",
+      "coating",
+      "trace"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5677eae620ee029b59033422d65424322bedc7a772f864f6370a503e899992c9",
+      "bytes": 256153
+    },
+    "preview.webp": {
+      "sha256": "04803dc4dba36f44c968a66132ede10cc6f482dabd528a434a3b5dcd701dff9c",
+      "bytes": 8650
+    }
+  }
+}

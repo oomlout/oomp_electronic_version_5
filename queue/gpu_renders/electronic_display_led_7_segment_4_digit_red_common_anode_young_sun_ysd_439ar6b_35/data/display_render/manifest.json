@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "display",
+    "package": "ysd_439ar6b_35",
+    "represented_manufacturer": "China Young Sun LED Technology",
+    "represented_mpn": "YSD-439AR6B-35",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ysd_439ar6b_35.py",
+      "sha256": "8cafc33e4fea7ac7d7d60bee4db6a0b6834fe1cba0af075eaeeed03eab63669f",
+      "source_url": "https://cdn.sparkfun.com/assets/b/8/5/5/3/YSD-439AR6B-35.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        40.18,
+        12.8,
+        10.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "face",
+        "lens",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35/datsheet.pdf",
+        "sha256": "e48e40b6692910d1ea0ffa1c99b52a0d37b3bccff738845c0bb9f6273a04f603",
+        "document": "Young Sun YSD-439AR6B-35 pp.1\u20132 via SparkFun COM-09483. Listing links this order, unlit and illuminated product photos. Use p.1 model over generic p.3 code example.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35/working.yaml",
+        "rule": "SparkFun 09483 front and oblique photos. Four slanted seven-segment groups with four decimal points, two colon dots and upper apostrophe. No front printing. Back lot details omitted."
+      },
+      "appearance_status": "SparkFun 09483 front and oblique photos. Four slanted seven-segment groups with four decimal points, two colon dots and upper apostrophe. No front printing. Back lot details omitted."
+    },
+    "appearance_status": "White housing and dark unlit face per product photos. Segment shapes, corner feet and 0.5 diameter leads illustrative. p.2 gives pitch and projection only.",
+    "disable_bump_for": [
+      "ceramic",
+      "face",
+      "lens",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1c83f6215ea28937c27ab9a6be70cc750bbd543320294c257753ebed7232e431",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "288b00b2e90b0099e3d35b4f458672fec4312b048afdedeed50cfaa280c0132d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ysd_439ar6b_35.py",
+    "sha256": "8cafc33e4fea7ac7d7d60bee4db6a0b6834fe1cba0af075eaeeed03eab63669f",
+    "actual_bounds_mm": [
+      40.18,
+      12.8,
+      10.9
+    ],
+    "source_face_colours": {
+      "termination": 16,
+      "ceramic": 1,
+      "face": 1,
+      "lens": 35
+    },
+    "triangle_count": 22756,
+    "source_header": "\"\"\"YSD-439AR6B-35, Young Sun p.2. Face up, pin 1 at lower left.\"\"\"\nPART = \"electronic_display_led_7_segment_4_digit_red_common_anode_young_sun_ysd_439ar6b_35\"\nPACKAGE = \"ysd_439ar6b_35\"\nPAGE = 2\nBOUNDS = [40.18, 12.80, 10.9]\nMATERIALS = {\"ceramic\": (\"plastic\", [.82, .81, .76], .39),\n             \"face\": (\"plastic\", [.021, .018, .020], .40),\n             \"lens\": (\"plastic\", [.52, .51, .46], .31),\n             \"termination\": (\"metal\", [.66, .64, .60], .29)}\n\n\ndef solids():\n    from math import tan, radians\n    import cadquery as cq\n\n    case = cq.Workplane(\"XY\", origin=(0, 0, .85)).rect(40.18, 12.8).extrude(6.02)\n    for s in (-1, 1):\n        for r in (-1, 1):\n            case = case.union(cq.Workplane(\"XY\", origin=(19.34*s, 5.65*r, .45)).box(1.5, 1.5, .90))\n        for i in range(8):\n            leg = cq.Workplane(\"XY\", origin=((i-3.5)*2.54, s*5.08, -3.9)).circle(.25).extrude(4.77)\n            yield \"termination\", leg.edges(\"<Z\").chamfer(.04).val()\n    yield \"ceramic\", case.edges(\"|Z\").fillet(.09).val()\n    mask = cq.Workplane(\"XY\", origin=(0, 0, 6.87)).rect(40.18, 12.8).extrude(.12)\n    yield \"face\", mask.edges(\"|Z\").fillet(.095).val()\n\n    def lens(x, y, length, vertical):\n        half = length/2\n        path = [(-half, 0), (.44-half, .44), (half-.44, .44), (half, 0),\n                (half-.44, -.44), (.44-half, -.44)]\n        if vertical:\n            path = [(b, a) for a, b in path]\n        outline = [(x+a+(y+b)*tan(radians(10)), y+b) for a, b in path]\n        return cq.Workplane(\"XY\", origin=(0, 0, 6.99)).polyline(outline).close().extrude(.01).val()\n\n    for x in (-15.86, -5.70, 4.46, 14.62):\n        for y in (-4.56, 0, 4.56):\n            yield \"lens\", lens(x, y, 4.90, False)\n        for s in (-1, 1):\n            for r in (-1, 1):\n                yield \"lens\", lens(x+s*2.55, r*2.28, 4.24, True)\n    for x, y in [(-12., -4.52), (-1.84, -4.52), (8.32, -4.52), (18.48, -4.52),\n                 (.23, 2.18), (-.53, -2.18), (10.70, 4.52)]:\n        yield \"lens\", cq.Workplane(\"XY\", origin=(x, y, 6.99)).circle(.58).extrude(.01).val()",
+    "generator_sha256": "8cafc33e4fea7ac7d7d60bee4db6a0b6834fe1cba0af075eaeeed03eab63669f",
+    "adapter_sha256": "dc319562393fcb1b4e30e634279f99e9972483a782af0b657b1ef820c0e569c3"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e48e40b6692910d1ea0ffa1c99b52a0d37b3bccff738845c0bb9f6273a04f603"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.13,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "face": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.021,
+            0.018,
+            0.02
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.52
+      },
+      "lens": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.52,
+            0.51,
+            0.46
+          ]
+        },
+        "alpha": 0.31,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 40.18,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "face",
+      "lens"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f2b214ccb3cf3b450a14d2dbd47f76bb9b13849c2a6581d198dbb198d0019cda",
+      "bytes": 195037
+    },
+    "preview.webp": {
+      "sha256": "277f3a06f62f8c80273f9880c9fb250c4fabe46e8e7519158b6f34c84f427c0e",
+      "bytes": 8078
+    }
+  }
+}

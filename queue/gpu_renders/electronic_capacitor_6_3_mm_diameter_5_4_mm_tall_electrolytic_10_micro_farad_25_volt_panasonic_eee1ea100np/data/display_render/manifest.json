@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt_panasonic_eee1ea100np",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "capacitor",
+    "package": "panasonic_d_bipolar",
+    "represented_manufacturer": "Panasonic",
+    "represented_mpn": "EEE-1EA100NP",
+    "model": {
+      "relative_path": "kicad_agents/display_model_panasonic_eee1ea100np.py",
+      "sha256": "2bfb5505698085e24cacfc9e5d8b57e456d4507a0a6295e8e6852a83a148dd75",
+      "source_url": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1145.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.8,
+        6.6,
+        5.4
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "base"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "10\n25 S.",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt_panasonic_eee1ea100np/datsheet.pdf",
+        "sha256": "3324f965561cbc82e55c6f3e080601f9a563f1a568eb428fa4aaa397204d43f1",
+        "document": "Panasonic S series ABA0000C1145 pp. 1, 2, 6. EEE1EA100NP bipolar row. DigiKey PCE4294TR-ND listing and SparkFun BOB-14003 photograph in queue/601_1100/evidence/746/.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt_panasonic_eee1ea100np/working.yaml",
+        "rule": "P. 1 explicitly omits the negative marking for bipolar parts. BOB-14003 reference.jpg confirms black 10 above 25 S and lead-free dot. Omit variable third line. Distributor family image alone lacks print."
+      },
+      "appearance_status": "P. 1 explicitly omits the negative marking for bipolar parts. BOB-14003 reference.jpg confirms black 10 above 25 S and lead-free dot. Omit variable third line. Distributor family image alone lacks print.",
+      "maximum_width_mm": 3.53,
+      "maximum_height_mm": 2.15,
+      "offset_y_mm": 0.38
+    },
+    "appearance_status": "Standard can with rolled rim, black base and tin contacts. Shown at maximum terminal span. Crimp profile, lettering position and base relief illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "base"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "09b237e7df7b68b8131e2d75a8f19c013fe62557860743d04c5ba0404bd2b076",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "498c53d76bee013c1b6a4d62b7c3250b93bb6538ad3fe05911b1c11d53e39b2a",
+  "model": {
+    "relative_path": "kicad_agents/display_model_panasonic_eee1ea100np.py",
+    "sha256": "2bfb5505698085e24cacfc9e5d8b57e456d4507a0a6295e8e6852a83a148dd75",
+    "actual_bounds_mm": [
+      7.8,
+      6.6,
+      5.4
+    ],
+    "source_face_colours": {
+      "termination": 2,
+      "base": 1,
+      "coating": 1
+    },
+    "triangle_count": 28068,
+    "source_header": "\"\"\"Panasonic S series bipolar D case. No negative stripe or polarity mark.\"\"\"\nPART = \"electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt_panasonic_eee1ea100np\"\nPACKAGE = \"panasonic_d_bipolar\"\nPAGE = 1\nBOUNDS = [7.8, 6.6, 5.4]\nMARKING = dict(policy=\"verified_literal\", text=\"10\\n25 S.\", maximum_width_mm=3.53,\n               maximum_height_mm=2.15, offset_y_mm=.38)\nINK = (\"plastic\", [.013, .012, .014], .49)\nMATERIALS = {\"coating\": (\"metal\", [.68, .69, .71], .37),\n             \"termination\": (\"metal\", [.55, .53, .51], .28),\n             \"base\": (\"plastic\", [.019, .020, .021], .44)}\n\n\ndef solids():\n    import cadquery as cq\n\n    base = (cq.Workplane(\"XY\", origin=(0, 0, .15))\n            .polyline([(-3.3, -2.1), (-2.1, -3.3), (3.3, -3.3), (3.3, 3.3),\n                       (-2.1, 3.3), (-3.3, 2.1)]).close().extrude(.56)\n            .edges(\"|Z\").fillet(.13))\n    for side in (-1, 1):\n        tab = cq.Workplane(\"XY\").box(3, .65, .26).translate((side*2.4, 0, .13))\n        base = base.cut(tab)\n        yield \"termination\", tab.edges(\"|X\").fillet(.045).val()\n    yield \"base\", base.val()\n    can = (cq.Workplane(\"XZ\").moveTo(0, .71).lineTo(2.95, .71)\n           .threePointArc((3.09, .77), (3.15, .91)).lineTo(3.15, 1.23)\n           .threePointArc((3.02, 1.48), (3.15, 1.73)).lineTo(3.15, 5.05)\n           .threePointArc((3.0475, 5.2975), (2.8, 5.4)).lineTo(0, 5.4)\n           .close().revolve())\n    yield \"coating\", can.val()\n",
+    "generator_sha256": "2bfb5505698085e24cacfc9e5d8b57e456d4507a0a6295e8e6852a83a148dd75",
+    "adapter_sha256": "8d44e314512a5e73390fb8bbc30a418f80c75c7df04b0510db3acd4d3447fa24"
+  },
+  "marking": {
+    "text": "10\n25 S.",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "3324f965561cbc82e55c6f3e080601f9a563f1a568eb428fa4aaa397204d43f1"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.89,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.68,
+              0.69,
+              0.71
+            ]
+          },
+          "roughness": 0.37,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.013,
+              0.012,
+              0.014
+            ]
+          },
+          "alpha": 0.49,
+          "int_ior": 1.52
+        }
+      },
+      "base": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.019,
+            0.02,
+            0.021
+          ]
+        },
+        "alpha": 0.44,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 7.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "base",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "73fdfdfec8ec607dec68adbbb38f3d6333c18703d93ebb81f70e363c20c94664",
+      "bytes": 212821
+    },
+    "preview.webp": {
+      "sha256": "ea4c9c6c327995d0672755fb3b47649bbf4cdc8e48e91a39fad02fbb8fc21ac0",
+      "bytes": 5870
+    }
+  }
+}

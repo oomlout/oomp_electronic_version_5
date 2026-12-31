@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_slide_surface_mount_spdt_sparkfun_com_10860",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "kps_1290",
+    "represented_manufacturer": "SparkFun",
+    "represented_mpn": "COM-10860",
+    "model": {
+      "relative_path": "kicad_agents/display_model_kps1290.py",
+      "sha256": "b770c1e57c41c1bdbe5c6a7893da7a67e13679e313e3a00e22e52ded46708063",
+      "source_url": "https://cdn.sparkfun.com/datasheets/Components/Switches/SLIDE.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.7,
+        5.0,
+        1.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_slide_surface_mount_spdt_sparkfun_com_10860/datsheet.pdf",
+        "sha256": "9e8fca3844d20a4fc7c0db08a0eb12895379470807add450e816f54dae1109d9",
+        "document": "SparkFun COM-10860 links On Shine Enterprise KPS-1290 slide switch drawing, SLIDE.pdf p. 1. Retain the supplier SKU as the drawing lists two actuator thickness options.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_switch_slide_surface_mount_spdt_sparkfun_com_10860/working.yaml",
+        "rule": "SparkFun 10860-01 and gallery image 2 show plain metal top and black slider. No lettering visible. Leave blank. Underside unverified."
+      },
+      "appearance_status": "SparkFun 10860-01 and gallery image 2 show plain metal top and black slider. No lettering visible. Leave blank. Underside unverified."
+    },
+    "appearance_status": "Drawing p. 1 with metal wrap and clipped corners from photo. L = 1.1 mm illustrated, 0.4 mm alternate unconfirmed. Folds and hidden mechanism simplified.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a28db740e16326227f053eb4295ad82bf041e8b84e98bdaffb6231ae18900690",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "29d320088f4f62a6f5029c79c17b923b0c2529b60af2618be52df4fd6b85e8fa",
+  "model": {
+    "relative_path": "kicad_agents/display_model_kps1290.py",
+    "sha256": "b770c1e57c41c1bdbe5c6a7893da7a67e13679e313e3a00e22e52ded46708063",
+    "actual_bounds_mm": [
+      7.7,
+      5.0,
+      1.8999999999999992
+    ],
+    "source_face_colours": {
+      "ceramic": 4,
+      "termination": 7,
+      "coating": 7
+    },
+    "triangle_count": 48688,
+    "source_header": "\"\"\"SparkFun COM-10860 / On Shine KPS-1290. Board at Z=0, lever at -Y.\"\"\"\nPART = \"electronic_switch_slide_surface_mount_spdt_sparkfun_com_10860\"\nPACKAGE = \"kps_1290\"\nBOUNDS = [7.7, 5.0, 1.9]\nPAGE = 1\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.014, .014, .017], .43),\n    \"coating\": (\"metal\", [.48, .48, .46], .37),\n    \"termination\": (\"metal\", [.66, .66, .64], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def slab(x, y, z, w, d, h, r):\n        body = cq.Workplane(\"XY\").box(w, d, h).edges(\"|Z\").fillet(r)\n        return body.translate((x, y, z+h/2)).val()\n\n    yield \"ceramic\", slab(0, 0, 0, 6.46, 2.58, 1.24, .11)\n    lever = cq.Workplane(\"XY\", origin=(.75, 0, .15)).polyline([\n        (-.65, -1.29), (.65, -1.29), (.65, -2.6), (.45, -2.8),\n        (-.45, -2.8), (-.65, -2.6)]).close().extrude(1.1)\n    yield \"ceramic\", lever.edges().fillet(.035).val()\n    for x in (-2.25, .75, 2.25):\n        yield \"termination\", slab(x, 1.745, 0, .4, .91, .15, .028)\n    for sign in (-1, 1):\n        peg = cq.Workplane(\"XY\", origin=(sign*1.5, 0, 0)).circle(.4).extrude(-.5)\n        yield \"ceramic\", peg.edges(\"<Z\").chamfer(.2).val()\n        yield \"coating\", slab(sign*3.29, 0, .19, .12, 1.36, 1.05, .045)\n        for side in (-1, 1):\n            yield \"termination\", slab(sign*3.54, side*1.1, 0, .62, .4, .2, .115)\n            yield \"coating\", slab(sign*3.29, side*1.1, .20, .12, .4, .50, .048)\n    lid = cq.Workplane(\"XY\", origin=(0, 0, 1.24)).polyline([\n        (-2.72, 1.3), (2.72, 1.3), (2.72, .68), (3.35, .68),\n        (3.35, -.68), (2.72, -.68), (2.72, -1.3), (-2.72, -1.3),\n        (-2.72, -.68), (-3.35, -.68), (-3.35, .68), (-2.72, .68)]).close().extrude(.16)\n    yield \"coating\", lid.edges(\"|Z\").fillet(.08).edges(\">Z\").fillet(.03).val()\n",
+    "generator_sha256": "b770c1e57c41c1bdbe5c6a7893da7a67e13679e313e3a00e22e52ded46708063",
+    "adapter_sha256": "f3eeb9044c5af3e956c5751f423ffd8d6e910ce35eb0dc6b397ccf6d72be8836"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "9e8fca3844d20a4fc7c0db08a0eb12895379470807add450e816f54dae1109d9"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.79,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 7.7,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "18e38fa7e7a811925777671687d96de624ef3fc73d746a7c767dd1670cee4f72",
+      "bytes": 160980
+    },
+    "preview.webp": {
+      "sha256": "5d02e6d787aa21c2c15c058c001109ab5a32cc34d1eecb85931852fd075734db",
+      "bytes": 4004
+    }
+  }
+}

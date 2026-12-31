@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_display_oled_1_3_inch_128_x_64_pixel_white_16_pin_zhongjingyuan_zjy130_2864kswlg22",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "display",
+    "package": "zjy130_2864kswlg22",
+    "represented_manufacturer": "Zhongjingyuan Technology",
+    "represented_mpn": "ZJY130-2864KSWLG22",
+    "model": {
+      "relative_path": "kicad_agents/display_model_zjy130_2864kswlg22.py",
+      "sha256": "48d2d6a4a6f1aa656651bf1e28129d6e9a2ef5020fa2eddcb0353f6cefda669b",
+      "source_url": "https://cdn-learn.adafruit.com/assets/assets/000/103/268/original/1.3inch_16pin_ZJY130-2864KSWLG22_VER_B.pdf?1625070061",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        34.5,
+        48.0,
+        1.4
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "coating",
+        "lens",
+        "flex",
+        "termination",
+        "driver"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_display_oled_1_3_inch_128_x_64_pixel_white_16_pin_zhongjingyuan_zjy130_2864kswlg22/datsheet.pdf",
+        "sha256": "d7e420b77d6bcc9afcc3806e7134a3b8025956262e07581f085247e97d557095",
+        "document": "Zhongjingyuan Ver B PDF pp. 1, 4\u20136 and 8. Drawing QG-2864KSWLG22 Rev A, full device name in title block.",
+        "page": 5,
+        "source_record": "config/zcode_part_details/electronic_display_oled_1_3_inch_128_x_64_pixel_white_16_pin_zhongjingyuan_zjy130_2864kswlg22/working.yaml",
+        "rule": "No fixed visible legend established. Omit tape, drawing lettering and lot codes."
+      },
+      "appearance_status": "No fixed visible legend established. Omit tape, drawing lettering and lot codes."
+    },
+    "appearance_status": "PDF p. 5. Flat outline, simplified bonding, film, FPC stack, optical layers and conductor tips.",
+    "disable_bump_for": [
+      "substrate",
+      "coating",
+      "lens",
+      "flex",
+      "termination",
+      "driver"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "345aeae9da26ef480c09b88ed7c1be50c5ea1ae8a6ac436a13db0566dd7432a0",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "63298dcedcb2b85b6106cb0863c2b800f3b5909c5783acb093fba9855344ecf0",
+  "model": {
+    "relative_path": "kicad_agents/display_model_zjy130_2864kswlg22.py",
+    "sha256": "48d2d6a4a6f1aa656651bf1e28129d6e9a2ef5020fa2eddcb0353f6cefda669b",
+    "actual_bounds_mm": [
+      34.5,
+      48.0,
+      1.4000000000000001
+    ],
+    "source_face_colours": {
+      "substrate": 2,
+      "coating": 1,
+      "lens": 1,
+      "driver": 1,
+      "flex": 1,
+      "termination": 16
+    },
+    "triangle_count": 1792,
+    "source_header": "\"\"\"Zhongjingyuan Ver B, mechanical sheet QG-2864KSWLG22, tail unfolded.\"\"\"\nPART = \"electronic_display_oled_1_3_inch_128_x_64_pixel_white_16_pin_zhongjingyuan_zjy130_2864kswlg22\"\nPACKAGE = \"zjy130_2864kswlg22\"\nPAGE = 5\nBOUNDS = [34.5, 48., 1.4]\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.051, .055, .063], .23),\n    \"coating\": (\"plastic\", [.007, .009, .011], .19),\n    \"lens\": (\"plastic\", [.019, .022, .027], .16),\n    \"flex\": (\"plastic\", [.52, .19, .012], .35),\n    \"termination\": (\"metal\", [.83, .57, .23], .29),\n    \"driver\": (\"plastic\", [.022, .023, .028], .30),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"substrate\", box(0, 12.5, 0, 34.5, 23, .56).val()\n    yield \"coating\", box(0, 14.4, .56, 34.5, 19.2, .77).val()\n    yield \"lens\", box(0, 14.55, 1.33, 29.42, 14.7, .07).val()\n    yield \"driver\", box(0, 3., .56, 15, 2.9, .18).edges(\"|Z\").fillet(.36).val()\n    flex = box(0, -11.5, .45, 8.5, 25., .10)\n    holes = cq.Workplane(\"XY\").pushPoints([(-3.25,-17.5),(3.25,-17.5)]).circle(.40).extrude(1)\n    yield \"flex\", flex.cut(holes).val()\n    yield \"substrate\", box(0, -21.75, .265, 8.5, 4.5, .185).val()\n    for i in range(16):\n        yield \"termination\", box((i-7.5)*.5, -22.5, .55, .3, 3., .015).val()\n",
+    "generator_sha256": "48d2d6a4a6f1aa656651bf1e28129d6e9a2ef5020fa2eddcb0353f6cefda669b",
+    "adapter_sha256": "f527dbf5f096b0f809017021313cd73767402f9d2410dd1ca39b864aad7d4190"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d7e420b77d6bcc9afcc3806e7134a3b8025956262e07581f085247e97d557095"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.54,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.051,
+            0.055,
+            0.063
+          ]
+        },
+        "alpha": 0.23,
+        "int_ior": 1.52
+      },
+      "lens": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.019,
+            0.022,
+            0.027
+          ]
+        },
+        "alpha": 0.16,
+        "int_ior": 1.52
+      },
+      "flex": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.52,
+            0.19,
+            0.012
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.52
+      },
+      "driver": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.022,
+            0.023,
+            0.028
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 48.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "substrate",
+      "coating",
+      "lens",
+      "driver",
+      "flex",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "0041e308141edd05131f960a70dfde472287c1baa2db4e17383b9ce42a47dfa3",
+      "bytes": 161818
+    },
+    "preview.webp": {
+      "sha256": "ca09fee4b6df48f10fd94a359f5f7af33eb81a38a13deecb498bfda237d2ed6d",
+      "bytes": 4996
+    }
+  }
+}

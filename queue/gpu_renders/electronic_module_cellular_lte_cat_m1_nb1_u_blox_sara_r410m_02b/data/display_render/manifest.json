@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_cellular_lte_cat_m1_nb1_u_blox_sara_r410m_02b",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "sara_r410m_02b",
+    "represented_manufacturer": "u-blox",
+    "represented_mpn": "SARA-R410M-02B",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sara_r410m_02b.py",
+      "sha256": "b9b214c862fd16fef8d19209aa0e8cf5d24df0f250215473205fae1f887657e2",
+      "source_url": "https://cdn.sparkfun.com/assets/learn_tutorials/8/1/6/SARA-R4_Data_Sheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        26.0,
+        16.0,
+        2.53
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "carrier",
+        "shield",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "Model: SARA-R410M",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_cellular_lte_cat_m1_nb1_u_blox_sara_r410m_02b/datsheet.pdf",
+        "sha256": "4dde7d327224b3820c8582dc013f8eece0eb5545b66fb7395d66a5872b6590ff",
+        "document": "u-blox UBX-16024152 R11 pp. 2, 16\u201319, 21\u201322, 29, 34\u201335. SparkFun shield guide names -02B, 250 per reel per u-blox. Do not infer -00 hardware version or firmware.",
+        "page": 34,
+        "source_record": "config/zcode_part_details/electronic_module_cellular_lte_cat_m1_nb1_u_blox_sara_r410m_02b/working.yaml",
+        "rule": "Model: SARA-R410M per https://cdn.sparkfun.com/assets/learn_tutorials/8/1/6/hardware-power-02.jpg and Fig. 6 format. Omit lot, type extension, codes, IMEI and approvals."
+      },
+      "appearance_status": "Model: SARA-R410M per https://cdn.sparkfun.com/assets/learn_tutorials/8/1/6/hardware-power-02.jpg and Fig. 6 format. Omit lot, type extension, codes, IMEI and approvals.",
+      "physical_aspect": true,
+      "maximum_width_mm": 14.2,
+      "maximum_height_mm": 1.19,
+      "offset_x_mm": -3.0,
+      "offset_y_mm": 1.66,
+      "photograph_url": "https://cdn.sparkfun.com/assets/learn_tutorials/8/1/6/hardware-power-02.jpg"
+    },
+    "appearance_status": "Figures 3 and 6. White label on shield with black dot. Carrier, shield details and label size approximate. H2 edges inferred from J2.",
+    "disable_bump_for": [
+      "carrier",
+      "shield",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "77b29cda31e32b905f0040e1359d63611a9787dac4b15ce459428c7ca96220b4",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "94f0947ad09ae629a451c50f27e5b07c63834134d8f8dfd2de96bd029ad5c90f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sara_r410m_02b.py",
+    "sha256": "b9b214c862fd16fef8d19209aa0e8cf5d24df0f250215473205fae1f887657e2",
+    "actual_bounds_mm": [
+      26.0,
+      16.0,
+      2.5305
+    ],
+    "source_face_colours": {
+      "carrier": 1,
+      "shield": 1,
+      "coating": 1,
+      "pin_indicator": 1,
+      "termination": 97
+    },
+    "triangle_count": 11684,
+    "source_header": "\"\"\"SARA-R410M-02B. UBX-16024152 R11 Figs 2, 3 and 6.\"\"\"\nPART = \"electronic_module_cellular_lte_cat_m1_nb1_u_blox_sara_r410m_02b\"\nPACKAGE = \"sara_r410m_02b\"\nPAGE = 34\nBOUNDS = [26., 16., 2.53]\nMARKING = dict(policy=\"verified_literal\", text=\"Model: SARA-R410M\", physical_aspect=True,\n               maximum_width_mm=14.2, maximum_height_mm=1.19, offset_x_mm=-3.0, offset_y_mm=1.66,\n               photograph_url=\"https://cdn.sparkfun.com/assets/learn_tutorials/8/1/6/hardware-power-02.jpg\")\nINK = (\"plastic\", [.013, .013, .016], .50)\nMATERIALS = {\n    \"carrier\": (\"plastic\", [.015, .058, .036], .43),\n    \"shield\": (\"metal\", [.65, .62, .58], .37),\n    \"coating\": (\"plastic\", [.83, .81, .79], .66),\n    \"termination\": (\"metal\", [.82, .53, .20], .36),\n    \"pin_indicator\": INK,\n}\n\n\ndef lands():\n    \"\"\"Bottom metal in top-view model coordinates, pin 1 at lower left.\"\"\"\n    for i in range(21):\n        x = round(-11 + 1.1*i, 2)\n        yield i+1, x, -6.95, .8, 1.5\n        yield i+33, -x, 6.95, .8, 1.5\n    for i in range(11):\n        y = round(-5.5 + 1.1*i, 2)\n        yield i+22, 11.95, y, 1.5, .8\n        yield i+54, -11.95, -y + {1:.05,3:-.05}.get(i,0), 1.5, .9 if i in (1,3) else .8\n    pin = 65\n    for x in (-10.25,-8.45,-6.65,-3.05,3.05,6.65,8.45,10.25):\n        for y in ((-5.25,-3.15,-1.05,1.05,3.15,5.25) if abs(x) >= 8 else (-5.25,5.25)):\n            yield pin, x, y, 1.1, 1.1\n            pin += 1\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"carrier\", box(0,0,.025,26,16,.86).edges(\"|Z\").fillet(.09).val()\n    yield \"shield\", box(0,0,.885,25,15.04,1.59).edges(\"|Z\").fillet(.32).edges(\">Z\").fillet(.16).val()\n    yield \"coating\", box(0,0,2.475,22.6,13.4,.055).edges(\"|Z\").fillet(.48).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\",origin=(-10.6,-6,2.53)).circle(.34).extrude(.0005).val()\n    for _,x,y,w,h in lands():\n        yield \"termination\", box(x,y,0,w,h,.025).val()\n    yield \"termination\", box(-12.1,-7,0,.6,.6,.025).val()\n",
+    "generator_sha256": "b9b214c862fd16fef8d19209aa0e8cf5d24df0f250215473205fae1f887657e2",
+    "adapter_sha256": "da32ad366e71953bbddfd448d1bab5d9767bfabff52877470143951121c57924"
+  },
+  "marking": {
+    "text": "Model: SARA-R410M",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "4dde7d327224b3820c8582dc013f8eece0eb5545b66fb7395d66a5872b6590ff"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.83,
+              0.81,
+              0.79
+            ]
+          },
+          "alpha": 0.66,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.013,
+              0.013,
+              0.016
+            ]
+          },
+          "alpha": 0.5,
+          "int_ior": 1.52
+        }
+      },
+      "carrier": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.015,
+            0.058,
+            0.036
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "shield": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.65,
+            0.62,
+            0.58
+          ]
+        },
+        "roughness": 0.37,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 26.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "carrier",
+      "shield",
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c5e5e567f02d7d140e505e49e1485638cab496a01681d45d8f5dee82b252703f",
+      "bytes": 167949
+    },
+    "preview.webp": {
+      "sha256": "dc946ac3bf2fa775b85cbcf4a57eee438bb9d962c1ca2fd3854ca87c475ca5c4",
+      "bytes": 5370
+    }
+  }
+}

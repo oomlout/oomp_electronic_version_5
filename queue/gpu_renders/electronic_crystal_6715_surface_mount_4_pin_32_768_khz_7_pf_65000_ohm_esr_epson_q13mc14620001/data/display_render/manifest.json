@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_crystal_6715_surface_mount_4_pin_32_768_khz_7_pf_65000_ohm_esr_epson_q13mc14620001",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "crystal",
+    "package": "mc146_7pf",
+    "represented_manufacturer": "Epson",
+    "represented_mpn": "Q13MC14620001",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mc146_7pf.py",
+      "sha256": "337e2a78d1a68be55120c298e74cd737a2af1244dd66fed267829c211ca36a11",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/58c10ccd338c03eb153a8168fd847a97.pdf?productCode=C3013800",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        6.9,
+        1.5,
+        1.4
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "EA",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_crystal_6715_surface_mount_4_pin_32_768_khz_7_pf_65000_ohm_esr_epson_q13mc14620001/datsheet.pdf",
+        "sha256": "b02db46ab64f5c6ea60ef7fd61d142b7f6b6b8d7db00f500ec2f7cd281f0fd48",
+        "document": "Seiko Epson Q13MC14620001xx pp.1\u20132, LCSC C3013800 base order. Packing suffix xx required for factory order, e.g. 0X 9000 reel. Check p.3 redistribution restrictions before publication.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_crystal_6715_surface_mount_4_pin_32_768_khz_7_pf_65000_ohm_esr_epson_q13mc14620001/working.yaml",
+        "rule": "EA prefix upright with bevel left shared by C3013800 photograph and p.1 drawing. Omit differing final two characters and recess codes."
+      },
+      "appearance_status": "EA prefix upright with bevel left shared by C3013800 photograph and p.1 drawing. Omit differing final two characters and recess codes.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.14,
+      "maximum_height_mm": 0.59
+    },
+    "appearance_status": "KiCad STEP absent locally. Moulded slope, top recesses and metal wrap based on p.1 and photo with depth and bevel estimated.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "c28207072548dfd3a0cd7dfa2cc8244f3cf307865606bee8b555b0bb2998c376",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "0c4793662f8272e2dc9c8db1d218f4d8bdc037f4502c9b43b374e8b2d37540d4",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mc146_7pf.py",
+    "sha256": "337e2a78d1a68be55120c298e74cd737a2af1244dd66fed267829c211ca36a11",
+    "actual_bounds_mm": [
+      6.9,
+      1.5,
+      1.4
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 5
+    },
+    "triangle_count": 44906,
+    "source_header": "\"\"\"Display geometry in mm. See the definition for measured and estimated details.\"\"\"\nPART = \"electronic_crystal_6715_surface_mount_4_pin_32_768_khz_7_pf_65000_ohm_esr_epson_q13mc14620001\"\nPACKAGE = \"mc146_7pf\"\nBOUNDS = [6.9, 1.5, 1.4]\nPAGE = 1\nMARKING = {'policy': 'verified_literal', 'text': 'EA', 'physical_aspect': True, 'maximum_width_mm': 1.14, 'maximum_height_mm': 0.59}\nINK = ('plastic', [0.86, 0.833, 0.749], 0.4)\nMATERIALS = {\n    'coating': ('plastic', [0.018, 0.019, 0.024], 0.39),\n    'termination': ('metal', [0.7, 0.69, 0.66], 0.31),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def disc(x, y, z, r, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).circle(r).extrude(h)\n\n    side = [(-3.35,.15),(3.35,.15),(3.29,1.4),(-2.82,1.4),(-3.33,.86)]\n    body = cq.Workplane('XZ',origin=(0,.75,0)).polyline(side).close().extrude(1.5)\n    for x in (-2.27,2.55):\n        body = body.cut(disc(x,0,1.36,.37,.18))\n    yield 'coating', body.edges().fillet(.018).val()\n    for s in (-1,1):\n        for y in (-.425,.425):\n            yield 'termination', box(3.25*s,y,0,.4,.3,.16).union(box(3.395*s,y,.1,.11,.3,.23)).val()\n    yield 'termination', box(3.4,0,.16,.09,1.04,.14).val()\n",
+    "generator_sha256": "337e2a78d1a68be55120c298e74cd737a2af1244dd66fed267829c211ca36a11",
+    "adapter_sha256": "775fbcde00016a8749c4a95d79fcf8cc344be9af76df56e9ad1b3a0d25905614"
+  },
+  "marking": {
+    "text": "EA",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b02db46ab64f5c6ea60ef7fd61d142b7f6b6b8d7db00f500ec2f7cd281f0fd48"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.84,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.018,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.39,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.86,
+              0.833,
+              0.749
+            ]
+          },
+          "alpha": 0.4,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 6.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "36c248477fdc733b7547018da110220fb5230238b863760c7d1771c339730c12",
+      "bytes": 140868
+    },
+    "preview.webp": {
+      "sha256": "7985cf01987db232b84328284776418da29f08daa22f3fa5d9175ab5473434d4",
+      "bytes": 3914
+    }
+  }
+}

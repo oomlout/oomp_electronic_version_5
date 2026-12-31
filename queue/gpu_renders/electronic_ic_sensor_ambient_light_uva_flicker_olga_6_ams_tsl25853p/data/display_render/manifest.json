@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_ambient_light_uva_flicker_olga_6_ams_tsl25853p",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "tsl2585_olga6",
+    "represented_manufacturer": "ams",
+    "represented_mpn": "TSL25853P",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tsl25853p.py",
+      "sha256": "55010190b0b6fd5451c56344ea4f25a6d9a30d3f5e9c7e60a9b882bd4efe36fe",
+      "source_url": "https://look.ams-osram.com/m/7899f3742d5a3f00/original/TSL2585-Miniature-Ambient-Light-Sensor-with-UV-and-Light-Flicker-Detection.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.0,
+        1.0,
+        0.35
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "rim",
+        "die",
+        "uva",
+        "visible",
+        "infrared",
+        "bond"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_ambient_light_uva_flicker_olga_6_ams_tsl25853p/datsheet.pdf",
+        "sha256": "080c37959b5e9d1dce3196418fbce69c3d1fa7913cfae1600ade9a25e35ce2ff",
+        "document": "ams OSRAM DS001043 v5-00 PDF pp. 5\u20136, 9, 73\u201374, 79 (printed pages one lower). Manufacturer image in queue/301_600/evidence/591/.",
+        "page": 73,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_ambient_light_uva_flicker_olga_6_ams_tsl25853p/working.yaml",
+        "rule": "Clear optical face without printed legend in Fig. 95 and ams photo.webp. Retain photodiode array and underside pin-one bevel. Do not add lettering."
+      },
+      "appearance_status": "Clear optical face without printed legend in Fig. 95 and ams photo.webp. Retain photodiode array and underside pin-one bevel. Do not add lettering."
+    },
+    "appearance_status": "Figs. 3 and 95 and product photo. Six spectral filters and wires illustrated. Clear cover represented by a glossy perimeter to expose the die. Interior heights, pads, wire arcs and colours approximate.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "rim",
+      "die",
+      "uva",
+      "visible",
+      "infrared",
+      "bond"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1c2d533103840e17c4d1d33efed2735cb6de1befde3c922598902eefc26aa05e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "097658494b5f15209d72de7003a104f17cfeccb363a1dfc589e1271d85c94de3",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tsl25853p.py",
+    "sha256": "55010190b0b6fd5451c56344ea4f25a6d9a30d3f5e9c7e60a9b882bd4efe36fe",
+    "actual_bounds_mm": [
+      2.0,
+      1.0,
+      0.35
+    ],
+    "source_face_colours": {
+      "termination": 6,
+      "substrate": 1,
+      "rim": 1,
+      "die": 1,
+      "uva": 2,
+      "infrared": 2,
+      "visible": 2,
+      "bond": 42
+    },
+    "triangle_count": 23068,
+    "source_header": "\"\"\"ams TSL2585 DS001043 Figs. 3 and 95. Optical face upward, VDD at +X, +Y.\"\"\"\nPART = \"electronic_ic_sensor_ambient_light_uva_flicker_olga_6_ams_tsl25853p\"\nPACKAGE = \"tsl2585_olga6\"\nPAGE = 73\nBOUNDS = [2., 1., .35]\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.033, .031, .044], .36),\n    \"termination\": (\"metal\", [.82, .57, .21], .29),\n    \"rim\": (\"lens\", [.13, .13, .15], .11),\n    \"die\": (\"plastic\", [.018, .019, .052], .14),\n    \"uva\": (\"metal\", [.81, .27, .79], .25),\n    \"visible\": (\"metal\", [.61, .79, .65], .20),\n    \"infrared\": (\"metal\", [.70, .78, .94], .20),\n    \"bond\": (\"metal\", [.98, .72, .31], .22),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in (-.65, 0, .65):\n        for y in (-.2625, .2625):\n            pad = box(x, y, 0, .4, .275, .018)\n            if x > 0 and y > 0:\n                pad = pad.edges(\"|Z and <X and <Y\").chamfer(.07)\n            yield \"termination\", pad.val()\n    yield \"substrate\", box(0, 0, .018, 2, 1, .072).val()\n    rim = box(0, 0, .09, 2, 1, .26).edges(\"|Z\").fillet(.014).edges(\">Z\").fillet(.009)\n    yield \"rim\", rim.cut(box(0, 0, .08, 1.925, .91, .3)).val()\n    yield \"die\", box(.083, 0, .09, 1.65, .794, .174).val()\n    # Filter positions in the top-view diagram, from the VDD edge to SDA.\n    for y, pair in zip((.222, 0, -.222), ((\"uva\", \"infrared\"), (\"uva\", \"visible\"), (\"visible\", \"infrared\"))):\n        for x, role in zip((.584, .757), pair):\n            yield role, box(x, y, .264, .15, .20, .004).val()\n    for i in range(6):\n        y = (i - 2.5)*.15\n        yield \"bond\", box(-.866, y, .09, .107, .08, .015).val()\n        yield \"bond\", box(-.645, y*.82, .264, .081, .07, .007).val()\n        wire = [(-.866, y, .105), (-.862, y, .262), (-.842, y, .297),\n                (-.790, y*.95, .316), (-.726, y*.9, .313), (-.645, y*.82, .271)]\n        for a, b in zip(wire, wire[1:]):\n            direction = cq.Vector(*b) - cq.Vector(*a)\n            yield \"bond\", cq.Solid.makeCylinder(.008, direction.Length, cq.Vector(*a), direction)\n",
+    "generator_sha256": "55010190b0b6fd5451c56344ea4f25a6d9a30d3f5e9c7e60a9b882bd4efe36fe",
+    "adapter_sha256": "fdf74b1a9ceca1c89d27c64dc7acf7d6fc21308f985024d66f9e7ca7c13ffce7"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "080c37959b5e9d1dce3196418fbce69c3d1fa7913cfae1600ade9a25e35ce2ff"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.6,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.033,
+            0.031,
+            0.044
+          ]
+        },
+        "alpha": 0.36,
+        "int_ior": 1.52
+      },
+      "rim": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.13,
+            0.13,
+            0.15
+          ]
+        },
+        "roughness": 0.11,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      },
+      "die": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.018,
+            0.019,
+            0.052
+          ]
+        },
+        "alpha": 0.14,
+        "int_ior": 1.52
+      },
+      "uva": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.81,
+            0.27,
+            0.79
+          ]
+        },
+        "roughness": 0.25,
+        "metallic": 1.0
+      },
+      "visible": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.79,
+            0.65
+          ]
+        },
+        "roughness": 0.2,
+        "metallic": 1.0
+      },
+      "infrared": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.7,
+            0.78,
+            0.94
+          ]
+        },
+        "roughness": 0.2,
+        "metallic": 1.0
+      },
+      "bond": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.98,
+            0.72,
+            0.31
+          ]
+        },
+        "roughness": 0.22,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "rim",
+      "die",
+      "uva",
+      "infrared",
+      "visible",
+      "bond"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "23797b2b73483abcfae5e1fdfc6adca80aca8d5902218004f37288bfd9b87a25",
+      "bytes": 290481
+    },
+    "preview.webp": {
+      "sha256": "6fafb7e5002cd26f7c334e11bb715e4e86c47e8e1e0502c10f93828121c1228f",
+      "bytes": 9158
+    }
+  }
+}

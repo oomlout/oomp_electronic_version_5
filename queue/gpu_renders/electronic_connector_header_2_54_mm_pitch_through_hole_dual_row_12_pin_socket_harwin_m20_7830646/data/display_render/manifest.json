@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin_socket_harwin_m20_7830646",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "m20_7830646",
+    "represented_manufacturer": "Harwin",
+    "represented_mpn": "M20-7830646",
+    "model": {
+      "relative_path": "kicad_agents/display_model_harwin_m20_7830646.py",
+      "sha256": "92478d4aba15001a5c1d7576d9f6d64bc740817ac5fe3a933d143b0da9657cb4",
+      "source_url": "https://content.harwin.com/asset/d6e23765-84b2-4c9c-8c92-6f718b2b03f9/DRG-00386-Technical-Drawing-Datasheet-M20-783-pdf.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        15.64,
+        5.04,
+        11.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin_socket_harwin_m20_7830646/datsheet.pdf",
+        "sha256": "1d9e362c05cbd275228b8920da59c5b1719dac5d960838b61b94693021be26a5",
+        "document": "Harwin M20-783XXXX issue 13 sheet 2 of 2 (single-page PDF). Product page M20-7830646 with representative image captured in queue/601_1100/evidence/643/photo.jpg. CONN-12423 production source unknown.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin_socket_harwin_m20_7830646/working.yaml",
+        "rule": "No fixed lettering specified in drawing or visible on representative product image. Keep black housing blank. PCB dot only."
+      },
+      "appearance_status": "No fixed lettering specified in drawing or visible on representative product image. Keep black housing blank. PCB dot only."
+    },
+    "appearance_status": "Manufacturer section and photo. Tin contacts, black moulding. Funnel profile, internal springs, base ribs and tip chamfers approximate.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "c55b451419894564dcc6e22cf18a97d4bb8cc5a9280cfb1cad68d11bfc415751",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "dbb02f2e8780cc00bbafa4bd00c751abfd24152e15ceb8cc5a058fdf80977098",
+  "model": {
+    "relative_path": "kicad_agents/display_model_harwin_m20_7830646.py",
+    "sha256": "92478d4aba15001a5c1d7576d9f6d64bc740817ac5fe3a933d143b0da9657cb4",
+    "actual_bounds_mm": [
+      15.64,
+      5.04,
+      11.5
+    ],
+    "source_face_colours": {
+      "ceramic": 3,
+      "termination": 12,
+      "pin_indicator": 24
+    },
+    "triangle_count": 1044,
+    "source_header": "\"\"\"Harwin M20-7830646. M20-783XXXX issue 13 sheet 2, board at Z=0.\"\"\"\nPART = \"electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin_socket_harwin_m20_7830646\"\nPACKAGE = \"m20_7830646\"\nPAGE = 1\nBOUNDS = [15.64, 5.04, 11.50]\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.016, .015, .018], .41),\n    \"termination\": (\"metal\", [.67, .65, .62], .29),\n    \"pin_indicator\": (\"metal\", [.61, .60, .57], .35),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    positions = [((i-2.5)*2.54, y) for i in range(6) for y in (-1.27, 1.27)]\n    block = box(0, 0, .2, 15.64, 5.04, 8.3)\n    block = block.faces(\">Z\").workplane().pushPoints(positions).rect(.96, .96).cutBlind(-7.5)\n    openings = [e for e in block.faces(\">Z\").edges().vals() if e.Length() < 1]\n    yield \"ceramic\", block.newObject(openings).chamfer(.36).val()\n    for x in (-7.62, 7.62):\n        yield \"ceramic\", box(x, 0, 0, .4, 5.04, .2).val()\n    for x, y in positions:\n        tail = box(x, y, -3., .65, .25, 3.2)\n        yield \"termination\", tail.edges(\"<Z\").chamfer(.09).val()\n        for s in (-1, 1):\n            # Contact constriction 3.41 mm below the mating face.\n            contact = [(s*u, z) for u, z in [\n                (.46, 1.), (.35, 5.09), (.46, 5.83),\n                (.38, 5.83), (.27, 5.09), (.38, 1.)]]\n            yield \"pin_indicator\", (cq.Workplane(\"XZ\", origin=(x, y+.15, 0))\n                                    .polyline(contact).close().extrude(.30).val())\n",
+    "generator_sha256": "92478d4aba15001a5c1d7576d9f6d64bc740817ac5fe3a933d143b0da9657cb4",
+    "adapter_sha256": "17f3a64da158b16e31d1645f381f5a8f1d90c250e129c6a2ed8bc23815cc2915"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "1d9e362c05cbd275228b8920da59c5b1719dac5d960838b61b94693021be26a5"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.69,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 15.64,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "6e11d6a38b6faa7ab9a7cc7666863bb751f051b770f9afeb7f9c0dd6f4ed1930",
+      "bytes": 222262
+    },
+    "preview.webp": {
+      "sha256": "197c90ec8f0bedea2bf7667c1c3b2b8e97390eddc39e02e842c304f57ae784bd",
+      "bytes": 5570
+    }
+  }
+}

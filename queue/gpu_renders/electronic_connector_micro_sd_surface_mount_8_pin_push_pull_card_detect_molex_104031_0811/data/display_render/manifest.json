@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "molex_104031_0811",
+    "represented_manufacturer": "Molex",
+    "represented_mpn": "104031-0811",
+    "model": {
+      "relative_path": "kicad_agents/display_model_molex_104031_0811.py",
+      "sha256": "3addc89aa71392f5a3dee20cbd751eefda56eb8da615ea602492a2c7e211e7f6",
+      "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf?inline",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        11.95,
+        11.4,
+        1.42
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "molex",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811/datsheet.pdf",
+        "sha256": "8d0dadd650e3472f6b91339132a7a1135a3ebf08ff8eb7b23f682b8a439df88c",
+        "document": "Molex 1040310811 material number, 104031-0811 order per SD-104031-001 Rev B2 sheet 1. Sheet 2 packing. PS-104031-001 pp. 1\u20133 for ratings and tests, saved with C585350 photos under queue/601_1100/evidence/613/.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811/working.yaml",
+        "rule": "Sheet 1 upper left molex wordmark represented by plain lowercase lettering. C585350 shows a different dotted production print. Do not copy the variable date, line or tracking code."
+      },
+      "appearance_status": "Sheet 1 upper left molex wordmark represented by plain lowercase lettering. C585350 shows a different dotted production print. Do not copy the variable date, line or tracking code.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.82,
+      "maximum_height_mm": 0.73,
+      "offset_x_mm": -3.6,
+      "offset_y_mm": 4.69
+    },
+    "appearance_status": "Sheet 1 and both C585350 views. Empty socket. Nickel cover, reliefs and gold contact springs. Interior strokes, bends, slots and wordmark are illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "bd93e919c4dfda75837213a758a2ea8e492d3fb9a0df899c943564bb7e6bb0ed",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "5f9d7f2981cf5cd0e91e5f1b489c57db09992ebdd77ddfccf551166ce50fa60f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_molex_104031_0811.py",
+    "sha256": "3addc89aa71392f5a3dee20cbd751eefda56eb8da615ea602492a2c7e211e7f6",
+    "actual_bounds_mm": [
+      11.95,
+      11.4,
+      1.4200000000000002
+    ],
+    "source_face_colours": {
+      "termination": 16,
+      "pin_indicator": 10,
+      "coating": 1,
+      "ceramic": 4
+    },
+    "triangle_count": 136732,
+    "source_header": "\"\"\"Molex SD-104031-001. Top view, empty, card enters from -Y.\"\"\"\nPART = \"electronic_connector_micro_sd_surface_mount_8_pin_push_pull_card_detect_molex_104031_0811\"\nPACKAGE = \"molex_104031_0811\"\nBOUNDS = [11.95, 11.4, 1.42]\nPAGE = 1\nMARKING = dict(policy=\"illustrative_literal\", text=\"molex\", physical_aspect=True,\n               maximum_width_mm=2.82, maximum_height_mm=.73, offset_x_mm=-3.60, offset_y_mm=4.69)\nINK = (\"plastic\", [.065, .064, .065], .48)\nMATERIALS = {\n    \"coating\": (\"metal\", [.56, .56, .55], .32),\n    \"ceramic\": (\"plastic\", [.012, .013, .019], .41),\n    \"termination\": (\"metal\", [.66, .66, .63], .28),\n    \"pin_indicator\": (\"metal\", [.85, .56, .17], .26),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def slot(x, y, w, d, r):\n        return box(x, y, 1.2, w, d, .4).edges(\"|Z\").fillet(r)\n\n    lid = box(0, 0, 1.31, 11.95, 11.4, .11)\n    lid = lid.cut(slot(-.745, -5.65, 8.66, 2.70, .34))\n    lid = lid.cut(slot(4.23, 3.94, 2.02, 2.20, .48))\n    lid = lid.cut(slot(4.89, .82, .73, .84, .29))\n    lid = lid.cut(slot(5.23, -2.55, .58, .99, .18))\n    for x in (-4.52, -3.12, 1.55, 2.92):\n        lid = lid.cut(slot(x, 5.64, .22, .55, .1))\n    base = box(0, .42, .045, 11.69, 9.43, .175)\n    base = base.cut(box(-.745, .24, -.05, 8.82, 4.82, .55))\n    for n in range(8):\n        x = 3.105 - n*1.1\n        lid = lid.cut(slot(x, 1.98 + (.09 if n in (1, 2, 6) else 0), .79, .84, .18))\n        for y in (-3.69, -2.95):\n            base = base.cut(cq.Workplane(\"XY\", origin=(x, y, 0)).circle(.17).extrude(.4))\n        yield \"termination\", box(x, -5, 0, .34, 1.30, .11).val()\n        profile = [(-4.35, 0), (-4.35, .11), (-4.16, .20), (-2.18, .20),\n                   (1.67, .74), (2.25, .49), (2.25, .39), (1.67, .64),\n                   (-2.18, .10), (-4.16, .10)]\n        finger = cq.Workplane(\"YZ\", origin=(x-.17, 0, 0)).polyline(profile).close().extrude(.34)\n        yield \"pin_indicator\", finger.edges(\"|X\").fillet(.026).val()\n    yield \"coating\", lid.edges(\">Z\").fillet(.024).val()\n    yield \"ceramic\", base.val()\n    yield \"ceramic\", box(0, 5.38, .22, 11.66, .48, 1.09).val()\n    for sign in (-1, 1):\n        wall = box(sign*5.92, 0, .14, .11, 11.4, 1.17)\n        for y in (-3.87, -1.23, 2.21):\n            wall = wall.cut(box(sign*5.92, y, .42, .4, 1.21, .53))\n        yield \"termination\", wall.val()\n        yield \"ceramic\", box(sign*5.73, .37, .22, .24, 9.54, 1.09).val()\n    for x, y, w, d in [(-3.73, 5.38, 1.35, .64), (2.24, 5.38, 1.35, .64),\n                       (-5.59, -5.10, .77, 1.20), (5.44, -5.26, 1.07, .88)]:\n        yield \"termination\", box(x, y, 0, w, d, .14).val()\n    for y, end in ((.7, 4.64), (4.4, 4.07)):\n        yield \"termination\", box(5.70, y, 0, .55, .46, .139).val()\n        arm = cq.Workplane(\"XY\", origin=(0, 0, .27)).polyline([\n            (5.51, y), (5.51, y+.12), (end, 4.98), (end-.07, 4.88)]).close()\n        yield \"pin_indicator\", arm.extrude(.48).val()\n",
+    "generator_sha256": "3addc89aa71392f5a3dee20cbd751eefda56eb8da615ea602492a2c7e211e7f6",
+    "adapter_sha256": "5c5f1a27276580fb8d1eb44e3a4251a3850e90a324a963f0dfaed31a711ccc6b"
+  },
+  "marking": {
+    "text": "molex",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "8d0dadd650e3472f6b91339132a7a1135a3ebf08ff8eb7b23f682b8a439df88c"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.02,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.56,
+              0.56,
+              0.55
+            ]
+          },
+          "roughness": 0.32,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.065,
+              0.064,
+              0.065
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 11.95,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "pin_indicator",
+      "coating",
+      "ceramic"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1d054720148f7fbfb9b82104eb09ae3ebc7ac8610e86b5b6ab610d693b0216c9",
+      "bytes": 245318
+    },
+    "preview.webp": {
+      "sha256": "89994f39ceef705460a1eb0b2922bc06874c119e24c6316650f4d4a6646c1402",
+      "bytes": 7790
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_single_pair_ethernet_t1_industrial_2_pin_right_angle_ip20_harting_09452812810",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "t1_industrial_ah",
+    "represented_manufacturer": "HARTING",
+    "represented_mpn": "09452812810",
+    "model": {
+      "relative_path": "kicad_agents/display_model_harting_09452812810.py",
+      "sha256": "6404b1a1e4d069c5099bc2d313bb694b666995d024a76158e9f37d6ae66b828f",
+      "source_url": "https://b2b.harting.com/files/download/PRD/PDF_DS/PDF_DS_09452812810_EN.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        9.2,
+        15.0,
+        8.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination",
+        "coating",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_single_pair_ethernet_t1_industrial_2_pin_right_angle_ip20_harting_09452812810/datsheet.pdf",
+        "sha256": "cf98be333db078fb2516955459c364788ffb164fef60159ec02f7ec5ef7f5c1e",
+        "document": "HARTING 09452812810 data sheet and 100689697 DRW 003 rev N p1 in queue/601_1100/evidence/764/drawing.pdf. Manufacturer successor to discontinued 09452812800 per guides.json. Original SparkFun PDF retained.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_single_pair_ethernet_t1_industrial_2_pin_right_angle_ip20_harting_09452812810/working.yaml",
+        "rule": "Drawing p1 shows HARTING on the central ridge, baseline from front toward rear. Text modelled in geometry. Illustrative photo lacks legible text. Omit logo frame, registration mark and variable codes."
+      },
+      "appearance_status": "Drawing p1 shows HARTING on the central ridge, baseline from front toward rear. Text modelled in geometry. Illustrative photo lacks legible text. Omit logo frame, registration mark and variable codes."
+    },
+    "appearance_status": "100689697 rev N p1 and HARTING product image. Approximate formed shell, spring hooks, insulated socket openings and text. No internal locking detail.",
+    "disable_bump_for": [
+      "termination",
+      "coating",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "efc600fab7556d44230118be5b5efbdcef9a84b1ae3aa0a8b13c6579676f1e97",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "2b4d9e71b312f88352de415302cfc06d5e3a0056eae26686d8a86875c97b134c",
+  "model": {
+    "relative_path": "kicad_agents/display_model_harting_09452812810.py",
+    "sha256": "6404b1a1e4d069c5099bc2d313bb694b666995d024a76158e9f37d6ae66b828f",
+    "actual_bounds_mm": [
+      9.200000000000001,
+      15.0,
+      8.6
+    ],
+    "source_face_colours": {
+      "termination": 9,
+      "coating": 1,
+      "legend": 7
+    },
+    "triangle_count": 8824,
+    "source_header": "\"\"\"HARTING 100689697 rev N, opening toward -Y and board edge at Y=0.\"\"\"\nPART = \"electronic_connector_single_pair_ethernet_t1_industrial_2_pin_right_angle_ip20_harting_09452812810\"\nPACKAGE = \"t1_industrial_ah\"\n# Rear shell tails extend 0.10 mm beyond the 14.90 mm housing.\nBOUNDS = [9.2, 15., 8.6]\nPAGE = 1\nMATERIALS = {\"termination\": (\"metal\", [.62, .62, .61], .285),\n             \"coating\": (\"plastic\", [.018, .017, .022], .38),\n             \"legend\": (\"metal\", [.13, .12, .11], .4)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(x, y, z, dx, dy, dz):\n        return cq.Workplane(\"XY\").box(dx, dy, dz).translate((x, y, z))\n\n    def mouth(x):\n        return cq.Workplane(\"XZ\", origin=(x, -3.9, 2.36))\n\n    body = block(0, 4.1, 2.33, 6.34, 13.88, 4.13).edges(\"|Y\").fillet(.93)\n    cover = block(0, 4.12, 2.7, 7.5, 14.1, 5.4).edges(\"|Y\").fillet(1.15)\n    cover = cover.union(block(0, 3.72, 5.29, 3.26, 14.9, 1.62).edges(\"|Y\").fillet(.42))\n    cover = cover.cut(block(0, -1.6, 5.9, 2.14, 1.55, 1.82))\n    cover = cover.cut(block(0, .85, 2.35, 6.52, 9.4, 4.3).edges(\"|Y\").fillet(.98))\n    for s in (-1, 1):\n        body = body.cut(mouth(1.4*s).circle(1.14).extrude(-8))\n        ferrule = mouth(1.4*s).workplane(offset=-1.4).circle(.67).circle(.46).extrude(-4)\n        yield \"termination\", ferrule.val()\n        for x, y, w, d, h in [(1.4, 8.52, .6, .2, 2.1),\n                               (3.8, 11.12, .7, .3, 2.5),\n                               (4.45, 1.37, .3, .7, 2.5)]:\n            tail = block(s*x, y, (1-h)/2, w, d, 1+h).edges(\"<Z\").chamfer(.08)\n            yield \"termination\", tail.val()\n        wing = block(4.15*s, -.94, 2.26, .9, 5.58, 4.52).edges(\"|Z\").fillet(.38)\n        wing = wing.union(block(4.15*s, -2.24, -.125, .74, 2.22, .35))\n        cover = cover.union(wing).union(block(3.72*s, 9.67, 2.1, .65, 3, 3.5))\n        cover = cover.cut(block(3.94*s, 9.51, 2.6, .58, 1.2, 1.85))\n        cover = cover.cut(block(3.7*s, 5.85, 2.4, .47, .6, 1.32))\n    yield \"termination\", cover.val()\n    yield \"coating\", body.val()\n    face = cq.Workplane(\"XY\", origin=(0, .83, 6.096)).transformed(rotate=(0, 0, 90))\n    stamp = face.text(\"HARTING\", .48, .004, font=\"Arial\", kind=\"bold\", combine=False)\n    for glyph in stamp.val().Solids():\n        yield \"legend\", glyph\n",
+    "generator_sha256": "6404b1a1e4d069c5099bc2d313bb694b666995d024a76158e9f37d6ae66b828f",
+    "adapter_sha256": "3a7e0637a19b2b85944e960b6c807b4d155ca495fdfb36d8e30548af0e4ca83e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "cf98be333db078fb2516955459c364788ffb164fef60159ec02f7ec5ef7f5c1e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.6,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "legend": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.13,
+            0.12,
+            0.11
+          ]
+        },
+        "roughness": 0.4,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 15.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a39e579fd3dccb676f55c79be38b61867bdbb6005330c140a46685fc173e05c2",
+      "bytes": 215321
+    },
+    "preview.webp": {
+      "sha256": "420791e65a9ecb5a461dd6ebcc430d7501f77001f7e631107aea0ca8942790a7",
+      "bytes": 6516
+    }
+  }
+}

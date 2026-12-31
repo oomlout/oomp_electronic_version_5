@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_fuse_radial_5_08_mm_resettable_0_25_amp_72_volt_littelfuse_rxef025",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "fuse",
+    "package": "rxef025",
+    "represented_manufacturer": "Littelfuse",
+    "represented_mpn": "RXEF025",
+    "model": {
+      "relative_path": "kicad_agents/display_model_littelfuse_rxef025.py",
+      "sha256": "2806b27295a72f03012e27db6ee53af4e7969f5b4cc4d9557a6ff3f8c51bb02d",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/30941a3ef028dbef9ffe2db70ddcf939.pdf?productCode=C469011",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.4,
+        3.0,
+        20.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_fuse_radial_5_08_mm_resettable_0_25_amp_72_volt_littelfuse_rxef025/datsheet.pdf",
+        "sha256": "9eea7468226301ca836c4e9466c25ebc2686dc226928a40a626ae59a8e269962",
+        "document": "Littelfuse RXEF 2018-10-22 pp. 2\u20133 ratings, p. 4 lead, p. 5 figures 2, 4 and 5, p. 7 X25 bag order. LCSC C469011 front confirms kinks and code.",
+        "page": 5,
+        "source_record": "config/zcode_part_details/electronic_fuse_radial_5_08_mm_resettable_0_25_amp_72_volt_littelfuse_rxef025/working.yaml",
+        "rule": "X25 per p. 7 in dark red on front face. Omit emblem and variable lower trace row."
+      },
+      "appearance_status": "X25 per p. 7 in dark red on front face. Omit emblem and variable lower trace row."
+    },
+    "appearance_status": "Ochre dipped disk with kinked tinned leads. Display at maximum outline. Curve, coating, wire offsets and standoff shapes estimated from photo.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "bb81d5137729a4f8f245a7e3541d675d09c0568f9122be7f0cb97c34f95791b0",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b5820f344fd9599b1a495531ca7067d6324240156b21f5e258ce53a3a1606b6f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_littelfuse_rxef025.py",
+    "sha256": "2806b27295a72f03012e27db6ee53af4e7969f5b4cc4d9557a6ff3f8c51bb02d",
+    "actual_bounds_mm": [
+      7.399764762408162,
+      3.000000000000001,
+      20.299529532294248
+    ],
+    "source_face_colours": {
+      "coating": 9,
+      "legend": 1,
+      "termination": 18
+    },
+    "triangle_count": 145362,
+    "source_header": "\"\"\"RXEF025. Maximum body and minimum free tail. Seating plane at Z 7.6.\"\"\"\nPART = \"electronic_fuse_radial_5_08_mm_resettable_0_25_amp_72_volt_littelfuse_rxef025\"\nPACKAGE = \"rxef025\"\nPAGE = 5\nBOUNDS = [7.4, 3., 20.3]\nMATERIALS = {\n    \"coating\": (\"plastic\", [.78, .365, .056], .48),\n    \"termination\": (\"metal\", [.73, .70, .67], .31),\n    \"legend\": (\"plastic\", [.225, .043, .028], .57),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def wire(a, b, r):\n        delta = cq.Vector(*b).sub(cq.Vector(*a))\n        return cq.Solid.makeCylinder(r, delta.Length, a, delta)\n\n    disc = cq.Workplane(\"XZ\", origin=(0, 1.5, 16.6)).moveTo(3.7, 0)\n    for xy in [(0, 3.7), (-3.7, 0), (0, -3.7), (3.7, 0)]:\n        disc = disc.radiusArc(xy, -3.7)\n    shell = disc.close().extrude(2.989, clean=False).edges(\"not |Y\").fillet(.79).val()\n    shell.mesh(.008, .064)\n    yield \"coating\", shell\n    face = cq.Workplane(\"XZ\", origin=(0, -1.488, 17.32))\n    yield \"legend\", face.text(\"X25\", 1.52, .012, font=\"Arial\", kind=\"bold\", combine=False).val()\n    for s in (-1, 1):\n        def p(x, z):\n            return (s*x, s*.43 if z >= 11.1 else 0., z)\n\n        points = [p(2.54, 0), p(2.54, 7.6), p(1.64, 8.24), p(1.64, 8.83),\n                  p(2.54, 9.5), p(2.54, 11.1), p(2.54, 12.7), p(1.43, 14.3)]\n        for i, (a, b) in enumerate(zip(points, points[1:])):\n            dipped = i >= 5\n            r = .55 if dipped else .255\n            role = \"coating\" if dipped else \"termination\"\n            yield role, wire(a, b, r)\n            if i:\n                yield role, cq.Solid.makeSphere(r, a, angleDegrees1=-90)\n",
+    "generator_sha256": "2806b27295a72f03012e27db6ee53af4e7969f5b4cc4d9557a6ff3f8c51bb02d",
+    "adapter_sha256": "78d2098f78e186242e8389847ae80dc7b6d366c0b94198d04b9fa781848bc713"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "9eea7468226301ca836c4e9466c25ebc2686dc226928a40a626ae59a8e269962"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.97,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.225,
+            0.043,
+            0.028
+          ]
+        },
+        "alpha": 0.57,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 20.299529532294248,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "legend",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "68db0881b25a8814ec357020cab10689c23f80170d263002cc3bf8c2fa00880e",
+      "bytes": 106002
+    },
+    "preview.webp": {
+      "sha256": "6f4e4e63590c41730b1177968e146cbb0dd97d64803de5b859311ffae747681e",
+      "bytes": 3528
+    }
+  }
+}

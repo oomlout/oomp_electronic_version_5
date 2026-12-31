@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_dc_dc_converter_5_volt_200_milliamp_recom_power_rfb_0505s",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "rfb_0505s",
+    "represented_manufacturer": "RECOM Power",
+    "represented_mpn": "RFB-0505S",
+    "model": {
+      "relative_path": "kicad_agents/display_model_rfb_0505s.py",
+      "sha256": "d8cfab0fd0ac72da9eada846cc99aeba1b606c950d04ba4ab3c39449a4f111a7",
+      "source_url": "https://www.mouser.com/datasheet/2/468/RFB-1307740.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        19.6,
+        6.0,
+        14.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "potting",
+        "termination",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_dc_dc_converter_5_volt_200_milliamp_recom_power_rfb_0505s/datsheet.pdf",
+        "sha256": "bde659e60a28a8fc6557dac4152dcd4632cc7be1fa6e3d6e4958f4ce7cbc2b3a",
+        "document": "RECOM RFB rev. 1/2018 pp. 1\u20132, 4. Drawing linked in SparkFun EAGLE package. Farnell 3255676 uses family artwork. TME exact photo confirms front lettering and pin index.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_module_dc_dc_converter_5_volt_200_milliamp_recom_power_rfb_0505s/working.yaml",
+        "rule": "TME source_photo shows RFB-0505S above I/P: 5V and O/P: 5V 200mA. Model front lettering, DC symbols and dot directly in geometry. Omit date, certification symbols and logo. Farnell image is generic."
+      },
+      "appearance_status": "TME source_photo shows RFB-0505S above I/P: 5V and O/P: 5V 200mA. Model front lettering, DC symbols and dot directly in geometry. Omit date, certification symbols and logo. Farnell image is generic."
+    },
+    "appearance_status": "RECOM p. 4 nominal case and four flat leads. SparkFun DEV-15110 photo confirms black case. Potting depth, radii and printed typeface illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "potting",
+      "termination",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "82530c1b8ea6141efb98e5b241ae4c9ffa0cf1d349c971139b2132a691ff2f2b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "a9ab78d0cbe2b8ee153beef0af9853e1311697e48941c686bb6d6c93edcae542",
+  "model": {
+    "relative_path": "kicad_agents/display_model_rfb_0505s.py",
+    "sha256": "d8cfab0fd0ac72da9eada846cc99aeba1b606c950d04ba4ab3c39449a4f111a7",
+    "actual_bounds_mm": [
+      19.6,
+      6.0,
+      14.299999999999999
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "potting": 1,
+      "termination": 4,
+      "legend": 37
+    },
+    "triangle_count": 29188,
+    "source_header": "\"\"\"RECOM RFB-0505S. Figure on page 4. Front print from TME photo.\"\"\"\nPART = \"electronic_module_dc_dc_converter_5_volt_200_milliamp_recom_power_rfb_0505s\"\nPACKAGE = \"rfb_0505s\"\nBOUNDS = [19.6, 6., 14.3]\nPAGE = 4\nMATERIALS = {\n    \"coating\": (\"plastic\", [.020, .018, .023], .41),\n    \"potting\": (\"plastic\", [.049, .045, .043], .5),\n    \"termination\": (\"metal\", [.73, .71, .66], .30),\n    \"legend\": (\"plastic\", [.58, .56, .51], .51),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    case = box(0, .002, 4.10, 19.6, 5.996, 10.20).edges(\"|Z\").fillet(.14)\n    case = case.edges(\">Z\").fillet(.12).cut(box(0, 0, 4, 18.60, 6.3, .65))\n    yield \"coating\", case.val()\n    yield \"potting\", box(0, 0, 4.61, 18.58, 5.54, .04).val()\n    for x in (-7.8, -5.26, -.18, 4.9):\n        yield \"termination\", box(x, 1.73, 0, .51, .25, 4.61).edges(\"|Z\").fillet(.022).val()\n    face = cq.Workplane(\"XZ\", origin=(-7.80, -2.996, 6.0))\n    yield \"legend\", face.circle(.32).extrude(.004).val()\n    for text, size, x, z in ((\"RFB-0505S\", 1.86, 0, 11.8),\n                             (\"I/P: 5V\", 1.06, -6.06, 8.9),\n                             (\"O/P: 5V\", 1.06, -.15, 8.9),\n                             (\"200mA\", 1.06, 5.96, 8.9)):\n        face = cq.Workplane(\"XZ\", origin=(x, -2.996, z))\n        line = face.text(text, size, .004, font=\"Arial\", kind=\"bold\", combine=False)\n        for character in line.val().Solids():\n            yield \"legend\", character\n    for x in (-3.23, 2.91):\n        yield \"legend\", box(x, -2.998, 9.01, 1.26, .004, .10).val()\n        for offset in (-.48, 0, .48):\n            yield \"legend\", box(x + offset, -2.998, 8.66, .30, .004, .10).val()\n",
+    "generator_sha256": "d8cfab0fd0ac72da9eada846cc99aeba1b606c950d04ba4ab3c39449a4f111a7",
+    "adapter_sha256": "2050e82494f8f17f148dceeb3e8532d59ab21f742930248dfde437fe1ca72fb3"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "bde659e60a28a8fc6557dac4152dcd4632cc7be1fa6e3d6e4958f4ce7cbc2b3a"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.98,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "potting": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.049,
+            0.045,
+            0.043
+          ]
+        },
+        "alpha": 0.5,
+        "int_ior": 1.52
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.58,
+            0.56,
+            0.51
+          ]
+        },
+        "alpha": 0.51,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 19.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "potting",
+      "termination",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "7d36c74538b1e3afc604d2c7df0bdd0b19a3f6500b16cad1326753cfb297c69d",
+      "bytes": 204187
+    },
+    "preview.webp": {
+      "sha256": "83bcf45a1450c601f986e5061f6257a05c61492db929a501c8227f517b7efb35",
+      "bytes": 6370
+    }
+  }
+}

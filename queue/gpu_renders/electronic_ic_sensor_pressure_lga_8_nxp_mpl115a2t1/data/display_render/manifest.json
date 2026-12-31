@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_pressure_lga_8_nxp_mpl115a2t1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "mpl115a2t1",
+    "represented_manufacturer": "NXP",
+    "represented_mpn": "MPL115A2T1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mpl115a2t1.py",
+      "sha256": "defc8559ac49100a8fb7b49e51efb780a9616e36d033d7f00a4fd0a4ef2506c5",
+      "source_url": "https://www.nxp.com/docs/en/data-sheet/MPL115A2.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        5.0,
+        1.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "board",
+        "coating",
+        "termination",
+        "die"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_pressure_lga_8_nxp_mpl115a2t1/datsheet.pdf",
+        "sha256": "a16f873dded699cc11f8eb061a29ce0bb50140c9f11e7f14512fa3107c1d61ff",
+        "document": "NXP MPL115A2 Rev. 10.1 pp. 1\u20133, 12, 14\u201315, 17. Freescale material declaration, distributor reference and Adafruit 992-09 in queue/301_600/evidence/531/.",
+        "page": 14,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_pressure_lga_8_nxp_mpl115a2t1/working.yaml",
+        "rule": "Adafruit 992-09 appears M2PR above TAD. Lot fields unresolved. Omit literal and illustrative NXP cover logo. Unlettered display does not certify bare production lids."
+      },
+      "appearance_status": "Adafruit 992-09 appears M2PR above TAD. Lot fields unresolved. Omit literal and illustrative NXP cover logo. Unlettered display does not certify bare production lids."
+    },
+    "appearance_status": "New capped geometry per Fig. 7 with open port. KiCad A1 STEP exceeds max height. Substrate, wall gauge and internal die illustrative.",
+    "disable_bump_for": [
+      "board",
+      "coating",
+      "termination",
+      "die"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "0593c1cdd7db53348e53064abe62630a8ebea47fccada25c7959ded1be1941f3",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "845f6047dd58afc0300c4f6f3f7e3a6caead22451e25875576e7542e7596beba",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mpl115a2t1.py",
+    "sha256": "defc8559ac49100a8fb7b49e51efb780a9616e36d033d7f00a4fd0a4ef2506c5",
+    "actual_bounds_mm": [
+      3.0,
+      5.0,
+      1.2
+    ],
+    "source_face_colours": {
+      "board": 1,
+      "termination": 8,
+      "coating": 1,
+      "die": 1
+    },
+    "triangle_count": 16096,
+    "source_header": "\"\"\"NXP SOT1769-1, vent at the pin 4/5 end per drawing Fig. 7.\"\"\"\nPART = \"electronic_ic_sensor_pressure_lga_8_nxp_mpl115a2t1\"\nPACKAGE = \"mpl115a2t1\"\nBOUNDS = [3., 5., 1.20]\nPAGE = 14\nMATERIALS = {\n    \"board\": (\"plastic\", [.014, .018, .024], .45),\n    \"coating\": (\"metal\", [.63, .64, .61], .36),\n    \"termination\": (\"metal\", [.79, .55, .18], .3),\n    \"die\": (\"metal\", [.27, .092, .035], .24),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"board\", block(0, 0, .04, 3., 5., .20).val()\n    for x in (-1., 1.):\n        for y in (1.875, .625, -.625, -1.875):\n            yield \"termination\", block(x, y, 0, .8, .5, .04).val()\n    lid = block(0, 0, .24, 2.65, 4.65, .96).edges(\"|Z\").fillet(.24).edges(\">Z\").fillet(.20)\n    cavity = block(0, 0, .23, 2.43, 4.43, .86).edges(\"|Z\").fillet(.14).edges(\">Z\").fillet(.10)\n    vent = cq.Workplane(\"XY\", origin=(0, -1.20, 1.)).circle(.5).extrude(.3)\n    yield \"coating\", lid.cut(cavity).cut(vent).val()\n    yield \"die\", block(0, -1.2, .24, 1.42, 1.45, .25).val()\n",
+    "generator_sha256": "defc8559ac49100a8fb7b49e51efb780a9616e36d033d7f00a4fd0a4ef2506c5",
+    "adapter_sha256": "272c8c909fccb45d9669c700a5c93cd0ef989dfe57ad905884325cd199c5a7a5"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "a16f873dded699cc11f8eb061a29ce0bb50140c9f11e7f14512fa3107c1d61ff"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "board": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.014,
+            0.018,
+            0.024
+          ]
+        },
+        "alpha": 0.45,
+        "int_ior": 1.52
+      },
+      "die": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.27,
+            0.092,
+            0.035
+          ]
+        },
+        "roughness": 0.24,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "board",
+      "termination",
+      "coating",
+      "die"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b1cc5ae7ca0be4f451e2768a8718ecda7d5b37e360633d041958d9d5bb87aeb9",
+      "bytes": 211662
+    },
+    "preview.webp": {
+      "sha256": "cbd9767a6fe56f9810caf792d04e344bbacc1634e9534bd3f1b8f55e4566e916",
+      "bytes": 5308
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l1cxv0fy_1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "vl53l1x_olga12",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "VL53L1CXV0FY/1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_vl53l1x.py",
+      "sha256": "28975f64d8a7b23719ad7b23c78eda973b91d3b8f23d397fddd80854e4ff6b43",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/41a9cbfba8e851db4eb7624b914311e9.pdf?productCode=C190004",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.9,
+        2.5,
+        1.57
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "coating",
+        "termination",
+        "filter",
+        "lens"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l1cxv0fy_1/datsheet.pdf",
+        "sha256": "9b8aa178415b41422b9f3129656e59a93a8789f24d8abb4f6f3d0c4055ab7857",
+        "document": "ST VL53L1X DocID031281 Rev 2 pp. 4\u20136, 23, 25\u201329, 33. LCSC C190004 both faces.",
+        "page": 29,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l1cxv0fy_1/working.yaml",
+        "rule": "ST p. 29 and C190004 photographs. Backside silicon and tracking codes only. No top lettering. Omit both underside lines."
+      },
+      "appearance_status": "ST p. 29 and C190004 photographs. Backside silicon and tracking codes only. No top lettering. Omit both underside lines."
+    },
+    "appearance_status": "KiCad ST_VL53L1x STEP with liner removed, 1.57 including pads. Approximate optical reflections and show lens openings through filters.",
+    "disable_bump_for": [
+      "substrate",
+      "coating",
+      "termination",
+      "filter",
+      "lens"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "6282e72750222b502aa038a11d10733e3c08e30b6b63995a81125b3ba6c88a0c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "f1f1f33dcd0acab6821b06119a5603b78fb52cd31cdc1014264b0b3d3fdd3515",
+  "model": {
+    "relative_path": "kicad_agents/display_model_vl53l1x.py",
+    "sha256": "28975f64d8a7b23719ad7b23c78eda973b91d3b8f23d397fddd80854e4ff6b43",
+    "actual_bounds_mm": [
+      4.9,
+      2.5,
+      1.57
+    ],
+    "source_face_colours": {
+      "substrate": 1,
+      "coating": 1,
+      "filter": 2,
+      "lens": 2,
+      "termination": 12
+    },
+    "triangle_count": 4956,
+    "source_header": "\"\"\"VL53L1X after liner removal. KiCad optical LGA, ST pp. 25\u201327.\"\"\"\nfrom hashlib import sha256\nfrom helper.three_d.kicad_step.step import locate_model\n\nPART = \"electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l1cxv0fy_1\"\nPACKAGE = \"vl53l1x_olga12\"\nBOUNDS = [4.9, 2.5, 1.57]\nPAGE = 29\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.023, .105, .064], .42),\n    \"coating\": (\"plastic\", [.020, .019, .028], .32),\n    \"termination\": (\"metal\", [.82, .58, .25], .24),\n    \"filter\": (\"metal\", [.116, .081, .074], .17),\n    \"lens\": (\"metal\", [.044, .083, .103], .10),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    path = locate_model(\"Sensor_Distance.3dshapes/ST_VL53L1x.step\")\n    if sha256(path.read_bytes()).hexdigest() != \"f7fa168a15eced7ebf116adea4f5a73426d97cbe3f6286ce8c1b389cef9cfdd9\":\n        raise ValueError(\"Recheck VL53L1X optics and pad roles\")\n    parts = [s.translate((0, 0, .01)) for s in cq.importers.importStep(str(path)).solids().vals()]\n    if len(parts) != 18:\n        raise ValueError(\"Expected six package solids and twelve pads\")\n    yield \"substrate\", parts[0]\n    yield \"coating\", parts[1]\n    # Represent the underlying apertures at the filter plane with alternate reflectance.\n    for plate, lens in ((2, 4), (5, 3)):\n        ring = parts[lens].translate((0, 0, .15))\n        yield \"filter\", parts[plate].cut(parts[lens]).cut(ring)\n        yield \"lens\", ring\n    for pad in parts[6:]:\n        yield \"termination\", pad\n",
+    "generator_sha256": "28975f64d8a7b23719ad7b23c78eda973b91d3b8f23d397fddd80854e4ff6b43",
+    "adapter_sha256": "90ba51930a56394a2b907fd492648c8dea5266e4ef948cbfc1690789ed43438d"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "9b8aa178415b41422b9f3129656e59a93a8789f24d8abb4f6f3d0c4055ab7857"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.53,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.023,
+            0.105,
+            0.064
+          ]
+        },
+        "alpha": 0.42,
+        "int_ior": 1.52
+      },
+      "filter": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.116,
+            0.081,
+            0.074
+          ]
+        },
+        "roughness": 0.17,
+        "metallic": 1.0
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.044,
+            0.083,
+            0.103
+          ]
+        },
+        "roughness": 0.1,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 4.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "substrate",
+      "coating",
+      "filter",
+      "lens",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5270b7ee30eea7404bc339b2bb345c871be00b44ca0b55ce9c25f6d3cfd59b3a",
+      "bytes": 224254
+    },
+    "preview.webp": {
+      "sha256": "a639c1326e11e9e3af7f77546365915988c8bac6477076c34d97ab18e3ca336b",
+      "bytes": 6828
+    }
+  }
+}

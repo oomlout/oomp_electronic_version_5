@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "vcnl4020_gs08",
+    "represented_manufacturer": "Vishay",
+    "represented_mpn": "VCNL4020-GS08",
+    "model": {
+      "relative_path": "kicad_agents/display_model_vcnl4020_gs08.py",
+      "sha256": "eb6ab636b67f6714419cab17662bc80624ffd5322dd7f31553cc5fa2ab6eed6d",
+      "source_url": "https://www.vishay.com/docs/83476/vcnl4020.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.9,
+        2.4,
+        0.83
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "filter",
+        "sensor",
+        "termination",
+        "edge"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "VCNL42",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08/datsheet.pdf",
+        "sha256": "11ee3d4a29dc4c8b9f31cdfaa9fa91ec22b7cb6f19ae7ce42d8eb8cc87df7edf",
+        "document": "Vishay 83476 pp. 1\u20133, 5, 14. GS08 tape and reel MOQ 3300. GS18 is different packing.",
+        "page": 14,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08/working.yaml",
+        "rule": "VCNL42 only per p. 1 and https://cdn-shop.adafruit.com/970x728/5810-04.jpg . Remaining characters vary. Omit them and the packing suffix."
+      },
+      "appearance_status": "VCNL42 only per p. 1 and https://cdn-shop.adafruit.com/970x728/5810-04.jpg . Remaining characters vary. Omit them and the packing suffix.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.78,
+      "maximum_height_mm": 0.32,
+      "offset_x_mm": -0.39,
+      "offset_y_mm": -0.84,
+      "photograph_url": "https://cdn-shop.adafruit.com/970x728/5810-04.jpg"
+    },
+    "appearance_status": "P. 14 and manufacturer photograph. Filter depth, corner radii, edge metal, leadframe outline and ink placement approximate.",
+    "disable_bump_for": [
+      "coating",
+      "filter",
+      "sensor",
+      "termination",
+      "edge"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "df7c4bb798b107e549b9e2da5848de66055826aec01223cb8551ddb99e3f8ae6",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "1c3c650d3aa5db5bded02cf8b26324b88ee617f6670b0834a5c49325f8cc98ea",
+  "model": {
+    "relative_path": "kicad_agents/display_model_vcnl4020_gs08.py",
+    "sha256": "eb6ab636b67f6714419cab17662bc80624ffd5322dd7f31553cc5fa2ab6eed6d",
+    "actual_bounds_mm": [
+      4.9,
+      2.4000000000000004,
+      0.8300000000000001
+    ],
+    "source_face_colours": {
+      "filter": 3,
+      "coating": 1,
+      "sensor": 1,
+      "edge": 5,
+      "termination": 8
+    },
+    "triangle_count": 4408,
+    "source_header": "\"\"\"VCNL4020 document 83476 drawing 6.550-5319. Top view with emitter left.\"\"\"\nPART = \"electronic_ic_sensor_proximity_ambient_light_vdfn_10_vishay_vcnl4020_gs08\"\nPACKAGE = \"vcnl4020_gs08\"\nPAGE = 14\nBOUNDS = [4.9, 2.4, .83]\nMARKING = dict(policy=\"verified_literal\", text=\"VCNL42\", physical_aspect=True,\n               maximum_width_mm=1.78, maximum_height_mm=.32, offset_x_mm=-.39, offset_y_mm=-.84,\n               photograph_url=\"https://cdn-shop.adafruit.com/970x728/5810-04.jpg\")\nINK = (\"plastic\", [.29, .28, .28], .57)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.014, .013, .016], .38),\n    \"filter\": (\"lens\", [.009, .006, .012], .18),\n    \"sensor\": (\"metal\", [.036, .114, .123], .17),\n    \"termination\": (\"metal\", [.68, .64, .54], .36),\n    \"edge\": (\"metal\", [.72, .35, .109], .34),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w,d,h,centered=(True,True,False))\n\n    lid = box(0,0,.018,4.9,2.4,.812).edges(\"|Z\").fillet(.035)\n    for x, y, w, d in [(-1.76,.07,1.04,1.65),(-.42,.30,.76,1.04),(1.70,.30,1.06,1.31)]:\n        window = box(x,y,.797,w,d,.06).edges(\"|Z\").fillet(.16)\n        lid = lid.cut(window)\n        yield \"filter\", box(x,y,.797,w-.01,d-.01,.029).edges(\"|Z\").fillet(.16).val()\n    yield \"coating\", lid.val()\n    yield \"sensor\", box(-.42,.30,.826,.54,.42,.001).val()\n    for i in range(5):\n        x = -1.80+.685*i\n        yield \"edge\", box(x,-1.195,.018,.30,.01,.13).val()\n        yield \"termination\", box(x,-.925,0,.30,.55,.018).val()\n    for x,w,pad,depth in [(-1.67,.73,1.08,1.07),(-.18,.95,1.31,1.45),(1.44,.98,1.31,1.45)]:\n        lead = box(x,1.08,0,w,.24,.018).union(box(x,.96-depth/2,0,pad,depth,.018))\n        if x != -.18:\n            lead = lead.cut(cq.Workplane(\"XY\",origin=(x,1.2,-.01)).circle(.18).extrude(.06))\n        yield \"termination\", lead.val()\n",
+    "generator_sha256": "eb6ab636b67f6714419cab17662bc80624ffd5322dd7f31553cc5fa2ab6eed6d",
+    "adapter_sha256": "1e6d946d195719d7ef7688ae62f874eb7347ed0114a29bca7b4326d57067ae38"
+  },
+  "marking": {
+    "text": "VCNL42",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "11ee3d4a29dc4c8b9f31cdfaa9fa91ec22b7cb6f19ae7ce42d8eb8cc87df7edf"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 1.97,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.014,
+              0.013,
+              0.016
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.29,
+              0.28,
+              0.28
+            ]
+          },
+          "alpha": 0.57,
+          "int_ior": 1.52
+        }
+      },
+      "filter": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.009,
+            0.006,
+            0.012
+          ]
+        },
+        "roughness": 0.18,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      },
+      "sensor": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.036,
+            0.114,
+            0.123
+          ]
+        },
+        "roughness": 0.17,
+        "metallic": 1.0
+      },
+      "edge": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.72,
+            0.35,
+            0.109
+          ]
+        },
+        "roughness": 0.34,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 4.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "filter",
+      "coating",
+      "sensor",
+      "edge",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b28f0640a20f179f1c3ac1523a27245173b41f16955cc58413d739921eedbd4c",
+      "bytes": 187724
+    },
+    "preview.webp": {
+      "sha256": "16444474fafd661bad71b2b30cbe010d96ff1d54ef918447754aff11866666b9",
+      "bytes": 5262
+    }
+  }
+}

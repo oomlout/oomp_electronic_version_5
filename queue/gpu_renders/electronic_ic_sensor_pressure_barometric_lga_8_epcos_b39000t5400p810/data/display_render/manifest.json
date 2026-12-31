@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_pressure_barometric_lga_8_epcos_b39000t5400p810",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "t5400_lga8",
+    "represented_manufacturer": "EPCOS",
+    "represented_mpn": "B39000T5400P810",
+    "model": {
+      "relative_path": "kicad_agents/display_model_t5400.py",
+      "sha256": "8f2598299b61995cfb9977a8e21c4303bc94954d65cc3c3566e354ab6cb16d5a",
+      "source_url": "https://cdn.sparkfun.com/assets/learn_tutorials/2/0/5/T5400_1.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.78,
+        2.23,
+        0.67
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "EPCOS\nT5400",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_pressure_barometric_lga_8_epcos_b39000t5400p810/datsheet.pdf",
+        "sha256": "7c1bfe015264c171647e396945752af6c9d5bf027f6b1c6a188eee3ee1a80fa6",
+        "document": "EPCOS preliminary v1.5 pp. 1\u20132, 5\u20136, 9\u201310. SparkFun T5403 guide links T5400 sheet matching Eagle U1 and its exact asymmetric pad pattern. No claim that T5403 is interchangeable.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_pressure_barometric_lga_8_epcos_b39000t5400p810/working.yaml",
+        "rule": "EPCOS and T5400 illustrated on p. 2, tracking row omitted. SparkFun photo does not resolve text. Actual print not confirmed."
+      },
+      "appearance_status": "EPCOS and T5400 illustrated on p. 2, tracking row omitted. SparkFun photo does not resolve text. Actual print not confirmed.",
+      "maximum_width_mm": 1.54,
+      "maximum_height_mm": 0.65,
+      "offset_y_mm": 0.27
+    },
+    "appearance_status": "Parametric p. 2. Port X estimated +0.54, cap split, dot size and colour approximate.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "3c99427433e9b9cd2b9ef108e1f17f1cb9d5c39deaca5f6bb23339cb58a432b7",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "54c33f87b07af809b06d6a136e9935807bf71685e46f6adcb24850473033f6cd",
+  "model": {
+    "relative_path": "kicad_agents/display_model_t5400.py",
+    "sha256": "8f2598299b61995cfb9977a8e21c4303bc94954d65cc3c3566e354ab6cb16d5a",
+    "actual_bounds_mm": [
+      2.78,
+      2.23,
+      0.67
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "coating": 1,
+      "pin_indicator": 1,
+      "termination": 8
+    },
+    "triangle_count": 13376,
+    "source_header": "\"\"\"EPCOS T5400 preliminary v1.5 p. 2, underside vent.\"\"\"\nPART = \"electronic_ic_sensor_pressure_barometric_lga_8_epcos_b39000t5400p810\"\nPACKAGE = \"t5400_lga8\"\nBOUNDS = [2.78, 2.23, .67]\nPAGE = 2\nMARKING = dict(policy=\"illustrative_literal\", text=\"EPCOS\\nT5400\",\n               maximum_width_mm=1.54, maximum_height_mm=.65, offset_y_mm=.27)\nINK = (\"plastic\", [.57, .57, .57], .46)\nMATERIALS = {\n    \"coating\": (\"metal\", [.15, .15, .17], .36),\n    \"ceramic\": (\"plastic\", [.12, .05, .04], .43),\n    \"termination\": (\"metal\", [.74, .52, .24], .34),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = cq.Workplane(\"XY\", origin=(0, 0, .26)).box(2.78, 2.23, .48)\n    yield \"ceramic\", body.edges(\"|Z\").fillet(.025).cut(\n        cq.Workplane(\"XY\", origin=(.54, 0, 0)).circle(.05).extrude(.5)).val()\n    yield \"coating\", cq.Workplane(\"XY\", origin=(0, 0, .5845)).box(2.76, 2.21, .169).edges().fillet(.022).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-.83, -.52, .669)).circle(.16).extrude(.001).val()\n    for x in (-1.065, -.355, .355, 1.065):\n        for y in (-.75, .75):\n            first = x == -1.065 and y < 0\n            land = cq.Workplane(\"XY\", origin=(x, -.625 if first else y, .01))\n            yield \"termination\", land.box(.42, .80 if first else .55, .02).val()\n",
+    "generator_sha256": "8f2598299b61995cfb9977a8e21c4303bc94954d65cc3c3566e354ab6cb16d5a",
+    "adapter_sha256": "db2cbe3bbd8ac2d2ae55b2bd3fee65ab9c8cf431db795fcb35be0888e5c096a2"
+  },
+  "marking": {
+    "text": "EPCOS\nT5400",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "7c1bfe015264c171647e396945752af6c9d5bf027f6b1c6a188eee3ee1a80fa6"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.88,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.15,
+              0.15,
+              0.17
+            ]
+          },
+          "roughness": 0.36,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.57,
+              0.57,
+              0.57
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 2.78,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1ec2c90fdd962e42279246e5d4f36fb4e6e4cc0a36c4671a2738b16a8304c85f",
+      "bytes": 232313
+    },
+    "preview.webp": {
+      "sha256": "8e7cccd2fa3b0e619c7174191c5c30e891e4b736fc3626375c0bd02d701e87c8",
+      "bytes": 7614
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angle_sta_2062_2p",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "sta_2062_2p",
+    "represented_manufacturer": "STA",
+    "represented_mpn": "2062-2P",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sta_2062_2p.py",
+      "sha256": "066d3df1d57e8561351ed8a0f8d1c84f08fe0ce2f8f906bcbb4b94be72460d73",
+      "source_url": "https://www.cn-sta.com/index.php?s=/Mobile/Index/pdf/id/1771.html",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        13.1,
+        7.9,
+        4.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "housing",
+        "release",
+        "termination",
+        "spring"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angle_sta_2062_2p/datsheet.pdf",
+        "sha256": "cbea2d5d35496e033e4348bfcf6ffd36ad20c0528fd2db9d3a4b4bdec4f103fe",
+        "document": "STA 2062 PDF p. 1 ratings and p. 2 family outline, pattern, 2062-2P ordering. Two-pole width independently checked against SparkFun drawing https://cdn.sparkfun.com/assets/d/e/8/5/4/HTB1Y3tTSXXXXXb4XVXXq6xXFXXXB.jpg via https://www.sparkfun.com/poke-home-connector-2-pin.html",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angle_sta_2062_2p/working.yaml",
+        "rule": "2062 appears on the older drawing only. Current STA family photo does not establish a fixed inscription. Leave lettering unresolved."
+      },
+      "appearance_status": "2062 appears on the older drawing only. Current STA family photo does not establish a fixed inscription. Leave lettering unresolved."
+    },
+    "appearance_status": "Two-position derivative of STA family drawing. PPA tone based on family photo. Port shape, internal springs, tabs and release recess details illustrative.",
+    "disable_bump_for": [
+      "housing",
+      "release",
+      "termination",
+      "spring"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d055bb1ce0a36f6acdc154e093eec568ead42fe14a269d2df1f89f33ec5e8175",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "a298f4d39966e50558e8783491d1ecbdcfd894fb8ca094181778563003976c66",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sta_2062_2p.py",
+    "sha256": "066d3df1d57e8561351ed8a0f8d1c84f08fe0ce2f8f906bcbb4b94be72460d73",
+    "actual_bounds_mm": [
+      13.100000000000001,
+      7.900000000000002,
+      4.5
+    ],
+    "source_face_colours": {
+      "release": 2,
+      "termination": 4,
+      "spring": 4,
+      "housing": 1
+    },
+    "triangle_count": 23368,
+    "source_header": "\"\"\"STA 2062-2P in wire-entry view. Simplified spring mechanism for display.\"\"\"\nPART = \"electronic_connector_poke_home_4_mm_pitch_surface_mount_2_pin_right_angle_sta_2062_2p\"\nPACKAGE = \"sta_2062_2p\"\nBOUNDS = [13.10, 7.90, 4.50]\nPAGE = 2\nSTUDIO_TURN = True  # Entry at negative X.\nMATERIALS = {\n    \"housing\": (\"plastic\", [.77, .61, .44], .41),\n    \"release\": (\"plastic\", [.82, .66, .48], .45),\n    \"termination\": (\"metal\", [.74, .68, .55], .28),\n    \"spring\": (\"metal\", [.33, .29, .21], .37),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h)\n\n    profile = [(-6.55, .15), (-6.55, 1.0), (-5.05, 3.81), (-4.7, 4.0),\n               (-.12, 4.0), (.33, 4.5), (4.38, 4.5), (5.7, 3.82),\n               (6.15, 3.1), (6.15, .15)]\n    body = cq.Workplane(\"XZ\").polyline(profile).close().extrude(3.95, both=True)\n    body = body.edges(\"|Y\").fillet(.13)\n    for y in (-2, 2):\n        mouth = cq.Workplane(\"YZ\", origin=(-6.7, y, 2.2)).circle(1.11).extrude(8.85)\n        body = body.cut(mouth).cut(box(3.03, y, 4.18, 5.60, 3.13, 2.34))\n        body = body.cut(box(-5.92, y, 2.2, 2.12, 3.2, .45))\n        tab = box(2.97, y, 3.73, 5.02, 2.51, 1.46).edges(\"|Y and >Z\").fillet(.58)\n        tab = tab.cut(cq.Workplane(\"XY\", origin=(1.58, y, 4.12)).circle(.67).extrude(.6))\n        yield \"release\", tab.edges(\"|Z\").fillet(.07).val()\n        yield \"termination\", box(-4.43, y, .09, 4.24, 1.20, .18).edges(\"|Z\").fillet(.075).val()\n        yield \"termination\", box(5.63, y, .09, 1.84, 1.20, .18).edges(\"|Z\").fillet(.05).val()\n        yield \"spring\", box(-1.7, y, 1.37, 6.1, 1.32, .21).val()\n        yield \"spring\", box(-2.82, y, 2.75, 2.42, 1.18, .17).rotate(\n            (-2.82, y, 2.75), (-2.82, y+1, 2.75), 27).val()\n    yield \"housing\", body.val()\n",
+    "generator_sha256": "066d3df1d57e8561351ed8a0f8d1c84f08fe0ce2f8f906bcbb4b94be72460d73",
+    "adapter_sha256": "4ae5b85cff86d9db0af524e960f5f9c0e66a42f247de165304244306c7ece94a"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "cbea2d5d35496e033e4348bfcf6ffd36ad20c0528fd2db9d3a4b4bdec4f103fe"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.49,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.74,
+            0.68,
+            0.55
+          ]
+        },
+        "roughness": 0.28,
+        "metallic": 1.0
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "housing": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.77,
+            0.61,
+            0.44
+          ]
+        },
+        "alpha": 0.41,
+        "int_ior": 1.52
+      },
+      "release": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.82,
+            0.66,
+            0.48
+          ]
+        },
+        "alpha": 0.45,
+        "int_ior": 1.52
+      },
+      "spring": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.33,
+            0.29,
+            0.21
+          ]
+        },
+        "roughness": 0.37,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 13.100000000000001,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "release",
+      "termination",
+      "spring",
+      "housing"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "bb8e9df5556e363dbdfbc9d2039e4d5306e49789b091f079d61bd2ee5c50daf2",
+      "bytes": 167509
+    },
+    "preview.webp": {
+      "sha256": "760d19e566bb22f23773b207e0fb805f750a99818fbaba64064a0521b6e7b7ef",
+      "bytes": 5336
+    }
+  }
+}

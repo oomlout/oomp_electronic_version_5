@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_3_lory_semiconductor_lr7550_t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "lr7550_t",
+    "represented_manufacturer": "LORY Semiconductor",
+    "represented_mpn": "LR7550-T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_lr7550_t.py",
+      "sha256": "2171ca27719f87feda0f20016716a660b42fdf4412ec41028a744fd17513c83a",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/3fe757be74da5a2c9cd7033a54399b19.pdf?productCode=C486073",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.8,
+        2.9,
+        1.1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "LR50B",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_3_lory_semiconductor_lr7550_t/datsheet.pdf",
+        "sha256": "0b58c65ef75e4ef4e67780e77ff4b9850fe8ee349ae4d86e289a6218dbd53145",
+        "document": "LORY LR75XX series Jul 2022 Rev B. LR7550-T, C486073 exact listing and top photograph. Selection p.2, pins p.3, ratings pp.4\u20135, layout p.11 and T outline p.12.",
+        "page": 12,
+        "source_record": "config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_3_lory_semiconductor_lr7550_t/working.yaml",
+        "rule": "LR50B per p.2 and C486073 top image with pair of leads nearest reader. Rotate clockwise in footprint axes."
+      },
+      "appearance_status": "LR50B per p.2 and C486073 top image with pair of leads nearest reader. Rotate clockwise in footprint axes.",
+      "rotation_degrees": 270,
+      "maximum_width_mm": 1.88,
+      "maximum_height_mm": 0.48
+    },
+    "appearance_status": "Custom mould and formed leads per p.12. Typical illustrative dimensions inside limits. KiCad donor 2.50 lead span falls short of 2.60 minimum. Taper and bends estimated.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d0fbf0a88ae0a58044969c907dfb9b3767a76cee89c57260f25dd2c54832c334",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c26ff853be75d0f817d559f6d37ce635f7ba63f351027ba3749d363ca35d2053",
+  "model": {
+    "relative_path": "kicad_agents/display_model_lr7550_t.py",
+    "sha256": "2171ca27719f87feda0f20016716a660b42fdf4412ec41028a744fd17513c83a",
+    "actual_bounds_mm": [
+      2.8,
+      2.8995055926776097,
+      1.1
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 3
+    },
+    "triangle_count": 13924,
+    "source_header": "\"\"\"LORY LR75XX SOT23-3L, drawing p.12 in KiCad axes.\"\"\"\nPART = \"electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_3_lory_semiconductor_lr7550_t\"\nPACKAGE = \"lr7550_t\"\nPAGE = 12\nBOUNDS = [2.8, 2.9, 1.1]\nMARKING = dict(policy=\"verified_literal\", text=\"LR50B\", rotation_degrees=270,\n               maximum_width_mm=1.88, maximum_height_mm=.48)\nMATERIALS = {\"coating\": (\"plastic\", [.025, .025, .026], .46),\n             \"termination\": (\"metal\", [.70, .69, .67], .25)}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = (cq.Workplane(\"XY\", origin=(0, 0, .09)).rect(1.28, 2.78)\n            .workplane(offset=.46).rect(1.4, 2.90)\n            .workplane(offset=.55).rect(1.27, 2.77).loft(ruled=True))\n    yield \"coating\", body.edges().fillet(.032).val()\n    outline = [(.66, .64), (.91, .64), (1.07, .17), (1.40, .17),\n               (1.40, 0), (.95, 0), (.79, .47), (.66, .47)]\n    for side, y in ((-1, .95), (-1, -.95), (1, 0)):\n        lead = (cq.Workplane(\"XZ\", origin=(0, y+.185, 0))\n                .polyline([(side*x, z) for x, z in outline]).close().extrude(.37))\n        yield \"termination\", lead.edges(\"|Y\").fillet(.046).val()",
+    "generator_sha256": "2171ca27719f87feda0f20016716a660b42fdf4412ec41028a744fd17513c83a",
+    "adapter_sha256": "339cee3e7192b5f055248ba6fceaa58b8e7d9fd5086d630f6d2e7c60dc7f5f51"
+  },
+  "marking": {
+    "text": "LR50B",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "0b58c65ef75e4ef4e67780e77ff4b9850fe8ee349ae4d86e289a6218dbd53145"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.57,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.025,
+              0.025,
+              0.026
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 2.8995055926776097,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "83964cb00c9c54eba643d55c699838e7644d924f06158b78b52c14ba6e34cca3",
+      "bytes": 185733
+    },
+    "preview.webp": {
+      "sha256": "0f63b9b132f93ce14d439e3a1c28699f701a3e9a510a15e473bdd2fb53852a40",
+      "bytes": 5894
+    }
+  }
+}

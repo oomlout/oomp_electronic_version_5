@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_5_mm_infrared_940nm_blue_everlight_ir333_a",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "everlight_ir333_a",
+    "represented_manufacturer": "Everlight",
+    "represented_mpn": "IR333-A",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ir333_a.py",
+      "sha256": "5c4e7705d5339929183a3ac2872b264e10558cf1d92123f6865c968dd0764a2d",
+      "source_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5972/IR333-A_Ver5_12-19-16.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.45,
+        5.9,
+        35
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "lens",
+        "termination",
+        "die"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_led_5_mm_infrared_940nm_blue_everlight_ir333_a/datsheet.pdf",
+        "sha256": "3eaaeab43cc3d001b734a9d47b3cc439daa904513fd35285b137dd866bfcabea",
+        "document": "Everlight DIR-0000930 V5 pp.1\u20133. Adafruit TV-B-Gone v1.2 parts list specifies IR333-A for LED2 and LED3. See evidence/735/guides.json.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_led_5_mm_infrared_940nm_blue_everlight_ir333_a/working.yaml",
+        "rule": "Unprinted blue lens per DigiKey image and p.2. Distinguish polarity by flange flat and lead length."
+      },
+      "appearance_status": "Unprinted blue lens per DigiKey image and p.2. Distinguish polarity by flange flat and lead length."
+    },
+    "appearance_status": "Straight untrimmed leads and dome per p.2. Die cup schematic. Lead bends and installed orientation depend on kit assembly.",
+    "disable_bump_for": [
+      "lens",
+      "termination",
+      "die"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a9f6f40238b55d29ce3e2bda5d7d9cfcc35fe9805d3ec2b9e824a5fac1e426f6",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "0fd14a2e3b0dac9dcc5326eea20565c2f25320e6f1077c514ce0bce3790ad7dd",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ir333_a.py",
+    "sha256": "5c4e7705d5339929183a3ac2872b264e10558cf1d92123f6865c968dd0764a2d",
+    "actual_bounds_mm": [
+      5.45,
+      5.9,
+      35.0
+    ],
+    "source_face_colours": {
+      "lens": 1,
+      "termination": 4,
+      "die": 1
+    },
+    "triangle_count": 7141,
+    "source_header": "\"\"\"Everlight IR333-A, straight leads, minimum lead lengths. Cathode right.\"\"\"\nPART = \"electronic_led_5_mm_infrared_940nm_blue_everlight_ir333_a\"\nPACKAGE = \"everlight_ir333_a\"\nBOUNDS = [5.45, 5.9, 35]\nPAGE = 2\nMATERIALS = {\"lens\": (\"lens\", [.22, .40, .62], .12),\n             \"termination\": (\"metal\", [.70, .69, .67], .27),\n             \"die\": (\"plastic\", [.11, .08, .13], .30)}\n\n\ndef solids():\n    import cadquery as cq\n\n    base = 26.4\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    # Split at the cardinal points to preserve flange extents when meshed.\n    rim = cq.Workplane(\"XY\", origin=(0, 0, base)).circle(2.95).extrude(1.)\n    q = rim.intersect(box(2., 2., base - .1, 4., 4., 1.2)).val()\n    half = q.fuse(q.mirror(\"YZ\")).cut(box(3., 0, base - .1, 1., 7., 1.2).val())\n    barrel = cq.Workplane(\"XY\", origin=(0, 0, base + 1.)).circle(2.5).extrude(5.1)\n    dome = cq.Solid.makeSphere(2.5, (0, 0, base + 6.1), (0, 0, 1), 0, 90)\n    yield \"lens\", half.fuse(half.mirror(\"XZ\"), barrel.val(), dome)\n    for x, z in ((-1.27, 0.), (1.27, 1.)):\n        lead = box(x, 0, z, .5, .5, base + 3.7 - z)\n        yield \"termination\", lead.edges(\"|Z\").fillet(.02).val()\n    yield \"termination\", box(.61, 0, base + 3.5, 1.8, .48, .32).val()\n    yield \"termination\", cq.Solid.makeCone(.32, .77, .54, (0, 0, base + 3.82))\n    yield \"die\", box(0, 0, base + 4.36, .4, .4, .07).val()\n",
+    "generator_sha256": "5c4e7705d5339929183a3ac2872b264e10558cf1d92123f6865c968dd0764a2d",
+    "adapter_sha256": "ee68aba67ab01e57bac639d7912f330d24f416626579b3c1a036bc73f29b8077"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "3eaaeab43cc3d001b734a9d47b3cc439daa904513fd35285b137dd866bfcabea"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 7.34,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.22,
+            0.4,
+            0.62
+          ]
+        },
+        "roughness": 0.12,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      },
+      "die": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.11,
+            0.08,
+            0.13
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 35.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "lens",
+      "termination",
+      "die"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a8de83d9c3ef320a172fad06cb4e49a6a3e7ff591e0aa7bef0fe4e632330ee57",
+      "bytes": 64700
+    },
+    "preview.webp": {
+      "sha256": "fb55fd34562333fb0d3b3d1dbcaf78865091e2441a93bce10911c1269b021898",
+      "bytes": 1822
+    }
+  }
+}

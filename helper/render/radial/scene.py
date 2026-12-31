@@ -3,20 +3,24 @@
 import os
 import time
 from pathlib import Path
-from helper.render.studio.scene import repair_nonfinite_pixels
+from helper.render.studio.scene import repair_nonfinite_pixels, render_variant as studio_variant
 from .working import radial_palette
 from .sleeve import write_meshes
+
+
+def render_variant():
+    """Prefer CUDA for automatic radial renders, including existing queue workers."""
+    if os.environ.get('OOMP_RENDER_BACKEND', 'auto') == 'auto':
+        import drjit as dr
+        if dr.has_backend(dr.JitBackend.CUDA):
+            return 'cuda_ad_rgb'
+    return studio_variant()
 
 
 def render_scene(groups, lower, upper, recipe, studio, scratch, pixels, samples):
     import numpy as np
     import mitsuba as mi
-    import drjit as dr
-    # The scalar backend is a portable multithreaded fallback when LLVM is absent.
-    backend = os.environ.get('OOMP_RENDER_BACKEND', 'auto')
-    if backend not in ('auto', 'scalar'):
-        raise ValueError('OOMP_RENDER_BACKEND must be auto or scalar')
-    variant = 'llvm_ad_rgb' if backend == 'auto' and dr.has_backend(dr.JitBackend.LLVM) else 'scalar_rgb'
+    variant = render_variant()
     mi.set_variant(variant)
     T = mi.ScalarTransform4f
     rgb = lambda value: {'type': 'rgb', 'value': value}

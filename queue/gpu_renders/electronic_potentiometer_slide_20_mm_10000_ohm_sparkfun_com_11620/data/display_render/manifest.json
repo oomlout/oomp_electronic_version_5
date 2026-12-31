@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_potentiometer_slide_20_mm_10000_ohm_sparkfun_com_11620",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "potentiometer",
+    "package": "sparkfun_com_11620",
+    "represented_manufacturer": "SparkFun",
+    "represented_mpn": "COM-11620",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sparkfun_com_11620.py",
+      "sha256": "5ef0f739bcddf3d5c36dac978fa8006335ab27c3cddd59f23a498235a515855d",
+      "source_url": "https://cdn.sparkfun.com/datasheets/Components/Switches/C-31-.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        35.0,
+        9.5,
+        20.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "track",
+        "lever",
+        "guide"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_potentiometer_slide_20_mm_10000_ohm_sparkfun_com_11620/datsheet.pdf",
+        "sha256": "d94999ddf63557a16d9ba3cd82be5add70f7288eda042a9716d155dbfb130e7e",
+        "document": "COM-11620 lists C2031N-1A2-B10K-GP. C-31 p1 C2031 row, pp4\u20135 single B taper. No OEM attribution. Family PCB detail does not resolve this three-terminal pattern.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_potentiometer_slide_20_mm_10000_ohm_sparkfun_com_11620/working.yaml",
+        "rule": "No legible part text on visible metal or black lever in 11620-01, -02 or -03. Leave blank. Underside unknown."
+      },
+      "appearance_status": "No legible part text on visible metal or black lever in 11620-01, -02 or -03. Leave blank. Underside unknown."
+    },
+    "appearance_status": "C-31 p1 and SparkFun images. Model shows type C lever and simplified case, rails and terminals. Provisional tail positions from U3.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "track",
+      "lever",
+      "guide"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7d117dce280dcf61877f47d0546c5ee0eab732fe3199520571a64d2ee82dc266",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "4b2436a0268da7762f4e565ef68de6c9e13a6ee822a0e10836d2956012ccdbdc",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sparkfun_com_11620.py",
+    "sha256": "5ef0f739bcddf3d5c36dac978fa8006335ab27c3cddd59f23a498235a515855d",
+    "actual_bounds_mm": [
+      35.0,
+      9.5,
+      20.0
+    ],
+    "source_face_colours": {
+      "coating": 9,
+      "track": 1,
+      "lever": 2,
+      "termination": 5,
+      "guide": 1
+    },
+    "triangle_count": 5996,
+    "source_header": "\"\"\"COM-11620. Case per C-31 p. 1, provisional terminal layout from Digital Sandbox U3.\"\"\"\nPART = \"electronic_potentiometer_slide_20_mm_10000_ohm_sparkfun_com_11620\"\nPACKAGE = \"sparkfun_com_11620\"\nPAGE = 1\nBOUNDS = [35., 9.5, 20.]\nMATERIALS = {\"coating\": (\"metal\", [.58, .6, .62], .28),\n             \"termination\": (\"metal\", [.76, .71, .65], .32),\n             \"track\": (\"plastic\", [.32, .118, .039], .48),\n             \"lever\": (\"plastic\", [.013, .012, .014], .34),\n             \"guide\": (\"plastic\", [.79, .77, .71], .46)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    frame = box(0, 0, 2.1, 35, 9.5, 4.4).edges(\">Z\").fillet(.28)\n    frame = frame.cut(box(0, 0, 1.9, 34.25, 8.78, 4.27))\n    frame = frame.cut(box(0, 0, 6, 26.7, 3.06, 1))\n    for x in (-15.5, 15.5):\n        boss = cq.Workplane(\"XY\", origin=(x, 0, 4.6)).circle(1.49).extrude(1.6)\n        frame = frame.union(boss).cut(cq.Workplane(\"XY\", origin=(x, 0, 4.5)).circle(.90).extrude(2.2))\n    yield \"coating\", frame.val()\n    yield \"track\", box(0, 0, .81, 34.88, 9.36, 1.29).val()\n    yield \"lever\", box(0, 0, 2.1, 30.5, 6, .46).val()\n    for side in (-1, 1):\n        for x in (-9., -3.5, 3.5, 9.):\n            yield \"coating\", box(x, side*4.52, 0, 1.81, .46, 2.11).edges(\"<Z\").fillet(.15).val()\n        yield \"termination\", box(0, side*1.31, 2.56, 29., .43, .05).val()\n    yield \"guide\", box(-4, 0, 5.57, 9., 4.73, .5).val()\n    lever = box(-4, 0, 6.07, 5., 1.8, 5.43).union(box(-4, 0, 11.5, 4., 1.8, 5.))\n    for side in (-1, 1):\n        lever = lever.cut(box(-4, side*.88, 6.1, 2., .56, 9.35))\n    yield \"lever\", lever.edges(\">Z\").fillet(.11).val()\n    for x, y in ((-16.75, -2.), (-16.75, 2.), (16.75, -2.)):\n        yield \"termination\", box(x, y, -3.5, .36, .75, 4.31).edges(\"<Z\").chamfer(.1).val()\n",
+    "generator_sha256": "5ef0f739bcddf3d5c36dac978fa8006335ab27c3cddd59f23a498235a515855d",
+    "adapter_sha256": "80dcb5583954ba3f807809f9cf071c3bb4f3240884dc3c304d0d86bda3e5915a"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d94999ddf63557a16d9ba3cd82be5add70f7288eda042a9716d155dbfb130e7e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.62,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "track": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.32,
+            0.118,
+            0.039
+          ]
+        },
+        "alpha": 0.48,
+        "int_ior": 1.52
+      },
+      "lever": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.013,
+            0.012,
+            0.014
+          ]
+        },
+        "alpha": 0.34,
+        "int_ior": 1.52
+      },
+      "guide": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.79,
+            0.77,
+            0.71
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 35.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "track",
+      "lever",
+      "termination",
+      "guide"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a95bd159712f6935546caf93170b674394f6f1e5c4e28070d39d6120d57e0e54",
+      "bytes": 237750
+    },
+    "preview.webp": {
+      "sha256": "4795d1a4d7ac4b944dbf99556710fc59593ca12e4179fe2a3c6fe25db9e7e3be",
+      "bytes": 7478
+    }
+  }
+}

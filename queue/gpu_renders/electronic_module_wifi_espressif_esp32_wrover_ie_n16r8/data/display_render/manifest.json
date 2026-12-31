@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_wifi_espressif_esp32_wrover_ie_n16r8",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "esp32_wrover_ie_n16r8",
+    "represented_manufacturer": "Espressif",
+    "represented_mpn": "ESP32-WROVER-IE-N16R8",
+    "model": {
+      "relative_path": "kicad_agents/display_model_esp32_wrover_ie_n16r8.py",
+      "sha256": "c1fb8c73dc2d9d1e7573fc445e8403115b012564f9dad85c257dc5b78892be28",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/e741a62b50999937ba63daf52c5654c5.pdf?productCode=C701352",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        18.0,
+        31.4,
+        3.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "dielectric",
+        "carrier",
+        "coating",
+        "trace",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "ESP32-WROVER-IE",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_wifi_espressif_esp32_wrover_ie_n16r8/datsheet.pdf",
+        "sha256": "d7aacf1cc66f0d297992f452fa59f2f8d53d1b3f2caf9b45388ead1f850d0d8c",
+        "document": "Espressif ESP32-WROVER-E and ESP32-WROVER-IE v1.9 Chinese edition via LCSC C701352. PDF pp. 7, 11\u201313, 17, 21, 23\u201325. RTK EVK guide and EAGLE device confirm memory.",
+        "page": 23,
+        "source_record": "config/zcode_part_details/electronic_module_wifi_espressif_esp32_wrover_ie_n16r8/working.yaml",
+        "rule": "C701352 photograph shows ESP32-WROVER-IE upright toward upper left on shield. Omit logo, QR, regulatory, memory and trace fields."
+      },
+      "appearance_status": "C701352 photograph shows ESP32-WROVER-IE upright toward upper left on shield. Omit logo, QR, regulatory, memory and trace fields.",
+      "physical_aspect": true,
+      "maximum_width_mm": 9.3,
+      "maximum_height_mm": 0.92,
+      "offset_x_mm": -2.53,
+      "offset_y_mm": 3.45
+    },
+    "appearance_status": "Figs. 11, 13. Shield step and RF stack shown. Mask traces, finishes, edge plating and connector internals illustrative.",
+    "disable_bump_for": [
+      "dielectric",
+      "carrier",
+      "coating",
+      "trace",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "12a88cd2da8586980ff145b9930cfa9e1b1743be7be49fec529c459988cf3c67",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "a287c472e8c0603bf78d3c0592b22fe2a50c73dd76fb0a5a3f2c48531486259f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_esp32_wrover_ie_n16r8.py",
+    "sha256": "c1fb8c73dc2d9d1e7573fc445e8403115b012564f9dad85c257dc5b78892be28",
+    "actual_bounds_mm": [
+      18.0,
+      31.4,
+      3.3
+    ],
+    "source_face_colours": {
+      "carrier": 1,
+      "termination": 51,
+      "coating": 1,
+      "dielectric": 1,
+      "trace": 1
+    },
+    "triangle_count": 68634,
+    "source_header": "\"\"\"ESP32-WROVER-IE, Espressif v1.9 figures 11 and 13. Connector upper right.\"\"\"\nPART = \"electronic_module_wifi_espressif_esp32_wrover_ie_n16r8\"\nPACKAGE = \"esp32_wrover_ie_n16r8\"\nBOUNDS = [18., 31.4, 3.3]\nPAGE = 23\nMARKING = dict(policy=\"verified_literal\", text=\"ESP32-WROVER-IE\", physical_aspect=True,\n               maximum_width_mm=9.3, maximum_height_mm=.92, offset_x_mm=-2.53, offset_y_mm=3.45)\nINK = (\"plastic\", [.75, .73, .69], .48)\nMATERIALS = {\"dielectric\": (\"plastic\", [.9, .84, .69], .42),\n             \"carrier\": (\"plastic\", [.018, .017, .022], .44),\n             \"coating\": (\"metal\", [.39, .38, .36], .39),\n             \"trace\": (\"plastic\", [.033, .031, .036], .43),\n             \"termination\": (\"metal\", [.83, .49, .14], .31)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    edges = [(side*9., 8.26-1.27*i, -side, 0) for side in (-1, 1) for i in range(19)]\n    holes = [(x,y) for x,y,_,_ in edges]\n    clearance = cq.Workplane(\"XY\").pushPoints(holes).circle(.31).extrude(.8, combine=False)\n    yield \"carrier\", box(0, 0, .025, 18., 31.4, .75).cut(clearance).val()\n    for x, y, dx, dy in edges:\n        def land(length, z, h):\n            return box(x+dx*length/2, y+dy*length/2, z,\n                       length if dx else .9, .9 if dx else length, h)\n\n        bore = cq.Workplane(\"XY\", origin=(x, y, -.01)).circle(.275).extrude(.82)\n        shell = cq.Workplane(\"XY\", origin=(x, y, .025)).circle(.31).extrude(.75)\n        yield \"termination\", (land(.85, 0, .025).union(land(.45, .775, .025))\n                              .union(shell.intersect(land(.45, .025, .75))).cut(bore).val())\n    for x in (-2.9, -1.5, -.1):\n        for y in (1.86, .46, -.94):\n            yield \"termination\", box(x, y, 0, .9, .9, .025).val()\n    profile = [(-7.92, -15.24), (7.92, -15.24), (7.92, 5.13),\n               (2.53, 5.13), (2.53, 8.85), (-7.92, 8.85)]\n    lid = cq.Workplane(\"XY\", origin=(0, 0, .8)).polyline(profile).close().extrude(2.5)\n    yield \"coating\", lid.edges(\"|Z\").fillet(.23).edges(\">Z\").fillet(.12).val()\n    yield \"dielectric\", box(6.75, 7.35, .8, 2.6, 2.6, .35).edges(\"|Z\").fillet(.14).val()\n    rf = cq.Workplane(\"XY\", origin=(6.75, 7.35, 1.15))\n    yield \"termination\", rf.circle(1.).circle(.83).extrude(.90).edges(\">Z\").fillet(.05).val()\n    yield \"termination\", rf.circle(.18).extrude(.78).edges(\">Z\").fillet(.09).val()\n    for sign in (-1, 1):\n        yield \"termination\", box(6.75+sign*1.42, 7.35, .8, .24, .6, .41).val()\n    # Mask detail from shared board outline. IE uses the external connector.\n    path = [(-7.4, 11.4), (-7.4, 14.9), (-5.2, 14.9), (-5.2, 12.3),\n            (-2.7, 12.3), (-2.7, 14.9), (0., 14.9), (0., 12.3),\n            (2.45, 12.3), (2.45, 14.9), (6.55, 14.9), (6.55, 9.95)]\n    trace = box(4.35, 12.2, .8, .76, 5.4, .01)\n    for (x, y), (u, v) in zip(path, path[1:]):\n        trace = trace.union(box((x+u)/2, (y+v)/2, .8, abs(x-u)+.76, abs(y-v)+.76, .01))\n    yield \"trace\", trace.val()\n",
+    "generator_sha256": "c1fb8c73dc2d9d1e7573fc445e8403115b012564f9dad85c257dc5b78892be28",
+    "adapter_sha256": "0e50ed23ffb3ff9308324299e77ace9ef74b532438b8c9707c8b37d3d5294d32"
+  },
+  "marking": {
+    "text": "ESP32-WROVER-IE",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d7aacf1cc66f0d297992f452fa59f2f8d53d1b3f2caf9b45388ead1f850d0d8c"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.87,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.39,
+              0.38,
+              0.36
+            ]
+          },
+          "roughness": 0.39,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.75,
+              0.73,
+              0.69
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      },
+      "dielectric": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.9,
+            0.84,
+            0.69
+          ]
+        },
+        "alpha": 0.42,
+        "int_ior": 1.52
+      },
+      "carrier": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.018,
+            0.017,
+            0.022
+          ]
+        },
+        "alpha": 0.44,
+        "int_ior": 1.52
+      },
+      "trace": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.033,
+            0.031,
+            0.036
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 31.4,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "carrier",
+      "termination",
+      "coating",
+      "dielectric",
+      "trace"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1591984f547b98524683917e9ec1dd1f001f81b4c686d72a705e655ab1d8f187",
+      "bytes": 239361
+    },
+    "preview.webp": {
+      "sha256": "35b91fb964959b6e22a6a47932784755b2630598d832ae1c08243fb6d1a6b5e4",
+      "bytes": 7862
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_10_pin_socket_sparkfun_prt_27911",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "sullins_10487_10_c",
+    "represented_manufacturer": "SparkFun",
+    "represented_mpn": "PRT-27911",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sparkfun_prt_27911.py",
+      "sha256": "afed0d2fc5b13fde95119f2ac9a817080da18004e9976e3abb6302018a3fc468",
+      "source_url": "https://cdn.sparkfun.com/assets/e/b/4/d/7/PRT-27911_DS_SMD_Header.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        25.6,
+        4.3,
+        7.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_10_pin_socket_sparkfun_prt_27911/datsheet.pdf",
+        "sha256": "4eb4f06f13a2dd50330268e7e41431b1f725e1f0e8d097a1244327c620efdbca",
+        "document": "SparkFun PRT-27911 and Sullins drawing 10487 Rev D p. 1. Ten positions, C mounting style inferred from the mating face and underside photos at queue/601_1100/evidence/609/. Verify stocked variant.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_10_pin_socket_sparkfun_prt_27911/working.yaml",
+        "rule": "No fixed legend visible on the black housing in SparkFun gallery. Plain illustration."
+      },
+      "appearance_status": "No fixed legend visible on the black housing in SparkFun gallery. Plain illustration."
+    },
+    "appearance_status": "Drawing 10487 C style. Black Nylon 6T and phosphor bronze. Recess profile, springs and plating colour illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1a154db99f9bab2a6dcdd9b049e146b19f117140f03d9e93e15dd07d07b47e0c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "07aaa018ea5b90d15c5728826e8dde245b6ff7a0d1143416bbb878e67d27a6cc",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sparkfun_prt_27911.py",
+    "sha256": "afed0d2fc5b13fde95119f2ac9a817080da18004e9976e3abb6302018a3fc468",
+    "actual_bounds_mm": [
+      25.599999999999998,
+      4.3,
+      7.500000000000001
+    ],
+    "source_face_colours": {
+      "termination": 40,
+      "coating": 1
+    },
+    "triangle_count": 34932,
+    "source_header": "\"\"\"SparkFun PRT-27911. Sullins 10487 C mounting style, dimensions in mm.\"\"\"\nPART = \"electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_10_pin_socket_sparkfun_prt_27911\"\nPACKAGE = \"sullins_10487_10_c\"\nBOUNDS = [25.60, 4.30, 7.50]\nPAGE = 1\nMATERIALS = {\"coating\": (\"plastic\", [.017, .018, .022], .43),\n             \"termination\": (\"metal\", [.66, .57, .45], .30)}\n\n\ndef solids():\n    import cadquery as cq\n    count = 10\n    pitch = 2.54\n    centres = [((count - 1) / 2 - i) * pitch for i in range(count)]\n    block = (cq.Workplane(\"XY\", origin=(0, 0, .4))\n             .box(pitch * count + .20, 2.50, 7.10, centered=(True, True, False))\n             .edges(\"|Z\").fillet(.065).edges(\">Z\").fillet(.035))\n    for i, x in enumerate(centres):\n        slot = (cq.Workplane(\"XY\", origin=(x, 0, .30))\n                .rect(.93, .95).extrude(7.35))\n        funnel = (cq.Workplane(\"XY\", origin=(x, 0, 7.05)).rect(.93, .95)\n                  .workplane(offset=.47).rect(1.87, 1.89).loft())\n        block = block.cut(slot).cut(funnel)\n        side = -1 if i % 2 == 0 else 1\n        foot = [(side*y, z) for y, z in [(.19, .82), (.19, .10), (.29, 0),\n                (2.15, 0), (2.15, .25), (.52, .25), (.44, .33), (.44, .82)]]\n        yield \"termination\", (cq.Workplane(\"YZ\", origin=(x-.30, 0, 0))\n                              .polyline(foot).close().extrude(.60).edges(\"|X\").fillet(.045).val())\n        for s in (-1, 1):\n            leaf = [(s*y, z) for y, z in [(.29, .76), (.29, 3.95), (.16, 5.88),\n                    (.33, 6.55), (.46, 6.51), (.31, 5.86), (.45, 3.95), (.45, .76)]]\n            yield \"termination\", (cq.Workplane(\"YZ\", origin=(x-.31, 0, 0))\n                                  .polyline(leaf).close().extrude(.62).edges(\"|X\").fillet(.035).val())\n        yield \"termination\", cq.Workplane(\"XY\").box(.12, .90, .48).translate((x+.36, 0, .89)).val()\n    yield \"coating\", block.val()\n",
+    "generator_sha256": "afed0d2fc5b13fde95119f2ac9a817080da18004e9976e3abb6302018a3fc468",
+    "adapter_sha256": "aed8e0393bedbdac5b323121cf17fe7002c9c6173fb83e8aac10f7964b09e09c"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "4eb4f06f13a2dd50330268e7e41431b1f725e1f0e8d097a1244327c620efdbca"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.8,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 25.599999999999998,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "3c46272bd061e5eb1338c18f024fcf296ec48f4f700a312ca703804d87a1fbf4",
+      "bytes": 164657
+    },
+    "preview.webp": {
+      "sha256": "f80f410eccc035a305b502fe5c8934fb63b5818925f5901af0b7b8041b19412a",
+      "bytes": 4266
+    }
+  }
+}

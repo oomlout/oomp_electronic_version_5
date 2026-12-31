@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_microcontroller_32_bit_arm_cortex_m4f_1024_kb_flash_bga_81_ambiq_ama3b1kk_kbr_b0",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "ambiq_ama3b1kk_kbr",
+    "represented_manufacturer": "Ambiq",
+    "represented_mpn": "AMA3B1KK-KBR-B0",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ambiq_ama3b1kk_kbr.py",
+      "sha256": "9a92bdb727137dbef578c154b9363d422ccbe23e5423287f9503252175f99d35",
+      "source_url": "https://cdn.sparkfun.com/assets/c/8/3/d/2/Apollo3-Blue-SoC-Datasheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.0,
+        5.0,
+        0.665
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "substrate",
+        "index",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_microcontroller_32_bit_arm_cortex_m4f_1024_kb_flash_bga_81_ambiq_ama3b1kk_kbr_b0/datsheet.pdf",
+        "sha256": "192cbf5fe39bd2c596e8139a0ee2822369b1df877cbbd6aa3e939ce8b5e5e118",
+        "document": "Ambiq DS-A3-1p2p0 Rev 1.2.0 from SparkFun Artemis. Figure 1 p. 49 BGA map, Table 1 pp. 51\u201367, operating conditions p. 804, Figure 106 pp. 830\u2013831, Table 1536 p. 941. B0 is the listed KBR order and a candidate for the revision-unspecified source.",
+        "page": 830,
+        "source_record": "config/zcode_part_details/electronic_ic_microcontroller_32_bit_arm_cortex_m4f_1024_kb_flash_bga_81_ambiq_ama3b1kk_kbr_b0/working.yaml",
+        "rule": "A1 dot per p. 830. B0 bottom text row starts F per p. 941. Remaining characters unknown. DigiKey graphic has an illustrative family legend. Omit text and lot data."
+      },
+      "appearance_status": "A1 dot per p. 830. B0 bottom text row starts F per p. 941. Remaining characters unknown. DigiKey graphic has an illustrative family legend. Omit text and lot data."
+    },
+    "appearance_status": "Nominal stack per pp. 830\u2013831. Green substrate and dark mould from listing illustration. Flattened balls, edge radius and dot size illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "substrate",
+      "index",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "e2b292dc37904bd3a0ddf0372733b8c1e95f4c3a2c94a615d5d1b00e0301cff6",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "1270aa84fda7adc558098b214f843decbfed5d6884d00ef95a3ad6e3dc3e4a6e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ambiq_ama3b1kk_kbr.py",
+    "sha256": "9a92bdb727137dbef578c154b9363d422ccbe23e5423287f9503252175f99d35",
+    "actual_bounds_mm": [
+      5.0,
+      5.0,
+      0.665
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "index": 1,
+      "substrate": 1,
+      "termination": 81
+    },
+    "triangle_count": 194954,
+    "source_header": "\"\"\"Apollo3 Blue BGA. Ambiq DS-A3-1p2p0 pp. 830\u2013831 nominal stack.\"\"\"\nPART = \"electronic_ic_microcontroller_32_bit_arm_cortex_m4f_1024_kb_flash_bga_81_ambiq_ama3b1kk_kbr_b0\"\nPACKAGE = \"ambiq_ama3b1kk_kbr\"\nPAGE = 830\nBOUNDS = [5., 5., .665]\nMATERIALS = {\"coating\": (\"plastic\", [.023, .023, .032], .53),\n             \"substrate\": (\"plastic\", [.012, .050, .033], .40),\n             \"index\": (\"plastic\", [.34, .34, .33], .59),\n             \"termination\": (\"metal\", [.71, .70, .68], .33)}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = cq.Workplane(\"XY\", origin=(0, 0, .515)).box(5., 5., .30).edges(\">Z\").fillet(.026)\n    dot = cq.Workplane(\"XY\", origin=(-2.2, 2.2, .663)).circle(.105).extrude(.002)\n    yield \"coating\", body.cut(dot).val()\n    yield \"index\", dot.val()\n    yield \"substrate\", cq.Workplane(\"XY\", origin=(0, 0, .26)).box(5., 5., .21).val()\n    # Short conical bands keep all 81 solder balls inexpensive to tessellate.\n    profile = [(0., 0.), (.052, 0.), (.096, .026), (.120, .064),\n               (.125, .100), (.113, .155), (0., .155)]\n    ball = cq.Workplane(\"XZ\").polyline(profile).close().revolve().val()\n    for row in range(9):\n        for col in range(9):\n            yield \"termination\", ball.translate(((col-4)*.5, (4-row)*.5, 0.))\n",
+    "generator_sha256": "9a92bdb727137dbef578c154b9363d422ccbe23e5423287f9503252175f99d35",
+    "adapter_sha256": "e0003998cd6f499cd215ced89b3071be8ee9fe73eaa714e303446d775bdb2738"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "192cbf5fe39bd2c596e8139a0ee2822369b1df877cbbd6aa3e939ce8b5e5e118"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.04,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.05,
+            0.033
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.52
+      },
+      "index": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.34,
+            0.34,
+            0.33
+          ]
+        },
+        "alpha": 0.59,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "index",
+      "substrate",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "cb6b86c70dfddb4bb5f5c12773d3be6539f116335e1b7d1c7843e992072e08bf",
+      "bytes": 140545
+    },
+    "preview.webp": {
+      "sha256": "c96570ce7a8199c3cca559f2759386971b54463a550f8f4944d77461e2c3c012",
+      "bytes": 3586
+    }
+  }
+}

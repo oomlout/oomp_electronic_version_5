@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_usb_a_surface_mount_4_pin_right_angle_gold_molex_480371000",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "molex_480371000",
+    "represented_manufacturer": "Molex",
+    "represented_mpn": "480371000",
+    "model": {
+      "relative_path": "kicad_agents/display_model_molex_480371000.py",
+      "sha256": "1f0f599a447e899712c40491ca61e7b02958c961be93efbff4707efb1ac8719b",
+      "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/480/48037/480371000_sd.pdf?inline",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        12.7,
+        21.28,
+        5.07
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "shell",
+        "housing",
+        "termination",
+        "mating"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_usb_a_surface_mount_4_pin_right_angle_gold_molex_480371000/datsheet.pdf",
+        "sha256": "01687565b2d2caea53ce65179bf93a92ce812753bd444ca02d306f79c210f4b7",
+        "document": "Molex SD-48037-002 E p. 1 tray 48037-1000. Use drawing slot centres 11.40 apart, two \u00d81.10 locators and four 1.20 \u00d7 2.00 signal lands. Shell copper allowance estimated from figure. See queue/601_1100/evidence/834.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_usb_a_surface_mount_4_pin_right_angle_gold_molex_480371000/working.yaml",
+        "rule": "Bright metal shell with lock openings, folded seam and black insert. No fixed legend visible on drawing or distributor photo."
+      },
+      "appearance_status": "Bright metal shell with lock openings, folded seam and black insert. No fixed legend visible on drawing or distributor photo."
+    },
+    "appearance_status": "Approximate formed shell, lock openings, contact relief, seam and stake shape. Stake depth estimated 2.0 below PCB. Display envelope not for clearance.",
+    "disable_bump_for": [
+      "shell",
+      "housing",
+      "termination",
+      "mating"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "dc723dfeb79933b0a21608192c57be650c217193a50cf8cd79af632ed7bcf398",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "cc2bbe5461dee20b53c273feaa71ddcb7fbbaa8e9cc7d06cda9cd16b8ec45a3e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_molex_480371000.py",
+    "sha256": "1f0f599a447e899712c40491ca61e7b02958c961be93efbff4707efb1ac8719b",
+    "actual_bounds_mm": [
+      12.7,
+      21.28,
+      5.07
+    ],
+    "source_face_colours": {
+      "housing": 4,
+      "shell": 1,
+      "mating": 4,
+      "termination": 4
+    },
+    "triangle_count": 3000,
+    "source_header": "\"\"\"Molex SD-48037-002 E. PCB plane Z 2.0. Plug points towards negative Y.\"\"\"\nPART = \"electronic_connector_usb_a_surface_mount_4_pin_right_angle_gold_molex_480371000\"\nPACKAGE = \"molex_480371000\"\nPAGE = 1\nBOUNDS = [12.70, 21.28, 5.07]\nMATERIALS = {\"shell\": (\"metal\", [.59, .56, .50], .33),\n             \"housing\": (\"plastic\", [.014, .014, .017], .39),\n             \"termination\": (\"metal\", [.67, .65, .62], .35),\n             \"mating\": (\"metal\", [.86, .54, .16], .24)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h)\n\n    shell = box(0, -10.4, 2.82, 12., 14.8, 4.5).edges(\"|Y\").fillet(.37)\n    bore = box(0, -10.4, 2.82, 11.46, 15., 3.96).edges(\"|Y\").fillet(.2)\n    shell = shell.cut(bore).cut(box(0, -10.4, 5., .045, 15., .5))\n    for s in (-1, 1):\n        shell = shell.cut(box(s*3.0, -11.6, 2.82, 2.9, 2.4, 5.))\n        shell = shell.union(box(s*5.86, -1., 3.88, .28, 4.04, 2.38))\n        shell = shell.union(box(s*6.06, -1.96, 2.43, .58, 2.04, .42))\n        shell = shell.union(box(s*5.81, 0, 1.48, .34, 2., 2.96).edges(\"|X and <Z\").fillet(.89))\n        yield \"housing\", cq.Workplane(\"XY\", origin=(2.25*s, 0, .8)).circle(.5).extrude(1.38).val()\n    yield \"shell\", shell.val()\n    yield \"housing\", box(0, -1., 3.525, 11.38, 4., 2.75).val()\n    yield \"housing\", box(0, -10.13, 3.85, 11.32, 14.26, 1.86).edges(\"<Y\").chamfer(.12).val()\n    for x in (-3.5, -1., 1., 3.5):\n        start = -16.98 if abs(x) > 2 else -16.01\n        yield \"mating\", box(x, (start-3.)/2, 2.84, 1.1, -3.-start, .16).val()\n        tail = (cq.Workplane(\"YZ\", origin=(x-.30, 0, 0)).polyline([\n            (.72, 2.43), (1.17, 2.43), (2.20, 2.), (3.48, 2.),\n            (3.48, 2.19), (2.24, 2.19), (1.21, 2.62), (.72, 2.62)])\n            .close().extrude(.60))\n        yield \"termination\", tail.val()\n",
+    "generator_sha256": "1f0f599a447e899712c40491ca61e7b02958c961be93efbff4707efb1ac8719b",
+    "adapter_sha256": "01b8ff489c37f7e6d50d9e4f8bf440988844d265e0b2fee498c2d05b26d93c9c"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "01687565b2d2caea53ce65179bf93a92ce812753bd444ca02d306f79c210f4b7"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.54,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "shell": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.59,
+            0.56,
+            0.5
+          ]
+        },
+        "roughness": 0.33,
+        "metallic": 1.0
+      },
+      "housing": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.014,
+            0.014,
+            0.017
+          ]
+        },
+        "alpha": 0.39,
+        "int_ior": 1.52
+      },
+      "mating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.86,
+            0.54,
+            0.16
+          ]
+        },
+        "roughness": 0.24,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 21.28,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "housing",
+      "shell",
+      "mating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "8055b9c19974c882638674b4913034d1ba72cd141943aedd8c5e282f98ddc700",
+      "bytes": 238842
+    },
+    "preview.webp": {
+      "sha256": "73bb23167cf7b6fa8ea162b0cfa1bdf00ef09e01f9b1ffbfb1a2d17e5391760d",
+      "bytes": 6204
+    }
+  }
+}

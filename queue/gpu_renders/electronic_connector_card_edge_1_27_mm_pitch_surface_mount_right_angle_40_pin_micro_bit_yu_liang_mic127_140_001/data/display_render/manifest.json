@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "mic127_140_001",
+    "represented_manufacturer": "Dong Guan Yu Liang Electronics",
+    "represented_mpn": "MIC127-140-001",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mic127_140.py",
+      "sha256": "c27b806f50bbcdd4381b466c9d2f5bf083931db320ed17cba70b9d0dd40f315a",
+      "source_url": "https://cdn.sparkfun.com/assets/7/b/3/2/4/DS-17253-microbit_Edge_Connector_-_SMD__Right_Angle__40-pin_.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        56.8,
+        12.2,
+        12.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001/datsheet.pdf",
+        "sha256": "56d450f1f22553233b16027ae334b0fc597478fd2131057ccf8a9304652a94e7",
+        "document": "Yu Liang C-YL-ED-01391 rev A sheets 1\u20132 via SparkFun PRT-17253. Black housing identifies -001. Dimensions and PCB pattern agree with both CONN-14679 sites. Purchase code mapping unconfirmed.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001/working.yaml",
+        "rule": "Drawing shows stylised logo. No stable part text visible in PRT-17253 photograph. Omit relief and text."
+      },
+      "appearance_status": "Drawing shows stylised logo. No stable part text visible in PRT-17253 photograph. Omit relief and text."
+    },
+    "appearance_status": "P. 1 front, side and plan plus sheet 2 views. Rounded upper edges, exposed upper contacts, two slotted metal latches. Internal spring curvature and ribs simplified.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "581d1856646c86201e202eac07e559ca6f757b3bd17888b9d9050cfad13c7c3c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "8b9199befc316963fb272aa9795b3c698d66c704b3db3b48bfc8ec449ae4bdea",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mic127_140.py",
+    "sha256": "c27b806f50bbcdd4381b466c9d2f5bf083931db320ed17cba70b9d0dd40f315a",
+    "actual_bounds_mm": [
+      56.8,
+      12.2,
+      12.2
+    ],
+    "source_face_colours": {
+      "ceramic": 5,
+      "termination": 42,
+      "pin_indicator": 40
+    },
+    "triangle_count": 35804,
+    "source_header": "\"\"\"C-YL-ED-01391 A, pages 1 and 2. Insert from +Y. Seating plane Z=0.\"\"\"\nPART = \"electronic_connector_card_edge_1_27_mm_pitch_surface_mount_right_angle_40_pin_micro_bit_yu_liang_mic127_140_001\"\nPACKAGE = \"mic127_140_001\"\nPAGE = 1\nBOUNDS = [56.8, 12.2, 12.2]\nMATERIALS = {\"ceramic\": (\"plastic\", [.026, .028, .032], .44),\n             \"termination\": (\"metal\", [.64, .64, .62], .29),\n             \"pin_indicator\": (\"metal\", [.83, .52, .19], .27)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\").box(w, d, h).translate((x, y, z))\n\n    body = block(0, -.3, 6.2, 56.8, 10.6, 8.).edges(\"|Y and >Z\").fillet(1.60)\n    body = body.cut(block(0, .65, 6.42, 51.8, 9.1, 1.76))\n    body = body.cut(block(0, -5.52, 9.73, 57, .45, 2.3))\n    for s in (-1, 1):\n        support = block(13*s, -.30, 1.1, 1.75, 10.6, 2.2)\n        peg = cq.Workplane(\"XY\").center(13*s, .70).circle(.75).extrude(-1.25)\n        yield \"ceramic\", support.union(peg.edges(\"<Z\").chamfer(.19)).val()\n        rail = block(27*s, -.30, 1.1, 2.8, 10.6, 2.2)\n        yield \"ceramic\", rail.cut(block(27*s, 2.36, 1., .38, 1.6, 3.)).val()\n        latch = block(27*s, 2.36, .1, .30, 1.50, 4.2)\n        latch = latch.cut(block(27*s, 2.36, -1., .55, .48, 1.02).edges(\"|X\").fillet(.225))\n        yield \"termination\", latch.val()\n    yield \"ceramic\", body.val()\n    for i in range(40):\n        x = (i - 19.5)*1.27\n        spring = [(-3.92, 7.45), (4.5, 7.45), (4.18, 7.04), (3.73, 6.95),\n                  (1.1, 7.19), (-3.92, 7.19)]\n        yield \"pin_indicator\", (cq.Workplane(\"YZ\", origin=(x-.25, 0, 0))\n                                .polyline(spring).close().extrude(.50).val())\n        foot = [(-7.2, 0), (-5.24, 0), (-5.24, 2.2), (-5.49, 2.2),\n                (-5.49, .25), (-7.2, .25)]\n        yield \"termination\", (cq.Workplane(\"YZ\", origin=(x-.25, 0, 0))\n                              .polyline(foot).close().extrude(.50).edges(\"|X\").fillet(.07).val())\n",
+    "generator_sha256": "c27b806f50bbcdd4381b466c9d2f5bf083931db320ed17cba70b9d0dd40f315a",
+    "adapter_sha256": "46321a9aa85d20548e19880e4af91ebb9b9e7d4d7f74ec3a20f21c74d402c845"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "56d450f1f22553233b16027ae334b0fc597478fd2131057ccf8a9304652a94e7"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.86,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 56.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "d32394e92fdfb30bdeab06a28a276aa31d4d721bfc40a10b453cff11d5cd6ddb",
+      "bytes": 189757
+    },
+    "preview.webp": {
+      "sha256": "8b12ee25967f6050e95d00b956573a62b6eb4bd51fb26166c29aece18fd160fd",
+      "bytes": 5366
+    }
+  }
+}

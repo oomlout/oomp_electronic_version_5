@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_5_mm_infrared_940nm_blue_gray_vishay_tsal6100",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "vishay_tsal6100",
+    "represented_manufacturer": "Vishay",
+    "represented_mpn": "TSAL6100",
+    "model": {
+      "relative_path": "kicad_agents/display_model_vishay_tsal6100.py",
+      "sha256": "35d0a21cdab0edb83a2c28ec46b28479e8f525999b373ff27aa8f0139197cdfa",
+      "source_url": "https://www.vishay.com/docs/81009/tsal6100.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.4,
+        5.8,
+        35.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "lens",
+        "termination",
+        "die"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_led_5_mm_infrared_940nm_blue_gray_vishay_tsal6100/datsheet.pdf",
+        "sha256": "1c7e0bce486ad4a1f9720f404bcf3c0fc44778bd3f225f001a437d82dbbc4a5b",
+        "document": "Vishay Semiconductors 81009 Rev 1.8 pp. 1, 2 and 4. TSAL6100 bulk T-1\u00be. Exclude TSAL6100UL.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_led_5_mm_infrared_940nm_blue_gray_vishay_tsal6100/working.yaml",
+        "rule": "No literal text on lens. Cathode identified by flange flat and lead at least 1 mm shorter."
+      },
+      "appearance_status": "No literal text on lens. Cathode identified by flange flat and lead at least 1 mm shorter."
+    },
+    "appearance_status": "Vishay p. 4 spherical R2.49 cap, blue-gray lens and full leads. Flat depth, die, frame and lead shoulders approximate. Shown unpowered.",
+    "disable_bump_for": [
+      "lens",
+      "termination",
+      "die"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "70f7a8e3b5322cc98138157dee8a468ae7bb21885d7006a2e5afbc45d08ff14c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b1e819e200809a457cf71a03f193c91963b28dd76e62d1ac0cdeb63612adf5c8",
+  "model": {
+    "relative_path": "kicad_agents/display_model_vishay_tsal6100.py",
+    "sha256": "35d0a21cdab0edb83a2c28ec46b28479e8f525999b373ff27aa8f0139197cdfa",
+    "actual_bounds_mm": [
+      5.4,
+      5.8,
+      35.2
+    ],
+    "source_face_colours": {
+      "lens": 1,
+      "termination": 4,
+      "die": 1
+    },
+    "triangle_count": 8875,
+    "source_header": "\"\"\"Vishay 81009 p. 4. TSAL6100 in bulk, full leads. Cathode left.\"\"\"\nPART = \"electronic_led_5_mm_infrared_940nm_blue_gray_vishay_tsal6100\"\nPACKAGE = \"vishay_tsal6100\"\nBOUNDS = [5.4, 5.8, 35.2]\nPAGE = 4\nMATERIALS = {\n    \"lens\": (\"lens\", [.042, .081, .157], .167),\n    \"termination\": (\"metal\", [.63, .637, .64], .29),\n    \"die\": (\"plastic\", [.064, .072, .122], .31),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    # Preserve cardinal points of the clipped flange during triangulation.\n    quarter = cq.Workplane(\"XY\", origin=(0, 0, 26.5)).circle(2.9).extrude(1.)\n    quarter = quarter.intersect(box(2., 2., 26., 4., 4., 2.)).val()\n    half = quarter.fuse(quarter.mirror(\"YZ\")).cut(box(-3., 0, 26., 1., 7., 2.).val())\n    rim = half.fuse(half.mirror(\"XZ\"))\n    barrel = cq.Workplane(\"XY\", origin=(0, 0, 27.5)).circle(2.5).extrude(5.21)\n    dome = cq.Solid.makeSphere(2.49, (0, 0, 32.71), (0, 0, 1), 0, 90)\n    yield \"lens\", rim.fuse(barrel.val(), dome)\n    for x, start in ((-1.27, 1.), (1.27, 0.)):\n        lead = box(x, 0, start, .5, .5, 30.5-start)\n        lead = lead.union(box(x, 0, 23., .6, .5, 1.15)).edges(\"|Z\").fillet(.022)\n        yield \"termination\", lead.val()\n    yield \"termination\", box(-.59, 0, 30.4, 1.88, .51, .3).val()\n    yield \"termination\", cq.Workplane(\"XY\", origin=(0, 0, 30.67)).circle(.57).extrude(.25).val()\n    yield \"die\", box(0, 0, 30.92, .43, .43, .08).val()\n",
+    "generator_sha256": "35d0a21cdab0edb83a2c28ec46b28479e8f525999b373ff27aa8f0139197cdfa",
+    "adapter_sha256": "ea8cc9acb843ccffad08b916c619f411bb84949fb95af2ca5f5cf8f9a1a03619"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "1c7e0bce486ad4a1f9720f404bcf3c0fc44778bd3f225f001a437d82dbbc4a5b"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 6.97,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.042,
+            0.081,
+            0.157
+          ]
+        },
+        "roughness": 0.167,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      },
+      "die": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.064,
+            0.072,
+            0.122
+          ]
+        },
+        "alpha": 0.31,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 35.2,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "lens",
+      "termination",
+      "die"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "7b3e92940f586dbc6995679f4d6c576d81b4afe28d061f2088bb078e5ab27733",
+      "bytes": 77177
+    },
+    "preview.webp": {
+      "sha256": "6a585996c4c1609dabdf24e19ebb3c4a6671314b0d3afe27ecce97ee8b994c13",
+      "bytes": 2062
+    }
+  }
+}

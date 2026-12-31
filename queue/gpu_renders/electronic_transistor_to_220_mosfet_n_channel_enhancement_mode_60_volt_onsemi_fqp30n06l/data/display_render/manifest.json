@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_60_volt_onsemi_fqp30n06l",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "transistor",
+    "package": "fqp30n06l",
+    "represented_manufacturer": "onsemi",
+    "represented_mpn": "FQP30N06L",
+    "model": {
+      "relative_path": "kicad_agents/display_model_fqp30n06l.py",
+      "sha256": "3233d0170778752145809c2ce16fa4835013f8ccfeaae8f1b96dd2ec9db50315",
+      "source_url": "https://www.onsemi.com/pdf/datasheet/fqp30n06l-d.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        10.0,
+        28.78,
+        4.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination",
+        "coating"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "FQP\n30N06L",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_60_volt_onsemi_fqp30n06l/datsheet.pdf",
+        "sha256": "1c0ed9c21a1d302c623bb493b8e0b1f25c33410997cec3d2641aa25307f048f4",
+        "document": "onsemi Fairchild FQP30N06L Rev. C1, PDF pp. 2\u20133, 8 Fig. 16. Front and back C243087 photos at queue/601_1100/evidence/685/.",
+        "page": 8,
+        "source_record": "config/zcode_part_details/electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_60_volt_onsemi_fqp30n06l/working.yaml",
+        "rule": "C243087 front photo shows FQP over 30N06L. Use these two lines only. Exclude production code and logo. Type and spacing illustrative."
+      },
+      "appearance_status": "C243087 front photo shows FQP over 30N06L. Use these two lines only. Exclude production code and logo. Type and spacing illustrative.",
+      "physical_aspect": true,
+      "maximum_width_mm": 6.25,
+      "maximum_height_mm": 3.25,
+      "offset_x_mm": -0.74,
+      "offset_y_mm": 1.94
+    },
+    "appearance_status": "Display flat with leads straight as for IRLB8721. Rebuild narrower tab, shouldered tips, mounting hole, case and lead geometry per Fig. 16. Omit ejector print and draft.",
+    "disable_bump_for": [
+      "termination",
+      "coating"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "96652bef6ce44890688bf952fbcec21f1c47da837b99bb740c543538e7edb4ea",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "8a9f9bb5fac32cd9ceb91ce346ba1cc06d38d6238b53d00c1a14205d616a8a11",
+  "model": {
+    "relative_path": "kicad_agents/display_model_fqp30n06l.py",
+    "sha256": "3233d0170778752145809c2ce16fa4835013f8ccfeaae8f1b96dd2ec9db50315",
+    "actual_bounds_mm": [
+      10.0,
+      28.78,
+      4.5
+    ],
+    "source_face_colours": {
+      "termination": 4,
+      "coating": 1
+    },
+    "triangle_count": 7792,
+    "source_header": "\"\"\"FQP30N06L Fig. 16. Straight part viewed face up, leads toward -Y.\"\"\"\nPART = \"electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_60_volt_onsemi_fqp30n06l\"\nPACKAGE = \"fqp30n06l\"\nPAGE = 8\nBOUNDS = [10., 28.78, 4.5]\nMARKING = dict(policy=\"verified_literal\", text=\"FQP\\n30N06L\", physical_aspect=True,\n               maximum_width_mm=6.25, maximum_height_mm=3.25,\n               offset_x_mm=-.74, offset_y_mm=1.94)\nINK = (\"plastic\", [.45, .4, .32], .46)\nMATERIALS = {\"termination\": (\"metal\", [.74, .72, .70], .30),\n             \"coating\": (\"plastic\", [.022, .021, .026], .40)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    tab = box(0, 6.54, 0, 9.90, 15.70, 1.30)\n    for s in (-1, 1):\n        tab = tab.cut(box(4.95 * s, 13.24, 0, 1.2, 3.3, 1.30))\n    hole = cq.Workplane(\"XY\", origin=(0, 11.59, 0)).circle(1.80).extrude(1.30)\n    yield \"termination\", tab.edges(\"|Z\").fillet(.07).cut(hole).val()\n    case = box(0, 3.29, 1.30, 10., 9.20, 3.20)\n    yield \"coating\", case.edges(\"|Z\").fillet(.25).edges(\">Z\").chamfer(.18).val()\n    for x in (-2.54, 0, 2.54):\n        shoulder = box(x, -2.54, 2.40, 1.52, 2.46, .525)\n        step = box(x, -4.04, 2.40, 1.27, .54, .525)\n        lead = box(x, -9.35, 2.40, .80, 10.08, .525).edges(\"|Z and <Y\").chamfer(.18)\n        yield \"termination\", shoulder.union(step).union(lead).edges(\"|Z\").fillet(.04).val()\n",
+    "generator_sha256": "3233d0170778752145809c2ce16fa4835013f8ccfeaae8f1b96dd2ec9db50315",
+    "adapter_sha256": "fade34734e6de2f1ee68ccf3c954b80854888b22cb780cf6580d79c9da89a358"
+  },
+  "marking": {
+    "text": "FQP\n30N06L",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "1c0ed9c21a1d302c623bb493b8e0b1f25c33410997cec3d2641aa25307f048f4"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.51,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.022,
+              0.021,
+              0.026
+            ]
+          },
+          "alpha": 0.4,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.4,
+              0.32
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 28.78,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5d9465c7bfd0b5c225037e8d576039c20a52838205e905380df5a9ecf45e88a7",
+      "bytes": 165725
+    },
+    "preview.webp": {
+      "sha256": "d912c6dd70fcef44b9c80013a45b9aca8fbdee4bf4b0f0615850dfdaab5d403b",
+      "bytes": 5188
+    }
+  }
+}

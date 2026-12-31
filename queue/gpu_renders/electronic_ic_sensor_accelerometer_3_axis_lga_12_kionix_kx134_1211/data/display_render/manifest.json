@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_accelerometer_3_axis_lga_12_kionix_kx134_1211",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "kx134_lga12",
+    "represented_manufacturer": "Kionix",
+    "represented_mpn": "KX134-1211",
+    "model": {
+      "relative_path": "kicad_agents/display_model_kx134.py",
+      "sha256": "b3375bc5a07f4712d235c37bb1ef3078cfffc924deb609ee4e627df51f0182a3",
+      "source_url": "https://cdn.sparkfun.com/assets/4/2/3/2/f/kx134-1211-e_SEN-17589.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2,
+        2,
+        0.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "34",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_accelerometer_3_axis_lga_12_kionix_kx134_1211/datsheet.pdf",
+        "sha256": "0a339a13a5e575a4855fd20313f05e67ec956214cd8c0be65d37eba81e704e24",
+        "document": "KX134-1211 rev 4.0, pp. 6, 12\u201314. SparkFun SEN-17589, IC-15486.",
+        "page": 13,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_accelerometer_3_axis_lga_12_kionix_kx134_1211/working.yaml",
+        "rule": "SparkFun reference.jpg with 134 jumper bridged shows 34 next to dot. Rotate text clockwise for upper-left dot. Omit upper trace line. Observed sample only."
+      },
+      "appearance_status": "SparkFun reference.jpg with 134 jumper bridged shows 34 next to dot. Rotate text clockwise for upper-left dot. Omit upper trace line. Observed sample only.",
+      "physical_aspect": true,
+      "maximum_width_mm": 0.86,
+      "maximum_height_mm": 0.54,
+      "rotation_degrees": 270,
+      "offset_x_mm": -0.4,
+      "offset_y_mm": -0.18
+    },
+    "appearance_status": "Parametric p. 13, underside lands and dot. Edge radius, finish and thickness of metallization estimated.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1daba2fad394d2f1e73d05ff293433eb227318f3354e9041998489aac42c5ba8",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "6dc1042bfd0e44aff9905456aca305516ee4bd1c48c071e29de7a314fd83c036",
+  "model": {
+    "relative_path": "kicad_agents/display_model_kx134.py",
+    "sha256": "b3375bc5a07f4712d235c37bb1ef3078cfffc924deb609ee4e627df51f0182a3",
+    "actual_bounds_mm": [
+      2.0,
+      2.0,
+      0.9
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "pin_indicator": 1,
+      "termination": 13
+    },
+    "triangle_count": 12400,
+    "source_header": "\"\"\"KX134-1211 rev 4.0 p. 13, top face from SparkFun 134 jumper example.\"\"\"\nPART = \"electronic_ic_sensor_accelerometer_3_axis_lga_12_kionix_kx134_1211\"\nPACKAGE = \"kx134_lga12\"\nBOUNDS = [2, 2, .9]\nPAGE = 13\nMARKING = dict(policy=\"verified_literal\", text=\"34\", physical_aspect=True,\n               maximum_width_mm=.86, maximum_height_mm=.54, rotation_degrees=270,\n               offset_x_mm=-.40, offset_y_mm=-.18)\nINK = (\"plastic\", [.39, .36, .30], .55)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.035, .031, .039], .54),\n    \"termination\": (\"metal\", [.74, .55, .21], .27),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(x, y, w, h):\n        return cq.Workplane(\"XY\", origin=(x, y, .01)).box(w, h, .02).val()\n\n    body = cq.Workplane(\"XY\", origin=(0, 0, .02)).box(2, 2, .879, centered=(True, True, False))\n    yield \"coating\", body.edges().fillet(.022).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-.49, .49, .899)).circle(.15).extrude(.001).val()\n    for side in (-.7625, .7625):\n        for pos in (-.75, -.25, .25, .75):\n            yield \"termination\", block(side, pos, .275, .25)\n        for pos in (-.25, .25):\n            yield \"termination\", block(pos, side, .25, .275)\n    yield \"termination\", cq.Workplane(\"XY\").polyline([(-.4,.4),(-.225,.4),(-.4,.225)]).close().extrude(.02).val()\n",
+    "generator_sha256": "b3375bc5a07f4712d235c37bb1ef3078cfffc924deb609ee4e627df51f0182a3",
+    "adapter_sha256": "679d989e6bdf0282aee8c47f7bb31073e7e391d1a606825fb29f8a91f97c313d"
+  },
+  "marking": {
+    "text": "34",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "0a339a13a5e575a4855fd20313f05e67ec956214cd8c0be65d37eba81e704e24"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.55,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.035,
+              0.031,
+              0.039
+            ]
+          },
+          "alpha": 0.54,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.39,
+              0.36,
+              0.3
+            ]
+          },
+          "alpha": 0.55,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "cd8d0ea1eaf3590a4e179c0c6fff09268657e6549397481043d89984acfe5fc7",
+      "bytes": 181238
+    },
+    "preview.webp": {
+      "sha256": "bfc23f5375f39ee69f3a6deea8a0ee1f608d8652ea4b22550f61307810e7b065",
+      "bytes": 4904
+    }
+  }
+}

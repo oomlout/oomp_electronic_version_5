@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_xlr_3_pin_male_right_angle_neutrik_nc3maah_1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "neutrik_nc3maah_1",
+    "represented_manufacturer": "Neutrik",
+    "represented_mpn": "NC3MAAH-1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_neutrik_nc3maah_1.py",
+      "sha256": "842280f55b005ddb8c601db541b4edac7ba09db19abba340cfb008271938a6bd",
+      "source_url": "https://www.neutrik.com/media/8343/download/nc3maah-1-3.pdf?v=1",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        25.3,
+        21.2,
+        28.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "shell",
+        "pin",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_xlr_3_pin_male_right_angle_neutrik_nc3maah_1/datsheet.pdf",
+        "sha256": "5fa0fb1bdca9bf43a50cf7039ca8814597034e1b32e7141d592bf12943488dfe",
+        "document": "Neutrik ST-NC3MAAH-1 index B, page 1. Manufacturer specifies pin 1 bonded directly to the mating shell and front panel. Use the component side view for the PCB.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_xlr_3_pin_male_right_angle_neutrik_nc3maah_1/working.yaml",
+        "rule": "NEUTRIK and contact numbers in relief per face view. Plain type approximation, round logo omitted."
+      },
+      "appearance_status": "NEUTRIK and contact numbers in relief per face view. Plain type approximation, round logo omitted."
+    },
+    "appearance_status": "Black barrel and gold coloured pins per product photo, facing \u2212Y. Pin tips, bore, flange transitions, retention spring, solder tails and peg lengths approximated for display.",
+    "disable_bump_for": [
+      "shell",
+      "pin",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "ec4fbebe710ad728d2994b5127d4143a0c18bacbc1bdb76f4cc2c4ab2d3f8c14",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "d4cc8b47ef5f0bbfafa49a41999b1e372326caa3ad3d307e0730f521159bb9fe",
+  "model": {
+    "relative_path": "kicad_agents/display_model_neutrik_nc3maah_1.py",
+    "sha256": "842280f55b005ddb8c601db541b4edac7ba09db19abba340cfb008271938a6bd",
+    "actual_bounds_mm": [
+      25.29940309146297,
+      21.2,
+      28.799695882612113
+    ],
+    "source_face_colours": {
+      "shell": 18,
+      "termination": 7,
+      "pin": 3
+    },
+    "triangle_count": 70723,
+    "source_header": "\"\"\"Neutrik ST-NC3MAAH-1 B. Display only. PCB at Z 3.5, panel rear at Y 0.\"\"\"\nPART = \"electronic_connector_xlr_3_pin_male_right_angle_neutrik_nc3maah_1\"\nPACKAGE = \"neutrik_nc3maah_1\"\nPAGE = 1\nBOUNDS = [25.3, 21.2, 28.8]\nMATERIALS = {\n    \"shell\": (\"plastic\", [.016, .017, .020], .34),\n    \"pin\": (\"metal\", [.84, .54, .16], .24),\n    \"termination\": (\"metal\", [.72, .70, .64], .26),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h)\n\n    def barrel(x, z, y, end, radius):\n        return cq.Workplane(\"XZ\", origin=(x, end, z)).circle(radius).extrude(end-y)\n\n    rim = barrel(0, 16., -2.7, 11.8, 10.95).cut(barrel(0, 16., -3, 10, 8.04))\n    rim = rim.cut(box(0, 3.4, 24., 4.6, 13, 1.15)).edges(\"<Y\").fillet(.15)\n    yield \"shell\", rim.val()\n    for s, r in ((-1, 2.9), (1, 2.6)):\n        x, z = 9.9*s, 16.-9.9*s\n        boss = barrel(x, z, 0, 6., r)\n        bridge = box(8.25*s, 3., 16.-8.25*s, 5.05, 6., 5.05)\n        ear = boss.union(bridge).cut(barrel(0, 16., -1, 7., 10.95))\n        yield \"shell\", ear.cut(barrel(x, z, -1, 7., 1.42)).val()\n    yield \"shell\", barrel(0, 16., 11.8, 16.2, 7.3).val()\n    yield \"termination\", box(-.6, 3.8, 8.38, 1.8, 12., .42).val()\n    for x, z in ((-4, 16.), (4, 16.), (0, 12.)):\n        yield \"pin\", barrel(x, z, -1.9, 10., 1.17).edges(\"<Y\").fillet(1.08).val()\n        yield \"termination\", barrel(x, z, 16.2, 18.5, .72).val()\n        yield \"termination\", box(x*.9525, 17.78, z/2, .74 if x == 0 else 1.13,\n                                 .6, z).edges(\"<Z\").chamfer(.14).val()\n    for x, z, word, size in ((0, 18.8, \"NEUTRIK\", 1.56), (-4, 13.68, \"1\", 1.78),\n                             (4, 13.68, \"2\", 1.78), (0, 15., \"3\", 1.78)):\n        plane = cq.Workplane(\"XZ\", origin=(x, 10., z))\n        for glyph in plane.text(word, size, .1, font=\"Arial\", kind=\"bold\", combine=False).val().Solids():\n            yield \"shell\", glyph\n    for x, y in ((3.81, 3.81), (-3.81, 8.89)):\n        support = box(x, y, 5.65, 4.5, 5., 4.3).cut(barrel(0, 16., 0, 12., 10.95))\n        yield \"shell\", support.val()\n        yield \"shell\", cq.Workplane(\"XY\", origin=(x, y, .4)).circle(.74).extrude(3.1).edges(\"<Z\").chamfer(.15).val()\n",
+    "generator_sha256": "842280f55b005ddb8c601db541b4edac7ba09db19abba340cfb008271938a6bd",
+    "adapter_sha256": "22770a60a69bcede5080d9652b5819555f2436c9d745759c1210df56dda53519"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5fa0fb1bdca9bf43a50cf7039ca8814597034e1b32e7141d592bf12943488dfe"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "shell": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.016,
+            0.017,
+            0.02
+          ]
+        },
+        "alpha": 0.34,
+        "int_ior": 1.52
+      },
+      "pin": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.84,
+            0.54,
+            0.16
+          ]
+        },
+        "roughness": 0.24,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 28.799695882612113,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "shell",
+      "termination",
+      "pin"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "02fb9ffb3902c5729ea8af9cf26ec11eb0b16dc07b719f7576aecbdd57c06f80",
+      "bytes": 218821
+    },
+    "preview.webp": {
+      "sha256": "8e9ba091d918016a2cfdc7615889bf4b1325e7f78c29dda7705580e1ce9f6a32",
+      "bytes": 5452
+    }
+  }
+}

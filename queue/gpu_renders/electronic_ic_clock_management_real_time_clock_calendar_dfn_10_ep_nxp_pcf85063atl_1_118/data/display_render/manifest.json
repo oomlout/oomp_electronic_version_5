@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_clock_management_real_time_clock_calendar_dfn_10_ep_nxp_pcf85063atl_1_118",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "pcf85063atl",
+    "represented_manufacturer": "NXP",
+    "represented_mpn": "PCF85063ATL/1,118",
+    "model": {
+      "relative_path": "kicad_agents/display_model_pcf85063atl.py",
+      "sha256": "e481426d3cf25d15bdc1afcdf66797ff068a2afeffd5d8739d618b9d520f6675",
+      "source_url": "https://www.nxp.com.cn/docs/en/data-sheet/PCF85063A.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.6,
+        2.6,
+        0.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "063A",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_clock_management_real_time_clock_calendar_dfn_10_ep_nxp_pcf85063atl_1_118/datsheet.pdf",
+        "sha256": "c1caa777a329021d764cb3d5db73434544267434ca6d05209f00c02d8f16e0ae",
+        "document": "NXP PCF85063A rev 7.3 pp. 1\u20135, 35, 44, 49. SparkFun exact MPN and LCSC C404360 listing and photos. Exposed pad must be isolated per p. 5 note 2.",
+        "page": 44,
+        "source_record": "config/zcode_part_details/electronic_ic_clock_management_real_time_clock_calendar_dfn_10_ep_nxp_pcf85063atl_1_118/working.yaml",
+        "rule": "063A per p. 2 and C404360. Ignore trace lines. Rotate photo lettering clockwise to put pin 1 at upper left."
+      },
+      "appearance_status": "063A per p. 2 and C404360. Ignore trace lines. Rotate photo lettering clockwise to put pin 1 at upper left.",
+      "maximum_width_mm": 1.36,
+      "maximum_height_mm": 0.39,
+      "rotation_degrees": 270,
+      "offset_x_mm": 0.56
+    },
+    "appearance_status": "Display from p. 44 and front and back photos. Height at maximum. Index dot, type and edge radii approximate.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "85835c994e066518c32110bda4301604f27eccea9aba1a493c7a7e559a7f18f0",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "6445348b27fd742506ba8f9b707e6ac49e3dd40da79866df501ca9d5e9c2bd4d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_pcf85063atl.py",
+    "sha256": "e481426d3cf25d15bdc1afcdf66797ff068a2afeffd5d8739d618b9d520f6675",
+    "actual_bounds_mm": [
+      2.6,
+      2.6,
+      0.5
+    ],
+    "source_face_colours": {
+      "termination": 11,
+      "coating": 1
+    },
+    "triangle_count": 8304,
+    "source_header": "\"\"\"NXP SOT1197-1. Fig. 33 rotated into the pin diagram frame of fig. 3.\"\"\"\nPART = \"electronic_ic_clock_management_real_time_clock_calendar_dfn_10_ep_nxp_pcf85063atl_1_118\"\nPACKAGE = \"pcf85063atl\"\nPAGE = 44\nBOUNDS = [2.60, 2.60, .50]\nMARKING = dict(policy=\"verified_literal\", text=\"063A\", maximum_width_mm=1.36,\n               maximum_height_mm=.39, rotation_degrees=270, offset_x_mm=.56)\nINK = (\"plastic\", [.45, .42, .40], .53)\nMATERIALS = {\"coating\": (\"plastic\", [.029, .027, .033], .54),\n             \"termination\": (\"metal\", [.74, .72, .70], .32)}\n\n\ndef solids():\n    import cadquery as cq\n\n    resin = (cq.Workplane(\"XY\", origin=(0, 0, .02))\n             .box(2.6, 2.6, .48, centered=(True, True, False))\n             .edges(\"|Z\").fillet(.04).edges(\">Z\").fillet(.035))\n    resin = resin.cut(cq.Workplane(\"XY\", origin=(-.86, .86, .482)).circle(.119).extrude(.04))\n    pad = (cq.Workplane(\"XY\").polyline([(-.625, .89), (-.44, 1.075), (.625, 1.075),\n                                         (.625, -1.075), (-.625, -1.075)]).close().extrude(.127))\n    yield \"termination\", pad.val()\n    resin = resin.cut(pad)\n    for x in (-1.125, 1.125):\n        for n in range(-2, 3):\n            lead = (cq.Workplane(\"XY\", origin=(x, n*.50, 0))\n                    .box(.35, .25, .127, centered=(True, True, False)))\n            resin = resin.cut(lead)\n            yield \"termination\", lead.val()\n    yield \"coating\", resin.val()\n",
+    "generator_sha256": "e481426d3cf25d15bdc1afcdf66797ff068a2afeffd5d8739d618b9d520f6675",
+    "adapter_sha256": "74493b5879c1a78b2acc8b3768d24bde68b9308968088390cd4c2d7457c0a196"
+  },
+  "marking": {
+    "text": "063A",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c1caa777a329021d764cb3d5db73434544267434ca6d05209f00c02d8f16e0ae"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.59,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.029,
+              0.027,
+              0.033
+            ]
+          },
+          "alpha": 0.54,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.42,
+              0.4
+            ]
+          },
+          "alpha": 0.53,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 2.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "101a7b40dd150a56bb525761956e50ab21649f0b445de9c7c56a5771965824cb",
+      "bytes": 157344
+    },
+    "preview.webp": {
+      "sha256": "84fd7d988201b18c2f28cbbe07190851db685fc64595cf452a59254a9e123e53",
+      "bytes": 4890
+    }
+  }
+}

@@ -55,6 +55,21 @@ If setup fails, check the first pip error and internet access, then rerun.
 If imports still fail, close the worker and rename only the relevant
 environment folder above before retrying. Keep all results and logs.
 
+### GPU rendering in the checkout
+
+The six-part launcher now uses the same GPU preference as the catalogue.
+Preflight prints the studio device and Mitsuba variant. The default
+`auto_cuda` prefers NVIDIA CUDA and falls back to CPU if unavailable.
+Set `$env:OOMP_RENDER_BACKEND = 'cuda'` in PowerShell to require CUDA for
+studio renders, or use `'scalar'` for CPU. Blender selects OptiX or CUDA
+for the measuring mat when available unless scalar mode is requested.
+The 50% CPU cap stays in effect.
+
+Check `render.variant` in each studio `manifest.json` for the actual device
+(`cuda_ad_rgb` means GPU). The item log records Blender's GPU selection.
+Rerunning reuses validated images, including ones previously rendered on CPU.
+The original portable ZIP retains its older CPU-only launcher.
+
 ## Portable six-part snapshot
 
 This snapshot renders six individually prepared, hash-pinned candidate recipes.

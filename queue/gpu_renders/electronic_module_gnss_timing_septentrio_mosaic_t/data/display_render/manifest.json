@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_gnss_timing_septentrio_mosaic_t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "mosaic_t",
+    "represented_manufacturer": "Septentrio",
+    "represented_mpn": "mosaic-T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mosaic_t.py",
+      "sha256": "6b0a53d49449e999d9583c6cccb03428dd4c39a21972e8ddbeb10128d871ff35",
+      "source_url": "https://docs.sparkfun.com/SparkFun_GNSS_mosaic-T/assets/component_documentation/mosaic_hardware_manual_v1.11.0.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        31.0,
+        31.0,
+        4.17
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "pcb",
+        "termination",
+        "can",
+        "coating"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "mosaic-T",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_gnss_timing_septentrio_mosaic_t/datsheet.pdf",
+        "sha256": "8f3b832d839e91710bcd5de38f94a404093c87893b2fb8a0e18b60bcbd0b6556",
+        "document": "mosaic Hardware Manual v1.11.0 pp. 10\u201330, 42\u201343, 71 via SparkFun GPS-28731. Product designation shown on module. Board link is for the breakout. Confirm numeric SKU and licensing with Septentrio.",
+        "page": 11,
+        "source_record": "config/zcode_part_details/electronic_module_gnss_timing_septentrio_mosaic_t/working.yaml",
+        "rule": "Fixed mosaic-T low on white label with hole upper right per SparkFun GPS-28731 front photo. Omit DataMatrix, serial, logo and revision."
+      },
+      "appearance_status": "Fixed mosaic-T low on white label with hole upper right per SparkFun GPS-28731 front photo. Omit DataMatrix, serial, logo and revision.",
+      "physical_aspect": true,
+      "maximum_width_mm": 14.3,
+      "maximum_height_mm": 2.25,
+      "offset_x_mm": -1.0,
+      "offset_y_mm": -8.4
+    },
+    "appearance_status": "Manual p. 11. Shield edge detail, hole diameter, fillet and white sticker estimated from photo within nominal envelope.",
+    "disable_bump_for": [
+      "pcb",
+      "termination",
+      "can",
+      "coating"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "f07a5ec3720422a1ea4102caecfd9b81e6adf320f388b2e4d3d073953532cb26",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c5dec67ea70d0601111eb4b32f7a5ce6e7f2d893f009ebe3ade3a9272b547f7e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mosaic_t.py",
+    "sha256": "6b0a53d49449e999d9583c6cccb03428dd4c39a21972e8ddbeb10128d871ff35",
+    "actual_bounds_mm": [
+      31.0,
+      31.0,
+      4.17
+    ],
+    "source_face_colours": {
+      "pcb": 1,
+      "termination": 239,
+      "can": 1,
+      "coating": 1
+    },
+    "triangle_count": 128788,
+    "source_header": "\"\"\"Septentrio mosaic-T mechanical view, hardware manual pp. 11, 14.\"\"\"\nPART = \"electronic_module_gnss_timing_septentrio_mosaic_t\"\nPACKAGE = \"mosaic_t\"\nPAGE = 11\nBOUNDS = [31., 31., 4.17]\nMARKING = dict(policy=\"verified_literal\", text=\"mosaic-T\", physical_aspect=True,\n               maximum_width_mm=14.3, maximum_height_mm=2.25,\n               offset_x_mm=-1., offset_y_mm=-8.4)\nINK = (\"plastic\", [.014, .013, .016], .5)\nMATERIALS = {\n    \"pcb\": (\"plastic\", [.012, .135, .067], .43),\n    \"termination\": (\"metal\", [.93, .63, .24], .32),\n    \"can\": (\"metal\", [.63, .62, .60], .29),\n    \"coating\": (\"plastic\", [.91, .90, .87], .54),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def square(z, w, h, radius):\n        return (cq.Workplane(\"XY\", origin=(0, 0, z)).box(w, w, h, centered=(True, True, False))\n                .edges(\"|Z\").fillet(radius))\n\n    yield \"pcb\", square(.032, 31, .928, .12).val()\n    for i in range(-11, 12):\n        for j in range(-11, 12):\n            if max(abs(i), abs(j)) >= 9 and (i, j) != (11, 11):\n                pos = (1.27*i, 1.27*j, 0)\n                yield \"termination\", cq.Workplane(\"XY\", origin=pos).circle(.30).extrude(.032).val()\n    can = square(.96, 30.4, 3.16, .38).edges(\">Z\").fillet(.23)\n    vent = cq.Workplane(\"XY\", origin=(13.87, 13.87, .94)).circle(.51).extrude(3.3)\n    yield \"can\", can.cut(vent).val()\n    label = cq.Workplane(\"XY\", origin=(0, 0, 4.12)).box(22.3, 21.8, .05, centered=(True, True, False))\n    yield \"coating\", label.edges(\"|Z\").fillet(.76).val()\n",
+    "generator_sha256": "6b0a53d49449e999d9583c6cccb03428dd4c39a21972e8ddbeb10128d871ff35",
+    "adapter_sha256": "a7252e696f76b35f67cc091b9452cce948acdd6c9660c5922eaad301c3f643f5"
+  },
+  "marking": {
+    "text": "mosaic-T",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "8f3b832d839e91710bcd5de38f94a404093c87893b2fb8a0e18b60bcbd0b6556"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.83,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.91,
+              0.9,
+              0.87
+            ]
+          },
+          "alpha": 0.54,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.014,
+              0.013,
+              0.016
+            ]
+          },
+          "alpha": 0.5,
+          "int_ior": 1.52
+        }
+      },
+      "pcb": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.135,
+            0.067
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "can": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.63,
+            0.62,
+            0.6
+          ]
+        },
+        "roughness": 0.29,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 31.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "pcb",
+      "termination",
+      "can",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e9d2a736007fd011ef5795b252ca02c73a897bc53b809c47351279c240270fab",
+      "bytes": 170183
+    },
+    "preview.webp": {
+      "sha256": "3ad682f511b898acb681e93406f56d4937d9e93fe326c1a6606f0f8e8171054b",
+      "bytes": 6424
+    }
+  }
+}

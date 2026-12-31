@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_6_pin_male_right_angle_sparkfun_prt_09015",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "prt_09015",
+    "represented_manufacturer": "SparkFun",
+    "represented_mpn": "PRT-09015",
+    "model": {
+      "relative_path": "kicad_agents/display_model_prt_09015.py",
+      "sha256": "590b7c76ae8d0937e7104712ee17cbbd620da9492aac3cb843f9dc7216de24f0",
+      "source_url": "https://cdn.sparkfun.com/assets/8/e/3/1/4/11029.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        15.24,
+        13.2,
+        4.66
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_6_pin_male_right_angle_sparkfun_prt_09015/datsheet.pdf",
+        "sha256": "37088ca20358ebf9f9df11793ab24bb1fae35dda898379226bc3880ea46aa71b",
+        "document": "SparkFun PRT-09015 links 4UCON drawing 11029 A0 p1. See queue/601_1100/evidence/783 for three views. SMT land rectangle size from SparkFun 1X06-SMD_RA_MALE. Verify original board drill clearance.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_6_pin_male_right_angle_sparkfun_prt_09015/working.yaml",
+        "rule": "SparkFun 09015-02, -03 and -04 show no fixed text or pin indicator. PCB dot identifies pin 1."
+      },
+      "appearance_status": "SparkFun 09015-02, -03 and -04 show no fixed text or pin indicator. PCB dot identifies pin 1."
+    },
+    "appearance_status": "P1 and ruler photo 09015-02. Black segmented body and gold-coloured square posts. Finish unspecified. Groove profile, lead bends and peg ends approximate.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a70c21d1e3f29d1eef48f51b946a138c37163b5ce300e5bd8e2b3d25f1b85180",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "676a9ebef509a3d10d618ee2ad27f179aa702e4f87904035f6424438d194aa7c",
+  "model": {
+    "relative_path": "kicad_agents/display_model_prt_09015.py",
+    "sha256": "590b7c76ae8d0937e7104712ee17cbbd620da9492aac3cb843f9dc7216de24f0",
+    "actual_bounds_mm": [
+      15.239999999999998,
+      13.2,
+      4.66
+    ],
+    "source_face_colours": {
+      "coating": 8,
+      "termination": 6
+    },
+    "triangle_count": 22168,
+    "source_header": "\"\"\"PRT-09015. Six contacts from 4UCON 11029 A0, PCB top Z=0.\"\"\"\nPART = \"electronic_connector_header_2_54_mm_pitch_surface_mount_single_row_6_pin_male_right_angle_sparkfun_prt_09015\"\nPACKAGE = \"prt_09015\"\nBOUNDS = [15.24, 13.20, 4.66]\nPAGE = 1\nMATERIALS = {\"coating\": (\"plastic\", [.012, .012, .017], .43),\n             \"termination\": (\"metal\", [.86, .61, .26], .24)}\n\n\ndef solids():\n    import cadquery as cq\n\n    for x in (-5.08, 5.08):\n        post = cq.Workplane(\"XY\", origin=(x, 0, -1.2)).circle(.675).extrude(1.2)\n        yield \"coating\", post.edges(\"<Z\").fillet(.19).val()\n    for x in (-6.35, -3.81, -1.27, 1.27, 3.81, 6.35):\n        body = cq.Workplane(\"XY\").box(2.54, 2.5, 3.46).translate((x, 0, 1.73))\n        yield \"coating\", body.edges(\"|Y\").chamfer(.39).edges(\"|X\").fillet(.042).val()\n        # Lead section in the YZ plane, comprising the post, bend and SMT foot.\n        lead = (cq.Workplane(\"YZ\", origin=(x - .32, 0, 0)).moveTo(-7.25, 1.41)\n                .lineTo(1.63, 1.41).threePointArc((1.78, 1.39), (1.90, 1.33))\n                .lineTo(3.74, .13).threePointArc((3.98, .025), (4.15, 0))\n                .lineTo(5.95, 0).lineTo(5.95, .64).lineTo(4.19, .64)\n                .threePointArc((4.08, .65), (3.99, .69)).lineTo(2.17, 1.90)\n                .threePointArc((1.91, 2.02), (1.65, 2.05))\n                .lineTo(-7.25, 2.05).close().extrude(.64))\n        yield \"termination\", lead.faces(\"<Y or >Y\").edges().chamfer(.18).val()\n",
+    "generator_sha256": "590b7c76ae8d0937e7104712ee17cbbd620da9492aac3cb843f9dc7216de24f0",
+    "adapter_sha256": "0b0ca56e077066eacbacf7e4b85d7881e1e9a9bb394ff8cb45a6cec2c1af680d"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "37088ca20358ebf9f9df11793ab24bb1fae35dda898379226bc3880ea46aa71b"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.92,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 15.239999999999998,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "ead6619dd68739b80cb48527ee64c93d2848e2bfb46d1b00648019dc295a575a",
+      "bytes": 212181
+    },
+    "preview.webp": {
+      "sha256": "9496a916198ec12e4255cf8ac8899b2336e35a5d08afe9e12ffe78b7482d536d",
+      "bytes": 6822
+    }
+  }
+}

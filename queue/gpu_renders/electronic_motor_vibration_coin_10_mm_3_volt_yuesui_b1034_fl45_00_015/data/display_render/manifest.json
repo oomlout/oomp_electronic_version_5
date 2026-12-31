@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_motor_vibration_coin_10_mm_3_volt_yuesui_b1034_fl45_00_015",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "motor",
+    "package": "b1034_fl45_00_015",
+    "represented_manufacturer": "Zhejiang Yuesui Electron",
+    "represented_mpn": "B1034.FL45-00-015",
+    "model": {
+      "relative_path": "kicad_agents/display_model_b1034_fl45_00_015.py",
+      "sha256": "ab036bb46153fea0fb4c4e2ea59047d1aad4696a4a8ee8afd2142376cfae960d",
+      "source_url": "https://cdn.sparkfun.com/datasheets/Robotics/B1034.FL45-00-015.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        23.28,
+        30.35124,
+        3.55
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "can",
+        "termination",
+        "sticker",
+        "boot",
+        "red",
+        "blue"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_motor_vibration_coin_10_mm_3_volt_yuesui_b1034_fl45_00_015/datsheet.pdf",
+        "sha256": "99d16deb8a58ba1aa4f28bf96753d5e90b4c97ba3ba9f6493e04dde6c353452f",
+        "document": "Yuesui specification dated 2016-01-12 pp.4\u20135 and outline p.12 via SparkFun ROB-08449. Both EAGLE libraries cite ROB-08449. Use specified 2.3 V operating minimum over retailer 2 V summary.",
+        "page": 12,
+        "source_record": "config/zcode_part_details/electronic_motor_vibration_coin_10_mm_3_volt_yuesui_b1034_fl45_00_015/working.yaml",
+        "rule": "SparkFun ROB-08449 shows a plain metal lid with centre indentation. No readable legend. Adhesive liner omitted."
+      },
+      "appearance_status": "SparkFun ROB-08449 shows a plain metal lid with centre indentation. No readable legend. Adhesive liner omitted."
+    },
+    "appearance_status": "Envelope per p.12. Show wires in nested U bends preserving nominal length. Relief, seam, dimple, adhesive diameter, wire gauges including insulation and routing are illustrative. Moving mass fully enclosed.",
+    "disable_bump_for": [
+      "can",
+      "termination",
+      "sticker",
+      "boot",
+      "red",
+      "blue"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "2e11f4c1f1dda42890d74e5ab3810c3091517d38dd459c6f84516ad9cab5b07a",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c91d79a3fedd9eb44d43e3c1fc3d5772a0f5f7dbf3c9f06ed3c2262a66f724ae",
+  "model": {
+    "relative_path": "kicad_agents/display_model_b1034_fl45_00_015.py",
+    "sha256": "ab036bb46153fea0fb4c4e2ea59047d1aad4696a4a8ee8afd2142376cfae960d",
+    "actual_bounds_mm": [
+      23.28,
+      30.35124100814321,
+      3.55
+    ],
+    "source_face_colours": {
+      "sticker": 1,
+      "can": 2,
+      "boot": 1,
+      "red": 1,
+      "termination": 2,
+      "blue": 1
+    },
+    "triangle_count": 75680,
+    "source_header": "\"\"\"B1034.FL45-00-015. Display pose with two 45 mm flying leads.\"\"\"\nfrom math import pi\n\nPART = \"electronic_motor_vibration_coin_10_mm_3_volt_yuesui_b1034_fl45_00_015\"\nPACKAGE = \"b1034_fl45_00_015\"\nPAGE = 12\nBOUNDS = [23.28, 30.35124, 3.55]\nMATERIALS = {\"can\": (\"metal\", [.60, .58, .53], .36),\n             \"termination\": (\"metal\", [.75, .73, .70], .32),\n             \"sticker\": (\"plastic\", [.88, .84, .69], .51),\n             \"boot\": (\"plastic\", [.12, .085, .042], .44),\n             \"red\": (\"plastic\", [.61, .009, .018], .35),\n             \"blue\": (\"plastic\", [.008, .053, .22], .35)}\n\n\ndef solids():\n    import cadquery as cq\n\n    # Put the can towards the left of the bounding box. Wires exit at -Y.\n    x, y = -6.64, 1.55438\n\n    def disc(z, r, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).circle(r).extrude(h)\n\n    yield \"sticker\", disc(0, 4.2, .15).val()\n    yield \"can\", disc(.15, 4.86, .31).edges().fillet(.06).val()\n    lid = disc(.46, 5., 3.09).edges(\">Z\").fillet(.38).edges(\"<Z\").fillet(.13)\n    dimple = cq.Workplane(\"XY\", origin=(x, y, 4.25)).sphere(.86)\n    yield \"can\", lid.cut(dimple).val()\n    boot = cq.Workplane(\"XY\", origin=(x, y-5.5, .15)).rect(3.25, 3.).extrude(1.74)\n    yield \"boot\", boot.edges(\"|Z\").fillet(.47).edges(\">Z\").fillet(.53).cut(disc(.15, 5, 3.4)).val()\n\n    # A semicircle plus a straight insulated section and 6 mm of tinned wire.\n    for role, radius in ((\"red\", 9.34), (\"blue\", 7.76)):\n        cx, cy, z = x+8.55, y-7, .88\n        end = cy + 39 - pi*radius\n        diag = radius / 2**.5\n        path = (cq.Workplane(\"XY\", origin=(0, 0, z)).moveTo(cx-radius, cy)\n                .threePointArc((cx-diag, cy-diag), (cx, cy-radius))\n                .threePointArc((cx+diag, cy-diag), (cx+radius, cy)).lineTo(cx+radius, end))\n        sleeve = cq.Workplane(\"XZ\", origin=(cx-radius, cy, z)).circle(.39).sweep(path, clean=False)\n        yield role, sleeve.val()\n        tip = cq.Workplane(\"XZ\", origin=(cx+radius, end, z)).circle(.105).extrude(-6)\n        yield \"termination\", tip.val()\n",
+    "generator_sha256": "ab036bb46153fea0fb4c4e2ea59047d1aad4696a4a8ee8afd2142376cfae960d",
+    "adapter_sha256": "6ad5546ae30e9712e8a570a4e6ecda2261e43913f22d9657afdede4a40f86816"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "99d16deb8a58ba1aa4f28bf96753d5e90b4c97ba3ba9f6493e04dde6c353452f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.76,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "can": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.6,
+            0.58,
+            0.53
+          ]
+        },
+        "roughness": 0.36,
+        "metallic": 1.0
+      },
+      "sticker": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.88,
+            0.84,
+            0.69
+          ]
+        },
+        "alpha": 0.51,
+        "int_ior": 1.52
+      },
+      "boot": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.12,
+            0.085,
+            0.042
+          ]
+        },
+        "alpha": 0.44,
+        "int_ior": 1.52
+      },
+      "red": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.009,
+            0.018
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.52
+      },
+      "blue": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.008,
+            0.053,
+            0.22
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 30.35124100814321,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "sticker",
+      "can",
+      "boot",
+      "red",
+      "termination",
+      "blue"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b2531fc4364457631a5b954da49ed16d643d5810011afe0ae5e81d134ed53a3e",
+      "bytes": 158914
+    },
+    "preview.webp": {
+      "sha256": "2d81165ad048114a8f65a331d6e8edcc7050774a6828a839fb3a6e91a3dd7c98",
+      "bytes": 5958
+    }
+  }
+}

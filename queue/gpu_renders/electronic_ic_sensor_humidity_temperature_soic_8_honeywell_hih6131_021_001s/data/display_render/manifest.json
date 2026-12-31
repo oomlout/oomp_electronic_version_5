@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_humidity_temperature_soic_8_honeywell_hih6131_021_001s",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "hih6131_filtered_soic_8",
+    "represented_manufacturer": "Honeywell",
+    "represented_mpn": "HIH6131-021-001S",
+    "model": {
+      "relative_path": "kicad_agents/display_model_hih6131_021_001s.py",
+      "sha256": "2688c8406c511384942aab91ecf982e0f0869bd14b0ef30ad84442aceeaf3a0b",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/e4bd04e811951a3345df9df59fda8aa8.pdf?productCode=C17494367",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.9,
+        6.0,
+        2.055
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "lid",
+        "termination",
+        "sensor",
+        "mesh"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_soic_8_honeywell_hih6131_021_001s/datsheet.pdf",
+        "sha256": "c304b2e98b5bc280f101fd6975de501adefb4052cf773f379ddc4dccafcf7ec0",
+        "document": "Honeywell HumidIcon HIH6100 Series pp. 2, 7\u20139, 11 and 13 via LCSC C17494367. DigiKey 5864191 photo in queue/301_600/evidence/573/photo.jpg.",
+        "page": 11,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_soic_8_honeywell_hih6131_021_001s/working.yaml",
+        "rule": "HIH6131 photograph on p. 2 and DigiKey exact order image show the exposed mesh surrounded by a dark bezel. No fixed top text visible. Do not add text or a pin dot."
+      },
+      "appearance_status": "HIH6131 photograph on p. 2 and DigiKey exact order image show the exposed mesh surrounded by a dark bezel. No fixed top text visible. Do not add text or a pin dot."
+    },
+    "appearance_status": "Fig. 4 SOIC section and exact photo. Offset round opening, hydrophobic screen and underlying sensor. Mesh pitch, colours, aperture size and lead bends illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "lid",
+      "termination",
+      "sensor",
+      "mesh"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "8eda83ae0794a3f686e678f7a07c069431288d02098eb6240b4028710289336c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "caaeebc51892d631aecf017714b64a050d7d32cce695f5550f40c948de41ef17",
+  "model": {
+    "relative_path": "kicad_agents/display_model_hih6131_021_001s.py",
+    "sha256": "2688c8406c511384942aab91ecf982e0f0869bd14b0ef30ad84442aceeaf3a0b",
+    "actual_bounds_mm": [
+      4.900000000000001,
+      6.0,
+      2.0549999999999997
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "lid": 1,
+      "sensor": 1,
+      "mesh": 50,
+      "termination": 8
+    },
+    "triangle_count": 18388,
+    "source_header": "\"\"\"Honeywell HIH6131, Fig. 4. Filter details estimated from the product photo.\"\"\"\nPART = \"electronic_ic_sensor_humidity_temperature_soic_8_honeywell_hih6131_021_001s\"\nPACKAGE = \"hih6131_filtered_soic_8\"\nBOUNDS = [4.9, 6., 2.055]\nPAGE = 11\nMATERIALS = {\n    \"coating\": (\"plastic\", [.040, .036, .039], .49),\n    \"lid\": (\"plastic\", [.017, .016, .019], .39),\n    \"termination\": (\"metal\", [.72, .70, .68], .31),\n    \"sensor\": (\"plastic\", [.55, .38, .19], .56),\n    \"mesh\": (\"plastic\", [.52, .49, .44], .42),\n}\n\n\ndef solids():\n    import math\n    import cadquery as cq\n    base = cq.Workplane(\"XY\", origin=(0, 0, .15)).rect(4.9, 3.9).extrude(.54)\n    yield \"coating\", base.edges(\"|Z\").fillet(.22).edges(\"<Z\").fillet(.06).val()\n    lid = cq.Workplane(\"XY\", origin=(0, 0, .69)).rect(4.90, 3.90).extrude(1.365, taper=5)\n    lid = lid.edges(\">Z\").fillet(.11)\n    x0, r = -.51, 1.43\n    port = cq.Workplane(\"XY\", origin=(x0, 0, 1.71)).circle(r).extrude(.5)\n    yield \"lid\", lid.cut(port).val()\n    sensor = cq.Workplane(\"XY\", origin=(x0, 0, 1.71)).circle(.92).extrude(.08)\n    yield \"sensor\", sensor.val()\n    # Two fine crossed layers. Limit each strip to the aperture.\n    for angle, z in ((45, 1.94), (-45, 1.96)):\n        for i in range(-12, 13):\n            y = .11 * i\n            length = 2 * math.sqrt(r**2 - (abs(y) + .017)**2)\n            strip = cq.Workplane(\"XY\", origin=(0, y, z)).rect(length, .034).extrude(.02)\n            yield \"mesh\", strip.rotate((0, 0, 0), (0, 0, 1), angle).translate((x0, 0, 0)).val()\n    profile = [(1.95, .487), (2.19, .487), (2.37, .07), (2.46, 0), (3., 0),\n               (3., .203), (2.535, .203), (2.35, .63), (2.27, .69), (1.95, .69)]\n    for angle in (0, 180):\n        for x in (-1.905, -.635, .635, 1.905):\n            lead = cq.Workplane(\"YZ\", origin=(x-.205, 0, 0)).polyline(profile).close().extrude(.41)\n            yield \"termination\", lead.edges(\"|X\").fillet(.035).rotate((0, 0, 0), (0, 0, 1), angle).val()\n",
+    "generator_sha256": "2688c8406c511384942aab91ecf982e0f0869bd14b0ef30ad84442aceeaf3a0b",
+    "adapter_sha256": "f0d5c38f9495307670d433b4d4c35ba7d6b1f00ae972ba598017c70c1f4105f9"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c304b2e98b5bc280f101fd6975de501adefb4052cf773f379ddc4dccafcf7ec0"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.71,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lid": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.017,
+            0.016,
+            0.019
+          ]
+        },
+        "alpha": 0.39,
+        "int_ior": 1.52
+      },
+      "sensor": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.55,
+            0.38,
+            0.19
+          ]
+        },
+        "alpha": 0.56,
+        "int_ior": 1.52
+      },
+      "mesh": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.52,
+            0.49,
+            0.44
+          ]
+        },
+        "alpha": 0.42,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 6.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "lid",
+      "sensor",
+      "mesh",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "37bfc479f8fb9f043e6a1dbfcc4cd824d78adfe4cc39f82e4c0cda7a727db93a",
+      "bytes": 360951
+    },
+    "preview.webp": {
+      "sha256": "df16eb01be1b2e7c0dc5c3278dbe34d1ccf1e30315ffb181d4927f228d44e0f9",
+      "bytes": 11550
+    }
+  }
+}

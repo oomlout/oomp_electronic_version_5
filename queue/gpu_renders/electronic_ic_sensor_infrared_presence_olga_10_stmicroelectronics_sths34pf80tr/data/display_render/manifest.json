@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "sths34pf80tr",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "STHS34PF80TR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sths34pf80tr.py",
+      "sha256": "c7ef375b3efac5c6903f4b6a7153920088e0807f00f677e52460ca24ef224e84",
+      "source_url": "https://www.st.com/resource/en/datasheet/sths34pf80.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.2,
+        4.2,
+        1.455
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "filter",
+        "substrate",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr/datsheet.pdf",
+        "sha256": "11d2cae25a8d45515233796ee8ad15fa8b0f48ab5d1d53bb00dd5a87b396a3c3",
+        "document": "ST DS13916 Rev 2 July 2023 pp. 1, 4\u20135, 19 and 34. Prior saved PDF hash verified. Tape and reel. Board copper sizes from Adafruit U1.",
+        "page": 34,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr/working.yaml",
+        "rule": "Data sheet illustration shows STHS34PF80. Actual lid in https://cdn-shop.adafruit.com/970x728/6426-04.jpg has two short lines. Fixed code unresolved. Omit all lettering."
+      },
+      "appearance_status": "Data sheet illustration shows STHS34PF80. Actual lid in https://cdn-shop.adafruit.com/970x728/6426-04.jpg has two short lines. Fixed code unresolved. Omit all lettering."
+    },
+    "appearance_status": "Fig. 17 plus https://cdn-shop.adafruit.com/970x728/6426-01.jpg . Aperture upper left. Cover seam, filter depth, underside 0.1 vent position, locator and material finish illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "filter",
+      "substrate",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "084d2f02b0cdfd4f0db01c9706aac1a6f96972de67496023c518122e568091b7",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "4be58a53791efc13a9cd357c7453496c64e73e9cd6eaaf5c26eaf5990097c4e3",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sths34pf80tr.py",
+    "sha256": "c7ef375b3efac5c6903f4b6a7153920088e0807f00f677e52460ca24ef224e84",
+    "actual_bounds_mm": [
+      3.2,
+      4.2,
+      1.4549999999999998
+    ],
+    "source_face_colours": {
+      "substrate": 1,
+      "termination": 10,
+      "coating": 1,
+      "filter": 1
+    },
+    "triangle_count": 17872,
+    "source_header": "\"\"\"DS13916 rev 2 fig. 17. Top view. Offset IR aperture, open bottom vent.\"\"\"\nPART = \"electronic_ic_sensor_infrared_presence_olga_10_stmicroelectronics_sths34pf80tr\"\nPACKAGE = \"sths34pf80tr\"\nPAGE = 34\nBOUNDS = [3.2, 4.2, 1.455]\nMATERIALS = {\n    \"coating\": (\"metal\", [.25, .245, .23], .48),\n    \"filter\": (\"metal\", [.022, .018, .032], .14),\n    \"substrate\": (\"plastic\", [.047, .041, .034], .53),\n    \"termination\": (\"metal\", [.80, .51, .16], .37),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w, d, h, centered=(True,True,False))\n\n    hole = cq.Workplane(\"XY\", origin=(-1.11,-1.64,0)).circle(.05).extrude(.49)\n    yield \"substrate\", box(0,0,.02,3.2,4.2,.41).cut(hole).val()\n    for x in (-1.275,1.275):\n        for y in (-1.,-.5,0.,.5,1.):\n            yield \"termination\", box(x,y,0,.35,.25,.02).val()\n    cap = box(0,0,.43,3.2,4.2,1.025).edges(\"|Z\").fillet(.046)\n    window = box(-.35,.85,1.245,1.5,1.5,.31).edges(\"|Z\").fillet(.057)\n    yield \"coating\", cap.cut(window).edges(\">Z\").fillet(.025).val()\n    yield \"filter\", box(-.35,.85,1.245,1.49,1.49,.054).edges(\"|Z\").fillet(.06).val()\n",
+    "generator_sha256": "c7ef375b3efac5c6903f4b6a7153920088e0807f00f677e52460ca24ef224e84",
+    "adapter_sha256": "c69d26af0ebd95d6d864f7df9f8dcfaaab58ad145a8629a24c0f138c21902976"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "11d2cae25a8d45515233796ee8ad15fa8b0f48ab5d1d53bb00dd5a87b396a3c3"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.49,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "filter": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.022,
+            0.018,
+            0.032
+          ]
+        },
+        "roughness": 0.14,
+        "metallic": 1.0
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.047,
+            0.041,
+            0.034
+          ]
+        },
+        "alpha": 0.53,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 4.2,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "substrate",
+      "termination",
+      "coating",
+      "filter"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f862982b65d25fc2609257b71c9ca725c6d438b28688961ea9a429b3c74fc505",
+      "bytes": 215928
+    },
+    "preview.webp": {
+      "sha256": "599d3152577c6baa24b54372f735b89c34bb0b1fe41efc55094b7ad06e5c4c7c",
+      "bytes": 6054
+    }
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "sensor",
+    "package": "mlx90640_baa",
+    "represented_manufacturer": "Melexis",
+    "represented_mpn": "MLX90640ESF-BAA-000-TU",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mlx90640_baa.py",
+      "sha256": "8f6e5ff47820ab5e40f77e860227a521950e66873d253a69e36bfdc7a12088c0",
+      "source_url": "https://cdn.sparkfun.com/assets/3/1/c/6/f/MLX90640-Datasheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        9.3,
+        10.11,
+        11.7
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination",
+        "seal",
+        "barrel",
+        "window",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu/datsheet.pdf",
+        "sha256": "378f5a67b246dbce788facbf5858b3187dea13f789f1ff6361d2ae04ce6a35af",
+        "document": "Melexis MLX90640 Rev 11 via SparkFun pp. 6, 8\u20139, 57\u201358. Adafruit 4469-09 reference.jpg and alternate 4407-13 photo.jpg in queue/301_600/evidence/562/.",
+        "page": 58,
+        "source_record": "config/zcode_part_details/electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu/working.yaml",
+        "rule": "p. 58 yields 0AA for standard BAA with TGC disabled per p. 6. Omit seven variable lot and split digits. Laser legend on wall only, not the optical face. Confirm actual TGC configuration."
+      },
+      "appearance_status": "p. 58 yields 0AA for standard BAA with TGC disabled per p. 6. Omit seven variable lot and split digits. Laser legend on wall only, not the optical face. Confirm actual TGC configuration."
+    },
+    "appearance_status": "Fig. 28 and wide 4469-09. Recess angle, glass, base stack and circumferential legend position representative. Modelled 0AA as curved solid lettering.",
+    "disable_bump_for": [
+      "termination",
+      "seal",
+      "barrel",
+      "window",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "2948fd6f83505f4e04b63a81342913752a9b599f7c4cc5512ca52058ca0f3e42",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "1ccd5f23b374e759d6b0ad44ba7691af693414eefd79c56b0921ae3f921fe633",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mlx90640_baa.py",
+    "sha256": "8f6e5ff47820ab5e40f77e860227a521950e66873d253a69e36bfdc7a12088c0",
+    "actual_bounds_mm": [
+      9.3,
+      10.11,
+      11.700000000000001
+    ],
+    "source_face_colours": {
+      "termination": 5,
+      "seal": 3,
+      "barrel": 2,
+      "window": 1,
+      "legend": 3
+    },
+    "triangle_count": 10608,
+    "source_header": "\"\"\"Melexis MLX90640ESF-BAA. TO-39 tab down, from the optical side.\"\"\"\nPART = \"electronic_sensor_infrared_thermal_array_32_x_24_pixel_to_39_melexis_mlx90640esf_baa_000_tu\"\nPACKAGE = \"mlx90640_baa\"\nPAGE = 58\nBOUNDS = [9.30, 10.11, 11.70]\nMATERIALS = {\n    \"termination\": (\"metal\", [.72, .49, .21], .27),\n    \"seal\": (\"plastic\", [.018, .013, .024], .19),\n    \"barrel\": (\"metal\", [.028, .025, .033], .41),\n    \"window\": (\"metal\", [.067, .059, .086], .11),\n    \"legend\": (\"plastic\", [.53, .51, .47], .49),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def ring(r, z, height, bore=0):\n        wp = cq.Workplane(\"XY\", origin=(0, 0, z)).circle(r)\n        return (wp.circle(bore) if bore else wp).extrude(height)\n\n    base = ring(4.57, 6., .40)\n    tab = cq.Workplane(\"XY\", origin=(0, -4.96, 6.)).rect(.8, 1.).extrude(.4).edges(\"|Z\").fillet(.12)\n    base = base.union(tab)\n    for x, y in ((1.12, -2.70), (1.12, 2.70), (-1.12, 2.70), (-1.12, -2.70)):\n        yield \"termination\", ring(.225, 0, 6.).translate((x, y, 0)).val()\n        if x > 0 or y < 0:\n            base = base.cut(ring(.56, 5.99, .22).translate((x, y, 0)))\n            yield \"seal\", ring(.56, 6., .21).translate((x, y, 0)).val()\n    yield \"termination\", base.val()\n    yield \"barrel\", ring(4.12, 6.40, .45).val()\n    housing = ring(4.65, 6.85, 4.85).edges(\">Z\").chamfer(.50)\n    recess = (cq.Workplane(\"XY\", origin=(0, 0, 10.90)).circle(1.3)\n              .workplane(offset=.80).circle(3.17).loft())\n    # Preserve all four cardinal vertices even on coarse triangulations.\n    shell = housing.cut(recess).cut(ring(1.3, 10.81, .1))\n    quadrant = cq.Workplane(\"XY\", origin=(5, 5, 9)).box(10, 10, 10)\n    quarter = shell.intersect(quadrant)\n    complete = quarter\n    for angle in (90, 180, 270):\n        complete = complete.union(quarter.rotate((0, 0, 0), (0, 0, 1), angle), clean=False)\n    yield \"barrel\", complete.val()\n    yield \"window\", ring(1.297, 10.81, .064).val()\n\n    # Fixed prefix only. Project onto the cylindrical wall, never onto the lens.\n    band = ring(4.656, 7.14, 2., 4.649)\n    line = cq.Workplane(\"XZ\", origin=(0, -4.30, 8.03)).text(\"0AA\", 1.06, .5, font=\"Arial\", combine=False)\n    for char in line.val().Solids():\n        for solid in char.intersect(band.val()).Solids():\n            yield \"legend\", solid.rotate((0, 0, 0), (0, 0, 1), 30)\n",
+    "generator_sha256": "8f6e5ff47820ab5e40f77e860227a521950e66873d253a69e36bfdc7a12088c0",
+    "adapter_sha256": "05475ae3c9620bf97a26ae600debf099b7387151d9507f146154f3af7e613c88"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "378f5a67b246dbce788facbf5858b3187dea13f789f1ff6361d2ae04ce6a35af"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.71,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "seal": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.018,
+            0.013,
+            0.024
+          ]
+        },
+        "alpha": 0.19,
+        "int_ior": 1.52
+      },
+      "barrel": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.028,
+            0.025,
+            0.033
+          ]
+        },
+        "roughness": 0.41,
+        "metallic": 1.0
+      },
+      "window": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.067,
+            0.059,
+            0.086
+          ]
+        },
+        "roughness": 0.11,
+        "metallic": 1.0
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.51,
+            0.47
+          ]
+        },
+        "alpha": 0.49,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 11.700000000000001,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "seal",
+      "barrel",
+      "window",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b4d1201898188f1ed6ff988a1fed87325819a6e337f88a0e836f64d7db3b2f21",
+      "bytes": 169996
+    },
+    "preview.webp": {
+      "sha256": "8f4730bbe51f5a8c3a30478612491a660f5429902af949c21bba36b64c07adf4",
+      "bytes": 4868
+    }
+  }
+}
