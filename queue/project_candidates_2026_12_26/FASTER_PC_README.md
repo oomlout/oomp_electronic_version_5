@@ -6,6 +6,27 @@ with `git pull --ff-only --no-autostash` before setup and stop if the update fai
 The six-part ZIP below contains a fixed snapshot. Without a `.git` folder the
 launcher skips the pull, even when extracted inside another repository.
 
+## Check the render PC
+
+Install 64-bit Python 3.12 with the Windows `py` launcher, Blender 5.3 and
+KiCad's 3D models for the catalogue. Run one of these checks from the updated
+repository in PowerShell. Neither command renders images.
+
+| Job | Setup and source check | Local Python environment |
+| --- | --- | --- |
+| Catalogue backlog | `.\action_render_missing.bat --preflight --limit 1` | `C:\oomp_render\env` |
+| Six fixed parts | `.\action_render_run.bat --preflight` | `tmp\intake_render_env` under the checkout |
+
+Run the same launcher without arguments to render. The catalogue's `--dry-run`
+only lists work and skips dependency checks. Both launchers in the updated
+checkout test imports and retry interrupted installs from
+[`requirements-intake-render.txt`](../../requirements-intake-render.txt).
+If setup fails, check the first pip error and internet access, then rerun.
+If imports still fail, close the worker and rename only the relevant
+environment folder above before retrying. Keep all results and logs.
+
+## Portable six-part snapshot
+
 This snapshot renders six individually prepared, hash-pinned candidate recipes.
 It does not install or approve them. The other candidates still need evidence,
 recipe corrections or separate investigation and are not included.

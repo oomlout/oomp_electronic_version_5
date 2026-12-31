@@ -69,6 +69,8 @@ For a local build without Git operations, run `action_make_all_no_render.bat --s
 
 **Rendering on a second PC.** Run [action_render_missing.bat](action_render_missing.bat) from the clone on that PC. It runs `git pull --ff-only --no-autostash` on the current branch before scanning, including for `--dry-run`. If the update fails, the launcher stops before starting any jobs. An extracted folder without `.git` uses its local files. Only changes pushed to the upstream branch reach the other PC.
 
+Use `action_render_missing.bat --preflight --limit 1` to test Python dependencies, Blender and one queued part without rendering. Run it without arguments to process the backlog. The [six-part launcher](action_render_run.bat) runs a fixed snapshot. Both launchers check their own Python environments and retry incomplete installs. See the [render PC setup guide](queue/project_candidates_2026_12_26/FASTER_PC_README.md).
+
 For YAML intake parts, Make All also builds [engineering drawings](kicad_agents/ENGINEERING_DRAWINGS.md) from the recorded measurements, pin lists and published KiCad footprints. Find the print sheet, pad coordinates and previews in each part’s `data/drawings/` folder. Open `report/drawing_coverage.csv` after a run to find missing views. Run `python -m kicad_agents.drawing_audit` to refresh that inventory alone.
 
 Look in `logs/action_make_all/` for the console log and matching `.summary.json` with stage results, CAD reviews and failed IDs. A component failure stops the shared updates. A later failure identifies the affected stage and leaves earlier completed work in place. See `report/errors_during_run.txt` for diagnostics.

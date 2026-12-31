@@ -23,9 +23,9 @@ import subprocess
 import sys
 import tempfile
 import traceback
-import venv
 
 from kicad_agents.intake_render import _REVIEWED_LED_RENDERERS, blender_path
+from kicad_agents.render_environment import ensure_environment
 from kicad_agents.specialized_render_dispatch import ARTIFACTS, REGISTRY, digest, required_adapter
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -213,16 +213,7 @@ def worker(run, preflight):
 
 
 def environment():
-    env = WORK / "env"
-    python = env / "Scripts/python.exe"
-    requirements = ROOT / "requirements-intake-render.txt"
-    marker = env / "requirements.sha256"
-    if not python.is_file():
-        venv.create(env, with_pip=True)
-    if not marker.is_file() or marker.read_text() != digest(requirements):
-        subprocess.run([python, "-m", "pip", "install", "-r", requirements], cwd=WORK, check=True)
-        marker.write_text(digest(requirements))
-    return python
+    return ensure_environment(WORK / "env", ROOT / "requirements-intake-render.txt")
 
 
 def launch(args):
