@@ -8,6 +8,9 @@ Find this part by its short code **`71MEOJ`** or the three words **region intact
 
 
 
+
+
+
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Ph B8B-PH-SM4-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Ph B8B-PH-SM4-TB studio render](data/display_render/render.png) |

@@ -8,6 +8,9 @@ Find this part by its short code **`4PD1CR`** or the three words **joy must anti
 
 
 
+
+
+
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Ph B6B-PH-SM4-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Ph B6B-PH-SM4-TB studio render](data/display_render/render.png) |

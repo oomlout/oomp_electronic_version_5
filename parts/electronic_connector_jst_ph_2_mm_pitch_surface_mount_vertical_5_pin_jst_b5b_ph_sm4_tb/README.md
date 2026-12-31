@@ -8,6 +8,9 @@ Find this part by its short code **`6RHJKK`** or the three words **pull route de
 
 
 
+
+
+
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Connector JST Ph B5B-PH-SM4-TB on the millimetre mat](data/display_render/mat.png) | ![Connector JST Ph B5B-PH-SM4-TB studio render](data/display_render/render.png) |
