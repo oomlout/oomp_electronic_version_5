@@ -35,6 +35,7 @@ Find this part by its short code **`9VED0K`** or the three words **wonder brick 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

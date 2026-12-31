@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_sder041h_surface_mount_2_2_micro_henry_cyntec_sder041h_2r2ms](electronic_inductor_sder041h_surface_mount_2_2_micro_henry_cyntec_sder041h_2r2ms.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_sder041h_surface_mount_2_2_micro_henry_cyntec_sder041h_2r2ms`. [License](../LICENSE.md).

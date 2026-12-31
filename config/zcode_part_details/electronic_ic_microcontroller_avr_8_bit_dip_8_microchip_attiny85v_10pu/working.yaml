@@ -1,0 +1,72 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: avr_8_bit
+taxonomy_5: dip_8
+taxonomy_14: microchip
+taxonomy_15: attiny85v_10pu
+name_readable_override: Microchip ATtiny85V-10PU 8 KB AVR, PDIP-8
+manufacturer: Microchip
+part_number_manufacturer: ATTINY85V-10PU
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/ATTINY85V-10PU/735471
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588882179665772544-C89852.pdf
+datasheet_note: Atmel 2586Q August 2013, pinout p.2, speed p.163, matte tin code p.206, 8P3 p.207.
+kicad:
+  symbol: MCU_Microchip_ATtiny:ATtiny85V-10P
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{RESET}/PB5
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: XTAL1/PB3
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: XTAL2/PB4
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: AREF/PB0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: PB1
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: PB2
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 9.27
+  width: 7.874
+  height: 6.98
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  supply_voltage: 1.8 to 5.5 V, observe speed curve p.163
+  flash: 8 KB
+  clock: 10 MHz maximum at suitable supply
+  temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: DIP 8
+  dimensions: Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm display height including tails. Row
+    spacing 7.62, pitch 2.54 mm.
+  orientation: Top view with notch left, PB5 pin one at lower left.
+  land_pattern: Use standard 7.62 mm KiCad DIP-8. Check finished drill for formed leads.
+  marking: P.207 identifies index and outline. Exact fixed stamp unverified. Leave display lettering blank.
+  model_reference: Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm display height including tails.
+    Row spacing 7.62, pitch 2.54 mm.
+  board_evidence: IC1 on adafruit_tv_b_gone_kit_tv_b_gone_3. Source ATTINY85V-10P, no XML identity comparison. DIP8
+    7.62 rows and 2.54 pitch. RESET 1, XTAL 2/3, GND 4, MOSI/MISO/SCK 5/6/7, VCC 8. PU is the matte tin DIP option
+    per p.206. SOIC-8 ATTINY85-20SU is a different speed and body.
+  assembly: Hold assembly. Verify 0.8128 mm drills or socket, fuse settings, firmware and supply versus clock.

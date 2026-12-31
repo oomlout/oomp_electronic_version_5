@@ -35,6 +35,7 @@ Find this part by its short code **`4JX4LJ`** or the three words **input neck fr
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

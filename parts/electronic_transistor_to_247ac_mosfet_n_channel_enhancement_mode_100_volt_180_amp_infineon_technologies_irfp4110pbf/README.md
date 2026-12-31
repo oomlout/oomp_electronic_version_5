@@ -35,6 +35,7 @@ Find this part by its short code **`75VCIF`** or the three words **resource pole
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

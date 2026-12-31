@@ -1,0 +1,69 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: buck_converter_adjustable
+taxonomy_5: vson_hr_6
+taxonomy_14: texas_instruments
+taxonomy_15: tps62827dmqr
+name_readable_override: Texas Instruments TPS62827DMQR adjustable 4 A buck converter, VSON-HR-6
+manufacturer: Texas Instruments
+part_number_manufacturer: TPS62827DMQR
+product_url: https://www.ti.com/product/TPS62827
+datasheet_url: https://www.ti.com/lit/gpn/TPS62827
+datasheet_note: TI SLVSEF9I revised March 2024. Options, bottom view and functions p. 3, order and marking
+  p. 27, DMQ0006A outline, lands and stencil pp. 32–34.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_buck_converter_adjustable_vson_hr_6_texas_instruments_tps62827dmqr
+  machine_solder: OOMP_Custom:electronic_ic_power_management_buck_converter_adjustable_vson_hr_6_texas_instruments_tps62827dmqr
+pins:
+  pin_1:
+    number: '1'
+    name: EN
+    type: input
+  pin_2:
+    number: '2'
+    name: PG
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: FB
+    type: input
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: SW
+    type: power_out
+  pin_6:
+    number: '6'
+    name: VIN
+    type: power_in
+dimensions_mm:
+  length: 1.5
+  width: 1.5
+  height: 0.9
+  maximum_height: 1
+  lead_pitch: 0.5
+electrical:
+  input_voltage: 2.4 to 5.5 V
+  output_voltage: 0.6 to 4 V adjustable
+  output_current: 4 A maximum
+  switching_frequency: 2.2 MHz
+  mode: PSM/PWM, active high enable, open-drain PG
+drawing_handoff:
+  package_reference: TI SLVSEF9I revised March 2024. Options, bottom view and functions p. 3, order and marking
+    p. 27, DMQ0006A outline, lands and stencil pp. 32–34.
+  dimensions: 1.50 ±0.05 mm square. Height 0.80–1.00 mm. Six unequal leads, no exposed centre pad.
+  orientation: Top view pin 1 EN upper left, PG and FB below. Long terminals 4 GND, 5 SW and 6 VIN run up right
+    side. Mirror p. 3 bottom view.
+  marking: TI p. 27 code EH for TPS62827DMQR. Typeface and placement illustrative. Exclude lot codes.
+  model_reference: Drawing model of DMQ0006A with asymmetric lead lengths and orientation dot. Use nominal
+    height, approximate mould and toe details.
+  land_pattern: TI p. 33 DMQ0006A top land layout. Three 0.60 × 0.25 mm pads at x −0.65, three 1.00 × 0.20
+    mm pads at x +0.45. NSMD, R0.05, 0.50 mm pitch. Review mask clearance with fabricator.
+  board_evidence: Adafruit TPS62827 3.3 V Buck IC2 original TPS6282X VSON_6. EAGLE P$1–6 correspond to EN,
+    PGOOD, FB, GND, SW, VIN in order and board lands match TI. Title supports adjustable 4 A TPS62827 over
+    fixed TPS6282533.
+  assembly: Verify FB divider for 3.3 V, EN drive and PG pull-up. Check inductor saturation, thermal limits,
+    input ripple and compact switch loop. Confirm PSM operation is wanted.

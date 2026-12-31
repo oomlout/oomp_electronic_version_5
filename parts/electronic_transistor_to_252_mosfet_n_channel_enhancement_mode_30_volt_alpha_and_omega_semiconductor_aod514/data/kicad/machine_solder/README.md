@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod514](electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod514.kicad_mod)
+
+Source: `OOMP_Custom:electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod514`. [License](../LICENSE.md).

@@ -1,0 +1,122 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: can_controller
+taxonomy_5: tssop_20
+taxonomy_14: microchip
+taxonomy_15: mcp2515t_i_st
+name_readable_override: Microchip MCP2515T-I/ST standalone SPI CAN controller, TSSOP-20
+manufacturer: Microchip
+part_number_manufacturer: MCP2515T-I/ST
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/MCP2515T-I-ST/593682
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586194761938587648-C153782.pdf
+datasheet_note: Microchip DS20001801H, pinout p.1, marking p.79, C04-092E pp.84–85, lands p.86 and industrial tape
+  and reel order p.91.
+kicad:
+  symbol: Interface_CAN_LIN:MCP2515-xST
+  machine_solder: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: TXCAN
+    type: output
+  pin_2:
+    number: '2'
+    name: RXCAN
+    type: input
+  pin_3:
+    number: '3'
+    name: CLKOUT/SOF
+    type: output
+  pin_4:
+    number: '4'
+    name: ~{TX0RTS}
+    type: input
+  pin_5:
+    number: '5'
+    name: ~{TX1RTS}
+    type: input
+  pin_6:
+    number: '6'
+    name: NC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: ~{TX2RTS}
+    type: input
+  pin_8:
+    number: '8'
+    name: OSC2
+    type: output
+  pin_9:
+    number: '9'
+    name: OSC1
+    type: input
+  pin_10:
+    number: '10'
+    name: VSS
+    type: power_in
+  pin_11:
+    number: '11'
+    name: ~{RX1BF}
+    type: output
+  pin_12:
+    number: '12'
+    name: ~{RX0BF}
+    type: output
+  pin_13:
+    number: '13'
+    name: ~{INT}
+    type: open_collector
+  pin_14:
+    number: '14'
+    name: SCK
+    type: input
+  pin_15:
+    number: '15'
+    name: NC
+    type: no_connect
+  pin_16:
+    number: '16'
+    name: SI
+    type: input
+  pin_17:
+    number: '17'
+    name: SO
+    type: output
+  pin_18:
+    number: '18'
+    name: ~{CS}
+    type: input
+  pin_19:
+    number: '19'
+    name: ~{RESET}
+    type: input
+  pin_20:
+    number: '20'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 6.5
+  width: 4.4
+  overall_width_across_leads: 6.4
+  height: 1.2
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 2.7 to 5.5 V
+  interface: SPI, CAN 2.0B up to 1 Mbit/s
+  operating_temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: TSSOP 20
+  dimensions: Body 6.5 by 4.4 mm with nominal 6.4 mm span, 0.65 pitch and maximum 1.2 mm height. KiCad TSSOP20.
+    Ink positioning is illustrative.
+  orientation: TXCAN at pin 1, counterclockwise top view. Leave 6 and 15 unconnected.
+  land_pattern: KiCad TSSOP-20 has 1.475 by 0.4 lands at ±2.8625 mm. Compare the wider legacy SSOP20 footprint before
+    assembly.
+  marking: P.79 TSSOP example shows MCP2515- over I/ST for the industrial grade. Retain these fixed characters only. Omit logo, plating, date and trace fields.
+  model_reference: Body 6.5 by 4.4 mm with nominal 6.4 mm span, 0.65 pitch and maximum 1.2 mm height. KiCad TSSOP20.
+    Ink positioning is illustrative.
+  board_evidence: IC2 on adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus. MCP2515/ST on 20
+    pads at 0.65 pitch. TXCAN 1, RXCAN 2, NC 6/15 open, OSC 8/9, GND 10, INT 13, SCK 14, MOSI/MISO 16/17, CS 18,
+    reset 19, 3.3V 20. EAGLE SSOP20 has 6.84 row centres, wider than ST TSSOP. Existing 18-lead SO is not compatible.
+  assembly: Hold assembly. Legacy lands 1.20 long at ±3.42 leave limited toe overlap. Verify solder coverage or
+    revise layout. Check 3.3V oscillator and SPI limits and external CAN transceiver.

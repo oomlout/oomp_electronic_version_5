@@ -42,6 +42,7 @@ datasheet_note: NXP MPL3115A2 pp. 1–3 R1 reel option and functions, pp. 39–4
   98ASA00260D.
 datasheet_url: https://www.nxp.com/docs/en/data-sheet/MPL3115A2.pdf
 dimensions_mm:
+  height: 1.1
   lead_pitch: 1.25
   length: 5
   maximum_height: 1.2
@@ -53,10 +54,20 @@ distributors:
   title: JLCPCB
   url: https://jlcpcb.com/partdetail/C54429
 drawing_handoff:
+  assembly: Check solder volume and pad overlap before substituting the land pattern.
+    Keep the pressure port clear of coatings, debris and cleaning fluids. Confirm
+    pin 1 and CAP decoupling. R1 is a reel choice.
+  board_evidence: Adafruit MPL3115A2 IC1. P$1 to P$8 follow VDD, CAP, GND, VDDIO,
+    INT2, INT1, SDA and SCL. Both rails use 3.3 V. Original pads are 1.90 × 0.60 mm
+    at 1.25 mm pitch on 3.00 mm row centres. KiCad pads are 1.20 × 0.50 mm on 2.30
+    mm row centres.
   dimensions: Body 5 × 3 mm. Height up to 1.2 mm. Pitch 1.25 mm.
   land_pattern: Check the vent location and the 0.8 × 0.5 mm contacts in the bottom
     view.
-  model_reference: Package_LGA:NXP_LGA-8_3x5mm_P1.25mm_H1.1mm
+  marking: Figure 11 identifies the pin 1 area but specifies no fixed legend. Omit
+    lettering pending a verified exact-order photograph.
+  model_reference: NXP 98ASA00260D p. 39. Nominal 5 × 3 × 1.1 mm drawing model with
+    metal lid and vent. Base thickness, finish and pin index are illustrative.
   orientation: Pin 1 VDD, pin 7 serial data (SDL on symbol, SDA in drawing), pin 8
     SCL.
   package_reference: LGA8 1.1 mm nominal height.
@@ -146,6 +157,7 @@ oomlout_ai_roboclick_4:
         package 98ASA00260D.
       datasheet_url: https://www.nxp.com/docs/en/data-sheet/MPL3115A2.pdf
       dimensions_mm:
+        height: 1.1
         lead_pitch: 1.25
         length: 5
         maximum_height: 1.2
@@ -157,10 +169,20 @@ oomlout_ai_roboclick_4:
         title: JLCPCB
         url: https://jlcpcb.com/partdetail/C54429
       drawing_handoff:
+        assembly: Check solder volume and pad overlap before substituting the land
+          pattern. Keep the pressure port clear of coatings, debris and cleaning fluids.
+          Confirm pin 1 and CAP decoupling. R1 is a reel choice.
+        board_evidence: Adafruit MPL3115A2 IC1. P$1 to P$8 follow VDD, CAP, GND, VDDIO,
+          INT2, INT1, SDA and SCL. Both rails use 3.3 V. Original pads are 1.90 ×
+          0.60 mm at 1.25 mm pitch on 3.00 mm row centres. KiCad pads are 1.20 × 0.50
+          mm on 2.30 mm row centres.
         dimensions: Body 5 × 3 mm. Height up to 1.2 mm. Pitch 1.25 mm.
         land_pattern: Check the vent location and the 0.8 × 0.5 mm contacts in the
           bottom view.
-        model_reference: Package_LGA:NXP_LGA-8_3x5mm_P1.25mm_H1.1mm
+        marking: Figure 11 identifies the pin 1 area but specifies no fixed legend.
+          Omit lettering pending a verified exact-order photograph.
+        model_reference: NXP 98ASA00260D p. 39. Nominal 5 × 3 × 1.1 mm drawing model
+          with metal lid and vent. Base thickness, finish and pin index are illustrative.
         orientation: Pin 1 VDD, pin 7 serial data (SDL on symbol, SDA in drawing),
           pin 8 SCL.
         package_reference: LGA8 1.1 mm nominal height.

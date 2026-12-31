@@ -1,0 +1,106 @@
+id: electronic_ic_sensor_humidity_temperature_wson_8_ep_texas_instruments_hdc3021dehr
+evidence: TI SNAS778D revised July 2024. Pin functions p. 4, layout pp. 35–37, DEH0008A-C01 pp. 44–46, unprotected
+  family cavity p. 41, order and mark p. 50. DEH example pp. 45–46 outer 0.60 × 0.25 mm lands at 2.30 mm row
+  spacing. Exposed copper 1.20 × 1.90 with centred 1.13 × 1.71 paste window, nominal 85%. Stencil caption says
+  pad 7 but both drawings identify centre as 9.
+symbol:
+  reference: U
+  left:
+  - - '1'
+    - SDA
+    - bidirectional
+  - - '2'
+    - ADDR
+    - input
+  - - '3'
+    - ALERT
+    - output
+  - - '4'
+    - SCL
+    - input
+  - - '5'
+    - VDD
+    - power_in
+  right:
+  - - '9'
+    - EP
+    - passive
+  - - '8'
+    - GND
+    - power_in
+  - - '7'
+    - ADDR1
+    - input
+  - - '6'
+    - nRESET
+    - input
+footprint:
+  view: top
+  body:
+  - 0
+  - 0
+  - 2.5
+  - 2.5
+  margin: 0.25
+  pin_one:
+    layer: F.Fab
+    dot:
+    - -0.95
+    - -0.95
+    - 0.2
+  pads:
+  - - 1
+    - -1.15
+    - -0.75
+    - 0.6
+    - 0.25
+  - - 2
+    - -1.15
+    - -0.25
+    - 0.6
+    - 0.25
+  - - 3
+    - -1.15
+    - 0.25
+    - 0.6
+    - 0.25
+  - - 4
+    - -1.15
+    - 0.75
+    - 0.6
+    - 0.25
+  - - 5
+    - 1.15
+    - 0.75
+    - 0.6
+    - 0.25
+  - - 6
+    - 1.15
+    - 0.25
+    - 0.6
+    - 0.25
+  - - 7
+    - 1.15
+    - -0.25
+    - 0.6
+    - 0.25
+  - - 8
+    - 1.15
+    - -0.75
+    - 0.6
+    - 0.25
+  - - 9
+    - 0
+    - 0
+    - 1.2
+    - 1.9
+  thermal:
+    number: 9
+    drawing_pin: 9
+    net: EP
+    windows:
+    - - 0
+      - 0
+      - 1.13
+      - 1.71
+    coverage_percent: 84.75

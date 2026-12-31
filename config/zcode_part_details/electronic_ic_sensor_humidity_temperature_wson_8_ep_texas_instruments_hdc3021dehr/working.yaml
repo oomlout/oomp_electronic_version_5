@@ -1,0 +1,87 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: humidity_temperature
+taxonomy_5: wson_8_ep
+taxonomy_14: texas_instruments
+taxonomy_15: hdc3021dehr
+name_readable_override: Texas Instruments HDC3021DEHR humidity and temperature sensor with removable tape,
+  WSON-8
+manufacturer: Texas Instruments
+part_number_manufacturer: HDC3021DEHR
+product_url: https://www.ti.com/product/HDC3021
+datasheet_url: https://www.ti.com/lit/gpn/HDC3021
+datasheet_note: TI SNAS778D revised July 2024. Pin functions p. 4, layout pp. 35–37, DEH0008A-C01 pp. 44–46,
+  unprotected family cavity p. 41, order and mark p. 50.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_sensor_humidity_temperature_wson_8_ep_texas_instruments_hdc3021dehr
+  machine_solder: OOMP_Custom:electronic_ic_sensor_humidity_temperature_wson_8_ep_texas_instruments_hdc3021dehr
+pins:
+  pin_1:
+    number: '1'
+    name: SDA
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: ADDR
+    type: input
+  pin_3:
+    number: '3'
+    name: ALERT
+    type: output
+  pin_4:
+    number: '4'
+    name: SCL
+    type: input
+  pin_5:
+    number: '5'
+    name: VDD
+    type: power_in
+  pin_6:
+    number: '6'
+    name: nRESET
+    type: input
+  pin_7:
+    number: '7'
+    name: ADDR1
+    type: input
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: EP
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.5
+  height: 0.75
+  maximum_uncovered_height: 0.8
+  maximum_covered_height: 1.04
+  lead_pitch: 0.5
+  exposed_pad_width: 1.2
+  exposed_pad_length: 1.9
+electrical:
+  supply_voltage: 1.62 to 5.5 V
+  relative_humidity: 0 to 100% RH, ±0.5% RH typical
+  temperature: −40 to +125 °C, ±0.1 °C typical
+  interface: I²C addresses 0x44 to 0x47, push-pull ALERT
+drawing_handoff:
+  package_reference: TI SNAS778D revised July 2024. Pin functions p. 4, layout pp. 35–37, DEH0008A-C01 pp.
+    44–46, unprotected family cavity p. 41, order and mark p. 50.
+  dimensions: DEH 2.5 ±0.1 mm square, 0.7–0.8 mm high after removing cover. Allow 1.04 mm maximum height with
+    tape and room for removal tab.
+  orientation: Top view pin 1 SDA upper left, 4 SCL lower left, 5 VDD lower right. Pad 9 is optional thermal
+    contact, separate from pin 7 ADDR1 per outline and stencil figures.
+  marking: TI p. 50 fixed P H for HDC3021DEHR. Illustrative spacing on clear area outside opening. Production
+    and date codes excluded.
+  model_reference: Post-assembly illustration with peelable cover removed. Cavity based on family section p.
+    41. Aperture finish and ink position illustrative.
+  land_pattern: DEH example pp. 45–46 outer 0.60 × 0.25 mm lands at 2.30 mm row spacing. Exposed copper 1.20
+    × 1.90 with centred 1.13 × 1.71 paste window, nominal 85%. Stencil caption says pad 7 but both drawings
+    identify centre as 9.
+  board_evidence: Adafruit HDC3021 X1 WSON8 has HDC302X value. SDA, ADDR, ALERT, SCL, VCC, RESET, ADDR1, GND
+    in manufacturer order. Original centre PAD isolated 1.0 × 1.9 mm, narrower than TI. Title selects peelable
+    HDC3021 option.
+  assembly: Strap both address inputs. Treat ALERT as push-pull. TI p. 4 permits an unsoldered EP, a floating land (preferred) or ground. Compare isolated paste and thermal path.
+    Keep sensing surface free of flux and contaminants. Remove temporary tape after assembly before use.

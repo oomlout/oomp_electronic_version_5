@@ -14,6 +14,7 @@ procurement_notes: ''
 dimensions_mm:
   length: 5
   width: 3
+  height: 1.1
   maximum_height: 1.2
   lead_pitch: 1.25
 electrical:
@@ -62,5 +63,8 @@ drawing_handoff:
   dimensions: Body 5 × 3 mm. Height up to 1.2 mm. Pitch 1.25 mm.
   orientation: Pin 1 VDD, pin 7 serial data (SDL on symbol, SDA in drawing), pin 8 SCL.
   land_pattern: Check the vent location and the 0.8 × 0.5 mm contacts in the bottom view.
-  model_reference: Package_LGA:NXP_LGA-8_3x5mm_P1.25mm_H1.1mm
+  model_reference: NXP 98ASA00260D p. 39. Nominal 5 × 3 × 1.1 mm drawing model with metal lid and vent. Base thickness, finish and pin index are illustrative.
+  marking: Figure 11 identifies the pin 1 area but specifies no fixed legend. Omit lettering pending a verified exact-order photograph.
+  board_evidence: Adafruit MPL3115A2 IC1. P$1 to P$8 follow VDD, CAP, GND, VDDIO, INT2, INT1, SDA and SCL. Both rails use 3.3 V. Original pads are 1.90 × 0.60 mm at 1.25 mm pitch on 3.00 mm row centres. KiCad pads are 1.20 × 0.50 mm on 2.30 mm row centres.
+  assembly: Check solder volume and pad overlap before substituting the land pattern. Keep the pressure port clear of coatings, debris and cleaning fluids. Confirm pin 1 and CAP decoupling. R1 is a reel choice.
 name_readable_override: NXP MPL3115A2R1 pressure sensor and altimeter

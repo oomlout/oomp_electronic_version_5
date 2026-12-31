@@ -1,0 +1,124 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_pic
+taxonomy_5: ssop_20
+taxonomy_14: microchip
+taxonomy_15: pic16f88_i_ss
+name_readable_override: Microchip PIC16F88-I/SS 8-bit PIC microcontroller, SSOP-20
+manufacturer: Microchip
+part_number_manufacturer: PIC16F88-I/SS
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/PIC16F88-I-SS/529782
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/30487D.pdf
+datasheet_note: Microchip DS30487D pp. 2, 163, 177, 205, 210 and 227. Industrial SSOP-20.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_microcontroller_8_bit_pic_ssop_20_microchip_pic16f88_i_ss
+  machine_solder: Package_SO:SSOP-20_5.3x7.2mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: RA2/AN2/CVREF/VREF-
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: RA3/AN3/VREF+/C1OUT
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: RA4/AN4/T0CKI/C2OUT
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: RA5/~{MCLR}/VPP
+    type: input
+  pin_5:
+    number: '5'
+    name: VSS
+    type: power_in
+  pin_6:
+    number: '6'
+    name: VSS
+    type: power_in
+  pin_7:
+    number: '7'
+    name: RB0/INT/CCP1
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: RB1/SDI/SDA
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: RB2/SDO/RX/DT
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: RB3/PGM/CCP1
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: RB4/SCK/SCL
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: RB5/~{SS}/TX/CK
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: RB6/AN5/PGC/T1OSO/T1CKI
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: RB7/AN6/PGD/T1OSI
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: VDD
+    type: power_in
+  pin_16:
+    number: '16'
+    name: VDD
+    type: power_in
+  pin_17:
+    number: '17'
+    name: RA6/OSC2/CLKO
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: RA7/OSC1/CLKI
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: RA0/AN0
+    type: bidirectional
+  pin_20:
+    number: '20'
+    name: RA1/AN1
+    type: bidirectional
+dimensions_mm:
+  length: 7.2
+  width: 5.3
+  height: 2.0
+  maximum_height: 2.0
+  overall_width_across_leads: 7.8
+  lead_pitch: 0.65
+electrical:
+  supply_voltage: 4.0 to 5.5 V
+  clock: 20 MHz maximum HS oscillator
+  temperature: -40 to +85 C
+  ccp1: CCPMX selects RB0 or RB3
+drawing_handoff:
+  package_reference: SSOP 20
+  dimensions: KiCad SSOP-20 with 7.8 mm span and 7.2 mm length. Scale native height 2.10 to 2.00 mm maximum of the
+    drawing. Ink positioning is illustrative.
+  orientation: Top view counterclockwise from RA2. Pair supply pins on each side and observe the alternate CCP1
+    routing.
+  land_pattern: Use 0.65 pitch SSOP-20, body 5.30 by 7.20 and lead span 7.80 mm. Check overlap with legacy 7.25
+    rows.
+  marking: P. 205 shows PIC16F88 and -I/SS with pin one lower left. Omit date and lot fields, logo and packaging
+    indicator.
+  model_reference: KiCad SSOP-20 with 7.8 mm span and 7.2 mm length. Scale native height 2.10 to 2.00 mm maximum
+    of the drawing. Ink positioning is illustrative.
+  board_evidence: IC1 on sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack. PIC16F88-SSOP, 20 lands on 0.65
+    pitch and 7.25 row centres. MCLR 4, VSS 5/6, VDD 15/16, serial RX 9, ICSP 13/14, oscillator 17/18. Reject smaller
+    18-pin SOIC or DIP.
+  assembly: Hold assembly. Check ICSP voltage, clock, code, dual supply pairs and actual row overlap.

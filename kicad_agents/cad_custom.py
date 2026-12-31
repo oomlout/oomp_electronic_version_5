@@ -151,7 +151,7 @@ def acoustic_port(data, root, boxes, contacts, used, body):
         'view', 'body', 'margin', 'pads', 'pin_one', 'evidence', 'acoustic_port', 'smd_paste_sizes'}
         and all(len(row) in (5, 6) for row in data['pads']),
         'Acoustic port needs simple top-view SMD lands')
-    require(isinstance(port, dict) and set(port) - {'paste_inner', 'paste_axes'} == {
+    require(isinstance(port, dict) and set(port) - {'paste_inner', 'paste_outer', 'paste_axes'} == {
         'ground', 'x', 'y', 'hole', 'inner', 'outer', 'paste_gap'}, 'Invalid acoustic port fields')
     n = pin_id(port['ground'])
     x, y, hole, inner, outer, gap = (number(port[k]) for k in
@@ -159,10 +159,14 @@ def acoustic_port(data, root, boxes, contacts, used, body):
     require(n not in used and 0 < hole < inner < outer and 0 < gap < inner / math.sqrt(2),
             'Invalid acoustic hole, ground ring or paste gap')
     paste_inner = number(port.get('paste_inner', inner))
+    paste_outer = number(port.get('paste_outer', outer))
     axes = port.get('paste_axes', 'diagonal')
-    require(inner <= paste_inner < outer and axes in ('diagonal', 'orthogonal'),
-            'Acoustic stencil must stay within the ground ring and specify supported gap axes')
-    box = bounds(x, y, outer, outer)
+    require(inner <= paste_inner < min(outer, paste_outer) and axes in ('diagonal', 'orthogonal'),
+            'Acoustic stencil must overlap the ground ring, clear the port and specify supported gap axes')
+    # ADMP401 Fig. 5 specifies overprint. Check its clearance separately
+    # from the copper geometry, which must retain the land drawing diameter.
+    envelope = max(outer, paste_outer)
+    box = bounds(x, y, envelope, envelope)
     require(body[0] <= box[0] and body[1] <= box[1] and box[2] <= body[2] and box[3] <= body[3]
             and all(separate(box, b) for b in boxes), 'Acoustic port outside body or overlapping a land')
     boxes.append(box)
@@ -180,7 +184,7 @@ def acoustic_port(data, root, boxes, contacts, used, body):
     # Clip both arcs to the same straight slot edges, 24 chords per quadrant.
     for quadrant in range(4):
         points = []
-        for diameter, direction in ((outer, 1), (paste_inner, -1)):
+        for diameter, direction in ((paste_outer, 1), (paste_inner, -1)):
             span = math.pi/4 - math.asin(gap / diameter)
             for i in range(-12, 13):
                 a = quadrant*math.pi/2 + direction*span*i/12
@@ -756,8 +760,8 @@ def check_thermal_pin(pin, net):
             'Check exposed pad net and electrical type')
 
 
-def check(key, selections, masters):
-    """A custom source is local to one reviewed row. Validate electrical numbers before emitting assets."""
+def registered_selection(key, selections):
+    """Check the reviewed source IDs without requiring a KiCad installation."""
     custom = [selections.get(k) for k in KINDS if (selections.get(k) or '').startswith(LIB + ':')]
     if not custom:
         return
@@ -770,8 +774,21 @@ def check(key, selections, masters):
                 and partial['symbol'] == LIB + ':' + key
                 and not partial['machine_solder'] and not partial['hand_solder']):
             row = partial
-    require(set(custom) == {LIB + ':' + key} and selections.get('allow_project_fallback') is False and
-            all(row.get(k) == selections.get(k) for k in KINDS), 'Unregistered custom CAD selection')
+    require(row and set(custom) == {LIB + ':' + key} and selections.get('allow_project_fallback') is False,
+            f'{key}: Unregistered custom CAD selection')
+    for kind in KINDS:
+        require(row.get(kind) == selections.get(kind),
+                f'{key}: Unregistered custom CAD selection for {kind}, '
+                f'expected {row.get(kind)!r}, got {selections.get(kind)!r}')
+    return row
+
+
+def check(key, selections, masters):
+    """Validate the reviewed recipe and electrical numbers before emitting assets."""
+    row = registered_selection(key, selections)
+    if not row:
+        return
+    custom = {LIB + ':' + key}
     spec = recipe(key)
     require(('symbol' in spec) == (row['symbol'] in custom) and
             ('footprint' in spec) == any(row[k] in custom for k in KINDS[1:]),

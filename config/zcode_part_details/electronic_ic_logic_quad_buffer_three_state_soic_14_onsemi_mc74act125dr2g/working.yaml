@@ -1,0 +1,96 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: quad_buffer_three_state
+taxonomy_5: soic_14
+taxonomy_14: onsemi
+taxonomy_15: mc74act125dr2g
+name_readable_override: onsemi MC74ACT125DR2G quad tri-state buffer, SOIC-14
+manufacturer: onsemi
+part_number_manufacturer: MC74ACT125DR2G
+product_url: https://www.digikey.co.uk/en/products/detail/onsemi/MC74ACT125DR2G/919144
+datasheet_url: https://www.onsemi.com/pdf/datasheet/mc74ac125-d.pdf
+datasheet_note: onsemi MC74AC125/D Rev. 10 pp. 1, 2, 4, 5 and 7. ACT variant, SOIC-14 NB case 751A-03.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_logic_quad_buffer_three_state_soic_14_onsemi_mc74act125dr2g
+  machine_solder: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{A0}
+    type: input
+  pin_2:
+    number: '2'
+    name: B0
+    type: input
+  pin_3:
+    number: '3'
+    name: O0
+    type: tri_state
+  pin_4:
+    number: '4'
+    name: ~{A1}
+    type: input
+  pin_5:
+    number: '5'
+    name: B1
+    type: input
+  pin_6:
+    number: '6'
+    name: O1
+    type: tri_state
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: O3
+    type: tri_state
+  pin_9:
+    number: '9'
+    name: B3
+    type: input
+  pin_10:
+    number: '10'
+    name: ~{A3}
+    type: input
+  pin_11:
+    number: '11'
+    name: O2
+    type: tri_state
+  pin_12:
+    number: '12'
+    name: B2
+    type: input
+  pin_13:
+    number: '13'
+    name: ~{A2}
+    type: input
+  pin_14:
+    number: '14'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 8.7
+  width: 3.9
+  height: 1.75
+  maximum_height: 1.75
+  overall_width_across_leads: 6.0
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 4.5 to 5.5 V
+  logic: ACT with TTL-compatible inputs
+  operation: A low enables noninverting path from B to O. A high places output in high impedance.
+drawing_handoff:
+  package_reference: SOIC 14
+  dimensions: KiCad 8.70 by 3.90 mm narrow body within case limits. Lead span 6.00, maximum height 1.75. Text placement
+    illustrative.
+  orientation: Top view pin 1 A0 by index. Control inputs A0 to A3 active low.
+  land_pattern: 1.27 mm pitch SOIC-14 narrow. Check 6.50 mm overall land span on p. 7 against legacy long lands.
+  marking: P. 5 identifies ACT125. Include fixed Pb-free G per p. 1 and omit factory, wafer and date fields.
+  model_reference: KiCad 8.70 by 3.90 mm narrow body within case limits. Lead span 6.00, maximum height 1.75. Text
+    placement illustrative.
+  board_evidence: U2 on sparkfun_pocket_avr_programmer_avr_pocket_programmer. 74ACT125D SO14 at 1.27 pitch, enable
+    pins 1/4/10/13 tied CTL. Four paths 2>3 reset, 5>6 MOSI, 9>8 MISO, 12>11 clock. GND 7, TARGET-PWR 14.
+  assembly: Hold assembly. Verify target voltage, logic thresholds and tri-state enable polarity. Do not substitute
+    HC without checking thresholds.

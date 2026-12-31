@@ -1,0 +1,63 @@
+taxonomy_2: transistor
+taxonomy_3: to_220
+taxonomy_4: mosfet
+taxonomy_5: n_channel
+taxonomy_6: enhancement_mode
+taxonomy_7: 60_volt
+taxonomy_14: onsemi
+taxonomy_15: rfp30n06le
+name_readable_override: onsemi RFP30N06LE 60 V N-channel logic-level MOSFET, TO-220AB
+manufacturer: onsemi
+part_number_manufacturer: RFP30N06LE
+product_url: https://www.digikey.co.uk/en/products/detail/onsemi/RFP30N06LE/458769
+datasheet_url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/843/RFP30N06LE_RF1S30N06LESM.pdf
+datasheet_note: Fairchild Semiconductor RFP30N06LE Rev. B1, January 2004, pp. 1–2. TO-220AB order, terminal assignment
+  and marking. Legacy board value omits a zero.
+kicad:
+  symbol: Transistor_FET:Q_NMOS_GDS
+  machine_solder: Package_TO_SOT_THT:TO-220-3_Vertical
+  hand_solder: Package_TO_SOT_THT:TO-220-3_Vertical_Handsoldering
+pins:
+  pin_1:
+    number: '1'
+    name: G
+    type: input
+  pin_2:
+    number: '2'
+    name: D
+    type: passive
+  pin_3:
+    number: '3'
+    name: S
+    type: passive
+dimensions_mm:
+  length: 10.0
+  width: 28.78
+  height: 4.5
+  lead_pitch: 2.54
+  lead_length: 13.08
+  lead_width: 0.8
+  lead_thickness: 0.525
+  mounting_hole_diameter: 3.6
+  tab_thickness: 1.3
+electrical:
+  drain_source_voltage: 60 V maximum
+  gate_source_voltage: +10 / -8 V absolute maximum
+  continuous_current: 30 A maximum, observe case temperature and thermal derating
+  on_resistance: 47 mΩ maximum at 5 V gate drive, 30 A drain current
+drawing_handoff:
+  package_reference: RFP30N06LE vertical TO-220AB, straight leads and live metal drain tab
+  dimensions: No dimensioned TO-220AB outline in this sheet. Approximate display only using FQP30N06L Fig. 16 geometry,
+    not its electrical ratings. Body 10.00 by 9.20, depth 4.50, lead reach 13.08, tab projection 6.50 mm. Verify
+    actual device before mechanical design.
+  orientation: Marking face toward viewer with leads down. Left 1 gate, centre 2 drain, right 3 source. Exposed
+    tab is drain.
+  land_pattern: KiCad 2.54 pitch with 1.10 drills. Legacy holes 1.016 mm. Check finished holes against actual leads
+    and confirm heat sink clearance.
+  marking: P. 1 P30N06LE only. Type size and position illustrative.
+  model_reference: No dimensioned TO-220AB outline in this sheet. Approximate display only using FQP30N06L Fig.
+    16 geometry, not its electrical ratings. Body 10.00 by 9.20, depth 4.50, lead reach 13.08, tab projection 6.50
+    mm. Verify actual device before mechanical design.
+  board_evidence: Q1 on sparkfun_mosfet_power_control_kit_spark_fun_mosfet_power_control_kit. RFP30N6LE TO220V,
+    1.016 drill and 2.54 pitch. Gate 1 CONTROL, drain 2 HIGH-CURRENT, source 3 ground.
+  assembly: Hold assembly. Confirm gate drive, drain-tab isolation and current derating. Spelling differs from candidate.

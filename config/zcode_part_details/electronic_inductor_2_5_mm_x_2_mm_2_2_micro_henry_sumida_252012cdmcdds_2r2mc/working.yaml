@@ -1,0 +1,54 @@
+taxonomy_2: inductor
+taxonomy_3: 2_5_mm_x_2_mm
+taxonomy_4: 2_2_micro_henry
+taxonomy_14: sumida
+taxonomy_15: 252012cdmcdds_2r2mc
+name_readable_override: Sumida 252012CDMCDDS-2R2MC 2.2 µH shielded molded power inductor
+manufacturer: Sumida
+part_number_manufacturer: 252012CDMCDDS-2R2MC
+product_url: https://uploadcdn.oneyac.com/attachments/files/brand_pdf/sumidacorporation/47/44/252012CDMCD_DS.pdf#page=3
+datasheet_url: https://uploadcdn.oneyac.com/attachments/files/brand_pdf/sumidacorporation/47/44/252012CDMCD_DS.pdf
+datasheet_note: Sumida 252012CDMCD/DS version 2020-10-08 via Oneyac. Package p. 1, land pattern p. 2, exact 2R2MC order
+  and ratings p. 3. Four manufacturer pages plus distributor page.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_2_5_mm_x_2_mm_2_2_micro_henry_sumida_252012cdmcdds_2r2mc
+  hand_solder: ''
+pins:
+  pin_1:
+    number: '1'
+    name: '1'
+    type: passive
+  pin_2:
+    number: '2'
+    name: '2'
+    type: passive
+dimensions_mm:
+  length: 2.5
+  width: 2.0
+  height: 1.2
+  maximum_height: 1.2
+  termination_length: 0.6
+  termination_gap: 1.3
+electrical:
+  inductance: 2.2 µH at 1 MHz, 0.1 V
+  tolerance: ±20%
+  dc_resistance: 68 mΩ typical, 82 mΩ maximum at 20 °C
+  saturation_current: 2.80 A per Max. column, 3.30 A typical, at 30% inductance drop.
+  temperature_rise_current: 3.00 A typical at 40 °C rise above 25 °C ambient, per p. 3 test PCB.
+  operating_temperature: −55 to +125 °C including self-heating.
+drawing_handoff:
+  package_reference: Sumida 252012CDMCD/DS, magnetically shielded metal compound molding.
+  dimensions: 2.5 ±0.2 × 2.0 ±0.2 mm. Height 1.20 mm maximum. Contact length 0.6 ±0.2 mm on bottom, 1.3 mm nominal gap.
+  orientation: Nonpolar two-terminal inductor. Top view with pad 1 at left by convention.
+  marking: Sumida p. 1 shows the family with a blank top. Exact production marking unverified. Leave the display plain.
+  model_reference: Sumida p. 1 outline, underside and side views, at maximum height. Side return depth, contact thickness,
+    chamfers and finish illustrative.
+  land_pattern: Custom copper per Sumida p. 2. Two 0.90 × 2.20 mm lands on 1.90 mm centres, 1.00 mm gap, 2.80 mm outer
+    span.
+  board_evidence: Rank 1001. Adafruit BQ25185 L1 value explicitly 252012CDMCDDS-2R2MC despite an INDUCTOR_TAIYOYUDEN_NRH2412T
+    package alias. Two 1 × 2 mm lands 1.45 mm apart from N$4 to 3.3 V. Original 0.45 mm gap differs from the recommended
+    1.00 mm.
+  assembly: Hold assembly. Verify DCR, temperature rise, buck saturation margin and contact overlap. Do not identify
+    by legacy name. Check the narrower original pad spacing against the manufacturer land drawing.
+procurement_notes: Tape and reel, 3000 pieces. MSL 1.

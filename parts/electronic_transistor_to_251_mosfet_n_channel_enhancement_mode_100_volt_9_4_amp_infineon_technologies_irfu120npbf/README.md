@@ -35,6 +35,7 @@ Find this part by its short code **`4SAPKI`** or the three words **kingdom endor
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

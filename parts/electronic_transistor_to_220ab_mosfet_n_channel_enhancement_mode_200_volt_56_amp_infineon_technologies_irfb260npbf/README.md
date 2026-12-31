@@ -35,6 +35,7 @@ Find this part by its short code **`6SSE3X`** or the three words **purity chair 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

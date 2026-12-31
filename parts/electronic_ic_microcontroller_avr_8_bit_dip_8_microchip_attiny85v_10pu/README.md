@@ -1,0 +1,197 @@
+# Microchip ATtiny85V-10PU 8 KB AVR, PDIP-8
+
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/avr_8_bit/dip_8/microchip/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
+
+Find this part by its short code **`3BG7A`** or the three words **fence evolve merry**.
+
+
+
+
+
+
+## Drawing and model handoff
+
+- **assembly** — Hold assembly. Verify 0.8128 mm drills or socket, fuse settings, firmware and supply versus clock.
+- **board evidence** — IC1 on adafruit_tv_b_gone_kit_tv_b_gone_3. Source ATTINY85V-10P, no XML identity comparison. DIP8 7.62 rows and 2.54 pitch. RESET 1, XTAL 2/3, GND 4, MOSI/MISO/SCK 5/6/7, VCC 8. PU is the matte tin DIP option per p.206. SOIC-8 ATTINY85-20SU is a different speed and body.
+- **dimensions** — Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm display height including tails. Row spacing 7.62, pitch 2.54 mm.
+- **land pattern** — Use standard 7.62 mm KiCad DIP-8. Check finished drill for formed leads.
+- **marking** — P.207 identifies index and outline. Exact fixed stamp unverified. Leave display lettering blank.
+- **model reference** — Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm display height including tails. Row spacing 7.62, pitch 2.54 mm.
+- **orientation** — Top view with notch left, PB5 pin one at lower left.
+- **package reference** — DIP 8
+
+
+[KiCad model availability, sources and placement](data/intake_assets.yaml)
+
+
+
+## At a glance
+
+| Detail | Value |
+| --- | --- |
+| Manufacturer | Microchip |
+| OOMP ID | `electronic_ic_microcontroller_avr_8_bit_dip_8_microchip_attiny85v_10pu` |
+| Type | IC |
+| Package / style | dip 8 |
+| Length &#x00D7; width | 9.27 &#x00D7; 7.874 mm |
+| Documented pins | 8 |
+
+
+## Electrical specifications
+
+| Property | Value |
+| --- | --- |
+| Clock | 10 MHz maximum at suitable supply |
+| Flash | 8 KB |
+| Supply voltage | 1.8 to 5.5 V, observe speed curve p.163 |
+| Temperature | -40 to +85 C |
+
+
+
+
+
+## Engineering drawings
+
+
+[![Microchip ATtiny85V-10PU 8 KB AVR, PDIP-8 A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
+
+
+
+
+
+
+
+
+
+
+## General dimensions
+
+| Measurement | Value |
+| --- | ---: |
+| Height | 6.98 mm |
+| Lead Pitch | 2.54 mm |
+| Length | 9.27 mm |
+| Row Spacing | 7.62 mm |
+| Width | 7.874 mm |
+
+
+
+
+## Identifiers
+
+| Identifier | Value |
+| --- | --- |
+| Manufacturer part number | `ATTINY85V-10PU` |
+
+
+
+
+## Pins
+
+| Pin | Name | Type |
+| ---: | --- | --- |
+| 1 | ~{RESET}/PB5 | bidirectional |
+| 2 | XTAL1/PB3 | bidirectional |
+| 3 | XTAL2/PB4 | bidirectional |
+| 4 | GND | power_in |
+| 5 | AREF/PB0 | bidirectional |
+| 6 | PB1 | bidirectional |
+| 7 | PB2 | bidirectional |
+| 8 | VCC | power_in |
+
+
+
+
+## Datasheet
+
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://www.digikey.co.uk/en/products/detail/microchip-technology/ATTINY85V-10PU/735471)
+
+
+
+Atmel 2586Q August 2013, pinout p.2, speed p.163, matte tin code p.206, 8P3 p.207.
+
+
+
+
+
+## Used in projects
+
+[Browse confirmed project usage](https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html#electronic_ic_microcontroller_avr_8_bit_dip_8_microchip_attiny85v_10pu)
+
+
+
+<details>
+<summary>Classification</summary>
+
+| Level | Value |
+| --- | --- |
+| 1 | `electronic` |
+| 2 | `ic` |
+| 3 | `microcontroller` |
+| 4 | `avr_8_bit` |
+| 5 | `dip_8` |
+| 14 | `microchip` |
+| 15 | `attiny85v_10pu` |
+
+</details>
+
+
+## Files
+
+<!-- oomp-part-file-table -->
+
+| Image type | Image | Link |
+| --- | :---: | --- |
+| **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
+| **KiCad library guide** | — | [MD](data/kicad/README.md) |
+| **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
+| **KiCad symbol library** | — | [KICAD_SYM](data/kicad/electronic_ic_microcontroller_avr_8_bit_dip_8_microchip_attiny85v_10pu.kicad_sym) |
+| **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
+| **Machine-solder footprint drawing** | <img src="data/kicad/kicad_footprint_machine_solder.png" alt="Machine-solder footprint drawing" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder.svg) · [PNG](data/kicad/kicad_footprint_machine_solder.png) |
+| **Machine-solder footprint (without silkscreen)** | <img src="data/kicad/kicad_footprint_machine_solder_bare.png" alt="Machine-solder footprint (without silkscreen)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare.png) |
+| **Machine-solder footprint (without silkscreen, square view)** | <img src="data/kicad/kicad_footprint_machine_solder_bare_square.png" alt="Machine-solder footprint (without silkscreen, square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_bare_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_bare_square.png) |
+| **Machine-solder footprint (square view)** | <img src="data/kicad/kicad_footprint_machine_solder_square.png" alt="Machine-solder footprint (square view)" width="160"> | [SVG](data/kicad/kicad_footprint_machine_solder_square.svg) · [PNG](data/kicad/kicad_footprint_machine_solder_square.png) |
+| **KiCad symbol, unit 1** | <img src="data/kicad/kicad_symbol_unit_1.png" alt="KiCad symbol, unit 1" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1.svg) · [PNG](data/kicad/kicad_symbol_unit_1.png) |
+| **KiCad symbol, unit 1 (square view)** | <img src="data/kicad/kicad_symbol_unit_1_square.png" alt="KiCad symbol, unit 1 (square view)" width="160"> | [SVG](data/kicad/kicad_symbol_unit_1_square.svg) · [PNG](data/kicad/kicad_symbol_unit_1_square.png) |
+| **Machine-solder footprint guide** | — | [MD](data/kicad/machine_solder/README.md) |
+| **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_microcontroller_avr_8_bit_dip_8_microchip_attiny85v_10pu.kicad_mod) |
+| **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
+| **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **PCB pad numbers** | <img src="data/drawings/pad_map_300.png" alt="PCB pad numbers" width="160"> | [SVG](data/drawings/pad_map.svg) · [PNG](data/drawings/pad_map.png) · [Preview](data/drawings/pad_map_300.png) |
+| **KiCad footprint coordinates in mm** | — | [CSV](data/drawings/pads.csv) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
+| **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
+| **Intake assets** | — | [YAML](data/intake_assets.yaml) |
+| **Dip-8 w7.62mm** | — | [STEP](data/kicad_models/Package_DIP.3dshapes/DIP-8_W7.62mm.step) |
+| **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
+| **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
+| **Web catalogue file index** | — | [YAML](web.yaml) |
+| **Part definition and build recipe** | — | [YAML](working.yaml) |
+
+<!-- /oomp-part-file-table -->
+
+
+[View this part on GitHub](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_avr_8_bit_dip_8_microchip_attiny85v_10pu)
+
+
+
+[Browse this category](../../navigation/electronic/ic/microcontroller/avr_8_bit/dip_8/microchip/README.md)
+
+
+---
+
+[OOMP Electronics](../../README.md) · [How to update a part](../../ADDING_COMPONENTS.md) · [Back to part details](#at-a-glance)
+
+Roboclick generates this page from the part definition and the [component template](../../source_file/template_jinja/oomp_category/template_jinja_markdown/working.md.j2).

@@ -35,6 +35,7 @@ Find this part by its short code **`3AD6LK`** or the three words **across right 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

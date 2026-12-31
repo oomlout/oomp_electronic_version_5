@@ -35,6 +35,7 @@ Find this part by its short code **`1DPIXY`** or the three words **casino bridge
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

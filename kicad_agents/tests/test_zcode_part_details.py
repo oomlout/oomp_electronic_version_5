@@ -12,6 +12,20 @@ from kicad_agents import zcode_part_assets as assets
 PART = "electronic_resistor_0603_240_ohm"
 
 
+@pytest.mark.parametrize('key', [
+    'electronic_ic_power_management_dual_linear_voltage_regulator_1_8_volt_3_3_volt_sot_23_6_diodes_incorporated_ap7312_1833w6_7',
+    'electronic_ic_sensor_linear_hall_effect_sot_23_texas_instruments_drv5053vaqdbzr',
+])
+def test_custom_intake_checks_reviewed_hand_solder_before_build(key, monkeypatch):
+    part = intake.read_definition(intake.ROOT / intake.SOURCE / key / 'working.yaml')
+    monkeypatch.setattr(working_oomp_populate, 'legacy_options', lambda **kw: [])
+    monkeypatch.setattr(working_oomp_populate, 'load_definitions', lambda *args: [part])
+    working_oomp_populate.main(exact_part_id=key, check_definition=True)
+    part['kicad']['hand_solder'] = ''
+    with pytest.raises(ValueError, match='hand_solder'):
+        working_oomp_populate.main(exact_part_id=key, check_definition=True)
+
+
 def test_mic5225_pin_template_keeps_its_own_datasheet_and_drawing(tmp_path):
     key = 'electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr'
     source = intake.ROOT / intake.SOURCE / key / 'working.yaml'

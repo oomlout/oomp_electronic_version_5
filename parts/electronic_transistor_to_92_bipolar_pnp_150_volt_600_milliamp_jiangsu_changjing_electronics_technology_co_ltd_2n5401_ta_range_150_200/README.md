@@ -35,6 +35,7 @@ Find this part by its short code **`1S13RG`** or the three words **collect prote
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

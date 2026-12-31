@@ -1,0 +1,94 @@
+taxonomy_2: ic
+taxonomy_3: driver
+taxonomy_4: h_bridge_motor
+taxonomy_5: hvssop_10_ep
+taxonomy_14: texas_instruments
+taxonomy_15: drv8830dgqr
+name_readable_override: Texas Instruments DRV8830DGQR I²C brushed DC motor driver, PowerPAD HVSSOP-10
+manufacturer: Texas Instruments
+part_number_manufacturer: DRV8830DGQR
+product_url: https://www.ti.com/product/DRV8830
+datasheet_url: https://www.ti.com/lit/gpn/DRV8830
+datasheet_note: TI SLVSAB2G revised December 2015. Pin functions p. 3, operating limits pp. 4–5, ordering and
+  mark p. 22, DGQ0010E outline, lands and stencil pp. 27–29.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_driver_h_bridge_motor_hvssop_10_ep_texas_instruments_drv8830dgqr
+  machine_solder: Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.73x1.98mm
+pins:
+  pin_1:
+    number: '1'
+    name: OUT2
+    type: output
+  pin_2:
+    number: '2'
+    name: ISENSE
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: OUT1
+    type: output
+  pin_4:
+    number: '4'
+    name: VCC
+    type: power_in
+  pin_5:
+    number: '5'
+    name: GND
+    type: power_in
+  pin_6:
+    number: '6'
+    name: nFAULT
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: A0
+    type: input
+  pin_8:
+    number: '8'
+    name: A1
+    type: input
+  pin_9:
+    number: '9'
+    name: SDA
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: SCL
+    type: input
+  pin_11:
+    number: '11'
+    name: EP_GND
+    type: power_in
+dimensions_mm:
+  length: 4.9
+  width: 3
+  body_width: 3
+  body_length: 3
+  height: 1.05
+  maximum_height: 1.1
+  lead_pitch: 0.5
+  exposed_pad_width: 1.73
+  exposed_pad_length: 2
+electrical:
+  supply_voltage: 2.75 to 6.8 V
+  peak_current: 1 A continuous or peak with adequate heatsinking
+  interface: I²C with two ternary address inputs
+  temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: TI SLVSAB2G revised December 2015. Pin functions p. 3, operating limits pp. 4–5, ordering
+    and mark p. 22, DGQ0010E outline, lands and stencil pp. 27–29.
+  dimensions: DGQ0010E body 3 × 3 mm ±0.10. Overall lead span 4.9 ±0.15 mm, maximum height 1.1 mm. EP limits
+    1.63–1.83 × 1.90–2.10 mm.
+  orientation: Top view pin 1 OUT2 upper left, GND 5 lower left, SCL 10 upper right. Number the exposed ground
+    11 and bond to GND.
+  marking: TI p. 22 DRV8830DGQR marking 8830. Illustrative typography, omit trace codes.
+  model_reference: Drawing-based DGQ0010E display package including exposed ground and gull-wing leads. Approximate
+    mould bevel, bends and ink placement.
+  land_pattern: KiCad MSOP-10 1.73 × 1.98 mm EP is within the package EP limits. TI example uses larger 2.20
+    × 3.10 mm copper with 1.83 × 2.10 mask opening and 1.45 × 0.30 leads at 4.40 mm centres. Compare stencil
+    and thermal design independently.
+  board_evidence: SparkFun MiniMoto U1 original MSOP-10-GNDPAD. 0.305 × 0.889 mm leads on 0.50 mm pitch and
+    4.219 mm centres. Original GND PowerPAD maps to 11 with 2.083 × 2.794 mm after rotation. OUT2/ISENSE/OUT1
+    1–3, VCC 4, GND 5, FAULT 6, A0/A1 7/8 and SDA/SCL 9/10 agree.
+  assembly: Verify motor stall current, ISENSE resistor and fault pull-up. Recheck address straps, thermal
+    vias, EP soldering and peripheral lead overlap. Select DGQ with leads, not DRC.

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_sot_416fl_mosfet_p_channel_enhancement_mode_20_volt_100_milliamp_rohm_re1c001zptl](electronic_transistor_sot_416fl_mosfet_p_channel_enhancement_mode_20_volt_100_milliamp_rohm_re1c001zptl.kicad_mod)
+
+Source: `OOMP_Custom:electronic_transistor_sot_416fl_mosfet_p_channel_enhancement_mode_20_volt_100_milliamp_rohm_re1c001zptl`. [License](../LICENSE.md).

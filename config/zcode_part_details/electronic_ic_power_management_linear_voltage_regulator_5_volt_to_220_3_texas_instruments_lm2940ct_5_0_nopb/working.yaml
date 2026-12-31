@@ -1,0 +1,56 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: linear_voltage_regulator_5_volt
+taxonomy_5: to_220_3
+taxonomy_14: texas_instruments
+taxonomy_15: lm2940ct_5_0_nopb
+name_readable_override: Texas Instruments LM2940CT-5.0/NOPB 5 V low-dropout regulator, TO-220-3
+manufacturer: Texas Instruments
+part_number_manufacturer: LM2940CT-5.0/NOPB
+product_url: https://www.ti.com/product/LM2940-N
+datasheet_url: https://www.ti.com/lit/gpn/LM2940-N
+datasheet_note: TI SNVS769J pp. 3–5, 22 and 41. LM2940C temperature grade and NDE0003B. Tab is the additional GND
+  terminal in the pin table.
+kicad:
+  symbol: OOMP_Custom:electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm2940ct_5_0_nopb
+  machine_solder: Package_TO_SOT_THT:TO-220-3_Vertical
+pins:
+  pin_1:
+    number: '1'
+    name: IN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: GND
+    type: power_in
+  pin_3:
+    number: '3'
+    name: OUT
+    type: power_out
+dimensions_mm:
+  length: 28.7
+  width: 10.16
+  height: 4.57
+  body_length: 8.64
+  lead_pitch: 2.54
+  mounting_hole_diameter: 3.84
+electrical:
+  input_voltage: 6 to 26 V recommended
+  output_voltage: 5 V nominal
+  output_current: 1 A with adequate thermal margin
+  operating_temperature: 0 to 125 C
+  output_capacitor: 22 uF minimum, observe ESR limits over operating temperature
+drawing_handoff:
+  package_reference: TO 220 3
+  dimensions: Package at rest, dimensioned from NDE0003B with unbent leads. Hole centre to tips 25.91 mm. Mould
+    taper, rear step and index approximate. Do not use this pose to infer mounted height.
+  orientation: Viewed from the marked face with tab above, 1 input left, 2 ground centre, 3 output right. Tab grounded.
+    Display rotated 90° CCW.
+  land_pattern: KiCad vertical 2.54 mm pitch, 1.10 mm drills. Check 0.94 × 0.56 mm maximum lead cross section and
+    finished hole tolerances. Legacy 1.00 mm holes are tight. Verify finished drill.
+  marking: TI p. 22 gives LM2940CT and -5.0 P+. Placement illustrative. Omit factory date and lot.
+  model_reference: Package at rest, dimensioned from NDE0003B with unbent leads. Hole centre to tips 25.91 mm. Mould
+    taper, rear step and index approximate. Do not use this pose to infer mounted height.
+  board_evidence: IC2 on sparkfun_raspi_robot_raspi_robot_board. LM2940CT-5.0 TO220-IGO three 1.00 drills, 2.54
+    pitch. Named pads IN/VIN, GND and OUT/VCC in 1/2/3 order.
+  assembly: Hold assembly. Check regulator tab isolation, input headroom, output capacitor ESR and dissipation.

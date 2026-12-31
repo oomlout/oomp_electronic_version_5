@@ -35,6 +35,7 @@ Find this part by its short code **`6XSQHX`** or the three words **range punch i
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

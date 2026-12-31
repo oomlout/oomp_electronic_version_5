@@ -35,6 +35,7 @@ Find this part by its short code **`1H8UUQ`** or the three words **chalk doll or
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

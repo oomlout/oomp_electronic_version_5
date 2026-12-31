@@ -35,6 +35,7 @@ Find this part by its short code **`8CH0PB`** or the three words **sting enable 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

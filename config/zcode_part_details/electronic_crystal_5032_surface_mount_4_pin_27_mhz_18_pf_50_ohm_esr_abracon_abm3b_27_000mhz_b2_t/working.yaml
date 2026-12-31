@@ -1,0 +1,66 @@
+taxonomy_2: crystal
+taxonomy_3: '5032'
+taxonomy_4: surface_mount
+taxonomy_5: 4_pin
+taxonomy_6: 27_mhz
+taxonomy_7: 18_pf
+taxonomy_8: 50_ohm_esr
+taxonomy_14: abracon
+taxonomy_15: abm3b_27_000mhz_b2_t
+name_readable_override: Abracon ABM3B-27.000MHZ-B2-T 27.000 MHz 18 pF 5032 quartz crystal
+manufacturer: Abracon
+part_number_manufacturer: ABM3B-27.000MHZ-B2-T
+product_url: https://www.digikey.co.uk/en/products/detail/abracon-llc/ABM3B-27-000MHZ-B2-T/675324
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588943303505428480-C1985302.pdf
+datasheet_note: Abracon ABM3B rev 2015-08-25. Standard electrical specifications and frequency-dependent ESR p. 1. Order
+  options B, 2 and T, outline, chamfer and lands p. 2. Reflow and packaging p. 3.
+kicad:
+  symbol: Device:Crystal_GND24
+  machine_solder: Crystal:Crystal_SMD_Abracon_ABM3B-4Pin_5.0x3.2mm
+pins:
+  pin_1:
+    number: '1'
+    name: XTAL1
+    type: passive
+  pin_2:
+    number: '2'
+    name: GND
+    type: passive
+  pin_3:
+    number: '3'
+    name: XTAL2
+    type: passive
+  pin_4:
+    number: '4'
+    name: GND
+    type: passive
+dimensions_mm:
+  length: 5.0
+  width: 3.2
+  height: 1.1
+  pad_length: 1.2
+  pad_width: 0.8
+electrical:
+  frequency: 27.000 MHz fundamental
+  load_capacitance: 18 pF
+  shunt_capacitance: 7 pF max
+  esr: 50 Ω maximum
+  drive_level: 10 µW typical, 100 µW maximum
+  tolerance: ±20 ppm at 25 °C, ±50 ppm stability
+  operating_temperature: -20 to +70 °C
+drawing_handoff:
+  package_reference: ABM3B standard height, 1000 per reel. No alternate height or custom load suffix.
+  dimensions: 5.0 ±0.1 × 3.2 ±0.1 mm. Height 1.10 mm maximum. Do not substitute the ABM3B1.
+  orientation: KiCad top view pin 1 at lower left, 3 opposite. Pads 2 and 4 connect to case ground. The default bevel
+    at 1 may instead occur on 4.
+  marking: The family outline on p. 2 does not specify the production face text for this frequency. Leave the illustration
+    plain. Omit date and lot codes.
+  model_reference: Exact KiCad Crystal.3dshapes/Crystal_SMD_Abracon_ABM3B-4Pin_5.0x3.2mm.step with fused pads, base
+    and lid separated at 0.02 and 0.80 mm. Display colour and marking placement illustrative. Reviewed STEP SHA-256
+    6ef4449fbb182987b6329eb0eead618ddedfb08a533d431f277596d9d4944e0b.
+  land_pattern: Abracon p. 2 and KiCad ABM3B use four 1.8 × 1.2 mm lands on 4.0 × 2.4 mm centres.
+  board_evidence: Rank 1010. SparkFun on-screen display Y2 27 MHz connects 1 and 3 to MAX7456 XFB and CLKIN with 22
+    pF shunts C5/C4. Pads 1.90 × 1.10 mm at 3.70 × 2.30 mm centres. Pads 2 and 4 open. Original manufacturer and fitted
+    load are unknown. The 18 pF catalogue choice requires oscillator review.
+  assembly: Hold assembly. Check load including strays, video timing tolerance, oscillator ESR, drive and startup. Ground
+    case pads and review land overlap.

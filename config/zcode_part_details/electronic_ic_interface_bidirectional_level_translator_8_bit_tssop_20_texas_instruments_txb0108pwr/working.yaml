@@ -1,0 +1,121 @@
+taxonomy_2: ic
+taxonomy_3: interface
+taxonomy_4: bidirectional_level_translator_8_bit
+taxonomy_5: tssop_20
+taxonomy_14: texas_instruments
+taxonomy_15: txb0108pwr
+name_readable_override: Texas Instruments TXB0108PWR eight-bit bidirectional level translator, TSSOP-20
+manufacturer: Texas Instruments
+part_number_manufacturer: TXB0108PWR
+product_url: https://www.digikey.co.uk/en/products/detail/texas-instruments/TXB0108PWR/1305699
+datasheet_url: https://www.ti.com/lit/ds/symlink/txb0108.pdf
+datasheet_note: TI SCES643L February 2026 pp.3–4 PW pinout, p.23 PWR order and marking, pp.38–40 PW0020A package.
+kicad:
+  symbol: Logic_LevelTranslator:TXB0108PW
+  machine_solder: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+pins:
+  pin_1:
+    number: '1'
+    name: A1
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: VCCA
+    type: power_in
+  pin_3:
+    number: '3'
+    name: A2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: A3
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: A4
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: A5
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: A6
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: A7
+    type: bidirectional
+  pin_9:
+    number: '9'
+    name: A8
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: OE
+    type: input
+  pin_11:
+    number: '11'
+    name: GND
+    type: power_in
+  pin_12:
+    number: '12'
+    name: B8
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: B7
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: B6
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: B5
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: B4
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: B3
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: B2
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: VCCB
+    type: power_in
+  pin_20:
+    number: '20'
+    name: B1
+    type: bidirectional
+dimensions_mm:
+  length: 6.5
+  width: 4.4
+  overall_width_across_leads: 6.4
+  height: 1.2
+  lead_pitch: 0.65
+electrical:
+  port_a_voltage: 1.2 to 3.6 V
+  port_b_voltage: 1.65 to 5.5 V
+  supply_constraint: VCCA ≤ VCCB
+  operating_temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: TSSOP 20
+  dimensions: Body 6.5 by 4.4 mm with nominal 6.4 mm span, 0.65 pitch and maximum 1.2 mm height. KiCad TSSOP20.
+    Ink positioning is illustrative.
+  orientation: Top view with pin one A1 at index. OE active high on 10, VCCA on 2 and VCCB on 19.
+  land_pattern: Use PW TSSOP20 only. KiCad has 1.475 by 0.4 lands at ±2.8625 mm. Check original board separately.
+  marking: TI package addendum p.23 specifies YE08 for TXB0108PWR. Ink placement illustrative, no tracing fields.
+  model_reference: Body 6.5 by 4.4 mm with nominal 6.4 mm span, 0.65 pitch and maximum 1.2 mm height. KiCad TSSOP20.
+    Ink positioning is illustrative.
+  board_evidence: U1 on adafruit_adafruit_txb0108_pcb_adafruit_txb0108. Explicit TXB0108PWR and TSSOP20. A1 on 1,
+    VCCA 2, A2–8 on 3–9, OE 10, GND 11, B8–2 on 12–18, VCCB 19 and B1 20 match PW. Existing DQSR has different pinout.
+    Board pitch 0.65, row centres 5.8356.
+  assembly: Hold assembly. Check VCCA ≤ VCCB, power sequencing, external pull strengths and bus loading. Compare
+    short 0.9906 mm lands with TI p.39 and KiCad.

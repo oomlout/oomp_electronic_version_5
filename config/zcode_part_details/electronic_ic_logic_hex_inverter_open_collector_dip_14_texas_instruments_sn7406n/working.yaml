@@ -1,0 +1,106 @@
+taxonomy_2: ic
+taxonomy_3: logic
+taxonomy_4: hex_inverter_open_collector
+taxonomy_5: dip_14
+taxonomy_14: texas_instruments
+taxonomy_15: sn7406n
+name_readable_override: Texas Instruments SN7406N hex inverting open-collector buffer, PDIP-14
+manufacturer: Texas Instruments
+part_number_manufacturer: SN7406N
+product_url: https://www.ti.com/product/SN7406
+datasheet_url: https://www.ti.com/lit/gpn/SN7406
+datasheet_note: TI SDLS031A revised December 2001. SN7406N pinout and order p. 1, inverter map and ratings
+  pp. 2–3, production mark p. 5, 14-pin N outline p. 20.
+kicad:
+  symbol: 74xx:74LS06N
+  machine_solder: Package_DIP:DIP-14_W7.62mm
+  hand_solder: Package_DIP:DIP-14_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: 1A
+    type: input
+  pin_2:
+    number: '2'
+    name: 1Y
+    type: open_collector
+  pin_3:
+    number: '3'
+    name: 2A
+    type: input
+  pin_4:
+    number: '4'
+    name: 2Y
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: 3A
+    type: input
+  pin_6:
+    number: '6'
+    name: 3Y
+    type: open_collector
+  pin_7:
+    number: '7'
+    name: GND
+    type: power_in
+  pin_8:
+    number: '8'
+    name: 4Y
+    type: open_collector
+  pin_9:
+    number: '9'
+    name: 4A
+    type: input
+  pin_10:
+    number: '10'
+    name: 5Y
+    type: open_collector
+  pin_11:
+    number: '11'
+    name: 5A
+    type: input
+  pin_12:
+    number: '12'
+    name: 6Y
+    type: open_collector
+  pin_13:
+    number: '13'
+    name: 6A
+    type: input
+  pin_14:
+    number: '14'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 19.05
+  width: 6.35
+  minimum_length: 18.92
+  maximum_length: 19.69
+  minimum_width: 6.1
+  maximum_width: 6.6
+  maximum_seated_height: 5.08
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  supply_voltage: 4.75 to 5.25 V
+  output_high_voltage: 30 V maximum, open collector
+  output_low_current: 40 mA maximum
+  temperature: 0 to +70 °C
+  input_levels: TTL, VIH ≥ 2 V, VIL ≤ 0.8 V
+drawing_handoff:
+  package_reference: TI SDLS031A revised December 2001. SN7406N pinout and order p. 1, inverter map and ratings
+    pp. 2–3, production mark p. 5, 14-pin N outline p. 20.
+  dimensions: TI N drawing 14-pin column, 18.92–19.69 × 6.10–6.60 mm. KiCad display length 19.05 within limits.
+    Seated height 5.08 mm maximum. Below-seat leads extend at least 3.18 mm.
+  orientation: Notch up, 1A at pin 1 upper left. KiCad 74LS06N supplies the same six inverting open-collector
+    units and rails only. Apply standard TTL SN7406N ratings.
+  marking: TI p. 5 SN7406N. One line, pin 1 lower left. No variable codes.
+  model_reference: KiCad default DIP-14 through-hole model. Overall 6.98 mm includes leads below the seat.
+    Typography and line placement illustrative.
+  land_pattern: Board Ø0.8128 mm drills on matching 2.54 mm pitch and 7.62 mm row spacing. Default KiCad Ø0.80
+    mm drills.
+  board_evidence: SparkFun RasPi Robot IC3 original 74*06 N, DIL14. Inputs 1/3/5/9/11/13 are LED1, LED2, C,
+    D, 3A, 1A. Outputs 2/4/6/8/10/12. Pin 7 GND and 14 VCC. Maker inferred from matching SN7406N order.
+  assembly: Verify 5 V supply, TTL drive including low input current, output load pull-ups, thermal and clamp
+    requirements, orientation and finished drills. Do not assume LS-family ratings.

@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_relay_signal_dpdt_double_coil_latching_3_volt_surface_mount_kemet_ee2_3tnuh_l](electronic_relay_signal_dpdt_double_coil_latching_3_volt_surface_mount_kemet_ee2_3tnuh_l.kicad_mod)
+
+Source: `Relay_SMD:Relay_DPDT_Kemet_EE2_NUH_DoubleCoil`. [License](../LICENSE.md).

@@ -1,0 +1,90 @@
+taxonomy_2: ic
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: hlga_10
+taxonomy_14: stmicroelectronics
+taxonomy_15: lps22hbtr
+manufacturer: STMicroelectronics
+part_number_manufacturer: LPS22HBTR
+name_readable_override: STMicroelectronics LPS22HBTR digital barometric pressure sensor, 2 × 2 mm HLGA-10
+product_url: https://www.st.com/resource/en/datasheet/lps22hb.pdf#page=1
+datasheet_url: https://www.st.com/resource/en/datasheet/lps22hb.pdf
+datasheet_note: ST DocID027083 Rev 6 (June 2017). Exact order in Table 1 p. 1. Pin definition and limits pp. 8–11. Fig.
+  23 p. 47 package outline.
+procurement_notes: Tape and reel. Original fitted order and board revision unconfirmed.
+kicad:
+  symbol: Sensor_Pressure:LPS22HB
+  machine_solder: Package_LGA:ST_HLGA-10_2x2mm_P0.5mm_LayoutBorder3x2y
+pins:
+  pin_1:
+    number: '1'
+    name: VDD_IO
+    type: power_in
+  pin_2:
+    number: '2'
+    name: SCL/SPC
+    type: input
+  pin_3:
+    number: '3'
+    name: RES_GND
+    type: power_in
+  pin_4:
+    number: '4'
+    name: SDA/SDI/SDO
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: SDO/SA0
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: ~{CS}
+    type: input
+  pin_7:
+    number: '7'
+    name: INT_DRDY
+    type: output
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: GND
+    type: power_in
+  pin_10:
+    number: '10'
+    name: VDD
+    type: power_in
+dimensions_mm:
+  length: 2.0
+  width: 2.0
+  height: 0.76
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  terminal_width: 0.25
+  terminal_length: 0.275
+electrical:
+  supply_voltage: 1.7 to 3.6 V
+  io_voltage: 1.7 V to VDD + 0.1 V
+  pressure_range: 260 to 1260 hPa absolute
+  interface: I2C or SPI, 24-bit pressure
+  output_data_rate: 1 to 75 Hz
+  operating_temperature: −40 to +85 °C
+drawing_handoff:
+  package_reference: ST HLGA-10L. Fig. 23 p. 47. 2 × 2 mm.
+  dimensions: 2 × 2 mm, ±0.10 mm per side. Height 0.76 mm typical and 0.80 mm maximum. Pitch 0.50 mm. Top 1.14 × 1.10
+    mm exposed sensing area, right setback 0.245 mm and bottom setback 0.19 mm.
+  orientation: Pin 1 dot upper left viewed from top. Mirror the bottom drawing. Ground reserved pin 3 and pins 8 and
+    9. Pressure opening faces away from the PCB.
+  marking: Fig. 23 shows a pin 1 dot. Production text unverified. Omit lettering, lot codes and logo.
+  model_reference: ST drawing-based illustration with ten terminals and exposed sensing area. Installed STEP omits sensing
+    area. Recess depth, material colour, index size and lead thickness illustrative.
+  land_pattern: Use the KiCad ten-pad HLGA pattern. Pin 1 left upper pair, 2 left below it, 3–5 bottom, 6–7 right, 8–10
+    top. Keep sensing area clear of contamination.
+  board_evidence: Rank 1013. Adafruit LPS22 U$2 uses 2 × 2 mm HLGA-10 footprint on 0.50 mm pitch. VDDIO/VDD 1/10 at
+    3.3 V, CS 6, INT 7, SDO/ADR 5, grounds 3/8/9. Source LPS2X_LPS22 gives no suffix. Official KiCad and Adafruit land
+    centres match, 0.50 mm pitch. Adafruit lands 0.300 × 0.275 mm compared to KiCad 0.425 × 0.350 mm. The board identifies
+    the family only. This is an exact catalogue candidate.
+  assembly: Hold assembly. Check vent location, address, WHO_AM_I, filter settings and land dimensions. Do not use 0.6
+    mm LPS25 land pattern. Confirm HB-compatible firmware before substitution.

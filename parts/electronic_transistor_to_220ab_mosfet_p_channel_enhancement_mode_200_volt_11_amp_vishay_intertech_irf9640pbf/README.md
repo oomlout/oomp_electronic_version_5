@@ -35,6 +35,7 @@ Find this part by its short code **`6A7M7I`** or the three words **patient flash
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

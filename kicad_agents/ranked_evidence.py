@@ -54,6 +54,7 @@ def pdf_info(path):
 # authenticate a download. Pin both recorded URLs and the inspected bytes.
 # This exception is for offline provenance only, never for network requests.
 _FOUR_UCON_PDFS = {
+    "18510": "9f9718b9e5b1246ad2aee58c091f985edbf9a2e5bd5d078bad82e1068052d541",
     "19269": "95bfa1b6cc48974d930924323caa0cddd3c14d024f75022bc7b14709fd417956",
     "12969": "c278b4132429c61ad322e423156a5a010e8bc3f8c5c22232ccf06b6f9fa89fef",
     "10956": "23ca05fa836ef0eb4ac29869c912ac62157e7819d2a4593d3f77ccad0520867a",
@@ -76,7 +77,19 @@ def stage_pdf(stage, path, order, listing, url=None, reuse=None, root=ROOT):
         raise ValueError("Supply an order and either a browser PDF URL or a prior capture record")
     data, digest, pages = pdf_info(path)
     if reuse:
-        prior = json.loads(reuse.read_bytes())
+        if reuse.name == "capture.yaml":
+            # The earlier project queue stored the digest but omitted page counts.
+            # Derive the count only after matching its local browser receipt.
+            import yaml
+            prior = yaml.safe_load(reuse.read_bytes())
+            if not isinstance(prior, dict) or prior.get("sha256") != digest:
+                raise ValueError("Reused drawing differs from the original capture")
+            prior.setdefault("pages", pages)
+            for field in ("captured_utc", "original_filename", "source_url", "acquisition_method"):
+                if not isinstance(prior.get(field), str) or not prior[field].strip():
+                    raise ValueError(f"Missing {field} in original capture")
+        else:
+            prior = json.loads(reuse.read_bytes())
         if (prior["sha256"], prior["pages"]) != (digest, pages):
             raise ValueError("Reused drawing differs from the original capture")
         meta = {k: prior[k] for k in ("source_url", "acquisition_method", "captured_utc", "original_filename")}
@@ -147,7 +160,7 @@ def main():
     pdf.add_argument("--listing", required=True)
     origin = pdf.add_mutually_exclusive_group(required=True)
     origin.add_argument("--url", help="Actual PDF URL from the in-app browser")
-    origin.add_argument("--reuse", type=Path, help="Previous datasheet.json matching the local file")
+    origin.add_argument("--reuse", type=Path, help="Previous datasheet.json or research/capture.yaml matching the local file")
     sub.add_parser("attach", help="Attach the reviewed PDF to an existing new definition").add_argument("id")
     image = sub.add_parser("photo", help="Import a browser image into the evidence folder")
     image.add_argument("file", type=Path)

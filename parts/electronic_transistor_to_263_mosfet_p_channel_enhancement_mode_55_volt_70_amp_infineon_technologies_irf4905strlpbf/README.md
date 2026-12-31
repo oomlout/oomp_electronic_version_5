@@ -35,6 +35,7 @@ Find this part by its short code **`80HC8P`** or the three words **snap wrestle 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

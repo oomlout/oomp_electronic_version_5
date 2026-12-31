@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_sensor_humidity_temperature_wson_8_ep_texas_instruments_hdc3021dehr](electronic_ic_sensor_humidity_temperature_wson_8_ep_texas_instruments_hdc3021dehr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_sensor_humidity_temperature_wson_8_ep_texas_instruments_hdc3021dehr`. [License](../LICENSE.md).

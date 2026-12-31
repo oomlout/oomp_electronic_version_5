@@ -35,6 +35,7 @@ Find this part by its short code **`13TPXK`** or the three words **brisk spider 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

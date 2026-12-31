@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_power_management_buck_converter_adjustable_vson_hr_6_texas_instruments_tps62827dmqr](electronic_ic_power_management_buck_converter_adjustable_vson_hr_6_texas_instruments_tps62827dmqr.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_power_management_buck_converter_adjustable_vson_hr_6_texas_instruments_tps62827dmqr`. [License](../LICENSE.md).

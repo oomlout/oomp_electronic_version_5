@@ -35,6 +35,7 @@ Find this part by its short code **`1BTZLJ`** or the three words **capital hold 
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

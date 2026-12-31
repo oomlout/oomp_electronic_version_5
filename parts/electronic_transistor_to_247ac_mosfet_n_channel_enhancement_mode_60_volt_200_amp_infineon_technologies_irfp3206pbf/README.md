@@ -35,6 +35,7 @@ Find this part by its short code **`8R1MEW`** or the three words **alert struggl
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

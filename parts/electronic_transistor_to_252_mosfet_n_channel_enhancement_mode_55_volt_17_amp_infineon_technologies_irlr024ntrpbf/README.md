@@ -35,6 +35,7 @@ Find this part by its short code **`234P0V`** or the three words **cube tomorrow
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

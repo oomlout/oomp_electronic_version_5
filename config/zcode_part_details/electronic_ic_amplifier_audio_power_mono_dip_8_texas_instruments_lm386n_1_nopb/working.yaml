@@ -1,0 +1,81 @@
+taxonomy_2: ic
+taxonomy_3: amplifier
+taxonomy_4: audio_power_mono
+taxonomy_5: dip_8
+taxonomy_14: texas_instruments
+taxonomy_15: lm386n_1_nopb
+name_readable_override: Texas Instruments LM386N-1/NOPB mono audio power amplifier, PDIP-8
+manufacturer: Texas Instruments
+part_number_manufacturer: LM386N-1/NOPB
+product_url: https://www.ti.com/product/LM386
+datasheet_url: https://www.ti.com/lit/gpn/lm386
+datasheet_note: TI SNAS545D revised August 2023. Pins p. 3, conditions pp. 4–5, order and marking p. 22, eight-pin
+  P package p. 33.
+kicad:
+  symbol: Amplifier_Audio:LM386
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+  hand_solder: Package_DIP:DIP-8_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: GAIN
+    type: passive
+  pin_2:
+    number: '2'
+    name: IN-
+    type: input
+  pin_3:
+    number: '3'
+    name: IN+
+    type: input
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: VOUT
+    type: output
+  pin_6:
+    number: '6'
+    name: VS
+    type: power_in
+  pin_7:
+    number: '7'
+    name: BYPASS
+    type: output
+  pin_8:
+    number: '8'
+    name: GAIN
+    type: passive
+dimensions_mm:
+  length: 9.27
+  width: 6.35
+  minimum_length: 9.02
+  maximum_length: 10.16
+  minimum_width: 6.1
+  maximum_width: 6.6
+  maximum_seated_height: 5.08
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  supply_voltage: 4 to 12 V
+  voltage_gain: 20 to 200 V/V
+  temperature: 0 to +70 °C
+  output_power: 325 mW typical at 6 V into 8 Ω at 10% THD
+drawing_handoff:
+  package_reference: TI SNAS545D revised August 2023. Pins p. 3, conditions pp. 4–5, order and marking p. 22,
+    eight-pin P package p. 33.
+  dimensions: TI P drawing 9.02–10.16 × 6.10–6.60 mm body. KiCad display length 9.27 within limits. Maximum
+    seated height 5.08 mm, leads at least 3.18 mm below seat.
+  orientation: Pin 1 GAIN by dot. BP pin 7 is a bypass node, never drive it from another output.
+  marking: TI p. 22 lists LM and 386N-1 for LM386N-1/NOPB. Two-line arrangement and orientation illustrative.
+    Omit trace codes.
+  model_reference: KiCad DIP-8. Overall 6.98 mm model height includes below-board leads. Keep seated dimensions
+    separate.
+  land_pattern: Board Ø0.8128 mm drills on matching 2.54 mm pitch and 7.62 mm rows. KiCad default DIP-8 Ø0.80
+    mm drills.
+  board_evidence: SparkFun FabFM U1 EAGLE LM386 DIP08. Gain on 1/8, 2 and 4 grounded, 3 input, 5 output, 6
+    VIN and 7 open. Standard -1 variant selected as candidate. The board omits voltage and power suffixes.
+  assembly: Check VIN within 4–12 V, speaker impedance and required output power before selecting -1 over -3
+    or -4. Verify gain network, grounding, decoupling and drill fit.

@@ -60,6 +60,8 @@ python -B -X utf8 -m kicad_agents.cad_research inspect $sheet --find marking --f
 
 Inspect the actual pages, including scanned drawings. For a previously captured family PDF, inspect the exact order, package and revision first. Replace `--url $pdfUrl` with `--reuse $priorCaptureJson` and supply the existing local PDF as `$download`. This retains the original acquisition details and checks its hash and page count. The new listing must support the selected order. Example 566 reuses the Sensirion family PDF from [162](../queue/next_300/evidence/162/datasheet.json).
 
+For earlier project candidates, `--reuse` also accepts the original `config/zcode_part_details/<id>/research/capture.yaml`. The importer checks the local PDF against that receipt and reads the page count from the matching file if the receipt omitted it. Keep the original acquisition method and date.
+
 Capture original photos with the browser where possible. The photo command writes to the queue evidence folder. Use a distinct role for a conflicting board image. Add `--screenshot` only for a screenshot and give the page URL in that case.
 
 ```powershell

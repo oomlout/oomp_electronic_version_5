@@ -1,0 +1,126 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: avr_8_bit
+taxonomy_5: qfn_20
+taxonomy_14: microchip
+taxonomy_15: attiny85_20mu
+name_readable_override: Microchip ATtiny85-20MU 8 KB AVR, QFN-20
+manufacturer: Microchip
+part_number_manufacturer: ATTINY85-20MU
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/ATTINY85-20MU/1245919
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588882179665772544-C89852.pdf
+datasheet_note: Atmel 2586Q August 2013, pinout p.2, speed p.163, order p.206, 20M1 p.211.
+kicad:
+  symbol: MCU_Microchip_ATtiny:ATtiny85-20M
+  machine_solder: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm
+pins:
+  pin_1:
+    number: '1'
+    name: ~{RESET}/PB5
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: XTAL1/PB3
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: DNC
+    type: no_connect
+  pin_4:
+    number: '4'
+    name: DNC
+    type: no_connect
+  pin_5:
+    number: '5'
+    name: XTAL2/PB4
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: DNC
+    type: no_connect
+  pin_7:
+    number: '7'
+    name: DNC
+    type: no_connect
+  pin_8:
+    number: '8'
+    name: GND
+    type: power_in
+  pin_9:
+    number: '9'
+    name: DNC
+    type: no_connect
+  pin_10:
+    number: '10'
+    name: DNC
+    type: no_connect
+  pin_11:
+    number: '11'
+    name: AREF/PB0
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: PB1
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: DNC
+    type: no_connect
+  pin_14:
+    number: '14'
+    name: PB2
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: VCC
+    type: power_in
+  pin_16:
+    number: '16'
+    name: DNC
+    type: no_connect
+  pin_17:
+    number: '17'
+    name: DNC
+    type: no_connect
+  pin_18:
+    number: '18'
+    name: DNC
+    type: no_connect
+  pin_19:
+    number: '19'
+    name: DNC
+    type: no_connect
+  pin_20:
+    number: '20'
+    name: DNC
+    type: no_connect
+  pin_21:
+    number: '21'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4
+  width: 4
+  height: 0.75
+  maximum_height: 0.8
+  lead_pitch: 0.5
+  exposed_pad: 2.6
+electrical:
+  supply_voltage: 2.7 to 5.5 V, observe speed curve p.163
+  flash: 8 KB
+  clock: 20 MHz maximum at suitable supply
+  temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: QFN 20
+  dimensions: Atmel p.211. 4 mm square 20M1 with 0.75 mm nominal height, 0.80 maximum and 2.60 mm exposed pad. Custom
+    display approximation with illustrative chamfer and index.
+  orientation: Pin 1 PB5 by index, numbering counterclockwise in top view. Pad 21 is the exposed ground.
+  land_pattern: Use 2.60 square exposed pad, 0.50 pitch, DNC floating. KiCad 0.85 by 0.25 perimeter lands at ±1.925
+    mm.
+  marking: P.211 indicates pin-one index only. Exact fixed legend unverified. Leave lettering blank.
+  model_reference: Atmel p.211. 4 mm square 20M1 with 0.75 mm nominal height, 0.80 maximum and 2.60 mm exposed pad.
+    Custom display approximation with illustrative chamfer and index.
+  board_evidence: U1 on adafruit_adafruit_trinket_pcb_adafruit_trinket_5_v_micro_usb. ATtiny85-MU on 5 V Trinket.
+    20 pads, 0.50 pitch plus grounded 2.60 square THERMAL. RESET 1, PB3/4 on 2/5, ground 8, PB0/1/2 on 11/12/14
+    and +5V on 15. All remaining outer lands open. KiCad pad 21 represents THERMAL.
+  assembly: Hold assembly. Check 5 V speed grade, bootloader and fuses. Ground EP and keep DNC free.

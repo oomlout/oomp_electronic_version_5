@@ -1,0 +1,154 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: 8_bit_pic
+taxonomy_5: soic_28_wide
+taxonomy_14: microchip
+taxonomy_15: pic16f913_i_so
+name_readable_override: Microchip PIC16F913-I/SO LCD microcontroller, wide SOIC-28
+manufacturer: Microchip
+part_number_manufacturer: PIC16F913-I/SO
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/PIC16F913-I-SO/857571
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/41250F.pdf
+datasheet_note: Microchip DS41250F pp. 1, 4–5, 306, 311 and 327 (PDF pp. 3, 6–7, 308, 313 and 329).
+kicad:
+  symbol: OOMP_Custom:electronic_ic_microcontroller_8_bit_pic_soic_28_wide_microchip_pic16f913_i_so
+  machine_solder: Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+pins:
+  pin_1:
+    number: '1'
+    name: RE3/~{MCLR}/VPP
+    type: input
+  pin_2:
+    number: '2'
+    name: RA0/AN0/C1-/SEG12
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: RA1/AN1/C2-/SEG7
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: RA2/AN2/C2+/VREF-/COM2
+    type: bidirectional
+  pin_5:
+    number: '5'
+    name: RA3/AN3/C1+/VREF+/COM3/SEG15
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: RA4/C1OUT/T0CKI/SEG4
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: RA5/AN4/C2OUT/~{SS}/SEG5
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VSS
+    type: power_in
+  pin_9:
+    number: '9'
+    name: RA7/OSC1/CLKIN/T1OSI
+    type: bidirectional
+  pin_10:
+    number: '10'
+    name: RA6/OSC2/CLKOUT/T1OSO
+    type: bidirectional
+  pin_11:
+    number: '11'
+    name: RC0/VLCD1
+    type: bidirectional
+  pin_12:
+    number: '12'
+    name: RC1/VLCD2
+    type: bidirectional
+  pin_13:
+    number: '13'
+    name: RC2/VLCD3
+    type: bidirectional
+  pin_14:
+    number: '14'
+    name: RC3/SEG6
+    type: bidirectional
+  pin_15:
+    number: '15'
+    name: RC4/T1G/SDO/SEG11
+    type: bidirectional
+  pin_16:
+    number: '16'
+    name: RC5/T1CKI/CCP1/SEG10
+    type: bidirectional
+  pin_17:
+    number: '17'
+    name: RC6/TX/CK/SCK/SCL/SEG9
+    type: bidirectional
+  pin_18:
+    number: '18'
+    name: RC7/RX/DT/SDI/SDA/SEG8
+    type: bidirectional
+  pin_19:
+    number: '19'
+    name: VSS
+    type: power_in
+  pin_20:
+    number: '20'
+    name: VDD
+    type: power_in
+  pin_21:
+    number: '21'
+    name: RB0/INT/SEG0
+    type: bidirectional
+  pin_22:
+    number: '22'
+    name: RB1/SEG1
+    type: bidirectional
+  pin_23:
+    number: '23'
+    name: RB2/SEG2
+    type: bidirectional
+  pin_24:
+    number: '24'
+    name: RB3/SEG3
+    type: bidirectional
+  pin_25:
+    number: '25'
+    name: RB4/COM0
+    type: bidirectional
+  pin_26:
+    number: '26'
+    name: RB5/COM1
+    type: bidirectional
+  pin_27:
+    number: '27'
+    name: RB6/ICSPCLK/ICDCK/SEG14
+    type: bidirectional
+  pin_28:
+    number: '28'
+    name: RB7/ICSPDAT/ICDDAT/SEG13
+    type: bidirectional
+dimensions_mm:
+  length: 17.9
+  width: 7.5
+  height: 2.65
+  maximum_height: 2.65
+  overall_width_across_leads: 10.3
+  lead_pitch: 1.27
+electrical:
+  supply_voltage: 2.0 to 5.5 V, observe frequency limits
+  clock: 20 MHz maximum oscillator input
+  temperature: -40 to +85 C
+  interfaces: LCD drive, AUSART, SSP and ICSP
+drawing_handoff:
+  package_reference: SOIC 28 WIDE
+  dimensions: Wide SOIC 17.90 by 7.50 mm, 10.30 span, maximum 2.65 height. Scale KiCad native height to drawing
+    maximum. Ink position illustrative.
+  orientation: RE3/MCLR pin 1 by index. Counterclockwise top view. ICSPCLK/DAT at 27/28.
+  land_pattern: 1.27 pitch wide SOIC. Confirm pad overlap on original 9.906 row centres.
+  marking: PDF p. 308 gives PIC16F913 and -I/SO on 28-lead SOIC. Omit production codes, packaging indicator and
+    logo.
+  model_reference: Wide SOIC 17.90 by 7.50 mm, 10.30 span, maximum 2.65 height. Scale KiCad native height to drawing
+    maximum. Ink position illustrative.
+  board_evidence: U2 on sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate. PIC16F913 SO-28W
+    at 1.27 pitch. Programming on 1/27/28, grounds 8/19, 5 V at 20, RC6/TX 17 to RX and RC7/RX 18 to TX. Check multiplexed
+    functions against datasheet.
+  assembly: Hold assembly. Check exact device memory, firmware, oscillator configuration and programming voltage.

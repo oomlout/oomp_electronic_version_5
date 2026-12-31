@@ -8,28 +8,6 @@ Find this part by its short code **`7UVG5R`** or the three words **siren asset k
 
 
 
-| Millimetre mat | Studio close-up |
-| :---: | :---: |
-| ![Diodes Incorporated DMG3415UFY4Q-7 16 V P-channel MOSFET on the millimetre mat](data/display_render/mat.png) | ![Diodes Incorporated DMG3415UFY4Q-7 16 V P-channel MOSFET studio render](data/display_render/render.png) |
-
-[Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
-
-
-<details>
-<summary>Model sources, markings and limitations</summary>
-
-Display-only nominal X2-DFN2015-3 body. Drain pad outline, terminal construction, index size and finish are illustrative; not fabrication CAD. 34P follows the manufacturer drawing. Variable date omitted; typography and index size are illustrative.
-
-[Render recipe and provenance](data/display_render/manifest.json) · [Model source](https://www.diodes.com/assets/Datasheets/DMG3415UFY4Q.pdf)
-
-Model credit: Procedural model generated in this repository. Project source; procedural display geometry.
-
-</details>
-
-*The renders are illustrative. Check the drawing and datasheet before using dimensions or markings.*
-
-
-
 
 ## Drawing and model handoff
 
@@ -67,6 +45,17 @@ Model credit: Procedural model generated in this repository. Project source; pro
 | On resistance | 39 m&#x03A9; maximum with VGS &#x2212;4.5 V |
 
 
+
+
+
+## Engineering drawings
+
+
+[![Diodes Incorporated DMG3415UFY4Q-7 16 V P-channel MOSFET A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Coverage and limitations](data/drawings/manifest.json)
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
 
 
 
@@ -173,6 +162,12 @@ Diodes Incorporated DS38608 Rev. 1-2, January 2016. See p. 1 for order, code, po
 | **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
 | **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
+| **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |

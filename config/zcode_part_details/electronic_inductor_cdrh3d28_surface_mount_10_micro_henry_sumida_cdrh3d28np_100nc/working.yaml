@@ -1,0 +1,53 @@
+taxonomy_2: inductor
+taxonomy_3: cdrh3d28
+taxonomy_4: surface_mount
+taxonomy_5: 10_micro_henry
+taxonomy_14: sumida
+taxonomy_15: cdrh3d28np_100nc
+name_readable_override: Sumida CDRH3D28NP-100NC 10 µH 3.8 mm shielded power inductor
+manufacturer: Sumida
+part_number_manufacturer: CDRH3D28NP-100NC
+product_url: https://www.digikey.co.uk/en/products/detail/sumida-america-inc/CDRH3D28NP-100NC/3232615
+datasheet_url: https://products.sumida.com/products/pdf/CDRH3D28.pdf
+datasheet_note: Sumida CDRH3D28 revised 9 January 2017 pp. 1–2. Shielded ferrite drum.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_cdrh3d28_surface_mount_10_micro_henry_sumida_cdrh3d28np_100nc
+pins:
+  pin_1:
+    number: '1'
+    name: L1
+    type: passive
+  pin_2:
+    number: '2'
+    name: L2
+    type: passive
+dimensions_mm:
+  length: 4.4
+  width: 4.4
+  height: 3.0
+  maximum_height: 3.0
+  body_length: 3.8
+  body_width: 3.8
+  body_height: 2.8
+electrical:
+  inductance: 10 µH ±30% at 100 kHz
+  dc_resistance: 116 mΩ typical, 145 mΩ maximum at 20 C
+  saturation_current: 1.05 A at 20 C, 0.80 A at 100 C at 65% nominal inductance
+  temperature_rise_current: 1.18 A at 40 C rise and 20 C ambient
+  operating_temperature: -40 to +105 C including self-heating
+drawing_handoff:
+  package_reference: CDRH3D28 shielded SMD power inductor
+  dimensions: Body 3.80 ±0.20 square on flats. Electrode axis 4.40 ±0.20. Display rotated to PCB axis with 4.40
+    square envelope, height 3.0 maximum. Terminal folds, fillets and finish illustrative.
+  orientation: Two passive terminals. Lands left and right in top view. Confirm winding orientation on a sample
+    if coupling matters.
+  land_pattern: P. 1 rotated land pair to horizontal centres. 5.20 overall, gap 2.40, each land 1.40 by 1.50 mm
+    at 3.80 pitch. Body diagonal aligned to pad axis. F.Fab envelope bounds chamfered corners.
+  marking: P. 1 Stamp column gives D. Ink position and orientation illustrative. Omit trace codes.
+  model_reference: Body 3.80 ±0.20 square on flats. Electrode axis 4.40 ±0.20. Display rotated to PCB axis with
+    4.40 square envelope, height 3.0 maximum. Terminal folds, fillets and finish illustrative.
+  board_evidence: U2 on sparkfun_energy_harvester_breakout_ltc3588_spark_fun_energy_harvester_breakout_ltc3588.
+    Value 10uH with CDRH3D28 land pattern. Centres 3.7994 apart, 1.5 by 1.4 rotated pads on N$6 and VCC. No MPN
+    field.
+  assembly: Hold assembly. Check LTC3588 peak current, saturation, DCR, body clearance and copper overlap.

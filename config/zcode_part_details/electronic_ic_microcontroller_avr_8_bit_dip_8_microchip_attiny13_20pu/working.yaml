@@ -1,0 +1,74 @@
+taxonomy_2: ic
+taxonomy_3: microcontroller
+taxonomy_4: avr_8_bit
+taxonomy_5: dip_8
+taxonomy_14: microchip
+taxonomy_15: attiny13_20pu
+name_readable_override: Microchip ATtiny13-20PU 1 KB AVR, DIP-8
+manufacturer: Microchip
+part_number_manufacturer: ATTINY13-20PU
+product_url: https://www.digikey.co.uk/en/products/detail/microchip-technology/ATTINY13-20PU/1008447
+datasheet_url: https://ww1.microchip.com/downloads/en/DeviceDoc/doc2535.pdf
+datasheet_note: Atmel 2535J AVR August 2010 pp. 2, 117, 160 and 161. ATtiny13-20PU matte tin, industrial grade,
+  8P3.
+kicad:
+  symbol: MCU_Microchip_ATtiny:ATtiny13-20P
+  machine_solder: Package_DIP:DIP-8_W7.62mm
+pins:
+  pin_1:
+    number: '1'
+    name: PB5/~{RESET}/ADC0
+    type: bidirectional
+  pin_2:
+    number: '2'
+    name: PB3/CLKI/ADC3
+    type: bidirectional
+  pin_3:
+    number: '3'
+    name: PB4/ADC2
+    type: bidirectional
+  pin_4:
+    number: '4'
+    name: GND
+    type: power_in
+  pin_5:
+    number: '5'
+    name: PB0/MOSI/AIN0/OC0A
+    type: bidirectional
+  pin_6:
+    number: '6'
+    name: PB1/MISO/AIN1/OC0B/INT0
+    type: bidirectional
+  pin_7:
+    number: '7'
+    name: PB2/SCK/ADC1/T0
+    type: bidirectional
+  pin_8:
+    number: '8'
+    name: VCC
+    type: power_in
+dimensions_mm:
+  length: 9.27
+  width: 7.874
+  height: 6.98
+  lead_pitch: 2.54
+  row_spacing: 7.62
+electrical:
+  supply_voltage: 2.7 to 5.5 V, observe speed curve p.117
+  flash: 1 KB
+  clock: 20 MHz maximum at suitable supply
+  temperature: -40 to +85 C
+drawing_handoff:
+  package_reference: DIP 8
+  dimensions: Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm display height including tails. Row
+    spacing 7.62, pitch 2.54 mm.
+  orientation: Pin 1 PB5 at indexed end, numbering counterclockwise from upper left in top view.
+  land_pattern: Use KiCad DIP-8 with 7.62 mm row centres and 2.54 mm pitch. Confirm socket and lead fit.
+  marking: P. 161 shows orientation and package only. Fixed text unverified. Omit lettering.
+  model_reference: Body 9.27 by 6.35 nominal. KiCad 7.874 mm lead span and 6.98 mm display height including tails.
+    Row spacing 7.62, pitch 2.54 mm.
+  board_evidence: U2 on sparkfun_through_hole_christmas_kit_christmas_kit. ATTINY13DIP at 2.54 pitch with 7.62 rows
+    and 0.8128 drills. RESET 1, PB3 LED3, PB4 open, GND 4, PB0/1 LEDs, SCK 7, VCC 8. Source omits revision and speed
+    grade.
+  assembly: Hold assembly. Check operating voltage, fuses, timer and firmware against selected revision. Confirm
+    finished drill and socket.

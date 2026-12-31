@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_1_amp_diodes_incorporated_zxmp6a13fta](electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_60_volt_1_1_amp_diodes_incorporated_zxmp6a13fta.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:SOT-23`. [License](../LICENSE.md).

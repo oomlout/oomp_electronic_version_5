@@ -1,5 +1,5 @@
 """Per-package display corrections for the studio and Blender measuring mat."""
-from contextlib import ExitStack
+from contextlib import ExitStack, contextmanager
 from unittest.mock import patch
 
 from kicad_agents import display_drawing_studio as drawing
@@ -30,7 +30,8 @@ def drawing_scene(*args, model, check):
     return pixels, info
 
 
-def main(model, adapter):
+@contextmanager
+def _package_scene(model):
     with ExitStack() as stack:
         stack.enter_context(patch.object(drawing, "surface", surface))
         stack.enter_context(patch.object(drawing, "drawing_scene", drawing_scene))
@@ -44,4 +45,15 @@ def main(model, adapter):
                     yield role, shape.rotate((0, 0, 0), (0, 0, 1), 180)
 
             stack.enter_context(patch.object(model, "solids", turned))
+        yield
+
+
+def run(model, adapter, output=None):
+    """Use the same package corrections in ranked checks and explicit renders."""
+    with _package_scene(model):
+        drawing.run(model, adapter, output)
+
+
+def main(model, adapter):
+    with _package_scene(model):
         drawing.main(model, adapter)

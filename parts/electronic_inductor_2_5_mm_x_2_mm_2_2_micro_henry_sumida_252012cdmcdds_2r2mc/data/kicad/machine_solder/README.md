@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_2_5_mm_x_2_mm_2_2_micro_henry_sumida_252012cdmcdds_2r2mc](electronic_inductor_2_5_mm_x_2_mm_2_2_micro_henry_sumida_252012cdmcdds_2r2mc.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_2_5_mm_x_2_mm_2_2_micro_henry_sumida_252012cdmcdds_2r2mc`. [License](../LICENSE.md).

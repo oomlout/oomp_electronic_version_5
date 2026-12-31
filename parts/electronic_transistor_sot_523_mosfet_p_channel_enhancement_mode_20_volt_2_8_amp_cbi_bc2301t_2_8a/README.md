@@ -30,6 +30,7 @@ Find this part by its short code **`6H6O2Y`** or the three words **plastic avoid
 
 
 
+
 ## Purchasing notes
 
 Supplier research part_number_manufacturer does not match the established component identity. No verified LCSC replacement is assigned.
@@ -72,7 +73,7 @@ Supplier research part_number_manufacturer does not match the established compon
 
 ## Datasheet
 
-[View the datasheet](data/datasheet.pdf)
+[View the datasheet](data/datasheet.pdf) · [Product listing](https://docs.buspirate.com/docs/hardware/bp5rev10/components/transistors-fets/)
 
 
 

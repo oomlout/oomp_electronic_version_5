@@ -35,6 +35,7 @@ Find this part by its short code **`YNSXMJ`** or the three words **board gym gar
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

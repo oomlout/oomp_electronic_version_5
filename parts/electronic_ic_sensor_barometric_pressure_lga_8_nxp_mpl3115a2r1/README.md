@@ -11,9 +11,12 @@ Find this part by its short code **`1POPH`** or the three words **cloud famous h
 
 ## Drawing and model handoff
 
+- **assembly** — Check solder volume and pad overlap before substituting the land pattern. Keep the pressure port clear of coatings, debris and cleaning fluids. Confirm pin 1 and CAP decoupling. R1 is a reel choice.
+- **board evidence** — Adafruit MPL3115A2 IC1. P$1 to P$8 follow VDD, CAP, GND, VDDIO, INT2, INT1, SDA and SCL. Both rails use 3.3 V. Original pads are 1.90 &#x00D7; 0.60 mm at 1.25 mm pitch on 3.00 mm row centres. KiCad pads are 1.20 &#x00D7; 0.50 mm on 2.30 mm row centres.
 - **dimensions** — Body 5 &#x00D7; 3 mm. Height up to 1.2 mm. Pitch 1.25 mm.
 - **land pattern** — Check the vent location and the 0.8 &#x00D7; 0.5 mm contacts in the bottom view.
-- **model reference** — Package_LGA:NXP_LGA-8_3x5mm_P1.25mm_H1.1mm
+- **marking** — Figure 11 identifies the pin 1 area but specifies no fixed legend. Omit lettering pending a verified exact-order photograph.
+- **model reference** — NXP 98ASA00260D p. 39. Nominal 5 &#x00D7; 3 &#x00D7; 1.1 mm drawing model with metal lid and vent. Base thickness, finish and pin index are illustrative.
 - **orientation** — Pin 1 VDD, pin 7 serial data (SDL on symbol, SDA in drawing), pin 8 SCL.
 - **package reference** — LGA8 1.1 mm nominal height.
 
@@ -70,6 +73,7 @@ The package and PCB views use independent orientations. Check the supplier drawi
 
 | Measurement | Value |
 | --- | ---: |
+| Height | 1.1 mm |
 | Lead Pitch | 1.25 mm |
 | Length | 5 mm |
 | Maximum Height | 1.2 mm |

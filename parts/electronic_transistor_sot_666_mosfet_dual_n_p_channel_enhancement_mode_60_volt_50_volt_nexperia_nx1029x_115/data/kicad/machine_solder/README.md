@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_sot_666_mosfet_dual_n_p_channel_enhancement_mode_60_volt_50_volt_nexperia_nx1029x_115](electronic_transistor_sot_666_mosfet_dual_n_p_channel_enhancement_mode_60_volt_50_volt_nexperia_nx1029x_115.kicad_mod)
+
+Source: `Package_TO_SOT_SMD:SOT-666`. [License](../LICENSE.md).

@@ -35,6 +35,7 @@ Find this part by its short code **`3YB5DU`** or the three words **grab legend f
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

@@ -1,0 +1,86 @@
+taxonomy_2: relay
+taxonomy_3: signal
+taxonomy_4: dpdt
+taxonomy_5: double_coil_latching
+taxonomy_6: 3_volt
+taxonomy_7: surface_mount
+taxonomy_14: kemet
+taxonomy_15: ee2_3tnuh_l
+name_readable_override: KEMET EE2-3TNUH-L 3 V double-coil latching DPDT signal relay, minimum-footprint SMD
+manufacturer: KEMET
+part_number_manufacturer: EE2-3TNUH-L
+product_url: https://www.digikey.co.uk/en/products/detail/kemet/EE2-3TNUH-L/4291076
+datasheet_note: YAGEO Group KEMET R7002_EC2_EE2 2026-07-15 pp. 1–4, 6, 8–9, 11 and 16. Table 1 EE2-3(1)NUH-L with T
+  selects the 3 V double-coil latching minimum footprint on 500-piece reels.
+kicad:
+  symbol: Relay:EE2-3TNUH
+  machine_solder: Relay_SMD:Relay_DPDT_Kemet_EE2_NUH_DoubleCoil
+pins:
+  pin_1:
+    number: '1'
+    name: SET+
+    type: passive
+  pin_3:
+    number: '3'
+    name: NC2
+    type: passive
+  pin_4:
+    number: '4'
+    name: COM2
+    type: passive
+  pin_5:
+    number: '5'
+    name: NO2
+    type: passive
+  pin_6:
+    number: '6'
+    name: RESET+
+    type: passive
+  pin_7:
+    number: '7'
+    name: RESET-
+    type: passive
+  pin_8:
+    number: '8'
+    name: NO1
+    type: passive
+  pin_9:
+    number: '9'
+    name: COM1
+    type: passive
+  pin_10:
+    number: '10'
+    name: NC1
+    type: passive
+  pin_12:
+    number: '12'
+    name: SET-
+    type: passive
+dimensions_mm:
+  length: 7.5
+  width: 15.0
+  height: 10.0
+  terminal_pitch: 2.54
+  row_pitch: 6.29
+electrical:
+  coil: Two polarized 3 VDC coils, each 64.3 Ω ±10% at 20 °C, 140 mW nominal per energized coil.
+  contacts: 2 Form C, gold alloy over silver alloy
+  rating: 2 A at 30 VDC resistive. Observe load curves and independent power and voltage limits.
+  actuation: 2.25 V set and reset per p. 9 pulse test at 20 °C. Initialize to a known position. Use only the specified
+    polarity.
+drawing_handoff:
+  package_reference: EE2 NUH 10-terminal double-coil latching, -L reel. Exclude non-latching, S, NU and NUX.
+  dimensions: 7.5 × 15 × 10 mm maxima per p. 2. Coil to NC gap 5.08 mm.
+  orientation: Pin 1 positive upper left on KiCad footprint, 12 negative. Set 1+/12− and reset 6+/7−. Bottom view on
+    p. 3 depicts reset. Poles NC/COM/NO are 10/9/8 and 3/4/5.
+  marking: Page 11 EE2 top view locates the part number and direction mark. Illustrate EE2-3TNUH from pp. 1 and 4 without
+    the reel suffix. Exact print layout unverified. Omit certification, country, logo and date.
+  model_reference: KiCad EE2 NUH DoubleCoil STEP, 10 terminals, direction mark on 1/12 end. Lettering illustrative.
+  land_pattern: Page 6 double-coil NUH lands 1.11 × 2.00 mm, row centres 6.29 mm, intervals 5.08/2.54/2.54/2.54. Matches
+    KiCad.
+  board_evidence: Rank 1017. Adafruit latching relay X3 RELAY_EE2_LATCH has ten lands, two coils with 1 and 6 to 3.3
+    V. Original EAGLE SET 1/12 and RESET 6/7. COM1 on 9, NO1 on 8, 10 on N$28. Other pole 3–5 unused. Existing EE2-3NUH-L
+    is non-latching. Lands 1.25 × 2.50 mm, rows 6.30 mm, first interval 5.13 mm. No exact fitted order proved.
+  assembly: Hold assembly. Check set/reset polarity, pulse width, 3.3 V drive against coil limits, contact ratings and
+    solder land overlap. Initialize the relay to a known state and confirm flyback protection.
+datasheet_url: https://www.yageogroup.com/content/datasheet/asset/file/KEM_R7002_EC2_EE2

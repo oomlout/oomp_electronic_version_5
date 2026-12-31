@@ -35,6 +35,7 @@ Find this part by its short code **`7JVVXU`** or the three words **screen just g
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

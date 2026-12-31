@@ -1,0 +1,53 @@
+taxonomy_2: inductor
+taxonomy_3: sder041h
+taxonomy_4: surface_mount
+taxonomy_5: 2_2_micro_henry
+taxonomy_14: cyntec
+taxonomy_15: sder041h_2r2ms
+name_readable_override: Cyntec SDER041H-2R2MS 2.2 µH 4 mm square power inductor
+manufacturer: Cyntec
+part_number_manufacturer: SDER041H-2R2MS
+product_url: https://www.digikey.co.uk/en/products/detail/delta-electronics-cyntec/SDER041H-2R2MS/9761210
+datasheet_url: https://www.cyntec.com/upfile/products/download/SDER041H-000%20(B3).pdf
+datasheet_note: Cyntec SDER041H-000 B3 October 2019 pp. 1–3. Thermal test 40 C rise, saturation at approximately
+  30 percent inductance loss.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_sder041h_surface_mount_2_2_micro_henry_cyntec_sder041h_2r2ms
+pins:
+  pin_1:
+    number: '1'
+    name: L1
+    type: passive
+  pin_2:
+    number: '2'
+    name: L2
+    type: passive
+dimensions_mm:
+  length: 4.0
+  width: 4.0
+  height: 1.9
+  maximum_height: 1.9
+  case_height_max: 1.8
+  maximum_length: 4.3
+  maximum_width: 4.3
+electrical:
+  inductance: 2.2 µH ±20% at 100 kHz and 1 Vrms
+  dc_resistance: 35 mΩ typical, 45 mΩ maximum at 25 C
+  rated_current: Use 2.80 A lower listed value for heat rise and saturation. 3.10 A typical for each at 25 C. Check
+    actual limits.
+  operating_temperature: -55 to +125 C including self-heating
+drawing_handoff:
+  package_reference: SDER041H shielded SMD power inductor
+  dimensions: Case 4.0 ±0.2 square, height 1.8 max. Allow 0.10 additional envelope for terminals. Display uses 4.0
+    square with terminals and max 1.9 height. Terminal folds, fillets and finish illustrative.
+  orientation: Two passive terminals. Lands left and right in top view. Confirm winding orientation on a sample
+    if coupling matters.
+  land_pattern: P. 2 4.10 overall, 1.80 gap, 3.60 height, giving 1.15 by 3.60 lands at 2.95 pitch. Different to
+    legacy 3.20-centred SRP0415.
+  marking: P. 2 shows generic 100 for 10 µH only. No verified literal for 2.2 µH. Leave text off.
+  model_reference: Case 4.0 ±0.2 square, height 1.8 max. Allow 0.10 additional envelope for terminals. Display uses
+    4.0 square with terminals and max 1.9 height. Terminal folds, fillets and finish illustrative.
+  board_evidence: L1 on adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter. SDER041H-2R2MS on different
+    SRP0415 EAGLE outline. Pads 1.50 by 2.50 at 3.20 centres from N$1 to 3.3V.
+  assembly: Hold assembly. Check switch waveform, saturation and thermal limits plus terminal contact on both pads.

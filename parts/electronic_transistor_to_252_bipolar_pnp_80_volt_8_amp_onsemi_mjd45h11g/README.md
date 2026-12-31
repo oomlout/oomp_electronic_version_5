@@ -35,6 +35,7 @@ Find this part by its short code **`F2J6MN`** or the three words **apple stand p
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

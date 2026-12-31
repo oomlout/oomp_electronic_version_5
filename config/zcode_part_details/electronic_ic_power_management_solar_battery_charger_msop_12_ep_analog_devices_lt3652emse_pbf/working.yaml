@@ -1,0 +1,100 @@
+taxonomy_2: ic
+taxonomy_3: power_management
+taxonomy_4: solar_battery_charger
+taxonomy_5: msop_12_ep
+taxonomy_14: analog_devices
+taxonomy_15: lt3652emse_pbf
+name_readable_override: Analog Devices LT3652EMSE#PBF solar input battery charger, MSOP-12 with exposed ground
+manufacturer: Analog Devices
+part_number_manufacturer: LT3652EMSE#PBF
+product_url: https://www.analog.com/en/products/lt3652.html
+datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/3652fe.pdf
+datasheet_note: Linear Technology LT3652 3652fe. Order and mark p. 2, limits pp. 3–5, pins pp. 7–8, MSE12 outline
+  p. 24.
+kicad:
+  symbol: Battery_Management:LT3652EMSE
+  machine_solder: Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm
+pins:
+  pin_1:
+    number: '1'
+    name: VIN
+    type: power_in
+  pin_2:
+    number: '2'
+    name: VIN_REG
+    type: input
+  pin_3:
+    number: '3'
+    name: nSHDN
+    type: input
+  pin_4:
+    number: '4'
+    name: nCHRG
+    type: open_collector
+  pin_5:
+    number: '5'
+    name: nFAULT
+    type: open_collector
+  pin_6:
+    number: '6'
+    name: TIMER
+    type: output
+  pin_7:
+    number: '7'
+    name: VFB
+    type: input
+  pin_8:
+    number: '8'
+    name: NTC
+    type: input
+  pin_9:
+    number: '9'
+    name: BAT
+    type: output
+  pin_10:
+    number: '10'
+    name: SENSE
+    type: input
+  pin_11:
+    number: '11'
+    name: BOOST
+    type: input
+  pin_12:
+    number: '12'
+    name: SW
+    type: output
+  pin_13:
+    number: '13'
+    name: GND
+    type: power_in
+dimensions_mm:
+  length: 4.039
+  width: 3
+  height: 0.95
+  maximum_height: 1.1
+  overall_width_across_leads: 4.9
+  lead_pitch: 0.65
+  exposed_pad_width: 1.651
+  exposed_pad_length: 2.845
+electrical:
+  input_voltage: 4.95 to 32 V operating, check startup headroom separately
+  charge_current: Externally set up to 2 A
+  float_voltage: Up to 14.4 V, 3.3 V feedback reference
+  temperature: −40 to +125 °C junction, apply E-grade test conditions
+drawing_handoff:
+  package_reference: Linear Technology LT3652 3652fe. Order and mark p. 2, limits pp. 3–5, pins pp. 7–8, MSE12
+    outline p. 24.
+  dimensions: MSE12 4.039 × 3 mm nominal, 4.9 mm lead span, 1.10 mm maximum mounted height. The KiCad model
+    is 0.95 mm tall.
+  orientation: VIN pin 1 upper left, SW pin 12 upper right. Exposed ground 13 must be soldered.
+  marking: LT3652 order table p. 2 specifies 3652 on EMSE. Omit secondary trace codes. Pin 1 lower left for
+    display.
+  model_reference: KiCad MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm. Nominal display shape with schematic
+    mould details. Typography and placement illustrative.
+  land_pattern: KiCad and manufacturer EP 1.651 × 2.845 mm, 0.65 mm pitch. Source board EP rotated 90 degrees
+    with normalized dimensions matching. Board leads 0.889 × 0.42 mm on 4.20 mm centres.
+  board_evidence: SparkFun Sunny Buddy U1 LT3652 MSOP-12_GND. All thirteen connections agree including VIN
+    strapped to SHDN, VIN_REG at SET, status outputs on 4/5, BAT 9, SENSE 10, BOOST 11, SW 12 and GND 13. Grade
+    is unspecified.
+  assembly: Check battery chemistry, float divider, charge current, timer, NTC, startup input margin and panel
+    operating point. Review thermal path and switch routing before assembly.

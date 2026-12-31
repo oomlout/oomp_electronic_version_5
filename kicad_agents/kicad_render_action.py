@@ -208,8 +208,11 @@ def strip_footprint_caption(svg_text, footprint_name):
     import re
 
     escaped_name = re.escape(footprint_name)
+    text = rf"<text\b[^>]*>{escaped_name}</text>"
+    # KiCad wraps only the invisible text in a transform for rotated values.
+    # Remove the matching wrapper too, leaving surrounding layer groups intact.
     pattern = (
-        rf"<text[^>]*>{escaped_name}</text>\s*"
+        rf'(?:<g\s+transform="rotate\([^"]+\)">\s*{text}\s*</g>|{text})\s*'
         rf'<g class="stroked-text"><desc>{escaped_name}</desc>.*?</g>\s*'
     )
     stripped, count = re.subn(pattern, "", svg_text, flags=re.DOTALL)

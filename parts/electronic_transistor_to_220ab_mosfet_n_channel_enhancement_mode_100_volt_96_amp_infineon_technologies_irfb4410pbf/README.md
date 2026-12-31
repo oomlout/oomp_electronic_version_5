@@ -35,6 +35,7 @@ Find this part by its short code **`5TSDVL`** or the three words **next sort sma
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

@@ -35,6 +35,7 @@ Find this part by its short code **`7RQDSQ`** or the three words **shrimp clever
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

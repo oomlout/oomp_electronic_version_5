@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_ic_microcontroller_xtensa_qfn_48_espressif_esp32_pico_v3_02](electronic_ic_microcontroller_xtensa_qfn_48_espressif_esp32_pico_v3_02.kicad_mod)
+
+Source: `OOMP_Custom:electronic_ic_microcontroller_xtensa_qfn_48_espressif_esp32_pico_v3_02`. [License](../LICENSE.md).

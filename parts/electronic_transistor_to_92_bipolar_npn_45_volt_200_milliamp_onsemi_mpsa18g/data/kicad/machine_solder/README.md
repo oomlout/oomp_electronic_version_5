@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_transistor_to_92_bipolar_npn_45_volt_200_milliamp_onsemi_mpsa18g](electronic_transistor_to_92_bipolar_npn_45_volt_200_milliamp_onsemi_mpsa18g.kicad_mod)
+
+Source: `OOMP_Custom:electronic_transistor_to_92_bipolar_npn_45_volt_200_milliamp_onsemi_mpsa18g`. [License](../LICENSE.md).

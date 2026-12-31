@@ -35,6 +35,7 @@ Find this part by its short code **`9IXVMJ`** or the three words **vintage chimn
 
 
 
+
 ## Nominal dimensions
 
 | Measurement | Value |

@@ -1,0 +1,51 @@
+taxonomy_2: inductor
+taxonomy_3: cdrh5d28
+taxonomy_4: surface_mount
+taxonomy_5: 22_micro_henry
+taxonomy_14: sumida
+taxonomy_15: cdrh5d28np_220nc
+name_readable_override: Sumida CDRH5D28NP-220NC 22 µH 5.7 mm shielded power inductor
+manufacturer: Sumida
+part_number_manufacturer: CDRH5D28NP-220NC
+product_url: https://www.digikey.co.uk/en/products/detail/sumida-america-inc/CDRH5D28NP-220NC/1059509
+datasheet_url: https://products.sumida.com/products/pdf/CDRH5D28.pdf
+datasheet_note: Sumida CDRH5D28 revised 9 January 2017 pp. 1–2. Shielded ferrite drum.
+kicad:
+  symbol: Device:L
+  machine_solder: OOMP_Custom:electronic_inductor_cdrh5d28_surface_mount_22_micro_henry_sumida_cdrh5d28np_220nc
+pins:
+  pin_1:
+    number: '1'
+    name: L1
+    type: passive
+  pin_2:
+    number: '2'
+    name: L2
+    type: passive
+dimensions_mm:
+  length: 5.7
+  width: 5.7
+  height: 3.0
+  maximum_height: 3.0
+  body_length: 5.7
+  body_width: 5.7
+  body_height: 2.8
+electrical:
+  inductance: 22 µH ±30% at 100 kHz
+  dc_resistance: 90 mΩ typical, 122 mΩ maximum at 20 C
+  rated_current: 0.90 A at 20 C, limited by 65% remaining inductance or 30 C temperature rise, whichever occurs
+    first
+  operating_temperature: -40 to +100 C including self-heating
+drawing_handoff:
+  package_reference: CDRH5D28 shielded SMD power inductor
+  dimensions: Body 5.70 ±0.30 square, height 3.00 maximum. Terminal folds, fillets and finish illustrative.
+  orientation: Two passive terminals. Lands left and right in top view. Confirm winding orientation on a sample
+    if coupling matters.
+  land_pattern: P. 1 two 2.15 by 6.30 lands, 2.00 clear gap, 4.15 pitch. Original PCB pad dimensions differ, inspect
+    overlap under rotation.
+  marking: P. 2 Stamp column gives 220. Ink position and orientation illustrative. Omit trace codes.
+  model_reference: Body 5.70 ±0.30 square, height 3.00 maximum. Terminal folds, fillets and finish illustrative.
+  board_evidence: L1 on adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver. L1 22uH CDRH5D28. Two 3 by 6.5
+    rotated lands at 4.15 centres on VIN and N$25. EAGLE package mentions Sumida, value only in BOM.
+  assembly: Hold assembly. Check copper orientation, independent lands, clearance, input ripple, saturation and
+    temperature rise.

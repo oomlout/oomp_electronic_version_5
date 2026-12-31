@@ -1,0 +1,5 @@
+# Machine Solder
+
+[electronic_inductor_cdrh5d28_surface_mount_22_micro_henry_sumida_cdrh5d28np_220nc](electronic_inductor_cdrh5d28_surface_mount_22_micro_henry_sumida_cdrh5d28np_220nc.kicad_mod)
+
+Source: `OOMP_Custom:electronic_inductor_cdrh5d28_surface_mount_22_micro_henry_sumida_cdrh5d28np_220nc`. [License](../LICENSE.md).
