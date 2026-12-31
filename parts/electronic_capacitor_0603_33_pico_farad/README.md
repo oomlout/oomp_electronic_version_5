@@ -15,6 +15,8 @@ Find this part by its short code **`18C01T`** or the three words **buzz lawn end
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
+
+
 <details>
 <summary>Model sources, markings and limitations</summary>
 
