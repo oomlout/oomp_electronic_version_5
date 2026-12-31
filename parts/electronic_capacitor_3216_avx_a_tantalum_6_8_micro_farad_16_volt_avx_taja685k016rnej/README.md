@@ -15,6 +15,8 @@ Find this part by its short code **`8EPYYT`** or the three words **stuff blind p
 [Plain studio close-up](data/display_render/render.png) · [Mat render settings](data/display_render/mat_manifest.json)
 
 
+
+
 <details>
 <summary>Model sources, markings and limitations</summary>
 
