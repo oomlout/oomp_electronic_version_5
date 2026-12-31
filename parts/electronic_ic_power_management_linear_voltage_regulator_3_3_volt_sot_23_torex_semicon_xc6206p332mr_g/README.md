@@ -7,7 +7,6 @@ Find this part by its short code **`6I0T3`** or the three words **pledge start s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC XC6206P332MR-G SOT 23 on the millimetre mat](data/display_render/mat.png) | ![IC XC6206P332MR-G SOT 23 studio render](data/display_render/render.png) |

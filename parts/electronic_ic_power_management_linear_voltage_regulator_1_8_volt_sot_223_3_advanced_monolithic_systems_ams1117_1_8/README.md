@@ -7,7 +7,6 @@ Find this part by its short code **`5FC34`** or the three words **mention legend
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AMS1117-1.8 SOT 223 3 on the millimetre mat](data/display_render/mat.png) | ![IC AMS1117-1.8 SOT 223 3 studio render](data/display_render/render.png) |

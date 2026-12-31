@@ -7,7 +7,6 @@ Find this part by its short code **`6W3WQ`** or the three words **radar atom lov
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_223_4 on the millimetre mat](data/display_render/mat.png) | ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_223_4 studio render](data/display_render/render.png) |

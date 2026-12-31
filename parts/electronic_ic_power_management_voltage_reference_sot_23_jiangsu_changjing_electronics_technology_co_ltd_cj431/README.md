@@ -7,7 +7,6 @@ Find this part by its short code **`25ZU0`** or the three words **daring crystal
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC CJ431 SOT 23 on the millimetre mat](data/display_render/mat.png) | ![IC CJ431 SOT 23 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`20CHN`** or the three words **crime antenna 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Power Monitor Current Monitor SOT_23_8 on the millimetre mat](data/display_render/mat.png) | ![IC Power Monitor Current Monitor SOT_23_8 studio render](data/display_render/render.png) |

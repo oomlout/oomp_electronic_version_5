@@ -7,7 +7,6 @@ Find this part by its short code **`4BI9K`** or the three words **huge prefer ac
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC UC3844BD1R2G SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC UC3844BD1R2G SOIC 8 studio render](data/display_render/render.png) |

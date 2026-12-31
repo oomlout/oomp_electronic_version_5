@@ -7,7 +7,6 @@ Find this part by its short code **`8RUTD`** or the three words **this toward fa
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC AP2127K-3.3TRG1 SOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC AP2127K-3.3TRG1 SOT 23 5 studio render](data/display_render/render.png) |

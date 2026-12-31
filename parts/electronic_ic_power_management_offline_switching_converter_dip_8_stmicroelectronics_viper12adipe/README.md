@@ -7,7 +7,6 @@ Find this part by its short code **`2TJE5`** or the three words **embark enter f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC VIPER12ADIP-E DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC VIPER12ADIP-E DIP 8 studio render](data/display_render/render.png) |

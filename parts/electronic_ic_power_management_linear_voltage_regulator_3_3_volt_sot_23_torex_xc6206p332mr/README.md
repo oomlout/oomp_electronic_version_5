@@ -7,7 +7,6 @@ Find this part by its short code **`8WXZB`** or the three words **tongue then un
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Regulator XC6206P332MR 3.3V SOT-23 on the millimetre mat](data/display_render/mat.png) | ![Regulator XC6206P332MR 3.3V SOT-23 studio render](data/display_render/render.png) |

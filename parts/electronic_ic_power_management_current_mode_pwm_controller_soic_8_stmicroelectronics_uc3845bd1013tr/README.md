@@ -7,7 +7,6 @@ Find this part by its short code **`5K8E0`** or the three words **model glow awa
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC UC3845BD1013TR SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC UC3845BD1013TR SOIC 8 studio render](data/display_render/render.png) |

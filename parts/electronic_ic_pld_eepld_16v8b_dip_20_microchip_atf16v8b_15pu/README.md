@@ -7,7 +7,6 @@ Find this part by its short code **`325EM`** or the three words **example finger
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC ATF16V8B-15PU DIP 20 on the millimetre mat](data/display_render/mat.png) | ![IC ATF16V8B-15PU DIP 20 studio render](data/display_render/render.png) |

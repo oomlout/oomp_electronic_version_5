@@ -7,7 +7,6 @@ Find this part by its short code **`70X6E`** or the three words **reduce jeans r
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Regulator AMS1117-3.3 3.3V SOT-223 on the millimetre mat](data/display_render/mat.png) | ![Regulator AMS1117-3.3 3.3V SOT-223 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`9DQ1S`** or the three words **vacant illegal
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TPS5430DDAR SOIC 8 EP on the millimetre mat](data/display_render/mat.png) | ![IC TPS5430DDAR SOIC 8 EP studio render](data/display_render/render.png) |

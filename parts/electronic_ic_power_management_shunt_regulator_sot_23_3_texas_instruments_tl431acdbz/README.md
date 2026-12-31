@@ -7,7 +7,6 @@ Find this part by its short code **`92P8E`** or the three words **trigger prepar
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Power Management Shunt Regulator SOT_23_3 on the millimetre mat](data/display_render/mat.png) | ![IC Power Management Shunt Regulator SOT_23_3 studio render](data/display_render/render.png) |

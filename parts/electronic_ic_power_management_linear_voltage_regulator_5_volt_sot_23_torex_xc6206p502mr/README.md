@@ -7,7 +7,6 @@ Find this part by its short code **`92T8B`** or the three words **trim envelope 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Regulator XC6206P502MR 5V SOT-23 on the millimetre mat](data/display_render/mat.png) | ![Regulator XC6206P502MR 5V SOT-23 studio render](data/display_render/render.png) |

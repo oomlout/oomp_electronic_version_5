@@ -7,7 +7,6 @@ Find this part by its short code **`2KBUE`** or the three words **double stumble
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC RT9742CGJ5 TSOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC RT9742CGJ5 TSOT 23 5 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`92VQ5`** or the three words **trim rail exte
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TPS62067DSGR WSON 8 EP 2X2 on the millimetre mat](data/display_render/mat.png) | ![IC TPS62067DSGR WSON 8 EP 2X2 studio render](data/display_render/render.png) |

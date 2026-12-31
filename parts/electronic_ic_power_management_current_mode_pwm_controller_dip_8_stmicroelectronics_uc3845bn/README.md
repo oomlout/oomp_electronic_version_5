@@ -7,7 +7,6 @@ Find this part by its short code **`O062`** or the three words **baby replace or
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC UC3845BN DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC UC3845BN DIP 8 studio render](data/display_render/render.png) |

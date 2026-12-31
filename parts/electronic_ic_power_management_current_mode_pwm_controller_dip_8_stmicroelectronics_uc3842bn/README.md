@@ -7,7 +7,6 @@ Find this part by its short code **`4XG5`** or the three words **adjust bargain 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC UC3842BN DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC UC3842BN DIP 8 studio render](data/display_render/render.png) |

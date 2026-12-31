@@ -7,7 +7,6 @@ Find this part by its short code **`2MQDA`** or the three words **drop margin po
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Power Monitor Current Monitor VSSOP_10 on the millimetre mat](data/display_render/mat.png) | ![IC Power Monitor Current Monitor VSSOP_10 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`4TGUY`** or the three words **kiwi visit nec
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC XL1509-5.0E1 SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC XL1509-5.0E1 SOIC 8 studio render](data/display_render/render.png) |

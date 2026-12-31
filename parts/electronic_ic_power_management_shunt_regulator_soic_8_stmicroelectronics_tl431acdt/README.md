@@ -7,7 +7,6 @@ Find this part by its short code **`6R2IC`** or the three words **public forum a
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TL431ACDT SOIC 8 on the millimetre mat](data/display_render/mat.png) | ![IC TL431ACDT SOIC 8 studio render](data/display_render/render.png) |

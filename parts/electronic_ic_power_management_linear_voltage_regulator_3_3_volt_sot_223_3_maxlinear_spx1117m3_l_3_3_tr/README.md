@@ -7,7 +7,6 @@ Find this part by its short code **`P7YK`** or the three words **ball piece diso
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SPX1117M3-L-3-3/TR SOT 223 3 on the millimetre mat](data/display_render/mat.png) | ![IC SPX1117M3-L-3-3/TR SOT 223 3 studio render](data/display_render/render.png) |

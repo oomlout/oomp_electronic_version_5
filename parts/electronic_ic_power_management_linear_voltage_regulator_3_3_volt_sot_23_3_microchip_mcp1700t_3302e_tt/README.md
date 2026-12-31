@@ -7,7 +7,6 @@ Find this part by its short code **`JEUH`** or the three words **assist monster 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_3 on the millimetre mat](data/display_render/mat.png) | ![IC Power Management Linear Voltage Regulator 3 3 Volt SOT_23_3 studio render](data/display_render/render.png) |

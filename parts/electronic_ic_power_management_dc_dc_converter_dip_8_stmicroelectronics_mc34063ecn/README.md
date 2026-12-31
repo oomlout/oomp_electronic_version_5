@@ -7,7 +7,6 @@ Find this part by its short code **`78KXD`** or the three words **ridge bleak fr
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC MC34063ECN DIP 8 on the millimetre mat](data/display_render/mat.png) | ![IC MC34063ECN DIP 8 studio render](data/display_render/render.png) |

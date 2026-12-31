@@ -7,7 +7,6 @@ Find this part by its short code **`2NORI`** or the three words **dune wedding s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC Power Management Linear Voltage Regulator SOT_23_5 on the millimetre mat](data/display_render/mat.png) | ![IC Power Management Linear Voltage Regulator SOT_23_5 studio render](data/display_render/render.png) |

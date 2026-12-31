@@ -7,7 +7,6 @@ Find this part by its short code **`4M66D`** or the three words **iron great exp
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC SP6201EM5-L-3-3/TR SOT 23 5 on the millimetre mat](data/display_render/mat.png) | ![IC SP6201EM5-L-3-3/TR SOT 23 5 studio render](data/display_render/render.png) |

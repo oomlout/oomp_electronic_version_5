@@ -7,7 +7,6 @@ Find this part by its short code **`6YUET`** or the three words **raw photo endl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![IC TL431BCDBZR SOT 23 3 on the millimetre mat](data/display_render/mat.png) | ![IC TL431BCDBZR SOT 23 3 studio render](data/display_render/render.png) |
