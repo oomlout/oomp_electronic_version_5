@@ -26,7 +26,7 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 | OOMP ID | `electronic_connector_header_2_54_mm_pitch_housing_10_pin_black_harwin_m20_1061000` |
 | Type | Connector |
 | Package / style | header |
-| Nominal size | 25.6 &#x00D7; 14.0 mm |
+| Outline | 25.60 &#x00B1;0.30 &#x00D7; 14.00 mm |
 
 
 
@@ -44,6 +44,18 @@ Dimensioned envelope only: contact spring, crimp wings and housing cavities are 
 OOMP model based on the manufacturer drawing, with nominal outer dimensions and simplified internal geometry. Use it for layout and illustration.
 
 
+
+
+
+## Engineering drawings
+
+
+[![Header housing 2.54 mm 10-position black (Harwin M20-1061000) A4 reference sheet](data/drawings/a4.png)](data/drawings/a4.pdf)
+
+[A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Coverage and limitations](data/drawings/manifest.json)
+
+
+The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
 
 
 
@@ -144,15 +156,13 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
-| **Pinout drawing**<br>Pin names and positions on the part. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **Assembly**<br>Component placement drawing. | <img src="data/working_svg_assembly_300.png" alt="Assembly" width="160"> | [SVG](data/working_svg_assembly.svg) · [PNG](data/working_svg_assembly.png) · [Preview](data/working_svg_assembly_300.png) |
 | **Assembly pinout**<br>Placement drawing with the pins marked. | <img src="data/working_svg_assembly_pins_300.png" alt="Assembly pinout" width="160"> | [SVG](data/working_svg_assembly_pins.svg) · [PNG](data/working_svg_assembly_pins.png) · [Preview](data/working_svg_assembly_pins_300.png) |
 | **Top view**<br>Package seen from above. | <img src="data/working_svg_top_300.png" alt="Top view" width="160"> | [SVG](data/working_svg_top.svg) · [PNG](data/working_svg_top.png) · [Preview](data/working_svg_top_300.png) |
 | **Bottom view**<br>Package seen from below. | <img src="data/working_svg_bottom_300.png" alt="Bottom view" width="160"> | [SVG](data/working_svg_bottom.svg) · [PNG](data/working_svg_bottom.png) · [Preview](data/working_svg_bottom_300.png) |
 | **Side view**<br>Package profile. | <img src="data/working_svg_side_300.png" alt="Side view" width="160"> | [SVG](data/working_svg_side.svg) · [PNG](data/working_svg_side.png) · [Preview](data/working_svg_side_300.png) |
 | **Outline**<br>External shape of the part. | <img src="data/working_svg_outline_300.png" alt="Outline" width="160"> | [SVG](data/working_svg_outline.svg) · [PNG](data/working_svg_outline.png) · [Preview](data/working_svg_outline_300.png) |
-| **Dimensions**<br>Package outline with dimension arrows. | <img src="data/working_svg_dimensioned_300.png" alt="Dimensions" width="160"> | [SVG](data/working_svg_dimensioned.svg) · [PNG](data/working_svg_dimensioned.png) · [Preview](data/working_svg_dimensioned_300.png) |
-| **Dimensions with labels**<br>Labelled package measurements. | <img src="data/working_svg_dimensioned_titles_300.png" alt="Dimensions with labels" width="160"> | [SVG](data/working_svg_dimensioned_titles.svg) · [PNG](data/working_svg_dimensioned_titles.png) · [Preview](data/working_svg_dimensioned_titles_300.png) |
 | **Square summary**<br>Component identification card. | <img src="data/working_svg_square_300.png" alt="Square summary" width="160"> | [SVG](data/working_svg_square.svg) · [PNG](data/working_svg_square.png) · [Preview](data/working_svg_square_300.png) |
 | **Part ID**<br>Drawing labelled with the OOMP catalogue ID. | <img src="data/working_svg_part_id_300.png" alt="Part ID" width="160"> | [SVG](data/working_svg_part_id.svg) · [PNG](data/working_svg_part_id.png) · [Preview](data/working_svg_part_id_300.png) |
 | **MD5 alpha**<br>Drawing labelled with the short OOMP code. | <img src="data/working_svg_md5_6_alpha_300.png" alt="MD5 alpha" width="160"> | [SVG](data/working_svg_md5_6_alpha.svg) · [PNG](data/working_svg_md5_6_alpha.png) · [Preview](data/working_svg_md5_6_alpha_300.png) |
@@ -164,7 +174,13 @@ OOMP model based on the manufacturer drawing, with nominal outer dimensions and 
 | **Reference model render** | <img src="data/model_3d_render.png" alt="Reference model render" width="160"> | [PNG](data/model_3d_render.png) |
 | **Reference model sources** | — | [YAML](data/model_3d_source.yaml) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
+| **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
+| **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
+| **Package envelope dimensions** | <img src="data/drawings/dimensions_300.png" alt="Package envelope dimensions" width="160"> | [SVG](data/drawings/dimensions.svg) · [PNG](data/drawings/dimensions.png) · [Preview](data/drawings/dimensions_300.png) |
+| **Part identification** | <img src="data/drawings/identification_300.png" alt="Part identification" width="160"> | [SVG](data/drawings/identification.svg) · [PNG](data/drawings/identification.png) · [Preview](data/drawings/identification_300.png) |
+| **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

@@ -165,6 +165,16 @@ oomlout_ai_roboclick_3:
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -272,6 +282,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: '12969'
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -305,14 +325,14 @@ oomlout_ai_roboclick_4:
           value: Connector
         - title: Package / style
           value: fpc
-        - title: Length × width
+        - title: Outline
           value: 6 × 6.54 mm
         - title: Documented pins
           value: 4
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_fpc_1_mm_pitch_surface_mount_4_pin_right_angle_dual_contact_non_zif_4ucon_12969
         summary: 4UCON 12969 four-way 1 mm FPC/FFC dual-contact right-angle non-ZIF
           SMT socket is an OOMP electronic connector definition. It uses the fpc package
-          or form factor. Its listed length and width are 6 × 6.54 mm. The definition
+          or form factor. The drawing shows an outline of 6 × 6.54 mm. The definition
           includes 4 documented pins.
         taxonomy:
         - level: 1
@@ -382,12 +402,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -413,7 +434,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -460,14 +481,14 @@ part_page:
     value: Connector
   - title: Package / style
     value: fpc
-  - title: Length × width
+  - title: Outline
     value: 6 × 6.54 mm
   - title: Documented pins
     value: 4
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_fpc_1_mm_pitch_surface_mount_4_pin_right_angle_dual_contact_non_zif_4ucon_12969
   summary: 4UCON 12969 four-way 1 mm FPC/FFC dual-contact right-angle non-ZIF SMT
     socket is an OOMP electronic connector definition. It uses the fpc package or
-    form factor. Its listed length and width are 6 × 6.54 mm. The definition includes
+    form factor. The drawing shows an outline of 6 × 6.54 mm. The definition includes
     4 documented pins.
   taxonomy:
   - level: 1
