@@ -150,6 +150,16 @@ oomlout_ai_roboclick_3:
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -248,6 +258,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       package_marking:
         datasheet_page: 1
         evidence_note: TAJ Rev 3 pp. 1–2. Illustrative 106 C marking and positive
@@ -285,14 +305,14 @@ oomlout_ai_roboclick_4:
           value: Capacitor
         - title: Package / style
           value: 3216 avx a
-        - title: Length × width
-          value: 3.2 × 1.6 mm
+        - title: Outline
+          value: 3.20 × 1.60 mm
         - title: Documented pins
           value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
         summary: KYOCERA AVX TAJA106K016RNJ 10 µF 16 V ±10% tantalum capacitor is
           an OOMP electronic capacitor definition. It uses the 3216 avx a package
-          or form factor. Its listed length and width are 3.2 × 1.6 mm. The definition
+          or form factor. The drawing shows an outline of 3.20 × 1.60 mm. The definition
           includes 2 documented pins.
         taxonomy:
         - level: 1
@@ -350,12 +370,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -381,7 +402,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -432,14 +453,14 @@ part_page:
     value: Capacitor
   - title: Package / style
     value: 3216 avx a
-  - title: Length × width
-    value: 3.2 × 1.6 mm
+  - title: Outline
+    value: 3.20 × 1.60 mm
   - title: Documented pins
     value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj
   summary: KYOCERA AVX TAJA106K016RNJ 10 µF 16 V ±10% tantalum capacitor is an OOMP
     electronic capacitor definition. It uses the 3216 avx a package or form factor.
-    Its listed length and width are 3.2 × 1.6 mm. The definition includes 2 documented
+    The drawing shows an outline of 3.20 × 1.60 mm. The definition includes 2 documented
     pins.
   taxonomy:
   - level: 1
