@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_transistor_microfet_2_mm_x_2_mm_6_mosfet_dual_n_channel_enhancement_mode_20_volt_onsemi_fdma1024nz",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "transistor",
+    "package": "fdma1024nz",
+    "represented_manufacturer": "onsemi",
+    "represented_mpn": "FDMA1024NZ",
+    "model": {
+      "relative_path": "kicad_agents/display_model_fdma1024nz.py",
+      "sha256": "6528da2aedb087072895ece5f7119c49573192179ea994f387579447bd2cb5d7",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588927866448437248-C890891.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.0,
+        2.0,
+        0.75
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "024",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_transistor_microfet_2_mm_x_2_mm_6_mosfet_dual_n_channel_enhancement_mode_20_volt_onsemi_fdma1024nz/datsheet.pdf",
+        "sha256": "6e71ad96a3d83b3efdbd4456859b9996065a21408f90fe86dd4051882078f3c8",
+        "document": "onsemi FDMA1024NZ Oct 2017 Rev 2, device code and pinout p. 1, electrical limits pp. 1\u20132 and MKT-UMLP6T drawing p. 7.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_transistor_microfet_2_mm_x_2_mm_6_mosfet_dual_n_channel_enhancement_mode_20_volt_onsemi_fdma1024nz/working.yaml",
+        "rule": "024 per p. 1. C890891 photograph shows dot lower left and small code toward the right. Exclude variable lines."
+      },
+      "appearance_status": "024 per p. 1. C890891 photograph shows dot lower left and small code toward the right. Exclude variable lines.",
+      "physical_aspect": true,
+      "maximum_width_mm": 0.81,
+      "maximum_height_mm": 0.28,
+      "offset_x_mm": 0.25
+    },
+    "appearance_status": "Nominal drawing-based MicroFET. Drain cut-ins, edge contacts and light index. Recess profile and finish illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "db6b2e8dc73815e4d7e96c6574ae191c4491e159718144f1396e7bda50cbd840",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "4a632addad44bf3486b4041ca5431d4e464be3083cfbe36440a8793a08320c37",
+  "model": {
+    "relative_path": "kicad_agents/display_model_fdma1024nz.py",
+    "sha256": "6528da2aedb087072895ece5f7119c49573192179ea994f387579447bd2cb5d7",
+    "actual_bounds_mm": [
+      2.0,
+      2.0,
+      0.75
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "pin_indicator": 1,
+      "termination": 8
+    },
+    "triangle_count": 8332,
+    "source_header": "\"\"\"FDMA1024NZ package drawing, top view with pin 1 lower left.\"\"\"\nPART = \"electronic_transistor_microfet_2_mm_x_2_mm_6_mosfet_dual_n_channel_enhancement_mode_20_volt_onsemi_fdma1024nz\"\nPACKAGE = \"fdma1024nz\"\nBOUNDS = [2., 2., .75]\nPAGE = 1\nMARKING = dict(policy=\"verified_literal\", text=\"024\", physical_aspect=True,\n               maximum_width_mm=.81, maximum_height_mm=.28, offset_x_mm=.25)\nINK = (\"plastic\", [.53, .51, .46], .46)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.021, .019, .018], .46),\n    \"termination\": (\"metal\", [.70, .68, .64], .33),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"coating\", box(0, 0, .025, 2, 2, .725).edges(\"|Z\").fillet(.03).edges(\">Z\").fillet(.02).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-.70, -.71, .747)).circle(.088).extrude(.003).val()\n    for s in (-1, 1):\n        for x in (-.65, 0, .65):\n            yield \"termination\", box(x, s*.8625, 0, .33, .275, .225).val()\n        drain = box(s*.4975, 0, 0, .645, .86, .057)\n        if s < 0:\n            drain = drain.edges(\"|Z\").edges(\"<X\").edges(\"<Y\").chamfer(.11)\n        yield \"termination\", drain.val()\n",
+    "generator_sha256": "6528da2aedb087072895ece5f7119c49573192179ea994f387579447bd2cb5d7",
+    "adapter_sha256": "e45adcb516584e644db1c66ded9cc069f63867c5a9c06764b03008cf16d5bc50"
+  },
+  "marking": {
+    "text": "024",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6e71ad96a3d83b3efdbd4456859b9996065a21408f90fe86dd4051882078f3c8"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.2,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.021,
+              0.019,
+              0.018
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.53,
+              0.51,
+              0.46
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "443c45504654e5451f98a37d36da676c8fac05cad7a0bfc1fe8420439236d2ca",
+      "bytes": 168087
+    },
+    "preview.webp": {
+      "sha256": "4a02c83246a8dbe966b214ce941503260871d19e9c0cb005000bb36a3ba4f600",
+      "bytes": 4988
+    }
+  }
+}
