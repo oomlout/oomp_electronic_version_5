@@ -7,7 +7,6 @@ Find this part by its short code **`3FX24B`** or the three words **flag science 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3000 Ohm 0603 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`7E1ODF`** or the three words **runway dawn d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 8.2e+06 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 8.2e+06 Ohm 0402 studio render](data/display_render/render.png) |

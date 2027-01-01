@@ -7,7 +7,6 @@ Find this part by its short code **`18T8ZY`** or the three words **cable decade 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 22000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 22000 Ohm 0603 studio render](data/display_render/render.png) |

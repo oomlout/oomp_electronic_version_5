@@ -7,7 +7,6 @@ Find this part by its short code **`8IEO8A`** or the three words **surface bind 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 22 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 22 Ohm 0603 studio render](data/display_render/render.png) |

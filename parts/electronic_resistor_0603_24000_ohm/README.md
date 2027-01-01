@@ -7,7 +7,6 @@ Find this part by its short code **`13P6IS`** or the three words **brisk border 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 24000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 24000 Ohm 0603 studio render](data/display_render/render.png) |

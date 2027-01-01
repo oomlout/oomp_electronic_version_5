@@ -7,7 +7,6 @@ Find this part by its short code **`8D2R0B`** or the three words **stone ride an
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 75000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 75000 Ohm 0603 studio render](data/display_render/render.png) |

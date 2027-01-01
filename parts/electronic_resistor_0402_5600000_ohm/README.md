@@ -7,7 +7,6 @@ Find this part by its short code **`7A4P6A`** or the three words **ritual tumble
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 5.6e+06 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 5.6e+06 Ohm 0402 studio render](data/display_render/render.png) |

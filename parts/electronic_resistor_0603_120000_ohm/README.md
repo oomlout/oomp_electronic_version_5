@@ -7,7 +7,6 @@ Find this part by its short code **`4J2J9P`** or the three words **inject royal 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 120000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 120000 Ohm 0603 studio render](data/display_render/render.png) |

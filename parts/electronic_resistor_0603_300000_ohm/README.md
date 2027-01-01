@@ -7,7 +7,6 @@ Find this part by its short code **`8CB5AX`** or the three words **still fork no
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 300000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 300000 Ohm 0603 studio render](data/display_render/render.png) |

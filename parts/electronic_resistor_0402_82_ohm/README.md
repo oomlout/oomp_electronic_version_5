@@ -7,7 +7,6 @@ Find this part by its short code **`613HLM`** or the three words **once hungry f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 82 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 82 Ohm 0402 studio render](data/display_render/render.png) |

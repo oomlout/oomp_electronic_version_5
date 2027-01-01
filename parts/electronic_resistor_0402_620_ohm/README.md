@@ -7,7 +7,6 @@ Find this part by its short code **`9C59VP`** or the three words **urban intact 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 620 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 620 Ohm 0402 studio render](data/display_render/render.png) |

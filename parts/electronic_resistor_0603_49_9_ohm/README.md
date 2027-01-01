@@ -7,7 +7,6 @@ Find this part by its short code **`553F5S`** or the three words **long clutch f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 49.9 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 49.9 Ohm 0603 studio render](data/display_render/render.png) |

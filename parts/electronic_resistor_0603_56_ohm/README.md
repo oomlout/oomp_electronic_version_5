@@ -7,7 +7,6 @@ Find this part by its short code **`RAO9TL`** or the three words **beach iron is
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 56 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 56 Ohm 0603 studio render](data/display_render/render.png) |

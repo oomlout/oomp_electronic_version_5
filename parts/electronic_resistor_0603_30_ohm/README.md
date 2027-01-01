@@ -7,7 +7,6 @@ Find this part by its short code **`62FFIP`** or the three words **oppose agent 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 30 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 30 Ohm 0603 studio render](data/display_render/render.png) |

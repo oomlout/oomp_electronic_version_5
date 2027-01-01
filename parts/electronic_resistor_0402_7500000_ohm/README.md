@@ -7,7 +7,6 @@ Find this part by its short code **`2G31OI`** or the three words **accuse urge e
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 7.5e+06 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 7.5e+06 Ohm 0402 studio render](data/display_render/render.png) |

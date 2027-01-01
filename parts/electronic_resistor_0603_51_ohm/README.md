@@ -7,7 +7,6 @@ Find this part by its short code **`410CYH`** or the three words **grunt they ma
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 51 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 51 Ohm 0603 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`5338OV`** or the three words **liquid scout 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 120 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 120 Ohm 0603 studio render](data/display_render/render.png) |

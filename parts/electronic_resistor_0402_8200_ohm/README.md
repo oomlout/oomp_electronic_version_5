@@ -7,7 +7,6 @@ Find this part by its short code **`17UUVP`** or the three words **busy sibling 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 8200 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 8200 Ohm 0402 studio render](data/display_render/render.png) |

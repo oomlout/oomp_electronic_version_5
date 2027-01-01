@@ -7,7 +7,6 @@ Find this part by its short code **`51KRHB`** or the three words **life carry ho
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 240000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 240000 Ohm 0603 studio render](data/display_render/render.png) |

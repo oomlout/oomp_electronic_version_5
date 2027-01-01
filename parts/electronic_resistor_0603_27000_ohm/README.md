@@ -7,7 +7,6 @@ Find this part by its short code **`2768PN`** or the three words **debate turn e
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 27000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 27000 Ohm 0603 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`2EYPVT`** or the three words **digital energ
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2000 Ohm 0603 studio render](data/display_render/render.png) |

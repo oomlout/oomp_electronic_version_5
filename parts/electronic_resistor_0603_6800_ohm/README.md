@@ -7,7 +7,6 @@ Find this part by its short code **`84GC8Y`** or the three words **south oven ap
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 6800 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 6800 Ohm 0603 studio render](data/display_render/render.png) |

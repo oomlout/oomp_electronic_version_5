@@ -7,7 +7,6 @@ Find this part by its short code **`4E2FGJ`** or the three words **identify dino
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 470000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 470000 Ohm 0402 studio render](data/display_render/render.png) |

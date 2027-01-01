@@ -7,7 +7,6 @@ Find this part by its short code **`2ZSJOP`** or the three words **erosion tuiti
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 750000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 750000 Ohm 0402 studio render](data/display_render/render.png) |

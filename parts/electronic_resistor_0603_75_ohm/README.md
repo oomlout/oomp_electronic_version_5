@@ -7,7 +7,6 @@ Find this part by its short code **`8EUQCW`** or the three words **stuff suffer 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 75 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 75 Ohm 0603 studio render](data/display_render/render.png) |

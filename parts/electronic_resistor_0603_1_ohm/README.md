@@ -7,7 +7,6 @@ Find this part by its short code **`9RXCER`** or the three words **whisper feder
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1 Ohm 0603 studio render](data/display_render/render.png) |

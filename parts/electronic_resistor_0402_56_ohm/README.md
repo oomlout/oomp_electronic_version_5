@@ -7,7 +7,6 @@ Find this part by its short code **`8JG93E`** or the three words **sustain amuse
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 56 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 56 Ohm 0402 studio render](data/display_render/render.png) |

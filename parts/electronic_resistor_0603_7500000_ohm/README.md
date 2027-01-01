@@ -7,7 +7,6 @@ Find this part by its short code **`YXWRSP`** or the three words **body access s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 7.5e+06 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 7.5e+06 Ohm 0603 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`4TW69L`** or the three words **knock genre e
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 680 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 680 Ohm 0402 studio render](data/display_render/render.png) |

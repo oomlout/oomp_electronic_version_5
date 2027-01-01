@@ -7,7 +7,6 @@ Find this part by its short code **`9YNWDY`** or the three words **young recycle
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 18 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 18 Ohm 0603 studio render](data/display_render/render.png) |

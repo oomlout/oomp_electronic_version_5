@@ -7,7 +7,6 @@ Find this part by its short code **`YD1HGL`** or the three words **blur reflect 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 560 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 560 Ohm 0603 studio render](data/display_render/render.png) |

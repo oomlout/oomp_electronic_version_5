@@ -7,7 +7,6 @@ Find this part by its short code **`2K5NWF`** or the three words **dose talent b
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2.7 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2.7 Ohm 0603 studio render](data/display_render/render.png) |

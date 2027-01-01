@@ -7,7 +7,6 @@ Find this part by its short code **`3OVMSF`** or the three words **future since 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 56000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 56000 Ohm 0603 studio render](data/display_render/render.png) |

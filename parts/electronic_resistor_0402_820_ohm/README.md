@@ -7,7 +7,6 @@ Find this part by its short code **`1TTOSJ`** or the three words **conduct tongu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 820 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 820 Ohm 0402 studio render](data/display_render/render.png) |

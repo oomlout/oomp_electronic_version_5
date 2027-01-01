@@ -7,7 +7,6 @@ Find this part by its short code **`4BVU0X`** or the three words **humble soon c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 75 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 75 Ohm 0402 studio render](data/display_render/render.png) |

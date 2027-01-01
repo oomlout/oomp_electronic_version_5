@@ -7,7 +7,6 @@ Find this part by its short code **`7A80PG`** or the three words **rival ignore 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 510000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 510000 Ohm 0402 studio render](data/display_render/render.png) |

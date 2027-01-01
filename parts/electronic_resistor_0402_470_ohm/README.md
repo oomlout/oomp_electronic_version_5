@@ -7,7 +7,6 @@ Find this part by its short code **`21J2MH`** or the three words **crowd shoe ra
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 470 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 470 Ohm 0402 studio render](data/display_render/render.png) |

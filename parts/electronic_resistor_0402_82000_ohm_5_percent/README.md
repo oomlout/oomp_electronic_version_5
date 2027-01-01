@@ -7,7 +7,6 @@ Find this part by its short code **`1Q5DHN`** or the three words **club volcano 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 82000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 82000 Ohm 0402 studio render](data/display_render/render.png) |

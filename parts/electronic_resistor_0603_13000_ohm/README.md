@@ -7,7 +7,6 @@ Find this part by its short code **`TLMIYP`** or the three words **bench noise n
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 13000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 13000 Ohm 0603 studio render](data/display_render/render.png) |

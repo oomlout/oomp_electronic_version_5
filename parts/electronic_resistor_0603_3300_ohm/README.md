@@ -7,7 +7,6 @@ Find this part by its short code **`1FKNJD`** or the three words **caution risk 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3300 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3300 Ohm 0603 studio render](data/display_render/render.png) |

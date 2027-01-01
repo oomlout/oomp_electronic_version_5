@@ -7,7 +7,6 @@ Find this part by its short code **`325H8Z`** or the three words **example fly c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3.3e+06 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3.3e+06 Ohm 0603 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`5VBOLZ`** or the three words **nose monkey f
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1600 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1600 Ohm 0603 studio render](data/display_render/render.png) |

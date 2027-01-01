@@ -7,7 +7,6 @@ Find this part by its short code **`6DI8QJ`** or the three words **pet broom off
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3.9e+06 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3.9e+06 Ohm 0603 studio render](data/display_render/render.png) |

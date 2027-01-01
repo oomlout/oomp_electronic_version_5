@@ -7,7 +7,6 @@ Find this part by its short code **`6LKU1Z`** or the three words **powder beyond
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 8200 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 8200 Ohm 0603 studio render](data/display_render/render.png) |

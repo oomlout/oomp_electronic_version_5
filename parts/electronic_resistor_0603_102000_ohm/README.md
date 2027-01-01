@@ -7,7 +7,6 @@ Find this part by its short code **`5UAYHL`** or the three words **noble save ki
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 102000 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 102000 Ohm 0603 studio render](data/display_render/render.png) |

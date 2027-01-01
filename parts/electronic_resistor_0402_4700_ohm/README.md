@@ -7,7 +7,6 @@ Find this part by its short code **`73GJ8S`** or the three words **remind two cl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 4700 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 4700 Ohm 0402 studio render](data/display_render/render.png) |

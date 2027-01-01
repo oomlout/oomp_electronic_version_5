@@ -7,7 +7,6 @@ Find this part by its short code **`8DHPKY`** or the three words **stove blanket
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 49900 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 49900 Ohm 0603 studio render](data/display_render/render.png) |

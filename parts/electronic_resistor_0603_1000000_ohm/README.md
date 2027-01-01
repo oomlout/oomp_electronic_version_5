@@ -7,7 +7,6 @@ Find this part by its short code **`4LOJ4E`** or the three words **invest oppose
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1e+06 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1e+06 Ohm 0603 studio render](data/display_render/render.png) |

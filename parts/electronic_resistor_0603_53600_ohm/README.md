@@ -7,7 +7,6 @@ Find this part by its short code **`EI3VVO`** or the three words **apart off ver
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 53600 Ohm 0603 on the millimetre mat](data/display_render/mat.png) | ![Resistor 53600 Ohm 0603 studio render](data/display_render/render.png) |
