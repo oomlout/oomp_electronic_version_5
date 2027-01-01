@@ -7,7 +7,6 @@ Find this part by its short code **`2Y9M6Y`** or the three words **entry defense
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 82000 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 82000 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`21HU5V`** or the three words **crowd nerve g
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 75 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 75 Ohm 1206 studio render](data/display_render/render.png) |

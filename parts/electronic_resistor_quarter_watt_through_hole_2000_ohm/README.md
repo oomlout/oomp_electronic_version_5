@@ -7,7 +7,6 @@ Find this part by its short code **`2UWYFY`** or the three words **enable cargo 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2000 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 2000 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

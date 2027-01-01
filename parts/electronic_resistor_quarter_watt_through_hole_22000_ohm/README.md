@@ -7,7 +7,6 @@ Find this part by its short code **`7UI5MY`** or the three words **airport ramp 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 22000 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 22000 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

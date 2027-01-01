@@ -9,7 +9,6 @@ Find this part by its short code **`6C1KQQ`** or the three words **pelican sick 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 7.5e+06 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 7.5e+06 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`188LXL`** or the three words **absorb zero e
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 7500 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 7500 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`2CDJVP`** or the three words **despair mimic
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 330 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 330 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

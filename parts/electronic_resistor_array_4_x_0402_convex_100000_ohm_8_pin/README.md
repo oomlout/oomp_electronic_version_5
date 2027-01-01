@@ -7,7 +7,6 @@ Find this part by its short code **`8CUZ7G`** or the three words **stomach leade
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor array 100000 Ohm 4 X 0402 Convex on the millimetre mat](data/display_render/mat.png) | ![Resistor array 100000 Ohm 4 X 0402 Convex studio render](data/display_render/render.png) |

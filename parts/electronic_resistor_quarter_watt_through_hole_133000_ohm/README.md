@@ -7,7 +7,6 @@ Find this part by its short code **`2SYL2D`** or the three words **elevator abse
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 133000 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 133000 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

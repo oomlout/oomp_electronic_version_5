@@ -7,7 +7,6 @@ Find this part by its short code **`4QJW8M`** or the three words **just flush co
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 0 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 0 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

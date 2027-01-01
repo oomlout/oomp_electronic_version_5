@@ -7,7 +7,6 @@ Find this part by its short code **`I8FHUG`** or the three words **artefact sunn
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 53600 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 53600 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

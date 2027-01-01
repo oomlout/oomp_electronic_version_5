@@ -7,7 +7,6 @@ Find this part by its short code **`1V018V`** or the three words **cook number a
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER on the millimetre mat](data/display_render/mat.png) | ![Sensor Lga 14 Analog Devices ADXL345 ACCELEROMETER studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`6SN7CA`** or the three words **purchase fati
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 33000 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 33000 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

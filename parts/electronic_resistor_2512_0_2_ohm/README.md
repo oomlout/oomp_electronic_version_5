@@ -7,7 +7,6 @@ Find this part by its short code **`7DDDKT`** or the three words **rude garlic d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 0.2 Ohm 2512 on the millimetre mat](data/display_render/mat.png) | ![Resistor 0.2 Ohm 2512 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`ZSOEMW`** or the three words **absent prefer
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 82 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 82 Ohm 1206 studio render](data/display_render/render.png) |

@@ -9,7 +9,6 @@ Find this part by its short code **`5LOQHX`** or the three words **moon profit i
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 100 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 100 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

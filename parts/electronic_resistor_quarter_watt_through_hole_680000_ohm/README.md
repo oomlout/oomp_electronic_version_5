@@ -9,7 +9,6 @@ Find this part by its short code **`4J0C1G`** or the three words **inject glory 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 680000 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 680000 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

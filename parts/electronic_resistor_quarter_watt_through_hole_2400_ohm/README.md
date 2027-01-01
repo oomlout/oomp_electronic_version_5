@@ -9,7 +9,6 @@ Find this part by its short code **`3506WZ`** or the three words **expire oil ca
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2400 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 2400 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

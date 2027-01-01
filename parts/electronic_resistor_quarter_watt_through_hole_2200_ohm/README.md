@@ -7,7 +7,6 @@ Find this part by its short code **`6MAQXJ`** or the three words **predict consi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2200 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 2200 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

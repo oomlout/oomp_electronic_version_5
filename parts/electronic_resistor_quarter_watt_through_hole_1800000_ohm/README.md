@@ -7,7 +7,6 @@ Find this part by its short code **`1J935H`** or the three words **chef puppy ge
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1.8e+06 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 1.8e+06 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

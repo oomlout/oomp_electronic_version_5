@@ -7,7 +7,6 @@ Find this part by its short code **`6CYJCL`** or the three words **pepper yard d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 0.1 Ohm 1210 on the millimetre mat](data/display_render/mat.png) | ![Resistor 0.1 Ohm 1210 studio render](data/display_render/render.png) |

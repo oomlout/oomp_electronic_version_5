@@ -7,7 +7,6 @@ Find this part by its short code **`87N54W`** or the three words **sponsor shrug
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 56000 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 56000 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

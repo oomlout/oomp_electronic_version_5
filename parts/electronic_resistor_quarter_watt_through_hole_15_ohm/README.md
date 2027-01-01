@@ -7,7 +7,6 @@ Find this part by its short code **`304DCW`** or the three words **erupt simple 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 15 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 15 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

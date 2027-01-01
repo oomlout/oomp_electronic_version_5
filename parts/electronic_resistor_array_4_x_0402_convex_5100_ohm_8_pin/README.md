@@ -7,7 +7,6 @@ Find this part by its short code **`5NLBKT`** or the three words **movie machine
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor array 5100 Ohm 4 X 0402 Convex on the millimetre mat](data/display_render/mat.png) | ![Resistor array 5100 Ohm 4 X 0402 Convex studio render](data/display_render/render.png) |

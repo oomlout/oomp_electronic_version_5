@@ -7,7 +7,6 @@ Find this part by its short code **`3RDF8C`** or the three words **gate world cl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1600 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 1600 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

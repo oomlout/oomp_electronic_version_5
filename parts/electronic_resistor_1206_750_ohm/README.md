@@ -7,7 +7,6 @@ Find this part by its short code **`VIEBVR`** or the three words **biology jacke
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 750 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 750 Ohm 1206 studio render](data/display_render/render.png) |

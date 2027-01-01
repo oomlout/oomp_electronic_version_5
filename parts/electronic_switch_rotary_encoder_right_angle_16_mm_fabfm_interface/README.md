@@ -48,7 +48,9 @@ Find this part by its short code **`YZA1DV`** or the three words **body decide l
 
 [All views](data/drawings/contact_sheet.png) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 

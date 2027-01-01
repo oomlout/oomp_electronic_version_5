@@ -7,7 +7,6 @@ Find this part by its short code **`9YVLWQ`** or the three words **youth umbrell
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 910 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 910 Ohm 1206 studio render](data/display_render/render.png) |

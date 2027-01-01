@@ -7,7 +7,6 @@ Find this part by its short code **`1OPPQA`** or the three words **clinic siren 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 13.3 Ohm 2512 on the millimetre mat](data/display_render/mat.png) | ![Resistor 13.3 Ohm 2512 studio render](data/display_render/render.png) |

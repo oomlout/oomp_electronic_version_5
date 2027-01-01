@@ -9,7 +9,6 @@ Find this part by its short code **`16IV3X`** or the three words **bundle copper
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 12 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 12 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

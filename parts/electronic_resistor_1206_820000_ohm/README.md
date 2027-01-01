@@ -7,7 +7,6 @@ Find this part by its short code **`3S08JA`** or the three words **general offic
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 820000 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 820000 Ohm 1206 studio render](data/display_render/render.png) |

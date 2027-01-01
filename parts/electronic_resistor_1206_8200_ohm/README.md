@@ -7,7 +7,6 @@ Find this part by its short code **`37CYKO`** or the three words **fall actual a
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 8200 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 8200 Ohm 1206 studio render](data/display_render/render.png) |

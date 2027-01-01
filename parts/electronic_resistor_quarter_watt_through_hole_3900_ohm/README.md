@@ -9,7 +9,6 @@ Find this part by its short code **`5APMQL`** or the three words **march claw ma
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3900 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 3900 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`9WGQ0H`** or the three words **worry coil ar
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 8200 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 8200 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

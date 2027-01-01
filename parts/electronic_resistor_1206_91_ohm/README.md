@@ -7,7 +7,6 @@ Find this part by its short code **`8KBWRD`** or the three words **swear apart s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 91 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 91 Ohm 1206 studio render](data/display_render/render.png) |

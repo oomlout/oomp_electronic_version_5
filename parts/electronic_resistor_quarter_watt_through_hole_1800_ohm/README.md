@@ -9,7 +9,6 @@ Find this part by its short code **`491R7C`** or the three words **hollow povert
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1800 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 1800 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

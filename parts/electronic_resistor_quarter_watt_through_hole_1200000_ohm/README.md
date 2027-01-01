@@ -7,7 +7,6 @@ Find this part by its short code **`6UNUKQ`** or the three words **agent alarm p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1.2e+06 Ohm QUARTER_WATT_THROUGH_HOLE on the millimetre mat](data/display_render/mat.png) | ![Resistor 1.2e+06 Ohm QUARTER_WATT_THROUGH_HOLE studio render](data/display_render/render.png) |

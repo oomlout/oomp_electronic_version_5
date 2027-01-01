@@ -7,7 +7,6 @@ Find this part by its short code **`1YV4BE`** or the three words **crash obscure
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Sensor ADXL343 ACCELEROMETER on the millimetre mat](data/display_render/mat.png) | ![Sensor ADXL343 ACCELEROMETER studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`36SZUP`** or the three words **faculty surge
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 0.015 Ohm 2512 on the millimetre mat](data/display_render/mat.png) | ![Resistor 0.015 Ohm 2512 studio render](data/display_render/render.png) |
