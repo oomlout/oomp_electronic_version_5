@@ -8,8 +8,14 @@ launcher skips the pull, even when extracted inside another repository.
 
 The catalogue queue also builds a [tabletop pinout](../../kicad_agents/PINOUT_RENDER.md)
 when it can match the reviewed package to the symbol and machine footprint.
-Keep the PNG, WebP, packed Blender scene and pinout manifest with the studio
-and mat files when returning results. The fixed ZIP retains its original scripts.
+Both checkout launchers render under `C:\oomp_render\run-*`. After each part
+finishes, the worker checks the recipe and file hashes, then moves the bundle
+from `C:\oomp_render\gpu_renders\<id>\data\display_render` into
+`parts/<id>/data/display_render/`. A bundle contains the studio and mat images,
+their WebP previews and both manifests. A supported pinout adds its PNG,
+WebP, packed Blender scene and manifest. Logs and temporary files stay on C:.
+Review and sync the finished part files through Git. The launchers leave
+committing, pushing and rebuilding part pages to separate steps.
 
 The catalogue scan includes older recipes outside the recent intake list.
 It records unsupported studio adapters and missing or changed marking
@@ -21,11 +27,17 @@ with the KiCad library exception). Only recipes matching its hash use it.
 
 Show the pinout first on part pages and web previews, followed by the mat
 and studio view. Lead with the mat if a pinout is unavailable. For published
-parts with a verified studio and mat pair, the worker stages copies of those files
-and generates the missing or outdated pinout in `queue/gpu_renders/`.
-It leaves `parts/` unchanged. See the `pinout` group in `discovery.json`
-under the printed `C:\oomp_render\run-*` directory. New parts and damaged
-bundles take priority over these additions. Already current results are reused.
+parts with a verified studio and mat pair, the worker copies the pair outside
+the checkout and generates the missing or outdated pinout. See the `pinout`
+group in `discovery.json` under the printed run directory. The worker installs
+ready bundles first, then processes new parts, damaged bundles and pinouts.
+
+If installation fails, check the part log and `results.jsonl`. An unexpected
+file in the destination blocks replacement. Resolve the conflict and run
+`action_render_missing.bat --publish-ready` to retry without Blender. The
+worker keeps replaced renders in `previous/<id>/` under the run directory.
+It skips current parts on later scans. The repository's `queue/` still holds
+the component intake lists, evidence and requests.
 
 Sync the generator scripts and device helper with the checkout. A Make All
 checkpoint that selects only generated part outputs does not transfer new
@@ -44,7 +56,7 @@ repository in PowerShell. Neither command renders images.
 | Job | Setup and source check | Local Python environment |
 | --- | --- | --- |
 | Catalogue backlog | `.\action_render_missing.bat --preflight --limit 1` | `C:\oomp_render\env` |
-| Six fixed parts | `.\action_render_run.bat --preflight` | `tmp\intake_render_env` under the checkout |
+| Six fixed parts | `.\action_render_run.bat --preflight` | `C:\oomp_render\env` |
 
 Run the same launcher without arguments to render. The catalogue's `--dry-run`
 lists work without rendering or installing packages. If Pillow or PyYAML is
@@ -57,12 +69,10 @@ environment folder above before retrying. Keep all results and logs.
 
 ### GPU rendering in the checkout
 
-The six-part launcher now uses the same GPU preference as the catalogue.
+The six-part launcher uses the same external worker as the catalogue.
 Preflight prints the studio device and Mitsuba variant. The default
 `auto_cuda` prefers NVIDIA CUDA and falls back to CPU if unavailable.
-Set `$env:OOMP_RENDER_BACKEND = 'cuda'` in PowerShell to require CUDA for
-studio renders, or use `'scalar'` for CPU. Blender selects OptiX or CUDA
-for the measuring mat when available unless scalar mode is requested.
+Blender selects OptiX or CUDA for the measuring mat when available.
 The 50% CPU cap stays in effect.
 
 Check `render.variant` in each studio `manifest.json` for the actual device
@@ -72,6 +82,8 @@ The original portable ZIP retains its older CPU-only launcher.
 
 ## Portable six-part snapshot
 
+These instructions apply only to the original archived ZIP with its own
+launcher. The current checkout writes directly to the part folders.
 This snapshot renders six individually prepared, hash-pinned candidate recipes.
 It does not install or approve them. The other candidates still need evidence,
 recipe corrections or separate investigation and are not included.
