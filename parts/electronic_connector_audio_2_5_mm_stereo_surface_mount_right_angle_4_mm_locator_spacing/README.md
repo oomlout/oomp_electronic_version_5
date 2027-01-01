@@ -32,7 +32,7 @@ Find this part by its short code **`6WL6DP`** or the three words **rail situate 
 | OOMP ID | `electronic_connector_audio_2_5_mm_stereo_surface_mount_right_angle_4_mm_locator_spacing` |
 | Type | Connector |
 | Package / style | audio |
-| Length &#x00D7; width | 9.4 &#x00D7; 5 mm |
+| Outline | 9.4 &#x00D7; 5 mm |
 
 
 
@@ -45,7 +45,9 @@ Find this part by its short code **`6WL6DP`** or the three words **rail situate 
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -111,6 +113,7 @@ Generic interface for layout review only. No manufacturer order verified. Check 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
@@ -120,6 +123,7 @@ Generic interface for layout review only. No manufacturer order verified. Check 
 | **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
