@@ -7,7 +7,6 @@ Find this part by its short code **`27GNQA`** or the three words **decade mouse 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 390 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 390 Ohm 1206 studio render](data/display_render/render.png) |

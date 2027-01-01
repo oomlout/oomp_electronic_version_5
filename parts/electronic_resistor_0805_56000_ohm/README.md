@@ -7,7 +7,6 @@ Find this part by its short code **`9I3WZT`** or the three words **vicious hedge
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 56000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 56000 Ohm 0805 studio render](data/display_render/render.png) |

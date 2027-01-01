@@ -7,7 +7,6 @@ Find this part by its short code **`4EMJTV`** or the three words **ill hood exec
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 110 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 110 Ohm 1206 studio render](data/display_render/render.png) |

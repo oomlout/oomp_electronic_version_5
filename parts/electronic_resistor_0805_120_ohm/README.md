@@ -7,7 +7,6 @@ Find this part by its short code **`45R12W`** or the three words **hedgehog thin
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 120 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 120 Ohm 0805 studio render](data/display_render/render.png) |

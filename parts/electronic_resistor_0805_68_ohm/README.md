@@ -7,7 +7,6 @@ Find this part by its short code **`2A1AWA`** or the three words **denial decide
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 68 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 68 Ohm 0805 studio render](data/display_render/render.png) |

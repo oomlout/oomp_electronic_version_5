@@ -7,7 +7,6 @@ Find this part by its short code **`9S6UNQ`** or the three words **alone respons
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 51 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 51 Ohm 0805 studio render](data/display_render/render.png) |

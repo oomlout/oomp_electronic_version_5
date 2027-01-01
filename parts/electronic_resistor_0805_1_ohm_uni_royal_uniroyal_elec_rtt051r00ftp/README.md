@@ -7,7 +7,6 @@ Find this part by its short code **`1PMHVO`** or the three words **cloth weekend
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1 Ohm 0805 studio render](data/display_render/render.png) |

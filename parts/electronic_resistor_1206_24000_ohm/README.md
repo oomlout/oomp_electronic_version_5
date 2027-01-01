@@ -7,7 +7,6 @@ Find this part by its short code **`YHA3TY`** or the three words **blush garlic 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 24000 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 24000 Ohm 1206 studio render](data/display_render/render.png) |

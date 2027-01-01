@@ -7,7 +7,6 @@ Find this part by its short code **`9IFDWT`** or the three words **video depth c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 11 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 11 Ohm 1206 studio render](data/display_render/render.png) |

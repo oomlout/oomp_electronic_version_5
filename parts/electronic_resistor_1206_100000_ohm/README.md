@@ -7,7 +7,6 @@ Find this part by its short code **`3Z4W6K`** or the three words **grass crouch 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 100000 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 100000 Ohm 1206 studio render](data/display_render/render.png) |

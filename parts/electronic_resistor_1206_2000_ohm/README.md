@@ -7,7 +7,6 @@ Find this part by its short code **`P3COTL`** or the three words **balcony truth
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2000 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2000 Ohm 1206 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`7EKDVK`** or the three words **saddle collec
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 150000 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 150000 Ohm 1206 studio render](data/display_render/render.png) |

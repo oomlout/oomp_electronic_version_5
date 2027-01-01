@@ -7,7 +7,6 @@ Find this part by its short code **`8XX9VJ`** or the three words **topple intact
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1.8e+06 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1.8e+06 Ohm 1206 studio render](data/display_render/render.png) |

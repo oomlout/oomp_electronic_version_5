@@ -7,7 +7,6 @@ Find this part by its short code **`3H5RWI`** or the three words **flip stadium 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 110 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 110 Ohm 0805 studio render](data/display_render/render.png) |

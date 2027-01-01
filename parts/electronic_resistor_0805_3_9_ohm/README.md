@@ -7,7 +7,6 @@ Find this part by its short code **`5TJD1P`** or the three words **news giraffe 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3.9 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3.9 Ohm 0805 studio render](data/display_render/render.png) |

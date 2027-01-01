@@ -7,7 +7,6 @@ Find this part by its short code **`9VVDBQ`** or the three words **wool small sw
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 21500 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 21500 Ohm 1206 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`7F00PO`** or the three words **safe plug hol
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 510000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 510000 Ohm 0805 studio render](data/display_render/render.png) |

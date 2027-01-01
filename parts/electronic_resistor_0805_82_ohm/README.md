@@ -7,7 +7,6 @@ Find this part by its short code **`192HBZ`** or the three words **cactus purpos
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 82 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 82 Ohm 0805 studio render](data/display_render/render.png) |

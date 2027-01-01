@@ -7,7 +7,6 @@ Find this part by its short code **`7EXKUL`** or the three words **aim depart ch
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 39000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 39000 Ohm 0805 studio render](data/display_render/render.png) |

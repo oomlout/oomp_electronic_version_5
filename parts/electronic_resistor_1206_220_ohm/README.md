@@ -7,7 +7,6 @@ Find this part by its short code **`2PS6RM`** or the three words **easily travel
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 220 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 220 Ohm 1206 studio render](data/display_render/render.png) |

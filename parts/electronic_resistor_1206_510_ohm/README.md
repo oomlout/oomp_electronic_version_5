@@ -7,7 +7,6 @@ Find this part by its short code **`KEUAUF`** or the three words **attend donate
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 510 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 510 Ohm 1206 studio render](data/display_render/render.png) |

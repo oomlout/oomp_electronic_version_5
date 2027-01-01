@@ -7,7 +7,6 @@ Find this part by its short code **`1T9RPG`** or the three words **common sad he
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3600 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3600 Ohm 0805 studio render](data/display_render/render.png) |

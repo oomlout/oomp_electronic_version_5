@@ -7,7 +7,6 @@ Find this part by its short code **`13IB7W`** or the three words **bring adjust 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1600 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1600 Ohm 0805 studio render](data/display_render/render.png) |

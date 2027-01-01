@@ -7,7 +7,6 @@ Find this part by its short code **`3DZ7AM`** or the three words **fine recipe r
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 750 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 750 Ohm 0805 studio render](data/display_render/render.png) |

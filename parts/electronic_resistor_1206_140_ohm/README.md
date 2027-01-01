@@ -7,7 +7,6 @@ Find this part by its short code **`142AEW`** or the three words **broken coach 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 140 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 140 Ohm 1206 studio render](data/display_render/render.png) |

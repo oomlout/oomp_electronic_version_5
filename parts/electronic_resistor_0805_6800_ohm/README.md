@@ -7,7 +7,6 @@ Find this part by its short code **`2U094C`** or the three words **embrace wagon
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 6800 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 6800 Ohm 0805 studio render](data/display_render/render.png) |

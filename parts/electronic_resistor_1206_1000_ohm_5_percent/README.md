@@ -7,7 +7,6 @@ Find this part by its short code **`3MCIWH`** or the three words **fresh gap cra
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1000 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1000 Ohm 1206 studio render](data/display_render/render.png) |

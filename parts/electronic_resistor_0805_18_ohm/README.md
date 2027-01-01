@@ -7,7 +7,6 @@ Find this part by its short code **`10Q17L`** or the three words **boss chaos to
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 18 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 18 Ohm 0805 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`2G1ULC`** or the three words **dirt kit knif
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 5.6e+06 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 5.6e+06 Ohm 1206 studio render](data/display_render/render.png) |

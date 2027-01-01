@@ -7,7 +7,6 @@ Find this part by its short code **`1C1Y7X`** or the three words **captain puzzl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 75 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 75 Ohm 0805 studio render](data/display_render/render.png) |

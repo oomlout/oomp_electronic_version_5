@@ -7,7 +7,6 @@ Find this part by its short code **`7RN3PV`** or the three words **shove pizza e
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 53600 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 53600 Ohm 1206 studio render](data/display_render/render.png) |

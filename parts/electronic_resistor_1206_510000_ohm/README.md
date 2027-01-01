@@ -7,7 +7,6 @@ Find this part by its short code **`5SG94P`** or the three words **nerve crane c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 510000 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 510000 Ohm 1206 studio render](data/display_render/render.png) |

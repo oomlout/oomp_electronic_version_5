@@ -7,7 +7,6 @@ Find this part by its short code **`8ZX01B`** or the three words **track soldier
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 33 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 33 Ohm 1206 studio render](data/display_render/render.png) |

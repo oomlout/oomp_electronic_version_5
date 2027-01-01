@@ -7,7 +7,6 @@ Find this part by its short code **`8V5M9M`** or the three words **tobacco ranch
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 270000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 270000 Ohm 0805 studio render](data/display_render/render.png) |

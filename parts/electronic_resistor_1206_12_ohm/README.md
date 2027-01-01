@@ -7,7 +7,6 @@ Find this part by its short code **`8C8CLR`** or the three words **album legal a
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 12 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 12 Ohm 1206 studio render](data/display_render/render.png) |

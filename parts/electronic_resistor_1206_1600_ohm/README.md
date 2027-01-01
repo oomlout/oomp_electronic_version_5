@@ -7,7 +7,6 @@ Find this part by its short code **`7WIMAL`** or the three words **skin head mis
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1600 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1600 Ohm 1206 studio render](data/display_render/render.png) |

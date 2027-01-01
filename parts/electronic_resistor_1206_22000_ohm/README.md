@@ -7,7 +7,6 @@ Find this part by its short code **`3BYA1J`** or the three words **fever clean i
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 22000 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 22000 Ohm 1206 studio render](data/display_render/render.png) |

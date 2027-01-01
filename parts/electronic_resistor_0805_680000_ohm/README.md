@@ -7,7 +7,6 @@ Find this part by its short code **`794YWT`** or the three words **ahead exotic 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 680000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 680000 Ohm 0805 studio render](data/display_render/render.png) |

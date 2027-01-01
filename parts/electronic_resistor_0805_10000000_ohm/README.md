@@ -7,7 +7,6 @@ Find this part by its short code **`AW32II`** or the three words **amazing alter
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1e+07 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1e+07 Ohm 0805 studio render](data/display_render/render.png) |

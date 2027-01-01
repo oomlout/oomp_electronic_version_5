@@ -7,7 +7,6 @@ Find this part by its short code **`7L6B3I`** or the three words **second sphere
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1e+06 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1e+06 Ohm 0805 studio render](data/display_render/render.png) |

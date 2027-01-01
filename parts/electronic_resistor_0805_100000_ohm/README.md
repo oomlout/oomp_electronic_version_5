@@ -7,7 +7,6 @@ Find this part by its short code **`28W0VA`** or the three words **define rail w
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 100000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 100000 Ohm 0805 studio render](data/display_render/render.png) |

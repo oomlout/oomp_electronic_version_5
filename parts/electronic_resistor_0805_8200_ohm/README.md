@@ -7,7 +7,6 @@ Find this part by its short code **`55O26D`** or the three words **loud idea rea
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 8200 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 8200 Ohm 0805 studio render](data/display_render/render.png) |

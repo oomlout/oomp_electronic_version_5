@@ -7,7 +7,6 @@ Find this part by its short code **`97ST4Q`** or the three words **umbrella regu
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 4.99 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 4.99 Ohm 0805 studio render](data/display_render/render.png) |

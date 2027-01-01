@@ -7,7 +7,6 @@ Find this part by its short code **`84XI8P`** or the three words **spatial fence
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 5.1 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 5.1 Ohm 0805 studio render](data/display_render/render.png) |

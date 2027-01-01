@@ -7,7 +7,6 @@ Find this part by its short code **`565EHC`** or the three words **loyal conduct
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 120 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 120 Ohm 1206 studio render](data/display_render/render.png) |

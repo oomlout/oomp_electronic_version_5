@@ -7,7 +7,6 @@ Find this part by its short code **`3FFVSZ`** or the three words **fitness annou
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 390 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 390 Ohm 0805 studio render](data/display_render/render.png) |

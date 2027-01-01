@@ -7,7 +7,6 @@ Find this part by its short code **`40133L`** or the three words **grief episode
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 51000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 51000 Ohm 0805 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`1VWEPK`** or the three words **core repair e
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3900 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3900 Ohm 1206 studio render](data/display_render/render.png) |

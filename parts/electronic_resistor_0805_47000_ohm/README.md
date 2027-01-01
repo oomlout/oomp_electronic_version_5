@@ -7,7 +7,6 @@ Find this part by its short code **`52AM8Z`** or the three words **limb deliver 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 47000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 47000 Ohm 0805 studio render](data/display_render/render.png) |

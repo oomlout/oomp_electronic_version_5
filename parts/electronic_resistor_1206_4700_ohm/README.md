@@ -7,7 +7,6 @@ Find this part by its short code **`JQSGGK`** or the three words **asthma indoor
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 4700 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 4700 Ohm 1206 studio render](data/display_render/render.png) |

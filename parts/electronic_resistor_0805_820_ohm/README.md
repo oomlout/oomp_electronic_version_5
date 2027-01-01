@@ -7,7 +7,6 @@ Find this part by its short code **`NINCBN`** or the three words **awful vanish 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 820 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 820 Ohm 0805 studio render](data/display_render/render.png) |

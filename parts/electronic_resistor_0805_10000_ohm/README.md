@@ -1,6 +1,6 @@
 # Resistor 10000 Ohm 0805
 
-[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Files](#files)
+[Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/resistor/0805/README.md) · [At a glance](#at-a-glance) · [Datasheet](#datasheet) · [Files](#files)
 
 Find this part by its short code **`1DBUJP`** or the three words **cart vault uniform**.
 
@@ -77,6 +77,12 @@ Model credit: 2018 kicad StepUp. CC-BY-SA-4.0 with KiCad library exception; see 
 
 
 
+
+
+
+## Datasheet
+
+[Shared family datasheet](../../parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf) · See PDF page 4 for the preferred part `0805W8F1002T5E`. Check alternate parts separately.
 
 
 

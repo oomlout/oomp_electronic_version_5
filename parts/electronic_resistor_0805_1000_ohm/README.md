@@ -7,7 +7,6 @@ Find this part by its short code **`95FZIP`** or the three words **tunnel enact 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1000 Ohm 0805 studio render](data/display_render/render.png) |

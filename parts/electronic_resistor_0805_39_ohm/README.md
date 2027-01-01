@@ -7,7 +7,6 @@ Find this part by its short code **`D74CUE`** or the three words **annual clerk 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 39 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 39 Ohm 0805 studio render](data/display_render/render.png) |

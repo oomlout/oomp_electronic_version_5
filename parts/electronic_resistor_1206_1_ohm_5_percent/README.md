@@ -7,7 +7,6 @@ Find this part by its short code **`9MB8GC`** or the three words **walk force bl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1 Ohm 1206 studio render](data/display_render/render.png) |

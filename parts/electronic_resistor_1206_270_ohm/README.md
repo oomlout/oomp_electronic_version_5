@@ -7,7 +7,6 @@ Find this part by its short code **`TEA9UP`** or the three words **belt hold hab
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 270 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 270 Ohm 1206 studio render](data/display_render/render.png) |

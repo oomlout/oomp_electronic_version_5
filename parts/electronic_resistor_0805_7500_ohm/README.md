@@ -7,7 +7,6 @@ Find this part by its short code **`S3Q8RX`** or the three words **beef audit ar
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 7500 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 7500 Ohm 0805 studio render](data/display_render/render.png) |

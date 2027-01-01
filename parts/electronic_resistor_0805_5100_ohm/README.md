@@ -7,7 +7,6 @@ Find this part by its short code **`41GY1F`** or the three words **guide leopard
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 5100 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 5100 Ohm 0805 studio render](data/display_render/render.png) |

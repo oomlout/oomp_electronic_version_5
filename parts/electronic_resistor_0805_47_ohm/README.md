@@ -7,7 +7,6 @@ Find this part by its short code **`5Q1XXR`** or the three words **naive melt en
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 47 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 47 Ohm 0805 studio render](data/display_render/render.png) |

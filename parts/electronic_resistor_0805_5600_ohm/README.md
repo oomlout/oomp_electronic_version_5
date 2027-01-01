@@ -7,7 +7,6 @@ Find this part by its short code **`17OQVI`** or the three words **business sout
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 5600 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 5600 Ohm 0805 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`Z5LSQY`** or the three words **boil decorate
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 330 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 330 Ohm 1206 studio render](data/display_render/render.png) |

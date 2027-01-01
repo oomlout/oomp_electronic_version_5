@@ -7,7 +7,6 @@ Find this part by its short code **`8AWZEY`** or the three words **state hint me
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1200 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1200 Ohm 1206 studio render](data/display_render/render.png) |

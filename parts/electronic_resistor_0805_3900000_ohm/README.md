@@ -7,7 +7,6 @@ Find this part by its short code **`1W2EYC`** or the three words **corn prefer r
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3.9e+06 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3.9e+06 Ohm 0805 studio render](data/display_render/render.png) |

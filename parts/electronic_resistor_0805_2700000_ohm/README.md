@@ -7,7 +7,6 @@ Find this part by its short code **`2V4JBL`** or the three words **enact fiber t
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2.7e+06 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2.7e+06 Ohm 0805 studio render](data/display_render/render.png) |

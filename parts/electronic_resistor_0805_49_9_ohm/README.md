@@ -7,7 +7,6 @@ Find this part by its short code **`QI2NDH`** or the three words **barrel useful
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 49.9 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 49.9 Ohm 0805 studio render](data/display_render/render.png) |

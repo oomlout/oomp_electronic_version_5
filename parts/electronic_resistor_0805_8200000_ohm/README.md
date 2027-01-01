@@ -7,7 +7,6 @@ Find this part by its short code **`9AO48R`** or the three words **unusual art c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 8.2e+06 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 8.2e+06 Ohm 0805 studio render](data/display_render/render.png) |

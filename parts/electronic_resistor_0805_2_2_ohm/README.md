@@ -7,7 +7,6 @@ Find this part by its short code **`2KWQ4C`** or the three words **drama century
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2.2 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2.2 Ohm 0805 studio render](data/display_render/render.png) |

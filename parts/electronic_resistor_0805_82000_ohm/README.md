@@ -7,7 +7,6 @@ Find this part by its short code **`3CBOWJ`** or the three words **fiber end bet
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 82000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 82000 Ohm 0805 studio render](data/display_render/render.png) |

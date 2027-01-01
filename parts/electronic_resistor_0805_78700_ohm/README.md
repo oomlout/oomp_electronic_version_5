@@ -7,7 +7,6 @@ Find this part by its short code **`821IPQ`** or the three words **solar thunder
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 78700 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 78700 Ohm 0805 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`4PWGHC`** or the three words **jump pig else
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 15 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 15 Ohm 0805 studio render](data/display_render/render.png) |

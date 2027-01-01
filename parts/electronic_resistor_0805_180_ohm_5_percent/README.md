@@ -7,7 +7,6 @@ Find this part by its short code **`9Q2XBN`** or the three words **weird sponsor
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 180 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 180 Ohm 0805 studio render](data/display_render/render.png) |

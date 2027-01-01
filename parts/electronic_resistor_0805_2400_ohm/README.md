@@ -7,7 +7,6 @@ Find this part by its short code **`2J35NL`** or the three words **dolphin shift
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2400 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2400 Ohm 0805 studio render](data/display_render/render.png) |

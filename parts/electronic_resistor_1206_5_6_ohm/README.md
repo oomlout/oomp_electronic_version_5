@@ -7,7 +7,6 @@ Find this part by its short code **`8JDR3Q`** or the three words **suspect peppe
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 5.6 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 5.6 Ohm 1206 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`4ZF8TO`** or the three words **leisure term 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3.3e+06 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3.3e+06 Ohm 1206 studio render](data/display_render/render.png) |

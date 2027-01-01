@@ -7,7 +7,6 @@ Find this part by its short code **`6SRDUW`** or the three words **purchase wond
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 6.8e+06 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 6.8e+06 Ohm 0805 studio render](data/display_render/render.png) |

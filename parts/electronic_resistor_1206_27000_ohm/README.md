@@ -7,7 +7,6 @@ Find this part by its short code **`9FRODF`** or the three words **vehicle black
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 27000 Ohm 1206 on the millimetre mat](data/display_render/mat.png) | ![Resistor 27000 Ohm 1206 studio render](data/display_render/render.png) |

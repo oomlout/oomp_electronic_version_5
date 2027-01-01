@@ -7,7 +7,6 @@ Find this part by its short code **`8UDAJD`** or the three words **tired curve s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2700 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2700 Ohm 0805 studio render](data/display_render/render.png) |

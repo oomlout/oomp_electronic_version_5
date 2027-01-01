@@ -7,7 +7,6 @@ Find this part by its short code **`99HNTT`** or the three words **uniform fetch
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3000 Ohm 0805 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3000 Ohm 0805 studio render](data/display_render/render.png) |
