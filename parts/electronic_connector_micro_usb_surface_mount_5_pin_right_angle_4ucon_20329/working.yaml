@@ -151,6 +151,16 @@ oomlout_ai_roboclick_3:
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -247,6 +257,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: '20329'
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -286,12 +306,15 @@ oomlout_ai_roboclick_4:
           value: Connector
         - title: Package / style
           value: micro usb
+        - title: Outline
+          value: 7.50 × 5.40 mm
         - title: Documented pins
           value: 6
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329
         summary: 4UCON 20329 right-angle Micro USB Type B receptacle is an OOMP electronic
           connector definition. It uses the micro usb package or form factor. The
-          definition includes 6 documented pins.
+          drawing shows an outline of 7.50 × 5.40 mm. The definition includes 6 documented
+          pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -364,12 +387,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -395,7 +419,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -448,12 +472,14 @@ part_page:
     value: Connector
   - title: Package / style
     value: micro usb
+  - title: Outline
+    value: 7.50 × 5.40 mm
   - title: Documented pins
     value: 6
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329
   summary: 4UCON 20329 right-angle Micro USB Type B receptacle is an OOMP electronic
-    connector definition. It uses the micro usb package or form factor. The definition
-    includes 6 documented pins.
+    connector definition. It uses the micro usb package or form factor. The drawing
+    shows an outline of 7.50 × 5.40 mm. The definition includes 6 documented pins.
   taxonomy:
   - level: 1
     value: electronic
