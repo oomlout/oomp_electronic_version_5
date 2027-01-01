@@ -7,7 +7,6 @@ Find this part by its short code **`YP8CKL`** or the three words **board peanut 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor BC857(RANGE:420-800) SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor BC857(RANGE:420-800) SOT 23 studio render](data/display_render/render.png) |

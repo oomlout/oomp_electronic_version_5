@@ -7,7 +7,6 @@ Find this part by its short code **`1OSDEW`** or the three words **clip crush li
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor S8550 2TY(RANGE:200-350) SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor S8550 2TY(RANGE:200-350) SOT 23 studio render](data/display_render/render.png) |

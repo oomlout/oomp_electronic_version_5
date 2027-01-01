@@ -7,7 +7,6 @@ Find this part by its short code **`8NVGWN`** or the three words **task decade d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor IRLML2402TRPBF SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor IRLML2402TRPBF SOT 23 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`5KERSS`** or the three words **modify green 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![N-channel MOSFET 2N7002 SOT-23 (generic) on the millimetre mat](data/display_render/mat.png) | ![N-channel MOSFET 2N7002 SOT-23 (generic) studio render](data/display_render/render.png) |

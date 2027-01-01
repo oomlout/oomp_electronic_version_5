@@ -7,7 +7,6 @@ Find this part by its short code **`9W8RMF`** or the three words **work twelve p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor Bipolar Pnp 40 Volt 600 Milliamp Onsemi MMBT4403 SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor Bipolar Pnp 40 Volt 600 Milliamp Onsemi MMBT4403 SOT 23 studio render](data/display_render/render.png) |

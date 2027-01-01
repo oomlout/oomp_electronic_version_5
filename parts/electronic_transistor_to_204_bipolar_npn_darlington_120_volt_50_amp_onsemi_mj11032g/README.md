@@ -7,7 +7,6 @@ Find this part by its short code **`7C7SOX`** or the three words **rose slim dam
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor MJ11032G TO 204 on the millimetre mat](data/display_render/mat.png) | ![Transistor MJ11032G TO 204 studio render](data/display_render/render.png) |

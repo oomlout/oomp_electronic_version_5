@@ -7,7 +7,6 @@ Find this part by its short code **`45RP9C`** or the three words **hedgehog winn
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor IRLML5203TRPBF SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor IRLML5203TRPBF SOT 23 studio render](data/display_render/render.png) |

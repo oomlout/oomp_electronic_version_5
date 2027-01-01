@@ -7,7 +7,6 @@ Find this part by its short code **`3EXRHW`** or the three words **fiscal clock 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor SI2301CDS-T1-GE3 SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor SI2301CDS-T1-GE3 SOT 23 studio render](data/display_render/render.png) |

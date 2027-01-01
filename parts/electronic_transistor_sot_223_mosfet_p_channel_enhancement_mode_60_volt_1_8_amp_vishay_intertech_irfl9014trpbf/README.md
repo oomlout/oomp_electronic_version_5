@@ -7,7 +7,6 @@ Find this part by its short code **`NU03OV`** or the three words **axis rug taxi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor IRFL9014TRPBF SOT 223 on the millimetre mat](data/display_render/mat.png) | ![Transistor IRFL9014TRPBF SOT 223 studio render](data/display_render/render.png) |

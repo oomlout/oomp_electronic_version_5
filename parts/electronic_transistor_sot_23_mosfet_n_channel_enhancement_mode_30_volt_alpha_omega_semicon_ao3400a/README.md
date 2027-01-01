@@ -7,7 +7,6 @@ Find this part by its short code **`5U3V1D`** or the three words **night parrot 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor AO3400A SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor AO3400A SOT 23 studio render](data/display_render/render.png) |

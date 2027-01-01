@@ -7,7 +7,6 @@ Find this part by its short code **`68HEQG`** or the three words **panther libra
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor AO3401A SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor AO3401A SOT 23 studio render](data/display_render/render.png) |

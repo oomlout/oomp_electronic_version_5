@@ -7,7 +7,6 @@ Find this part by its short code **`5RFFAS`** or the three words **neck gadget l
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor Mosfet N Channel Dual SOT 363 6 on the millimetre mat](data/display_render/mat.png) | ![Transistor Mosfet N Channel Dual SOT 363 6 studio render](data/display_render/render.png) |

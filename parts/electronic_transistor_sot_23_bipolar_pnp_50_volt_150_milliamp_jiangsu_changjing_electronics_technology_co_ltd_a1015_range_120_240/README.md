@@ -7,7 +7,6 @@ Find this part by its short code **`2X4WQB`** or the three words **enlist silver
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor A1015(RANGE:120-240) SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor A1015(RANGE:120-240) SOT 23 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`2KBY9E`** or the three words **double swing 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor IRF7416TRPBF SO 8 on the millimetre mat](data/display_render/mat.png) | ![Transistor IRF7416TRPBF SO 8 studio render](data/display_render/render.png) |

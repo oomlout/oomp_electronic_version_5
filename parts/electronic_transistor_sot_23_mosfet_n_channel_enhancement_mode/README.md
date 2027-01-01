@@ -7,7 +7,6 @@ Find this part by its short code **`5LTFDX`** or the three words **moral hawk do
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor Mosfet N Channel Enhancement Mode SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor Mosfet N Channel Enhancement Mode SOT 23 studio render](data/display_render/render.png) |

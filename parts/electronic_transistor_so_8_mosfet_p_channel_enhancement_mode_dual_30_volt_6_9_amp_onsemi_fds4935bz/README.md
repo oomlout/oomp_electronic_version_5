@@ -7,7 +7,6 @@ Find this part by its short code **`2HV3TU`** or the three words **divide soccer
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor FDS4935BZ SO 8 on the millimetre mat](data/display_render/mat.png) | ![Transistor FDS4935BZ SO 8 studio render](data/display_render/render.png) |

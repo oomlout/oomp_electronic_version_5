@@ -7,7 +7,6 @@ Find this part by its short code **`5TIH5N`** or the three words **news dinner d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor MJ15004G TO 204 on the millimetre mat](data/display_render/mat.png) | ![Transistor MJ15004G TO 204 studio render](data/display_render/render.png) |

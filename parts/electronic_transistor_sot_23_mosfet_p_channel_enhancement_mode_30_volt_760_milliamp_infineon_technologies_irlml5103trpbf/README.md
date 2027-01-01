@@ -7,7 +7,6 @@ Find this part by its short code **`5L07XD`** or the three words **monitor slab 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor IRLML5103TRPBF SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor IRLML5103TRPBF SOT 23 studio render](data/display_render/render.png) |

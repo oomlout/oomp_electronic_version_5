@@ -7,7 +7,6 @@ Find this part by its short code **`5O9QGH`** or the three words **multiply girl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor MMDT3906DW SOT 363 6 on the millimetre mat](data/display_render/mat.png) | ![Transistor MMDT3906DW SOT 363 6 studio render](data/display_render/render.png) |

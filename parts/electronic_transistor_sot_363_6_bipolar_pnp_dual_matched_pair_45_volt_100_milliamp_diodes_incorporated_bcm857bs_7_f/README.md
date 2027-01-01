@@ -7,7 +7,6 @@ Find this part by its short code **`85C63X`** or the three words **speak plug vi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor BCM857BS-7-F SOT 363 6 on the millimetre mat](data/display_render/mat.png) | ![Transistor BCM857BS-7-F SOT 363 6 studio render](data/display_render/render.png) |

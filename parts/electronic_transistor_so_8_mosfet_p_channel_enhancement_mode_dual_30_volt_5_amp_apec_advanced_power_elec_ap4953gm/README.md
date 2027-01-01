@@ -7,7 +7,6 @@ Find this part by its short code **`8DMRFF`** or the three words **stove toilet 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor AP4953GM SO 8 on the millimetre mat](data/display_render/mat.png) | ![Transistor AP4953GM SO 8 studio render](data/display_render/render.png) |

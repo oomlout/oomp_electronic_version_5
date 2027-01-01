@@ -7,7 +7,6 @@ Find this part by its short code **`9TXVQY`** or the three words **winner soda r
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![N-channel MOSFET BSS138 SOT-23 on the millimetre mat](data/display_render/mat.png) | ![N-channel MOSFET BSS138 SOT-23 studio render](data/display_render/render.png) |

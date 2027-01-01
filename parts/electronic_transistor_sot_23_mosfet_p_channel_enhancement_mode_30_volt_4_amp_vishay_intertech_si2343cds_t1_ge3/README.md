@@ -7,7 +7,6 @@ Find this part by its short code **`YALAQZ`** or the three words **blur extend m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor SI2343CDS-T1-GE3 SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor SI2343CDS-T1-GE3 SOT 23 studio render](data/display_render/render.png) |

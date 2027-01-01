@@ -7,7 +7,6 @@ Find this part by its short code **`8ESHBT`** or the three words **stuff latin t
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor S9014 SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor S9014 SOT 23 studio render](data/display_render/render.png) |

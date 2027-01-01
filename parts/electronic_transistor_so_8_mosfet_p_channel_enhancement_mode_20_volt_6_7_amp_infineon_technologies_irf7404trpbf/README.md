@@ -7,7 +7,6 @@ Find this part by its short code **`7N251G`** or the three words **sense million
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor IRF7404TRPBF SO 8 on the millimetre mat](data/display_render/mat.png) | ![Transistor IRF7404TRPBF SO 8 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`8F244Y`** or the three words **style admit c
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![N-channel MOSFET 2N7002,215 SOT-23 on the millimetre mat](data/display_render/mat.png) | ![N-channel MOSFET 2N7002,215 SOT-23 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`I51XRU`** or the three words **artefact expo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor MJ15025G TO 204 on the millimetre mat](data/display_render/mat.png) | ![Transistor MJ15025G TO 204 studio render](data/display_render/render.png) |

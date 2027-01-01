@@ -7,7 +7,6 @@ Find this part by its short code **`320WJR`** or the three words **exact party w
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Switch TS-1088-AR02016 TACTILE on the millimetre mat](data/display_render/mat.png) | ![Switch TS-1088-AR02016 TACTILE studio render](data/display_render/render.png) |

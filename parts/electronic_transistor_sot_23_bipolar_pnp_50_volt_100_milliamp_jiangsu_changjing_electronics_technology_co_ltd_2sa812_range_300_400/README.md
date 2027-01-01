@@ -7,7 +7,6 @@ Find this part by its short code **`9T3XHU`** or the three words **window bachel
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor 2SA812(RANGE:300-400) SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor 2SA812(RANGE:300-400) SOT 23 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`ES4ITL`** or the three words **appear congre
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor AP4435GM SO 8 on the millimetre mat](data/display_render/mat.png) | ![Transistor AP4435GM SO 8 studio render](data/display_render/render.png) |

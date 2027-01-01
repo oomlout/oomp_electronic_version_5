@@ -7,7 +7,6 @@ Find this part by its short code **`74ZM8R`** or the three words **report penalt
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor IRF7413TRPBF SO 8 on the millimetre mat](data/display_render/mat.png) | ![Transistor IRF7413TRPBF SO 8 studio render](data/display_render/render.png) |

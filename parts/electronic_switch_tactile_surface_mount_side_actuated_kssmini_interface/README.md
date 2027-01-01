@@ -48,7 +48,9 @@ Find this part by its short code **`8N5H6K`** or the three words **talk bridge r
 
 [All views](data/drawings/contact_sheet.png) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 

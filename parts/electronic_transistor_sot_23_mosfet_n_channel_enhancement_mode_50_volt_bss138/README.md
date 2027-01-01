@@ -7,7 +7,6 @@ Find this part by its short code **`5JJ1XO`** or the three words **mix giant fab
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![N-channel MOSFET BSS138 SOT-23 (generic) on the millimetre mat](data/display_render/mat.png) | ![N-channel MOSFET BSS138 SOT-23 (generic) studio render](data/display_render/render.png) |

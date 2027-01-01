@@ -7,7 +7,6 @@ Find this part by its short code **`4Y67YL`** or the three words **learn say quo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Switch Surface Mount Omron B3FS 100XP TACTILE on the millimetre mat](data/display_render/mat.png) | ![Switch Surface Mount Omron B3FS 100XP TACTILE studio render](data/display_render/render.png) |

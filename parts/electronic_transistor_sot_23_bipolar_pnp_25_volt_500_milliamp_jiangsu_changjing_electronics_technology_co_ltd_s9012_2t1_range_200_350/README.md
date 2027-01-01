@@ -7,7 +7,6 @@ Find this part by its short code **`3KY46U`** or the three words **forward grant
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor S9012 2T1(RANGE:200-350) SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor S9012 2T1(RANGE:200-350) SOT 23 studio render](data/display_render/render.png) |

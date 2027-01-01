@@ -7,7 +7,6 @@ Find this part by its short code **`790IKU`** or the three words **right moment 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor SS8050 SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor SS8050 SOT 23 studio render](data/display_render/render.png) |

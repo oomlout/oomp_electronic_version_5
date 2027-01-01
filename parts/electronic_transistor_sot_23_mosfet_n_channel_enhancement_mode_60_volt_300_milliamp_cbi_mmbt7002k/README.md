@@ -7,7 +7,6 @@ Find this part by its short code **`22OXCV`** or the three words **cry grain agr
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor MMBT7002K SOT 23 on the millimetre mat](data/display_render/mat.png) | ![Transistor MMBT7002K SOT 23 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`20HW5P`** or the three words **crime tool fl
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Transistor MJ15024G TO 204 on the millimetre mat](data/display_render/mat.png) | ![Transistor MJ15024G TO 204 studio render](data/display_render/render.png) |
