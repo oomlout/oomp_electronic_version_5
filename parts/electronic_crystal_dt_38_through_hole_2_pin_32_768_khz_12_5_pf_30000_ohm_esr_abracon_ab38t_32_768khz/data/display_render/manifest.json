@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_crystal_dt_38_through_hole_2_pin_32_768_khz_12_5_pf_30000_ohm_esr_abracon_ab38t_32_768khz",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "crystal",
+    "package": "ab38t_horizontal",
+    "represented_manufacturer": "Abracon",
+    "represented_mpn": "AB38T-32.768KHZ",
+    "model": {
+      "relative_path": "kicad_agents/display_model_abracon_ab38t.py",
+      "sha256": "a3cc0af4a80664b4a10e5337c3bfe3ab6f1572df05bc8b2ebec59da82ef5fbfa",
+      "source_url": "https://abracon.com/Resonators/AB38T.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.2,
+        10.97,
+        5.7
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_crystal_dt_38_through_hole_2_pin_32_768_khz_12_5_pf_30000_ohm_esr_abracon_ab38t_32_768khz/datsheet.pdf",
+        "sha256": "f14d9b945bafd0cdf14304c3596953dcb02541699dc0e4ac4f5644cf8244ab53",
+        "document": "Abracon AB38T revised 1.4.2021. Page 1 standard options, p. 2 outline and handling. LCSC C194002 product image. Horizontal formed assembly based on TC38H board holes. No factory bend specified.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_crystal_dt_38_through_hole_2_pin_32_768_khz_12_5_pf_30000_ohm_esr_abracon_ab38t_32_768khz/working.yaml",
+        "rule": "No readable text in C194002 photograph. AB38T is shown on the datasheet header icon only. Omit lettering, other face unknown."
+      },
+      "appearance_status": "No readable text in C194002 photograph. AB38T is shown on the datasheet header icon only. Omit lettering, other face unknown."
+    },
+    "appearance_status": "Page 2 maximum outline and stock photograph. Seal and rim details, lead spread, bend and 2.5 mm tails below PCB illustrative. No case solder.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "6ee5e72ebc84fdb3f16e4709774b81ec127fc5b249eb2579b041706e5f3ff103",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "4745cda374360f4461d9bf0cb681cd0b520db05fe19e1b6ef4fc541b40cf505f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_abracon_ab38t.py",
+    "sha256": "a3cc0af4a80664b4a10e5337c3bfe3ab6f1572df05bc8b2ebec59da82ef5fbfa",
+    "actual_bounds_mm": [
+      3.2,
+      10.969947160940139,
+      5.699502691201307
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "ceramic": 1,
+      "termination": 4
+    },
+    "triangle_count": 64488,
+    "source_header": "\"\"\"AB38T horizontal installation, formed and trimmed leads. Maximum can envelope.\"\"\"\nPART = \"electronic_crystal_dt_38_through_hole_2_pin_32_768_khz_12_5_pf_30000_ohm_esr_abracon_ab38t_32_768khz\"\nPACKAGE = \"ab38t_horizontal\"\nPAGE = 2\nBOUNDS = [3.2, 10.97, 5.7]\nMATERIALS = {\n    \"coating\": (\"metal\", [.64, .62, .56], .23),\n    \"ceramic\": (\"plastic\", [.057, .032, .024], .39),\n    \"termination\": (\"metal\", [.64, .64, .62], .25),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def disc(start, length, radius):\n        return cq.Workplane(\"XZ\", origin=(0, start, 1.6)).circle(radius).extrude(-length)\n\n    can = disc(2.5, 8.3, 1.60).edges(\">Y\").fillet(.21)\n    can = can.cut(disc(2.44, .22, 1.36)).edges(\"<Y\").fillet(.07)\n    yield \"coating\", can.val()\n    yield \"ceramic\", disc(2.61, .05, 1.36).val()\n    for side in (-1, 1):\n        # Round transition between spread and bend, no change in wire diameter.\n        x = side * 1.27\n        lead = (cq.Workplane(\"YZ\", origin=(x, 0, 0)).moveTo(0, -2.50)\n                .lineTo(0, 1.0).tangentArcPoint((.60, .60)))\n        yield \"termination\", cq.Workplane(\"XY\", origin=(x, 0, -2.5)).circle(.17).sweep(lead).val()\n        spread = (cq.Workplane(\"XY\", origin=(0, 0, 1.6)).moveTo(x, .60).lineTo(x, .70)\n                  .tangentArcPoint((-.435*side, .80)).tangentArcPoint((-.435*side, .80))\n                  .lineTo(.40*side, 2.61))\n        wire = cq.Workplane(\"XZ\", origin=(x, .60, 1.60)).circle(.17).sweep(spread)\n        yield \"termination\", wire.val()\n",
+    "generator_sha256": "a3cc0af4a80664b4a10e5337c3bfe3ab6f1572df05bc8b2ebec59da82ef5fbfa",
+    "adapter_sha256": "75b4ba91f3ed4af8ca2d5e3c59c6714a3e5aa701cc10fa67a295da2394d595c3"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "f14d9b945bafd0cdf14304c3596953dcb02541699dc0e4ac4f5644cf8244ab53"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.87,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 10.969947160940139,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "6176fc55d645dd1a868d46938baa78b3c9a47f1c75db41a8814adc91a0c0e59e",
+      "bytes": 139940
+    },
+    "preview.webp": {
+      "sha256": "9dfea4b06a46e1c7c308fd199df79a6c66b2106f5f63298b32d173a24d75ad60",
+      "bytes": 3970
+    }
+  }
+}

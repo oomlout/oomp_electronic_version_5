@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_fpc_0_5_mm_pitch_surface_mount_18_pin_right_angle_bottom_contact_flip_lock_xunpu_fpc_05f_18ph20",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "xunpu_fpc_05f_18ph20",
+    "represented_manufacturer": "XUNPU",
+    "represented_mpn": "FPC-05F-18PH20",
+    "model": {
+      "relative_path": "kicad_agents/display_model_xunpu_fpc_05f_18ph20.py",
+      "sha256": "90f884828fce4d4c940cf6a8841b9cd7b14aa7e8a499129f423bebee35bf92a4",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588944897533886464-C2856802.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        13.4,
+        5.12,
+        2.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_surface_mount_18_pin_right_angle_bottom_contact_flip_lock_xunpu_fpc_05f_18ph20/datsheet.pdf",
+        "sha256": "a5220791a188f754906a2f328babae2db0522b7a339904cf2c0f52f9150854b6",
+        "document": "DongGuan XunPu FPC-05F-NPH20, drawing p. 1 with N = 18. Ratings p. 2. C2856802 identifies the exact order and contact side. Local PDF has a corrected cross-reference pointer. See queue/next_300/evidence/014 for original and provenance.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_fpc_0_5_mm_pitch_surface_mount_18_pin_right_angle_bottom_contact_flip_lock_xunpu_fpc_05f_18ph20/working.yaml",
+        "rule": "No fixed lettering in the outline or readable in the C2856802 photograph. Do not print circuit numbers or the drawing revision."
+      },
+      "appearance_status": "No fixed lettering in the outline or readable in the C2856802 photograph. Do not print circuit numbers or the drawing revision."
+    },
+    "appearance_status": "Ivory housing with a black hinged actuator, exposed comb and contact tails. Latch closed. Spring shape, side walls and hold-downs are illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a036b2a3eb2b3a87e46d63916554cb32da6b959c16ebf437a629f2501751c6bb",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c41672c1980ddb2c292449d29ca8465fe3cfeaf9e5ded6e53015a6362cf41f73",
+  "model": {
+    "relative_path": "kicad_agents/display_model_xunpu_fpc_05f_18ph20.py",
+    "sha256": "90f884828fce4d4c940cf6a8841b9cd7b14aa7e8a499129f423bebee35bf92a4",
+    "actual_bounds_mm": [
+      13.4,
+      5.12,
+      2.0
+    ],
+    "source_face_colours": {
+      "ceramic": 3,
+      "termination": 56,
+      "coating": 1
+    },
+    "triangle_count": 38808,
+    "source_header": "\"\"\"XUNPU FPC-05F-18PH20, FPC-05F-NPH20 drawing, closed. Cable enters from -Y.\"\"\"\nPART = \"electronic_connector_fpc_0_5_mm_pitch_surface_mount_18_pin_right_angle_bottom_contact_flip_lock_xunpu_fpc_05f_18ph20\"\nPACKAGE = \"xunpu_fpc_05f_18ph20\"\nBOUNDS = [13.4, 5.12, 2.]\nPAGE = 1\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.85, .80, .71], .30),\n    \"coating\": (\"plastic\", [.020, .021, .026], .23),\n    \"termination\": (\"metal\", [.70, .71, .71], .23),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\").box(w, d, h).translate((x, y, z))\n\n    # Ivory housing, with a cable bed and narrow pin comb under the dark latch.\n    rear = box(0, .72, 1.055, 13.4, 2.12, 1.89).edges(\"|Z\").fillet(.055)\n    bed = box(0, -1.38, .26, 11.6, 2.36, .26)\n    yield \"ceramic\", rear.union(bed).edges(\">Z\").fillet(.04).val()\n    for side in (-1, 1):\n        wall = box(side * 6.19, -1.45, 1.035, 1.02, 2.22, 1.81)\n        yield \"ceramic\", wall.edges(\"|X\").fillet(.065).val()\n        yield \"termination\", box(side * 5.94, -.82, .065, 1.43, 2.28, .13).edges(\"|Z\").fillet(.06).val()\n    lid = box(0, -1.44, 1.315, 11.27, 2.15, 1.064).edges(\"|X\").fillet(.10)\n    lid = lid.cut(box(0, -.75, 1.80, 9.57, .77, .68))\n    yield \"coating\", lid.val()\n    for i in range(18):\n        x = 4.25 - i * .50\n        yield \"termination\", box(x, 2.00, .08, .22, 1.12, .16).edges(\"|X\").fillet(.04).val()\n        yield \"termination\", box(x, -1.225, .435, .21, 1.84, .10).edges(\"|X\").fillet(.035).val()\n        yield \"termination\", box(x, -.736, 1.66, .18, .69, .19).edges(\"|X\").fillet(.04).val()\n",
+    "generator_sha256": "90f884828fce4d4c940cf6a8841b9cd7b14aa7e8a499129f423bebee35bf92a4",
+    "adapter_sha256": "b111e2eaf0747cfdb6ebc892e30993aa99c32d176be4a75235b8688c10a94162"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "a5220791a188f754906a2f328babae2db0522b7a339904cf2c0f52f9150854b6"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.75,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 13.4,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "2acf11dc96148b8be54aa6d21e0dec8f86b0e4757021a4ff18629d5b9a36de37",
+      "bytes": 165502
+    },
+    "preview.webp": {
+      "sha256": "115dbab5e130d7e0f2b62d0581874149360e5f3f80e566107809da2e34036a82",
+      "bytes": 4952
+    }
+  }
+}

@@ -51,8 +51,9 @@ pinout thumbnail as its first primary asset. Changes to the studio bundle, KiCad
 symbol or footprint, printed identifiers, generator or outputs invalidate
 the cached view.
 Regenerate after changes. Save experiments in a separate copy of the scene.
-Queue workers stage all four files alongside the six studio and mat files
-when a projection is available. Queue staging alone leaves publication pending.
+When a projection is available the worker moves all four files alongside the
+six studio and mat files from `C:\oomp_render\gpu_renders` into the part's
+`data/display_render/` folder after validation. Page refresh remains separate.
 
 ## Six examples
 

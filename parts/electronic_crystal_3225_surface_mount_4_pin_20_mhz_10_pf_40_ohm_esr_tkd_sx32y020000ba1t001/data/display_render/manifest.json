@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_crystal_3225_surface_mount_4_pin_20_mhz_10_pf_40_ohm_esr_tkd_sx32y020000ba1t001",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "crystal",
+    "package": "tkd_sx32y020",
+    "represented_manufacturer": "TKD",
+    "represented_mpn": "SX32Y020000BA1T001",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tkd_sx32y020.py",
+      "sha256": "ef0725cc72332375aaa53b27d046a53008552e5dd0fdfc8ba3dcec3660493e96",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/f40995fb0fb57e2df3f0b24f16bfcd1b.pdf?productCode=C5341010",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.2,
+        2.5,
+        0.7
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "20.000",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_crystal_3225_surface_mount_4_pin_20_mhz_10_pf_40_ohm_esr_tkd_sx32y020000ba1t001/datsheet.pdf",
+        "sha256": "9cc54142928f868c0376c00f30e38ef2742de5bed1de2454f10f8f7ef96ce89b",
+        "document": "M3225 family p.10 (PDF p.1). Exact selection and ratings per LCSC C5341010, saved product and reference tables and front photo under queue/601_1100/evidence/994.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_crystal_3225_surface_mount_4_pin_20_mhz_10_pf_40_ohm_esr_tkd_sx32y020000ba1t001/working.yaml",
+        "rule": "Upper line 20.000 verified on C5341010 front image, upright in top view. Omit second line of uncertain significance."
+      },
+      "appearance_status": "Upper line 20.000 verified on C5341010 front image, upright in top view. Omit second line of uncertain significance.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.88,
+      "maximum_height_mm": 0.42,
+      "offset_y_mm": 0.26
+    },
+    "appearance_status": "Adapt RH100 seam outline for TKD underside. Rim and lid thickness estimated.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "18f5442ba9a18df8df9bbc23baa7d4c2614379656c0c1b7a23158798551a92d1",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "180f53e9f120ca960f02e1d7d3e7cdc3cea1da53088eae1f64c1dca5967ad479",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tkd_sx32y020.py",
+    "sha256": "ef0725cc72332375aaa53b27d046a53008552e5dd0fdfc8ba3dcec3660493e96",
+    "actual_bounds_mm": [
+      3.2,
+      2.5,
+      0.7
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "termination": 5,
+      "coating": 1
+    },
+    "triangle_count": 10104,
+    "source_header": "\"\"\"TKD M3225 p.10. Estimated seal section, dimensions in mm.\"\"\"\nPART = \"electronic_crystal_3225_surface_mount_4_pin_20_mhz_10_pf_40_ohm_esr_tkd_sx32y020000ba1t001\"\nPACKAGE = \"tkd_sx32y020\"\nPAGE = 1\nBOUNDS = [3.2, 2.5, .7]\nMARKING = dict(policy=\"verified_literal\", text=\"20.000\", physical_aspect=True,\n               maximum_width_mm=1.88, maximum_height_mm=.42, offset_y_mm=.26)\nINK = (\"plastic\", [.084, .079, .063], .55)\nMATERIALS = {\"coating\": (\"metal\", [.67, .61, .55], .36),\n             \"ceramic\": (\"plastic\", [.056, .043, .044], .43),\n             \"termination\": (\"metal\", [.91, .56, .16], .28)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def layer(z, x, y, height, radius):\n        return (cq.Workplane(\"XY\", origin=(0, 0, z)).box(x, y, height, centered=(True, True, False))\n                .edges(\"|Z\").fillet(radius))\n\n    yield \"ceramic\", layer(.025, 3.2, 2.5, .525, .073).val()\n    yield \"termination\", layer(.55, 3.13, 2.43, .052, .19).val()\n    yield \"coating\", layer(.602, 3.01, 2.31, .098, .19).edges(\">Z\").fillet(.046).val()\n    for x in (-1, 1):\n        for y in (-1, 1):\n            corners = [(.70,1.21), (.74,1.25), (1.56,1.25), (1.6,1.21), (1.6,.45)]\n            corners.extend([(1.10,.45), (.70,.85)] if x == y == -1 else [(.70,.45)])\n            yield \"termination\", cq.Workplane(\"XY\").polyline([(x*a, y*b) for a, b in corners]).close().extrude(.025).val()\n",
+    "generator_sha256": "ef0725cc72332375aaa53b27d046a53008552e5dd0fdfc8ba3dcec3660493e96",
+    "adapter_sha256": "e601a13108627140e8ca245e3d2f2bc339b06724ebba601b2516e0762d17c4bd"
+  },
+  "marking": {
+    "text": "20.000",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "9cc54142928f868c0376c00f30e38ef2742de5bed1de2454f10f8f7ef96ce89b"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 4.75,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.67,
+              0.61,
+              0.55
+            ]
+          },
+          "roughness": 0.36,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.084,
+              0.079,
+              0.063
+            ]
+          },
+          "alpha": 0.55,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 3.2,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1e150529a1ba4bc70766d064d09d52de94a70a5eb0ad05dafe6f88e7ebd18f2f",
+      "bytes": 208870
+    },
+    "preview.webp": {
+      "sha256": "d914a578aeab2819fca360b33f3a16ea7a47ce272efdf010f2a89b98db45b18a",
+      "bytes": 7802
+    }
+  }
+}

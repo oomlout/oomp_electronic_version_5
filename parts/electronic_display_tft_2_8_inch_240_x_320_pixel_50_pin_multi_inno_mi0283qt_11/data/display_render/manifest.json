@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_display_tft_2_8_inch_240_x_320_pixel_50_pin_multi_inno_mi0283qt_11",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "display",
+    "package": "mi0283qt_11",
+    "represented_manufacturer": "Multi-Inno Technology",
+    "represented_mpn": "MI0283QT-11",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mi0283qt_11.py",
+      "sha256": "632f7192b06adba42c3c2744a967da4d93c5c3d469e8208ca679954ac2ebecfc",
+      "source_url": "https://cdn-shop.adafruit.com/datasheets/MI0283QT-11%20V1.1.PDF",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        50.2,
+        96.0,
+        4.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "frame",
+        "coating",
+        "lens",
+        "flex",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_display_tft_2_8_inch_240_x_320_pixel_50_pin_multi_inno_mi0283qt_11/datsheet.pdf",
+        "sha256": "1962281b26ee26aad10db9fdb96e42429f9116fac57a93bfc38d6884f5ad4076",
+        "document": "Adafruit 2.8 inch shield v2 downloads, Raw Resistive TFT. MI0283QT-11 internal revision 1.2 dated 2012-11-26 despite V1.1 filename. Outline p.5, ratings pp.4,6, interface pp.10\u201311. Product 1651 shows the assembled shield.",
+        "page": 5,
+        "source_record": "config/zcode_part_details/electronic_display_tft_2_8_inch_240_x_320_pixel_50_pin_multi_inno_mi0283qt_11/working.yaml",
+        "rule": "No permanent front text in p.5 or Adafruit 1651 shield photograph. Omit drawing callouts, temporary film, unverified flex and rear print."
+      },
+      "appearance_status": "No permanent front text in p.5 or Adafruit 1651 shield photograph. Omit drawing callouts, temporary film, unverified flex and rear print."
+    },
+    "appearance_status": "Multi-Inno drawing. Estimated frame, layer split, FPC necks, component blocks and stiffener. No tape or folded geometry.",
+    "disable_bump_for": [
+      "frame",
+      "coating",
+      "lens",
+      "flex",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "551c0c7e9989ac1991e8c46e8fe8d18d53e27fb80d764fa6868af8c17190c0d4",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "f71e30b2d038fdf488110181b4f445c339bc681f2aa874c5b01360e963e63caf",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mi0283qt_11.py",
+    "sha256": "632f7192b06adba42c3c2744a967da4d93c5c3d469e8208ca679954ac2ebecfc",
+    "actual_bounds_mm": [
+      50.2,
+      96.0,
+      4.0
+    ],
+    "source_face_colours": {
+      "frame": 1,
+      "coating": 5,
+      "lens": 1,
+      "flex": 1,
+      "termination": 50
+    },
+    "triangle_count": 4352,
+    "source_header": "\"\"\"Multi-Inno MI0283QT-11 Rev 1.2. Unfolded, contact side up.\"\"\"\nPART = \"electronic_display_tft_2_8_inch_240_x_320_pixel_50_pin_multi_inno_mi0283qt_11\"\nPACKAGE = \"mi0283qt_11\"\nPAGE = 5\nBOUNDS = [50.20, 96.00, 4.00]\nMATERIALS = {\n    \"frame\": (\"metal\", [.43, .45, .46], .36),\n    \"coating\": (\"plastic\", [.006, .007, .008], .20),\n    \"lens\": (\"plastic\", [.012, .016, .022], .105),\n    \"flex\": (\"plastic\", [.51, .19, .014], .36),\n    \"termination\": (\"metal\", [.79, .50, .21], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"frame\", box(0, 13.35, 0, 50.2, 69.3, 2.2).edges(\"|Z\").fillet(.35).val()\n    yield \"coating\", box(0, 13.35, 2.2, 49.5, 68.6, 1.15).val()\n    face = box(0, 13.35, 3.35, 49.5, 68.6, .65)\n    active = box(0, 16, 3.62, 43.2, 57.6, .40)\n    yield \"coating\", face.cut(active).val()\n    yield \"lens\", box(0, 16, 3.62, 43.2, 57.6, .379).val()\n\n    # FPC dimensions from the bottom edge of the module at y=-21.30.\n    half = [(12.75, -48), (12.75, -34.50), (18.45, -34.50),\n            (22.95, -30), (22.95, -23.80)]\n    contour = half + [(-x, y) for x, y in reversed(half)]\n    flex = cq.Workplane(\"XY\", origin=(0, 0, 1.38)).polyline(contour).close().extrude(.10)\n    for x in (-15.7, 15.7):\n        flex = flex.union(box(x, -22.55, 1.38, 5.0, 2.52, .10))\n        yield \"coating\", box(x, -27.7, .66, 5.0, 4.8, .72).edges(\"|Z\").fillet(.25).val()\n    yield \"flex\", flex.edges(\"|Z\").fillet(.15).val()\n    yield \"coating\", box(0, -45.25, 1.20, 25.5, 5.5, .18).val()\n    for i in range(50):\n        yield \"termination\", box(.5*(24.5-i), -46.25, 1.48, .35, 3.5, .02).val()\n",
+    "generator_sha256": "632f7192b06adba42c3c2744a967da4d93c5c3d469e8208ca679954ac2ebecfc",
+    "adapter_sha256": "7bbae149196d5ff6bcd44da2f96f41f7530d9e8c6970bd8f58b3428b41838b15"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "1962281b26ee26aad10db9fdb96e42429f9116fac57a93bfc38d6884f5ad4076"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.54,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "frame": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.43,
+            0.45,
+            0.46
+          ]
+        },
+        "roughness": 0.36,
+        "metallic": 1.0
+      },
+      "lens": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.016,
+            0.022
+          ]
+        },
+        "alpha": 0.105,
+        "int_ior": 1.52
+      },
+      "flex": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.51,
+            0.19,
+            0.014
+          ]
+        },
+        "alpha": 0.36,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 96.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "frame",
+      "coating",
+      "lens",
+      "flex",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e7628663d4cd866475cc938b951b504f52090cae5fd7aad3531c20f879b198bc",
+      "bytes": 204465
+    },
+    "preview.webp": {
+      "sha256": "dbd0c20011ea57aecd827391e99d256ab9176e3997c4dfc03da9f44b5618e723",
+      "bytes": 5144
+    }
+  }
+}

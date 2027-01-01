@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_display_tft_2_4_inch_240_x_320_pixel_50_pin_unknown_yx240qv29_t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "display",
+    "package": "yx240qv29_t",
+    "represented_manufacturer": "Unknown",
+    "represented_mpn": "YX240QV29-T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_yx240qv29_t.py",
+      "sha256": "78fbd0016e6bf49ad93fafec1400770552d716f29a13c428d73ffca2979933dc",
+      "source_url": "https://cdn-shop.adafruit.com/datasheets/YX240QV29-T__REV.B.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        42.72,
+        90.26,
+        3.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "frame",
+        "coating",
+        "lens",
+        "flex",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_display_tft_2_4_inch_240_x_320_pixel_50_pin_unknown_yx240qv29_t/datsheet.pdf",
+        "sha256": "1392fa94aa12caabfa8fe374e7912bebb7880342912adaf9fdff059e0ba096e3",
+        "document": "Adafruit raw screen drawing Rev B. Electrical and interface data in queue/301_600/evidence/359/spec_rev_a.pdf pp.4,6,7,11. Both documents identify the model only. OEM and orderability unverified.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_display_tft_2_4_inch_240_x_320_pixel_50_pin_unknown_yx240qv29_t/working.yaml",
+        "rule": "No fixed front legend shown. Diagram arrows, resolution and RGB labels are annotations. Rear print unknown."
+      },
+      "appearance_status": "No fixed front legend shown. Diagram arrows, resolution and RGB labels are annotations. Rear print unknown."
+    },
+    "appearance_status": "Rev B unfolded view. Flex transitions, material colours and touch layers approximate. No socket or protective film.",
+    "disable_bump_for": [
+      "frame",
+      "coating",
+      "lens",
+      "flex",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "57fe096e0b98bc1ea2857eb9dcf3ee631e8121e3b975c38cbd4b96ec49662bef",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "d6a959eb9bdbca5ac5fc76ad297c862bc5333b3af9d6997fbd3011b06e417c1d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_yx240qv29_t.py",
+    "sha256": "78fbd0016e6bf49ad93fafec1400770552d716f29a13c428d73ffca2979933dc",
+    "actual_bounds_mm": [
+      42.72,
+      90.25999999999999,
+      3.5
+    ],
+    "source_face_colours": {
+      "frame": 1,
+      "coating": 3,
+      "lens": 1,
+      "flex": 1,
+      "termination": 50
+    },
+    "triangle_count": 3296,
+    "source_header": "\"\"\"YX240QV29-T Rev B, unfolded flex with exposed conductors facing viewer.\"\"\"\nPART = \"electronic_display_tft_2_4_inch_240_x_320_pixel_50_pin_unknown_yx240qv29_t\"\nPACKAGE = \"yx240qv29_t\"\nPAGE = 1\nBOUNDS = [42.72, 90.26, 3.50]\nMATERIALS = {\n    \"frame\": (\"metal\", [.43, .45, .46], .36),\n    \"coating\": (\"plastic\", [.006, .007, .008], .20),\n    \"lens\": (\"plastic\", [.012, .016, .022], .105),\n    \"flex\": (\"plastic\", [.51, .19, .014], .36),\n    \"termination\": (\"metal\", [.79, .50, .21], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"frame\", box(0, 15, 0, 42.72, 60.26, 1.8).edges(\"|Z\").fillet(.27).val()\n    yield \"coating\", box(0, 15.3, 1.8, 42.32, 59.26, 1.15).val()\n    face = box(0, 15.3, 2.95, 42.32, 59.26, .55)\n    active = box(0, 17.95, 3.25, 36.72, 48.96, .30)\n    yield \"coating\", face.cut(active).val()\n    yield \"lens\", box(0, 17.95, 3.25, 36.72, 48.96, .249).val()\n    tail = box(0, -37.63, 1.28, 25.5, 15, .10)\n    shoulder = box(0, -23.53, 1.28, 35.02, 13.2, .10)\n    necks = [box(x, -16.03, 1.28, w, 1.8, .10) for x, w in [(-9.8, 6), (14.5, 3)]]\n    yield \"flex\", tail.union(shoulder).union(necks[0]).union(necks[1]).edges(\"|Z\").fillet(.45).val()\n    yield \"coating\", box(0, -42.63, 1.10, 25.5, 5, .18).val()\n    for i in range(50):\n        yield \"termination\", box(0.5*(24.5-i), -43.38, 1.38, .35, 3.5, .02).val()\n",
+    "generator_sha256": "78fbd0016e6bf49ad93fafec1400770552d716f29a13c428d73ffca2979933dc",
+    "adapter_sha256": "195518a6a006a0cfae673a982360280ba8ea15c1126d28c6137836b8bca9c0a4"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "1392fa94aa12caabfa8fe374e7912bebb7880342912adaf9fdff059e0ba096e3"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.5,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "frame": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.43,
+            0.45,
+            0.46
+          ]
+        },
+        "roughness": 0.36,
+        "metallic": 1.0
+      },
+      "lens": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.016,
+            0.022
+          ]
+        },
+        "alpha": 0.105,
+        "int_ior": 1.52
+      },
+      "flex": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.51,
+            0.19,
+            0.014
+          ]
+        },
+        "alpha": 0.36,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 90.25999999999999,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "frame",
+      "coating",
+      "lens",
+      "flex",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "534c6857217edf57a2d3a979a13656cdf00a7a9296a344d57bf514f3bb89d3ab",
+      "bytes": 201814
+    },
+    "preview.webp": {
+      "sha256": "13c936cfc4b3455335dd3d16f025166a2072e78ddee018f420ec2324b38b494f",
+      "bytes": 5116
+    }
+  }
+}

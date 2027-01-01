@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_nano_sim_surface_mount_6_pin_molex_104224_0820",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "molex_104224_0820",
+    "represented_manufacturer": "Molex",
+    "represented_mpn": "104224-0820",
+    "model": {
+      "relative_path": "kicad_agents/display_model_molex_104224_0820.py",
+      "sha256": "a8cd11a2ecfa7585b61d8abc585a178fc3ad16c46028f2f2db58dd76d787ca27",
+      "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104224/1042240820_sd.pdf?inline",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        10.35,
+        12.55,
+        1.11
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "ceramic",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "molex",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_nano_sim_surface_mount_6_pin_molex_104224_0820/datsheet.pdf",
+        "sha256": "2debf4baf7e0154c0ed3f887c65853a850f4e8a35f47c8c93c29453c6e254e2d",
+        "document": "Molex SD-104224-001 p1 order 104224-0820, no switch. Ratings from PS-104224-001 pp1\u20132 in queue/601_1100/evidence/788/specification.pdf.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_nano_sim_surface_mount_6_pin_molex_104224_0820/working.yaml",
+        "rule": "P1 top view moulded or stamped lowercase molex at rear right. Reproduce text only. S and G references are drawing callouts."
+      },
+      "appearance_status": "P1 top view moulded or stamped lowercase molex at rear right. Reproduce text only. S and G references are drawing callouts.",
+      "maximum_width_mm": 2.74,
+      "maximum_height_mm": 0.62,
+      "offset_x_mm": 2.83,
+      "offset_y_mm": 3.05
+    },
+    "appearance_status": "P1 and DigiKey 7785572 photo.jpg. Nickel cover, natural insulator and gold springs. Slot profiles, contact curvature, shell folds and text font illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1eb81cec60c8da6e02ecc4e50ff96884ce95ad08f0418908d7e4ee3803bc6ac1",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "90df5fb80024f406dc35e4146a8087868db9745356d67ff8a2da1aa20f2cec8d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_molex_104224_0820.py",
+    "sha256": "a8cd11a2ecfa7585b61d8abc585a178fc3ad16c46028f2f2db58dd76d787ca27",
+    "actual_bounds_mm": [
+      10.35,
+      12.55,
+      1.11
+    ],
+    "source_face_colours": {
+      "termination": 8,
+      "ceramic": 4,
+      "pin_indicator": 12,
+      "coating": 1
+    },
+    "triangle_count": 56980,
+    "source_header": "\"\"\"Molex SD-104224-001 sheet 1. Empty socket, entry from -Y.\"\"\"\nPART = \"electronic_connector_nano_sim_surface_mount_6_pin_molex_104224_0820\"\nPACKAGE = \"molex_104224_0820\"\nPAGE = 1\nBOUNDS = [10.35, 12.55, 1.11]\nMARKING = dict(policy=\"verified_literal\", text=\"molex\", maximum_width_mm=2.74,\n               maximum_height_mm=.62, offset_x_mm=2.83, offset_y_mm=3.05)\nMATERIALS = {\"coating\": (\"metal\", [.47, .46, .44], .31),\n             \"termination\": (\"metal\", [.68, .67, .65], .26),\n             \"ceramic\": (\"plastic\", [.8, .74, .61], .32),\n             \"pin_indicator\": (\"metal\", [.94, .56, .14], .24)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h)\n\n    cover = box(0, -.125, 1.06, 9.75, 12.30, .10)\n    cover = cover.cut(box(0, -5.75, 1, 7.95, 3.78, .5).edges(\"|Z\").fillet(1.60))\n    cover = cover.cut(box(0, 5.95, 1, 7.05, 3.87, .5).edges(\"|Z\").fillet(.92))\n    cover = cover.cut(box(-3.53, -2.26, 1, 1.03, 1.54, .4).edges(\"|Z\").fillet(.16))\n    for s in (-1, 1):\n        fork = [(s*x, y) for x, y in [(.47, -2.72), (.47, .24), (1.29, .24),\n                (2.32, -2.72), (2.06, -2.72), (1.12, -.05), (.71, -.05), (.71, -2.72)]]\n        cut = cq.Workplane(\"XY\", origin=(0, 0, .9)).polyline(fork).close().extrude(.35)\n        cover = cover.cut(cut.edges(\"|Z\").fillet(.10))\n        yield \"termination\", box(4.825*s, -.125, .545, .1, 12.30, .93).val()\n        yield \"ceramic\", box(4.60*s, -.15, .518, .34, 12.12, .96).val()\n        for y in (-4.775, 2.425):\n            lug = box(s*4.95, y, .063, .45, 1.80, .126).edges(\"|Z\").fillet(.11)\n            yield \"termination\", lug.val()\n        for y in (-1.925, -.725, .475):\n            yield \"pin_indicator\", box(s*4.69, y, .05, .82, .4, .1).val()\n        yield \"termination\", box(s*1.82, 5.97, .05, .60, .61, .10).val()\n    yield \"coating\", cover.edges(\">Z\").fillet(.024).val()\n    yield \"ceramic\", box(0, 5.67, .55, 8.92, .66, .90).val()\n    yield \"ceramic\", box(0, -.23, .084, 8.96, 11.91, .132).val()\n    for x in (-2.54, 0, 2.54):\n        for y, s in [(-5.91, 1), (4.84, -1)]:\n            spring = [(y + s*u, z) for u, z in [(0, .15), (.55, .33), (.85, .33),\n                      (2.83, .16), (2.83, .11), (.85, .27), (.55, .27), (.18, .15)]]\n            post = cq.Workplane(\"YZ\", origin=(x-.31, 0, 0)).polyline(spring).close().extrude(.62)\n            yield \"pin_indicator\", post.val()\n",
+    "generator_sha256": "a8cd11a2ecfa7585b61d8abc585a178fc3ad16c46028f2f2db58dd76d787ca27",
+    "adapter_sha256": "bc41facec3c123676429f439c067c8d8e4737986bb8a6a8460eca446bcc01d26"
+  },
+  "marking": {
+    "text": "molex",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "2debf4baf7e0154c0ed3f887c65853a850f4e8a35f47c8c93c29453c6e254e2d"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.82,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.47,
+              0.46,
+              0.44
+            ]
+          },
+          "roughness": 0.31,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 12.55,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "pin_indicator",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e600d997626e7f3897fcc1a40b3e62e7d6bbc976484b9aeb3019548fecbe0be8",
+      "bytes": 205328
+    },
+    "preview.webp": {
+      "sha256": "2c8d3aa4f3c29798997927c85d533fc313d8bf4087a46aea5dfcdfa398d1165f",
+      "bytes": 6602
+    }
+  }
+}

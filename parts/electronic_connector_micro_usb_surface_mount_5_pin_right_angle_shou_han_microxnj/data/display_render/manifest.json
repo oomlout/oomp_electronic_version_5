@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_shou_han_microxnj",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "shou_han_microxnj",
+    "represented_manufacturer": "SHOU HAN",
+    "represented_mpn": "MicroXNJ",
+    "model": {
+      "relative_path": "kicad_agents/display_model_microxnj.py",
+      "sha256": "e57bb2859c908dd7635116519d8f38a08bbe207ddb10b2265c5a302d71256c99",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/0f7c26967406a0a8af9ec0be0f7db719.pdf?productCode=C404969",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.9,
+        5.95,
+        3.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination",
+        "ceramic",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_shou_han_microxnj/datsheet.pdf",
+        "sha256": "97f29fd1e650d829d0c8bd9d9fadf60a2cc217d7e58f12190c1c26fbd05b369a",
+        "document": "SHOU HAN MICRO XNJ A067 rev A, p.1 and approval pp.2\u20133 from LCSC C404969. PDF has cross-reference warnings, all three sheets visually reviewed. SHOU_MICROXNJ073 is a legacy layout name.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_shou_han_microxnj/working.yaml",
+        "rule": "C404969 front photograph and drawing show two top latch windows and no fixed text. Omit print."
+      },
+      "appearance_status": "C404969 front photograph and drawing show two top latch windows and no fixed text. Omit print."
+    },
+    "appearance_status": "LCSC C404969 and A067. Folded bevelled mouth, rear plastic insert, gold contacts. Lip returns, tongue, tabs, height above seat and stake reach approximated.",
+    "disable_bump_for": [
+      "termination",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "b4bdddbe0ac378694a182a8f61f70e72c573c874f45471f9311c44205f22107f",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "42bb9247024023cdf7c37f3348efc20040f2c4e7481cd27582e7aea6d1dafb76",
+  "model": {
+    "relative_path": "kicad_agents/display_model_microxnj.py",
+    "sha256": "e57bb2859c908dd7635116519d8f38a08bbe207ddb10b2265c5a302d71256c99",
+    "actual_bounds_mm": [
+      7.9,
+      5.949999999999999,
+      3.8000000000000003
+    ],
+    "source_face_colours": {
+      "termination": 15,
+      "ceramic": 2,
+      "pin_indicator": 5
+    },
+    "triangle_count": 13754,
+    "source_header": "\"\"\"SHOU HAN MICRO XNJ, A067. Front slots on y=0, board z=0.\"\"\"\nPART = \"electronic_connector_micro_usb_surface_mount_5_pin_right_angle_shou_han_microxnj\"\nPACKAGE = \"shou_han_microxnj\"\nBOUNDS = [7.90, 5.95, 3.80]\nPAGE = 1\nMATERIALS = {\"termination\": (\"metal\", [.71, .70, .68], .27),\n             \"ceramic\": (\"plastic\", [.023, .022, .021], .32),\n             \"pin_indicator\": (\"metal\", [.87, .57, .17], .25)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h)\n\n    def profile(y, expand):\n        a = expand\n        side = [(3.75+a, 2.22+a), (3.75+a, .84), (2.91+a, -a)]\n        return (cq.Workplane(\"XZ\", origin=(0, y, 0))\n                .polyline(side + [(-x, z) for x, z in reversed(side)]).close())\n\n    def lip(a):\n        return cq.Solid.makeLoft([profile(y, a+b).val() for y, b in\n                                 [(-2.12, 0), (-2.77, .20)]], True)\n\n    shell = profile(2.98, 0).extrude(5.10).edges(\"|Y\").fillet(.24)\n    shell = shell.cut(profile(3.05, -.30).extrude(5.24).edges(\"|Y\").fillet(.09))\n    yield \"termination\", lip(0).cut(lip(-.27))\n    for s in (-1, 1):\n        x = s*2.4\n        opening = box(x, -.18, 2.1, .78, 1.48, .75).edges(\"|Z\").fillet(.15)\n        shell = shell.cut(opening).cut(box(x, -.61, 2.1, 1.0, .48, .85))\n        yield \"termination\", box(x, -.76, 2.22, .68, .27, .20).edges(\"|X\").fillet(.07).val()\n        yield \"termination\", box(3.6*s, 0, .13, .30, .89, 2.62).edges(\"|X\").fillet(.33).val()\n        yield \"termination\", box(2.425*s, 2.68, .04, .36, .35, 2.44).edges(\"|X\").fillet(.14).val()\n        yield \"termination\", box(0, -2.64, 1.17+s*1.31, 6.15, .26, .28).edges(\"|X\").fillet(.08).val()\n    shell = shell.cut(box(0, 2.51, 2.19, 4.48, .40, .75).edges(\"|Z\").fillet(.19))\n    yield \"termination\", shell.val()\n    yield \"ceramic\", box(0, 2.27, 1.11, 6.02, 1.40, 1.62).edges(\"|Y\").fillet(.23).val()\n    yield \"ceramic\", box(0, -.36, 1.46, 3.40, 3.94, .52).edges(\"|Z\").fillet(.10).val()\n    for x in (-1.30, -.65, 0, .65, 1.30):\n        yield \"pin_indicator\", box(x, -.32, 1.13, .25, 3.8, .14).edges(\"|X\").fillet(.05).val()\n        yield \"termination\", box(x, 3.025, .38, .25, .31, .76).edges(\"|X\").fillet(.07).val()\n",
+    "generator_sha256": "e57bb2859c908dd7635116519d8f38a08bbe207ddb10b2265c5a302d71256c99",
+    "adapter_sha256": "383abc30b678dc8a9b42da8e709df3c05d68b77c58b94669529173131e1905e4"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "97f29fd1e650d829d0c8bd9d9fadf60a2cc217d7e58f12190c1c26fbd05b369a"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.72,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 7.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "bb0a9de1bd4cf4890b8fce39da3d552f6b5f3207ba8505c00dbff45cf9fa6d62",
+      "bytes": 303951
+    },
+    "preview.webp": {
+      "sha256": "54761ea82e395aaaceda9adbd92f23b513a079f03dfced2476c2a06583dedf3d",
+      "bytes": 7466
+    }
+  }
+}

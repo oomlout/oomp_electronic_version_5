@@ -172,6 +172,7 @@ def test_queue_install_requires_all_four_extra_files(tmp_path):
 
 
 def test_backfill_published_pair_outside_added_list(tmp_path, monkeypatch):
+    monkeypatch.setattr(render_missing, 'WORK', tmp_path/'external')
     src = action.ROOT/'parts'/HEADER
     published = tmp_path/'parts'/HEADER
     folder = published/render_missing.DISPLAY
@@ -185,6 +186,9 @@ def test_backfill_published_pair_outside_added_list(tmp_path, monkeypatch):
         shutil.copy2(p, destination)
     recipe = action.check_studio(folder)['recipe']
     recipes = {HEADER: recipe}
+    evidence = Path(recipe['marking']['evidence']['file'])
+    (tmp_path/evidence).parent.mkdir(parents=True, exist_ok=True)
+    (tmp_path/evidence).write_bytes((action.ROOT/evidence).read_bytes().replace(b'\r\n', b'\n'))
     index = tmp_path/render_missing.RECIPES
     index.parent.mkdir(parents=True)
     index.write_text(json.dumps(recipes))
@@ -203,8 +207,9 @@ def test_backfill_published_pair_outside_added_list(tmp_path, monkeypatch):
         assert render_missing.process(tmp_path, HEADER, recipe, False, None) == 'rendered'
         assert render_missing.process(tmp_path, HEADER, recipe, False, None) == 'skipped'
         run.assert_called_once()
-    assert set(p.name for p in folder.iterdir()) == set(render_missing.ARTIFACTS)
-    assert render_missing.discover(tmp_path, recipes)['complete'] == [HEADER]
+    assert set(p.name for p in folder.iterdir()) == set(render_missing.ARTIFACTS + action.ARTIFACTS)
+    assert render_missing.discover(tmp_path, recipes)['published'] == [HEADER]
+    assert not render_missing.staged(HEADER).exists()
 
 
 def test_unavailable_projection_never_guesses():

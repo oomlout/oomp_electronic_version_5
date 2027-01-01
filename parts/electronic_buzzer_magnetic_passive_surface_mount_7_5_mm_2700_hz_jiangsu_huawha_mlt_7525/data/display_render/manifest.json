@@ -53,7 +53,7 @@
       "thumbnail_pixels": 480
     }
   },
-  "input_fingerprint": "3f0d25108db426340558d5b43f522135efeb93dc8b13f214a79e4e0769ceba52",
+  "input_fingerprint": "4f059c2b86104d43b27056b1b829a6ee00ad472688d7f42dda038fb8eafa8976",
   "runtime": {
     "cadquery": "2.8.0",
     "cadquery-ocp": "7.9.3.1.1",
@@ -80,7 +80,7 @@
     "triangle_count": 1784,
     "source_header": "\"\"\"HUAWHA MLT-7525 p. 4. Recessed polarity and sound direction symbols.\"\"\"\nPART = \"electronic_buzzer_magnetic_passive_surface_mount_7_5_mm_2700_hz_jiangsu_huawha_mlt_7525\"\nPACKAGE = \"mlt_7525\"\nBOUNDS = [7.5, 7.5, 2.5]\nPAGE = 4\nMATERIALS = {\n    \"coating\": (\"plastic\", [.052, .054, .066], .48),\n    \"ceramic\": (\"plastic\", [.008, .009, .013], .46),\n    \"termination\": (\"metal\", [.66, .66, .65], .27),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def slab(x, y, z, w, h, t):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, h, t, centered=(True, True, False))\n\n    # Top view with port on the left, pin 1 at lower right.\n    for x in (-3.10, 3.10):\n        for y in (-3.10, 3.10):\n            yield \"termination\", slab(x, y, 0, 1.30, 1.30, .15).val()\n    shell = slab(0, 0, .15, 7.5, 7.5, 2.35).edges(\"|Z\").chamfer(1.12)\n    shell = shell.edges(\">Z\").fillet(.055).cut(slab(-3.50, 0, .85, 1.4, 2.4, .92))\n    yield \"ceramic\", slab(-2.84, 0, .86, .08, 2.38, .90).val()\n    ring = cq.Workplane(\"XY\", origin=(2.1, -2.1, 2.43)).circle(.82).circle(.70).extrude(.15)\n    shell = shell.cut(ring)\n    for w, h in [(.14, 1.26), (1.26, .14)]:\n        shell = shell.cut(slab(2.1, -2.1, 2.43, w, h, .15))\n    arrow = cq.Workplane(\"XY\", origin=(-2.14, 0, 2.43))\n    arrow = arrow.polyline([(-.52, 0), (.45, .58), (.45, -.58)]).close().extrude(.15)\n    centre = cq.Workplane(\"XY\", origin=(-2.14, 0, 2.41))\n    centre = centre.polyline([(-.30, 0), (.33, .38), (.33, -.38)]).close().extrude(.20)\n    yield \"coating\", shell.cut(arrow.cut(centre)).val()\n",
     "generator_sha256": "954ad905764fb0f264f27a5420cea69fdaf5ad3592dd7efc341c574424857a3b",
-    "adapter_sha256": "4661ff936a32f9d6f295124d1d766f46c32e2da60d193024585bf7e66c1a80ed"
+    "adapter_sha256": "2b02de9cd908c617706e4e3f155cd1cf292ef389e94275b0467981a6a847b79c"
   },
   "marking": {
     "text": "",
@@ -173,8 +173,8 @@
     ]
   },
   "render": {
-    "variant": "scalar_rgb",
-    "seconds": 203.93,
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.47,
     "samples": 256,
     "pixels": 1400,
     "materials": {
@@ -270,12 +270,12 @@
   "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
   "artifacts": {
     "render.png": {
-      "sha256": "4dfb70da553aa1dee597068e61eb189ad4f93310645490094cbdc551c628a5e5",
-      "bytes": 165127
+      "sha256": "943814c08dc5ef8aba88f0f45fc011ae9c9670201f14bf62df12f135781dfb36",
+      "bytes": 164918
     },
     "preview.webp": {
-      "sha256": "7d977f42fab71425f6178af682e431024fc8c869ade5603a4ba96a3fea5a2703",
-      "bytes": 4306
+      "sha256": "782298eb0a3074248367f4e2a2d47e319ffb47f255c173c2a70fd5662111ad9d",
+      "bytes": 4302
     }
   }
 }

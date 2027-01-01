@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_stewart_connector_ss_53000_001",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "stewart_ss53000",
+    "represented_manufacturer": "Stewart Connector",
+    "represented_mpn": "SS-53000-001",
+    "model": {
+      "relative_path": "kicad_agents/display_model_stewart_ss53000.py",
+      "sha256": "8a19778301cb1786aa96b2342ba03922ab0f324306a44d57a249b93bb2787916",
+      "source_url": "https://www.mouser.com/pdfDocs/dr-STW-SS-53000-001.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        16.2,
+        10.1,
+        8.13
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_stewart_connector_ss_53000_001/datsheet.pdf",
+        "sha256": "aacf9043fc28b154614d3657d142acc716612b9597898681f439b78183230fef",
+        "document": "Stewart Connector CT530001 rev A0, 16 May 2019. No flange, 50 per tray. DigiKey 380-SS-53000-001-ND active at review. The board specifies only the family.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_stewart_connector_ss_53000_001/working.yaml",
+        "rule": "No fixed text apparent on CT530001 or DigiKey photo. Leave metal unlettered."
+      },
+      "appearance_status": "No fixed text apparent on CT530001 or DigiKey photo. Leave metal unlettered."
+    },
+    "appearance_status": "Black UL94 V-0 insulator and formed nickel shell. Stake bends, contact tail projections, tongue, spring cutouts and folded edges illustrative. Model bounds include stakes.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1ff5ca57763d255853df1982d9e7823a0149fdc2a787298057f7e948dd94d197",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "810de133b0ffbbff0a6c3b6f141b7541862a4093c373d4e97c832422a37af582",
+  "model": {
+    "relative_path": "kicad_agents/display_model_stewart_ss53000.py",
+    "sha256": "8a19778301cb1786aa96b2342ba03922ab0f324306a44d57a249b93bb2787916",
+    "actual_bounds_mm": [
+      16.2,
+      10.1,
+      8.13
+    ],
+    "source_face_colours": {
+      "termination": 30,
+      "ceramic": 3,
+      "pin_indicator": 19
+    },
+    "triangle_count": 13108,
+    "source_header": "\"\"\"Display geometry in mm. See the definition for measured and estimated details.\"\"\"\nPART = \"electronic_connector_hdmi_type_a_surface_mount_19_pin_right_angle_gold_stewart_connector_ss_53000_001\"\nPACKAGE = \"stewart_ss53000\"\nBOUNDS = [16.2, 10.1, 8.13]\nPAGE = 1\nMATERIALS = {\n    'ceramic': ('plastic', [0.018, 0.019, 0.024], 0.39),\n    'termination': ('metal', [0.7, 0.69, 0.66], 0.31),\n    'pin_indicator': ('metal', [0.94, 0.61, 0.185], 0.245),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def disc(x, y, z, r, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).circle(r).extrude(h)\n\n    # Shell and spring apertures adapted from the 47151 display model.\n    def shell_profile(inset, y, depth):\n        r = 7.5 - inset\n        top, base = 6.18 - inset, .63 + inset\n        return (cq.Workplane(\"XZ\", origin=(0,y,0))\n                .polyline([(-r,top),(r,top),(r,base+1.22),(r-1.28,base),\n                           (1.28-r,base),(-r,base+1.22)]).close().extrude(depth)\n                .edges(\"|Y\").fillet(.59 if not inset else .16))\n\n    shell = shell_profile(0,4.45,9.5).cut(shell_profile(.50,4.6,9.85))\n    for s in (-1,1):\n        x = s*4.48\n        shell = shell.cut(box(x,-1.28,5.4,2.2,4.2,1).edges(\"|Z\").fillet(.25))\n        shell = shell.cut(box(s*2.93,3.04,5.4,1.95,1.25,1))\n        tab = box(x,-1.10,5.68,1.41,3.91,.46)\n        yield \"termination\", tab.rotate((x,.85,5.68),(x+1,.85,5.68),6).val()\n        for a, y in ((7.85,-1.53),(7.25,3.37)):\n            stake = box(s*a,y,-1.95,.50,1.,4.26)\n            yield \"termination\", stake.edges(\"|X and <Z\").chamfer(.19).val()\n        yield \"termination\", box(7.44*s,-1.53,1.92,1.12,1.,.50).val()\n        yield \"termination\", box(s*7.25,1.07,.12,.50,5.8,2.12).val()\n    yield \"termination\", shell.val()\n    yield \"ceramic\", shell_profile(.52,4.45,2.51).val()\n    yield \"ceramic\", box(0,3.41,.08,12.4,2.08,1.70).val()\n    yield \"ceramic\", box(0,-1.12,2.90,10.82,6.45,1.1).edges(\"|Y\").chamfer(.15).val()\n    for i in range(19):\n        x = 4.25 - .50*i\n        z = 4.00 if not i%2 else 2.78\n        yield \"pin_indicator\", box(x,-.96,z,.31,6.22,.12).edges(\"|X\").fillet(.045).val()\n        yield \"termination\", box(x,4.50,0,.20,1.1,.20).val()\n",
+    "generator_sha256": "8a19778301cb1786aa96b2342ba03922ab0f324306a44d57a249b93bb2787916",
+    "adapter_sha256": "1d6beb0df0ee9e79ebbcb18e450faa7039989d8cdffcbe74ed9a903904975e9c"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "aacf9043fc28b154614d3657d142acc716612b9597898681f439b78183230fef"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.97,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 16.2,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "bc1429831a9bff54184078142dac24c654b0dd4f67c0795003dc31bc87a8376d",
+      "bytes": 307820
+    },
+    "preview.webp": {
+      "sha256": "1727b2c4421ac92875963e9bc30483ff4d1f03e47c0dc769ddb487fddb2ede63",
+      "bytes": 7240
+    }
+  }
+}

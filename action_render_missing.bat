@@ -10,6 +10,8 @@ if exist ".git" (
 )
 echo No Git checkout here. Scanning the local snapshot.
 :render
+echo Render queue: C:\oomp_render\gpu_renders
+echo Completed renders go to parts\^<id^>\data\display_render after validation.
 set "PYTHONDONTWRITEBYTECODE=1"
 py -3.12 -B -u -X utf8 -m kicad_agents.render_missing %*
 set "result=%errorlevel%"

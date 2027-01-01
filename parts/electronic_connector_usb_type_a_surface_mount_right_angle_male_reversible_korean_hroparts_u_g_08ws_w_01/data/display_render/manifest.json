@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_usb_type_a_surface_mount_right_angle_male_reversible_korean_hroparts_u_g_08ws_w_01",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "hro_ug08ws",
+    "represented_manufacturer": "Korean Hroparts",
+    "represented_mpn": "U-G-08WS-W-01",
+    "model": {
+      "relative_path": "kicad_agents/display_model_hro_ug08ws.py",
+      "sha256": "d878a4c728cf4b8660ff7aabebf59663c54023f58e292d3a3878e78531f11fc7",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/5957049e6f2a85313621353fe180eae1.pdf?productCode=C840351",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        12.0,
+        19.6,
+        5.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination",
+        "red",
+        "silver"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_usb_type_a_surface_mount_right_angle_male_reversible_korean_hroparts_u_g_08ws_w_01/datsheet.pdf",
+        "sha256": "bf95ffa7bdff1c9406639764d78b228200ba55d238dd9ff4302a711b8369dbc3",
+        "document": "HRO U-G-08WS-W-01 2020-07-10 p. 1. Reversible central tongue, male shell and two slots. Ignore supplier RCPT label pending sample confirmation. Adafruit product 6001 shows the installed plug.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_usb_type_a_surface_mount_right_angle_male_reversible_korean_hroparts_u_g_08ws_w_01/working.yaml",
+        "rule": "No repeatable legend on the C840351 red insert or shell. No logo on the Adafruit 6001 installed photo."
+      },
+      "appearance_status": "No repeatable legend on the C840351 red insert or shell. No logo on the Adafruit 6001 installed photo."
+    },
+    "appearance_status": "Red per both photos despite white/black on drawing. Central blade, opposed silver strips and punched steel shell. Estimate insert, latches, shell gauge, strip shapes and rear closure.",
+    "disable_bump_for": [
+      "termination",
+      "red",
+      "silver"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "251037ab21d12976e4a877fb5f883bec748901f443104e553ca18b5fe9184f4a",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "680c58ada4b28e4d9a9bfb89be1cd95941e00a531c802f0ea4044122f61abcd5",
+  "model": {
+    "relative_path": "kicad_agents/display_model_hro_ug08ws.py",
+    "sha256": "d878a4c728cf4b8660ff7aabebf59663c54023f58e292d3a3878e78531f11fc7",
+    "actual_bounds_mm": [
+      12.0,
+      19.6,
+      5.300000000000001
+    ],
+    "source_face_colours": {
+      "termination": 10,
+      "red": 2,
+      "silver": 8
+    },
+    "triangle_count": 10068,
+    "source_header": "\"\"\"Display geometry in mm. See the definition for measured and estimated details.\"\"\"\nPART = \"electronic_connector_usb_type_a_surface_mount_right_angle_male_reversible_korean_hroparts_u_g_08ws_w_01\"\nPACKAGE = \"hro_ug08ws\"\nBOUNDS = [12.0, 19.6, 5.3]\nPAGE = 1\nMATERIALS = {\n    'termination': ('metal', [0.7, 0.69, 0.66], 0.31),\n    'red': ('plastic', [0.58, 0.009, 0.014], 0.32),\n    'silver': ('metal', [0.87, 0.86, 0.83], 0.245),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def disc(x, y, z, r, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).circle(r).extrude(h)\n\n    shell = box(0,-2.55,.8,12,14.5,4.5).edges(\"|Y\").fillet(.27)\n    shell = shell.cut(box(0,-2.55,1.06,11.48,15,3.98).edges(\"|Y\").fillet(.12))\n    for x in (-3,3):\n        shell = shell.cut(box(x,-3.65,.5,2,2,5).edges(\"|Z\").fillet(.21))\n    yield \"termination\", shell.val()\n    yield \"termination\", box(0,6.45,5.04,12,3.5,.26).val()\n    yield \"red\", box(0,6.4,2.30,11.4,3.6,2.74).edges(\"|Z\").fillet(.16).val()\n    yield \"red\", box(0,-2.45,2.83,11.28,14.1,.44).edges(\"|Z\").fillet(.18).val()\n    for s in (-1,1):\n        yield \"termination\", box(5.85*s,6.45,2.3,.30,3.5,2.74).val()\n        yield \"termination\", box(5.85*s,7.575,0,.30,1.25,2.30).edges(\"|X and <Z\").fillet(.36).val()\n    for x in (-3.5,-1,1,3.5):\n        yield \"termination\", box(x,9.,2.30,.60,1.60,.23).edges(\"|Z and >Y\").fillet(.27).val()\n        for z in (2.72,3.27):\n            yield \"silver\", box(x,-2.1,z,.74,13.4,.11).edges(\"|Z\").fillet(.17).val()\n",
+    "generator_sha256": "d878a4c728cf4b8660ff7aabebf59663c54023f58e292d3a3878e78531f11fc7",
+    "adapter_sha256": "44796d35193248be961ccfb4fc26c5e21d9c9f2da134ad0b323b153bfd11adc8"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "bf95ffa7bdff1c9406639764d78b228200ba55d238dd9ff4302a711b8369dbc3"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.67,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "red": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.58,
+            0.009,
+            0.014
+          ]
+        },
+        "alpha": 0.32,
+        "int_ior": 1.52
+      },
+      "silver": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.87,
+            0.86,
+            0.83
+          ]
+        },
+        "roughness": 0.245,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 19.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "red",
+      "silver"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "002e3668a89afbf6f8d17ce88cb8dfc3039fee66980f4709dd236fedeed8f7d1",
+      "bytes": 252037
+    },
+    "preview.webp": {
+      "sha256": "3168a603584a52c5e6364def11fa5533e9e573db27db6a95d30de57517078e50",
+      "bytes": 6618
+    }
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_202a",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "pj_202a",
+    "represented_manufacturer": "Same Sky",
+    "represented_mpn": "PJ-202A",
+    "model": {
+      "relative_path": "kicad_agents/display_model_pj_202a.py",
+      "sha256": "1e81f7de0027b2bf36e4a4460f218ccf44772f8a61fe09d7810cc3e1eab2f8f6",
+      "source_url": "https://www.sameskydevices.com/product/resource/pj-202a.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        14.4,
+        9.35,
+        14.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "nickel"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_202a/datsheet.pdf",
+        "sha256": "20ab474d2f86136963bb2fe485966581ba48e97cd2e92f994ff2ec80a3b12730",
+        "document": "Same Sky PJ-202A 07/11/2025 pp. 1-2. Kinked pins. Use the current specifications. The older CUI sheet at https://cdn.sparkfun.com/assets/b/c/8/e/a/Barrel-Connector-PJ-202A.pdf gives different ratings and plating.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_202a/working.yaml",
+        "rule": "No fixed text visible on p. 1 or specified on p. 2. Omit drawing references and production codes."
+      },
+      "appearance_status": "No fixed text visible on p. 1 or specified on p. 2. Omit drawing references and production codes."
+    },
+    "appearance_status": "Pp. 1-2. Black PBT housing, nickel centre pin, silver terminals. Kinked blades and pierced side lug. Approximate cover, rivet, spring, kink angle and terminal thickness.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "nickel"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "3407251fa743ff6388708b6d9ba6a17eae7c7fb1f90b64a2330a80816efd9956",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "87a619591c6bdae9ea1dc2a6f1b5bc445eafbb6e9ba781c01ccdc7c3eb2fb880",
+  "model": {
+    "relative_path": "kicad_agents/display_model_pj_202a.py",
+    "sha256": "1e81f7de0027b2bf36e4a4460f218ccf44772f8a61fe09d7810cc3e1eab2f8f6",
+    "actual_bounds_mm": [
+      14.399999999999999,
+      9.350000000000001,
+      14.5
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "nickel": 1,
+      "termination": 6
+    },
+    "triangle_count": 9548,
+    "source_header": "\"\"\"PJ-202A p. 2. Open end at negative X. Board plane Z = 0.\"\"\"\nPART = \"electronic_connector_dc_power_jack_through_hole_right_angle_same_sky_pj_202a\"\nPACKAGE = \"pj_202a\"\nBOUNDS = [14.4, 9.35, 14.5]\nPAGE = 2\nSTUDIO_TURN = True  # Entry at negative X.\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.012, .012, .014], .26),\n    \"termination\": (\"metal\", [.74, .75, .74], .18),\n    \"nickel\": (\"metal\", [.63, .62, .60], .22),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def axial(x, r, length):\n        return cq.Workplane(\"YZ\", origin=(x, 0, 6.5)).circle(r).extrude(length)\n\n    # Local X starts at the mouth. The section and face drawing show a stepped\n    # rectangular lower body, an arched cover and a projecting collar.\n    face = box(1.75, 0, 0, 3.5, 9., 11.).edges(\"|X\").fillet(.12)\n    face = face.cut(box(1.75, 0, 9.5, 1.5, 9.2, 1.75))\n    base = box(8.95, 0, .10, 10.50, 9., 6.40)\n    crown = axial(3.5, 4., 10.25).intersect(box(8.5, 0, 6.45, 11, 9, 4.1))\n    body = face.union(base).union(crown).cut(axial(-.1, 3.25, 9.10))\n    yield \"ceramic\", body.translate((-7.2, 0, 0)).val()\n    centre = axial(1., 1., 9.5).edges(\"<X\").fillet(.92)\n    yield \"nickel\", centre.translate((-7.2, 0, 0)).val()\n    yield \"termination\", axial(13.7, 1.5, .7).translate((-7.2, 0, 0)).val()\n    # Bowed sleeve spring visible inside the opening.\n    profile = [(1.0, 3.05), (2.5, 3.10), (5.8, 4.35), (8.5, 3.4),\n               (9.6, 3.5), (9.6, 3.25), (8.5, 3.15), (5.8, 4.1), (2.5, 2.85), (1., 2.8)]\n    yield \"termination\", (cq.Workplane(\"XZ\", origin=(-7.2, .90, 0))\n                          .polyline(profile).close().extrude(1.8).val())\n    # Kinked retention blades, one wider on the centre contact.\n    for x, width, tilt in ((6.50, 3., -.42), (.50, 2.5, .42)):\n        path = [(x-.125, .20), (x+tilt-.125, -1.98), (x-.125, -3.50),\n                (x+.125, -3.50), (x+tilt+.125, -1.98), (x+.125, .20)]\n        yield \"termination\", (cq.Workplane(\"XZ\", origin=(0, width/2, 0))\n                              .polyline(path).close().extrude(width).val())\n    # Side lug with a pierced, round end.\n    tab = box(3.5, -4.70, -2.25, 2.50, .30, 6.45)\n    end = cq.Workplane(\"XZ\", origin=(3.5, -4.55, -2.25)).circle(1.25).extrude(.30)\n    hole = cq.Workplane(\"XZ\", origin=(3.5, -4.50, -2.25)).circle(.75).extrude(.45)\n    yield \"termination\", tab.union(end).cut(hole).val()\n    yield \"termination\", box(3.5, -4.47, 2.35, 2.5, .32, 1.85).val()\n",
+    "generator_sha256": "1e81f7de0027b2bf36e4a4460f218ccf44772f8a61fe09d7810cc3e1eab2f8f6",
+    "adapter_sha256": "27005d909a704e97a2d575e74327aa5a61058b4f9a6fc0f3aca96da4f9ec9021"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "20ab474d2f86136963bb2fe485966581ba48e97cd2e92f994ff2ec80a3b12730"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.26,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.74,
+            0.75,
+            0.74
+          ]
+        },
+        "roughness": 0.18,
+        "metallic": 1.0
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.012,
+            0.014
+          ]
+        },
+        "alpha": 0.26,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "nickel": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.63,
+            0.62,
+            0.6
+          ]
+        },
+        "roughness": 0.22,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 14.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "nickel",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "ac2f6ce6cbc4365e0e9d76356efc464eaf5e4d53e0498ff8abfacd63d35291dc",
+      "bytes": 226779
+    },
+    "preview.webp": {
+      "sha256": "b83883abad37a39962e4d5f7bbe916d910fba0d2f1c25b283a504f6dc8005584",
+      "bytes": 5024
+    }
+  }
+}

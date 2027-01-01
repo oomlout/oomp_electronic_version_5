@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_rj45_8p8c_surface_mount_recessed_shielded_dual_led_rch_rc01812",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "rch_rc01812",
+    "represented_manufacturer": "RCH",
+    "represented_mpn": "RC01812",
+    "model": {
+      "relative_path": "kicad_agents/display_model_rch_rc01812.py",
+      "sha256": "4f6f79529197dde2a2cad1b9fd231c02ca714087af6d2da8692ca7ddeb3a8cee",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/1b2f0430de2f60f0c014ae2123719bdc.pdf?productCode=C708645",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        16.2,
+        16.8,
+        11.1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "housing",
+        "termination",
+        "contact",
+        "green",
+        "yellow"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_rj45_8p8c_surface_mount_recessed_shielded_dual_led_rch_rc01812/datsheet.pdf",
+        "sha256": "cedafe2ca5c5b760f3f5ed2d6494792ea5cd016fa0ee84caa126f6759b4887d5",
+        "document": "RCH RC01812 drawing dated 2022-06-10, p. 1. Recessed 4.2 mm. Recheck shield tabs and mill the board opening separately. Original J2 uses flat shield pads where RCH depicts slots.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_rj45_8p8c_surface_mount_recessed_shielded_dual_led_rch_rc01812/working.yaml",
+        "rule": "Both views on C708645 show plain metal. Omit underside mould details and production codes. Yellow at viewer left, green right facing the opening."
+      },
+      "appearance_status": "Both views on C708645 show plain metal. Omit underside mould details and production codes. Yellow at viewer left, green right facing the opening."
+    },
+    "appearance_status": "Sheet 1 and both photos. Illustrative socket cavity, shield folds, spring bends and lens detail. Display rotated 180\u00b0 from PCB top view.",
+    "disable_bump_for": [
+      "housing",
+      "termination",
+      "contact",
+      "green",
+      "yellow"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "8c9f3bd40638359733484f83267f4fec8c98e52423dee7aea631437b2a1a966f",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "59c818347863f74e26693adcb8bc019a57d8d008e72a30f561fc0c5285a624d9",
+  "model": {
+    "relative_path": "kicad_agents/display_model_rch_rc01812.py",
+    "sha256": "4f6f79529197dde2a2cad1b9fd231c02ca714087af6d2da8692ca7ddeb3a8cee",
+    "actual_bounds_mm": [
+      16.200000000000003,
+      16.8,
+      11.1
+    ],
+    "source_face_colours": {
+      "yellow": 1,
+      "green": 1,
+      "termination": 13,
+      "contact": 8,
+      "housing": 1
+    },
+    "triangle_count": 3688,
+    "source_header": "\"\"\"RC01812, looking into the latch-up opening from -Y. Board surface at Z 4.2.\"\"\"\nPART = \"electronic_connector_rj45_8p8c_surface_mount_recessed_shielded_dual_led_rch_rc01812\"\nPACKAGE = \"rch_rc01812\"\nPAGE = 1\nBOUNDS = [16.2, 16.8, 11.1]\nMATERIALS = {\n    \"housing\": (\"plastic\", [.012, .012, .016], .36),\n    \"termination\": (\"metal\", [.68, .66, .64], .27),\n    \"contact\": (\"metal\", [.84, .58, .22], .28),\n    \"green\": (\"plastic\", [.06, .38, .09], .23),\n    \"yellow\": (\"plastic\", [.77, .53, .04], .23),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    # Narrow insert below board level, retained by a folded plated shell.\n    body = box(0, -.9, 4.55, 15.76, 14.9, 6.33)\n    body = body.union(box(0, -2.6, .2, 13.7, 11.5, 4.4))\n    body = body.union(box(0, -7.05, .21, 15.76, 2.60, 4.45))\n    shell = box(0, -.8, 0, 16.2, 15.2, 11.1).edges(\"|Y\").fillet(.18)\n    shell = shell.cut(box(0, -.8, .2, 15.8, 16, 10.7))\n    shell = shell.cut(box(0, 2.0, -.1, 17, 15.6, 4.4))\n    for s, colour in [(-1, \"yellow\"), (1, \"green\")]:\n        tab = box(s*8, -.45, 1.82, .2, 1.88, 3.4).edges(\"|X and <Z\").fillet(.8)\n        shell = shell.union(tab)\n        lens = box(s*5.71, -8, 8.92, 3.12, .8, 1.38).edges(\"|Y\").fillet(.14)\n        body = body.cut(lens)\n        yield colour, lens.val()\n    # Recess for latch at top of the port.\n    notch = box(0, -6.5, 9.55, 6.1, 4.1, 1.7)\n    body = body.cut(box(0, -2.25, 1.55, 12.2, 12.8, 6.9))\n    body = body.cut(box(0, -2.25, 8.4, 6.1, 12.8, 1.8)).cut(notch)\n    yield \"termination\", shell.cut(notch).val()\n    for i in range(8):\n        x = (i-3.5)*1.02\n        wire = (cq.Workplane(\"YZ\", origin=(x-.2, 0, 0))\n                .polyline([(-7.2, 1.55), (4.15, 3.16), (4.15, 3.38), (-7.2, 1.77)])\n                .close().extrude(.4))\n        yield \"contact\", wire.val()\n        pin = box(x, 6.25, 4.2, .4, 4.3, .22)\n        pin = pin.union(box(x, 4.26, 3.16, .4, .22, 1.24))\n        body = body.cut(pin)\n        yield \"termination\", pin.val()\n    yield \"housing\", body.val()\n    for x in (-7.06, -4.77, 4.77, 7.06):\n        yield \"termination\", box(x, 6.1, 4.2, .5, 3.0, .35).val()\n",
+    "generator_sha256": "4f6f79529197dde2a2cad1b9fd231c02ca714087af6d2da8692ca7ddeb3a8cee",
+    "adapter_sha256": "fcac3a9b25ec5ca372c089a55f6ff3e74c5e8cf1d3a5894056899b6b056b8207"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "cedafe2ca5c5b760f3f5ed2d6494792ea5cd016fa0ee84caa126f6759b4887d5"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.6,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "housing": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.012,
+            0.016
+          ]
+        },
+        "alpha": 0.36,
+        "int_ior": 1.52
+      },
+      "contact": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.84,
+            0.58,
+            0.22
+          ]
+        },
+        "roughness": 0.28,
+        "metallic": 1.0
+      },
+      "green": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.06,
+            0.38,
+            0.09
+          ]
+        },
+        "alpha": 0.23,
+        "int_ior": 1.52
+      },
+      "yellow": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.77,
+            0.53,
+            0.04
+          ]
+        },
+        "alpha": 0.23,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 16.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "yellow",
+      "green",
+      "termination",
+      "contact",
+      "housing"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a39df10ba5494543788eb4d6286e73379fc34c05bfe286934bb4476e5842da78",
+      "bytes": 255277
+    },
+    "preview.webp": {
+      "sha256": "c0171923a76b01afcd52390fce31dfe964a173a66d576be0245c4fd0a807eb2b",
+      "bytes": 6844
+    }
+  }
+}

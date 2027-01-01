@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_usb_b_through_hole_4_pin_right_angle_gold_4ucon_15765",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "4ucon_15765",
+    "represented_manufacturer": "4UCON",
+    "represented_mpn": "15765",
+    "model": {
+      "relative_path": "kicad_agents/display_model_4ucon_15765.py",
+      "sha256": "fd97b2fd200d4f09e45fc622d52153d002391898f819b465245487198c8647d2",
+      "source_url": "https://cdn.sparkfun.com/assets/b/4/6/e/d/USB_Female_Type_B_Connector.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        14.6,
+        16.4,
+        14.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "termination",
+        "ceramic",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_usb_b_through_hole_4_pin_right_angle_gold_4ucon_15765/datsheet.pdf",
+        "sha256": "4af05a8f0290a1194e6ce3c3b7058611777e93040dcad4570191e4a2a1624f58",
+        "document": "SparkFun PRT-00139 links 4UCON 15765 B1, file 020ML23804, 2022-12-23 p1. Product photos and PDF provenance in queue/601_1100/evidence/784.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_usb_b_through_hole_4_pin_right_angle_gold_4ucon_15765/working.yaml",
+        "rule": "The two SparkFun 00139 photographs show plain metal and white plastic. Pin numbers on the front view are drawing references only."
+      },
+      "appearance_status": "The two SparkFun 00139 photographs show plain metal and white plastic. Pin numbers on the front view are drawing references only."
+    },
+    "appearance_status": "4UCON p1 and SparkFun 00139-03 and -04. Nickel shell, white keyed tongue and gold contacts. Stamping details, internal springs and folds approximate.",
+    "disable_bump_for": [
+      "termination",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "34321de9c1ccb9fe54bad3c30be43e9b5dbe75af6cd5e7e9f73819b0a020ca7b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "5226249fc8bcc1f9a3c35e5e662f3575810b902b2be0aa43dce5b8e10c9f9b51",
+  "model": {
+    "relative_path": "kicad_agents/display_model_4ucon_15765.py",
+    "sha256": "fd97b2fd200d4f09e45fc622d52153d002391898f819b465245487198c8647d2",
+    "actual_bounds_mm": [
+      14.6,
+      16.4,
+      14.0
+    ],
+    "source_face_colours": {
+      "termination": 9,
+      "ceramic": 2,
+      "pin_indicator": 4
+    },
+    "triangle_count": 35916,
+    "source_header": "\"\"\"4UCON 15765 B1. Shield stakes at Y=0, socket opens toward -Y.\"\"\"\nPART = \"electronic_connector_usb_b_through_hole_4_pin_right_angle_gold_4ucon_15765\"\nPACKAGE = \"4ucon_15765\"\nBOUNDS = [14.60, 16.40, 14.]\nPAGE = 1\nMATERIALS = {\"termination\": (\"metal\", [.66, .66, .64], .28),\n             \"ceramic\": (\"plastic\", [.87, .84, .76], .31),\n             \"pin_indicator\": (\"metal\", [.87, .57, .17], .25)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h)\n\n    # Keyed entry with the two upper corners clipped, unlike a Type-A port.\n    aperture = [(-4.225, 1.7), (-4.225, 7.55), (-2.8, 8.98),\n                (2.8, 8.98), (4.225, 7.55), (4.225, 1.7)]\n    opening = (cq.Workplane(\"XZ\", origin=(0, .4, 0)).polyline(aperture)\n               .close().extrude(11).edges(\"|Y\").fillet(.34))\n    shell = box(0, -2.10, 5.425, 12.04, 16.4, 10.85).edges(\"|Y\").fillet(.42)\n    shell = shell.cut(opening).cut(box(0, 2.1, .1, 10.58, 7.8, 1.5))\n    shell = shell.cut(box(0, 1.8, 10.85, 12.2, .10, .14))\n    for side in (-1, 1):\n        shell = shell.cut(box(5.98*side, -.85, 5.36, .3, 13.8, .085))\n        for z in (2.18, 8.67):\n            shell = shell.cut(box(6*side, .15, z, .5, 1.44, 1.42).edges(\"|X\").fillet(.11))\n        # Bent spring stakes at the free, pre-insertion span.\n        leg = [(side*x, z) for x, z in [(5.77, .72), (6.02, .72), (6.02, .02),\n               (7.3, -1.64), (7.3, -2.05), (6.4, -3.15), (6.19, -2.98),\n               (7.02, -1.96), (7.02, -1.73), (5.77, -.10)]]\n        stake = cq.Workplane(\"XZ\", origin=(0, .68, 0)).polyline(leg).close().extrude(1.36)\n        yield \"termination\", stake.val()\n        yield \"termination\", box(4.12*side, -6.15, 5.35, .48, 7.90, 2.38).edges(\"|Z\").fillet(.21).val()\n    yield \"termination\", shell.edges(\"<Y\").fillet(.055).val()\n    yield \"ceramic\", box(0, 2.63, 4.71, 10.4, 5.80, 9.31).edges(\"|Y\").fillet(.36).val()\n    yield \"ceramic\", box(0, -4.75, 5.34, 5.25, 9.4, 2.97).edges().fillet(.21).val()\n    for x in (-1.25, 1.25):\n        for y, z in [(4.71, 6.94), (2.71, 3.74)]:\n            tail = box(x, y, -1.29, .60, .32, 3.62).faces(\"<Z\").edges().chamfer(.085)\n            yield \"termination\", tail.val()\n            finger = box(x, -4.98, z, .64, 8.92, .34).edges(\"|X\").fillet(.15)\n            yield \"pin_indicator\", finger.val()\n",
+    "generator_sha256": "fd97b2fd200d4f09e45fc622d52153d002391898f819b465245487198c8647d2",
+    "adapter_sha256": "15d228a9ceb4eda04674319df98fecf7c9eedd596ede2694363dd465f4d61af4"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "4af05a8f0290a1194e6ce3c3b7058611777e93040dcad4570191e4a2a1624f58"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.64,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 16.4,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "3ae5711e2c795f808269e004fbdb3fc382e42c12b37d7058ebbcced926527cbf",
+      "bytes": 239499
+    },
+    "preview.webp": {
+      "sha256": "fe6c62912ad529c50162861d68bc456a7d900855726b4eb0969688395c48cb8c",
+      "bytes": 5922
+    }
+  }
+}

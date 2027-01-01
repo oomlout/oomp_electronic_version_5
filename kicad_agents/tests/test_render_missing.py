@@ -12,10 +12,13 @@ class MissingRenders(unittest.TestCase):
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
-        self.root = Path(temp.name)
+        self.root = Path(temp.name) / "checkout"
+        self.work = Path(temp.name) / "external"
+        self.work.mkdir()
+        self.enterContext(patch.object(runner, "WORK", self.work))
         self.recipe = {"family": "ic", "model": {"relative_path": "test.step"}}
         self.key = "electronic_test"
-        self.output = self.root / runner.OUTPUT / self.key / runner.DISPLAY
+        self.output = runner.staged(self.key)
         self.add_part(self.key)
 
     def add_part(self, key):
@@ -24,7 +27,7 @@ class MissingRenders(unittest.TestCase):
         record.touch()
 
     def bundle(self, folder):
-        folder.mkdir(parents=True)
+        folder.mkdir(parents=True, exist_ok=True)
         for name in runner.ARTIFACTS:
             (folder / name).write_bytes(b"image")
         studio = {"part_id": self.key, "purpose": "display_only", "recipe": self.recipe,
@@ -70,7 +73,7 @@ class MissingRenders(unittest.TestCase):
         bad = dict(self.recipe, marking={"evidence": {"file": "record.md", "sha256": "stale"}})
         drawing = dict(self.recipe, model={"relative_path": "kicad_agents/display_model_unknown.py"})
         recipes = {"missing": drawing, "bad": bad, "ok": self.recipe}
-        groups = {"pending": ["missing", "ok"], "refresh": ["bad"], "pinout": []}
+        groups = {"pending": ["missing", "ok"], "refresh": ["bad"], "pinout": [], "ready": []}
         (self.root / "record.md").write_text("changed")
         with patch.object(runner, "ROOT", self.root):
             review = runner.filter_jobs(groups, recipes)
@@ -80,12 +83,12 @@ class MissingRenders(unittest.TestCase):
         self.assertIn("Source hash mismatch", review["bad"])
         self.assertIn("no registered renderer", review["missing"])
 
-    def test_skips_completed_detects_damage_stale_and_protects_published(self):
+    def test_ready_bundle_detects_damage_stale_and_protects_published(self):
         def status(recipe):
             return next(name for name, ids in runner.discover(self.root, {self.key: recipe}).items() if ids)
 
         self.bundle(self.output)
-        self.assertEqual(status(self.recipe), "complete")
+        self.assertEqual(status(self.recipe), "ready")
         self.assertEqual(status({"family": "changed"}), "refresh")
         (self.output / "mat.png").write_bytes(b"bad")
         self.assertEqual(status(self.recipe), "refresh")
@@ -161,23 +164,92 @@ class MissingRenders(unittest.TestCase):
         recipes = self.root / runner.RECIPES
         recipes.parent.mkdir(parents=True)
         recipes.write_text(json.dumps({self.key: self.recipe}))
-        work = self.root / "external"
-        with (patch.object(runner, "ROOT", self.root), patch.object(runner, "WORK", work),
-              patch.object(runner, "environment", return_value=work / "python.exe"),
+        with (patch.object(runner, "ROOT", self.root),
+              patch.object(runner, "environment", return_value=self.work / "python.exe"),
               patch.dict(runner.os.environ, COMSPEC="cmd.exe"),
               patch.object(runner.subprocess, "call", return_value=0) as start):
-            args = runner.argparse.Namespace(limit=None, preflight=False, dry_run=True)
+            args = runner.argparse.Namespace(limit=None, preflight=False, dry_run=True, publish_ready=False)
             runner.launch(args)
             start.assert_not_called()
             args.dry_run = False
             runner.launch(args)
             start.assert_called_once()
             run = start.call_args.kwargs["cwd"]
-            self.assertEqual(run.parent, work)
+            self.assertEqual(run.parent, self.work)
             self.assertEqual(runner.read(run / "queue.json"), [self.key])
             self.assertEqual(start.call_args.args[0][-1], "run_queue.bat")
             self.assertIn("--worker", (run / "run_queue.bat").read_text())
             self.assertFalse(self.output.exists())
+
+    def test_ready_moves_to_parts_without_blender_and_rerun_skips(self):
+        recipes = self.root / runner.RECIPES
+        recipes.parent.mkdir(parents=True)
+        recipes.write_text(json.dumps({self.key: self.recipe}))
+        self.bundle(self.output)
+        target = self.root / "parts" / self.key / runner.DISPLAY
+        with patch.object(runner, "ROOT", self.root), patch.object(runner, "environment") as setup:
+            with patch.object(runner, "check_inputs"):
+                self.assertEqual(runner.process(self.work, self.key, self.recipe, True, None), "ready")
+            self.assertFalse(target.exists())
+            args = runner.argparse.Namespace(limit=None, preflight=False, dry_run=False, publish_ready=True)
+            self.assertEqual(runner.launch(args), 0)
+            setup.assert_not_called()
+            self.assertTrue(runner.complete(target, self.key, self.recipe))
+            self.assertFalse(self.output.exists())
+            self.assertFalse((self.root / "queue").exists())
+            self.assertEqual(runner.process(self.work, self.key, self.recipe, False, None), "skipped")
+
+    def test_render_stays_external_until_success_and_can_retry_publication(self):
+        recipes = self.root / runner.RECIPES
+        recipes.parent.mkdir(parents=True)
+        recipes.write_text(json.dumps({self.key: self.recipe}))
+        target = self.root / "parts" / self.key / runner.DISPLAY
+        target.mkdir(parents=True)
+        notes = target / "keep.txt"
+        notes.touch()
+
+        def render(command, **kwargs):
+            self.assertFalse((target / "render.png").exists())
+            folder = Path(command[-1])
+            self.assertTrue(folder.is_relative_to(self.work))
+            if command[-2] == "--output":
+                self.bundle(folder)
+
+        with (patch.object(runner, "ROOT", self.root), patch.object(runner, "check_inputs", return_value=None),
+              patch.object(runner.subprocess, "run", side_effect=render) as run):
+            with self.assertRaisesRegex(ValueError, "other files"):
+                runner.process(self.work, self.key, self.recipe, False, None)
+            self.assertTrue(notes.exists())
+            self.assertTrue(runner.complete(self.output, self.key, self.recipe))
+            notes.unlink()
+            self.assertEqual(runner.process(self.work, self.key, self.recipe, False, None), "published")
+            self.assertEqual(run.call_count, 2)
+            self.assertTrue(runner.complete(target, self.key, self.recipe))
+
+    def test_corrupt_staging_preserves_published_and_queued_files(self):
+        target = self.root / "parts" / self.key / runner.DISPLAY
+        self.bundle(target)
+        self.bundle(self.output)
+        (self.output / "render.png").write_bytes(b"unfinished")
+        with patch.object(runner, "ROOT", self.root), self.assertRaisesRegex(ValueError, "incomplete"):
+            runner.publish(self.work, self.key, self.recipe)
+        self.assertTrue(runner.complete(target, self.key, self.recipe))
+        self.assertTrue(self.output.exists())
+
+    def test_refresh_backs_up_only_display_render_and_keeps_siblings(self):
+        self.recipe["package"] = "bga_144"
+        target = self.root / "parts" / self.key / runner.DISPLAY
+        self.bundle(target)
+        sibling = target.parent / "keep.txt"
+        sibling.write_text("other output")
+        (target / "mat.png").write_bytes(b"old")
+        self.bundle(self.output)
+        with patch.object(runner, "ROOT", self.root):
+            self.assertEqual(runner.publish(self.work, self.key, self.recipe), "published")
+        self.assertEqual((self.work / "previous" / self.key / "mat.png").read_bytes(), b"old")
+        self.assertEqual(sibling.read_text(), "other output")
+        self.assertTrue(runner.complete(target, self.key, self.recipe))
+        self.assertFalse(self.output.parents[1].exists())
 
     def test_checkout_on_another_drive_keeps_previous_outputs_in_run_folder(self):
         staged, backup = self.root / "stage", self.root / "previous"
@@ -186,6 +258,7 @@ class MissingRenders(unittest.TestCase):
         (self.output / "mat.png").write_bytes(b"prior")
         with patch.object(runner, "same_volume", return_value=False):
             runner.install(staged, self.output, backup)
+        self.assertFalse(staged.exists())
         self.assertEqual((backup / "mat.png").read_bytes(), b"prior")
         self.assertTrue(runner.complete(self.output, self.key, self.recipe))
         self.assertEqual(list(self.output.parent.iterdir()), [self.output])

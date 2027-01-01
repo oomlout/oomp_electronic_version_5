@@ -53,7 +53,7 @@
       "thumbnail_pixels": 480
     }
   },
-  "input_fingerprint": "5f56083eef722eff7568ae8bf2529af9706896f0a6fb94e160e341d7e7e7ad25",
+  "input_fingerprint": "93411781dee010a97492a7d80b1f5a7f2946769dced522a4b42b4803153ee6a5",
   "runtime": {
     "cadquery": "2.8.0",
     "cadquery-ocp": "7.9.3.1.1",
@@ -80,7 +80,7 @@
     "triangle_count": 25824,
     "source_header": "\"\"\"Johanson 2500AT44M0400 layout 1, feed on left.\"\"\"\nPART = \"electronic_antenna_chip_8_mm_x_1_mm_2_4_ghz_johanson_technology_2500at44m0400e\"\nPACKAGE = \"2500at44m0400e\"\nBOUNDS = [8, 1, 1]\nPAGE = 1\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.82, .79, .72], .34),\n    \"termination\": (\"metal\", [.68, .67, .64], .29),\n    \"feed_band\": (\"plastic\", [.24, .056, .019], .45),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, 0, z)).box(w, d, h, centered=(True, True, False))\n\n    body = box(0, .024, 7.94, .96, .952).edges().fillet(.034)\n    for sign in (-1, 1):\n        end = box(sign*3.75, 0, .50, 1, 1).edges().fillet(.036)\n        body = body.cut(end)\n        yield \"termination\", end.val()\n    band = box(-2.99, .972, 1, .90, .009).edges(\"|Z\").fillet(.012)\n    yield \"ceramic\", body.cut(band).val()\n    yield \"feed_band\", band.val()\n",
     "generator_sha256": "8dc7d2124de6619f37d12ebd779a9847b3a6ec7b1f576bbc2e9ebcf2bbfd8199",
-    "adapter_sha256": "11b79594fd814f4b827fd76749ce94be9ed264a1afeddfbf36466b968cf61382"
+    "adapter_sha256": "fa9dea96ed2da1b2c48b6cc1d77011bd82659551116bdc3f4a5b363eecd729ea"
   },
   "marking": {
     "text": "",
@@ -173,8 +173,8 @@
     ]
   },
   "render": {
-    "variant": "scalar_rgb",
-    "seconds": 181.47,
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.03,
     "samples": 256,
     "pixels": 1400,
     "materials": {
@@ -283,12 +283,12 @@
   "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
   "artifacts": {
     "render.png": {
-      "sha256": "a528cb52af0cf518eb4cbcc57b0ebdd1c490f7b10178ef682971000c108546ec",
-      "bytes": 84101
+      "sha256": "522d002574619010ebfc269bf6a9f3ac66a61255137b19809460cf16c05399e9",
+      "bytes": 83843
     },
     "preview.webp": {
-      "sha256": "efd161916fd6a3b66b5ce1434c9455ed8bfd5a5ebc8557f6b7d5b783645230d6",
-      "bytes": 2730
+      "sha256": "1827a44b30fcc34ba65ec82c4b8c078004374769bdb70985823942dcb4ad6413",
+      "bytes": 2780
     }
   }
 }

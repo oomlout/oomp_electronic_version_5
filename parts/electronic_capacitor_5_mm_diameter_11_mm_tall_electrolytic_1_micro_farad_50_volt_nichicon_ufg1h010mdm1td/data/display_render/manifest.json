@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_capacitor_5_mm_diameter_11_mm_tall_electrolytic_1_micro_farad_50_volt_nichicon_ufg1h010mdm1td",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "capacitor",
+    "package": "ufg1h010mdm1td",
+    "represented_manufacturer": "Nichicon",
+    "represented_mpn": "UFG1H010MDM1TD",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ufg1h010mdm1td.py",
+      "sha256": "4ad771fb213fa55a7143ecce2714603de61fa4fd8256a4a1cda5b91785931ba9",
+      "source_url": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ufg.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.0,
+        5.0,
+        13.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "legend",
+        "seal"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_capacitor_5_mm_diameter_11_mm_tall_electrolytic_1_micro_farad_50_volt_nichicon_ufg1h010mdm1td/datsheet.pdf",
+        "sha256": "7c00fcdc686c29351dac615d94cd126ca551abebf48dcc085ecf3728835ca832",
+        "document": "Nichicon CAT.8100L UFG pp. 1, 3. UFG1H010MDM base marked for discontinuation. Exact taped order obsolete per DigiKey 4317473. See queue/601_1100/evidence/757/ for parts list and listing.",
+        "page": 3,
+        "source_record": "config/zcode_part_details/electronic_capacitor_5_mm_diameter_11_mm_tall_electrolytic_1_micro_farad_50_volt_nichicon_ufg1h010mdm1td/working.yaml",
+        "rule": "Black on gold per p. 1. Series photo confirms dark polarity stripe and Fine Gold script. Side rating derived from p. 3, approximate typography. Omit variable production text."
+      },
+      "appearance_status": "Black on gold per p. 1. Series photo confirms dark polarity stripe and Fine Gold script. Side rating derived from p. 3, approximate typography. Omit variable production text."
+    },
+    "appearance_status": "Illustrative gold sleeve and black side legend. Use distributor pitch and 2 mm trimmed leads. No assertion about tape kink.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "legend",
+      "seal"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d1b1dfab2673283ec2a319f641b3b2de885629cc0a18451c546fb776fa5d89c8",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c22bb39ee7e618ab7d4e9e75439def798481a7660226e5583f7acd11937b6f5e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ufg1h010mdm1td.py",
+    "sha256": "4ad771fb213fa55a7143ecce2714603de61fa4fd8256a4a1cda5b91785931ba9",
+    "actual_bounds_mm": [
+      5.000000000000001,
+      5.000000000000001,
+      13.0
+    ],
+    "source_face_colours": {
+      "termination": 3,
+      "seal": 1,
+      "coating": 4,
+      "legend": 8
+    },
+    "triangle_count": 39177,
+    "source_header": "\"\"\"Nichicon UFG 5 mm envelope with illustrative side ratings and clipped leads.\"\"\"\nPART = \"electronic_capacitor_5_mm_diameter_11_mm_tall_electrolytic_1_micro_farad_50_volt_nichicon_ufg1h010mdm1td\"\nPACKAGE = \"ufg1h010mdm1td\"\nBOUNDS = [5., 5., 13.]\nPAGE = 3\nMATERIALS = {\"coating\": (\"metal\", [.84, .55, .16], .32),\n             \"termination\": (\"metal\", [.60, .59, .55], .33),\n             \"legend\": (\"plastic\", [.016, .012, .009], .46),\n             \"seal\": (\"plastic\", [.026, .026, .025], .5)}\n\n\ndef solids():\n    import cadquery as cq\n\n    for x in (-1.25, 1.25):\n        yield \"termination\", cq.Workplane(\"XY\", origin=(x, 0, 0)).circle(.3).extrude(2.08).val()\n    yield \"seal\", cq.Workplane(\"XY\", origin=(0, 0, 2)).circle(2.07).extrude(.2).val()\n    yield \"termination\", cq.Workplane(\"XY\", origin=(0, 0, 12.62)).circle(2.07).extrude(.28).val()\n    profile = (cq.Workplane(\"XZ\").moveTo(2.07, 2).lineTo(2.24, 2)\n               .threePointArc((2.42384776, 2.07615224), (2.5, 2.26)).lineTo(2.5, 3.25)\n               .threePointArc((2.28, 3.65), (2.5, 4.05)).lineTo(2.5, 12.7)\n               .threePointArc((2.41213203, 12.91213203), (2.2, 13))\n               .lineTo(2.07, 13).close().revolve())\n    stripe = (cq.Workplane(\"XY\").polyline([(0, 0), (5, -1.6), (5, 1.6)])\n              .close().extrude(16))\n    for z in (5.6, 8.5, 11.4):\n        dash = cq.Workplane(\"XY\").box(2, .36, 1.65).translate((2.5, 0, z))\n        stripe = stripe.cut(dash)\n    # Split at all four extrema to preserve the diameter after meshing.\n    for role, shape in [(\"coating\", profile.cut(stripe)), (\"legend\", profile.intersect(stripe))]:\n        for u in ((1, -1) if role == \"coating\" else (1,)):\n            for v in (1, -1):\n                corner = cq.Workplane(\"XY\").box(6, 6, 17).translate((u * 3, v * 3, 8))\n                yield role, shape.intersect(corner).val()\n    # Project the lettering onto the cylinder by intersecting a thin outer layer.\n    shell = cq.Workplane(\"XY\").circle(2.5).circle(2.47).extrude(15)\n    plane = cq.Plane(origin=(0, -2.2, 8.35), xDir=(0, 0, 1), normal=(0, -1, 0))\n    word = cq.Workplane(plane).text(\"1\u00b5F 50V\", 1.12, .4, font=\"Arial\", combine=False)\n    for char in word.val().Solids():\n        glyph = shell.intersect(char).val().translate((0, -.006, 0))\n        yield \"legend\", glyph.rotate((0, 0, 0), (0, 0, 1), 22)\n",
+    "generator_sha256": "4ad771fb213fa55a7143ecce2714603de61fa4fd8256a4a1cda5b91785931ba9",
+    "adapter_sha256": "fdb5f9b6fd676894b742ac236f51eaa2c50542fa505b1bc4521d3e3bce775580"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "7c00fcdc686c29351dac615d94cd126ca551abebf48dcc085ecf3728835ca832"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.27,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.016,
+            0.012,
+            0.009
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      },
+      "seal": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.026,
+            0.026,
+            0.025
+          ]
+        },
+        "alpha": 0.5,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 13.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "seal",
+      "coating",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "eba8fb688a0b906241450986b6d107194a799dbf38280061f2f34517130907cf",
+      "bytes": 157523
+    },
+    "preview.webp": {
+      "sha256": "4b17ed7540d7666060b67e55dbcd89648c5f5754dbce8778439104662b50cffe",
+      "bytes": 5540
+    }
+  }
+}

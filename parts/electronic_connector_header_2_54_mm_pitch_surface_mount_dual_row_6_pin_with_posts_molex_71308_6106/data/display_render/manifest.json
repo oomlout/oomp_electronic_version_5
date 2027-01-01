@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "molex_71308_short_peg",
+    "represented_manufacturer": "Molex",
+    "represented_mpn": "71308-6106",
+    "model": {
+      "relative_path": "kicad_agents/display_model_molex_71308_6106.py",
+      "sha256": "f372f7088b551c4cf25a2439d262f323dacc253560ff4b00e8548a4cbce6371a",
+      "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/713/71308/713086106_sd.pdf?inline",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.62,
+        7.0,
+        11.06
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106/datsheet.pdf",
+        "sha256": "99fdebbdf2a9cf5de63d230ddbd341c06adbf08c4a3d0fdfa58b8173eba2022b",
+        "document": "Molex 713080000-SD A13 pp. 1, 2 and 8. Six circuits, finish 124, tube without cap. DigiKey family image is illustrative only. Alternative to historic 4UCON 15881, pending fit and BOM review.",
+        "page": 8,
+        "source_record": "config/zcode_part_details/electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106/working.yaml",
+        "rule": "No verified fixed legend. DigiKey image shows a different population, use only as a finish and moulding guide."
+      },
+      "appearance_status": "No verified fixed legend. DigiKey image shows a different population, use only as a finish and moulding guide."
+    },
+    "appearance_status": "Sheet 1 and six-position diagram on sheet 2. Pin section, bevels, post diameter, bends and breakaway grooves illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "379206171161d250a0dc2ab1a61dd04957d7b2f6bc1a9ba1d37b042d141a3f4b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "2c70af3729248c5bf0e95a54284785dd098532717145e88131b79d4b0215f08f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_molex_71308_6106.py",
+    "sha256": "f372f7088b551c4cf25a2439d262f323dacc253560ff4b00e8548a4cbce6371a",
+    "actual_bounds_mm": [
+      7.62,
+      7.0,
+      11.06
+    ],
+    "source_face_colours": {
+      "coating": 8,
+      "termination": 12
+    },
+    "triangle_count": 14500,
+    "source_header": "\"\"\"Molex 713080000-SD A13 sheets 1, 2 and 8. Board surface is Z=0.\"\"\"\nPART = \"electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_with_posts_molex_71308_6106\"\nPACKAGE = \"molex_71308_short_peg\"\nBOUNDS = [7.62, 7.0, 11.06]\nPAGE = 8\nMATERIALS = {\"coating\": (\"plastic\", [.016, .017, .020], .42),\n             \"termination\": (\"metal\", [.71, .69, .65], .26)}\n\n\ndef solids():\n    import cadquery as cq\n    for x in (-2.54, 0, 2.54):\n        for side in (-1, 1):\n            y = 1.27 * side\n            block = (cq.Workplane(\"XY\", origin=(x, y, 1.26))\n                     .box(2.54, 2.54, 2.30, centered=(True, True, False))\n                     .edges(\"|Z\").chamfer(.42).edges(\">Z\").fillet(.045))\n            yield \"coating\", block.faces(\">Z\").workplane().rect(.64, .64).cutThruAll().val()\n            post = (cq.Workplane(\"XY\", origin=(x, y, 1.26))\n                    .box(.64, .64, 8.40, centered=(True, True, False))\n                    .edges(\">Z\").chamfer(.24).edges(\"|Z\").fillet(.026))\n            yield \"termination\", post.val()\n            lead = [(side*a, z) for a, z in [\n                (.95, 1.26), (.95, .78), (1.73, 0), (3.32, 0), (3.50, .18),\n                (3.50, .46), (3.32, .64), (1.98, .64), (1.59, 1.03), (1.59, 1.26)]]\n            yield \"termination\", (cq.Workplane(\"YZ\", origin=(x-.32, 0, 0))\n                                  .polyline(lead).close().extrude(.64)\n                                  .edges(\"|X\").fillet(.08).val())\n    for x in (-1.27, 1.27):\n        peg = (cq.Workplane(\"XY\", origin=(x, 0, -1.40))\n               .circle(.73).extrude(2.70).edges(\"<Z\").chamfer(.31))\n        yield \"coating\", peg.val()\n",
+    "generator_sha256": "f372f7088b551c4cf25a2439d262f323dacc253560ff4b00e8548a4cbce6371a",
+    "adapter_sha256": "546eea5223bd0b4151f76ff10d3ba25e3be0cc841c93a10f891e974d8ab3dc4a"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "99fdebbdf2a9cf5de63d230ddbd341c06adbf08c4a3d0fdfa58b8173eba2022b"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.7,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 11.06,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a039c45a320fa95182c5b83aa4f5c691e5b73180f04642d9a9188089aec0d332",
+      "bytes": 195688
+    },
+    "preview.webp": {
+      "sha256": "b9f44fc71c160f6097c16018b929a740e2327e1629bd081bb2f4d62426a609d7",
+      "bytes": 5380
+    }
+  }
+}

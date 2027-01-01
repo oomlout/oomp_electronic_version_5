@@ -49,7 +49,7 @@
       "thumbnail_pixels": 480
     }
   },
-  "input_fingerprint": "38e3181aa1c02d051d6c1b8b6f1c06520fab498dfec5f0cd3ef0e00c66118086",
+  "input_fingerprint": "1a3dbe9a7a1626195aab6871839117f6d9de2b5b117a4f00a361c61e5f19689b",
   "runtime": {
     "cadquery": "2.8.0",
     "cadquery-ocp": "7.9.3.1.1",
@@ -74,7 +74,7 @@
     "triangle_count": 2620,
     "source_header": "\"\"\"SparkFun PRT-11892. BAT-BLH-001 sheet metal outline and photo 2, empty.\"\"\"\nPART = \"electronic_battery_holder_cr2032_surface_mount_4_leg_sparkfun_prt_11892\"\nPACKAGE = \"bat_blh_001\"\nBOUNDS = [22.9, 15.3, 4.2]\nPAGE = 1\nMATERIALS = {\"termination\": (\"metal\", [.66, .64, .60], .29)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w,d,h,centered=(True,True,False))\n\n    # 0.25 mm sheet. Two round reliefs free the spring tongues.\n    roof = (cq.Workplane(\"XY\", origin=(0,0,3.95)).moveTo(-7.5,7.65)\n            .lineTo(7.5,7.65).lineTo(10.55,4.95).lineTo(10.55,-4.25)\n            .lineTo(5.55,-7.65).threePointArc((0,-6.05),(-5.55,-7.65))\n            .lineTo(-10.55,-4.25).lineTo(-10.55,4.95).close().extrude(.25))\n    for x in (-5.55,5.55):\n        hole = cq.Workplane(\"XY\", origin=(x,2.85,3.9)).circle(3.10).extrude(.4)\n        roof = roof.cut(hole).cut(box(x,-1.1,3.9,3.42,8.6,.4))\n    yield \"termination\", roof.val()\n    for s in (-1,1):\n        x = s*5.55\n        strip = (cq.Workplane(\"XY\",origin=(x,-5.4,3.95)).moveTo(-1.60,0)\n                 .lineTo(1.60,0).lineTo(1.60,8.1).threePointArc((0,9.70),(-1.60,8.1))\n                 .close().extrude(.25).rotate((0,-5.4,3.95),(1,-5.4,3.95),-6.5))\n        yield \"termination\", strip.val()\n        yield \"termination\", box(s*10.425,.35,.75,.25,9.20,3.20).val()\n        for y in (-1.55,1.55):\n            leg = box(s*10.425,y,0,.25,2.,.75)\n            foot = box(s*11.,y,0,.90,2.,.25)\n            yield \"termination\", leg.union(foot).edges(\"|Y and <Z\").fillet(.09).val()\n",
     "generator_sha256": "4d5dbd3ea1099048951f9228863e1d23ba7129a6f3bb957374b78b6f7aae3a80",
-    "adapter_sha256": "83f4f8b8498680ea0412e36279ba235983360ee03938d019e7f4ec77083adcec"
+    "adapter_sha256": "afe187f154ec14894957dfc626365d9cf4167791924a5545e6efe989e077a8e4"
   },
   "marking": {
     "text": "",
@@ -167,8 +167,8 @@
     ]
   },
   "render": {
-    "variant": "scalar_rgb",
-    "seconds": 171.43,
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.38,
     "samples": 256,
     "pixels": 1400,
     "materials": {
@@ -262,12 +262,12 @@
   "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
   "artifacts": {
     "render.png": {
-      "sha256": "e638d9f8019195c8408c784bad21fa3ed02231db35f67e75ebbd034557d7c6df",
-      "bytes": 119111
+      "sha256": "54abc79ada9c99476b73bb0014760f9b73cfba34fc2bafde652278a4a9379d96",
+      "bytes": 119321
     },
     "preview.webp": {
-      "sha256": "4736c894c68e71c5eb1e777292bde0e20c5412b89ae2e49291adaf04be257908",
-      "bytes": 3524
+      "sha256": "49f4ac1e608fd2445f0de8bfa0c4360ea54c0be60198a6af78c89ce417968246",
+      "bytes": 3542
     }
   }
 }

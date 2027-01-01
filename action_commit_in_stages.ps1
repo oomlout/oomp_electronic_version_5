@@ -1,6 +1,6 @@
 
 param(
-    [ValidateRange(1, 100000)][int]$BatchSize = 5000,
+    [ValidateRange(1, 100000)][int]$BatchSize = 2500,
     [string]$Remote = "origin",
     [string]$PathsFile = "",
     [string]$ExpectedBranch = ""

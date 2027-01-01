@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_card_edge_1_27_mm_pitch_through_hole_right_angle_80_pin_micro_bit_valcon_vec_127_080_r",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "vec_127_080_r",
+    "represented_manufacturer": "Valcon",
+    "represented_mpn": "VEC-127-080-R",
+    "model": {
+      "relative_path": "kicad_agents/display_model_valcon_vec_127_080_r.py",
+      "sha256": "d4de5b0434b7dd3b615e4e99f749c869b7effe425afe1e94fb17904bf2fe20b6",
+      "source_url": "https://cdn.sparkfun.com/assets/8/8/e/9/b/DS-17252-microbit_Edge_Connector_-_PTH__Right_Angle_80-pin.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        56.9,
+        21.37,
+        11.68
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_card_edge_1_27_mm_pitch_through_hole_right_angle_80_pin_micro_bit_valcon_vec_127_080_r/datsheet.pdf",
+        "sha256": "2085b499ddec89eadf68dec4c02bda77ceaeae15bfa3514d96194c045f5ac3d2",
+        "document": "Valcon drawing, 80 circuit row, supplied with SparkFun PRT-17252. Exact Toby VEC-127-080-R listing and SparkFun image in queue/601_1100/evidence/644/. The drawing identifies Valcon and geometry but omits the sales code. SparkFun breakout package names VEC-127-080-R.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_card_edge_1_27_mm_pitch_through_hole_right_angle_80_pin_micro_bit_valcon_vec_127_080_r/working.yaml",
+        "rule": "Drawing and PRT-17252 photo show a triangle at left viewed into slot. Moulded index only. No verified literal legend."
+      },
+      "appearance_status": "Drawing and PRT-17252 photo show a triangle at left viewed into slot. Moulded index only. No verified literal legend."
+    },
+    "appearance_status": "Valcon 80-way drawing and SparkFun photo. Black body, 11.43 side relief depth, staggered tin tails and gold mating springs. Base thickness, stamping, index and contact bends approximate.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "6b4d1d1b827f94777be7c5cfce9e3b99950ebb107450434bbb60935750cecdd8",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "4ff95ca03ea2017eddcb523e18ee3732a2b797d64dd3425b4cb5b00d8d75f242",
+  "model": {
+    "relative_path": "kicad_agents/display_model_valcon_vec_127_080_r.py",
+    "sha256": "d4de5b0434b7dd3b615e4e99f749c869b7effe425afe1e94fb17904bf2fe20b6",
+    "actual_bounds_mm": [
+      56.9,
+      21.37,
+      11.68
+    ],
+    "source_face_colours": {
+      "ceramic": 2,
+      "termination": 80,
+      "pin_indicator": 80
+    },
+    "triangle_count": 6196,
+    "source_header": "\"\"\"Valcon 80-way VEC. Slot faces -Y, PCB at Z=0, A1 at left rear.\"\"\"\nPART = \"electronic_connector_card_edge_1_27_mm_pitch_through_hole_right_angle_80_pin_micro_bit_valcon_vec_127_080_r\"\nPACKAGE = \"vec_127_080_r\"\nPAGE = 1\nBOUNDS = [56.9, 21.37, 11.68]\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.015, .016, .019], .43),\n    \"termination\": (\"metal\", [.65, .64, .60], .32),\n    \"pin_indicator\": (\"metal\", [.81, .51, .16], .29),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\").box(w, d, h).translate((x, y, z))\n\n    # 14 mm front housing and rear comb. Sight openings above and below slot.\n    face = -10.685\n    body = box(0, face+7, 4.44, 56.9, 14., 8.88).edges(\"|Y\").fillet(.35)\n    body = body.cut(box(0, face+5.61, 4.44, 52.07, 11.64, 1.90))\n    xs = [(i-19.5)*1.27 for i in range(40)]\n    vents = (cq.Workplane(\"XZ\", origin=(0, face+11.5, 0))\n             .pushPoints([(x, z) for x in xs for z in (1.53, 7.35)])\n             .rect(.82, 1.80).extrude(11.6, combine=False))\n    body = body.cut(vents)\n    index = (cq.Workplane(\"XZ\", origin=(0, face+.16, 0))\n             .polyline([(-27.9, 7.35), (-26.45, 6.53), (-26.45, 8.17)])\n             .close().extrude(.25))\n    yield \"ceramic\", body.cut(index).val()\n    yield \"ceramic\", box(0, 7., .89, 56.9, 7.37, 1.78).edges(\"|Z\").fillet(.16).val()\n    for i, x in enumerate(xs):\n        for row, sign in enumerate((1, -1)):\n            y = 9.615 - (2*row+i%2)*1.9\n            z = 4.44 + sign*2.55\n            tail = [(3.315, z+.15), (y-.18, z+.15), (y+.15, z-.18),\n                    (y+.15, -2.8), (y-.15, -2.8), (y-.15, z-.35),\n                    (y-.35, z-.15), (3.315, z-.15)]\n            yield \"termination\", (cq.Workplane(\"YZ\", origin=(x-.275, 0, 0))\n                                  .polyline(tail).close().extrude(.55).val())\n            blade = [(face+d, 4.44+sign*h) for d, h in [\n                (.8, 1.35), (3.5, .30), (7.9, 1.7), (8., 1.98),\n                (3.5, .56), (.8, 1.62)]]\n            yield \"pin_indicator\", (cq.Workplane(\"YZ\", origin=(x-.275, 0, 0))\n                                    .polyline(blade).close().extrude(.55).val())\n",
+    "generator_sha256": "d4de5b0434b7dd3b615e4e99f749c869b7effe425afe1e94fb17904bf2fe20b6",
+    "adapter_sha256": "2744db77df979fe60423b4356b8f2e814719a8f2f7e6078df12c0811c99b0219"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "2085b499ddec89eadf68dec4c02bda77ceaeae15bfa3514d96194c045f5ac3d2"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.79,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 56.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "0ef33d371c2f5c5a040bfb68e0ec67834db2e22fac53be28f716a2e91912dace",
+      "bytes": 233573
+    },
+    "preview.webp": {
+      "sha256": "221a3a37ec3ef1cd6b2103a58d73dda11e36aed6e21c68aa7bf3cb0257d7410a",
+      "bytes": 6932
+    }
+  }
+}

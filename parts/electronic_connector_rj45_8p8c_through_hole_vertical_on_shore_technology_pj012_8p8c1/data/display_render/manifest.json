@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_rj45_8p8c_through_hole_vertical_on_shore_technology_pj012_8p8c1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "pj012_8p8c1",
+    "represented_manufacturer": "On Shore Technology",
+    "represented_mpn": "PJ012-8P8C1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_pj012_8p8c1.py",
+      "sha256": "a889e0e93df3fbbd7464f9f4fa755e1dd6f041a4ec0c6f72cb7b31b83e49a446",
+      "source_url": "https://www.on-shore.com/wp-content/uploads/PJ012-8P8CX.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        15.5,
+        16.5,
+        20.28
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_rj45_8p8c_through_hole_vertical_on_shore_technology_pj012_8p8c1/datsheet.pdf",
+        "sha256": "1f3e6a5e18aa3baee72151412071a44ad3d4de8480ceb089afade114bd38e527",
+        "document": "On Shore Technology PJ012-8P8CX Rev A p. 1. Suffix 1 for 6 microinch gold. Unshielded direct contacts without LEDs.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_rj45_8p8c_through_hole_vertical_on_shore_technology_pj012_8p8c1/working.yaml",
+        "rule": "Drawing numbers 1 and 8 treated as annotations. No fixed housing legend verified."
+      },
+      "appearance_status": "Drawing numbers 1 and 8 treated as annotations. No fixed housing legend verified."
+    },
+    "appearance_status": "P. 1 black PBT with split pegs and gold contact springs. Cavity, wire bends and bottom relief approximate.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "2661f8786a85ccea427aeafa663d1bb2dbb43ae133563401cb9397eddd539ef4",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "7fd1fc9fe6164ac682368b6d9e3433b9844046fbeebb465566893ff05586777a",
+  "model": {
+    "relative_path": "kicad_agents/display_model_pj012_8p8c1.py",
+    "sha256": "a889e0e93df3fbbd7464f9f4fa755e1dd6f041a4ec0c6f72cb7b31b83e49a446",
+    "actual_bounds_mm": [
+      15.5,
+      16.5,
+      20.279999999999998
+    ],
+    "source_face_colours": {
+      "termination": 8,
+      "pin_indicator": 8,
+      "ceramic": 3
+    },
+    "triangle_count": 81808,
+    "source_header": "\"\"\"On Shore PJ012-8P8C1, open face +Z, latch toward +Y, p. 1.\"\"\"\nPART = \"electronic_connector_rj45_8p8c_through_hole_vertical_on_shore_technology_pj012_8p8c1\"\nPACKAGE = \"pj012_8p8c1\"\nBOUNDS = [15.50, 16.50, 20.28]\nPAGE = 1\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.011, .012, .014], .35),\n    \"termination\": (\"metal\", [.68, .53, .28], .34),\n    \"pin_indicator\": (\"metal\", [.81, .52, .16], .20),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    shell = box(0, -1.75, 0, 15.50, 16.50, 16.38).edges(\"|Z\").fillet(.12)\n    shell = shell.cut(box(0, -2.18, 2.51, 12.08, 8.82, 14.1))\n    shell = shell.cut(box(0, 2.86, 2.51, 6.6, 1.82, 14.1))\n    shell = shell.cut(box(0, 4.46, 2.51, 4.34, 3.13, 14.1))\n    for i in range(8):\n        x = (3.5 - i)*1.016\n        shell = shell.cut(box(x, -7.35, 2., .66, 3.63, 14.55))\n        lead = cq.Workplane(\"XY\").center((3.5-i)*1.27, -8.89 if i%2 else -6.35)\n        yield \"termination\", lead.circle(.225).extrude(-3.25).edges(\"<Z\").fillet(.045).val()\n        wire = cq.Solid.makeCylinder(.225, 11.8, (x, -3.27, 3.45), (0, -3.55, 11.25))\n        crown = cq.Workplane(\"YZ\", origin=(x, -7.55, 14.52)).circle(.75).circle(.30).extrude(.225, both=True)\n        crown = crown.intersect(box(x, -7.55, 14.51, 1., 2., .91))\n        yield \"pin_indicator\", crown.union(wire).val()\n    yield \"ceramic\", shell.val()\n    for sign in (-1, 1):\n        x = sign*5.715\n        post = cq.Workplane(\"XY\").center(x, 0)\n        peg = post.circle(1.55).extrude(-1.65).union(post.circle(1.31).extrude(-3.90))\n        barb = cq.Solid.makeCone(1.30, 1.70, 1.24, (x, 0, -3.90))\n        peg = peg.union(barb).cut(box(x, 0, -3.93, 4., .68, 3.32))\n        yield \"ceramic\", peg.val()\n",
+    "generator_sha256": "a889e0e93df3fbbd7464f9f4fa755e1dd6f041a4ec0c6f72cb7b31b83e49a446",
+    "adapter_sha256": "aa4142d2751158289daaf170664316787e96f0b02a1063b735b2d7b8b838359e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "1f3e6a5e18aa3baee72151412071a44ad3d4de8480ceb089afade114bd38e527"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.74,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 20.279999999999998,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "pin_indicator",
+      "ceramic"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "674559d0ab8f94ecf0ed1357654d38b697d18730a828ab5bcef95b5506cc7484",
+      "bytes": 204269
+    },
+    "preview.webp": {
+      "sha256": "0e895da30d6c083b416cac37cf54d4d2c3237515156c077d252150edd05e7a90",
+      "bytes": 5094
+    }
+  }
+}

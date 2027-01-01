@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_ss4_0_4_mm_pitch_surface_mount_20_pin_socket_3_5_mm_samtec_ss4_10_3_50_l_d_k_tr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "samtec_ss4_10_3_50",
+    "represented_manufacturer": "Samtec",
+    "represented_mpn": "SS4-10-3.50-L-D-K-TR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_samtec_ss4_10_3_50.py",
+      "sha256": "9ed3a9cae2ae562958668e67faba34cf99039551bd48389c06369a73b140bece",
+      "source_url": "https://suddendocs.samtec.com/prints/ss4-xx-x.xx-x-d-x-xx-xr-mkt.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.54,
+        5.0,
+        4.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "spring",
+        "film"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_ss4_0_4_mm_pitch_surface_mount_20_pin_socket_3_5_mm_samtec_ss4_10_3_50_l_d_k_tr/datsheet.pdf",
+        "sha256": "d1fe7b42ea07d3b3cbf5ff247e8fa942f368a837d1da49da6e5bc6e9f5a6f964",
+        "document": "Samtec revision S sheets 1\u20133. Lead style 3.50 and K film, no latch or alignment pins. See footprint rev K, SX4 mated views rev B and SS4/ST4 spec H in queue/601_1100/evidence/792.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_connector_ss4_0_4_mm_pitch_surface_mount_20_pin_socket_3_5_mm_samtec_ss4_10_3_50_l_d_k_tr/working.yaml",
+        "rule": "No text shown on Samtec K film illustration. Show plain amber film before removal."
+      },
+      "appearance_status": "No text shown on Samtec K film illustration. Show plain amber film before removal."
+    },
+    "appearance_status": "Drawing approximation in KiCad orientation. Use black moulding per material callout, simplify spring curves, reliefs and key. No mating header, module or mounting hardware included.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "spring",
+      "film"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "cc1db6d630dda497a350770f806d316c4aa86313d690680b6233bd8b21b222be",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "9329f53da1ba362f89501a8484473a48ac6f9eec582cabab5d6b5eafc0e45008",
+  "model": {
+    "relative_path": "kicad_agents/display_model_samtec_ss4_10_3_50.py",
+    "sha256": "9ed3a9cae2ae562958668e67faba34cf99039551bd48389c06369a73b140bece",
+    "actual_bounds_mm": [
+      7.54,
+      5.0,
+      4.0
+    ],
+    "source_face_colours": {
+      "coating": 8,
+      "termination": 20,
+      "spring": 20,
+      "film": 1
+    },
+    "triangle_count": 6660,
+    "source_header": "\"\"\"Samtec SS4 revision S, sheets 1\u20133. Pin 1 at negative X and Y.\"\"\"\nPART = \"electronic_connector_ss4_0_4_mm_pitch_surface_mount_20_pin_socket_3_5_mm_samtec_ss4_10_3_50_l_d_k_tr\"\nPACKAGE = \"samtec_ss4_10_3_50\"\nPAGE = 2\nBOUNDS = [7.54, 5., 4.]\nMATERIALS = {\"coating\": (\"plastic\", [.035, .036, .039], .44),\n             \"termination\": (\"metal\", [.67, .66, .63], .31),\n             \"spring\": (\"metal\", [.97, .61, .16], .27),\n             \"film\": (\"plastic\", [.87, .36, .021], .34)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h)\n\n    yield \"coating\", block(0., 0., .49, 5.46, 4.35, .74).edges(\"|Z\").fillet(.08).val()\n    for side in (-1, 1):\n        # Recessed side rails and unequal end keys.\n        rail = block(0., 1.82*side, 2.13, 5.46, .71, 2.54)\n        rail = rail.cut(block(0., 1.82*side, 3.43, 1., .85, .66))\n        yield \"coating\", rail.edges(\"|Z\").fillet(.045).val()\n        end = block(2.32*side, 0., 2.12, .82, 2.93, 2.52)\n        yield \"coating\", end.val()\n        key = block(3.145*side, 0., 2.195, .83, 2.35, 3.61)\n        key = key.cut(block(2.96*side, 0., 3.84, .75, 1.41, 1.2))\n        yield \"coating\", key.edges(\"|Z\").fillet(.075).val()\n        for i in range(10):\n            x = (i-4.5)*.4\n            # Bent tin SMT tail with the selective gold spring inside.\n            path = [(1.33, .15), (1.33, .02), (2.43, 0.), (2.50, .07),\n                    (2.50, .89), (2.36, .89), (2.36, .15)]\n            tail = (cq.Workplane(\"YZ\", origin=(x-.075, 0., 0.))\n                    .polyline([(side*y, z) for y, z in path]).close().extrude(.15))\n            yield \"termination\", tail.val()\n            path = [(1.47, .86), (1.30, .86), (.58, 2.86), (.68, 3.35),\n                    (.82, 3.35), (.73, 2.87)]\n            contact = (cq.Workplane(\"YZ\", origin=(x-.075, 0., 0.))\n                       .polyline([(side*y, z) for y, z in path]).close().extrude(.15))\n            yield \"spring\", contact.val()\n    yield \"coating\", block(-3.77, 0., 2.195, .42, 1., 3.61).edges(\"|Z\").fillet(.12).val()\n    yield \"film\", cq.Workplane(\"XY\", origin=(.21, 0., 3.4)).circle(1.75).extrude(.08).val()\n",
+    "generator_sha256": "9ed3a9cae2ae562958668e67faba34cf99039551bd48389c06369a73b140bece",
+    "adapter_sha256": "b7cbc451d5bae24d2217470299fc326d01ef985120b9062ed6b5dac6373e44f0"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d1fe7b42ea07d3b3cbf5ff247e8fa942f368a837d1da49da6e5bc6e9f5a6f964"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.63,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "spring": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.97,
+            0.61,
+            0.16
+          ]
+        },
+        "roughness": 0.27,
+        "metallic": 1.0
+      },
+      "film": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.87,
+            0.36,
+            0.021
+          ]
+        },
+        "alpha": 0.34,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 7.54,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "spring",
+      "film"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e667dc562df630f5243a30bc3fc06596365d14665cf92f5255ae9bd93431dcaf",
+      "bytes": 234055
+    },
+    "preview.webp": {
+      "sha256": "b3f55c315c15f1c69eafb5b9408ecc3b367a2d4ff957c976f3980fd910812cb3",
+      "bytes": 6922
+    }
+  }
+}

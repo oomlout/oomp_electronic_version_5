@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_mikrobus_2_54_mm_pitch_surface_mount_vertical_16_pin_black_mikroelektronika_mikroe_5210",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "mikrobus_host_smd_8gen",
+    "represented_manufacturer": "MikroElektronika",
+    "represented_mpn": "MIKROE-5210",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mikroe_5210.py",
+      "sha256": "16cb8c4a8f1886b3b7ac769f06c3eed6bd4a5bc1343b0dd3b83b71ab12c0a644",
+      "source_url": "https://www.mikroe.com/brochure?ref=MIKROE-5210",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        27.46,
+        22.894,
+        12.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "contact",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_mikrobus_2_54_mm_pitch_surface_mount_vertical_16_pin_black_mikroelektronika_mikroe_5210/datsheet.pdf",
+        "sha256": "a55b69ad8d68f15d7658dc9a5ba24f10762baee98f80c79d80ecdecd6477c43b",
+        "document": "MikroE brochure p. 1 and linked mikroBUS HOST SMD 8GEN_Black.step in SMD CAD ZIP. See queue/601_1100/evidence/688/sources.json. Ignore separate TH drawing. Board purchasing alias not confirmed.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_mikrobus_2_54_mm_pitch_surface_mount_vertical_16_pin_black_mikroelektronika_mikroe_5210/working.yaml",
+        "rule": "STEP outer walls identify AN RST CS SCK CIPO COPI +3.3V GND and GND +5V SDA SCL TX RX INT PWM. White geometric legends, click text and connection motif as pictured. Stylized artwork approximate."
+      },
+      "appearance_status": "STEP outer walls identify AN RST CS SCK CIPO COPI +3.3V GND and GND +5V SDA SCL TX RX INT PWM. White geometric legends, click text and connection motif as pictured. Stylized artwork approximate."
+    },
+    "appearance_status": "Use SMD STEP measurements and brochure photo. Front wall profile, capture spring, ejector relief and lettering simplified. 11.05 mm maximum nominal height above foot plane. No manufacturing tolerances published.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "contact",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "5b148628ff6083f0b600e7a834ef1b074526d834fb5bb5e822bfb7afc79b2eab",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "7cb06a68b97331304e27440115c0418f9dc074f3132455e8b6b49dda9ef48bcc",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mikroe_5210.py",
+    "sha256": "16cb8c4a8f1886b3b7ac769f06c3eed6bd4a5bc1343b0dd3b83b71ab12c0a644",
+    "actual_bounds_mm": [
+      27.46,
+      22.894,
+      12.200000000000001
+    ],
+    "source_face_colours": {
+      "contact": 16,
+      "termination": 16,
+      "legend": 55,
+      "coating": 6
+    },
+    "triangle_count": 61114,
+    "source_header": "\"\"\"MIKROE-5210. SMD STEP coordinates relative to the rail centre and moulding base.\"\"\"\nPART = \"electronic_connector_mikrobus_2_54_mm_pitch_surface_mount_vertical_16_pin_black_mikroelektronika_mikroe_5210\"\nPACKAGE = \"mikrobus_host_smd_8gen\"\nPAGE = 1\nBOUNDS = [27.46, 22.894, 12.2]\nMATERIALS = {\"coating\": (\"plastic\", [.018, .020, .025], .43),\n             \"termination\": (\"metal\", [.68, .66, .62], .28),\n             \"contact\": (\"metal\", [.66, .48, .20], .32),\n             \"legend\": (\"plastic\", [.84, .84, .82], .42)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h)\n\n    def letters(origin, xdir, norm, label, size, align):\n        plane = cq.Plane(origin, xDir=xdir, normal=norm)\n        text = cq.Workplane(plane).text(label, size, .014, font=\"Arial\",\n                                       kind=\"bold\", halign=align, combine=False)\n        for solid in text.val().Solids():\n            yield \"legend\", solid\n\n    left = \"AN RST CS SCK CIPO COPI +3.3V GND\".split()\n    right = \"PWM INT RX TX SCL SDA +5V GND\".split()\n    for s, row in ((-1, left), (1, right)):\n        rail = box(11.33*s, 0, 4.3, 2.74, 20.52, 8.4)\n        for i, label in enumerate(row):\n            y = 8.99 - i*2.54\n            hole = (cq.Workplane(\"XY\", origin=(11.43*s, y, 1.2)).rect(.8, .8)\n                    .workplane(offset=6.8).rect(.8, .8).workplane(offset=.5).rect(1.8, 1.8)\n                    .loft(ruled=True))\n            rail = rail.cut(hole)\n            yield \"contact\", box(11.43*s, y, 3.75, .77, .77, 5.1).val()\n            toe = box(s*13.055, y, .075, 1.35, .76, .25).edges(\"|Z\").fillet(.12)\n            heel = box(s*12.72, y, .57, .25, .76, 1.04)\n            yield \"termination\", toe.union(heel).val()\n            yield from letters((12.7*s, y, 7.75), (0, 0, -s), (s, 0, 0), label,\n                               1.68, \"right\" if s < 0 else \"left\")\n        yield \"coating\", rail.val()\n    for x, y in ((-12.10, -10.45), (11.089, -10.462)):\n        peg = cq.Workplane(\"XY\", origin=(x, y, -1.2)).circle(.6).extrude(1.4)\n        yield \"coating\", peg.edges(\"<Z\").chamfer(.2).val()\n\n    brace = box(0, 7.76, 4.25, 19.92, 5., 3.5)\n    yield \"coating\", brace.cut(box(0, 7.76, 4.7, 16.92, 2., 3.4)).val()\n    front = (cq.Workplane(\"XY\").polyline([(-12.7, -10.26), (-12.7, -12.62),\n                                          (10.34, -12.62), (12.7, -10.26)]).close().extrude(11.))\n    for s in (-1, 1):\n        front = front.cut(box(s*5.9, -11.44, 9.25, 3.8, 3., 4.))\n    yield \"coating\", front.cut(box(0, -11.44, 10.5, 8., 3., 1.)).val()\n    yield from letters((-10.35, -12.62, 5.45), (0, 0, 1), (0, -1, 0), \"click\", 3., \"center\")\n    logo = box(0, -12.627, 5.4, 5.4, .014, .21)\n    for i in range(-2, 3):\n        z = 7.15 if i % 2 else 3.65\n        disc = cq.Workplane(\"XZ\", origin=(i*1.35, -12.62, z)).circle(.61).extrude(.014)\n        logo = logo.union(box(i*1.35, -12.627, (5.4+z)/2, .21, .014, 1.75)).union(disc)\n    yield \"legend\", logo.val()\n",
+    "generator_sha256": "16cb8c4a8f1886b3b7ac769f06c3eed6bd4a5bc1343b0dd3b83b71ab12c0a644",
+    "adapter_sha256": "efd4c180ac6fa2bb30403c52c9f66407fba82be5c0d59c94439f94c560480444"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "a55b69ad8d68f15d7658dc9a5ba24f10762baee98f80c79d80ecdecd6477c43b"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.96,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "contact": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.66,
+            0.48,
+            0.2
+          ]
+        },
+        "roughness": 0.32,
+        "metallic": 1.0
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.84,
+            0.84,
+            0.82
+          ]
+        },
+        "alpha": 0.42,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 27.46,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "contact",
+      "termination",
+      "legend",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e8ac5c1445a273a42f765c005ce7d99442c8494675f0fd4d170bd4575d51dd09",
+      "bytes": 304460
+    },
+    "preview.webp": {
+      "sha256": "8f9541900647c058587370108a5b7d5267376f81679068b86cb9a687a1d4bab8",
+      "bytes": 9598
+    }
+  }
+}

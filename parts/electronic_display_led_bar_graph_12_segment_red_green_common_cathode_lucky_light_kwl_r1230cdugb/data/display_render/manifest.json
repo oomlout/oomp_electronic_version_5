@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "display",
+    "package": "kwl_r1230cdugb",
+    "represented_manufacturer": "Lucky Light",
+    "represented_mpn": "KWL-R1230CDUGB",
+    "model": {
+      "relative_path": "kicad_agents/display_model_kwl_r1230cdugb.py",
+      "sha256": "4666a3f7eb9c8383a204f51eaed8bba882c36a2dde06aea1e8c0d75d34562dc4",
+      "source_url": "https://cdn-shop.adafruit.com/datasheets/KWL-R1230XDUGB.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        30.4,
+        10.1,
+        14.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "mask",
+        "legend",
+        "diffuser"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb/datsheet.pdf",
+        "sha256": "0846e7fc003e89f333c552ccdbbaca28dcffa50b8a3c6e915ffcd9955b677886",
+        "document": "Lucky Light W123010A/BEG V.2 pp. 2\u20134. C common cathode. Adafruit 1719 and kit 1721. Exclude A common anode.",
+        "page": 3,
+        "source_record": "config/zcode_part_details/electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb/working.yaml",
+        "rule": "Side print Luckylight and KWL-R1230CDUGB per https://cdn-shop.adafruit.com/970x728/1719-04.jpg . Omit third variable line. No text on top."
+      },
+      "appearance_status": "Side print Luckylight and KWL-R1230CDUGB per https://cdn-shop.adafruit.com/970x728/1719-04.jpg . Omit third variable line. No text on top."
+    },
+    "appearance_status": "Drawing p. 3 with black face and white diffusers as photographed, off. Window height, chamfer and foot recess estimated.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "mask",
+      "legend",
+      "diffuser"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "f8dc6624862a1d7922b1e5cb4d4c81255a4bd731e04d09184ca75f498cef8b68",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c30531d904f565f2caceef5e9877a553be755d8b4efcdd87bf993af72c154fec",
+  "model": {
+    "relative_path": "kicad_agents/display_model_kwl_r1230cdugb.py",
+    "sha256": "4666a3f7eb9c8383a204f51eaed8bba882c36a2dde06aea1e8c0d75d34562dc4",
+    "actual_bounds_mm": [
+      30.4,
+      10.100000000000001,
+      14.3
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "diffuser": 12,
+      "mask": 1,
+      "termination": 14,
+      "legend": 25
+    },
+    "triangle_count": 35684,
+    "source_header": "\"\"\"KWL-R1230CDUGB. W123010A/BEG p.3, lettering per Adafruit 1719-04.\"\"\"\nPART = \"electronic_display_led_bar_graph_12_segment_red_green_common_cathode_lucky_light_kwl_r1230cdugb\"\nPACKAGE = \"kwl_r1230cdugb\"\nBOUNDS = [30.4, 10.1, 14.3]\nPAGE = 3\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.79, .785, .74], .34),\n    \"termination\": (\"metal\", [.61, .61, .60], .3),\n    \"mask\": (\"plastic\", [.014, .015, .016], .41),\n    \"legend\": (\"plastic\", [.18, .17, .18], .51),\n    \"diffuser\": (\"plastic\", [.865, .872, .866], .34),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def outline(z, height):\n        return cq.Workplane(\"XY\", origin=(0, 0, z)).polyline(\n            [(-15.2, -4.24), (-14.4, -5.046), (15.2, -5.046), (15.2, 5.05), (-15.2, 5.05)]\n        ).close().extrude(height)\n\n    body = outline(6.3, 7.87)\n    for plane, r in ((\"XZ\", 12.2), (\"YZ\", 2.14)):\n        cut = (cq.Workplane(plane).polyline([(-r-1, 6.2), (r+1, 6.2), (r, 7.3), (-r, 7.3)])\n               .close().extrude(16, both=True))\n        body = body.cut(cut)\n    yield \"ceramic\", body.val()\n    mask = outline(14.17, .13)\n    for i in range(12):\n        window = box((i-5.5)*2.54, 0, 14.17, 1.74, 5.08, .13).edges(\"|Z\").fillet(.074)\n        mask = mask.cut(window)\n        yield \"diffuser\", window.val()\n    yield \"mask\", mask.val()\n    for i in range(-3, 4):\n        for y in (-3.71, 3.71):\n            yield \"termination\", cq.Workplane(\"XY\", origin=(2.54*i, y, 0)).circle(.25).extrude(7.3).val()\n    for text, size, z in ((\"Luckylight\", 1.46, 12.68), (\"KWL-R1230CDUGB\", 1.23, 11.21)):\n        face = cq.Workplane(\"XZ\", origin=(-7.21, -5.046, z))\n        line = face.text(text, size, .004, font=\"Arial\", halign=\"left\", combine=False)\n        for character in line.val().Solids():\n            yield \"legend\", character\n",
+    "generator_sha256": "4666a3f7eb9c8383a204f51eaed8bba882c36a2dde06aea1e8c0d75d34562dc4",
+    "adapter_sha256": "80d672ffde8e566d1ab2974c146812903dba4e03aca1eb3ea4d907e076353450"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "0846e7fc003e89f333c552ccdbbaca28dcffa50b8a3c6e915ffcd9955b677886"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.02,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "mask": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.014,
+            0.015,
+            0.016
+          ]
+        },
+        "alpha": 0.41,
+        "int_ior": 1.52
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.18,
+            0.17,
+            0.18
+          ]
+        },
+        "alpha": 0.51,
+        "int_ior": 1.52
+      },
+      "diffuser": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.865,
+            0.872,
+            0.866
+          ]
+        },
+        "alpha": 0.34,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 30.4,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "diffuser",
+      "mask",
+      "termination",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "4be1079ea4c89caa8bef0387a98f35b83f71a8dee86e8ba21de0c039d8f45c13",
+      "bytes": 185649
+    },
+    "preview.webp": {
+      "sha256": "45f13cc64a8e438d60c71d20e3f2fbe502e3d925afb99b71c7fb6ebc3ac6e852",
+      "bytes": 8030
+    }
+  }
+}

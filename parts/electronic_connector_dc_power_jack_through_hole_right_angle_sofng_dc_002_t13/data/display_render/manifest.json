@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "dc_002_t13",
+    "represented_manufacturer": "SOFNG",
+    "represented_mpn": "DC-002-T13",
+    "model": {
+      "relative_path": "kicad_agents/display_model_dc_002_t13.py",
+      "sha256": "c84635985eed73ea48ccf3c770122e9dbb59d62d530b3d869a9c0b1e471f7fae",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/9e1aca74969df5dafb4b04739e96b4db.pdf?productCode=C55318107",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        11.2,
+        5.45,
+        10.4
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13/datsheet.pdf",
+        "sha256": "6d487aa71978489834211ea9ed6f0bdf5bd0fde77560e71460c19927c708d923",
+        "document": "SOFNG DC-002 family p.1 T13 code (copper 1.3 mm). LCSC C55318107. Alternative DC-002-13A is 0.5 A, XKB drawing depicts 1.0 mm pin despite order. See lower_current and check_pin_diameter evidence.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13/working.yaml",
+        "rule": "No legible fixed marking on visible black mould in C55318107 photo, omit text."
+      },
+      "appearance_status": "No legible fixed marking on visible black mould in C55318107 photo, omit text."
+    },
+    "appearance_status": "Parametric DC-002 with inset pin, bowed contact and stepped shell. Approximate face step, metal relief, depth and pin tip from photo.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "071bff26bdab0cc4ee5f8c163784a7a3754f7e504ef468f471423db098c50963",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "f6e2f840a2a4829cda0305422c3ef6db693aad207c3a1ad2348055d45000e498",
+  "model": {
+    "relative_path": "kicad_agents/display_model_dc_002_t13.py",
+    "sha256": "c84635985eed73ea48ccf3c770122e9dbb59d62d530b3d869a9c0b1e471f7fae",
+    "actual_bounds_mm": [
+      11.2,
+      5.45,
+      10.4
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "termination": 6
+    },
+    "triangle_count": 8680,
+    "source_header": "\"\"\"Display geometry in mm. See the definition for measured and estimated details.\"\"\"\nPART = \"electronic_connector_dc_power_jack_through_hole_right_angle_sofng_dc_002_t13\"\nPACKAGE = \"dc_002_t13\"\nBOUNDS = [11.2, 5.45, 10.4]\nPAGE = 1\nMATERIALS = {\n    'ceramic': ('plastic', [0.018, 0.019, 0.024], 0.39),\n    'termination': ('metal', [0.7, 0.69, 0.66], 0.31),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def disc(x, y, z, r, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).circle(r).extrude(h)\n\n    def axial(x, r, length):\n        return cq.Workplane(\"YZ\", origin=(x, 0, 4.5)).circle(r).extrude(length)\n\n    shell = box(0,0,0,11.2,5,6.1).union(box(-1.84,0,6.1,7.52,5,.94))\n    shell = shell.union(box(-4.82,0,6,1.56,5,1.2)).edges('|X').fillet(.09)\n    yield \"ceramic\", shell.cut(axial(-5.7,2.15,8.6)).val()\n    yield \"termination\", axial(-4.49,.65,7.63).edges(\"<X\").fillet(.55).val()\n    tip = [(-5,2.34),(-3,2.81),(-1,2.58),(1,2.3),(1,2.09),(-1,2.36),(-3,2.58),(-5,2.12)]\n    yield \"termination\", cq.Workplane(\"XZ\", origin=(0,.45,0)).polyline(tip).close().extrude(.9).val()\n    for x in (.7,5.2):\n        yield \"termination\", box(x,0,-3.2,.3,1,3.6).edges(\"|X and <Z\").fillet(.46).val()\n    yield \"termination\", box(2.9,-2.8,-3.2,1,.3,6).edges(\"|Y and <Z\").fillet(.46).val()\n    yield \"termination\", box(2.9,-2.6,2.69,1,.7,.3).val()\n\nSTUDIO_TURN = True\n",
+    "generator_sha256": "c84635985eed73ea48ccf3c770122e9dbb59d62d530b3d869a9c0b1e471f7fae",
+    "adapter_sha256": "57c70756dd4d2ef02dead61f977c52c66eba77b6434a869072805788fa5e01de"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6d487aa71978489834211ea9ed6f0bdf5bd0fde77560e71460c19927c708d923"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.65,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 11.2,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "99c13d924e0a7ac8230dfe09e659b5e8b172f9b65ddcfd499d04b4e2ab7fa7af",
+      "bytes": 176950
+    },
+    "preview.webp": {
+      "sha256": "40b86be58da359fdb3c1b90f2cbfa7d11c49ef5dc4960ad01b8542e79df5e167",
+      "bytes": 4278
+    }
+  }
+}

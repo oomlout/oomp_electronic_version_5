@@ -7,8 +7,8 @@ dependencies in C:\oomp_render\env. Workers probe for GPU support at startup.
 
 Each C:\oomp_render\run-* contains discovery.json, review.json and queue.json. Workers
 write results.jsonl, per-part logs and any replaced renders under previous/.
-Only validated studio, mat and supported pinout files go to queue/gpu_renders. Published
-parts are left alone. Rerun the launcher to retry failures and find new work.
+Validated bundles move from C:\oomp_render\gpu_renders to parts/<id>/data/display_render.
+Rerun the launcher to retry failures and find new work.
 """
 import argparse
 from collections import Counter
@@ -33,9 +33,12 @@ from kicad_agents.specialized_render_dispatch import ARTIFACTS, REGISTRY, digest
 ROOT = Path(__file__).resolve().parents[1]
 WORK = Path("C:/oomp_render")
 RECIPES = Path("source_file/display_render/recipes.json")
-OUTPUT = Path("queue/gpu_renders")
 DISPLAY = Path("data/display_render")
 RADIAL = "radial_aluminum_capacitor"
+
+
+def staged(key):
+    return WORK / "gpu_renders" / key / DISPLAY
 
 
 def read(path):
@@ -86,7 +89,7 @@ def needs_pinout(folder, key, recipe):
 
 
 def published_job(folder, key, recipe):
-    """Repair reviewed views in the queue while protecting the published originals."""
+    """Determine whether a published pair needs replacement or just a pinout."""
     if not recipe.get("package"):
         return None
     if not complete(folder, key, recipe, pair_only=True):
@@ -96,28 +99,29 @@ def published_job(folder, key, recipe):
     return None
 
 
-def discover(root, recipes):
-    groups = {"pending": [], "refresh": [], "pinout": [], "complete": [], "published": [], "no_recipe": []}
+def discover(root, recipes, selected=None):
+    groups = {"pending": [], "refresh": [], "pinout": [], "ready": [], "published": [], "no_recipe": []}
     added = added_parts(root)
-    candidates = sorted(added | recipes.keys())
+    candidates = sorted(added | recipes.keys()) if selected is None else selected
     for number, key in enumerate(candidates, 1):
         if number % 250 == 0:
             print(f"Scanning part {number} of {len(candidates)}", flush=True)
-        output = root / OUTPUT / key / DISPLAY
+        output = staged(key)
         published = root / "parts" / key / DISPLAY
         if (published / "render.png").is_file():
             status = "published"
             job = published_job(published, key, recipes[key]) if key in recipes else None
             if job:
-                status = "complete" if complete(output, key, recipes[key]) else job
-        elif key not in added and not (root / "parts_source" / key / "working.yaml").is_file():
+                status = "ready" if complete(output, key, recipes[key]) else job
+        elif (key not in added and not (root / "parts_source" / key / "working.yaml").is_file()
+              and not (output.is_dir() and published.parents[1].is_dir())):
             continue
         elif key not in recipes:
             status = "no_recipe"
         elif not output.exists():
             status = "pending"
         elif complete(output, key, recipes[key]):
-            status = "complete"
+            status = "ready"
         elif needs_pinout(output, key, recipes[key]):
             status = "pinout"
         else:
@@ -142,18 +146,22 @@ def studio_args(key, recipe, output):
     return [module, key, "--output", str(output)]
 
 
+def check_evidence(recipe):
+    evidence = recipe.get("marking", {}).get("evidence")
+    if evidence and digest(ROOT / evidence["file"]) != evidence["sha256"]:
+        raise ValueError(f"Source hash mismatch for {evidence['file']}")
+
+
 def filter_jobs(groups, recipes):
     """Separate catalogue records that need source or adapter review before rendering."""
     review = {}
-    for status in ("pending", "refresh", "pinout"):
+    for status in ("pending", "refresh", "pinout", "ready"):
         for key in groups[status]:
             recipe = recipes[key]
             try:
-                if status != "pinout":
-                    studio_args(key, recipe, OUTPUT / key / DISPLAY)
-                evidence = recipe.get("marking", {}).get("evidence")
-                if evidence and digest(ROOT / evidence["file"]) != evidence["sha256"]:
-                    raise ValueError(f"Source hash mismatch for {evidence['file']}")
+                if status in ("pending", "refresh"):
+                    studio_args(key, recipe, staged(key))
+                check_evidence(recipe)
             except (KeyError, OSError, TypeError, ValueError) as exc:
                 review[key] = str(exc)
         groups[status] = [key for key in groups[status] if key not in review]
@@ -204,7 +212,7 @@ def install(folder, destination, backup):
     """Move only verified outputs. Keep prior generated files outside Git."""
     allowed = set(ARTIFACTS + pinout.ARTIFACTS)
     names = {p.name for p in folder.iterdir()}
-    if (names not in (set(ARTIFACTS), allowed)
+    if (folder.is_symlink() or folder.is_junction() or names not in (set(ARTIFACTS), allowed)
             or any(not p.is_file() or p.is_symlink() for p in folder.iterdir())):
         raise ValueError("Unexpected staging contents")
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -224,6 +232,10 @@ def install(folder, destination, backup):
             if destination.exists():
                 shutil.copytree(destination, backup)
             swap(local, destination, Path(temp) / "previous")
+        # Finish the move only after the verified copy is in place.
+        for name in names:
+            (folder / name).unlink()
+        folder.rmdir()
     else:
         swap(folder, destination, backup)
 
@@ -240,19 +252,48 @@ def swap(folder, destination, backup):
         raise
 
 
-def process(run, key, recipe, preflight, log, recipes=None):
-    destination = ROOT / OUTPUT / key / DISPLAY
+def publish(run, key, recipe):
+    """Move an intact bundle into this checkout, retaining any replaced views."""
+    folder = staged(key)
     published = ROOT / "parts" / key / DISPLAY
-    if complete(destination, key, recipe):
-        return "skipped"
-    source = published if (published / "render.png").is_file() else destination
-    if source == published:
-        job = published_job(source, key, recipe)
+    for path in (folder, published):
+        if any(p.is_symlink() or p.is_junction() for p in (path, *path.parents[:3])):
+            raise ValueError("Refusing to publish through a linked render path")
+    if not complete(folder, key, recipe):
+        raise ValueError("Staged output is incomplete or stale")
+    check_evidence(recipe)
+    if (published / "render.png").is_file():
+        job = published_job(published, key, recipe)
         if job is None:
             return "skipped"
-        backfill = job == "pinout"
-    else:
-        backfill = needs_pinout(source, key, recipe)
+        if job == "pinout" and any(digest(published / name) != digest(folder / name)
+                                   for name in ARTIFACTS):
+            raise ValueError("Published studio or mat differs from staged pinout inputs")
+    install(folder, published, run / "previous" / key)
+    for parent in (folder.parent, folder.parents[1]):
+        try:
+            parent.rmdir()
+        except OSError:
+            break
+    return "published"
+
+
+def process(run, key, recipe, preflight, log, recipes=None):
+    destination = staged(key)
+    published = ROOT / "parts" / key / DISPLAY
+    if preflight:
+        check_inputs(key, recipe, recipes)
+        if not needs_pinout(published, key, recipe) and not needs_pinout(destination, key, recipe):
+            studio_args(key, recipe, destination)
+        return "ready"
+    source = published if (published / "render.png").is_file() else destination
+    if source == published and published_job(published, key, recipe) is None:
+        return "skipped"
+    if complete(destination, key, recipe):
+        if read(ROOT / RECIPES).get(key) != recipe:
+            raise ValueError("Recipe changed before publication")
+        return publish(run, key, recipe)
+    backfill = needs_pinout(source, key, recipe)
     model_root = check_inputs(key, recipe, recipes)
     with tempfile.TemporaryDirectory(dir=run) as temp:
         folder = Path(temp) / key / DISPLAY
@@ -261,8 +302,6 @@ def process(run, key, recipe, preflight, log, recipes=None):
         else:
             module, *args = studio_args(key, recipe, folder)
             phases = [(module, args), ("render_missing_mat", [str(folder)])]
-        if preflight:
-            return "ready"
         folder.mkdir(parents=True)
         if backfill:
             print("  Reusing studio and mat for pinout", flush=True)
@@ -287,14 +326,17 @@ def process(run, key, recipe, preflight, log, recipes=None):
             raise ValueError("Studio or mat changed during pinout rendering")
         if (source != published and (published / "render.png").exists()) or complete(destination, key, recipe):
             return "skipped"
-        install(folder, destination, run / "previous" / key)
+        install(folder, destination, run / "replaced_staging" / key)
+        if publish(run, key, recipe) == "skipped":
+            return "skipped"
         return "rendered"
 
 
-def worker(run, preflight):
+def worker(run, preflight, *, publish_only=False):
     queue = read(run / "queue.json")
+    recipe_time = (ROOT / RECIPES).stat().st_mtime_ns
     recipes = read(ROOT / RECIPES)
-    if queue:
+    if queue and not publish_only:
         print("Blender:", blender_path())
     counts = Counter()
     with (run / "results.jsonl").open("a", encoding="utf8") as results:
@@ -305,7 +347,12 @@ def worker(run, preflight):
             result = {"id": key}
             with (run / (key + ".log")).open("a", encoding="utf8") as log:
                 try:
-                    result["status"] = process(run, key, recipes[key], preflight, log, recipes)
+                    if publish_only:
+                        if (ROOT / RECIPES).stat().st_mtime_ns != recipe_time:
+                            raise ValueError("Catalogue changed. Rescan before publishing.")
+                        result["status"] = publish(run, key, recipes[key])
+                    else:
+                        result["status"] = process(run, key, recipes[key], preflight, log, recipes)
                 except Exception as exc:
                     traceback.print_exc(file=log)
                     result.update(status="failed", error=str(exc))
@@ -320,20 +367,30 @@ def environment():
     return ensure_environment(WORK / "env", ROOT / "requirements-intake-render.txt")
 
 
-def launch(args):
+def launch(args, selected=None):
     WORK.mkdir(parents=True, exist_ok=True)
+    (WORK / "gpu_renders").mkdir(exist_ok=True)
     run = Path(tempfile.mkdtemp(prefix="run-", dir=WORK))
     print(f"Discovering parts for {run}", flush=True)
     recipes = read(ROOT / RECIPES)
-    groups = discover(ROOT, recipes)
+    if args.publish_ready:
+        selected = [key for key in (recipes if selected is None else selected) if staged(key).is_dir()]
+    groups = discover(ROOT, recipes, selected)
     review = filter_jobs(groups, recipes)
-    queue = (groups["pending"] + groups["refresh"] + groups["pinout"])[:args.limit]
+    queue = groups["ready"]
+    if args.preflight and selected is not None:
+        queue = list(selected)
+    elif not args.publish_ready:
+        queue = queue + groups["pending"] + groups["refresh"] + groups["pinout"]
+    queue = queue[:args.limit]
     for name, data in [("discovery", groups), ("review", review), ("queue", queue)]:
         (run / (name + ".json")).write_text(json.dumps(data, indent=2), encoding="utf8")
     print({name: len(ids) for name, ids in groups.items()}, flush=True)
     print(f"Selected {len(queue)} parts. Queue: {run / 'queue.json'}", flush=True)
     if args.dry_run or not queue:
         return 0
+    if args.publish_ready:
+        return worker(run, False, publish_only=True)
     python = environment()
     batch = run / "run_queue.bat"
     mode = " --preflight" if args.preflight else ""
@@ -345,14 +402,16 @@ def launch(args):
         f'"{python}" -B -u -X utf8 -m kicad_agents.render_missing --worker "%CD%"{mode}\n'
         'exit /b %errorlevel%\n', encoding="utf8")
     print(f"Starting {batch}", flush=True)
-    return subprocess.call([os.environ["COMSPEC"], "/d", "/c", batch.name], cwd=run)
+    shell = os.environ.get("COMSPEC") or str(Path(os.environ["SystemRoot"]) / "System32/cmd.exe")
+    return subprocess.call([shell, "/d", "/c", batch.name], cwd=run)
 
 
-def main():
+def main(selected=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--dry-run", action="store_true", help="Write only the external discovery report and queue")
     modes.add_argument("--preflight", action="store_true", help="Launch the worker and check sources without rendering")
+    modes.add_argument("--publish-ready", action="store_true", help="Install completed external bundles without rendering")
     parser.add_argument("--limit", type=int, help="Select up to N missing parts")
     parser.add_argument("--worker", type=Path, help=argparse.SUPPRESS)
     args = parser.parse_args()
@@ -369,12 +428,12 @@ def main():
         import PIL
         import yaml
     except ImportError:
-        python = WORK / "env/Scripts/python.exe" if args.dry_run else environment()
+        python = WORK / "env/Scripts/python.exe" if args.dry_run or args.publish_ready else environment()
         if not python.is_file() or python.resolve() == Path(sys.executable).resolve():
             raise SystemExit("Run --preflight once to install the render dependencies for discovery.")
-        return subprocess.call([str(python), "-B", "-u", "-X", "utf8", "-m",
-                                "kicad_agents.render_missing", *sys.argv[1:]], cwd=ROOT)
-    return launch(args)
+        entry = ["-m", "kicad_agents.render_missing"] if selected is None else [str(Path(sys.argv[0]).resolve())]
+        return subprocess.call([str(python), "-B", "-u", "-X", "utf8", *entry, *sys.argv[1:]], cwd=ROOT)
+    return launch(args, selected)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_capacitor_2_5_mm_pitch_ceramic_radial_1_micro_farad_25_volt_tdk_fg18x7r1e105krt00",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "capacitor",
+    "package": "tdk_fg18",
+    "represented_manufacturer": "TDK",
+    "represented_mpn": "FG18X7R1E105KRT00",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tdk_fg18.py",
+      "sha256": "51223f954d5171458cbc3a700b7191c8038d909fab15866550955a6a19a91a6f",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/95e9aca7aa8999718a5a7aa490f9901c.pdf?productCode=C3691248",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.0,
+        12.5,
+        2.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_capacitor_2_5_mm_pitch_ceramic_radial_1_micro_farad_25_volt_tdk_fg18x7r1e105krt00/datsheet.pdf",
+        "sha256": "fb578a0b9a60361f2c1e0f45cbace199071713b7fa11f2b01da7f3569f14caca",
+        "document": "TDK FG series November 2024 pp.3,32,35 via LCSC taped family link C3691248. Separate bulk order ending 00 from p.35 via DigiKey, LCSC C1620550. SparkPunk kit reference only in evidence/742/guides.json.",
+        "page": 32,
+        "source_record": "config/zcode_part_details/electronic_capacitor_2_5_mm_pitch_ceramic_radial_1_micro_farad_25_volt_tdk_fg18x7r1e105krt00/working.yaml",
+        "rule": "SparkPunk kit guide says 105 for original. FG18 type picture and p.32 show no lettering. Omit pending exact lot evidence."
+      },
+      "appearance_status": "SparkPunk kit guide says 105 for original. FG18 type picture and p.32 show no lettering. Omit pending exact lot evidence."
+    },
+    "appearance_status": "Blue dipped shape, concave meniscus and formed legs from p.32 and representative DigiKey FG18 photo. Display at maximum envelope, nominal wire length, curvature estimated.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "24459b247d39cf2956b800f5923c97de9b5bc04a622c0c58d0fd04beb8ed44bb",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ad7d20f84412eace38e0a11fa2797321424ea8d1ec6d6260f4aeca32ee95e6b6",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tdk_fg18.py",
+    "sha256": "51223f954d5171458cbc3a700b7191c8038d909fab15866550955a6a19a91a6f",
+    "actual_bounds_mm": [
+      3.999892461693341,
+      12.5,
+      2.4999384716256268
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 2
+    },
+    "triangle_count": 25885,
+    "source_header": "\"\"\"TDK FG18 p.32. Dipped ceramic laid flat, with nominal 7 mm free leads.\"\"\"\nPART = \"electronic_capacitor_2_5_mm_pitch_ceramic_radial_1_micro_farad_25_volt_tdk_fg18x7r1e105krt00\"\nPACKAGE = \"tdk_fg18\"\nBOUNDS = [4., 12.5, 2.5]\nPAGE = 32\nMATERIALS = {\"coating\": (\"plastic\", [.018, .073, .34], .32),\n             \"termination\": (\"metal\", [.70, .68, .59], .28)}\n\n\ndef solids():\n    import cadquery as cq\n\n    dip = (cq.Workplane(\"XZ\", origin=(0, 6.25, 1.25)).ellipse(.36, .40)\n           .workplane(offset=.15).ellipse(.97, .89)\n           .workplane(offset=.55).ellipse(1.32, 1.19)\n           .workplane(offset=.50).ellipse(1.68, 1.25)\n           .workplane(offset=.62).ellipse(2., 1.06)\n           .workplane(offset=.48).ellipse(1.99, .69)\n           .workplane(offset=.43).ellipse(1.77, .61).loft(ruled=True))\n    cut = cq.Workplane(\"XY\").center(0, -1.57).circle(5.36).extrude(3.)\n    yield \"coating\", dip.cut(cut).val()\n    path = (cq.Workplane(\"XY\", origin=(0., 0., 1.25)).moveTo(1.25, -6.25)\n            .lineTo(1.25, .75).spline([(1.33, 1.25), (1.65, 1.78), (1.74, 2.12), (1.50, 3.88)],\n                                 tangents=[(0, 1), (0, 1)], includeCurrent=True))\n    pin = cq.Workplane(\"XZ\", origin=(1.25, -6.25, 1.25)).circle(.25).sweep(path, transition=\"round\")\n    yield \"termination\", pin.val()\n    yield \"termination\", pin.mirror(\"YZ\").val()\n",
+    "generator_sha256": "51223f954d5171458cbc3a700b7191c8038d909fab15866550955a6a19a91a6f",
+    "adapter_sha256": "1efbf7be9c189c062ace473beb8e1a82a5255701321412c022e7c97647cce73f"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "fb578a0b9a60361f2c1e0f45cbace199071713b7fa11f2b01da7f3569f14caca"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.8,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 12.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "176ea170189e99becd7bddf77519b4be7209973de07dfc0bd44ee5555a66e525",
+      "bytes": 153900
+    },
+    "preview.webp": {
+      "sha256": "d72c2f4b3ac051a5b2e6366b02f88605ef6fbbd55afd87fa1e927274aa1e2713",
+      "bytes": 5286
+    }
+  }
+}

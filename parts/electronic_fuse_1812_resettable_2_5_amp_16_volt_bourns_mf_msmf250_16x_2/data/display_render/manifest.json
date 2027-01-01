@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_fuse_1812_resettable_2_5_amp_16_volt_bourns_mf_msmf250_16x_2",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "fuse",
+    "package": "bourns_msmf250",
+    "represented_manufacturer": "Bourns",
+    "represented_mpn": "MF-MSMF250/16X-2",
+    "model": {
+      "relative_path": "kicad_agents/display_model_bourns_msmf250.py",
+      "sha256": "6deed4184e2dfb9090e2aac67daeec7579613fe17322d1a1641d40f023b972b3",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588910072286494720-C210838.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.6,
+        3.24,
+        1.15
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "laminate"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "C",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_fuse_1812_resettable_2_5_amp_16_volt_bourns_mf_msmf250_16x_2/datsheet.pdf",
+        "sha256": "e0cfbb785a81edd0d8e9a2021d3ab8b571e899fb677af8e1f4309e6ae7322f5e",
+        "document": "Bourns MF-MSMF Rev AO May 2018. 250/16X ratings p. 1. Style 2 limits and reel p. 2, outline and pad layout p. 3, derating and code p. 4.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_fuse_1812_resettable_2_5_amp_16_volt_bourns_mf_msmf250_16x_2/working.yaml",
+        "rule": "C per p. 4 for MF-MSMF250/16X, also seen above J at https://rs.jlcpcb.com/smt-static/inner/image/component/8821950217646096384-C210838/C210838-%E7%99%BD.jpg. Omit the variable biweekly date character."
+      },
+      "appearance_status": "C per p. 4 for MF-MSMF250/16X, also seen above J at https://rs.jlcpcb.com/smt-static/inner/image/component/8821950217646096384-C210838/C210838-%E7%99%BD.jpg. Omit the variable biweekly date character.",
+      "maximum_width_mm": 0.62,
+      "maximum_height_mm": 0.66,
+      "physical_aspect": true
+    },
+    "appearance_status": "Use style 2 underside pads and plated edge recesses. Layer seams, relief diameters, gold thickness and dark coating approximate the C210838 photo.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "laminate"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "e3050015ff492ec0e675aec03b1b970e108b437b24f0cb08bb3c8da9a175a38e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "97a654a6d5f0e2bc426ab20cf0952ef9e825a409597df20adf703d39277a0057",
+  "model": {
+    "relative_path": "kicad_agents/display_model_bourns_msmf250.py",
+    "sha256": "6deed4184e2dfb9090e2aac67daeec7579613fe17322d1a1641d40f023b972b3",
+    "actual_bounds_mm": [
+      4.600000000000006,
+      3.24,
+      1.15
+    ],
+    "source_face_colours": {
+      "termination": 6,
+      "laminate": 3,
+      "coating": 1
+    },
+    "triangle_count": 3700,
+    "source_header": "\"\"\"Bourns MF-MSMF Rev AO, style 2 castellations and underside metallization.\"\"\"\nPART = \"electronic_fuse_1812_resettable_2_5_amp_16_volt_bourns_mf_msmf250_16x_2\"\nPACKAGE = \"bourns_msmf250\"\nBOUNDS = [4.60, 3.24, 1.15]\nPAGE = 4\nMARKING = dict(policy=\"verified_literal\", text=\"C\", maximum_width_mm=.62,\n               maximum_height_mm=.66, physical_aspect=True)\nINK = (\"plastic\", [.78, .65, .47], .46)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.028, .024, .034], .44),\n    \"termination\": (\"metal\", [.86, .62, .28], .33),\n    \"laminate\": (\"plastic\", [.13, .083, .06], .47),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, z, w, h):\n        return cq.Workplane(\"XY\", origin=(x, 0, z)).box(w, 3.24, h, centered=(True, True, False))\n\n    def bore(x, r):\n        return cq.Workplane(\"XY\", origin=(x, 0, -.01)).circle(r).extrude(1.20)\n\n    stack = box(0, .025, 4.60, 1.11).edges(\"|Z\").fillet(.04)\n    for sign in (-1, 1):\n        x = 2.30*sign\n        stack = stack.cut(bore(x, .384))\n        clip = box(0, 0, 4.60, 1.15)\n        rim = bore(x, .384).intersect(clip).cut(bore(x, .355))\n        foot = box(2.*sign, 0, .60, .025).cut(bore(x, .384))\n        ring = cq.Workplane(\"XY\", origin=(x, 0, 1.135)).circle(.515).extrude(.015)\n        yield \"termination\", ring.intersect(clip).cut(bore(x, .384)).val()\n        yield \"termination\", rim.val()\n        yield \"termination\", foot.val()\n    for z in (.26, .53, .8):\n        seam = box(0, z, 2.38, .036)\n        stack = stack.cut(seam)\n        yield \"laminate\", seam.val()\n    yield \"coating\", stack.val()\n",
+    "generator_sha256": "6deed4184e2dfb9090e2aac67daeec7579613fe17322d1a1641d40f023b972b3",
+    "adapter_sha256": "526ceb6e8ad42f1fe3c2991d750d9736e1202e86404588fd81c194ef4f8b4ea9"
+  },
+  "marking": {
+    "text": "C",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e0cfbb785a81edd0d8e9a2021d3ab8b571e899fb677af8e1f4309e6ae7322f5e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.54,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.028,
+              0.024,
+              0.034
+            ]
+          },
+          "alpha": 0.44,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.78,
+              0.65,
+              0.47
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        }
+      },
+      "laminate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.13,
+            0.083,
+            0.06
+          ]
+        },
+        "alpha": 0.47,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 4.600000000000006,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "laminate",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "8d71d7c31fad830b7ba75fb798c33826fd84717509171438a8dd863e3c5f1de3",
+      "bytes": 158694
+    },
+    "preview.webp": {
+      "sha256": "437d4eda5adddd3c60d5d8843315b7b43570d06899278a5e9aea311bb950b9e3",
+      "bytes": 5428
+    }
+  }
+}

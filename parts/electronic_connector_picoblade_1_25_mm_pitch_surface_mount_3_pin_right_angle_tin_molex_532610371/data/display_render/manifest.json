@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_connector_picoblade_1_25_mm_pitch_surface_mount_3_pin_right_angle_tin_molex_532610371",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "connector",
+    "package": "molex_532610371",
+    "represented_manufacturer": "Molex",
+    "represented_mpn": "532610371",
+    "model": {
+      "relative_path": "kicad_agents/display_model_molex_532610371.py",
+      "sha256": "e48ba8ff55d2b5a59f6a18c8fec812dfc673dc15b54085800b67d0e23944f5bf",
+      "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/532/53261/532610371_sd.pdf?inline",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        8.9,
+        5.2,
+        3.4
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_connector_picoblade_1_25_mm_pitch_surface_mount_3_pin_right_angle_tin_molex_532610371/datsheet.pdf",
+        "sha256": "58360800686e740df0a4b9f43f6076849f575a0eea475041585a753c3d984b1f",
+        "document": "Molex 532610001-SD Rev E1 pp. 1\u20132 532610371 natural 3-way, geometry and component-side circuit 1. Product page gives 1 A per contact, 125 V AC RMS/DC and operating range. Source uses zero-padded order 0532610371.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_connector_picoblade_1_25_mm_pitch_surface_mount_3_pin_right_angle_tin_molex_532610371/working.yaml",
+        "rule": "P. 1 notes moulded trademark and circuit 1 index. No printed text established. Preserve KiCad geometry without adding lettering."
+      },
+      "appearance_status": "P. 1 notes moulded trademark and circuit 1 index. No printed text established. Preserve KiCad geometry without adding lettering."
+    },
+    "appearance_status": "Exact KiCad 53261-0371 STEP by Rene Poeschl (2018), CC BY-SA 4.0 with KiCad exception. Colour groups reviewed against Molex natural nylon and tin plated metal. Fine mould marks illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a08a3522bed6d22d26b37b0358d62691084357b69ef3adf12c1592182409f5b7",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c7f84c67c5e60374c80ad86290e10454553644779e57a86957ed2a0913adec68",
+  "model": {
+    "relative_path": "kicad_agents/display_model_molex_532610371.py",
+    "sha256": "e48ba8ff55d2b5a59f6a18c8fec812dfc673dc15b54085800b67d0e23944f5bf",
+    "actual_bounds_mm": [
+      8.9,
+      5.2,
+      3.4
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 1
+    },
+    "triangle_count": 1806,
+    "source_header": "\"\"\"KiCad PicoBlade 53261-0371, Rene Poeschl 2018, CC BY-SA 4.0 with KiCad exception.\n\nRead the locally installed original. Split the fused model by its two STEP\nsurface colours, keeping the original faces, including the three contacts.\n\"\"\"\nfrom hashlib import sha256\n\nfrom helper.three_d.kicad_step.step import locate_model\n\nPART = \"electronic_connector_picoblade_1_25_mm_pitch_surface_mount_3_pin_right_angle_tin_molex_532610371\"\nPACKAGE = \"molex_532610371\"\nPAGE = 1\nSTEP = \"Connector_Molex.3dshapes/Molex_PicoBlade_53261-0371_1x03-1MP_P1.25mm_Horizontal.step\"\nDIGEST = \"91b3c7b190d93ce8480a5fd30a93c780f4dbc3899de5a346706dd2805efd7e8b\"\nBOUNDS = [8.9, 5.2, 3.4]\nMATERIALS = {\"coating\": (\"plastic\", [.80, .755, .61], .39),\n             \"termination\": (\"metal\", [.72, .71, .66], .34)}\n\n\ndef solids():\n    from collections import defaultdict\n    import cadquery as cq\n    from OCP.STEPCAFControl import STEPCAFControl_Reader\n    from OCP.TDocStd import TDocStd_Document\n    from OCP.TCollection import TCollection_ExtendedString\n    from OCP.XCAFDoc import XCAFDoc_DocumentTool, XCAFDoc_ColorType\n    from OCP.TDF import TDF_LabelSequence\n    from OCP.Quantity import Quantity_Color, Quantity_TOC_sRGB\n    from OCP.IFSelect import IFSelect_RetDone\n    path = locate_model(STEP)\n    if sha256(path.read_bytes()).hexdigest() != DIGEST:\n        raise ValueError(\"Recheck PicoBlade materials on the changed STEP\")\n    doc = TDocStd_Document(TCollection_ExtendedString('picoblade'))\n    reader = STEPCAFControl_Reader()\n    reader.SetColorMode(True)\n    if reader.ReadFile(str(path)) != IFSelect_RetDone or not reader.Transfer(doc):\n        raise ValueError('Cannot read PicoBlade STEP')\n    shapes = XCAFDoc_DocumentTool.ShapeTool_s(doc.Main())\n    colours = XCAFDoc_DocumentTool.ColorTool_s(doc.Main())\n    labels = TDF_LabelSequence()\n    shapes.GetFreeShapes(labels)\n    if labels.Length() != 1:\n        raise ValueError('Unexpected PicoBlade assembly root count')\n    shape = cq.Shape.cast(shapes.GetShape_s(labels.Value(1)))\n    if not shape.isValid():\n        raise ValueError('Invalid PicoBlade model')\n    groups = defaultdict(list)\n    for face in shape.Faces():\n        colour = Quantity_Color()\n        found = colours.GetColor(face.wrapped, XCAFDoc_ColorType.XCAFDoc_ColorSurf, colour)\n        key = tuple(round(v, 3) for v in colour.Values(Quantity_TOC_sRGB)) if found else None\n        groups[key].append(face)\n\n    plastic, tin = (0.894, 0.890, 0.812), (0.824, 0.820, 0.780)\n    if {key: len(faces) for key, faces in groups.items()} != {plastic: 76, tin: 85}:\n        raise ValueError(\"Unexpected PicoBlade colour groups\")\n    yield \"coating\", cq.Compound.makeCompound(groups[plastic])\n    yield \"termination\", cq.Compound.makeCompound(groups[tin])\n",
+    "generator_sha256": "e48ba8ff55d2b5a59f6a18c8fec812dfc673dc15b54085800b67d0e23944f5bf",
+    "adapter_sha256": "3d0dd361d7a7f1f6d9815ea75e6a4a6de064cd83a9e3e71c9cf1c31e1ab355b3"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "58360800686e740df0a4b9f43f6076849f575a0eea475041585a753c3d984b1f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.53,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 8.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "bafbdbddd69e7a2ce63edd90aad0e2d4a8856e9e312f2e1424fc67e31745d16e",
+      "bytes": 168965
+    },
+    "preview.webp": {
+      "sha256": "1d07bba02d90000deb31b46194da59e0350800d66e9e4e1ba71e8b735161985c",
+      "bytes": 4174
+    }
+  }
+}

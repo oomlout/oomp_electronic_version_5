@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_display_oled_0_91_inch_128_x_32_pixel_15_pin_univision_ug_2832hsweg04",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "display",
+    "package": "ug_2832hsweg04",
+    "represented_manufacturer": "Univision Technology",
+    "represented_mpn": "UG-2832HSWEG04",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ug_2832hsweg04.py",
+      "sha256": "e6c945d0bc61711cb47a3c9bcea80ca1c24ad595f4f597282b6ebdf76d20367f",
+      "source_url": "https://cdn-shop.adafruit.com/datasheets/UG-2832HSWEG04.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        46.3,
+        11.5,
+        1.45
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "lens",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_display_oled_0_91_inch_128_x_32_pixel_15_pin_univision_ug_2832hsweg04/datsheet.pdf",
+        "sha256": "ad90fb67dbcf3948d20bd63811c23f3dc1f0376f014e308cb7534ad3b18fcbb5",
+        "document": "Univision UG-2832HSWEG04 SAS1-B020-B, PDF pp. 6\u201310, 13. Confidential drawing, check permission before redistribution.",
+        "page": 7,
+        "source_record": "config/zcode_part_details/electronic_display_oled_0_91_inch_128_x_32_pixel_15_pin_univision_ug_2832hsweg04/working.yaml",
+        "rule": "Mechanical outline has no fixed legend on the viewing face. Omit drafting labels, rear ink and unverified flex codes."
+      },
+      "appearance_status": "Mechanical outline has no fixed legend on the viewing face. Omit drafting labels, rear ink and unverified flex codes."
+    },
+    "appearance_status": "Unfolded glass, dark active area, amber flex, alignment holes and underside fingers. Layers and neck transitions illustrative. No folded volume inferred.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "lens",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "e5a15922b9dff8ffd9a8b71049627f99b3613323cab2dffcb54200449f3339a8",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "f99e17407fd91225510cb98b884f7c016f6e1b1a0c6fd598aff63580fb069b0a",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ug_2832hsweg04.py",
+    "sha256": "e6c945d0bc61711cb47a3c9bcea80ca1c24ad595f4f597282b6ebdf76d20367f",
+    "actual_bounds_mm": [
+      46.3,
+      11.5,
+      1.45
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "coating": 1,
+      "lens": 1,
+      "termination": 15,
+      "pin_indicator": 1
+    },
+    "triangle_count": 3148,
+    "source_header": "\"\"\"Unfolded UG-2832HSWEG04 per outline and \u00a71.2. Flex bends and internal layers illustrative.\"\"\"\nPART = \"electronic_display_oled_0_91_inch_128_x_32_pixel_15_pin_univision_ug_2832hsweg04\"\nPACKAGE = \"ug_2832hsweg04\"\nBOUNDS = [46.30, 11.50, 1.45]\nPAGE = 7\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.025, .031, .036], .23),\n    \"coating\": (\"plastic\", [.004, .004, .006], .16),\n    \"lens\": (\"plastic\", [.01, .014, .018], .09),\n    \"termination\": (\"metal\", [.83, .47, .15], .32),\n    \"pin_indicator\": (\"plastic\", [.50, .16, .012], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    length, depth, height = BOUNDS\n    x, y, w, d, cap_w, cap_d, px, py, ax, ay = -8.15, 0, 30, 11.5, 26.6, 11.5, -9.858, .858, 22.384, 5.584\n    yield \"ceramic\", box(x, y, 0, w, d, .64).edges(\"|Z\").fillet(.06).val()\n    lid = box(x-(w-cap_w)/2, y+(d-cap_d)/2, .64, cap_w, cap_d, height-.64)\n    window = box(px, py, height-.06, ax, ay, .10)\n    yield \"coating\", lid.edges(\">Z\").fillet(.04).cut(window).val()\n    yield \"lens\", box(px, py, height-.06, ax, ay, .058).val()\n    flex = box(15, 0, .66, 16.3, 8, .1).union(box(19.75, 0, .66, 6.8, 11.25, .1))\n    for y in (-4.625, 4.625):\n        flex = flex.cut(cq.Workplane(\"XY\", origin=(17.35, y, .60)).circle(.40).extrude(.20))\n    for i in range(15):\n        yield \"termination\", box(22.25, (i-7)*.65, .64, 1.8, .35, .02).val()\n    yield \"pin_indicator\", flex.edges(\"|Z\").fillet(.12).val()\n",
+    "generator_sha256": "e6c945d0bc61711cb47a3c9bcea80ca1c24ad595f4f597282b6ebdf76d20367f",
+    "adapter_sha256": "70cd962bf48c07dc9f3fcb74f716a60eb449a93307720dbb2733a2f34e2d1f0b"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "ad90fb67dbcf3948d20bd63811c23f3dc1f0376f014e308cb7534ad3b18fcbb5"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.37,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lens": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.01,
+            0.014,
+            0.018
+          ]
+        },
+        "alpha": 0.09,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 46.3,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "lens",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c696d0c81325a6cdbe0a11277c9816dff171ffc7b48d214bb9638175682c2a9b",
+      "bytes": 112704
+    },
+    "preview.webp": {
+      "sha256": "6c895856a3d6cec683f975d21bf45371fed4ec822f8c611b6d2feca854bea8d3",
+      "bytes": 3550
+    }
+  }
+}
