@@ -54,6 +54,8 @@ display_render:
   image: data/display_render/render.png
   license: Project source; procedural display geometry
   marking: ''
+  mat_image: data/display_render/mat.png
+  mat_preview: data/display_render/mat_preview.webp
   model_credit: Procedural model generated in this repository
   model_source: https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_idc_box_header.py
   preview: data/display_render/preview.webp
@@ -166,6 +168,19 @@ oomlout_ai_roboclick_1:
   description: Render the reviewed package on the millimetre mat.
   file_test: ''
   retries_until_complete: 0
+oomlout_ai_roboclick_10:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
   - command: run_python
@@ -178,6 +193,15 @@ oomlout_ai_roboclick_2:
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
+  actions:
+  - command: run_python
+    file_output: data/display_render/pinout.png
+    file_python: kicad_agents/pinout_render_action.py
+    timeout: '2400'
+  description: Render the marked package with pin names and a scale reference.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -251,20 +275,6 @@ oomlout_ai_roboclick_3:
     resample: lanczos
   - allow_upscale: false
     command: image_resize
-    file_destination: data/working_svg_dimensioned_300.png
-    file_source: data/working_svg_dimensioned.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
-  - allow_upscale: false
-    command: image_resize
-    file_destination: data/working_svg_dimensioned_titles_300.png
-    file_source: data/working_svg_dimensioned_titles.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
-  - allow_upscale: false
-    command: image_resize
     file_destination: data/working_svg_bottom_300.png
     file_source: data/working_svg_bottom.png
     maximum_dimension: 300
@@ -288,7 +298,7 @@ oomlout_ai_roboclick_3:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -302,7 +312,27 @@ oomlout_ai_roboclick_4:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_7:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_8:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -326,6 +356,8 @@ oomlout_ai_roboclick_5:
         image: data/display_render/render.png
         license: Project source; procedural display geometry
         marking: ''
+        mat_image: data/display_render/mat.png
+        mat_preview: data/display_render/mat_preview.webp
         model_credit: Procedural model generated in this repository
         model_source: https://github.com/oomlout/oomp_electronic_version_5/blob/main/kicad_agents/display_model_idc_box_header.py
         preview: data/display_render/preview.webp
@@ -430,6 +462,15 @@ oomlout_ai_roboclick_5:
       oomlout_ai_roboclick_3:
         actions:
         - command: run_python
+          file_output: data/display_render/pinout.png
+          file_python: kicad_agents/pinout_render_action.py
+          timeout: '2400'
+        description: Render the marked package with pin names and a scale reference.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
             working_svg.py.
           file_output: data/working_svg_assembly.svg
@@ -502,20 +543,6 @@ oomlout_ai_roboclick_5:
           resample: lanczos
         - allow_upscale: false
           command: image_resize
-          file_destination: data/working_svg_dimensioned_300.png
-          file_source: data/working_svg_dimensioned.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
-        - allow_upscale: false
-          command: image_resize
-          file_destination: data/working_svg_dimensioned_titles_300.png
-          file_source: data/working_svg_dimensioned_titles.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
-        - allow_upscale: false
-          command: image_resize
           file_destination: data/working_svg_bottom_300.png
           file_source: data/working_svg_bottom.png
           maximum_dimension: 300
@@ -539,7 +566,7 @@ oomlout_ai_roboclick_5:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_4:
+      oomlout_ai_roboclick_5:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -551,6 +578,26 @@ oomlout_ai_roboclick_5:
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_6:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_7:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       part_id: J1
@@ -599,14 +646,14 @@ oomlout_ai_roboclick_5:
           preview: data/working_svg_square_schematic_300.png
           svg: data/working_svg_square_schematic.svg
           title: Square schematic
-        - png: data/working_svg_dimensioned.png
-          preview: data/working_svg_dimensioned_300.png
-          svg: data/working_svg_dimensioned.svg
-          title: Dimensions
-        - png: data/working_svg_dimensioned_titles.png
-          preview: data/working_svg_dimensioned_titles_300.png
-          svg: data/working_svg_dimensioned_titles.svg
-          title: Dimensions with labels
+        - png: data/drawings/dimensions.png
+          preview: data/drawings/dimensions_300.png
+          svg: data/drawings/dimensions.svg
+          title: Envelope dimensions
+        - png: data/drawings/a4.png
+          preview: data/drawings/a4_300.png
+          svg: data/drawings/a4.svg
+          title: A4 engineering sheet
         - png: data/working_svg_top.png
           preview: data/working_svg_top_300.png
           svg: data/working_svg_top.svg
@@ -619,6 +666,7 @@ oomlout_ai_roboclick_5:
           preview: data/working_svg_side_300.png
           svg: data/working_svg_side.svg
           title: Side view
+        dimension_route: catalogue_reference
         file_previews:
         - preview: data/working_svg_square_pins_300.png
           title: Pinout drawing
@@ -638,10 +686,10 @@ oomlout_ai_roboclick_5:
           title: Square summary
         - preview: data/working_svg_square_schematic_300.png
           title: Square schematic
-        - preview: data/working_svg_dimensioned_300.png
-          title: Dimensions
-        - preview: data/working_svg_dimensioned_titles_300.png
-          title: Dimensions with labels
+        - preview: data/drawings/dimensions_300.png
+          title: Envelope dimensions
+        - preview: data/drawings/a4_300.png
+          title: A4 engineering sheet
         - preview: data/working_svg_top_300.png
           title: Top view
         - preview: data/working_svg_bottom_300.png
@@ -674,12 +722,9 @@ oomlout_ai_roboclick_5:
           value: Connector
         - title: Package / style
           value: idc box header
-        - title: Nominal size
-          value: 27.92 × 9.0 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_16_pin
         summary: IDC box header 2×8, 2.54 mm pitch is an OOMP electronic connector
-          definition. It uses the idc box header package or form factor. Its nominal
-          drawing size is 27.92 × 9.0 mm.
+          definition. It uses the idc box header package or form factor.
         taxonomy:
         - level: 1
           value: electronic
@@ -894,13 +939,19 @@ oomlout_ai_roboclick_5:
       url_chat: ''
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_9:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -926,19 +977,6 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
-  actions:
-  - command: run_python
-    description: Inventory published files for the web manifest and the part README
-      file table.
-    file_output: web.yaml
-    file_python: kicad_agents/web_manifest_action.py
-    manifest_config: config_web_manifest.yaml
-    timeout: '600'
-  always_run_on_regeneration: true
-  description: Regenerate the deterministic web.yaml after every other part action.
-  file_test: ''
-  retries_until_complete: 0
 oomp_key: oomp_electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_16_pin
 part_id: J1
 part_number_jlcpcb: C3406
@@ -986,14 +1024,14 @@ part_page:
     preview: data/working_svg_square_schematic_300.png
     svg: data/working_svg_square_schematic.svg
     title: Square schematic
-  - png: data/working_svg_dimensioned.png
-    preview: data/working_svg_dimensioned_300.png
-    svg: data/working_svg_dimensioned.svg
-    title: Dimensions
-  - png: data/working_svg_dimensioned_titles.png
-    preview: data/working_svg_dimensioned_titles_300.png
-    svg: data/working_svg_dimensioned_titles.svg
-    title: Dimensions with labels
+  - png: data/drawings/dimensions.png
+    preview: data/drawings/dimensions_300.png
+    svg: data/drawings/dimensions.svg
+    title: Envelope dimensions
+  - png: data/drawings/a4.png
+    preview: data/drawings/a4_300.png
+    svg: data/drawings/a4.svg
+    title: A4 engineering sheet
   - png: data/working_svg_top.png
     preview: data/working_svg_top_300.png
     svg: data/working_svg_top.svg
@@ -1006,6 +1044,7 @@ part_page:
     preview: data/working_svg_side_300.png
     svg: data/working_svg_side.svg
     title: Side view
+  dimension_route: catalogue_reference
   file_previews:
   - preview: data/working_svg_square_pins_300.png
     title: Pinout drawing
@@ -1025,10 +1064,10 @@ part_page:
     title: Square summary
   - preview: data/working_svg_square_schematic_300.png
     title: Square schematic
-  - preview: data/working_svg_dimensioned_300.png
-    title: Dimensions
-  - preview: data/working_svg_dimensioned_titles_300.png
-    title: Dimensions with labels
+  - preview: data/drawings/dimensions_300.png
+    title: Envelope dimensions
+  - preview: data/drawings/a4_300.png
+    title: A4 engineering sheet
   - preview: data/working_svg_top_300.png
     title: Top view
   - preview: data/working_svg_bottom_300.png
@@ -1061,12 +1100,9 @@ part_page:
     value: Connector
   - title: Package / style
     value: idc box header
-  - title: Nominal size
-    value: 27.92 × 9.0 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_16_pin
   summary: IDC box header 2×8, 2.54 mm pitch is an OOMP electronic connector definition.
-    It uses the idc box header package or form factor. Its nominal drawing size is
-    27.92 × 9.0 mm.
+    It uses the idc box header package or form factor.
   taxonomy:
   - level: 1
     value: electronic

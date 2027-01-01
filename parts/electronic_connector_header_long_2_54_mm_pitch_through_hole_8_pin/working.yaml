@@ -236,20 +236,6 @@ oomlout_ai_roboclick_3:
     resample: lanczos
   - allow_upscale: false
     command: image_resize
-    file_destination: data/working_svg_dimensioned_300.png
-    file_source: data/working_svg_dimensioned.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
-  - allow_upscale: false
-    command: image_resize
-    file_destination: data/working_svg_dimensioned_titles_300.png
-    file_source: data/working_svg_dimensioned_titles.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
-  - allow_upscale: false
-    command: image_resize
     file_destination: data/working_svg_bottom_300.png
     file_source: data/working_svg_bottom.png
     maximum_dimension: 300
@@ -288,6 +274,26 @@ oomlout_ai_roboclick_4:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_7:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -474,20 +480,6 @@ oomlout_ai_roboclick_5:
           resample: lanczos
         - allow_upscale: false
           command: image_resize
-          file_destination: data/working_svg_dimensioned_300.png
-          file_source: data/working_svg_dimensioned.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
-        - allow_upscale: false
-          command: image_resize
-          file_destination: data/working_svg_dimensioned_titles_300.png
-          file_source: data/working_svg_dimensioned_titles.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
-        - allow_upscale: false
-          command: image_resize
           file_destination: data/working_svg_bottom_300.png
           file_source: data/working_svg_bottom.png
           maximum_dimension: 300
@@ -523,6 +515,26 @@ oomlout_ai_roboclick_5:
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_5:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_6:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       oomp_datasheet_common_with: electronic_connector_header_long_2_54_mm_pitch_through_hole_40_pin
@@ -562,14 +574,14 @@ oomlout_ai_roboclick_5:
           preview: data/working_svg_square_schematic_300.png
           svg: data/working_svg_square_schematic.svg
           title: Square schematic
-        - png: data/working_svg_dimensioned.png
-          preview: data/working_svg_dimensioned_300.png
-          svg: data/working_svg_dimensioned.svg
-          title: Dimensions
-        - png: data/working_svg_dimensioned_titles.png
-          preview: data/working_svg_dimensioned_titles_300.png
-          svg: data/working_svg_dimensioned_titles.svg
-          title: Dimensions with labels
+        - png: data/drawings/dimensions.png
+          preview: data/drawings/dimensions_300.png
+          svg: data/drawings/dimensions.svg
+          title: Envelope dimensions
+        - png: data/drawings/a4.png
+          preview: data/drawings/a4_300.png
+          svg: data/drawings/a4.svg
+          title: A4 engineering sheet
         - png: data/working_svg_top.png
           preview: data/working_svg_top_300.png
           svg: data/working_svg_top.svg
@@ -582,6 +594,7 @@ oomlout_ai_roboclick_5:
           preview: data/working_svg_side_300.png
           svg: data/working_svg_side.svg
           title: Side view
+        dimension_route: reviewed
         file_previews:
         - preview: data/working_svg_square_pins_300.png
           title: Pinout drawing
@@ -601,10 +614,10 @@ oomlout_ai_roboclick_5:
           title: Square summary
         - preview: data/working_svg_square_schematic_300.png
           title: Square schematic
-        - preview: data/working_svg_dimensioned_300.png
-          title: Dimensions
-        - preview: data/working_svg_dimensioned_titles_300.png
-          title: Dimensions with labels
+        - preview: data/drawings/dimensions_300.png
+          title: Envelope dimensions
+        - preview: data/drawings/a4_300.png
+          title: A4 engineering sheet
         - preview: data/working_svg_top_300.png
           title: Top view
         - preview: data/working_svg_bottom_300.png
@@ -628,12 +641,12 @@ oomlout_ai_roboclick_5:
           value: Connector
         - title: Package / style
           value: header long
-        - title: Nominal size
-          value: 20.32 × 15.0 mm
+        - title: Outline
+          value: 20.32 ±0.30 × 2.50 ±0.15 mm
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_8_pin
         summary: Long equal-pin header, 8 positions, 2.54 mm pitch is an OOMP electronic
-          connector definition. It uses the header long package or form factor. Its
-          nominal drawing size is 20.32 × 15.0 mm.
+          connector definition. It uses the header long package or form factor. The
+          drawing shows an outline of 20.32 ±0.30 × 2.50 ±0.15 mm.
         taxonomy:
         - level: 1
           value: electronic
@@ -853,13 +866,19 @@ oomlout_ai_roboclick_5:
       url_chat: ''
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\header_reference\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -885,7 +904,7 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
+oomlout_ai_roboclick_9:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -936,14 +955,14 @@ part_page:
     preview: data/working_svg_square_schematic_300.png
     svg: data/working_svg_square_schematic.svg
     title: Square schematic
-  - png: data/working_svg_dimensioned.png
-    preview: data/working_svg_dimensioned_300.png
-    svg: data/working_svg_dimensioned.svg
-    title: Dimensions
-  - png: data/working_svg_dimensioned_titles.png
-    preview: data/working_svg_dimensioned_titles_300.png
-    svg: data/working_svg_dimensioned_titles.svg
-    title: Dimensions with labels
+  - png: data/drawings/dimensions.png
+    preview: data/drawings/dimensions_300.png
+    svg: data/drawings/dimensions.svg
+    title: Envelope dimensions
+  - png: data/drawings/a4.png
+    preview: data/drawings/a4_300.png
+    svg: data/drawings/a4.svg
+    title: A4 engineering sheet
   - png: data/working_svg_top.png
     preview: data/working_svg_top_300.png
     svg: data/working_svg_top.svg
@@ -956,6 +975,7 @@ part_page:
     preview: data/working_svg_side_300.png
     svg: data/working_svg_side.svg
     title: Side view
+  dimension_route: reviewed
   file_previews:
   - preview: data/working_svg_square_pins_300.png
     title: Pinout drawing
@@ -975,10 +995,10 @@ part_page:
     title: Square summary
   - preview: data/working_svg_square_schematic_300.png
     title: Square schematic
-  - preview: data/working_svg_dimensioned_300.png
-    title: Dimensions
-  - preview: data/working_svg_dimensioned_titles_300.png
-    title: Dimensions with labels
+  - preview: data/drawings/dimensions_300.png
+    title: Envelope dimensions
+  - preview: data/drawings/a4_300.png
+    title: A4 engineering sheet
   - preview: data/working_svg_top_300.png
     title: Top view
   - preview: data/working_svg_bottom_300.png
@@ -1002,12 +1022,12 @@ part_page:
     value: Connector
   - title: Package / style
     value: header long
-  - title: Nominal size
-    value: 20.32 × 15.0 mm
+  - title: Outline
+    value: 20.32 ±0.30 × 2.50 ±0.15 mm
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_8_pin
   summary: Long equal-pin header, 8 positions, 2.54 mm pitch is an OOMP electronic
-    connector definition. It uses the header long package or form factor. Its nominal
-    drawing size is 20.32 × 15.0 mm.
+    connector definition. It uses the header long package or form factor. The drawing
+    shows an outline of 20.32 ±0.30 × 2.50 ±0.15 mm.
   taxonomy:
   - level: 1
     value: electronic
