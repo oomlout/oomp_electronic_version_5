@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_rf_power_divider_0805_ttm_technologies_pd0922j5050s2hf",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "ttm_pd0922j5050s2hf",
+    "represented_manufacturer": "TTM Technologies",
+    "represented_mpn": "PD0922J5050S2HF",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ttm_pd0922j5050s2hf.py",
+      "sha256": "6b12e85749a355bd98371f8f2d5a3c8dc8bc335d6c34240a3fc8f7574022342f",
+      "source_url": "https://cdn.ttm.com/repository/products/wireless-xinger/power-dividers/PD0922J5050S2HF/PD0922J5050S2HF.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.04,
+        1.29,
+        0.54
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "index"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_rf_power_divider_0805_ttm_technologies_pd0922j5050s2hf/datsheet.pdf",
+        "sha256": "b68d17d5d94b1da5c2f65b213cbb69c503c079e58e5c2777fde9faf367c1879c",
+        "document": "TTM Technologies PD0922J5050S2HF rev D pp1 and 4. DigiKey 1173-1094-2-ND matches U13 exactly. External 100 \u03a9 resistor required. Representative DigiKey image shows underside.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_ic_rf_power_divider_0805_ttm_technologies_pd0922j5050s2hf/working.yaml",
+        "rule": "P1 top and bottom drawings show a circular index at the middle of the pin 1 end with no text. Retain both markers."
+      },
+      "appearance_status": "P1 top and bottom drawings show a circular index at the middle of the pin 1 end with no text. Retain both markers."
+    },
+    "appearance_status": "P1 and representative underside image. Pale substrate, six metal lands. Approximate corner radii, metal thickness and marker contrast.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "index"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "0ebc0f5bcb51077577fd8be76690e04b72c56d2be0047c88a7fd11da592a489b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b06cd6fc944c56994a98ae5af1328178d7590a4163de22970838e11cac1713f5",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ttm_pd0922j5050s2hf.py",
+    "sha256": "6b12e85749a355bd98371f8f2d5a3c8dc8bc335d6c34240a3fc8f7574022342f",
+    "actual_bounds_mm": [
+      2.04,
+      1.29,
+      0.54
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "termination": 6,
+      "index": 2
+    },
+    "triangle_count": 6012,
+    "source_header": "\"\"\"TTM PD0922J5050S2HF rev D p1, top view, marker at right.\"\"\"\nPART = \"electronic_ic_rf_power_divider_0805_ttm_technologies_pd0922j5050s2hf\"\nPACKAGE = \"ttm_pd0922j5050s2hf\"\nBOUNDS = [2.04, 1.29, .54]\nPAGE = 1\nMATERIALS = {\"ceramic\": (\"plastic\", [.85, .845, .81], .48),\n             \"termination\": (\"metal\", [.77, .76, .75], .32),\n             \"index\": (\"plastic\", [.47, .46, .43], .47)}\n\n\ndef solids():\n    import cadquery as cq\n\n    substrate = cq.Workplane(\"XY\").box(2.04, 1.29, .522).translate((0, 0, .276))\n    yield \"ceramic\", substrate.edges(\"|Z\").fillet(.018).edges(\"not |Z\").chamfer(.006).val()\n    for x in (-.65, 0, .65):\n        for y in (-.49, .49):\n            land = cq.Workplane(\"XY\").box(.30, .22, .015).translate((x, y, .0075))\n            yield \"termination\", land.edges(\"|Z\").fillet(.024).val()\n    for z in (.012, .537):\n        yield \"index\", cq.Workplane(\"XY\", origin=(.87, 0, z)).circle(.10).extrude(.003).val()\n",
+    "generator_sha256": "6b12e85749a355bd98371f8f2d5a3c8dc8bc335d6c34240a3fc8f7574022342f",
+    "adapter_sha256": "258ec0b85754506c49d44f642f97665525498941fe28ad695ad3658fd9085893"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b68d17d5d94b1da5c2f65b213cbb69c503c079e58e5c2777fde9faf367c1879c"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.43,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "index": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.47,
+            0.46,
+            0.43
+          ]
+        },
+        "alpha": 0.47,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 2.04,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination",
+      "index"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "6355cab3163d4183215792789972d4af336360f3320a8109f42e2f49fe935b50",
+      "bytes": 77413
+    },
+    "preview.webp": {
+      "sha256": "f64643e89b633106170e9060ce7d9c702bdfb0455027265d52a553e07042a00e",
+      "bytes": 2306
+    }
+  }
+}

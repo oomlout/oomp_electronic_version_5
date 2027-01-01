@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_optical_particle_olga_14_maxim_integrated_max30105efd_plus_t",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "max30105_oesip14",
+    "represented_manufacturer": "Maxim Integrated",
+    "represented_mpn": "MAX30105EFD+T",
+    "model": {
+      "relative_path": "kicad_agents/display_model_max30105efd.py",
+      "sha256": "9de8a48020429ba1ce6653e086c6824b0511efa59b0f9bacbad1471c6317cfd0",
+      "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX30105.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.3,
+        5.6,
+        1.55
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "coating",
+        "frame",
+        "glass",
+        "termination",
+        "bond",
+        "silicon",
+        "junction",
+        "grid",
+        "emitter"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_optical_particle_olga_14_maxim_integrated_max30105efd_plus_t/datsheet.pdf",
+        "sha256": "6874a580fd6c896cf9f531b9103c2e1511a2232d26d19c8a2f16206c21a872f4",
+        "document": "Maxim MAX30105 Rev. 1 pp. 1, 9 and 32\u201334. F143A5MK+1 OESIP-14, lead-free tape and reel.",
+        "page": 33,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_optical_particle_olga_14_maxim_integrated_max30105efd_plus_t/working.yaml",
+        "rule": "No visible top lettering in https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/7/7/MAX30105_Close_up.jpg . Retain underside index area only."
+      },
+      "appearance_status": "No visible top lettering in https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/5/7/7/MAX30105_Close_up.jpg . Retain underside index area only."
+    },
+    "appearance_status": "KiCad STEP missing. Drawing-based envelope, windows and underside lands. Approximate optical internals, glass, colours and contacts from SEN-14045 close-up.",
+    "disable_bump_for": [
+      "substrate",
+      "coating",
+      "frame",
+      "glass",
+      "termination",
+      "bond",
+      "silicon",
+      "junction",
+      "grid",
+      "emitter"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a87273c5c180060da9539796693b39b46d50d359e7d8a2ea7b1242857ed86bbe",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "d10016e2ea75fc49a2de48836f7b182b12cffa535cf3378a023e5733fdb5d0dd",
+  "model": {
+    "relative_path": "kicad_agents/display_model_max30105efd.py",
+    "sha256": "9de8a48020429ba1ce6653e086c6824b0511efa59b0f9bacbad1471c6317cfd0",
+    "actual_bounds_mm": [
+      3.3,
+      5.6,
+      1.55
+    ],
+    "source_face_colours": {
+      "termination": 15,
+      "substrate": 1,
+      "coating": 2,
+      "glass": 2,
+      "frame": 1,
+      "silicon": 2,
+      "junction": 11,
+      "grid": 20,
+      "bond": 30,
+      "emitter": 1
+    },
+    "triangle_count": 7608,
+    "source_header": "\"\"\"MAX30105, drawing 21-1048 D. Optical detail approximated from SEN-14045.\"\"\"\nPART = \"electronic_ic_sensor_optical_particle_olga_14_maxim_integrated_max30105efd_plus_t\"\nPACKAGE = \"max30105_oesip14\"\nBOUNDS = [3.3, 5.6, 1.55]\nPAGE = 33\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.085, .065, .056], .46),\n    \"coating\": (\"plastic\", [.019, .015, .018], .28),\n    \"frame\": (\"plastic\", [.085, .096, .119], .39),\n    \"glass\": (\"lens\", [.11, .12, .15], .11),\n    \"termination\": (\"metal\", [.72, .39, .085], .31),\n    \"bond\": (\"metal\", [.87, .57, .21], .26),\n    \"silicon\": (\"metal\", [.21, .128, .055], .27),\n    \"junction\": (\"plastic\", [.019, .017, .024], .15),\n    \"grid\": (\"metal\", [.39, .34, .28], .31),\n    \"emitter\": (\"plastic\", [.77, .68, .49], .24),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in (-1.2, 1.2):\n        for i in range(7):\n            yield \"termination\", box(x, 2.4 - .8*i, 0, .70, .30, .018).val()\n    substrate = box(0, 0, .018, 3.3, 5.6, .282)\n    dot = cq.Workplane(\"XY\", origin=(-.45, 2.2, .018)).circle(.125).extrude(.008)\n    yield \"substrate\", substrate.cut(dot).val()\n    yield \"termination\", dot.val()\n    shell = box(0, 0, .30, 3.3, 5.6, 1.05).edges(\"|Z\").fillet(.035)\n    rim = box(0, 0, 1.35, 3.10, 5.40, .20).edges(\">Z\").fillet(.018)\n    frame = box(0, 0, 1.35, 2.58, 4.87, .20).edges(\"|Z\").chamfer(.39)\n    yield \"coating\", rim.cut(frame).val()\n    for y, d in ((.822, 2.75), (-1.64, 1.094)):\n        hole = box(0, y, 1.06, 1.97, d, .60).edges(\"|Z\").fillet(.27)\n        shell, frame = shell.cut(hole), frame.cut(hole)\n        yield \"glass\", box(0, y, 1.46, 1.97, d, .09).edges(\"|Z\").fillet(.27).val()\n    yield \"coating\", shell.val()\n    yield \"frame\", frame.val()\n\n    # Approximate visible dies and bond fingers. No inferred production code.\n    yield \"silicon\", box(0, .87, 1.06, 1.48, 2.34, .14).val()\n    for i in range(5):\n        for j in range(2):\n            yield \"junction\", box((i-2)*.27, 1.28+j*.48, 1.20, .25, .46, .013).val()\n    for i in range(4):\n        for j in range(5):\n            yield \"grid\", box((i-1.5)*.085, .31+(j-2)*.105, 1.20, .062, .08, .014).val()\n    for x in (-.83, .83):\n        for i in range(12):\n            yield \"bond\", box(x, -.23+i*.184, 1.06, .105, .055, .16).val()\n    for x, role in zip((-.62, 0, .62), (\"emitter\", \"junction\", \"silicon\")):\n        yield \"bond\", box(x, -1.64, 1.06, .42, .49, .105).val()\n        yield role, box(x, -1.64, 1.165, .335, .35, .105).edges(\"|Z\").fillet(.025).val()\n        yield \"bond\", box(x, -1.64, 1.27, .055, .055, .012).val()\n",
+    "generator_sha256": "9de8a48020429ba1ce6653e086c6824b0511efa59b0f9bacbad1471c6317cfd0",
+    "adapter_sha256": "50aba3759cc06419d710df167e0c03c89ad955b6738a7e6e197d7f27c79848ae"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6874a580fd6c896cf9f531b9103c2e1511a2232d26d19c8a2f16206c21a872f4"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.53,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.085,
+            0.065,
+            0.056
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      },
+      "frame": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.085,
+            0.096,
+            0.119
+          ]
+        },
+        "alpha": 0.39,
+        "int_ior": 1.52
+      },
+      "glass": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.11,
+            0.12,
+            0.15
+          ]
+        },
+        "roughness": 0.11,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      },
+      "bond": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.87,
+            0.57,
+            0.21
+          ]
+        },
+        "roughness": 0.26,
+        "metallic": 1.0
+      },
+      "silicon": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.21,
+            0.128,
+            0.055
+          ]
+        },
+        "roughness": 0.27,
+        "metallic": 1.0
+      },
+      "junction": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.019,
+            0.017,
+            0.024
+          ]
+        },
+        "alpha": 0.15,
+        "int_ior": 1.52
+      },
+      "grid": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.39,
+            0.34,
+            0.28
+          ]
+        },
+        "roughness": 0.31,
+        "metallic": 1.0
+      },
+      "emitter": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.77,
+            0.68,
+            0.49
+          ]
+        },
+        "alpha": 0.24,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 5.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating",
+      "glass",
+      "frame",
+      "silicon",
+      "junction",
+      "grid",
+      "bond",
+      "emitter"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "6b4fb7b145dff36cc656307ceea67cb11c89eddd83c4737077e8093783598dae",
+      "bytes": 227122
+    },
+    "preview.webp": {
+      "sha256": "4e7fca6794bc834c3b31db77485fa354d50f14078ea2b501ad613eeba74983c7",
+      "bytes": 6200
+    }
+  }
+}

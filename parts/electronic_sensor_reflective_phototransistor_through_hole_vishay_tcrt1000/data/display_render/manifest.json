@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "sensor",
+    "package": "tcrt1000",
+    "represented_manufacturer": "Vishay",
+    "represented_mpn": "TCRT1000",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tcrt1000.py",
+      "sha256": "913d6581c9de621de47c2e8b68805faaa39e44aa0f7af43d4dddf31f068c3c1b",
+      "source_url": "https://www.vishay.com/docs/83752/tcrt1000.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.0,
+        16.0,
+        2.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "window",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000/datsheet.pdf",
+        "sha256": "606fd0e62f6dfc5726d4bacd397fc7b91d1e4cbed2b0ae1868c0694c771b784f",
+        "document": "Vishay 83752 pp. 1\u20132 and 5, upper drawing 6.544-5162.01-4. TCRT1000 bulk with straight leads. Exclude bent TCRT1010 and TCRT5000.",
+        "page": 5,
+        "source_record": "config/zcode_part_details/electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000/working.yaml",
+        "rule": "Vishay p. 1 depicts the optical face with two dark windows and no legend. Do not print electrode labels or part number."
+      },
+      "appearance_status": "Vishay p. 1 depicts the optical face with two dark windows and no legend. Do not print electrode labels or part number."
+    },
+    "appearance_status": "P. 5 straight leads. Windows, stop tab contours, radii, lead depth and finish approximate. Body and uncut lead envelope nominal.",
+    "disable_bump_for": [
+      "coating",
+      "window",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "e424f6a969b36c57690e244b6763ff8f8ed40dfdcfbd1c566d0ef1315e536675",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "1f9731371814ea1c82182db8280b5470ce10961df2d77119e10d425a2777c8ba",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tcrt1000.py",
+    "sha256": "913d6581c9de621de47c2e8b68805faaa39e44aa0f7af43d4dddf31f068c3c1b",
+    "actual_bounds_mm": [
+      7.0,
+      16.0,
+      2.5
+    ],
+    "source_face_colours": {
+      "window": 2,
+      "coating": 1,
+      "termination": 4
+    },
+    "triangle_count": 20396,
+    "source_header": "\"\"\"Vishay 83752 p.5 straight leads, optical face up with anode at left.\"\"\"\nPART = \"electronic_sensor_reflective_phototransistor_through_hole_vishay_tcrt1000\"\nPACKAGE = \"tcrt1000\"\nBOUNDS = [7., 16., 2.5]\nPAGE = 5\nMATERIALS = {\n    \"coating\": (\"plastic\", [.021, .018, .025], .47),\n    \"window\": (\"lens\", [.012, .009, .019], .19),\n    \"termination\": (\"metal\", [.71, .70, .66], .35),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    case = cq.Workplane(\"XY\", origin=(0,6,1.25)).box(7.,4.,2.5).edges().fillet(.068)\n    for x in (-1.27,1.27):\n        opening = cq.Workplane(\"XY\", origin=(x,6.2,2.35)).circle(.90).extrude(.18)\n        case = case.cut(opening)\n        yield \"window\", cq.Workplane(\"XY\", origin=(x,6.2,2.35)).circle(.892).extrude(.147).val()\n    yield \"coating\", case.val()\n    for x in (-2.54,-1.27,1.27,2.54):\n        # Four stamped terminals, the stop ears point away from each pair.\n        s = 1 if x in (-1.27,2.54) else -1\n        outline = [(-.25,-8),(.25,-8),(.25,1.9),(.75,1.9),(.75,2.51),\n                   (.25,2.51),(.25,3.3),(.406,4),(-.406,4),(-.25,3.3),\n                   (-.25,2.51),(-.34,2.51),(-.34,1.9),(-.25,1.9)]\n        pin = cq.Workplane(\"XY\", origin=(x,0,1.05)).polyline([(s*u,v) for u,v in outline])\n        yield \"termination\", pin.close().extrude(.3).edges(\"|Z\").fillet(.025).val()\n",
+    "generator_sha256": "913d6581c9de621de47c2e8b68805faaa39e44aa0f7af43d4dddf31f068c3c1b",
+    "adapter_sha256": "41f257583ee3d1f73249093381ed4c081a7116eea06d89d2a59825ef86aaceb0"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "606fd0e62f6dfc5726d4bacd397fc7b91d1e4cbed2b0ae1868c0694c771b784f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.55,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "window": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.012,
+            0.009,
+            0.019
+          ]
+        },
+        "roughness": 0.19,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      }
+    },
+    "normalized_unit_mm": 16.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "window",
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b6fdcb6be3fa6875eef6f8a1702ecf67fd212d3aa0d1e501748943ded6f0933a",
+      "bytes": 170513
+    },
+    "preview.webp": {
+      "sha256": "fc6795d862f5080eae5dd261663be357008e98f459064249ce787c0e953fb5bf",
+      "bytes": 4922
+    }
+  }
+}

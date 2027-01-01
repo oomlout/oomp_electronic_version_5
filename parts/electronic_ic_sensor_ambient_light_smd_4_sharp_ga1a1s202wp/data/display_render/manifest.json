@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_ambient_light_smd_4_sharp_ga1a1s202wp",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "ga1a1s202wp",
+    "represented_manufacturer": "Sharp",
+    "represented_mpn": "GA1A1S202WP",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ga1a1s202wp.py",
+      "sha256": "02c35c8b3fe38ef912dc39c0c056a2c6e5a311ed700dc55dd149a20e71a6c872",
+      "source_url": "https://cdn-shop.adafruit.com/datasheets/GA1A1S202WP_Spec.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2,
+        1.6,
+        0.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "coating"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_ambient_light_smd_4_sharp_ga1a1s202wp/datsheet.pdf",
+        "sha256": "a3ab1fbe3bb6a96d2418e31ae23be6bd5c14053051061cf93465527c9e71af13",
+        "document": "Sharp GA1A1S202WP ED-07G046 CY14103L02 via Adafruit. Outline, plating and pattern p. 6, ratings p. 7.",
+        "page": 6,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_ambient_light_smd_4_sharp_ga1a1s202wp/working.yaml",
+        "rule": "No fixed package text established. Keep the optical face clear."
+      },
+      "appearance_status": "No fixed package text established. Keep the optical face clear."
+    },
+    "appearance_status": "Nominal stepped body with optical centre shown schematically. Draft, recess and tint approximate.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "coating"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "b1e75fca559ad81902432e9fd1dddf76d7fa503b19a32aafb7cfcee02ce1cde1",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "3431d99211c96078c74939e8463eed67afd91480d20069372c9ad527863d4a22",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ga1a1s202wp.py",
+    "sha256": "02c35c8b3fe38ef912dc39c0c056a2c6e5a311ed700dc55dd149a20e71a6c872",
+    "actual_bounds_mm": [
+      2.0,
+      1.6,
+      0.6000000000000001
+    ],
+    "source_face_colours": {
+      "termination": 4,
+      "substrate": 2,
+      "coating": 1
+    },
+    "triangle_count": 1596,
+    "source_header": "\"\"\"GA1A1S202WP Nominal display model in millimetres.\"\"\"\nPART = \"electronic_ic_sensor_ambient_light_smd_4_sharp_ga1a1s202wp\"\nPACKAGE = \"ga1a1s202wp\"\nBOUNDS = [2, 1.6, 0.6]\nPAGE = 6\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.035, .033, .029], .43),\n    \"termination\": (\"metal\", [.86, .59, .17], .32),\n    \"coating\": (\"plastic\", [.14, .11, .105], .19),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in (-.7, .7):\n        for y in (-.5, .5):\n            yield \"termination\", box(x, y, 0, .4, .4, .02).val()\n    yield \"substrate\", box(0, 0, .02, 2, 1.6, .18).val()\n    lid = box(0, 0, .2, 1.93, 1.53, .40).edges(\"|Z\").fillet(.032)\n    step = box(0, .75, .49, 2, .28, .16)\n    optic = cq.Workplane(\"XY\", origin=(-.23, 0, .58)).circle(.24).extrude(.02)\n    yield \"coating\", lid.cut(step).cut(optic).val()\n    yield \"substrate\", optic.val()\n",
+    "generator_sha256": "02c35c8b3fe38ef912dc39c0c056a2c6e5a311ed700dc55dd149a20e71a6c872",
+    "adapter_sha256": "62b223221def58726c561ef7e5d560d3ef38fe82302ab3599d3021a49579a317"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "a3ab1fbe3bb6a96d2418e31ae23be6bd5c14053051061cf93465527c9e71af13"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.44,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.035,
+            0.033,
+            0.029
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b1125dc5ece3a990a96a88bd1b40e4fdf36ed30d2ca2d02a8a31546829cbd400",
+      "bytes": 165666
+    },
+    "preview.webp": {
+      "sha256": "f3f310891b2775bec2d0fb7b71c600ea4c9091111f11ea63e4282c1d8ee8eb7e",
+      "bytes": 4424
+    }
+  }
+}

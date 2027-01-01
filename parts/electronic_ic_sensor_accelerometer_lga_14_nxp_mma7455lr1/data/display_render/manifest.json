@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_accelerometer_lga_14_nxp_mma7455lr1",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "lga_14_case_1977_01",
+    "represented_manufacturer": "NXP",
+    "represented_mpn": "MMA7455LR1",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mma7455l.py",
+      "sha256": "c8fad66d4065b6aeed1bf5028dcc139bb2044eedd66152a02652060752e7f661",
+      "source_url": "https://www.nxp.com/docs/en/data-sheet/MMA7455L.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        5.0,
+        1.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_accelerometer_lga_14_nxp_mma7455lr1/datsheet.pdf",
+        "sha256": "bfcebb6d9933bcbbe1dd421f4a9677d5cee7bcdf506426914f48edb6ffbebaa3",
+        "document": "Freescale MMA7455L Rev 10 via NXP pp. 1, 5, 7, 29\u201331 and 33\u201334. Generic DigiKey 14-LGA illustration in queue/301_600/evidence/583/.",
+        "page": 33,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_accelerometer_lga_14_nxp_mma7455lr1/working.yaml",
+        "rule": "Index per p. 33. DigiKey 14-LGA package illustration does not establish text. Omit lettering pending a verified part photo or marking table."
+      },
+      "appearance_status": "Index per p. 33. DigiKey 14-LGA package illustration does not establish text. Omit lettering pending a verified part photo or marking table."
+    },
+    "appearance_status": "Drawing model case 1977-01. Gold tone and index depth illustrative. Generic KiCad ST LGA-14 STEP measures 0.78 high with 0.60 \u00d7 0.32 contacts and is unsuitable.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "75b3e8320a36a007bad1158419c1b2bf3dee2a53da65861d4a180c782a42f9e1",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "64ef6809ce6bd285e734eb4e25f801f8083201ef507c3851105172d5c46555a5",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mma7455l.py",
+    "sha256": "c8fad66d4065b6aeed1bf5028dcc139bb2044eedd66152a02652060752e7f661",
+    "actual_bounds_mm": [
+      3.0,
+      5.0,
+      1.0
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 14
+    },
+    "triangle_count": 8404,
+    "source_header": "\"\"\"Freescale MMA7455L Rev 10, case 1977-01, page 33. Top view, +Y up.\"\"\"\nPART = \"electronic_ic_sensor_accelerometer_lga_14_nxp_mma7455lr1\"\nPACKAGE = \"lga_14_case_1977_01\"\nBOUNDS = [3., 5., 1.]\nPAGE = 33\nMATERIALS = {\n    \"coating\": (\"plastic\", [.022, .021, .024], .45),\n    \"termination\": (\"metal\", [.84, .58, .24], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n    body = cq.Workplane(\"XY\", origin=(0, 0, .02)).rect(3, 5).extrude(.98)\n    body = body.edges(\"|Z\").fillet(.034).edges(\">Z\").fillet(.028)\n    recess = cq.Workplane(\"XY\", origin=(-1.02, 2.02, .97)).circle(.125).extrude(.05)\n    yield \"coating\", body.cut(recess).val()\n    for side in (-1, 1):\n        for y in (-2., -1.2, -.4, .4, 1.2, 2.):\n            yield \"termination\", cq.Workplane(\"XY\", origin=(side, y, 0)).rect(.8, .5).extrude(.02).val()\n        yield \"termination\", cq.Workplane(\"XY\", origin=(0, 2 * side, 0)).rect(.5, .8).extrude(.02).val()\n",
+    "generator_sha256": "c8fad66d4065b6aeed1bf5028dcc139bb2044eedd66152a02652060752e7f661",
+    "adapter_sha256": "a09473bd1b1d796927137cd566a351d78bad808f36c7568a6f7491b934ef209e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "bfcebb6d9933bcbbe1dd421f4a9677d5cee7bcdf506426914f48edb6ffbebaa3"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.45,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "05527632e7af53e37ec8b1a5f475859ea1359ec4f6d2a8747d1ccaa76e5f2688",
+      "bytes": 144704
+    },
+    "preview.webp": {
+      "sha256": "fcb6a404e9c2b27421268ed8beafb04b9e823208a794168576d3249a68071f1d",
+      "bytes": 4186
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_gyroscope_3_axis_qfn_24_invensense_imu_3000",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "imu_3000",
+    "represented_manufacturer": "InvenSense",
+    "represented_mpn": "IMU-3000",
+    "model": {
+      "relative_path": "kicad_agents/display_model_imu_3000.py",
+      "sha256": "467dbc7c9624fd675347a85c58ad64894a30791361af4809cfaa59e0ad1906ae",
+      "source_url": "https://strawberry-linux.com/pub/ps-imu-3000a-00-01.1.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4,
+        4,
+        0.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "InvenSense\nIMU-3000",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_gyroscope_3_axis_qfn_24_invensense_imu_3000/datsheet.pdf",
+        "sha256": "20984a0eb4501cb9971d3bce1069cfe49679c77a2fa0b443c504b45bedc4b5d2",
+        "document": "InvenSense PS-IMU-3000A-00-01.1 Rev. 1.1, pp. 7\u20139, 14\u201315, 44\u201346, 51. Manufacturer specification archived by Strawberry Linux. DigiKey 5413833 lists obsolete.",
+        "page": 51,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_gyroscope_3_axis_qfn_24_invensense_imu_3000/working.yaml",
+        "rule": "Top view p. 51 section 11.11. InvenSense over IMU-3000 below the upper-left pin mark. Exclude traceability, foundry, vendor, year, week and revision fields."
+      },
+      "appearance_status": "Top view p. 51 section 11.11. InvenSense over IMU-3000 below the upper-left pin mark. Exclude traceability, foundry, vendor, year, week and revision fields.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.6,
+      "maximum_height_mm": 0.92,
+      "offset_y_mm": 0.3
+    },
+    "appearance_status": "Follow mechanical table p. 44 for the asymmetric dry die pad. The p. 45 PCB table lists X and Y in the opposite order. Lead corner relief and lettering placement illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "2794271787ab5259d45970b7ccf3b10fbe2994c973e124d5738243c50f7feaa7",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "e7fc3cb9c3ec3d6e7054f4afcea95481bb1c2ce74bbbdad61b16fa5301d25cb7",
+  "model": {
+    "relative_path": "kicad_agents/display_model_imu_3000.py",
+    "sha256": "467dbc7c9624fd675347a85c58ad64894a30791361af4809cfaa59e0ad1906ae",
+    "actual_bounds_mm": [
+      4.0,
+      4.0,
+      0.9
+    ],
+    "source_face_colours": {
+      "termination": 25,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 34000,
+    "source_header": "\"\"\"InvenSense PS-IMU-3000A-00-01.1 pp. 44, 51. Dry centre pad.\"\"\"\nPART = \"electronic_ic_sensor_gyroscope_3_axis_qfn_24_invensense_imu_3000\"\nPACKAGE = \"imu_3000\"\nBOUNDS = [4, 4, 0.9]\nPAGE = 51\nMARKING = dict(policy=\"verified_literal\", text=\"InvenSense\\nIMU-3000\", physical_aspect=True,\n               maximum_width_mm=2.60, maximum_height_mm=.92, offset_y_mm=.30)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    size, _, height = BOUNDS\n    body = box(0, 0, .02, size, size, height-.02).edges(\"|Z\").fillet(.043).edges(\">Z\").fillet(.035)\n    for i in range(6):\n        u = (i - 2.5) * .5\n        for sign in (-1, 1):\n            for x, y, w, d in ((sign*1.825, u, .35, .25), (u, sign*1.8, .25, .4)):\n                land = box(x, y, 0, w, d, .2).edges(\"|Z\").fillet(.017)\n                body = body.cut(land)\n                yield \"termination\", land.val()\n    pad = [(-1.50, -1.40), (1.50, -1.40), (1.50, 1.40), (-1.34, 1.40), (-1.50, 1.24)]\n    yield \"termination\", cq.Workplane(\"XY\").polyline(pad).close().extrude(.02).val()\n    dot = cq.Workplane(\"XY\", origin=(-size*.37, size*.37, height-.01)).circle(size*.034).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "467dbc7c9624fd675347a85c58ad64894a30791361af4809cfaa59e0ad1906ae",
+    "adapter_sha256": "2998109e8d4b8c2beb0b954c681e269912b49e80a8456fce9982bdabe7af9486"
+  },
+  "marking": {
+    "text": "InvenSense\nIMU-3000",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "20984a0eb4501cb9971d3bce1069cfe49679c77a2fa0b443c504b45bedc4b5d2"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.85,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 4.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "387e0f96e29fbd32078d5480e5418b47f8fba1be586fb0bb1eb44d5454c2c252",
+      "bytes": 194979
+    },
+    "preview.webp": {
+      "sha256": "9992e1c26c14266dc72463df82441c1d93298c6173194c429384abeb875a3b60",
+      "bytes": 6650
+    }
+  }
+}

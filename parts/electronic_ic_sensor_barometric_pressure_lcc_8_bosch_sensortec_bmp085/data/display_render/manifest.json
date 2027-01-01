@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_barometric_pressure_lcc_8_bosch_sensortec_bmp085",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "integrated_circuit",
+    "package": "lcc_8_bmp085",
+    "model": {
+      "relative_path": "kicad_agents/display_model_bosch_bmp085.py",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8604408113143291904-C20555436.pdf",
+      "copyright": "Procedural model generated in this repository",
+      "license": "Project source; procedural display geometry",
+      "expected_bounds_mm": [
+        5,
+        5,
+        1.206
+      ],
+      "dimension_tolerance_mm": 0.015,
+      "sha256": "1943e7c5b1dcddbf381de003084862de267f13c1662ba8c55d26b1918efc2f19",
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "required_adapter": {
+        "module": "display_render_bosch_bmp085",
+        "sha256": "e77f43af75e6e7e136a1a20ea8e412c14916137d4fbb45dff5017fbd881b6c57"
+      }
+    },
+    "represented_manufacturer": "Bosch Sensortec",
+    "represented_mpn": "BMP085",
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "144",
+      "font_file": "arialbd.ttf",
+      "rotation_degrees": 0,
+      "offset_x_mm": 0.9,
+      "maximum_width_mm": 0.9,
+      "maximum_height_mm": 0.45,
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_barometric_pressure_lcc_8_bosch_sensortec_bmp085/datsheet.pdf",
+        "sha256": "acf81e807b2bbfc469dad5aec2923c1b3ec69e53a8362a5f84b72c283acac88e",
+        "document": "Bosch BMP085 rev 1.2 pp. 20, 22: dimensions and laser marking",
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_barometric_pressure_lcc_8_bosch_sensortec_bmp085/working.yaml"
+      },
+      "appearance_status": "Bosch p. 22 specifies logo, centred vent, 144 and pin-one relationship; variable codes omitted. Text, logo and finish illustrative."
+    },
+    "appearance_status": "Draft 5 x 5 x 1.2 mm LCC8 illustration with centred vent and extended pad 8. Corner details, finish, vent depth and index size are illustrative; not fabrication CAD.",
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 512
+    },
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ]
+  },
+  "input_fingerprint": "002f20f3651b810c93d8cf673932af68e3722474742bc12a3bc1f6ec6d73ca31",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "0d2260ae086abffe29ed6cf93f74c150fa1db5260db31160de740c296ef8a7b5",
+  "model": {
+    "relative_path": "kicad_agents/display_model_bosch_bmp085.py",
+    "sha256": "1943e7c5b1dcddbf381de003084862de267f13c1662ba8c55d26b1918efc2f19",
+    "actual_bounds_mm": [
+      5.0,
+      5.0,
+      1.206
+    ],
+    "source_face_colours": {
+      "drawing_based": 1
+    },
+    "triangle_count": 3288,
+    "source_header": "Procedural display-only geometry; see kicad_agents/display_model_bosch_bmp085.py",
+    "generator_sha256": "1943e7c5b1dcddbf381de003084862de267f13c1662ba8c55d26b1918efc2f19",
+    "adapter_sha256": "e77f43af75e6e7e136a1a20ea8e412c14916137d4fbb45dff5017fbd881b6c57",
+    "marking_symbol_sha256": {
+      "logo": "84f3e20bde1d3f2774af0a25c5aff2b82161d7e55efa9944d209a8415395c6d2"
+    }
+  },
+  "marking": {
+    "text": "144",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "acf81e807b2bbfc469dad5aec2923c1b3ec69e53a8362a5f84b72c283acac88e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.12,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.7,
+            0.51,
+            0.2
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.28
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.04,
+            0.065,
+            0.025
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.48
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.006,
+            0.007,
+            0.008
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomp-display-pai583ev\\marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.56,
+              0.59,
+              0.62
+            ]
+          },
+          "metallic": 1.0,
+          "roughness": 0.3
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.025,
+              0.027,
+              0.029
+            ]
+          },
+          "alpha": 0.4,
+          "int_ior": 1.48
+        }
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "3ecb7fc5ea3655055eaff28755650c361a4398d20c789afac11d1cfc2911dab5",
+  "artifacts": {
+    "render.png": {
+      "sha256": "7a9b40a61c88710d2559f235bcf562ea031ba665ecdda64c70eaf0027dc0218d",
+      "bytes": 183086
+    },
+    "preview.webp": {
+      "sha256": "ff68178a6ce3dd0e00e25117ede09d20056b9bfa7a60cfd27a7d8a198ae6459e",
+      "bytes": 6096
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "max44009edt",
+    "represented_manufacturer": "Maxim Integrated",
+    "represented_mpn": "MAX44009EDT+",
+    "model": {
+      "relative_path": "kicad_agents/display_model_max44009edt.py",
+      "sha256": "cae353d3828dc026721f62480e9160bc3dcde7bbe5d95b02e290f5b4301ca3c4",
+      "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/max44009.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.0,
+        2.0,
+        0.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "die",
+        "sensor",
+        "window"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt/datsheet.pdf",
+        "sha256": "c8cba7a5ed84382f05e9e72d24256ec9bd20d20e02f592247bd977332fad0309",
+        "document": "Maxim MAX44009 pp. 1, 5\u20136 and 18\u201319. ADI outline 21-0490 Rev E and Adafruit 6498 top view at queue/301_600/evidence/520/package.pdf and photo.jpg.",
+        "page": 18,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt/working.yaml",
+        "rule": "Drawing shows bottom marking placeholders. Adafruit 6498 has a clear optical top and a board index. No top lettering or invented bottom codes."
+      },
+      "appearance_status": "Drawing shows bottom marking placeholders. Adafruit 6498 has a clear optical top and a board index. No top lettering or invented bottom codes."
+    },
+    "appearance_status": "Fig. 9 active area beneath a tinted clear cover. Die boundary, materials, vertical stack and metal edges illustrative. No optical performance implied.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "die",
+      "sensor",
+      "window"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7c3bb015622b70222fa511c93455533c7fcd727d01b54aa0af261cc1776ad304",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "84bd6a8b5dd7259e94da474dfbbfe20bf8da894b1ce031953bacdf11f79f6a05",
+  "model": {
+    "relative_path": "kicad_agents/display_model_max44009edt.py",
+    "sha256": "cae353d3828dc026721f62480e9160bc3dcde7bbe5d95b02e290f5b4301ca3c4",
+    "actual_bounds_mm": [
+      2.0,
+      2.0,
+      0.6
+    ],
+    "source_face_colours": {
+      "termination": 7,
+      "coating": 1,
+      "die": 1,
+      "sensor": 1,
+      "window": 1
+    },
+    "triangle_count": 9742,
+    "source_header": "\"\"\"MAX44009. Fig. 9 in the top view, with pin 1 at upper left.\"\"\"\nPART = \"electronic_ic_sensor_ambient_light_utdfn_opto_6_maxim_integrated_max44009edt\"\nPACKAGE = \"max44009edt\"\nBOUNDS = [2., 2., .60]\nPAGE = 18\nMATERIALS = {\n    \"coating\": (\"plastic\", [.008, .012, .009], .27),\n    \"termination\": (\"metal\", [.73, .73, .70], .28),\n    \"die\": (\"metal\", [.23, .114, .022], .32),\n    \"sensor\": (\"metal\", [.016, .023, .024], .3),\n    \"window\": (\"lens\", [.048, .045, .008], .13),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    base = box(0, 0, 0, 2., 2., .25).edges(\"|Z\").fillet(.035)\n    contacts = [box(0, 0, 0, .65, 1.35, .203)]\n    for side in (-1, 1):\n        for y in (-.65, 0, .65):\n            contacts.append(box(.85 * side, y, 0, .30, .25, .203))\n    for land in contacts:\n        base = base.cut(land)\n        yield \"termination\", land.val()\n    yield \"coating\", base.val()\n    die = box(0, 0, .25, .98, 1.52, .14)\n    # X spans -0.25 to +0.12 and Y spans -0.13 to +0.24 in Fig. 9.\n    sensor = box(-.065, .055, .37, .37, .37, .02)\n    yield \"die\", die.cut(sensor).val()\n    yield \"sensor\", sensor.val()\n    cover = box(0, 0, .25, 2., 2., .35).edges(\"|Z\").fillet(.035).edges(\">Z\").fillet(.016)\n    yield \"window\", cover.cut(die).val()\n",
+    "generator_sha256": "cae353d3828dc026721f62480e9160bc3dcde7bbe5d95b02e290f5b4301ca3c4",
+    "adapter_sha256": "e9a9a040b91cf31090e889121043f3dc47d7432da770a13b084f68d4f81e6133"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c8cba7a5ed84382f05e9e72d24256ec9bd20d20e02f592247bd977332fad0309"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.73,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "die": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.23,
+            0.114,
+            0.022
+          ]
+        },
+        "roughness": 0.32,
+        "metallic": 1.0
+      },
+      "sensor": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.016,
+            0.023,
+            0.024
+          ]
+        },
+        "roughness": 0.3,
+        "metallic": 1.0
+      },
+      "window": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.048,
+            0.045,
+            0.008
+          ]
+        },
+        "roughness": 0.13,
+        "eta": 1.5,
+        "spec_trans": 0.24
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "die",
+      "sensor",
+      "window"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "46c605603b2db2c0cdc682ae4a7d54658a0e0edb1a6a62a8ab378d8f8519b96d",
+      "bytes": 200446
+    },
+    "preview.webp": {
+      "sha256": "ddbee0d5ac0efa4366022c8c1e1e8019aabdaff67c2ec97725fe0483116c6de1",
+      "bytes": 5594
+    }
+  }
+}

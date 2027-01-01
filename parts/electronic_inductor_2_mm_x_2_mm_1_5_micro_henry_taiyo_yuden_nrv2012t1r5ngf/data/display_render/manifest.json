@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_2_mm_x_2_mm_1_5_micro_henry_taiyo_yuden_nrv2012t1r5ngf",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "nrv2012t1r5ngf",
+    "represented_manufacturer": "Taiyo Yuden",
+    "represented_mpn": "NRV2012T1R5NGF",
+    "model": {
+      "relative_path": "kicad_agents/display_model_nrv2012t1r5ngf.py",
+      "sha256": "c8a8f2e7955684cca2b4ffbfbf36e2d27fb429854d4ee13541a192e85a734681",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589871673911640064-C2042845.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.0,
+        2.0,
+        1.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_2_mm_x_2_mm_1_5_micro_henry_taiyo_yuden_nrv2012t1r5ngf/datsheet.pdf",
+        "sha256": "433026db37d85d5d3f6c38f53e0cc769b1bbb988060f12d4432f720e6cb69761",
+        "document": "Taiyo Yuden NR series catalogue pp. 3 and 5 of the saved PDF. Use NRV2012 row in shared NRS2012/NRV2012 dimensional group and NRV2012T 1R5N GF electrical row.",
+        "page": 3,
+        "source_record": "config/zcode_part_details/electronic_inductor_2_mm_x_2_mm_1_5_micro_henry_taiyo_yuden_nrv2012t1r5ngf/working.yaml",
+        "rule": "No text visible on octagonal top in C2042845 image or manufacturer drawing. Omit legend."
+      },
+      "appearance_status": "No text visible on octagonal top in C2042845 image or manufacturer drawing. Omit legend."
+    },
+    "appearance_status": "Octagonal top, exposed winding ends and underside lands. Winding detail and core relief illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "ff2a466d19fab97d5466d3d2d914920d0665ce86d3162e51559453377b8aa31f",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "831aace2d9b4f6237d4625b6b7876714ecbfc1e1cf4545ac5578b074a5904ffc",
+  "model": {
+    "relative_path": "kicad_agents/display_model_nrv2012t1r5ngf.py",
+    "sha256": "c8a8f2e7955684cca2b4ffbfbf36e2d27fb429854d4ee13541a192e85a734681",
+    "actual_bounds_mm": [
+      2.0,
+      2.0,
+      1.2000000000000002
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "ceramic": 1,
+      "termination": 2,
+      "pin_indicator": 2
+    },
+    "triangle_count": 3252,
+    "source_header": "\"\"\"Taiyo Yuden NRV2012T1R5NGF with octagonal core and bottom contacts.\"\"\"\nPART = \"electronic_inductor_2_mm_x_2_mm_1_5_micro_henry_taiyo_yuden_nrv2012t1r5ngf\"\nPACKAGE = \"nrv2012t1r5ngf\"\nBOUNDS = [2., 2., 1.2]\nPAGE = 3\nMATERIALS = {\n    \"coating\": (\"plastic\", [.12, .113, .114], .58),\n    \"ceramic\": (\"plastic\", [.225, .218, .21], .52),\n    \"termination\": (\"metal\", [.74, .72, .68], .30),\n    \"pin_indicator\": (\"metal\", [.68, .28, .13], .42),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w,d,h,centered=(True,True,False))\n\n    base = box(0,0,.09,2.,2.,1.02).edges(\"|Z\").chamfer(.38)\n    yield \"coating\", base.edges(\">Z\").fillet(.04).val()\n    top = box(0,0,1.11,1.97,1.97,.09).edges(\"|Z\").chamfer(.55)\n    yield \"ceramic\", top.edges(\">Z\").fillet(.027).val()\n    for side in (-1, 1):\n        yield \"termination\", box(side*.75,0,0,.5,1.25,.09).edges(\"|Z\").fillet(.04).val()\n        turn = cq.Workplane(\"YZ\",origin=(side*.99,side*.37,.16)).circle(.042).extrude(side*.01)\n        yield \"pin_indicator\", turn.val()\n",
+    "generator_sha256": "c8a8f2e7955684cca2b4ffbfbf36e2d27fb429854d4ee13541a192e85a734681",
+    "adapter_sha256": "18f899b11d384b26093492b26dcd7988d81be2db278d5f0d3c647f077e6bb805"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "433026db37d85d5d3f6c38f53e0cc769b1bbb988060f12d4432f720e6cb69761"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.54,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5888541cd07d634427993b6eff611e248784d1c1fcfac5b87f327c87c9a91bd2",
+      "bytes": 159848
+    },
+    "preview.webp": {
+      "sha256": "9321688fe4298dcd4c597409f5a0e6b53d7c1fcedac7a1c034380f055ea9d81a",
+      "bytes": 3910
+    }
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp40_d_r4",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "sgp40_d_r4",
+    "represented_manufacturer": "Sensirion",
+    "represented_mpn": "SGP40-D-R4",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sgp40_d_r4.py",
+      "sha256": "91927df10104c2d12ef2b90df2fc9a482547ac17cad0865d85fdca20543c9b1f",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588918883666808832-C2874215.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.44,
+        2.44,
+        0.85
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "port",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "SGP40",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp40_d_r4/datsheet.pdf",
+        "sha256": "3bce16281d226f224c60128a13a149afcabb144051c89779259aab03a3900636",
+        "document": "Sensirion SGP40 v1.1 September 2021 pp. 6\u20137 electrical and pins, pp. 15\u201316 figures 12\u201314.",
+        "page": 15,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp40_d_r4/working.yaml",
+        "rule": "Figure 12 and JLC C2874215 photograph, index then SGP40. Exclude the four tracking characters."
+      },
+      "appearance_status": "Figure 12 and JLC C2874215 photograph, index then SGP40. Exclude the four tracking characters.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.42,
+      "maximum_height_mm": 0.48,
+      "text_regions_mm": [
+        [
+          "SGP40",
+          0,
+          0.85,
+          1.38,
+          0.33
+        ]
+      ]
+    },
+    "appearance_status": "Nominal envelope and lands. Aperture depth, surface finish and legend placement illustrative. No internal die geometry.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "port",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "bb16e88cb9558f2418286418365949983f67f762cafd225917ccd63efadd79fa",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "efc918559ef2567c60954fee748b0b2b3c9c88c0afc716a88d6e6a1156863e86",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sgp40_d_r4.py",
+    "sha256": "91927df10104c2d12ef2b90df2fc9a482547ac17cad0865d85fdca20543c9b1f",
+    "actual_bounds_mm": [
+      2.44,
+      2.44,
+      0.85
+    ],
+    "source_face_colours": {
+      "termination": 7,
+      "pin_indicator": 1,
+      "coating": 1,
+      "port": 1
+    },
+    "triangle_count": 16068,
+    "source_header": "\"\"\"Sensirion SGP40-D-R4 nominal display model. +Y is up in the marking diagram.\"\"\"\nPART = \"electronic_ic_sensor_gas_voc_dfn_6_sensirion_sgp40_d_r4\"\nPACKAGE = \"sgp40_d_r4\"\nBOUNDS = [2.44, 2.44, 0.85]\nPAGE = 15\nMARKING = dict(policy=\"verified_literal\", text=\"SGP40\", physical_aspect=True,\n               maximum_width_mm=1.42, maximum_height_mm=.48,\n               text_regions_mm=[[\"SGP40\",0,0.85,1.38,0.33]])\nINK = (\"plastic\", [.69, .68, .62], .43)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.038, .036, .037], .47),\n    \"termination\": (\"metal\", [.77, .74, .68], .32),\n    \"port\": (\"plastic\", [.77, .73, .63], .58),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    w, d, h = BOUNDS\n    body = box(0, 0, .02, w, d, h-.02).edges(\"|Z\").fillet(.032).edges(\">Z\").fillet(.022)\n    for u in (-.8, 0, .8):\n        for sign in (-1, 1):\n            land = box(sign*(w-.35)/2, u, 0, .35, 0.4, .15).edges(\"|Z\").fillet(.025)\n            body = body.cut(land)\n            yield \"termination\", land.val()\n    ep = box(0, 0, 0, 1.25, 1.64, .02).edges(\"|Z and <X and >Y\").chamfer(.30)\n    yield \"termination\", ep.val()\n    port = cq.Workplane(\"XY\", origin=(.32, -.32, h-.12)).circle(0.4).extrude(.12)\n    dot = cq.Workplane(\"XY\", origin=(-.92, .87, h-.01)).circle(.118).extrude(.01)\n    body = body.cut(dot)\n    yield \"pin_indicator\", dot.val()\n    yield \"coating\", body.cut(port).val()\n    yield \"port\", port.intersect(box(0, 0, h-.12, w, d, .078)).val()\n",
+    "generator_sha256": "91927df10104c2d12ef2b90df2fc9a482547ac17cad0865d85fdca20543c9b1f",
+    "adapter_sha256": "3c3b76bf5a8252ea6e35c99d61bf50bf6e6632351550da88285da27715fe4649"
+  },
+  "marking": {
+    "text": "SGP40",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "3bce16281d226f224c60128a13a149afcabb144051c89779259aab03a3900636"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.58,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.038,
+              0.036,
+              0.037
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.69,
+              0.68,
+              0.62
+            ]
+          },
+          "alpha": 0.43,
+          "int_ior": 1.52
+        }
+      },
+      "port": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.77,
+            0.73,
+            0.63
+          ]
+        },
+        "alpha": 0.58,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 2.44,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "pin_indicator",
+      "coating",
+      "port"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1c9dd0528f1cbefe631259eda193d0b959058a2f5fe11577dd161afea2a96617",
+      "bytes": 182149
+    },
+    "preview.webp": {
+      "sha256": "9cccfa2eecdfcaa9f537cfa48eec725ac6febbbd2cf4e453ec387255441602c5",
+      "bytes": 5906
+    }
+  }
+}

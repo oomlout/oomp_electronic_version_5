@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_power_management_linear_regulator_adjustable_to_220_3_onsemi_lm317tg",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "lm317tg",
+    "represented_manufacturer": "onsemi",
+    "represented_mpn": "LM317TG",
+    "model": {
+      "relative_path": "kicad_agents/display_model_lm317tg.py",
+      "sha256": "58d81e788390bf2372e13ce49f18f236125973daadf6979cf615a01074629c61",
+      "source_url": "https://cdn.sparkfun.com/datasheets/Components/General/LM317TG.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        28.6,
+        10.0,
+        4.45
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "LM\n317T",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_power_management_linear_regulator_adjustable_to_220_3_onsemi_lm317tg/datsheet.pdf",
+        "sha256": "d046e49cf48f9d77007f130d26710c059fd616f59cf88e745d26b7829d292f4f",
+        "document": "ON Semiconductor LM317/D Rev. 9 pp. 1\u20133, 10 and 12. SparkFun hosted LM317TG.pdf.",
+        "page": 10,
+        "source_record": "config/zcode_part_details/electronic_ic_power_management_linear_regulator_adjustable_to_220_3_onsemi_lm317tg/working.yaml",
+        "rule": "P. 10 TO-220 middle diagram LM above 317T. Omit assembly, lot, date and trailing production line. Exclude B and NCV."
+      },
+      "appearance_status": "P. 10 TO-220 middle diagram LM above 317T. Omit assembly, lot, date and trailing production line. Exclude B and NCV.",
+      "physical_aspect": true,
+      "maximum_width_mm": 4.1,
+      "maximum_height_mm": 3.2,
+      "offset_x_mm": -4.55,
+      "offset_y_mm": 1.83,
+      "rotation_degrees": 90
+    },
+    "appearance_status": "P. 12 straight untrimmed package lying tab down. Type alignment, mould bevel, tab and lead shoulders illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "8e7021d1956bbccbc8d52c9c49fa4f81138b56707e50771ef02de7c1d7eba694",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "764f69a82813e61c2198255be9c5fb000560989c018c07cea89517041d4212e0",
+  "model": {
+    "relative_path": "kicad_agents/display_model_lm317tg.py",
+    "sha256": "58d81e788390bf2372e13ce49f18f236125973daadf6979cf615a01074629c61",
+    "actual_bounds_mm": [
+      28.600000000000005,
+      10.0,
+      4.45
+    ],
+    "source_face_colours": {
+      "termination": 4,
+      "coating": 1
+    },
+    "triangle_count": 1168,
+    "source_header": "\"\"\"ON Semiconductor 221AB-01. Lying face up, tab left, leads right.\"\"\"\nPART = \"electronic_ic_power_management_linear_regulator_adjustable_to_220_3_onsemi_lm317tg\"\nPACKAGE = \"lm317tg\"\nBOUNDS = [28.6, 10., 4.45]\nPAGE = 10\nMARKING = dict(policy=\"verified_literal\", text=\"LM\\n317T\", physical_aspect=True,\n               maximum_width_mm=4.1, maximum_height_mm=3.2,\n               offset_x_mm=-4.55, offset_y_mm=1.83, rotation_degrees=90)\nINK = (\"plastic\", [.51, .49, .46], .42)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def rect(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    tab = rect(6.95, 0, 0, 13.9, 10., 1.).edges(\"|Z\").fillet(.12)\n    hole = cq.Workplane(\"XY\", origin=(2.79, 0, -.05)).circle(1.835).extrude(1.1)\n    yield \"termination\", tab.cut(hole).val()\n    body = rect(10.65, 0, 1., 8.90, 10., 3.45).edges(\">Z\").chamfer(.24)\n    yield \"coating\", body.union(rect(14.50, 0, .10, 1.20, 10., .90)).val()\n    for y in (-2.54, 0, 2.54):\n        shoulder = rect(16.8, y, 2.14, 3.4, 1.32, .55)\n        lead = rect(23.55, y, 2.14, 10.10, .76, .55).edges(\">X and |Z\").chamfer(.16)\n        yield \"termination\", shoulder.union(lead).val()\n",
+    "generator_sha256": "58d81e788390bf2372e13ce49f18f236125973daadf6979cf615a01074629c61",
+    "adapter_sha256": "e71f66a0618a305243fcab75be6d50e928cad63cc05d07b4146be2cfd339656a"
+  },
+  "marking": {
+    "text": "LM\n317T",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d046e49cf48f9d77007f130d26710c059fd616f59cf88e745d26b7829d292f4f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.49,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.51,
+              0.49,
+              0.46
+            ]
+          },
+          "alpha": 0.42,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 28.600000000000005,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b0ee388a9d475334dc2ad34934c89fd566963d6b4f94c073def05eebe91d27af",
+      "bytes": 133155
+    },
+    "preview.webp": {
+      "sha256": "35419e9b1d00fe453ec7a95d40d1662617fbd865702374dab920cf766c540d2b",
+      "bytes": 3910
+    }
+  }
+}

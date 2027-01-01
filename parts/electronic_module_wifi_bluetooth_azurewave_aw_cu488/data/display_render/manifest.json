@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_wifi_bluetooth_azurewave_aw_cu488",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "aw_cu488_lga150",
+    "represented_manufacturer": "AzureWave",
+    "represented_mpn": "AW-CU488",
+    "model": {
+      "relative_path": "kicad_agents/display_model_aw_cu488.py",
+      "sha256": "fff06c7fac45dd646d5eb894c70f01b90c58aa75b8ff31f5ccc461e56e4a3f00",
+      "source_url": "https://cdn.sparkfun.com/assets/c/1/6/d/3/AW-CU488_DS_DF_G_STD.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        36.0,
+        18.0,
+        3.15
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "substrate",
+        "termination",
+        "shield",
+        "sleeve",
+        "insulator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_wifi_bluetooth_azurewave_aw_cu488/datsheet.pdf",
+        "sha256": "a50c81222b833bc4aed18b25d4245fb228d814cfc15c908b3e8ad661324c1be7",
+        "document": "AzureWave AW-CU488 Rev G DF standard pp. 1, 10\u201318, 22\u201323 via SparkFun. Cover and board AW-CU488 take precedence over inconsistent AW-CU448 overview.",
+        "page": 22,
+        "source_record": "config/zcode_part_details/electronic_module_wifi_bluetooth_azurewave_aw_cu488/working.yaml",
+        "rule": "No lettering visible on shield in https://www.sparkfun.com/media/catalog/product/S/p/SparkFun_AzureWave_Thing_Plus_AW-CU488_01.jpg . Omit host silkscreen."
+      },
+      "appearance_status": "No lettering visible on shield in https://www.sparkfun.com/media/catalog/product/S/p/SparkFun_AzureWave_Thing_Plus_AW-CU488_01.jpg . Omit host silkscreen."
+    },
+    "appearance_status": "P. 22 nominal envelope. Shield, antenna, RF socket, colour and plating illustrative, no functional RF geometry.",
+    "disable_bump_for": [
+      "coating",
+      "substrate",
+      "termination",
+      "shield",
+      "sleeve",
+      "insulator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a723b9ca61afe06506adb8b3c3a6dabfed8cfc99dc684a3ae1d4bae86c81ef1a",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "92a1cd67ba39d95065e23a6c97362d67f764fd4169c7ab25687cd62f7ef60b7e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_aw_cu488.py",
+    "sha256": "fff06c7fac45dd646d5eb894c70f01b90c58aa75b8ff31f5ccc461e56e4a3f00",
+    "actual_bounds_mm": [
+      36.0,
+      18.0,
+      3.15
+    ],
+    "source_face_colours": {
+      "termination": 151,
+      "substrate": 1,
+      "coating": 1,
+      "shield": 2,
+      "sleeve": 2,
+      "insulator": 1
+    },
+    "triangle_count": 89736,
+    "source_header": "\"\"\"AzureWave AW-CU488 Rev G p22, shield and antenna from SparkFun photo 01.\"\"\"\nPART = \"electronic_module_wifi_bluetooth_azurewave_aw_cu488\"\nPACKAGE = \"aw_cu488_lga150\"\nBOUNDS = [36., 18., 3.15]\nPAGE = 22\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .092, .069], .43),\n    \"substrate\": (\"plastic\", [.51, .268, .062], .48),\n    \"termination\": (\"metal\", [.81, .46, .11], .29),\n    \"shield\": (\"metal\", [.52, .545, .566], .31),\n    \"sleeve\": (\"metal\", [.68, .69, .72], .23),\n    \"insulator\": (\"plastic\", [.79, .78, .74], .35),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def ring(r, inner, z, h):\n        return cq.Workplane(\"XY\", origin=(-6.5, -6.7, z)).circle(r).circle(inner).extrude(h)\n\n    for row in range(10):\n        for col in range(15):\n            yield \"termination\", cq.Workplane(\n                \"XY\", origin=(17.1-1.8*col, -8.1+1.8*row, 0)).circle(.375).extrude(.025).val()\n    yield \"substrate\", box(0, 0, .025, 36, 18, .95).val()\n    yield \"coating\", box(4.125, 0, .975, 27.75, 18, .025).val()\n\n    shield = box(3.52, 0, 1., 28.17, 17.22, 2.15)\n    shield = shield.cut(box(-7.86, -6.65, .97, 10, 5.4, 2.35))\n    yield \"shield\", shield.edges(\"|Z\").fillet(.19).edges(\">Z\").fillet(.16).val()\n    # Display outline of the stamped antenna. No RF trace design implied.\n    antenna = [(-17.6, 6), (-16.2, 6), (-16.2, -7.2), (-11., -7.2),\n               (-11., -8.5), (-17.6, -8.5)]\n    yield \"shield\", cq.Workplane(\"XY\", origin=(0, 0, .975)).polyline(antenna).close().extrude(2.03).edges(\">Z\").fillet(.09).val()\n    yield \"sleeve\", box(-6.5, -6.7, 1, 2.85, 2.74, .31).val()\n    yield \"sleeve\", ring(1.02, .88, 1.31, 1.).val()\n    yield \"insulator\", ring(.88, .23, 1.31, .66).val()\n    yield \"termination\", cq.Workplane(\"XY\", origin=(-6.5, -6.7, 1.31)).circle(.23).extrude(.93).val()\n",
+    "generator_sha256": "fff06c7fac45dd646d5eb894c70f01b90c58aa75b8ff31f5ccc461e56e4a3f00",
+    "adapter_sha256": "05ff0fe5df9494c76029a7c2434c23224a0bbcbcb45fa3c93d96a2a16824f4ee"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "a50c81222b833bc4aed18b25d4245fb228d814cfc15c908b3e8ad661324c1be7"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.58,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.51,
+            0.268,
+            0.062
+          ]
+        },
+        "alpha": 0.48,
+        "int_ior": 1.52
+      },
+      "shield": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.52,
+            0.545,
+            0.566
+          ]
+        },
+        "roughness": 0.31,
+        "metallic": 1.0
+      },
+      "sleeve": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.68,
+            0.69,
+            0.72
+          ]
+        },
+        "roughness": 0.23,
+        "metallic": 1.0
+      },
+      "insulator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.79,
+            0.78,
+            0.74
+          ]
+        },
+        "alpha": 0.35,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 36.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating",
+      "shield",
+      "sleeve",
+      "insulator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "64eaa2f94e582dd30099317cf72b6e5f3c480831e5f4ff28b36a78a839139e8d",
+      "bytes": 172574
+    },
+    "preview.webp": {
+      "sha256": "b341ac9997d6bc8af6614c94a37335fdac4bcd0a39cc1704baf7feb7ee71fa80",
+      "bytes": 6298
+    }
+  }
+}

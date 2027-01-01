@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_midled_infrared_940_nm_osram_sfh_4641_z",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "sfh_4641_z",
+    "represented_manufacturer": "ams OSRAM",
+    "represented_mpn": "SFH 4641-Z",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sfh_4641_z.py",
+      "sha256": "1b7b605b392880032ddb426aee36637169e6aa5704fe506c87c441ff48649976",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590196696803008512-C2900392.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.1,
+        2.25,
+        1.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "coating",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_led_midled_infrared_940_nm_osram_sfh_4641_z/datsheet.pdf",
+        "sha256": "06c3233e44129aabbf651cb913501b9af02d5dc38c7f4d541f7822061c9ec512",
+        "document": "ams OSRAM SFH 4641-Z v1.10 2022-05-06. Q65110A8098 p. 3, limits pp. 4\u20135, package p. 10, reflow pattern p. 11.",
+        "page": 10,
+        "source_record": "config/zcode_part_details/electronic_led_midled_infrared_940_nm_osram_sfh_4641_z/working.yaml",
+        "rule": "No printed code visible on p. 10 or sample https://rs.jlcpcb.com/smt-static/inner/image/component/8822690585199779840-C2900392-white.jpg. Preserve the asymmetric optical window and contact geometry."
+      },
+      "appearance_status": "No printed code visible on p. 10 or sample https://rs.jlcpcb.com/smt-static/inner/image/component/8822690585199779840-C2900392-white.jpg. Preserve the asymmetric optical window and contact geometry."
+    },
+    "appearance_status": "Flat top, silicone window, 0.20 mm die and metallised ends. Reflector section, die depth, insulation shape and colours illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a1638534f5626d97e7ed691c399cefc2e1202c05215d916958ed85b03c3427d4",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "367213bd64266805843be84f40aa6e985b9a3721c35a50cce6fcb25c96437e0d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sfh_4641_z.py",
+    "sha256": "1b7b605b392880032ddb426aee36637169e6aa5704fe506c87c441ff48649976",
+    "actual_bounds_mm": [
+      3.1,
+      2.25,
+      1.6
+    ],
+    "source_face_colours": {
+      "termination": 4,
+      "pin_indicator": 1,
+      "coating": 1,
+      "ceramic": 1
+    },
+    "triangle_count": 6310,
+    "source_header": "\"\"\"SFH 4641-Z, dimensional drawing on p. 10. Flat silicone window above a reflector.\"\"\"\nPART = \"electronic_led_midled_infrared_940_nm_osram_sfh_4641_z\"\nPACKAGE = \"sfh_4641_z\"\nBOUNDS = [3.10, 2.25, 1.60]\nPAGE = 10\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.72, .70, .62], .37),\n    \"termination\": (\"metal\", [.79, .75, .68], .20),\n    \"coating\": (\"lens\", [.94, .96, .98], .05),\n    \"pin_indicator\": (\"metal\", [.085, .048, .055], .22),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, 0, z)).box(w, d, h, centered=(True, True, False))\n\n    body = box(0, 0, 3.10, 2.25, 1.60).edges(\"|Z\").fillet(.035)\n    for sign in (-1, 1):\n        foot = box(sign*1.225, 0, .65, 2.25, .10).edges(\"|Z\").fillet(.035)\n        body = body.cut(foot)\n        yield \"termination\", foot.val()\n\n    # Widths of the isolation gap and reflector profile are visual estimates.\n    cup = cq.Workplane(\"XY\", origin=(.35, 0, .80)).circle(.38).workplane(offset=.80).circle(.96).loft()\n    lens = cup.union(box(-.73, 1.40, 1.10, .98, .20).edges(\"|Z\").fillet(.17))\n    for x, width in ((-1.25, .60), (.58, 1.94)):\n        metal = box(x, 1.56, width, 2.25, .04).intersect(body).cut(lens)\n        body = body.cut(metal)\n        yield \"termination\", metal.val()\n    chip = box(.35, .8, .20, .20, .07)\n    yield \"pin_indicator\", chip.val()\n    yield \"coating\", lens.cut(chip).val()\n    yield \"ceramic\", body.cut(lens).val()\n",
+    "generator_sha256": "1b7b605b392880032ddb426aee36637169e6aa5704fe506c87c441ff48649976",
+    "adapter_sha256": "be47b18d27308103633190eba9eb44f0e93f2a0dadcf2e8bb513c96ad9e60bb8"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "06c3233e44129aabbf651cb913501b9af02d5dc38c7f4d541f7822061c9ec512"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.8,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.79,
+            0.75,
+            0.68
+          ]
+        },
+        "roughness": 0.2,
+        "metallic": 1.0
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.72,
+            0.7,
+            0.62
+          ]
+        },
+        "alpha": 0.37,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.085,
+            0.048,
+            0.055
+          ]
+        },
+        "roughness": 0.22,
+        "metallic": 1.0
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.94,
+            0.96,
+            0.98
+          ]
+        },
+        "roughness": 0.05,
+        "eta": 1.5,
+        "spec_trans": 0.96
+      }
+    },
+    "normalized_unit_mm": 3.1,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "pin_indicator",
+      "coating",
+      "ceramic"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5f81782d946be94905f52bb9b3970fd7464cdde322e6ae9e9c1951621e7d608b",
+      "bytes": 240944
+    },
+    "preview.webp": {
+      "sha256": "1e160e336e604108c90dae79751d79d14ad93ac01b58038773fcfc55ca49d95d",
+      "bytes": 5262
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_1008_4_7_micro_henry_tdk_tfm252012alma4r7mtaa",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "tfm252012alma",
+    "represented_manufacturer": "TDK",
+    "represented_mpn": "TFM252012ALMA4R7MTAA",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tfm252012alma4r7mtaa.py",
+      "sha256": "fb34f2ff24876ee0af019688598d4dc44023a032cfa909f296fd234192497be3",
+      "source_url": "https://product.tdk.com/en/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_automotive_power_tfm252012alma_en.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.5,
+        2.0,
+        1.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_1008_4_7_micro_henry_tdk_tfm252012alma4r7mtaa/datsheet.pdf",
+        "sha256": "8ec83f4bcc014f2fe1442ff709ed27c0375eb2f2f1e413cb8902bf8bf27f00a2",
+        "document": "TDK TFM252012ALMA automotive series p. 1 exact 4R7 row and derating note, p. 2 curves, p. 3 drawing. Product listing confirms magnetic shielding.",
+        "page": 3,
+        "source_record": "config/zcode_part_details/electronic_inductor_1008_4_7_micro_henry_tdk_tfm252012alma4r7mtaa/working.yaml",
+        "rule": "No marking in p. 3 outline. No directivity. Leave blank until a literal is documented."
+      },
+      "appearance_status": "No marking in p. 3 outline. No directivity. Leave blank until a literal is documented."
+    },
+    "appearance_status": "P. 3 at maximum height. Body colour and corner radii illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "b9d0dd1115b50e3f99b23316c0995fe65fb050aa81c1dca1ca5c16185c64e0db",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "de12e2c1bd1f14db459b0fb11110f953f65d07115cfeb2ad3c4b3b9d8cc148db",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tfm252012alma4r7mtaa.py",
+    "sha256": "fb34f2ff24876ee0af019688598d4dc44023a032cfa909f296fd234192497be3",
+    "actual_bounds_mm": [
+      2.5,
+      2.0,
+      1.2
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "termination": 2
+    },
+    "triangle_count": 35364,
+    "source_header": "\"\"\"TDK TFM252012ALMA4R7MTAA, p. 3 at maximum height. Display only.\"\"\"\nPART = \"electronic_inductor_1008_4_7_micro_henry_tdk_tfm252012alma4r7mtaa\"\nPACKAGE = \"tfm252012alma\"\nBOUNDS = [2.5, 2., 1.2]\nPAGE = 3\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.025, .023, .025], .46),\n    \"termination\": (\"metal\", [.74, .72, .70], .34),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    blank = cq.Workplane(\"XY\", origin=(0, 0, .6))\n    yield \"ceramic\", blank.box(1.32, 1.97, 1.17).edges(\"|X\").fillet(.034).val()\n    for sign in (-1, 1):\n        cap = blank.transformed(offset=(sign*.95, 0, 0)).box(.60, 2., 1.20)\n        yield \"termination\", cap.edges(\"|X\").fillet(.039).edges(\"not |X\").fillet(.009).val()\n",
+    "generator_sha256": "fb34f2ff24876ee0af019688598d4dc44023a032cfa909f296fd234192497be3",
+    "adapter_sha256": "3c00bde70582b82d8a0a89dc42a254abb8d574c8ddc18fba6a473c9a9746c27f"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "8ec83f4bcc014f2fe1442ff709ed27c0375eb2f2f1e413cb8902bf8bf27f00a2"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.15,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 2.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e1d65626729791ecd101ad32033280fe1df2990eb4412317c3eaf56f5526abc5",
+      "bytes": 159078
+    },
+    "preview.webp": {
+      "sha256": "ee6fd18fbd590e47b8fd4aadffbc5820af7903c7dc29cd00cc23083024ae6abd",
+      "bytes": 4376
+    }
+  }
+}

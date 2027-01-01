@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_humidity_temperature_dfn_4_sensirion_sht40_ad1b_r2",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "sht40_dfn4",
+    "represented_manufacturer": "Sensirion",
+    "represented_mpn": "SHT40-AD1B-R2",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sht40.py",
+      "sha256": "042ccdd5c7c62f1a99fe27310de07896f3a6470c4667498a6d06d0649481653c",
+      "source_url": "https://cdn.sparkfun.com/assets/1/b/a/1/c/SHT4X.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        1.5,
+        1.5,
+        0.54
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator",
+        "sensor"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "SH40\nAD1",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_dfn_4_sensirion_sht40_ad1b_r2/datsheet.pdf",
+        "sha256": "6abf277de684fff3b513337ba8a72b8ffa9074237797e782dc4efa03c59e4b96",
+        "document": "SHT4x v6 pp. 1, 14\u201315 and 19\u201320 from SparkFun SEN-31536. Selected bare 0x44 option on 2500 reel, Sensirion 3.000.465. Board specifies SHT40 without suffix.",
+        "page": 15,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_dfn_4_sensirion_sht40_ad1b_r2/working.yaml",
+        "rule": "Fig. 18 SH40 above opening, AD1 at lower left. Omit second-line tracking characters."
+      },
+      "appearance_status": "Fig. 18 SH40 above opening, AD1 at lower left. Omit second-line tracking characters.",
+      "maximum_width_mm": 0.81,
+      "maximum_height_mm": 0.22,
+      "text_regions_mm": [
+        [
+          "SH40",
+          0.09,
+          0.51,
+          0.78,
+          0.21
+        ],
+        [
+          "AD1",
+          -0.31,
+          -0.51,
+          0.58,
+          0.21
+        ]
+      ]
+    },
+    "appearance_status": "Drawing model using fig. 15. Cavity depth, inner diameter, edge rounding and colour estimated.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator",
+      "sensor"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d14b9cd4ba89b314043290621b296d4f347f847f4df0a0c2b26cb1083c050d5a",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "e431b01d8c3c9c85e740ec69320b1a002cb595af3d4c3e99755b754cd502a2a1",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sht40.py",
+    "sha256": "042ccdd5c7c62f1a99fe27310de07896f3a6470c4667498a6d06d0649481653c",
+    "actual_bounds_mm": [
+      1.5,
+      1.5,
+      0.54
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "sensor": 1,
+      "pin_indicator": 1,
+      "termination": 5
+    },
+    "triangle_count": 14392,
+    "source_header": "\"\"\"Sensirion SHT40 bare DFN, figs. 15 and 18.\"\"\"\nPART = \"electronic_ic_sensor_humidity_temperature_dfn_4_sensirion_sht40_ad1b_r2\"\nPACKAGE = \"sht40_dfn4\"\nBOUNDS = [1.5, 1.5, .54]\nPAGE = 15\nMARKING = dict(policy=\"verified_literal\", text=\"SH40\\nAD1\",\n               maximum_width_mm=.81, maximum_height_mm=.22,\n               text_regions_mm=[[\"SH40\", .09, .51, .78, .21], [\"AD1\", -.31, -.51, .58, .21]])\nINK = (\"plastic\", [.29, .29, .28], .52)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.025, .024, .026], .45),\n    \"termination\": (\"metal\", [.65, .61, .50], .32),\n    \"pin_indicator\": INK,\n    \"sensor\": (\"metal\", [.085, .069, .09], .25),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = cq.Workplane(\"XY\", origin=(0, 0, .02)).box(1.5, 1.5, .519, centered=(True, True, False))\n    body = body.edges().fillet(.012).faces(\">Z\").workplane().cboreHole(.42, .6, .085, depth=.29)\n    for x in (-.6, .6):\n        for y in (-.4, .4):\n            body = body.cut(cq.Workplane(\"XY\", origin=(x, y, .1)).box(.3, .3, .2))\n    yield \"coating\", body.val()\n    yield \"sensor\", cq.Workplane(\"XY\", origin=(0, 0, .249)).circle(.21).extrude(.01).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-.51, .51, .539)).circle(.106).extrude(.001).val()\n    yield \"termination\", cq.Workplane(\"XY\", origin=(0, 0, .01)).box(.4, 1, .02).val()\n    for x in (-.6, .6):\n        for y in (-.4, .4):\n            yield \"termination\", cq.Workplane(\"XY\", origin=(x, y, .1)).box(.3, .3, .2).val()\n",
+    "generator_sha256": "042ccdd5c7c62f1a99fe27310de07896f3a6470c4667498a6d06d0649481653c",
+    "adapter_sha256": "fd5f39438143895e773dc5f9920312c92e95e7db40e24ee912717683685342ef"
+  },
+  "marking": {
+    "text": "SH40\nAD1",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6abf277de684fff3b513337ba8a72b8ffa9074237797e782dc4efa03c59e4b96"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.59,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.025,
+              0.024,
+              0.026
+            ]
+          },
+          "alpha": 0.45,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.29,
+              0.29,
+              0.28
+            ]
+          },
+          "alpha": 0.52,
+          "int_ior": 1.52
+        }
+      },
+      "sensor": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.085,
+            0.069,
+            0.09
+          ]
+        },
+        "roughness": 0.25,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 1.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "sensor",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "aca6c3a11ea01fd422227e8543d24ee349e28c9198633a62f063587e85c4da75",
+      "bytes": 202667
+    },
+    "preview.webp": {
+      "sha256": "e622d6d3fe91eea2d122b15fcdf3462f2a744c0d069ef4ea477bb71fad116821",
+      "bytes": 6338
+    }
+  }
+}

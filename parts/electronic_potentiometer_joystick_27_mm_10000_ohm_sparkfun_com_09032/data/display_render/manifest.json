@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_potentiometer_joystick_27_mm_10000_ohm_sparkfun_com_09032",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "potentiometer",
+    "package": "sparkfun_com_09032",
+    "represented_manufacturer": "SparkFun",
+    "represented_mpn": "COM-09032",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sparkfun_com_09032.py",
+      "sha256": "0c6704180f37fc4aa98d818e31167a6e37fa006793301a180ee17fd45d5e094f",
+      "source_url": "https://s3.amazonaws.com/snapeda/datasheet/COM-09032_SparkFun_Electronics.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        27.0,
+        27.5,
+        36.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "grip",
+        "carrier",
+        "base",
+        "termination",
+        "track"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_potentiometer_joystick_27_mm_10000_ohm_sparkfun_com_09032/datsheet.pdf",
+        "sha256": "36db79fa8d646fef73263ad46c0ade325879ce7468b82644a3e9e2e303100154",
+        "document": "SparkFun COM-09032 p1 via SnapEDA (2017), SparkFun product listing, hookup guide and scale photo 09032-01-L in queue/601_1100/evidence/779. Series 802 referenced by EAGLE is a comparison only. No confirmed OEM code or toleranced outline.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_potentiometer_joystick_27_mm_10000_ohm_sparkfun_com_09032/working.yaml",
+        "rule": "Black plain cap in SparkFun photographs. Partial track printing on the sides is omitted. No established top legend."
+      },
+      "appearance_status": "Black plain cap in SparkFun photographs. Partial track printing on the sides is omitted. No established top legend."
+    },
+    "appearance_status": "Scale photo, three-quarter view and JOYSTICK board outline. Approximate dome, rubber pad, frame, carriers and lever. Series 802 type 3 has different hole spacing, do not transfer dimensions or ratings.",
+    "disable_bump_for": [
+      "coating",
+      "grip",
+      "carrier",
+      "base",
+      "termination",
+      "track"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "0ec7848fc0763e1091b3aae90baccfec8835b58d7c40d0e34a5fdb459131e9ef",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "cd98d0dd562f2124a1b55c2ff6fa5681ecf7c9cea84f49bfc73296e9d2ff2f71",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sparkfun_com_09032.py",
+    "sha256": "0c6704180f37fc4aa98d818e31167a6e37fa006793301a180ee17fd45d5e094f",
+    "actual_bounds_mm": [
+      27.0,
+      27.5,
+      36.0
+    ],
+    "source_face_colours": {
+      "base": 5,
+      "termination": 18,
+      "carrier": 2,
+      "track": 2,
+      "coating": 5,
+      "grip": 1
+    },
+    "triangle_count": 33803,
+    "source_header": "\"\"\"SparkFun COM-09032. Neutral photo-scale illustration, PCB top Z=0.\"\"\"\nPART = \"electronic_potentiometer_joystick_27_mm_10000_ohm_sparkfun_com_09032\"\nPACKAGE = \"sparkfun_com_09032\"\nBOUNDS = [27., 27.5, 36.]\nPAGE = 1\nMATERIALS = {\"coating\": (\"plastic\", [.018, .019, .022], .47),\n             \"grip\": (\"plastic\", [.044, .046, .052], .71),\n             \"carrier\": (\"plastic\", [.013, .33, .36], .39),\n             \"base\": (\"plastic\", [.86, .81, .67], .43),\n             \"termination\": (\"metal\", [.71, .68, .63], .31),\n             \"track\": (\"metal\", [.39, .18, .059], .43)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(w, d, h, x, y, bottom, radius=0):\n        solid = cq.Workplane(\"XY\").box(w, d, h).translate((x, y, bottom + h/2))\n        return (solid.edges(\"|Z\").fillet(radius) if radius else solid).val()\n\n    # Moulded foot, folded cage, and corner stakes.\n    yield \"base\", block(15.3, 16., 2.7, 0, -.4, 0, .7)\n    yield \"termination\", block(15.6, 16., 8.2, 0, -.4, 2.7, .85)\n    for x in (-7.62, 7.62):\n        for y in (-6.6675, 6.6675):\n            yield \"termination\", block(.48, 1.10, 10., x, y, -4.5)\n    # Two adjacent potentiometers. Rotate the lower one to the left side.\n    for angle in (0, -90):\n        def orient(obj):\n            return obj.rotate((0, 0, 0), (0, 0, 1), angle)\n\n        yield \"carrier\", orient(block(9.7, 3.3, 9.5, 0, -9.9, 0, .47))\n        face = cq.Workplane(\"XZ\", origin=(0, -11.55, 5))\n        yield \"track\", orient(face.circle(3.9).circle(2.5).extrude(.1).val())\n        yield \"base\", orient(face.circle(1.8).extrude(.32).val())\n        yield \"termination\", orient(block(.55, .5, 2.4, 0, -11.8, 3.8))\n        for x in (-2.54, 0, 2.54):\n            yield \"termination\", orient(block(.5, .29, 4., x, -10.16, -4.))\n    yield \"base\", block(9., 6.7, 1.45, 0, 10.65, 0, .55)\n    yield \"coating\", block(7., 5.6, 3., 0, 10.65, 1.45, .4)\n    yield \"base\", cq.Workplane(\"XY\", origin=(0, 10.65, 4.45)).circle(1.45).extrude(1.).val()\n    yield \"termination\", block(2., 4.9, .38, 0, 9., 5.45)\n    for x in (-3.175, 3.175):\n        for y in (7.62, 12.7):\n            yield \"termination\", block(.48, .26, 4.4, x, y, -3.95)\n    # Hollow skirt, neck and rounded thumb pad, from the side photograph.\n    cap = (cq.Workplane(\"XZ\").moveTo(0, 10.9).lineTo(3.6, 10.9).lineTo(3.6, 18.9)\n           .threePointArc((9., 16.), (12.7, 10.)).lineTo(13.5, 10.)\n           .threePointArc((10.95, 16.6), (5.25, 20.1)).lineTo(5.25, 24.)\n           .lineTo(0, 24.).close().revolve(90))\n    for turn in range(0, 360, 90):\n        yield \"coating\", cap.val().rotate((0, 0, 0), (0, 0, 1), turn)\n    grip = (cq.Workplane(\"XZ\").moveTo(0, 24.).lineTo(5.25, 24.)\n            .threePointArc((7.9, 24.45), (9.65, 25.25))\n            .threePointArc((10., 26.5), (9.35, 28.55))\n            .threePointArc((5.5, 30.5435788), (0, 31.5)).close().revolve())\n    yield \"grip\", grip.val()\n",
+    "generator_sha256": "0c6704180f37fc4aa98d818e31167a6e37fa006793301a180ee17fd45d5e094f",
+    "adapter_sha256": "3dcdcc2e4778f3bb933ada2b824caee6f4f1d08e28a18d2eb5e0ddaa207552af"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "36db79fa8d646fef73263ad46c0ade325879ce7468b82644a3e9e2e303100154"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.88,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "grip": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.044,
+            0.046,
+            0.052
+          ]
+        },
+        "alpha": 0.71,
+        "int_ior": 1.52
+      },
+      "carrier": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.013,
+            0.33,
+            0.36
+          ]
+        },
+        "alpha": 0.39,
+        "int_ior": 1.52
+      },
+      "base": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.86,
+            0.81,
+            0.67
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "track": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.39,
+            0.18,
+            0.059
+          ]
+        },
+        "roughness": 0.43,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 36.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "base",
+      "termination",
+      "carrier",
+      "track",
+      "coating",
+      "grip"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c8896d547e523c9033d9e750994a613fcfcb3d7555333e9a8c022ea3bda38815",
+      "bytes": 146320
+    },
+    "preview.webp": {
+      "sha256": "3f59f0ae186591199083e29b9902f50c654ead1205c5b956120f291f65e0270d",
+      "bytes": 4634
+    }
+  }
+}

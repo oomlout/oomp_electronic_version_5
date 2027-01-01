@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "tsop75338wtr",
+    "represented_manufacturer": "Vishay",
+    "represented_mpn": "TSOP75338WTR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tsop75338wtr.py",
+      "sha256": "dc09091ad404d7f52a63ad50514722d424e1ddcedd01fe91f37c9b2c5300d92f",
+      "source_url": "https://www.vishay.com/docs/82497/tsop753w.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        6.6,
+        2.35,
+        3.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr/datsheet.pdf",
+        "sha256": "13b9b526c6a4fbec255a09e9f4f07f9962ac71a6f89199d47bb9e09c09506254",
+        "document": "Vishay 82497 Rev 2.4 pp. 2\u20133, 6\u20138, side-view package 6.550-5300.01-4. SparkFun Roshamglo Datasheets/IR_Receiver_tsop75338wtr.pdf Rev 1.5 pp. 1, 6. Vishay 80121 Rev 3.7 p. 4 Heimdall identifies fixed legend.",
+        "page": 7,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr/working.yaml",
+        "rule": "Vishay 80121 p. 4 TSOP75xyyW \u2192 75x* with x=3, 38 kHz code 8. Model 7538 as rear geometry only. Leave cavity, customer and trace fields blank. No top text."
+      },
+      "appearance_status": "Vishay 80121 p. 4 TSOP75xyyW \u2192 75x* with x=3, 38 kHz code 8. Model 7538 as rear geometry only. Leave cavity, customer and trace fields blank. No top text."
+    },
+    "appearance_status": "Flat dark IR resin without domes. Silver folded terminals, rear legend. Mould taper, residue, legend placement, finish and folds illustrative. Distributor image is family level.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "096ee8f12727564b3c463a94bb363889c06e36b8d152ad9ad810fb8ffd92164d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "3eb36447c646e15fa9a5e51a2ec37e91882c236c86794293992ec6def87497ca",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tsop75338wtr.py",
+    "sha256": "dc09091ad404d7f52a63ad50514722d424e1ddcedd01fe91f37c9b2c5300d92f",
+    "actual_bounds_mm": [
+      6.6,
+      2.35,
+      3.0
+    ],
+    "source_face_colours": {
+      "termination": 4,
+      "coating": 1,
+      "legend": 1
+    },
+    "triangle_count": 8242,
+    "source_header": "\"\"\"TSOP75338WTR. Rear marking faces -Y and optical window +Y in side-view assembly.\"\"\"\nPART = \"electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr\"\nPACKAGE = \"tsop75338wtr\"\nBOUNDS = [6.6, 2.35, 3.0]\nPAGE = 7\nMATERIALS = {\n    \"coating\": (\"plastic\", [.012, .009, .015], .25),\n    \"termination\": (\"metal\", [.74, .71, .68], .32),\n    \"legend\": (\"plastic\", [.48, .46, .42], .40),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    body = box(0, .02, .04, 6.55, 2.31, 2.96).edges().chamfer(.065)\n    body = body.cut(box(0, -1.09, .01, 5.16, .52, 2.20))\n    body = body.cut(box(0, 0, -.01, 5.16, 2.5, .38))\n    body = body.union(box(0, -.23, .37, 6.60, .065, 2.63))\n    for i in range(4):\n        x = (1.5 - i) * 1.27\n        pin = box(x, -.675, 0, .5, 1, .17)\n        pin = pin.union(box(x, -1.09, .15, .5, .17, 1.05))\n        pin = pin.union(box(x, -.95, 1.04, .5, .45, .16))\n        pin = pin.edges(\"|X and <Y\").fillet(.067)\n        body = body.cut(pin)\n        yield \"termination\", pin.val()\n    yield \"coating\", body.val()\n    # 80121 p. 4. Only the invariant type and carrier digits.\n    face = cq.Workplane(\"XZ\", origin=(-1.47, -1.132, 2.56))\n    yield \"legend\", face.text(\"7538\", .69, .014, font=\"Arial\", combine=False).val()\n",
+    "generator_sha256": "dc09091ad404d7f52a63ad50514722d424e1ddcedd01fe91f37c9b2c5300d92f",
+    "adapter_sha256": "98c108c104a6f40af0a23c26d39df9098d0d265bc75931a950b096b07fa30c77"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "13b9b526c6a4fbec255a09e9f4f07f9962ac71a6f89199d47bb9e09c09506254"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.53,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.46,
+            0.42
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 6.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1d5ac93b2c989cacccea499f3943b50d1540e146c8573147328b3d44fd84d225",
+      "bytes": 262331
+    },
+    "preview.webp": {
+      "sha256": "bde4051d671622a45b8ccff7ecc34c3bc91d85e5066483b8bc2d2e54465f020b",
+      "bytes": 6130
+    }
+  }
+}

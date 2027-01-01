@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_tactile_surface_mount_sparkfun_com_08720",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "sparkfun_com_08720",
+    "represented_manufacturer": "SparkFun",
+    "represented_mpn": "COM-08720",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sparkfun_com_08720.py",
+      "sha256": "a25f40bef219bb965ed6073ac70441516f70dd7b1c9526dd2518bd9a9e652ebb",
+      "source_url": "https://cdn.sparkfun.com/assets/2/7/d/f/0/SMD-Button.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        6.4,
+        5.2,
+        1.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_tactile_surface_mount_sparkfun_com_08720/datsheet.pdf",
+        "sha256": "cf004d7676fc9a7d739be3691667fbb7847363dae8177ed52802641221ec5b03",
+        "document": "SparkFun COM-08720 listing and photo. SparkFun EAGLE 5.2 mm library links SMD-Button.pdf, On Shine Enterprise drawing p. 1 with circuit, land pattern and specifications. Supplier SKU used because operating force option is unspecified.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_switch_tactile_surface_mount_sparkfun_com_08720/working.yaml",
+        "rule": "No top legend visible in SparkFun 08720-03-L or p. 1 outline. Leave the actuator blank. Underside unverified."
+      },
+      "appearance_status": "No top legend visible in SparkFun 08720-03-L or p. 1 outline. Leave the actuator blank. Underside unverified."
+    },
+    "appearance_status": "Drawing p. 1 with clipped cover, raised collar and four formed leads. Dark moulding, silver-coloured cover and brass-coloured plunger from listing photo. Chamfers, folds and finish illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "67ac019e3f305a1a04460664cb0f30b213cd41f329ca13a30fd426beadf3bd7e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "eabf4e579f15a811118d98807c9d6f12b478e53e89bc088f010974ce1dabd8f7",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sparkfun_com_08720.py",
+    "sha256": "a25f40bef219bb965ed6073ac70441516f70dd7b1c9526dd2518bd9a9e652ebb",
+    "actual_bounds_mm": [
+      6.4,
+      5.200000000000001,
+      1.6
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "coating": 6,
+      "pin_indicator": 1,
+      "termination": 4
+    },
+    "triangle_count": 13984,
+    "source_header": "\"\"\"SparkFun COM-08720. On Shine 5.2 mm square switch, top view in mm.\"\"\"\nPART = \"electronic_switch_tactile_surface_mount_sparkfun_com_08720\"\nPACKAGE = \"sparkfun_com_08720\"\nBOUNDS = [6.4, 5.2, 1.6]\nPAGE = 1\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.016, .015, .019], .42),\n    \"coating\": (\"metal\", [.54, .53, .49], .32),\n    \"termination\": (\"metal\", [.69, .67, .63], .31),\n    \"pin_indicator\": (\"metal\", [.83, .59, .14], .29),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def octagon(half, side, z):\n        return cq.Workplane(\"XY\", origin=(0, 0, z)).polyline([\n            (half, side), (side, half), (-side, half), (-half, side),\n            (-half, -side), (-side, -half), (side, -half), (half, -side)]).close()\n\n    base = octagon(2.52, 1.44, .04).extrude(.64)\n    yield \"ceramic\", base.edges(\"|Z\").fillet(.12).val()\n    cover = octagon(2.60, 1.21, .68).extrude(.12)\n    yield \"coating\", cover.edges(\"|Z\").fillet(.08).faces(\">Z\").workplane().hole(2.34).val()\n    collar = octagon(1.99, .84, .80).extrude(.40, taper=29)\n    collar = collar.edges(\">Z\").fillet(.08).faces(\">Z\").workplane().hole(2.34)\n    yield \"coating\", collar.val()\n    stem = cq.Workplane(\"XY\", origin=(0, 0, .68)).circle(1.1).extrude(.92)\n    yield \"pin_indicator\", stem.edges(\">Z\").fillet(.055).val()\n    for sign in (-1, 1):\n        for axis in (0, 90):\n            fold = cq.Workplane(\"XY\").box(.08, 1.80, .43).translate((sign*2.56, 0, .47))\n            yield \"coating\", fold.rotate((0, 0, 0), (0, 0, 1), axis).val()\n        for side in (-1, 1):\n            profile = [(sign*x, z) for x, z in [\n                (1.94, .29), (2.60, .29), (2.91, .105), (3.2, .105),\n                (3.2, 0), (2.88, 0), (2.57, .18), (1.94, .18)]]\n            lead = cq.Workplane(\"XZ\", origin=(0, side*1.85 + .25, 0))\n            yield \"termination\", lead.polyline(profile).close().extrude(.50).edges(\"|Y\").fillet(.026).val()\n",
+    "generator_sha256": "a25f40bef219bb965ed6073ac70441516f70dd7b1c9526dd2518bd9a9e652ebb",
+    "adapter_sha256": "b6e1514e09de52790f34b9695162b99784980c22f9d2d5b8f47279c47063d057"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "cf004d7676fc9a7d739be3691667fbb7847363dae8177ed52802641221ec5b03"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.57,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 6.4,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5a039de0c86e133d4e9863515f2955e4e9077a4c1027e8425cb9e0af3bb3229b",
+      "bytes": 204483
+    },
+    "preview.webp": {
+      "sha256": "6c6132e318406086f6ff6f56cabb8e0beff23c5f45904ee2167c3b1532f8e142",
+      "bytes": 6266
+    }
+  }
+}

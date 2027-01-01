@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_dc_dc_converter_5_volt_3_amp_mornsun_urb2405ymd_15wr3",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "urb_ymd_15wr3",
+    "represented_manufacturer": "MORNSUN",
+    "represented_mpn": "URB2405YMD-15WR3",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mornsun_urb2405ymd.py",
+      "sha256": "6b7296a11544a7036f80113c4337b3ee370c926aa42dccba8157cccbb27e4367",
+      "source_url": "https://www.alldatasheet.com/html-pdf/1106403/MORNSUN/URB2405YMD-15WR3/351/1/URB2405YMD-15WR3.html",
+      "copyright": "OOMP listing-based illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        25.4,
+        25.4,
+        15.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "base",
+        "termination",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba",
+      "listing_bridge_sha256": "5d52b0c4db5c68da9eee67298da523939a84a988231e4578a3eee39118ac2c20"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_dc_dc_converter_5_volt_3_amp_mornsun_urb2405ymd_15wr3/working.yaml",
+        "sha256": "c0aa7ec48ae70233eabbfc38e5cfd59838a1f24818b9188ff1e3cff850fe76de",
+        "document": "MORNSUN URB_YMD-15WR3 A/2 2018-10-20 pp. 1\u20133 and 5. Online drawing https://www.alldatasheet.com/html-pdf/1106403/MORNSUN/URB2405YMD-15WR3/1783/5/URB2405YMD-15WR3.html . PDF export unavailable. Manufacturer series URL https://www.mornsun-power.com/public/uploads/pdf/URB_YMD-15WR3.pdf",
+        "page": null,
+        "url": "https://www.alldatasheet.com/html-pdf/1106403/MORNSUN/URB2405YMD-15WR3/351/1/URB2405YMD-15WR3.html",
+        "source_record": "config/zcode_part_details/electronic_module_dc_dc_converter_5_volt_3_amp_mornsun_urb2405ymd_15wr3/working.yaml",
+        "rule": "MORNSUN only as solid type per p. 1 family photo. Exact 5 V label and approvals unresolved. No variable codes."
+      },
+      "appearance_status": "MORNSUN only as solid type per p. 1 family photo. Exact 5 V label and approvals unresolved. No variable codes."
+    },
+    "appearance_status": "Horizontal case p. 5. Illustrative dark surface, edges, base, pin finish and legend orientation.",
+    "disable_bump_for": [
+      "coating",
+      "base",
+      "termination",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "3a3c9c77f9b9a8eb0ded972d33f4a24eb189945d748af4aac3bb14099374759a",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "64a2f341ad1d0f295676fc66c6512949262d6fa4fce6d652c254b8d6faa8a5fd",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mornsun_urb2405ymd.py",
+    "sha256": "6b7296a11544a7036f80113c4337b3ee370c926aa42dccba8157cccbb27e4367",
+    "actual_bounds_mm": [
+      25.4,
+      25.4,
+      15.799999999999999
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "base": 1,
+      "termination": 6,
+      "legend": 7
+    },
+    "triangle_count": 21529,
+    "source_header": "\"\"\"Horizontal MORNSUN module without heatsink. Top view indexed from Ctrl.\"\"\"\nPART = \"electronic_module_dc_dc_converter_5_volt_3_amp_mornsun_urb2405ymd_15wr3\"\nMPN = \"URB2405YMD-15WR3\"\nREVIEWED_FOOTPRINT = \"OOMP_Custom:\" + PART\nONLINE_DRAWING = \"https://www.alldatasheet.com/html-pdf/1106403/MORNSUN/URB2405YMD-15WR3/1783/5/URB2405YMD-15WR3.html\"\nPACKAGE = \"urb_ymd_15wr3\"\nBOUNDS = [25.4, 25.4, 15.8]\nMATERIALS = {\n    \"coating\": (\"plastic\", [.026, .025, .029], .49),\n    \"base\": (\"plastic\", [.011, .012, .013], .54),\n    \"termination\": (\"metal\", [.81, .61, .25], .29),\n    \"legend\": (\"plastic\", [.83, .81, .77], .52),\n}\nXY = [(-10.16, -10.16), (-10.16, -2.54), (-10.16, 2.54),\n      (10.16, 10.16), (10.16, 0.), (10.16, -10.16)]\n\n\ndef solids():\n    import cadquery as cq\n\n    case = cq.Workplane(\"XY\", origin=(0, 0, 4.50)).rect(25.4, 25.4).extrude(11.29)\n    yield \"coating\", case.edges(\"|Z\").fillet(.55).edges(\">Z\").fillet(.65).val()\n    yield \"base\", cq.Workplane(\"XY\", origin=(0, 0, 4.1)).rect(24.95, 24.95).extrude(.4).val()\n    for x, y in XY:\n        pin = cq.Workplane(\"XY\", origin=(x, -y, 0)).circle(.5).extrude(4.1)\n        yield \"termination\", pin.edges(\"<Z\").chamfer(.08).val()\n    label = cq.Workplane(\"XY\", origin=(0, 5, 15.79)).text(\n        \"MORNSUN\", 2.4, .01, font=\"Arial\", kind=\"bold\", combine=False)\n    for glyph in label.val().Solids():\n        yield \"legend\", glyph\n",
+    "generator_sha256": "6b7296a11544a7036f80113c4337b3ee370c926aa42dccba8157cccbb27e4367",
+    "adapter_sha256": "f06b645cb6055c7b67afb821904ae51a6f67ae44bf97f7951f452a0ad1fbe474"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c0aa7ec48ae70233eabbfc38e5cfd59838a1f24818b9188ff1e3cff850fe76de"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.98,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "base": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.011,
+            0.012,
+            0.013
+          ]
+        },
+        "alpha": 0.54,
+        "int_ior": 1.52
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.83,
+            0.81,
+            0.77
+          ]
+        },
+        "alpha": 0.52,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 25.4,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "base",
+      "termination",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "d622e98f361c6b70126d946fa70c0e4c4823c918264ffb2b0476786521c066c5",
+      "bytes": 203559
+    },
+    "preview.webp": {
+      "sha256": "fac3fde640ca55d92a2b06431eeecb05724fdad6edc4541c76ce7175095a5ccc",
+      "bytes": 5410
+    }
+  }
+}

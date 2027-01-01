@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_gnss_timing_u_blox_zed_f9t_00b",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "zed_f9t_00b",
+    "represented_manufacturer": "u-blox",
+    "represented_mpn": "ZED-F9T-00B",
+    "model": {
+      "relative_path": "kicad_agents/display_model_zed_f9t_00b.py",
+      "sha256": "56cc124d57f919799fe5fec00492e01649e71e4b07f6038743de5c9846a76d63",
+      "source_url": "https://cdn.sparkfun.com/assets/7/a/e/d/3/ZED-F9T-00B_DataSheet_UBX-18053713.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        22.0,
+        17.0,
+        2.4
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "lens",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "ZED-F9T-00B",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_gnss_timing_u_blox_zed_f9t_00b/datsheet.pdf",
+        "sha256": "cc4cf202c9fa0958bceb0e7ffa2a35b01a58d1bbb4e21db654a1a8544e194d92",
+        "document": "UBX-18053713 R08 pp. 2, 8\u201312, 17, 19 applies to 00B-02. SparkFun 18774 hookup guide specifies 00B and shows 00B-01. Confirm revision before reusing the board.",
+        "page": 17,
+        "source_record": "config/zcode_part_details/electronic_module_gnss_timing_u_blox_zed_f9t_00b/working.yaml",
+        "rule": "ZED-F9T-00B per p. 19 and photo of 00B-01. Omit revision, lot, matrix code, logos and serial."
+      },
+      "appearance_status": "ZED-F9T-00B per p. 19 and photo of 00B-01. Omit revision, lot, matrix code, logos and serial.",
+      "physical_aspect": true,
+      "maximum_width_mm": 9.05,
+      "maximum_height_mm": 1.12,
+      "offset_x_mm": -3.15,
+      "offset_y_mm": 1.65
+    },
+    "appearance_status": "Shared ZED-F9P geometry compared to Fig. 5. Label and shield details illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "lens",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d1a375fd380296c5f010005dd4d18d3224cb733b1e2730cd35d353f8dfd42f80",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "d85d365a450b574774f67e817187c13398e4d1607fca9413a36056aaecca97d9",
+  "model": {
+    "relative_path": "kicad_agents/display_model_zed_f9t_00b.py",
+    "sha256": "56cc124d57f919799fe5fec00492e01649e71e4b07f6038743de5c9846a76d63",
+    "actual_bounds_mm": [
+      22.0,
+      17.0,
+      2.4
+    ],
+    "source_face_colours": {
+      "termination": 102,
+      "ceramic": 1,
+      "lens": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 11936,
+    "source_header": "\"\"\"ZED-F9T-00B. ZED 54+48 land array, readable label with pin 1 at lower left.\"\"\"\nfrom kicad_agents.display_model_zed_f9p_02b import BOUNDS, INK, MATERIALS, solids\n\nPART = \"electronic_module_gnss_timing_u_blox_zed_f9t_00b\"\nPACKAGE = \"zed_f9t_00b\"\nPAGE = 17\nMARKING = dict(policy=\"verified_literal\", text=\"ZED-F9T-00B\", physical_aspect=True,\n               maximum_width_mm=9.05, maximum_height_mm=1.12,\n               offset_x_mm=-3.15, offset_y_mm=1.65)\n",
+    "generator_sha256": "56cc124d57f919799fe5fec00492e01649e71e4b07f6038743de5c9846a76d63",
+    "adapter_sha256": "ca78e915efdf31b8f7e8535bebb92c428143d81944bde4db40c6f2796718ea46"
+  },
+  "marking": {
+    "text": "ZED-F9T-00B",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "cc4cf202c9fa0958bceb0e7ffa2a35b01a58d1bbb4e21db654a1a8544e194d92"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.87,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.84,
+              0.84,
+              0.8
+            ]
+          },
+          "alpha": 0.55,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.014,
+              0.016,
+              0.02
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.52
+        }
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.6,
+            0.58,
+            0.54
+          ]
+        },
+        "roughness": 0.3,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 22.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "lens",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1dcdceae3d4eaeb9d2dc6f0f7aa86cc0dd1e585c56a3393e4bb8483d2c397dc9",
+      "bytes": 183050
+    },
+    "preview.webp": {
+      "sha256": "a24910c515a53df1c3cfa25cd5978089413edd39333d7bfdb61741f98cf8aa15",
+      "bytes": 6040
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_lora_915_mhz_hoperf_rfm95w_915s2",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "rfm95w_915s2",
+    "represented_manufacturer": "HopeRF",
+    "represented_mpn": "RFM95W-915S2",
+    "model": {
+      "relative_path": "kicad_agents/display_model_rfm95w_915s2.py",
+      "sha256": "76bbd103dc3348b6dd95aa785bdf67067292485590994e71257543e0a5c442d2",
+      "source_url": "https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        16.0,
+        16.0,
+        1.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "coating",
+        "termination",
+        "solder",
+        "ceramic",
+        "chip",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "H\nRF96",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_lora_915_mhz_hoperf_rfm95w_915s2/datsheet.pdf",
+        "sha256": "2ba407b8df482ddd7ded2a4cfc1709f83f3bcb678ed609b025ecbb3e2a1a3e89",
+        "document": "HopeRF RFM95/96/97/98(W) V1.0 preliminary. Pin arrangement pp. 10\u201311, limits p. 12, dimensions p. 120 and RFM95W-915S2 order p. 121.",
+        "page": 120,
+        "source_record": "config/zcode_part_details/electronic_module_lora_915_mhz_hoperf_rfm95w_915s2/working.yaml",
+        "rule": "Both SparkFun close-ups show H over RF96 on the IC, upside down with the antenna at lower right. This identifies a photographed chip marking only. Exclude production lines and crystal text. https://cdn.sparkfun.com/assets/learn_tutorials/8/1/0/Radio_and_LoRa_Jumpers.jpg and https://cdn.sparkfun.com/assets/learn_tutorials/8/2/6/15006-SparkFun_LoRa_Gateway_-_1-Channel__ESP32_bottom_rfm95.jpg"
+      },
+      "appearance_status": "Both SparkFun close-ups show H over RF96 on the IC, upside down with the antenna at lower right. This identifies a photographed chip marking only. Exclude production lines and crystal text. https://cdn.sparkfun.com/assets/learn_tutorials/8/1/0/Radio_and_LoRa_Jumpers.jpg and https://cdn.sparkfun.com/assets/learn_tutorials/8/2/6/15006-SparkFun_LoRa_Gateway_-_1-Channel__ESP32_bottom_rfm95.jpg",
+      "physical_aspect": true,
+      "maximum_width_mm": 3.57,
+      "maximum_height_mm": 1.98,
+      "rotation_degrees": 180,
+      "offset_x_mm": -1.64,
+      "offset_y_mm": 1.53
+    },
+    "appearance_status": "Board dimensions from p. 120. Populated board illustration based on SparkFun photos, simplified QFN, crystal, passives and exposed gold castellations. No shield.",
+    "disable_bump_for": [
+      "substrate",
+      "coating",
+      "termination",
+      "solder",
+      "ceramic",
+      "chip",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "374a29ac5fd886c2a910a068352afaeeb6145731cc7c1020989ad95fd931bbae",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "a28f4260eed1cc65ba60a4ec31b56f523223aa3e38dbe954829f92e01b3ad517",
+  "model": {
+    "relative_path": "kicad_agents/display_model_rfm95w_915s2.py",
+    "sha256": "76bbd103dc3348b6dd95aa785bdf67067292485590994e71257543e0a5c442d2",
+    "actual_bounds_mm": [
+      16.000000000000018,
+      16.0,
+      1.8
+    ],
+    "source_face_colours": {
+      "termination": 16,
+      "substrate": 1,
+      "coating": 1,
+      "pin_indicator": 1,
+      "solder": 67,
+      "chip": 24,
+      "ceramic": 11
+    },
+    "triangle_count": 56948,
+    "source_header": "\"\"\"HopeRF RFM95W p. 120 and SparkFun board photographs. ANT at lower right.\"\"\"\nPART = \"electronic_module_lora_915_mhz_hoperf_rfm95w_915s2\"\nPACKAGE = \"rfm95w_915s2\"\nBOUNDS = [16., 16., 1.8]\nPAGE = 120\nMARKING = dict(policy=\"verified_literal\", text=\"H\\nRF96\", physical_aspect=True,\n               maximum_width_mm=3.57, maximum_height_mm=1.98, rotation_degrees=180,\n               offset_x_mm=-1.64, offset_y_mm=1.53)\nINK = (\"plastic\", [.53, .50, .46], .48)\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.008, .116, .056], .33),\n    \"coating\": (\"plastic\", [.015, .014, .018], .44),\n    \"termination\": (\"metal\", [.82, .56, .16], .29),\n    \"solder\": (\"metal\", [.68, .66, .63], .38),\n    \"ceramic\": (\"plastic\", [.36, .27, .19], .48),\n    \"chip\": (\"plastic\", [.013, .018, .021], .45),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    board = box(0, 0, .02, 16, 16, .96)\n    tools = []\n    for sign in (-1, 1):\n        for y in range(-7, 8, 2):\n            pad = box(sign*7.23, y, 0, 1.54, 1.28, 1).edges(\"|Z\").fillet(.10)\n            plane = cq.Workplane(\"XY\", origin=(sign*8, y, 0))\n            pad = pad.cut(plane.circle(.4).extrude(1))\n            pad = pad.cut(cq.Workplane(\"XY\", origin=(sign*6.97, y, 0)).circle(.32).extrude(1))\n            tools.append(box(sign*7.23, y, 0, 1.54, 1.28, 1).edges(\"|Z\").fillet(.1).val())\n            yield \"termination\", pad.val()\n    yield \"substrate\", board.cut(cq.Compound.makeCompound(tools)).val()\n    body = box(-1.64, 2.42, .98, 6, 6, .82).edges(\"|Z\").fillet(.075).edges(\">Z\").fillet(.04)\n    dot = cq.Workplane(\"XY\", origin=(.64, .12, 1.79)).circle(.22).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n    for sign in (-1, 1):\n        for i in range(8):\n            u = (i-3.5)*.65\n            yield \"solder\", box(-1.64+3.14*sign, 2.42+u, .98, .28, .32, .12).val()\n            yield \"solder\", box(-1.64+u, 2.42+3.14*sign, .98, .32, .28, .12).val()\n    yield \"solder\", box(3.93, 5.61, .98, 2.52, 3.16, .64).edges(\"|Z\").fillet(.28).val()\n    yield \"chip\", box(-2.12, -6.20, .98, 2.03, 1.6, .58).val()\n    for row, (y, xs) in enumerate([\n            (6.77, [-4.63, -2.94, .02, 1.7]),\n            (3.20, [2.89, 4.56]), (2.17, [3.86]), (1.09, [2.89, 4.56]),\n            (-.13, [3.84]), (-1.48, [-4.37, -2.57, -.77, 1.03, 3.09, 4.83]),\n            (-2.70, [-4.36, -2.07, .08, 1.87, 4.09]),\n            (-3.88, [-4.36, -2.34, -.34, 1.56, 3.7]),\n            (-5.32, [-4.38, .05, 1.91, 4.25]), (-6.68, [-4.33, .05, 1.89, 4.25])]):\n        for j, x in enumerate(xs):\n            yield \"solder\", box(x, y, .98, 1.22, .64, .41).edges(\"|Z\").fillet(.043).val()\n            yield \"chip\" if (j+row)%3 else \"ceramic\", box(x, y, 1.39, .76, .64, .043).val()\n",
+    "generator_sha256": "76bbd103dc3348b6dd95aa785bdf67067292485590994e71257543e0a5c442d2",
+    "adapter_sha256": "489bae850529e498860054eb83ea9d2db3ce0853e6405ccb1fe8acb11037b167"
+  },
+  "marking": {
+    "text": "H\nRF96",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "2ba407b8df482ddd7ded2a4cfc1709f83f3bcb678ed609b025ecbb3e2a1a3e89"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.8,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.015,
+              0.014,
+              0.018
+            ]
+          },
+          "alpha": 0.44,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.53,
+              0.5,
+              0.46
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.008,
+            0.116,
+            0.056
+          ]
+        },
+        "alpha": 0.33,
+        "int_ior": 1.52
+      },
+      "solder": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.68,
+            0.66,
+            0.63
+          ]
+        },
+        "roughness": 0.38,
+        "metallic": 1.0
+      },
+      "chip": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.013,
+            0.018,
+            0.021
+          ]
+        },
+        "alpha": 0.45,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 16.000000000000018,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating",
+      "pin_indicator",
+      "solder",
+      "chip",
+      "ceramic"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "a7b3f77aa950077871e82cd0c084eb1d9069e09aad75f3227680010a410c5c4e",
+      "bytes": 373708
+    },
+    "preview.webp": {
+      "sha256": "597aba4dd94c7388c89f87ded3900abb8f6d735faa510590f716baa7277fbcd4",
+      "bytes": 14380
+    }
+  }
+}

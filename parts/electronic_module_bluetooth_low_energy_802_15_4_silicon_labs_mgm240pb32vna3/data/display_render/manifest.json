@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_bluetooth_low_energy_802_15_4_silicon_labs_mgm240pb32vna3",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "mgm240p",
+    "represented_manufacturer": "Silicon Labs",
+    "represented_mpn": "MGM240PB32VNA3",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mgm240pb32vna3.py",
+      "sha256": "b9db5018895c6c4c1848c2065f3f01c8663fca73ad37eeb9946f7a5e9168ba8f",
+      "source_url": "https://cdn.sparkfun.com/assets/1/4/5/e/5/MGM240P-Datasheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        12.9,
+        15.0,
+        2.15
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "pcb",
+        "coating",
+        "termination",
+        "solder",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "MGM240PB32VNA3\nModel:MGM240P32A",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_bluetooth_low_energy_802_15_4_silicon_labs_mgm240pb32vna3/datsheet.pdf",
+        "sha256": "af8d8d4dc162722a283172aa420439ea371d50a24c8e3328577209e20e8cda48",
+        "document": "Silicon Labs MGM240P Rev 1.0 pp. 4, 8, 36-37, 44, 48-50. SparkFun Hardware Overview names MGM240PB32VNA with built-in antenna and +20 dBm. See evidence/472/photo.jpg under queue/301_600.",
+        "page": 50,
+        "source_record": "config/zcode_part_details/electronic_module_bluetooth_low_energy_802_15_4_silicon_labs_mgm240pb32vna3/working.yaml",
+        "rule": "Fig. 8.4 bottom centre part and model lines. Omit logo, QR, production and certification data."
+      },
+      "appearance_status": "Fig. 8.4 bottom centre part and model lines. Omit logo, QR, production and certification data.",
+      "maximum_width_mm": 6.92,
+      "maximum_height_mm": 1.49,
+      "offset_x_mm": -1.97,
+      "offset_y_mm": -1.27,
+      "physical_aspect": true
+    },
+    "appearance_status": "Figs. 8.1-8.2. Shield, PCB, plated contacts and index. Antenna details and finishes approximate for display.",
+    "disable_bump_for": [
+      "pcb",
+      "coating",
+      "termination",
+      "solder",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "3816052cd3214ce01843bfe12a3574abb47545d86fc59ee2cc19359be0f49600",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "3ea761d2e86de0583af8ebe080a91758684a464fad27b78102baa5cd2ec31dff",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mgm240pb32vna3.py",
+    "sha256": "b9db5018895c6c4c1848c2065f3f01c8663fca73ad37eeb9946f7a5e9168ba8f",
+    "actual_bounds_mm": [
+      12.9,
+      15.0,
+      2.15
+    ],
+    "source_face_colours": {
+      "pcb": 7,
+      "termination": 38,
+      "coating": 1,
+      "pin_indicator": 1,
+      "solder": 11
+    },
+    "triangle_count": 19128,
+    "source_header": "\"\"\"MGM240P, Silicon Labs rev 1.0 figures 8.1, 8.2 and 8.4. Display only.\"\"\"\nPART = \"electronic_module_bluetooth_low_energy_802_15_4_silicon_labs_mgm240pb32vna3\"\nPACKAGE = \"mgm240p\"\nBOUNDS = [12.9, 15., 2.15]\nPAGE = 50\nMARKING = dict(policy=\"verified_literal\", text=\"MGM240PB32VNA3\\nModel:MGM240P32A\",\n               maximum_width_mm=6.92, maximum_height_mm=1.49,\n               offset_x_mm=-1.97, offset_y_mm=-1.27, physical_aspect=True)\nMATERIALS = {\"pcb\": (\"plastic\", [.013, .014, .019], .51),\n             \"coating\": (\"metal\", [.61, .58, .52], .38),\n             \"termination\": (\"metal\", [.77, .51, .15], .31),\n             \"solder\": (\"metal\", [.63, .64, .61], .39),\n             \"pin_indicator\": (\"plastic\", [.034, .036, .038], .42)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"pcb\", box(0, 0, .025, 12.9, 15., .775).val()\n    for side in (-1, 1):\n        for i in range(14):\n            pad = box(5.25*side, 6.8-i, 0, 1.6, .6, .025)\n            yield \"termination\", pad.edges(\"|Z\").edges(\"<X\" if side == 1 else \">X\").fillet(.295).val()\n    for i in range(8):\n        yield \"termination\", box(i-3.5, -6.3, 0, .6, 1.6, .025).edges(\"|Z\").edges(\">Y\").fillet(.295).val()\n    shield = box(0, -2.8, .8, 11.8, 8.4, 1.344).edges(\"|Z\").fillet(.19).edges(\">Z\").fillet(.12)\n    for i in (-2.15, 2.15):\n        shield = shield.cut(box(i, -7., .79, 3.32, .48, .43))\n    yield \"coating\", shield.val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-4.84, .42, 2.144)).circle(.35).extrude(.006).val()\n    # Antenna features are illustrative silhouettes, unsuitable for RF layout.\n    for x in (-4.55, -3.51, -2.47, 2.47, 3.51, 4.55):\n        yield \"solder\", box(x, 6.87, .8, .83, .31, .09).val()\n    for x, y, w, d in ((0, 6.87, 3.99, .24), (-1.88, 6.25, .23, 1.05),\n                       (-.91, 5.62, 2.17, .24), (.06, 4.91, .23, 1.19),\n                       (1.12, 4.19, 2.33, .24), (2.17, 3.6, .23, .94)):\n        yield \"pcb\", box(x, y, .8, w, d, .044).val()\n    for x, y in ((.45, 2.17), (1.24, 2.17), (2.07, 2.17), (2.87, 2.17), (4.63, 3.21)):\n        yield \"solder\", box(x, y, .8, .42, .24, .19).val()\n    for x in (2.65, 5.15):\n        yield \"termination\", cq.Workplane(\"XY\", origin=(x, 4.52, .8)).circle(.51).extrude(.027).val()\n",
+    "generator_sha256": "b9db5018895c6c4c1848c2065f3f01c8663fca73ad37eeb9946f7a5e9168ba8f",
+    "adapter_sha256": "829a3126872d63e5680ede48315c2a8a02d899742130f92c906dec5f9b8aec7c"
+  },
+  "marking": {
+    "text": "MGM240PB32VNA3\nModel:MGM240P32A",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "af8d8d4dc162722a283172aa420439ea371d50a24c8e3328577209e20e8cda48"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.73,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.61,
+              0.58,
+              0.52
+            ]
+          },
+          "roughness": 0.38,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "pcb": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.013,
+            0.014,
+            0.019
+          ]
+        },
+        "alpha": 0.51,
+        "int_ior": 1.52
+      },
+      "solder": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.63,
+            0.64,
+            0.61
+          ]
+        },
+        "roughness": 0.39,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 15.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "pcb",
+      "termination",
+      "coating",
+      "pin_indicator",
+      "solder"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "508432dd525657f8e633067608ec052920c0b8d71e7900c48fd4580e0988cf8c",
+      "bytes": 205134
+    },
+    "preview.webp": {
+      "sha256": "4e651b2eee85c6d6acc0d6c4d62a206e42eab268ccaf629bae5cd8a86c86d5f7",
+      "bytes": 6622
+    }
+  }
+}

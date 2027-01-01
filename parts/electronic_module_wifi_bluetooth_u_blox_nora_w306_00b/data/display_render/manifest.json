@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_wifi_bluetooth_u_blox_nora_w306_00b",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "nora_w306_00b",
+    "represented_manufacturer": "u-blox",
+    "represented_mpn": "NORA-W306-00B",
+    "model": {
+      "relative_path": "kicad_agents/display_model_nora_w306_00b.py",
+      "sha256": "82ed7985837869fed78db97bce68ceba53661903ae0c892a3f9ae2764b443cdc",
+      "source_url": "https://docs.sparkfun.com/SparkFun_Thing_Plus_NORA-W306/assets/component_documentation/NORA-W30_DataSheet_UBX-22021117.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        14.3,
+        10.4,
+        1.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "carrier",
+        "trace",
+        "coating",
+        "cover",
+        "pin_indicator",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "NORA-W306",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_wifi_bluetooth_u_blox_nora_w306_00b/datsheet.pdf",
+        "sha256": "16197f2af941a383ca7ef86e2783dfb7316647e201095ab39c29ae53a5bc7600",
+        "document": "u-blox UBX-22021117 R05 pp. 2, 15\u201320, 26\u201327, 33. Companion UBX-22021119 R04 pp. 7, 24\u201327 saved to evidence/860/integration.pdf via SparkFun WRL-21637.",
+        "page": 27,
+        "source_record": "config/zcode_part_details/electronic_module_wifi_bluetooth_u_blox_nora_w306_00b/working.yaml",
+        "rule": "WRL-21637 photograph shows NORA-W306 along right side of label, reading upward with antenna at right. Red dot near A1. Exclude revision, production fields, MAC, logo and data matrix."
+      },
+      "appearance_status": "WRL-21637 photograph shows NORA-W306 along right side of label, reading upward with antenna at right. Red dot near A1. Exclude revision, production fields, MAC, logo and data matrix.",
+      "maximum_width_mm": 5.1,
+      "maximum_height_mm": 0.56,
+      "physical_aspect": true,
+      "rotation_degrees": 90,
+      "offset_x_mm": 1.04,
+      "offset_y_mm": -0.32
+    },
+    "appearance_status": "Figs. 5 and 9 with SparkFun photo. Shield tabs, label placement, mask colour, antenna and chip passives representative only.",
+    "disable_bump_for": [
+      "carrier",
+      "trace",
+      "coating",
+      "cover",
+      "pin_indicator",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "ee50dedd512d20224aec43330c0b0c92f1ee1897cb5a9a6bfc5404ad99c6ead7",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "af74344ae3e09c42c7f857e43633e9d48334a94d5c15d91c0c3bbaa3e1b818c0",
+  "model": {
+    "relative_path": "kicad_agents/display_model_nora_w306_00b.py",
+    "sha256": "82ed7985837869fed78db97bce68ceba53661903ae0c892a3f9ae2764b443cdc",
+    "actual_bounds_mm": [
+      14.3,
+      10.4,
+      1.9
+    ],
+    "source_face_colours": {
+      "termination": 82,
+      "carrier": 1,
+      "cover": 8,
+      "coating": 1,
+      "pin_indicator": 1,
+      "trace": 1
+    },
+    "triangle_count": 13516,
+    "source_header": "\"\"\"NORA-W306-00B. UBX-22021117 R05 figures 2, 3, 5 and 9.\"\"\"\nPART = \"electronic_module_wifi_bluetooth_u_blox_nora_w306_00b\"\nPACKAGE = \"nora_w306_00b\"\nPAGE = 27\nBOUNDS = [14.3, 10.4, 1.90]\nMARKING = dict(policy=\"verified_literal\", text=\"NORA-W306\", maximum_width_mm=5.1,\n               maximum_height_mm=.56, physical_aspect=True, rotation_degrees=90,\n               offset_x_mm=1.04, offset_y_mm=-.32)\nINK = (\"plastic\", [.008, .008, .009], .46)\nMATERIALS = {\"carrier\": (\"plastic\", [.067, .22, .094], .43),\n             \"trace\": (\"plastic\", [.025, .105, .071], .43),\n             \"coating\": (\"plastic\", [.9, .9, .88], .55),\n             \"cover\": (\"metal\", [.48, .46, .41], .36),\n             \"pin_indicator\": (\"plastic\", [.80, .012, .021], .46),\n             \"termination\": (\"metal\", [.82, .54, .15], .33)}\n\n\ndef lands():\n    # Fig. 3 uses column F for X=0. Body centre is at +0.90.\n    for i, (column, rows) in enumerate(zip(\"ABCDEFGHJKLM\", (\n        \"123456789\", \"123456789\", \"1245689\", \"123789\", \"12345789\",\n        \"12345789\", \"12345789\", \"123789\", \"12345789\", \"1235789\", \"19\", \"1289\"\n    ), strict=True)):\n        x = (i-5)*1.1 if i <= 9 else (5.9 if i == 10 else 7.4)\n        for r in rows:\n            y = (5-int(r))*1.1\n            if column in \"EFGJ\" and r in \"45\":\n                y = .55 if r == \"4\" else -.55\n            yield column+r, round(x, 3), round(y, 3)\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for _, x, y in lands():\n        yield \"termination\", box(x-.90, -y, 0, .60, .60, .03).val()\n    yield \"carrier\", box(0, 0, .03, 14.3, 10.4, .44).val()\n    lid = box(-1.55, 0, .47, 10.38, 9.78, 1.37).edges(\"|Z\").fillet(.22).edges(\">Z\").fillet(.18)\n    for y in (-2.35, 0, 2.35):\n        lid = lid.cut(box(-6.67, y, .45, .44, .48, .89))\n    yield \"cover\", lid.val()\n    yield \"coating\", box(-1.55, 0, 1.84, 8., 8., .05).edges(\"|Z\").fillet(.54).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-4.52, -2.98, 1.89)).circle(.68).extrude(.01).val()\n    path = [(3.65, .2), (5.55, .2), (5.55, 3.7), (6.32, 3.7), (6.32, -1.2)]\n    trace = box(5.28, -2.1, .47, .64, 3.75, .006)\n    for (x, y), (u, v) in zip(path, path[1:]):\n        trace = trace.union(box((x+u)/2, (y+v)/2, .47, abs(x-u)+.39, abs(y-v)+.39, .006))\n    yield \"trace\", trace.val()\n    for x, y in [(4.55, -.35), (4.55, .55), (6., -.35), (6., .55),\n                 (4.84, -2.97), (4.84, -4.26), (4.56, -3.61)]:\n        yield \"cover\", box(x, y, .476, .59, .29, .23).edges(\"|Z\").fillet(.03).val()\n",
+    "generator_sha256": "82ed7985837869fed78db97bce68ceba53661903ae0c892a3f9ae2764b443cdc",
+    "adapter_sha256": "b6f551658e4b9c964ccfc3257c891a1b9120a48efb7c42c22105025905d2823b"
+  },
+  "marking": {
+    "text": "NORA-W306",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "16197f2af941a383ca7ef86e2783dfb7316647e201095ab39c29ae53a5bc7600"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.82,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.9,
+              0.9,
+              0.88
+            ]
+          },
+          "alpha": 0.55,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.008,
+              0.008,
+              0.009
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        }
+      },
+      "carrier": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.067,
+            0.22,
+            0.094
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "trace": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.025,
+            0.105,
+            0.071
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "cover": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.46,
+            0.41
+          ]
+        },
+        "roughness": 0.36,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 14.3,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "carrier",
+      "cover",
+      "coating",
+      "pin_indicator",
+      "trace"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "9dafff51817f5942e33e559c5677f299899f46b28f9d62328fa6f33ef33c2050",
+      "bytes": 212003
+    },
+    "preview.webp": {
+      "sha256": "f67a28ecef7358e262aa7aeb2195f9e03fcdbd43ac386de7cbe4df6d48295d9f",
+      "bytes": 7382
+    }
+  }
+}

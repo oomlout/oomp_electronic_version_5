@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_lightning_mlpq_16_ams_as3935_bqft",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "as3935_bqft",
+    "represented_manufacturer": "ams",
+    "represented_mpn": "AS3935-BQFT",
+    "model": {
+      "relative_path": "kicad_agents/display_model_as3935_bqft.py",
+      "sha256": "3c511597ad041eceff2333d3239974c9b94a84c7fd36d63708b0fde82b997165",
+      "source_url": "https://cdn.sparkfun.com/assets/learn_tutorials/9/2/1/AS3935_Datasheet_EN_v2.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4,
+        4,
+        0.75
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "AS3935",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_lightning_mlpq_16_ams_as3935_bqft/datsheet.pdf",
+        "sha256": "6da663bbd57ca1a7126ee5cc9ad9493b79be54ed8e06911f7757cb9b87a15d0f",
+        "document": "ams AS3935 v1-04 via SparkFun. AS3935-BQFT figure 49 p. 38, dimensions and marking variables p. 37, pins pp. 4\u20135.",
+        "page": 38,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_lightning_mlpq_16_ams_as3935_bqft/working.yaml",
+        "rule": "AS3935 per p. 38 ordering table. Omit all date, site and trace characters described in figure 48."
+      },
+      "appearance_status": "AS3935 per p. 38 ordering table. Omit all date, site and trace characters described in figure 48.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.54,
+      "maximum_height_mm": 0.53
+    },
+    "appearance_status": "Nominal figure 47 envelope. Corner radii, dot and typeface illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "b5d70f0844c6e7e8d9ab83638334f7767c713606d25e13a90b096c7f2869626d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b8f9e38f46aa27af1e2f8379b43235719b3b17dda863301ed7ec81b6f31a6023",
+  "model": {
+    "relative_path": "kicad_agents/display_model_as3935_bqft.py",
+    "sha256": "3c511597ad041eceff2333d3239974c9b94a84c7fd36d63708b0fde82b997165",
+    "actual_bounds_mm": [
+      4.0,
+      4.0,
+      0.75
+    ],
+    "source_face_colours": {
+      "termination": 17,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 26092,
+    "source_header": "\"\"\"ams AS3935 v1-04 fig. 47. Pin one upper left.\"\"\"\nPART = \"electronic_ic_sensor_lightning_mlpq_16_ams_as3935_bqft\"\nPACKAGE = \"as3935_bqft\"\nBOUNDS = [4, 4, 0.75]\nPAGE = 38\nMARKING = dict(policy=\"verified_literal\", text=\"AS3935\", physical_aspect=True,\n               maximum_width_mm=2.54, maximum_height_mm=.53)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    size, _, height = BOUNDS\n    side, pitch, width, length = 4, 0.65, 0.3, 0.4\n    body = box(0, 0, .02, size, size, height-.02).edges(\"|Z\").fillet(.043).edges(\">Z\").fillet(.035)\n    for i in range(side):\n        u = (i - (side-1)/2)*pitch\n        for sign in (-1, 1):\n            v = sign*(size-length)/2\n            for x, y, w, d in ((v, u, length, width), (u, v, width, length)):\n                land = box(x, y, 0, w, d, .20).edges(\"|Z\").fillet(.017)\n                body = body.cut(land)\n                yield \"termination\", land.val()\n    yield \"termination\", box(0, 0, 0, 2.7, 2.7, .02).edges(\"|Z\").fillet(.03).val()\n    dot = cq.Workplane(\"XY\", origin=(-size*.37, size*.37, height-.01)).circle(size*.034).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "3c511597ad041eceff2333d3239974c9b94a84c7fd36d63708b0fde82b997165",
+    "adapter_sha256": "3d067d30a06b1d4edc5aada05edd7ea4896c044b3fb1a4a692f0372fc95725f8"
+  },
+  "marking": {
+    "text": "AS3935",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6da663bbd57ca1a7126ee5cc9ad9493b79be54ed8e06911f7757cb9b87a15d0f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.14,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 4.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "090e067590492f832f156813eb8a9ec86ca0574f755c6701385890cad3f3411d",
+      "bytes": 174549
+    },
+    "preview.webp": {
+      "sha256": "ba8bafed7be5655b0636b86f30737330f5d963ca1b63c6b24a8e55a4b02f0575",
+      "bytes": 5744
+    }
+  }
+}

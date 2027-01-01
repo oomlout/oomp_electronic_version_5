@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_infrared_receiver_panhead_4_vishay_tsmp96000tt",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "tsmp96000tt",
+    "represented_manufacturer": "Vishay",
+    "represented_mpn": "TSMP96000TT",
+    "model": {
+      "relative_path": "kicad_agents/display_model_tsmp96000tt.py",
+      "sha256": "6e36af9c861bc993f5e54093ae7081f81d6da15e30a1090ec3961439e7defdcb",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590908777535795200-C20346073.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.5,
+        5.3,
+        4
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "coating",
+        "lens"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_infrared_receiver_panhead_4_vishay_tsmp96000tt/datsheet.pdf",
+        "sha256": "6eee010e0ea543e8244954855f9bb0c6de277918a33bacbbd8213ad190bc5a49",
+        "document": "Vishay 82906 Rev. 1.0. Family PDF via TR listing. TT order and pin functions p. 2, outline and pad drawing p. 4.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_infrared_receiver_panhead_4_vishay_tsmp96000tt/working.yaml",
+        "rule": "No fixed text established from package drawing. Preserve clear aperture."
+      },
+      "appearance_status": "No fixed text established from package drawing. Preserve clear aperture."
+    },
+    "appearance_status": "Top-view optically dark lens with illustrative shield rails. Internal detector and lead bends simplified.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "coating",
+      "lens"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "e18c72fc7dceac0c2385522cc21df4ec3efc35e6369570cf744ed675a2c5d698",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "aad5bb4c4d2571804b5ea18217be6fd4e78f81ab1a413bcc553b50f3d02c1548",
+  "model": {
+    "relative_path": "kicad_agents/display_model_tsmp96000tt.py",
+    "sha256": "6e36af9c861bc993f5e54093ae7081f81d6da15e30a1090ec3961439e7defdcb",
+    "actual_bounds_mm": [
+      7.5,
+      5.3,
+      4.0
+    ],
+    "source_face_colours": {
+      "termination": 4,
+      "substrate": 1,
+      "coating": 3,
+      "lens": 1
+    },
+    "triangle_count": 4971,
+    "source_header": "\"\"\"TSMP96000TT Nominal display model in millimetres.\"\"\"\nPART = \"electronic_ic_sensor_infrared_receiver_panhead_4_vishay_tsmp96000tt\"\nPACKAGE = \"tsmp96000tt\"\nBOUNDS = [7.5, 5.3, 4]\nPAGE = 4\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.035, .033, .029], .43),\n    \"termination\": (\"metal\", [.74, .66, .51], .32),\n    \"coating\": (\"metal\", [.72, .70, .66], .27),\n    \"lens\": (\"plastic\", [.014,.006,.013], .13),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for x in (-1.905, -.635, .635, 1.905):\n        yield \"termination\", box(x, -.105, 0, .50, 5.09, .17).val()\n    base = box(0, 0, .17, 7.2, 5.3, 2.73).edges(\"|Z\").fillet(.29)\n    yield \"substrate\", base.val()\n    shield = box(0, .17, 2.90, 7.5, 4.52, .095).edges(\"|Z\").fillet(.21)\n    bore = cq.Workplane(\"XY\", origin=(0,.10,2.87)).circle(1.8).extrude(.3)\n    yield \"coating\", shield.cut(bore).val()\n    for s in (-1,1):\n        yield \"coating\", box(3.675*s, .17, .15, .15, 3.98, 2.75).val()\n    lens = cq.Workplane(\"XY\", origin=(0, .10, 2.30)).sphere(1.7)\n    yield \"lens\", lens.intersect(box(0,0,2.9,4,4,1.25)).val()\n",
+    "generator_sha256": "6e36af9c861bc993f5e54093ae7081f81d6da15e30a1090ec3961439e7defdcb",
+    "adapter_sha256": "082c0df1478ce2563a37a460a4d3468a02a7fb43b5d1be6ae62ec1c2fae5e25d"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6eee010e0ea543e8244954855f9bb0c6de277918a33bacbbd8213ad190bc5a49"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.59,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.035,
+            0.033,
+            0.029
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "lens": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.014,
+            0.006,
+            0.013
+          ]
+        },
+        "alpha": 0.13,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 7.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating",
+      "lens"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "11d84c7c47f937ddc56485ffc97efcbfbc63687241e5273d07cd6a3ff9164890",
+      "bytes": 214941
+    },
+    "preview.webp": {
+      "sha256": "04d0c9b5f697661eb5e9bbf0ccae544631f973923826c2136df1c06c66606bd0",
+      "bytes": 5674
+    }
+  }
+}

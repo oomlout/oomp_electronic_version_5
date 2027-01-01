@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_pressure_lga_7_bosch_sensortec_bmp183",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "bmp183",
+    "represented_manufacturer": "Bosch Sensortec",
+    "represented_mpn": "BMP183",
+    "model": {
+      "relative_path": "kicad_agents/display_model_bmp183.py",
+      "sha256": "b01a0bc9b38a3db7f77604e4963187ea3439025d82497b7b7bdff6fb94ce73ff",
+      "source_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/608/BMP183.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.8,
+        3.6,
+        0.93
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "coating"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_pressure_lga_7_bosch_sensortec_bmp183/datsheet.pdf",
+        "sha256": "5142d54595143b707401a5c80e29688ff060501b8b3485b695eadcb828524d25",
+        "document": "Bosch BMP183 BST-BMP183-DS000-00 Rev. 1.0, Table 8 and package Figs. 10\u201312 pp. 23\u201325.",
+        "page": 25,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_pressure_lga_7_bosch_sensortec_bmp183/working.yaml",
+        "rule": "No verified fixed top text in the package section. Omit unresolved legend."
+      },
+      "appearance_status": "No verified fixed top text in the package section. Omit unresolved legend."
+    },
+    "appearance_status": "Metal lid over substrate. Recess and port interior illustrative.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "coating"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a68e8edd66e743aa3d74f21cd5361e2eddffef2487f7f33a61846e41280a051e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "a6bd69acb18b7fed538d18ca68b7cfb5763b6ad4945d4b843dccefd5647b0892",
+  "model": {
+    "relative_path": "kicad_agents/display_model_bmp183.py",
+    "sha256": "b01a0bc9b38a3db7f77604e4963187ea3439025d82497b7b7bdff6fb94ce73ff",
+    "actual_bounds_mm": [
+      3.8,
+      3.6,
+      0.9299999999999999
+    ],
+    "source_face_colours": {
+      "termination": 7,
+      "substrate": 1,
+      "coating": 2
+    },
+    "triangle_count": 10612,
+    "source_header": "\"\"\"BMP183 Nominal display model in millimetres.\"\"\"\nPART = \"electronic_ic_sensor_pressure_lga_7_bosch_sensortec_bmp183\"\nPACKAGE = \"bmp183\"\nBOUNDS = [3.8, 3.6, 0.93]\nPAGE = 25\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.035, .033, .029], .43),\n    \"termination\": (\"metal\", [.74, .66, .51], .32),\n    \"coating\": (\"metal\", [.72, .70, .66], .27),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for sign in (-1, 1):\n        for x in (-1.5, 0, 1.5):\n            yield \"termination\", box(x, sign*1.45, 0, .6, .5, .02).val()\n    yield \"termination\", box(-1.55, 0, 0, .5, .6, .02).val()\n    w, d, h = BOUNDS\n    base = 0.2\n    yield \"substrate\", box(0, 0, .02, w, d, base-.02).edges(\"|Z\").fillet(.035).val()\n    rim = box(0, 0, base, 3.55, 3.35, .07).edges(\"|Z\").fillet(.17)\n    yield \"coating\", rim.val()\n    cap = box(0, 0, base+.07, 3.05, 2.85, h-base-.07).edges(\"|Z\").fillet(.25)\n    cap = cap.edges(\">Z\").fillet(.105)\n    port = cq.Workplane(\"XY\", origin=(.675, .95, 0)).circle(0.25).extrude(1)\n    cap = cap.cut(port)\n    yield \"coating\", cap.val()\n",
+    "generator_sha256": "b01a0bc9b38a3db7f77604e4963187ea3439025d82497b7b7bdff6fb94ce73ff",
+    "adapter_sha256": "87934fe300c547abda996d9d16b868d5dea938630504f5287f7b7436928ebc88"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5142d54595143b707401a5c80e29688ff060501b8b3485b695eadcb828524d25"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.48,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.035,
+            0.033,
+            0.029
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 3.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "200d48969083d9e646ed4a7b682ce5738a30db0bbd1ddd53171c278e54bababd",
+      "bytes": 177403
+    },
+    "preview.webp": {
+      "sha256": "0eab48763ed9252151432502fd91e0790f87414099474b9b494cb07e8c6ac767",
+      "bytes": 5786
+    }
+  }
+}

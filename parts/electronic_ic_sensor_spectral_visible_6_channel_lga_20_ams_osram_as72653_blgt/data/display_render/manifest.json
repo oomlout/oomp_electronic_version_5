@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_spectral_visible_6_channel_lga_20_ams_osram_as72653_blgt",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "as72653_blgt",
+    "represented_manufacturer": "ams OSRAM",
+    "represented_mpn": "AS72653-BLGT",
+    "model": {
+      "relative_path": "kicad_agents/display_model_as72653_blgt.py",
+      "sha256": "af63ad6d8caff1a5088b64b391ab3d45433ee083fb707ef29bec811cd04f9a13",
+      "source_url": "https://cdn.sparkfun.com/assets/c/2/9/0/a/AS7265x_Datasheet.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.7,
+        4.5,
+        2.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "substrate",
+        "termination",
+        "lens"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "AS7267",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_spectral_visible_6_channel_lga_20_ams_osram_as72653_blgt/datsheet.pdf",
+        "sha256": "ddb6e719d5a2289e52952b6b466e0a9221aa59290ecceb2c974a2350cc77b9c2",
+        "document": "ams AS7265x v1-04 (2018-07-09), pp. 4\u20136, 8, 14\u201318, 49\u201350, 56. Figure 67 specifies AS72653-BLGT. SparkFun link is the SEN-15050 board and family sheet, not a bare sensor. Check availability of BLGT separately.",
+        "page": 56,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_spectral_visible_6_channel_lga_20_ams_osram_as72653_blgt/working.yaml",
+        "rule": "Fig. 67 specifies AS7267. Print below aperture, pin one upper left per Fig. 61. Omit XXXXX. SEN-15050 shows placement, too small to verify all letters."
+      },
+      "appearance_status": "Fig. 67 specifies AS7267. Print below aperture, pin one upper left per Fig. 61. Omit XXXXX. SEN-15050 shows placement, too small to verify all letters.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.05,
+      "maximum_height_mm": 0.44,
+      "offset_y_mm": -0.73
+    },
+    "appearance_status": "Dark molded cap with recessed optical window and underside triangle. Lens depth, typeface and finishes approximate. Use the AS7265x package, not AS7262 terminal dimensions.",
+    "disable_bump_for": [
+      "coating",
+      "substrate",
+      "termination",
+      "lens"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "b3e2d58647003a2b67b00027f0a9c99e8db03edca24bc5224e20fb250a4ded74",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "673f5344bbe483f1617840450f82cd346b6853a7b10b1726675f59c8b283fa60",
+  "model": {
+    "relative_path": "kicad_agents/display_model_as72653_blgt.py",
+    "sha256": "af63ad6d8caff1a5088b64b391ab3d45433ee083fb707ef29bec811cd04f9a13",
+    "actual_bounds_mm": [
+      4.7,
+      4.5,
+      2.5
+    ],
+    "source_face_colours": {
+      "termination": 21,
+      "substrate": 1,
+      "coating": 1,
+      "lens": 1
+    },
+    "triangle_count": 8748,
+    "source_header": "\"\"\"ams AS7265x Fig. 61 package and Fig. 67 device code.\"\"\"\nPART = \"electronic_ic_sensor_spectral_visible_6_channel_lga_20_ams_osram_as72653_blgt\"\nPACKAGE = \"as72653_blgt\"\nBOUNDS = [4.7, 4.5, 2.5]\nPAGE = 56\nMARKING = dict(policy=\"verified_literal\", text=\"AS7267\", physical_aspect=True,\n               maximum_width_mm=2.05, maximum_height_mm=.44, offset_y_mm=-.73)\nINK = (\"plastic\", [.42, .43, .39], .48)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.016, .018, .023], .42),\n    \"substrate\": (\"plastic\", [.035, .033, .04], .47),\n    \"termination\": (\"metal\", [.82, .62, .35], .34),\n    \"lens\": (\"metal\", [.034, .068, .15], .13),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for i in range(5):\n        u = (i-2)*.65\n        for sign in (-1, 1):\n            yield \"termination\", box(sign*2.025, u, 0, .45, .30, .03).val()\n            yield \"termination\", box(u, sign*1.925, 0, .30, .45, .03).val()\n    yield \"substrate\", box(0, 0, .03, 4.70, 4.50, .27).val()\n    index = cq.Workplane(\"XY\", origin=(0, 0, .025))\n    yield \"termination\", index.polyline([(-2.18, 2.10), (-1.85, 2.10), (-2.18, 1.77)]).close().extrude(.005).val()\n    body = box(0, 0, .30, 4.70, 4.50, 2.20).edges(\"|Z\").fillet(.045).edges(\">Z\").fillet(.04)\n    axis = cq.Workplane(\"XY\", origin=(.01, .388, 2.2))\n    yield \"coating\", body.cut(axis.circle(.375).extrude(.35)).val()\n    yield \"lens\", axis.circle(.375).extrude(.06).val()\n",
+    "generator_sha256": "af63ad6d8caff1a5088b64b391ab3d45433ee083fb707ef29bec811cd04f9a13",
+    "adapter_sha256": "4a71a6c45bad2d9a260ba8f5dde4d31be2842e452df165db5cf7af1c556d96c6"
+  },
+  "marking": {
+    "text": "AS7267",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "ddb6e719d5a2289e52952b6b466e0a9221aa59290ecceb2c974a2350cc77b9c2"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.33,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.018,
+              0.023
+            ]
+          },
+          "alpha": 0.42,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.42,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.035,
+            0.033,
+            0.04
+          ]
+        },
+        "alpha": 0.47,
+        "int_ior": 1.52
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.034,
+            0.068,
+            0.15
+          ]
+        },
+        "roughness": 0.13,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 4.7,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating",
+      "lens"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c335a4fd978a4d9f1333594cbfdef6db4063b57c40626c690a257cbd721401bd",
+      "bytes": 195337
+    },
+    "preview.webp": {
+      "sha256": "08c87b6e5d141ac21bcb4dea9843ff8f509eb3692510a19bf0a45b09f0769a0f",
+      "bytes": 5214
+    }
+  }
+}

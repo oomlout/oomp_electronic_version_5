@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "sensor",
+    "package": "spk0415hm4h_b",
+    "represented_manufacturer": "Knowles",
+    "represented_mpn": "SPK0415HM4H-B",
+    "model": {
+      "relative_path": "kicad_agents/display_model_knowles_spk0415.py",
+      "sha256": "854e9dfd145e5aa8445785cfd97d40717310c0213d0c521840a1247af4634133",
+      "source_url": "https://www.knowles.com/docs/default-source/model-downloads/spk0415hm4h-b.pdf?Status=Master&sfvrsn=0",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        4.0,
+        1.06
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "cavity"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "S",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b/datsheet.pdf",
+        "sha256": "d5fb50c3191869730d6e967e891169eedd4887ea0a370caf7adef0c7c8d21de2",
+        "document": "Knowles SPK0415HM4H-B Revision E pp. 2\u20133, 6\u201310. Adafruit 5217 https://cdn-shop.adafruit.com/970x728/5217-11.jpg saved under queue/301_600/evidence/510/photo.jpg.",
+        "page": 9,
+        "source_record": "config/zcode_part_details/electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b/working.yaml",
+        "rule": "P. 9 defines S for production, omit job numbers and sample letters. Photo of 5217 appears to show a different code and is not evidence for the exact fitted MPN."
+      },
+      "appearance_status": "P. 9 defines S for production, omit job numbers and sample letters. Photo of 5217 appears to show a different code and is not evidence for the exact fitted MPN.",
+      "physical_aspect": true,
+      "maximum_width_mm": 0.26,
+      "maximum_height_mm": 0.33,
+      "rotation_degrees": 270,
+      "offset_x_mm": 0.24,
+      "offset_y_mm": 0.03
+    },
+    "appearance_status": "Drawing-based metal lid and all eight pads. Illustrative warm metal from Adafruit 5217. Cavity depth, pad thickness and print position approximate.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "cavity"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "60f55b961c79890ef94748b11afd0fbd9e9efdd36dcbf3e018a5f043c5fccf26",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "c2ee5e9b114b6a6f8b2a7ff26c3be5d8210c02fda403935436b6ef28d570355a",
+  "model": {
+    "relative_path": "kicad_agents/display_model_knowles_spk0415.py",
+    "sha256": "854e9dfd145e5aa8445785cfd97d40717310c0213d0c521840a1247af4634133",
+    "actual_bounds_mm": [
+      3.0,
+      4.0,
+      1.06
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "coating": 1,
+      "cavity": 1,
+      "termination": 8
+    },
+    "triangle_count": 8596,
+    "source_header": "\"\"\"Knowles SPK0415HM4H-B Rev E, pp. 7\u20139. Top port towards +Y.\"\"\"\nPART = \"electronic_sensor_microphone_digital_pdm_top_port_lga_8_knowles_spk0415hm4h_b\"\nPACKAGE = \"spk0415hm4h_b\"\nBOUNDS = [3., 4., 1.06]\nPAGE = 9\nMARKING = dict(policy=\"verified_literal\", text=\"S\", physical_aspect=True,\n               maximum_width_mm=.26, maximum_height_mm=.33, rotation_degrees=270,\n               offset_x_mm=.24, offset_y_mm=.03)\nINK = (\"plastic\", [.16, .105, .048], .45)\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.085, .043, .028], .42),\n    \"coating\": (\"metal\", [.83, .59, .29], .32),\n    \"termination\": (\"metal\", [.85, .68, .35], .28),\n    \"cavity\": (\"plastic\", [.009, .006, .004], .55),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def plane(z, x=0., y=0.):\n        return cq.Workplane(\"XY\", origin=(x, y, z))\n\n    yield \"ceramic\", plane(.01).rect(3., 4.).extrude(.36).val()\n    shell = (plane(.37).rect(2.65, 3.64).extrude(.69)\n             .edges(\"|Z\").fillet(.28).edges(\">Z\").fillet(.25))\n    port = plane(.42, 0, .58).circle(.325).extrude(.7)\n    yield \"coating\", shell.cut(port).val()\n    yield \"cavity\", plane(.42, 0, .58).circle(.325).extrude(.36).val()\n    for side in (-1, 1):\n        for row in (-.675, .675):\n            yield \"termination\", plane(0, .425*side, row).rect(.45, .95).extrude(.01).val()\n        yield \"termination\", plane(0, 1.275*side, 0).rect(.45, 2.30).extrude(.01).val()\n        yield \"termination\", plane(0, 0, 1.775*side).rect(1.30, .45).extrude(.01).val()\n",
+    "generator_sha256": "854e9dfd145e5aa8445785cfd97d40717310c0213d0c521840a1247af4634133",
+    "adapter_sha256": "3ad949c8f627232a0b46f3d777ec498a9bb2ed1b5d5aca2445e8ac19c5ed6cd8"
+  },
+  "marking": {
+    "text": "S",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d5fb50c3191869730d6e967e891169eedd4887ea0a370caf7adef0c7c8d21de2"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.9,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.83,
+              0.59,
+              0.29
+            ]
+          },
+          "roughness": 0.32,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.16,
+              0.105,
+              0.048
+            ]
+          },
+          "alpha": 0.45,
+          "int_ior": 1.52
+        }
+      },
+      "cavity": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.009,
+            0.006,
+            0.004
+          ]
+        },
+        "alpha": 0.55,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 4.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "coating",
+      "cavity",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "948ec8fec6294499a91afc87afb12aaad09120782ff08d2ece22fec180efb6d0",
+      "bytes": 238801
+    },
+    "preview.webp": {
+      "sha256": "e14b18a9330435be0d3001484a9c69f37cd541da4259a4dd6ed9aba7150e0a30",
+      "bytes": 6750
+    }
+  }
+}

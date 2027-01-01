@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_wifi_renesas_da16200mod_aac4wa32",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "da16200mod_aac4wa32",
+    "represented_manufacturer": "Renesas",
+    "represented_mpn": "DA16200MOD-AAC4WA32",
+    "model": {
+      "relative_path": "kicad_agents/display_model_da16200mod_aac4wa32.py",
+      "sha256": "231ca5ad64448f40bad441d87225ebf9a0c72a5ea2303ee0dfc040f50344d8fd",
+      "source_url": "https://www.renesas.com/en/document/dst/da16200mod-datasheet?r=1599971",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        22.1,
+        13.8,
+        3.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "antenna",
+        "passive"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "M/N : DA16200MOD-AAC4WA32",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_wifi_renesas_da16200mod_aac4wa32/datsheet.pdf",
+        "sha256": "f4f74853d88fa15bca879924c2d767ce6960bbb4102ffda64a6be920eedd1e8e",
+        "document": "Renesas R19DS0151EK0390 Rev 3.9 September 2025. Pins and operating conditions pp. 7\u20139, AAC dimensions p. 16, shield p. 17, land and keepout pp. 18\u201320, ordering p. 25.",
+        "page": 17,
+        "source_record": "config/zcode_part_details/electronic_module_wifi_renesas_da16200mod_aac4wa32/working.yaml",
+        "rule": "M/N : DA16200MOD-AAC4WA32 per shield diagram p. 17. Keep model line only. Omit date code, logos and certification identifiers. Font and placement approximate."
+      },
+      "appearance_status": "M/N : DA16200MOD-AAC4WA32 per shield diagram p. 17. Keep model line only. Omit date code, logos and certification identifiers. Font and placement approximate.",
+      "maximum_width_mm": 13.45,
+      "maximum_height_mm": 0.79,
+      "physical_aspect": true,
+      "offset_x_mm": -3.0
+    },
+    "appearance_status": "Figure 8 AAC outline, edge contacts and centre ground. Figure 14 stepped shield with representative antenna and matching components. Board and finish colours illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "antenna",
+      "passive"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "ddd9dff9d2f92651522cc3e209c466abd77010ece426197fc8d483dc8ca2ff34",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "2b35616322ef9ba88f9990cc2c9d2e3fc536c4dbf256cff972b0f084b1583d37",
+  "model": {
+    "relative_path": "kicad_agents/display_model_da16200mod_aac4wa32.py",
+    "sha256": "231ca5ad64448f40bad441d87225ebf9a0c72a5ea2303ee0dfc040f50344d8fd",
+    "actual_bounds_mm": [
+      22.1,
+      13.8,
+      3.3
+    ],
+    "source_face_colours": {
+      "ceramic": 1,
+      "termination": 38,
+      "coating": 7,
+      "antenna": 1,
+      "passive": 2
+    },
+    "triangle_count": 14224,
+    "source_header": "\"\"\"Renesas DA16200MOD-AAC, Rev. 3.9, figures 8, 10, 11 and 14.\"\"\"\nPART = \"electronic_module_wifi_renesas_da16200mod_aac4wa32\"\nPACKAGE = \"da16200mod_aac4wa32\"\nBOUNDS = [22.1, 13.8, 3.3]\nPAGE = 17\nMARKING = dict(policy=\"verified_literal\", text=\"M/N : DA16200MOD-AAC4WA32\",\n               maximum_width_mm=13.45, maximum_height_mm=.79,\n               physical_aspect=True, offset_x_mm=-3.0)\nINK = (\"plastic\", [.022, .025, .027], .40)\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.015, .065, .041], .45),\n    \"coating\": (\"metal\", [.72, .72, .68], .47),\n    \"termination\": (\"metal\", [.87, .60, .25], .29),\n    \"antenna\": (\"plastic\", [.80, .76, .66], .39),\n    \"passive\": (\"plastic\", [.022, .023, .030], .40),\n}\n\n\ndef rows():\n    \"\"\"Top view in the pinout figure's axes, antenna uppermost.\"\"\"\n    for i in range(13):\n        yield i + 1, -6.6, -3.25 + i\n    for i in range(10):\n        yield i + 14, -4.5 + i, 10.75\n    for i in range(14):\n        yield i + 24, 6.6, 8.75 - i - (i >= 12)\n\n\ndef solids():\n    import cadquery as cq\n\n    def block(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"ceramic\", block(0, 0, .018, 22.1, 13.8, .982).edges(\"|Z\").fillet(.05).val()\n    for n, x, y in rows():\n        # Rotate the pinout to match the shield legend. Contacts are shorter than PCB lands.\n        if 14 <= n <= 23:\n            pad = block(-10.45, -x, 0, .80, .50, .018)\n        else:\n            pad = block(-y, -6.3 if x > 0 else 6.3, 0, .50, .80, .018)\n        yield \"termination\", pad.val()\n    yield \"termination\", block(-.45, -.61, 0, 4.60, 4.60, .018).val()\n    outline = [(-10.525, -6.525), (10.525, -6.525), (10.525, -.975),\n               (5.725, -.975), (5.725, 6.525), (-10.525, 6.525)]\n    shield = cq.Workplane(\"XY\", origin=(0, 0, 1.)).polyline(outline).close().extrude(2.30)\n    yield \"coating\", shield.edges(\"|Z\").fillet(.13).edges(\">Z\").fillet(.115).val()\n    yield \"antenna\", block(9.64, 4.03, 1., 1.62, 3.10, 1.45).edges(\"|Z\").fillet(.045).val()\n    for y in (2.60, 5.46):\n        yield \"coating\", block(9.64, y, 1., 1.66, .24, 1.48).edges(\"|Z\").fillet(.035).val()\n    for x, y in ((9.58, .31), (7.55, 5.27)):\n        yield \"passive\", block(x, y, 1., .55, 1., .48).val()\n        for d in (-.43, .43):\n            yield \"coating\", block(x, y+d, 1., .57, .14, .50).val()\n",
+    "generator_sha256": "231ca5ad64448f40bad441d87225ebf9a0c72a5ea2303ee0dfc040f50344d8fd",
+    "adapter_sha256": "a7543b703c5c2cf34694adfc2533624a3e72333da7fa115db7d4aa7a0945d029"
+  },
+  "marking": {
+    "text": "M/N : DA16200MOD-AAC4WA32",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "f4f74853d88fa15bca879924c2d767ce6960bbb4102ffda64a6be920eedd1e8e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.72,
+              0.72,
+              0.68
+            ]
+          },
+          "roughness": 0.47,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.022,
+              0.025,
+              0.027
+            ]
+          },
+          "alpha": 0.4,
+          "int_ior": 1.52
+        }
+      },
+      "antenna": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.8,
+            0.76,
+            0.66
+          ]
+        },
+        "alpha": 0.39,
+        "int_ior": 1.52
+      },
+      "passive": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.022,
+            0.023,
+            0.03
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 22.1,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "ceramic",
+      "termination",
+      "coating",
+      "antenna",
+      "passive"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "786e0076e4bdd84d540be866f6184d091217bf800dea9f529a769475e774446f",
+      "bytes": 183025
+    },
+    "preview.webp": {
+      "sha256": "801b6d020b125e990828fd6eb76666ff090724a3fa481c1a697613f12084d52a",
+      "bytes": 5798
+    }
+  }
+}

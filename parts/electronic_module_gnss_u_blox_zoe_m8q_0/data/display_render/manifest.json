@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_gnss_u_blox_zoe_m8q_0",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "zoe_m8q_0",
+    "represented_manufacturer": "u-blox",
+    "represented_mpn": "ZOE-M8Q-0",
+    "model": {
+      "relative_path": "kicad_agents/display_model_zoe_m8q_0.py",
+      "sha256": "eee5e04eeae8435d06ce5f3468b63302055ef1c104454456ab7dcb9c251f6e62",
+      "source_url": "https://content.u-blox.com/sites/default/files/ZOE-M8_DataSheet_UBX-16008094.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.5,
+        4.5,
+        1.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "substrate",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "010\nZOEM8Q",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_gnss_u_blox_zoe_m8q_0/datsheet.pdf",
+        "sha256": "a9814b50a4687a2a9a878e27d2afb7155dd80a3cc3e121abe9b2dda480edf18e",
+        "document": "u-blox UBX-16008094 R10 pp. 2, 17\u201321, 24, 29\u201330. ZOE-M8Q-0-10 type, ZOE-M8Q-0 ordering code. Check end of life.",
+        "page": 29,
+        "source_record": "config/zcode_part_details/electronic_module_gnss_u_blox_zoe_m8q_0/working.yaml",
+        "rule": "Pp. 2, 29\u201330. Type 010 and ZOEM8Q following M8G example in Fig. 7. New double ring at A1. Omit revision, lot, date and other production codes. Verify against stock."
+      },
+      "appearance_status": "Pp. 2, 29\u201330. Type 010 and ZOEM8Q following M8G example in Fig. 7. New double ring at A1. Omit revision, lot, date and other production codes. Verify against stock.",
+      "physical_aspect": true,
+      "maximum_width_mm": 3.12,
+      "maximum_height_mm": 0.58,
+      "text_regions_mm": [
+        [
+          "010",
+          0.53,
+          1.61,
+          1.48,
+          0.58
+        ],
+        [
+          "ZOEM8Q",
+          0.0,
+          0.56,
+          3.12,
+          0.58
+        ]
+      ]
+    },
+    "appearance_status": "Fig. 5. Planar underside with 51 contacts, dark mould with substrate. Ring and line spacing approximate.",
+    "disable_bump_for": [
+      "coating",
+      "substrate",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1c5956686cd88162564c8f41b8da54193880ef7832dd3ece589a605ad1bbe0e4",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "61be1d7cf32241eafd003e925f36b75bf27820510708f97b65a4df1d266d3c9c",
+  "model": {
+    "relative_path": "kicad_agents/display_model_zoe_m8q_0.py",
+    "sha256": "eee5e04eeae8435d06ce5f3468b63302055ef1c104454456ab7dcb9c251f6e62",
+    "actual_bounds_mm": [
+      4.5,
+      4.5,
+      1.0
+    ],
+    "source_face_colours": {
+      "substrate": 1,
+      "coating": 1,
+      "termination": 51,
+      "pin_indicator": 2
+    },
+    "triangle_count": 35260,
+    "source_header": "\"\"\"ZOE-M8Q-0-10 S-LGA51. UBX-16008094 R10 figures 5 and 7.\"\"\"\nPART = \"electronic_module_gnss_u_blox_zoe_m8q_0\"\nPACKAGE = \"zoe_m8q_0\"\nPAGE = 29\nBOUNDS = [4.5, 4.5, 1.]\nMARKING = dict(policy=\"illustrative_literal\", text=\"010\\nZOEM8Q\", physical_aspect=True,\n               maximum_width_mm=3.12, maximum_height_mm=.58,\n               text_regions_mm=[[\"010\", .53, 1.61, 1.48, .58], [\"ZOEM8Q\", 0., .56, 3.12, .58]])\nINK = (\"plastic\", [.52, .52, .49], .52)\nMATERIALS = {\"coating\": (\"plastic\", [.028, .026, .025], .52),\n             \"substrate\": (\"plastic\", [.025, .108, .043], .40),\n             \"termination\": (\"metal\", [.68, .65, .6], .32),\n             \"pin_indicator\": INK}\n\n\ndef solids():\n    import cadquery as cq\n    yield \"substrate\", cq.Workplane(\"XY\", origin=(0, 0, .045)).box(4.5, 4.5, .16, centered=(True, True, False)).val()\n    body = cq.Workplane(\"XY\", origin=(0, 0, .205)).box(4.5, 4.5, .7945, centered=(True, True, False))\n    yield \"coating\", body.edges(\"|Z\").fillet(.042).edges(\">Z\").fillet(.035).val()\n    for row, cols in enumerate((\"123456789\", \"19\", \"1345679\", \"13469\", \"1379\", \"134679\", \"1345679\", \"19\", \"123456789\")):\n        for col in cols:\n            yield \"termination\", cq.Workplane(\"XY\", origin=((int(col)-5)*.5, (4-row)*.5, 0)).circle(.135).extrude(.045).val()\n    for radius in (.345, .128):\n        ring = cq.Workplane(\"XY\", origin=(-1.56, 1.60, .9995)).circle(radius).circle(radius-.034)\n        yield \"pin_indicator\", ring.extrude(.0005).val()\n",
+    "generator_sha256": "eee5e04eeae8435d06ce5f3468b63302055ef1c104454456ab7dcb9c251f6e62",
+    "adapter_sha256": "fbbfdd9a4564cb85ea3983319d00975cf3ec5d5f7c7917b179afaed7ce5e6688"
+  },
+  "marking": {
+    "text": "010\nZOEM8Q",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "a9814b50a4687a2a9a878e27d2afb7155dd80a3cc3e121abe9b2dda480edf18e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.75,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.028,
+              0.026,
+              0.025
+            ]
+          },
+          "alpha": 0.52,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.52,
+              0.52,
+              0.49
+            ]
+          },
+          "alpha": 0.52,
+          "int_ior": 1.52
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.025,
+            0.108,
+            0.043
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 4.5,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "substrate",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "d02582c9701b5aac8efe72ab00a1e2b7d0b9c9462bec33f042b483d73d3c0693",
+      "bytes": 189483
+    },
+    "preview.webp": {
+      "sha256": "e5bd9a1d2cf65a5dd39495f6b4ddc7ea05fe49a32d0c43ef7a99958311ab324c",
+      "bytes": 6848
+    }
+  }
+}

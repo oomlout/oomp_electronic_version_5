@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_rf_power_splitter_combiner_xx211_mini_circuits_bp2g1_plus",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "xx211",
+    "represented_manufacturer": "Mini-Circuits",
+    "represented_mpn": "BP2G1+",
+    "model": {
+      "relative_path": "kicad_agents/display_model_bp2g1_plus.py",
+      "sha256": "42900af2001d77965b0968402a3a6c1ee857e6de91de6acbd49a1bb4d3f27630",
+      "source_url": "https://www.minicircuits.com/pdfs/BP2G1+.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.33,
+        6.35,
+        1.96
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_rf_power_splitter_combiner_xx211_mini_circuits_bp2g1_plus/datsheet.pdf",
+        "sha256": "5876fbe76d2425937bdb08c5b2b939b4a768ae2824373c935b4fa3d1821a8a4c",
+        "document": "Mini-Circuits BP2G1+ datasheet, XX211 case drawing and PCN09-007. LCSC C7459223 photographs have ambiguous BP2G text. Use full + order code from both schematics.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_ic_rf_power_splitter_combiner_xx211_mini_circuits_bp2g1_plus/working.yaml",
+        "rule": "PCN09-007 pp. 1\u20132 confirms change from ink to laser. LCSC photos show MCL and + with BP2G between. BP2G+ is a separate order also listed in PCN. Show shared MCL and + only as geometry with moulded index. Exact centre line unresolved."
+      },
+      "appearance_status": "PCN09-007 pp. 1\u20132 confirms change from ink to laser. LCSC photos show MCL and + with BP2G between. BP2G+ is a separate order also listed in PCN. Show shared MCL and + only as geometry with moulded index. Exact centre line unresolved."
+    },
+    "appearance_status": "XX211 drawing sheet 2, model at maximum envelope. Approximate bend radii, plastic mould draft and index size. Finish appearance illustrative. Datasheet photograph is generic.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "20c04599a219c233da5901f54adb6452d6937ebc1dced570fb4a620681976a11",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "2e9a633a5eacfcc8d126884a75bd75798f3254170716687e21bb024ea7c9e74d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_bp2g1_plus.py",
+    "sha256": "42900af2001d77965b0968402a3a6c1ee857e6de91de6acbd49a1bb4d3f27630",
+    "actual_bounds_mm": [
+      5.33,
+      6.35,
+      1.96
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 8,
+      "legend": 4
+    },
+    "triangle_count": 10056,
+    "source_header": "\"\"\"Mini-Circuits XX211 gull-wing case. No speculative central part legend.\"\"\"\nPART = \"electronic_ic_rf_power_splitter_combiner_xx211_mini_circuits_bp2g1_plus\"\nPACKAGE = \"xx211\"\nPAGE = 1\nBOUNDS = [5.33, 6.35, 1.96]\nMATERIALS = {\"coating\": (\"plastic\", [.023, .022, .025], .48),\n             \"termination\": (\"metal\", [.64, .64, .63], .32),\n             \"legend\": (\"plastic\", [.32, .28, .21], .52)}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = (cq.Workplane(\"XY\", origin=(0, 0, .24)).rect(5.13, 3.94)\n            .workplane(offset=.70).rect(5.33, 4.14)\n            .workplane(offset=.23).rect(5.33, 4.14)\n            .workplane(offset=.784).rect(5.13, 3.94).loft(ruled=True))\n    index = cq.Workplane(\"XY\", origin=(-1.905, -1.43, 1.88)).circle(.24).extrude(.12)\n    yield \"coating\", body.cut(index).val()\n    for i in range(4):\n        strap = (cq.Workplane(\"YZ\", origin=((i-1.5)*1.27-.215, 0, 0))\n                 .polyline([(2.07, .94), (2.19, .94), (2.3, .10), (2.415, 0),\n                            (3.175, 0), (3.175, .23), (2.53, .23),\n                            (2.42, 1.07), (2.305, 1.17), (2.07, 1.17)])\n                 .close().extrude(.43).edges(\"|X\").fillet(.042))\n        yield \"termination\", strap.val()\n        yield \"termination\", strap.mirror(\"XZ\").val()\n    for x, y, text in ((-.65, .91, \"MCL\"), (-.28, -.89, \"+\")):\n        face = cq.Workplane(\"XY\", origin=(x, y, 1.954))\n        for glyph in face.text(text, .96, .006, font=\"Arial\", combine=False).val().Solids():\n            yield \"legend\", glyph\n",
+    "generator_sha256": "42900af2001d77965b0968402a3a6c1ee857e6de91de6acbd49a1bb4d3f27630",
+    "adapter_sha256": "c8dda5857a756d84565ccc82f0b7f1232f7dc0520c7052cfa6fed3d4f825fe7a"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5876fbe76d2425937bdb08c5b2b939b4a768ae2824373c935b4fa3d1821a8a4c"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.46,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.32,
+            0.28,
+            0.21
+          ]
+        },
+        "alpha": 0.52,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 6.35,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5aee253bae67cb0d8b3c4051da9cb5e31704d318865eb5b6d53e1fd4151d029e",
+      "bytes": 219679
+    },
+    "preview.webp": {
+      "sha256": "4e09f5118a10961b6a7638f519bbd8bd4a3f1b0c3c812af8312341e1a90895a9",
+      "bytes": 6198
+    }
+  }
+}

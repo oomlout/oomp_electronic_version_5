@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_to_263_3_stmicroelectronics_ld1085d2m_r",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "ld1085d2m_r",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "LD1085D2M-R",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ld1085d2m_r.py",
+      "sha256": "e46074a6dd58d75a5550820d9376625bae2a312673c82de55fd41320274df914",
+      "source_url": "https://www.st.com/resource/en/datasheet/ld1085.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        15.0,
+        10.0,
+        4.42
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "LD1085",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_adjustable_to_263_3_stmicroelectronics_ld1085d2m_r/datsheet.pdf",
+        "sha256": "8b24eef0a5bb342ad04d982f0b946c12149fee6f9a2a1c57116c67dd58eeff27",
+        "document": "ST DocID6738 Rev 27 pp. 4, 11, 21\u201323 and 25. SparkFun DEV-10615 photo.jpg and LCSC C2961010 reference.jpg in queue/301_600/evidence/557/.",
+        "page": 25,
+        "source_record": "config/zcode_part_details/electronic_ic_power_management_linear_voltage_regulator_adjustable_to_263_3_stmicroelectronics_ld1085d2m_r/working.yaml",
+        "rule": "LD1085 confirmed by LCSC C2961010. Omit production lines. SparkFun photo shows three leads but lettering indistinct."
+      },
+      "appearance_status": "LD1085 confirmed by LCSC C2961010. Omit production lines. SparkFun photo shows three leads but lettering indistinct.",
+      "physical_aspect": true,
+      "maximum_width_mm": 4.7,
+      "maximum_height_mm": 1.1,
+      "rotation_degrees": 270,
+      "offset_x_mm": 2.4
+    },
+    "appearance_status": "KiCad TO-263-3 TabPin2, full centre leg. Scallops and lettering approximate.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1c95aee2097a2cd2cbc22e9ed0048590c062a46b0a39e7f699e8862bab50a515",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "bf847ef0d95c7a0fd832290093286f07ab1b7d9b29457b12a9d866bc01609636",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ld1085d2m_r.py",
+    "sha256": "e46074a6dd58d75a5550820d9376625bae2a312673c82de55fd41320274df914",
+    "actual_bounds_mm": [
+      15.0,
+      10.0,
+      4.42
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 4
+    },
+    "triangle_count": 2284,
+    "source_header": "\"\"\"ST LD1085 D\u00b2PAK/A. Preserve all three leads in the KiCad source.\n\nKiCad 2025, CC-BY-SA 4.0 with library exception (see STEP header).\nhttps://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Package_TO_SOT_SMD.3dshapes/TO-263-3_TabPin2.step\n\"\"\"\nPART = \"electronic_ic_power_management_linear_voltage_regulator_adjustable_to_263_3_stmicroelectronics_ld1085d2m_r\"\nPACKAGE = \"ld1085d2m_r\"\nPAGE = 25\nBOUNDS = [15., 10., 4.42]\nMARKING = dict(policy=\"verified_literal\", text=\"LD1085\", physical_aspect=True,\n               maximum_width_mm=4.7, maximum_height_mm=1.1, rotation_degrees=270, offset_x_mm=2.4)\nINK = (\"plastic\", [.137, .133, .12], .54)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.018, .016, .019], .49),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n}\n\n\ndef solids():\n    import cadquery as cq\n    from kicad_agents.display_render import digest\n    from helper.three_d.kicad_step.step import locate_model\n\n    path = locate_model(\"Package_TO_SOT_SMD.3dshapes/TO-263-3_TabPin2.step\")\n    if digest(path) != \"f8d7f00ad233d49496cf0b53aca1891fcbc2d8d007dfe42465186627fedd54d0\":\n        raise ValueError(\"Review changes to KiCad D\u00b2PAK before material assignment\")\n    shapes = cq.importers.importStep(str(path)).solids().vals()\n    for shape, volume in zip(shapes, [382.781, 78.676, 3.605, 3.605, 3.605], strict=True):\n        if abs(shape.Volume() - volume) > .01:\n            raise ValueError(\"Unexpected lead, tab or body geometry\")\n        yield \"coating\" if volume > 300 else \"termination\", shape\n",
+    "generator_sha256": "e46074a6dd58d75a5550820d9376625bae2a312673c82de55fd41320274df914",
+    "adapter_sha256": "1113b406fa9068635ebae52eb05e22879e3ee4d27fcc0e1d24717d085d8d0571"
+  },
+  "marking": {
+    "text": "LD1085",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "8b24eef0a5bb342ad04d982f0b946c12149fee6f9a2a1c57116c67dd58eeff27"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.7,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.018,
+              0.016,
+              0.019
+            ]
+          },
+          "alpha": 0.49,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.137,
+              0.133,
+              0.12
+            ]
+          },
+          "alpha": 0.54,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 15.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "5db7adc57527b0fe8a5ffe2a7bc47894311648148fe6f9d04645876338639198",
+      "bytes": 156003
+    },
+    "preview.webp": {
+      "sha256": "abd0f579c2a72e76c3fc2e1e602c3ebe35edd9b6f00e27af10796a6f2310abdb",
+      "bytes": 4590
+    }
+  }
+}

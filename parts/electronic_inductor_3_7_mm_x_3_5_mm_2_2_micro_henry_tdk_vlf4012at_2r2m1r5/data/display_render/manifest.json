@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_3_7_mm_x_3_5_mm_2_2_micro_henry_tdk_vlf4012at_2r2m1r5",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "vlf4012at_2r2m1r5",
+    "represented_manufacturer": "TDK",
+    "represented_mpn": "VLF4012AT-2R2M1R5",
+    "model": {
+      "relative_path": "kicad_agents/display_model_vlf4012at_2r2m1r5.py",
+      "sha256": "915ab3e459dd32c3b5c030761391325c1d29530d679133816c4c0a607fc4c42a",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893108834062336-C307846.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.7,
+        3.5,
+        1.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "2R2",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_3_7_mm_x_3_5_mm_2_2_micro_henry_tdk_vlf4012at_2r2m1r5/datsheet.pdf",
+        "sha256": "9516f14173d684e398d57be508caf799bf213192ea9b821c761842cae2402f02",
+        "document": "TDK e531_vlf4012a 20080629 p. 1. 2R2M1R5 selection, outline and PCB pattern. Inductance specified at half Idc1. Check bias curve on p. 2.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_inductor_3_7_mm_x_3_5_mm_2_2_micro_henry_tdk_vlf4012at_2r2m1r5/working.yaml",
+        "rule": "Read 2R2 on https://rs.jlcpcb.com/smt-static/inner/image/component/8821861797192122368-C307846/C307846-%E7%99%BD.jpg. Lettering runs across the terminal axis, as for the 4R7 example on p. 1."
+      },
+      "appearance_status": "Read 2R2 on https://rs.jlcpcb.com/smt-static/inner/image/component/8821861797192122368-C307846/C307846-%E7%99%BD.jpg. Lettering runs across the terminal axis, as for the 4R7 example on p. 1.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.91,
+      "maximum_height_mm": 0.59,
+      "rotation_degrees": 90
+    },
+    "appearance_status": "Chamfered base, circular top and folded terminals per p. 1 and order photo. Edge detail, colour and winding relief illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "35a5f78bc8593d9c1ecfa314668a862b36d7287cd2aa68e2637e2b435f421a69",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "7572a47c4786f16c3face59cdc789fddbc754c252e03c56e40f908a3cb8a543c",
+  "model": {
+    "relative_path": "kicad_agents/display_model_vlf4012at_2r2m1r5.py",
+    "sha256": "915ab3e459dd32c3b5c030761391325c1d29530d679133816c4c0a607fc4c42a",
+    "actual_bounds_mm": [
+      3.7,
+      3.5,
+      1.2000000000000002
+    ],
+    "source_face_colours": {
+      "coating": 2,
+      "termination": 2
+    },
+    "triangle_count": 10168,
+    "source_header": "\"\"\"TDK VLF4012AT-2R2M1R5 outline for catalogue display. Millimetres, mounting face down.\"\"\"\nPART = \"electronic_inductor_3_7_mm_x_3_5_mm_2_2_micro_henry_tdk_vlf4012at_2r2m1r5\"\nPACKAGE = \"vlf4012at_2r2m1r5\"\nBOUNDS = [3.7,3.5,1.2]\nPAGE = 1\nMARKING = dict(policy=\"verified_literal\", text=\"2R2\", physical_aspect=True,\n               maximum_width_mm=1.91, maximum_height_mm=0.59, rotation_degrees=90)\nINK = (\"plastic\", [.55, .55, .53], .5)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.060, .056, .060], .58),\n    \"termination\": (\"metal\", [.74, .72, .68], .30),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    body = box(0, 0, .12, 3.46, 3.50, .94).edges(\"|Z\").chamfer(.94)\n    yield \"coating\", body.val()\n    cap = cq.Workplane(\"XY\", origin=(0, 0, 1.06)).circle(1.56).extrude(.14)\n    yield \"coating\", cap.edges(\">Z\").fillet(.04).val()\n    for side in (-1, 1):\n        shoe = box(side*1.48, 0, 0, .74, 1.34, .12)\n        fold = box(side*1.79, 0, .12, .12, 1.34, .53)\n        yield \"termination\", shoe.union(fold).edges(\"|Y\").fillet(.025).val()\n",
+    "generator_sha256": "915ab3e459dd32c3b5c030761391325c1d29530d679133816c4c0a607fc4c42a",
+    "adapter_sha256": "3e1f368ac0c664d6eae4b84dbd990c722c65e7884ae8e90a1f6dbc8485193610"
+  },
+  "marking": {
+    "text": "2R2",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "9516f14173d684e398d57be508caf799bf213192ea9b821c761842cae2402f02"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.53,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.06,
+              0.056,
+              0.06
+            ]
+          },
+          "alpha": 0.58,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.55,
+              0.55,
+              0.53
+            ]
+          },
+          "alpha": 0.5,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 3.7,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "3c9234015d4d3ac7552345a18861729902ab612e2d74a2fd4451314985d8ffb2",
+      "bytes": 169098
+    },
+    "preview.webp": {
+      "sha256": "01b8a9b5d5bef00e22abb6482efafb96c9ef1da46127f8fbf5012763392e290d",
+      "bytes": 4792
+    }
+  }
+}

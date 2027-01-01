@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_speaker_through_hole_15_mm_8_ohm_same_sky_cvs_1508",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "speaker",
+    "package": "speaker_cvs_1508",
+    "represented_manufacturer": "Same Sky",
+    "represented_mpn": "CVS-1508",
+    "model": {
+      "relative_path": "kicad_agents/display_model_cvs_1508.py",
+      "sha256": "8dd33be135487a44a0ae4a2ca0ec4073a1acf319371e3b1f089ca0504dcbffe7",
+      "source_url": "https://www.sameskydevices.com/product/resource/cvs-1508.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        15.0,
+        15.0,
+        13.3
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "grille",
+        "cone",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_speaker_through_hole_15_mm_8_ohm_same_sky_cvs_1508/datsheet.pdf",
+        "sha256": "49603afd01147a287ea8c8e564f59bebe182d5583c1631ffbf44e221cd72d49d",
+        "document": "Same Sky (formerly CUI Devices) CVS-1508 09/14/2026 p. 1. Exact model from SparkFun Top pHAT LS2.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_speaker_through_hole_15_mm_8_ohm_same_sky_cvs_1508/working.yaml",
+        "rule": "P. 1 photo with nine openings and no visible lettering. Remove temporary masking label for display. Do not reproduce variable month/year stamp."
+      },
+      "appearance_status": "P. 1 photo with nine openings and no visible lettering. Remove temporary masking label for display. Do not reproduce variable month/year stamp."
+    },
+    "appearance_status": "P. 1 nominal dimensions and approximate grille, housing and cone from photo. No internal magnet detail.",
+    "disable_bump_for": [
+      "coating",
+      "grille",
+      "cone",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a92d049ac1b7e0c01f508fa425bcfed32095a6757241cab4a82a87029941dc28",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "7a90c4aeb4cf607a065c6a2f8350955e5ac396dcb4d6a62663e676e6e4304ad5",
+  "model": {
+    "relative_path": "kicad_agents/display_model_cvs_1508.py",
+    "sha256": "8dd33be135487a44a0ae4a2ca0ec4073a1acf319371e3b1f089ca0504dcbffe7",
+    "actual_bounds_mm": [
+      15.0,
+      15.0,
+      13.3
+    ],
+    "source_face_colours": {
+      "termination": 2,
+      "coating": 2,
+      "cone": 1,
+      "grille": 1
+    },
+    "triangle_count": 105852,
+    "source_header": "\"\"\"Same Sky CVS-1508 in service. No removable masking sticker or date stamp.\"\"\"\nimport math\n\nPART = \"electronic_speaker_through_hole_15_mm_8_ohm_same_sky_cvs_1508\"\nPACKAGE = \"speaker_cvs_1508\"\nBOUNDS = [15., 15., 13.3]\nPAGE = 1\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .020], .43),\n    \"grille\": (\"plastic\", [.023, .023, .026], .36),\n    \"cone\": (\"plastic\", [.007, .006, .007], .31),\n    \"termination\": (\"metal\", [.64, .61, .55], .32),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def cylinder(x, y, z, r, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).circle(r).extrude(h)\n\n    # The leads extend below the seating plane. Positive at footprint Y -3.8.\n    for y in (-3.8, 3.8):\n        yield \"termination\", cylinder(0, y, 0, .4, 5.8).edges(\"<Z\").chamfer(.06).val()\n    # Opposite seam axes keep both diameter extrema in the tessellated mesh.\n    base = cylinder(0, 0, 5.8, 7.5, .54).edges(\"<Z\").fillet(.16)\n    yield \"coating\", base.rotate((0, 0, 0), (0, 0, 1), 90).val()\n    body = cylinder(0, 0, 6.34, 7.5, 6.64).edges(\">Z\").fillet(.16)\n    body = body.cut(cylinder(0, 0, 12.15, 5.5, 1.2))\n    yield \"coating\", body.val()\n    yield \"cone\", cylinder(0, 0, 12.15, 5.42, .18).val()\n    grille = cylinder(0, 0, 12.98, 7.48, .32)\n    holes = [(0., 0.)] + [(3.05*math.cos(i*math.pi/4), 3.05*math.sin(i*math.pi/4))\n                          for i in range(8)]\n    grille = grille.faces(\">Z\").workplane().pushPoints(holes).hole(1.26)\n    yield \"grille\", grille.edges(\">Z\").fillet(.04).val()\n",
+    "generator_sha256": "8dd33be135487a44a0ae4a2ca0ec4073a1acf319371e3b1f089ca0504dcbffe7",
+    "adapter_sha256": "8cf373728c0e99c25528d89d6a1efce9f56a50a08ce2b62dc09a5b53d0429844"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "49603afd01147a287ea8c8e564f59bebe182d5583c1631ffbf44e221cd72d49d"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.09,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "grille": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.023,
+            0.023,
+            0.026
+          ]
+        },
+        "alpha": 0.36,
+        "int_ior": 1.52
+      },
+      "cone": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.007,
+            0.006,
+            0.007
+          ]
+        },
+        "alpha": 0.31,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 15.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "cone",
+      "grille"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "df63844e15de96f97460fd1576faa40216093440d7c5aeffe940da603db3c345",
+      "bytes": 158624
+    },
+    "preview.webp": {
+      "sha256": "e057dc28a57de5a7b233bddfad8721ea600518fbfc32da0b4371e34764423c14",
+      "bytes": 4158
+    }
+  }
+}

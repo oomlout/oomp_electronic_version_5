@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_5_mm_x_5_mm_10_micro_henry_taiyo_yuden_nr5040t100m",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "nr5040t100m",
+    "represented_manufacturer": "Taiyo Yuden",
+    "represented_mpn": "NR5040T100M",
+    "model": {
+      "relative_path": "kicad_agents/display_model_nr5040t100m.py",
+      "sha256": "d8ce9d38fa82bf29634f1d1561e33eeef70e6f9acbea5b92024b42967a12d81c",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/af24f6a47538a3f1f3d04cda44f31232.pdf?productCode=C223066",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.9,
+        4.9,
+        4.1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_5_mm_x_5_mm_10_micro_henry_taiyo_yuden_nr5040t100m/datsheet.pdf",
+        "sha256": "433026db37d85d5d3f6c38f53e0cc769b1bbb988060f12d4432f720e6cb69761",
+        "document": "Taiyo Yuden general electronics catalogue via LCSC C223066, PDF pp. 4 and 11 (printed 53 and 60). NR 5040T 100M row, height note 7. Candidate based on package and value. No confirmed populated order.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_inductor_5_mm_x_5_mm_10_micro_henry_taiyo_yuden_nr5040t100m/working.yaml",
+        "rule": "LCSC C223066 front shows 100 with broad underline. No extra text."
+      },
+      "appearance_status": "LCSC C223066 front shows 100 with broad underline. No extra text."
+    },
+    "appearance_status": "Use maximum height. Dark top and bottom ferrite plates with chamfered corners, recessed winding and bright contacts. Plate split, winding profile and fillets illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "f3fbd378ca3a6c01e80ccd85bf40b6cc19a651f377fdd7c32e0cc194c10ecde6",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ca66f96c77a6a5ae792e01c7804976c8e919c58124642780b6bc7f7fba845dc8",
+  "model": {
+    "relative_path": "kicad_agents/display_model_nr5040t100m.py",
+    "sha256": "d8ce9d38fa82bf29634f1d1561e33eeef70e6f9acbea5b92024b42967a12d81c",
+    "actual_bounds_mm": [
+      4.9,
+      4.9,
+      4.1000000000000005
+    ],
+    "source_face_colours": {
+      "coating": 3,
+      "termination": 2,
+      "legend": 4
+    },
+    "triangle_count": 23032,
+    "source_header": "\"\"\"Taiyo Yuden NR5040T100M. Recessed winding between ferrite plates.\"\"\"\nPART = \"electronic_inductor_5_mm_x_5_mm_10_micro_henry_taiyo_yuden_nr5040t100m\"\nPACKAGE = \"nr5040t100m\"\nPAGE = 4\nBOUNDS = [4.9, 4.9, 4.1]\nMATERIALS = {\"coating\": (\"plastic\", [.061, .056, .074], .59),\n             \"termination\": (\"metal\", [.74, .72, .68], .30),\n             \"legend\": (\"plastic\", [.64, .62, .66], .54)}\n\n\ndef solids():\n    import cadquery as cq\n\n    for z, height in ((.18, .79), (3.16, .934)):\n        plate = cq.Workplane(\"XY\", origin=(0, 0, z)).rect(4.9, 4.9).extrude(height)\n        yield \"coating\", plate.edges(\"|Z\").chamfer(.94).edges(\"not |Z\").fillet(.07).val()\n    coil = cq.Workplane(\"XY\", origin=(0, 0, .97)).circle(2.28).extrude(2.19)\n    yield \"coating\", coil.edges().fillet(.16).val()\n    for side in (-1, 1):\n        foot = cq.Workplane(\"XY\", origin=(side*1.85, 0, 0)).rect(1.2, 3.3).extrude(.18)\n        yield \"termination\", foot.edges(\"|Z\").fillet(.07).val()\n    plane = cq.Workplane(\"XY\", origin=(0, .39, 4.094))\n    for glyph in plane.text(\"100\", 1.82, .006, font=\"Arial\", combine=False).val().Solids():\n        yield \"legend\", glyph\n    bar = cq.Workplane(\"XY\", origin=(0, -.91, 4.094)).rect(2.79, .39).extrude(.006)\n    yield \"legend\", bar.val()\n",
+    "generator_sha256": "d8ce9d38fa82bf29634f1d1561e33eeef70e6f9acbea5b92024b42967a12d81c",
+    "adapter_sha256": "91897a9e9b82627018df32b0c7b9fd925197b12dfbd37a62aa7e7509f52618ca"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "433026db37d85d5d3f6c38f53e0cc769b1bbb988060f12d4432f720e6cb69761"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.67,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.64,
+            0.62,
+            0.66
+          ]
+        },
+        "alpha": 0.54,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 4.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "d333d954624bb6730486c89e488f55a1922227c381b433af287dcf855a5b007c",
+      "bytes": 220056
+    },
+    "preview.webp": {
+      "sha256": "55799ae488f98f81d4ebe4690c111e756b4820e5a7b87ddcc75f36181d671ade",
+      "bytes": 6404
+    }
+  }
+}

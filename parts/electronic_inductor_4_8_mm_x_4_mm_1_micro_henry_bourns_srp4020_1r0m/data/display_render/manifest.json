@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_4_8_mm_x_4_mm_1_micro_henry_bourns_srp4020_1r0m",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "srp4020",
+    "represented_manufacturer": "Bourns",
+    "represented_mpn": "SRP4020-1R0M",
+    "model": {
+      "relative_path": "kicad_agents/display_model_srp4020_1r0m.py",
+      "sha256": "d32ef012cd1682d1e440677232ce4afdc5681436850d5324b49c7909fc289562",
+      "source_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/572/SRP4020.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.8,
+        4.0,
+        2.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "1R0",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_4_8_mm_x_4_mm_1_micro_henry_bourns_srp4020_1r0m/datsheet.pdf",
+        "sha256": "f040e20e52ede2d8be706e209be50c73c6465ce4779174bec5dab2dbf63a5ba4",
+        "document": "Bourns SRP4020 rev 04/10 pp. 1\u20133 and discontinuation IC1687 December 2016 via DigiKey. Original variant for NDUC-12274.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_inductor_4_8_mm_x_4_mm_1_micro_henry_bourns_srp4020_1r0m/working.yaml",
+        "rule": "SparkFun Pi Block annotated top photo shows 1R0 at L1, consistent with the 1R0 row and family marking format. Low resolution. DigiKey photo and Bourns drawing show 2R2 as a family example only."
+      },
+      "appearance_status": "SparkFun Pi Block annotated top photo shows 1R0 at L1, consistent with the 1R0 row and family marking format. Low resolution. DigiKey photo and Bourns drawing show 2R2 as a family example only.",
+      "maximum_width_mm": 1.85,
+      "maximum_height_mm": 0.76
+    },
+    "appearance_status": "Bourns p. 1 nominal body at maximum terminal span and height. Fold geometry, leg thickness, print density and corners illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "48550e04ece158d0644ac7f2f5c6cdeb4f58b4144852070eb3db58a785f028b5",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "26e6566d49c67fadf239339c6329ca4bc84d5fd9d7bff41e254e0533e836d0b8",
+  "model": {
+    "relative_path": "kicad_agents/display_model_srp4020_1r0m.py",
+    "sha256": "d32ef012cd1682d1e440677232ce4afdc5681436850d5324b49c7909fc289562",
+    "actual_bounds_mm": [
+      4.8,
+      4.0,
+      2.0
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 2
+    },
+    "triangle_count": 19524,
+    "source_header": "\"\"\"Bourns SRP4020 rev 04/10, one microhenry, historical order.\"\"\"\nPART = \"electronic_inductor_4_8_mm_x_4_mm_1_micro_henry_bourns_srp4020_1r0m\"\nPACKAGE = \"srp4020\"\nPAGE = 1\nBOUNDS = [4.8, 4., 2.]\nMARKING = dict(policy=\"verified_literal\", text=\"1R0\",\n               maximum_width_mm=1.85, maximum_height_mm=.76)\nINK = (\"plastic\", [.095, .065, .04], .54)\nMATERIALS = {\"coating\": (\"plastic\", [.33, .28, .25], .60),\n             \"termination\": (\"metal\", [.73, .71, .68], .31)}\n\n\ndef solids():\n    import cadquery as cq\n\n    core = (cq.Workplane(\"XY\", origin=(0, 0, .16)).rect(4., 4.).extrude(1.84)\n            .edges(\"|Z\").fillet(.22).edges(\"not |Z\").fillet(.065))\n    yield \"coating\", core.val()\n    for s in (-1, 1):\n        foot = cq.Workplane(\"XY\", origin=(s*2., 0, .08)).box(.8, .6, .16)\n        bend = cq.Workplane(\"XY\", origin=(s*2.32, 0, .40)).box(.16, .6, .80)\n        joint = cq.Workplane(\"XY\", origin=(s*2.17, 0, .72)).box(.46, .6, .16)\n        yield \"termination\", foot.union(bend).union(joint).edges(\"|Y\").fillet(.052).val()\n",
+    "generator_sha256": "d32ef012cd1682d1e440677232ce4afdc5681436850d5324b49c7909fc289562",
+    "adapter_sha256": "9470ef3f6a9555ab482ff87200122479cac2e17477c6dcaf5fe6e4c0876732ff"
+  },
+  "marking": {
+    "text": "1R0",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "f040e20e52ede2d8be706e209be50c73c6465ce4779174bec5dab2dbf63a5ba4"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.65,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.33,
+              0.28,
+              0.25
+            ]
+          },
+          "alpha": 0.6,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.095,
+              0.065,
+              0.04
+            ]
+          },
+          "alpha": 0.54,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 4.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "45503ce18c4ac8f091f0f3e45ad0e1adc64ac0102856bb0bd2805567e7d3b0e0",
+      "bytes": 144727
+    },
+    "preview.webp": {
+      "sha256": "7b9a4829ea526709a73f87a408ae9e061fd98edd7cc0b65754333f59773dee92",
+      "bytes": 4048
+    }
+  }
+}

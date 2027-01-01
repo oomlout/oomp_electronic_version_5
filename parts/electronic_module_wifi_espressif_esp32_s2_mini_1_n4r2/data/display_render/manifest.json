@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_wifi_espressif_esp32_s2_mini_1_n4r2",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "esp32_s2_mini_1_n4r2",
+    "represented_manufacturer": "Espressif",
+    "represented_mpn": "ESP32-S2-MINI-1-N4R2",
+    "model": {
+      "relative_path": "kicad_agents/display_model_esp32_s2_mini_1_n4r2.py",
+      "sha256": "c0681aa4a77b2569df527e83f72c93793b141dfce8946afe6b7334aa3a555f39",
+      "source_url": "https://documentation.espressif.com/esp32-s2-mini-1_esp32-s2-mini-1u_datasheet_en.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        15.4,
+        20.0,
+        2.4
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "carrier",
+        "coating",
+        "trace",
+        "termination",
+        "dot"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "ESP32-S2-MINI-1",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_wifi_espressif_esp32_s2_mini_1_n4r2/datsheet.pdf",
+        "sha256": "06999476c9d1dede2e6828384dc79aa1e7935059e0fc8349e51f0c962fcfa882",
+        "document": "Espressif ESP32-S2-MINI-1 & MINI-1U v1.6 pp. 3, 10\u201312, 15, 24\u201325. S2 Wi-Fi only. Disregard S3 link and Bluetooth description in KiCad footprint.",
+        "page": 24,
+        "source_record": "config/zcode_part_details/electronic_module_wifi_espressif_esp32_s2_mini_1_n4r2/working.yaml",
+        "rule": "ESP32-S2-MINI-1 per https://cdn-shop.adafruit.com/970x728/5000-17.jpg . Omit logo, certifications, matrix, lot and order suffix."
+      },
+      "appearance_status": "ESP32-S2-MINI-1 per https://cdn-shop.adafruit.com/970x728/5000-17.jpg . Omit logo, certifications, matrix, lot and order suffix.",
+      "physical_aspect": true,
+      "maximum_width_mm": 8.18,
+      "maximum_height_mm": 0.83,
+      "offset_x_mm": 0.64,
+      "offset_y_mm": 1.02,
+      "photograph_url": "https://cdn-shop.adafruit.com/970x728/5000-17.jpg"
+    },
+    "appearance_status": "Fig. 8 body, shield, underside and PCB antenna. Trace widths, metal finish and lettering placement approximate. No STEP file installed.",
+    "disable_bump_for": [
+      "carrier",
+      "coating",
+      "trace",
+      "termination",
+      "dot"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d1e1db51e49e419229cb00de19ccb71ed7745006fa444f085ff7f9a10587dde0",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "51adbb04eef8bbe30f77d85afa828f4f8265d5578d8913eb934284afd847da6d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_esp32_s2_mini_1_n4r2.py",
+    "sha256": "c0681aa4a77b2569df527e83f72c93793b141dfce8946afe6b7334aa3a555f39",
+    "actual_bounds_mm": [
+      15.4,
+      20.0,
+      2.4000000000000004
+    ],
+    "source_face_colours": {
+      "carrier": 1,
+      "termination": 73,
+      "coating": 1,
+      "dot": 1,
+      "trace": 12
+    },
+    "triangle_count": 9772,
+    "source_header": "\"\"\"ESP32-S2-MINI-1 v1.6 fig. 8, PCB antenna up. Top lettering from Adafruit 5000-17.\"\"\"\nPART = \"electronic_module_wifi_espressif_esp32_s2_mini_1_n4r2\"\nPACKAGE = \"esp32_s2_mini_1_n4r2\"\nBOUNDS = [15.4, 20., 2.4]\nPAGE = 24\nMARKING = dict(policy=\"verified_literal\", text=\"ESP32-S2-MINI-1\", physical_aspect=True,\n               maximum_width_mm=8.18, maximum_height_mm=.83, offset_x_mm=.64, offset_y_mm=1.02,\n               photograph_url=\"https://cdn-shop.adafruit.com/970x728/5000-17.jpg\")\nINK = (\"plastic\", [.124, .119, .116], .47)\nMATERIALS = {\"carrier\": (\"plastic\", [.022, .021, .026], .43),\n             \"coating\": (\"metal\", [.63, .61, .57], .34),\n             \"trace\": (\"plastic\", [.054, .051, .055], .36),\n             \"termination\": (\"metal\", [.8, .49, .15], .31),\n             \"dot\": (\"plastic\", [.009, .008, .007], .49)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"carrier\", box(0, 0, .025, 15.4, 20., .775).val()\n    for side in (-1, 1):\n        for i in range(-7, 8):\n            yield \"termination\", box(side*7, -2.55+i*.85, 0, .8, .4, .025).val()\n            yield \"termination\", box(i*.85, -2.55+side*7, 0, .4, .8, .025).val()\n        for y in (-9.55, 4.45):\n            yield \"termination\", box(side*7, y, 0, .8, .8, .025).val()\n    for x in (-1.65, 0, 1.65):\n        for y in (-4.2, -2.55, -.9):\n            pad = box(x, y, 0, 1.2, 1.2, .025)\n            if x < 0 and y == -.9:\n                pad = pad.edges(\"|Z and <X and >Y\").chamfer(.5)\n            yield \"termination\", pad.val()\n    lid = box(0, -2.725, .8, 14., 13.55, 1.6).edges(\"|Z\").fillet(.41).edges(\">Z\").fillet(.21)\n    pit = cq.Workplane(\"XY\", origin=(-5.24, -7.74, 2.34)).circle(.25).extrude(.09)\n    yield \"coating\", lid.cut(pit).val()\n    yield \"dot\", cq.Workplane(\"XY\", origin=(-5.24, -7.74, 2.34)).circle(.249).extrude(.009).val()\n    for x in (-6.92, -5.12, -3.1, -.5, 2.1, 4.7, 7.08):\n        bottom = 5.5 if x < -4 or x > 6 else 7.22\n        yield \"trace\", box(x, (9.4+bottom)/2, .8, .57, 9.4-bottom, .022).val()\n    for x0, x1, y in [(-6.92, -3.1, 9.4), (-3.1, -.5, 7.22), (-.5, 2.1, 9.4),\n                      (2.1, 4.7, 7.22), (4.7, 7.08, 9.4)]:\n        yield \"trace\", box((x0+x1)/2, y, .8, x1-x0+.57, .56, .024).val()\n",
+    "generator_sha256": "c0681aa4a77b2569df527e83f72c93793b141dfce8946afe6b7334aa3a555f39",
+    "adapter_sha256": "4901bd2ff9d3eabc84df0b330dbdbe5ce00ebff6856ab6e32316ed5f4d81be82"
+  },
+  "marking": {
+    "text": "ESP32-S2-MINI-1",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "06999476c9d1dede2e6828384dc79aa1e7935059e0fc8349e51f0c962fcfa882"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.48,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.63,
+              0.61,
+              0.57
+            ]
+          },
+          "roughness": 0.34,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.124,
+              0.119,
+              0.116
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      },
+      "carrier": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.022,
+            0.021,
+            0.026
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "trace": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.054,
+            0.051,
+            0.055
+          ]
+        },
+        "alpha": 0.36,
+        "int_ior": 1.52
+      },
+      "dot": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.009,
+            0.008,
+            0.007
+          ]
+        },
+        "alpha": 0.49,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 20.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "carrier",
+      "termination",
+      "coating",
+      "dot",
+      "trace"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "01e1f2c761bf98be6c85d024809c9f786edaee55c8030e5417bf2a07d3a634f1",
+      "bytes": 202277
+    },
+    "preview.webp": {
+      "sha256": "3fd24847564ef950734241304f802c68d0b10f3e41ff9e83652460c1d71bd806",
+      "bytes": 5992
+    }
+  }
+}

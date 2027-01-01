@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "max32664gwea",
+    "represented_manufacturer": "Maxim Integrated",
+    "represented_mpn": "MAX32664GWEA+",
+    "model": {
+      "relative_path": "kicad_agents/display_model_max32664gwea.py",
+      "sha256": "2e67395afe505e6bb6bd9f49b3c059573e2685990be38d1a47646d5573b3d594",
+      "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX32664.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        1.572,
+        1.554,
+        0.64
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "silicon",
+        "termination",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus/datsheet.pdf",
+        "sha256": "8b84ad33ec5681dc042f0f3880aff0b79a3f15b4a271b1866c8e439f7be40ed1",
+        "document": "Analog Devices MAX32664 pp. 7, 12\u201313 and 31. Version A. Maxim outline 21-100241 Rev A and AN1891 tables 1\u20132 saved in queue/301_600/evidence/424/.",
+        "page": 12,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus/working.yaml",
+        "rule": "Plus locator shown on p. 12 and 21-100241. AAAA on outline is an orientation example only. Actual legend unresolved. Show locator only."
+      },
+      "appearance_status": "Plus locator shown on p. 12 and 21-100241. AAAA on outline is an orientation example only. Actual legend unresolved. Show locator only."
+    },
+    "appearance_status": "21-100241 Rev A. Truncated solder bumps. Black finish option and locator size illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "silicon",
+      "termination",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "f3749e3c2e1f8378924527fa3fed1fe13b96581ca907fe720bfd2b0ec9bdcb43",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "54bbe679413a56b9d7ca66ac6073b12d7542da1c837db6334798c91c2828efee",
+  "model": {
+    "relative_path": "kicad_agents/display_model_max32664gwea.py",
+    "sha256": "2e67395afe505e6bb6bd9f49b3c059573e2685990be38d1a47646d5573b3d594",
+    "actual_bounds_mm": [
+      1.572,
+      1.554,
+      0.6399999999999999
+    ],
+    "source_face_colours": {
+      "silicon": 1,
+      "coating": 1,
+      "termination": 16,
+      "legend": 1
+    },
+    "triangle_count": 97436,
+    "source_header": "\"\"\"MAX32664GWEA+ per 21-100241 Rev A, top view. The example AAAA is not a mark.\"\"\"\nPART = \"electronic_ic_sensor_hub_biometric_wlp_16_maxim_integrated_max32664gwea_plus\"\nPACKAGE = \"max32664gwea\"\nPAGE = 12\nBOUNDS = [1.572, 1.554, .64]\nMATERIALS = {\n    \"coating\": (\"plastic\", [.025, .024, .028], .41),\n    \"silicon\": (\"metal\", [.21, .20, .23], .33),\n    \"termination\": (\"metal\", [.71, .70, .68], .35),\n    \"legend\": (\"plastic\", [.58, .56, .53], .55),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    yield \"silicon\", cq.Workplane(\"XY\", origin=(0,0,.39)).box(1.572, 1.554, .42).val()\n    cap = cq.Workplane(\"XY\", origin=(0,0,.6195)).box(1.572, 1.554, .039)\n    yield \"coating\", cap.edges(\">Z\").fillet(.006).val()\n    ball = cq.Workplane(\"XY\", origin=(0,0,.11)).sphere(.11)\n    ball = ball.intersect(cq.Workplane(\"XY\", origin=(0,0,.09)).box(.3, .3, .18)).val()\n    for col in range(4):\n        for row in range(4):\n            yield \"termination\", ball.translate(((col-1.5)*.35, (1.5-row)*.35, 0))\n    mark = cq.Workplane(\"XY\", origin=(-.595,.59,.6395))\n    yield \"legend\", mark.box(.24,.052,.001).union(mark.box(.052,.24,.001)).val()\n",
+    "generator_sha256": "2e67395afe505e6bb6bd9f49b3c059573e2685990be38d1a47646d5573b3d594",
+    "adapter_sha256": "8d043399a6441deb05001b7fb962b6c83668ba0a828f3f6261e5ab4f630e9c22"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "8b84ad33ec5681dc042f0f3880aff0b79a3f15b4a271b1866c8e439f7be40ed1"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.81,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "silicon": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.21,
+            0.2,
+            0.23
+          ]
+        },
+        "roughness": 0.33,
+        "metallic": 1.0
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.58,
+            0.56,
+            0.53
+          ]
+        },
+        "alpha": 0.55,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 1.572,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "silicon",
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "d212697dbc7810dcb33169c936d93fa419c29b97783a5520279041fbf0c8c87f",
+      "bytes": 178042
+    },
+    "preview.webp": {
+      "sha256": "2fbd90f826001da1fe2848f803a62a9d7175aa79d6082b847cc211eb6da79260",
+      "bytes": 4702
+    }
+  }
+}

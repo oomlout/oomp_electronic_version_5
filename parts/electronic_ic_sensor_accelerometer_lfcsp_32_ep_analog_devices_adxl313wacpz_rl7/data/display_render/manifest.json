@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_accelerometer_lfcsp_32_ep_analog_devices_adxl313wacpz_rl7",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "lfcsp_cp_32_17",
+    "represented_manufacturer": "Analog Devices",
+    "represented_mpn": "ADXL313WACPZ-RL7",
+    "model": {
+      "relative_path": "kicad_agents/display_model_adxl313wacpz.py",
+      "sha256": "e27d0cbb510342c5d843c727d02e13f658ac3b2b000f1c06735c714e1b3c0924",
+      "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL313.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.0,
+        5.0,
+        1.45
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "313",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_accelerometer_lfcsp_32_ep_analog_devices_adxl313wacpz_rl7/datsheet.pdf",
+        "sha256": "aadbcb91ed39bd064c1a243aeffb3c940e17cbbdb7d63e03afe1fde10d6c54c9",
+        "document": "Analog Devices ADXL313 Rev. D pp. 1, 6 and 29. CP-32-17, selected 1000-piece RL7 reel.",
+        "page": 29,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_accelerometer_lfcsp_32_ep_analog_devices_adxl313wacpz_rl7/working.yaml",
+        "rule": "https://www.sparkfun.com/media/catalog/product/1/7/17241-SparkFun_3-Axis_Digital_Accelerometer_Breakout_-_ADXL313__Qwiic_03.jpg . Use clear 313 line only. Omit prefix, logo and production codes. Fig. 30 shows index."
+      },
+      "appearance_status": "https://www.sparkfun.com/media/catalog/product/1/7/17241-SparkFun_3-Axis_Digital_Accelerometer_Breakout_-_ADXL313__Qwiic_03.jpg . Use clear 313 line only. Omit prefix, logo and production codes. Fig. 30 shows index.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.58,
+      "maximum_height_mm": 0.62,
+      "offset_x_mm": 0.55,
+      "offset_y_mm": 0.18
+    },
+    "appearance_status": "Fig. 30 geometry. Omit small EP relief and approximate index. Stock KiCad STEP is only 0.81 high.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d008cd096ab2b7d3c29e616eae4965ba6a2eef5f78ae899191af7ea6928ae70d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "af181ee022fca70af8b867a2c21dcb34fa64f121df339343b2867d19a4eada4e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_adxl313wacpz.py",
+    "sha256": "e27d0cbb510342c5d843c727d02e13f658ac3b2b000f1c06735c714e1b3c0924",
+    "actual_bounds_mm": [
+      5.0,
+      5.0,
+      1.45
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "pin_indicator": 1,
+      "termination": 33
+    },
+    "triangle_count": 9660,
+    "source_header": "\"\"\"Analog Devices CP-32-17 thick LFCSP, ADXL313 Rev D Fig. 30.\"\"\"\nPART = \"electronic_ic_sensor_accelerometer_lfcsp_32_ep_analog_devices_adxl313wacpz_rl7\"\nPACKAGE = \"lfcsp_cp_32_17\"\nBOUNDS = [5., 5., 1.45]\nPAGE = 29\nMARKING = dict(policy=\"verified_literal\", text=\"313\", physical_aspect=True,\n               maximum_width_mm=1.58, maximum_height_mm=.62, offset_x_mm=.55, offset_y_mm=.18)\nINK = (\"plastic\", [.53, .51, .48], .46)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.021, .020, .023], .47),\n    \"termination\": (\"metal\", [.73, .71, .67], .32),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n    body = cq.Workplane(\"XY\", origin=(0, 0, .02)).rect(5, 5).extrude(1.43)\n    body = body.edges(\"|Z\").fillet(.055).edges(\">Z\").fillet(.045)\n    frame = [cq.Workplane(\"XY\").rect(3.6, 3.6).extrude(.203).val()]\n    for axis in (-1, 1):\n        for index in range(-4, 4):\n            x, y = 2.3 * axis, .5 * index + .25\n            frame.append(cq.Workplane(\"XY\", origin=(x, y, 0)).rect(.4, .25).extrude(.203).val())\n            frame.append(cq.Workplane(\"XY\", origin=(y, x, 0)).rect(.25, .4).extrude(.203).val())\n    dot = cq.Workplane(\"XY\", origin=(-1.87, 1.87, 1.43)).circle(.19).extrude(.02)\n    yield \"coating\", body.cut(cq.Compound.makeCompound(frame)).cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n    for pad in frame:\n        yield \"termination\", pad\n",
+    "generator_sha256": "e27d0cbb510342c5d843c727d02e13f658ac3b2b000f1c06735c714e1b3c0924",
+    "adapter_sha256": "2dca724ae1642a7c7ea9acd8e01068b2823f187badaeaa78a86d235c9b6cbf45"
+  },
+  "marking": {
+    "text": "313",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "aadbcb91ed39bd064c1a243aeffb3c940e17cbbdb7d63e03afe1fde10d6c54c9"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.54,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.021,
+              0.02,
+              0.023
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.53,
+              0.51,
+              0.48
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "caa24aaffd385856063ac6f7295c8b8c48662d7304d06815db06934838347ec9",
+      "bytes": 166909
+    },
+    "preview.webp": {
+      "sha256": "b735ca5fe5682fb6f80a923d8c254f3c06b577354d4591fdface32d4281ff893",
+      "bytes": 5264
+    }
+  }
+}

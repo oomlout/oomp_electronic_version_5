@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_module_development_board_esp32_thing_sparkfun_dev_13907",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "module",
+    "package": "esp32_thing",
+    "represented_manufacturer": "SparkFun",
+    "represented_mpn": "DEV-13907",
+    "model": {
+      "relative_path": "kicad_agents/display_model_esp32_thing.py",
+      "sha256": "094c81e7296f58401d651a3afb276d011ba98df0ff4549052d4aff4bce244159",
+      "source_url": "https://cdn.sparkfun.com/assets/learn_tutorials/5/0/7/esp32-thing-schematic.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        25.4,
+        59.928,
+        6.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "black",
+        "cream",
+        "led"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "ESP32 Thing",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_module_development_board_esp32_thing_sparkfun_dev_13907/datsheet.pdf",
+        "sha256": "e89b7c2cdeed73d45c4d5a5d188f8feabca3111be03147aae52850b5dfc251d4",
+        "document": "SparkFun ESP32ThingV1a graphical sheet in queue/601_1100/evidence/933/graphical.pdf and esp32-thing v10 p. 1 schematic J1 and J2. Original ESP32 Thing EAGLE working.brd in the SparkFun ESP32 Thing project gives outline, PCB legends and positions. Manufacturer listing confirms 4 MB flash and FT231X.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_module_development_board_esp32_thing_sparkfun_dev_13907/working.yaml",
+        "rule": "White ESP32 Thing upright by antenna per front photo and EAGLE layer 21. Omit logo artwork, small component legends and variable codes."
+      },
+      "appearance_status": "White ESP32 Thing upright by antenna per front photo and EAGLE layer 21. Omit logo artwork, small component legends and variable codes.",
+      "physical_aspect": true,
+      "maximum_width_mm": 13.0,
+      "maximum_height_mm": 1.52,
+      "offset_x_mm": 1.397,
+      "offset_y_mm": 23.7
+    },
+    "appearance_status": "Board placement from SparkFun EAGLE. Connector shells, buttons, IC details and passive population simplified.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "black",
+      "cream",
+      "led"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1114404996a78b8ba3d1451624060cf7109e15bdea441bdca84cc061af76f101",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "e96e48cdd87f0a7ccaf952584a7f4e2b641104ed8fa01fed17b15f307ba2d0d0",
+  "model": {
+    "relative_path": "kicad_agents/display_model_esp32_thing.py",
+    "sha256": "094c81e7296f58401d651a3afb276d011ba98df0ff4549052d4aff4bce244159",
+    "actual_bounds_mm": [
+      25.4,
+      59.928,
+      6.6
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 47,
+      "black": 9,
+      "cream": 6,
+      "led": 1
+    },
+    "triangle_count": 66600,
+    "source_header": "\"\"\"SparkFun Thing DEV-13907, unpopulated headers. Origin at PCB centre.\"\"\"\nPART = \"electronic_module_development_board_esp32_thing_sparkfun_dev_13907\"\nPACKAGE = \"esp32_thing\"\nBOUNDS = [25.4, 59.928, 6.6]\nPAGE = 1\nMARKING = dict(policy=\"verified_literal\", text=\"ESP32 Thing\", physical_aspect=True,\n               maximum_width_mm=13., maximum_height_mm=1.52, offset_x_mm=1.397,\n               offset_y_mm=23.7)\nINK = (\"plastic\", [.95,.95,.93], .37)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.65,.008,.014], .34),\n    \"termination\": (\"metal\", [.72,.72,.68], .28),\n    \"black\": (\"plastic\", [.023,.023,.03], .45),\n    \"cream\": (\"plastic\", [.90,.89,.85], .43),\n    \"led\": (\"plastic\", [.021,.08,.47], .21),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x,y,z,w,d,h):\n        return cq.Workplane(\"XY\", origin=(x-12.7,y-29.464,z)).box(w,d,h,centered=(True,True,False))\n\n    holes = [(x, (i-9.5)*2.54-4.064) for x in (-11.43,11.43) for i in range(20)]\n    pcb = box(12.7,29.464,0,25.4,58.928,1.6).edges(\"|Z and >Y\").chamfer(.635)\n    yield \"coating\", pcb.faces(\">Z\").workplane().pushPoints(holes).hole(1.016).val()\n    for x,y in holes:\n        yield \"termination\", cq.Workplane(\"XY\",origin=(x,y,1.6)).circle(.94).circle(.508).extrude(.04).val()\n    for x,y,w,d in [(12.065,34.925,6,6),(16.51,25.4,3.9,4.9),(8.57,20.955,8.6,3.9),\n                    (17.78,11.43,2.8,1.6),(7.62,14.605,2.8,1.6),(16.51,19.05,2,1.3)]:\n        yield \"black\", box(x,y,1.6,w,d,1).edges(\"|Z\").fillet(.15).val()\n    for x,y,w,d in [(18.415,35.56,2.5,3.2),(5.715,38.1,1.5,3.2)]:\n        yield \"termination\", box(x,y,1.6,w,d,.9).edges(\"|Z\").fillet(.29).val()\n    for x in (7.62,17.78):\n        yield \"termination\", box(x,45.72,1.6,2.8,4.6,1.4).val()\n        yield \"black\", box(x,45.72,3,1.5,2,.75).edges(\"|Z\").fillet(.3).val()\n    shell = box(7.62,1.97,1.6,7.6,5.94,2.75).edges(\"|Y\").fillet(.47)\n    yield \"termination\", shell.cut(box(7.62,.9,1.9,6.9,4.4,2.15)).val()\n    yield \"black\", box(7.62,1.4,2.1,4.9,4.3,.62).val()\n    yield \"cream\", box(19.05,4.1,1.6,6,7.8,5).cut(box(19.05,2.7,2.24,4.85,5.6,3.66)).val()\n    for x in (18.05,20.05):\n        yield \"termination\", box(x,3.54,4,.5,4,.5).val()\n    yield \"led\", box(20.955,29.21,1.6,1.6,.8,.65).val()\n    for x,y in [(13.33,2.16),(15.24,2.16),(13.34,14.61),(4.44,9.52),(13.97,12.06)]:\n        yield \"cream\", box(x,y,1.6,.83,1.6,.6).val()\n",
+    "generator_sha256": "094c81e7296f58401d651a3afb276d011ba98df0ff4549052d4aff4bce244159",
+    "adapter_sha256": "7420eda4b3787b03bf56fcfac99d604b5076a2d938c05a4f0f95c7d36db19196"
+  },
+  "marking": {
+    "text": "ESP32 Thing",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e89b7c2cdeed73d45c4d5a5d188f8feabca3111be03147aae52850b5dfc251d4"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 5.05,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.008,
+              0.014
+            ]
+          },
+          "alpha": 0.34,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.95,
+              0.95,
+              0.93
+            ]
+          },
+          "alpha": 0.37,
+          "int_ior": 1.52
+        }
+      },
+      "black": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.023,
+            0.023,
+            0.03
+          ]
+        },
+        "alpha": 0.45,
+        "int_ior": 1.52
+      },
+      "cream": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.9,
+            0.89,
+            0.85
+          ]
+        },
+        "alpha": 0.43,
+        "int_ior": 1.52
+      },
+      "led": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.021,
+            0.08,
+            0.47
+          ]
+        },
+        "alpha": 0.21,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 59.928,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination",
+      "black",
+      "cream",
+      "led"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "af5a847b5e7cee0d6d8aa4713173df10902709e9cfea88ef4e23d6ffa0104d35",
+      "bytes": 322067
+    },
+    "preview.webp": {
+      "sha256": "62872014e4e44554adaec5e1452bf15b9b2059be1cf2663d47238f409bc75dd7",
+      "bytes": 14138
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_pressure_lga_8_bosch_sensortec_bmp585",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "bmp585",
+    "represented_manufacturer": "Bosch Sensortec",
+    "represented_mpn": "BMP585",
+    "model": {
+      "relative_path": "kicad_agents/display_model_bmp585.py",
+      "sha256": "b9d3b5cbc0667e4b996b45d8acc0f6b1979d818e76f03d1aadd21670ddfb4a2b",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590904947816800256-C18184976.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.25,
+        3.25,
+        1.86
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "coating",
+        "pin_indicator",
+        "gel",
+        "mask"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_pressure_lga_8_bosch_sensortec_bmp585/datsheet.pdf",
+        "sha256": "3110ebeb52eecfe87afb24517a84078614a29329f48ca1e7903227e7e19472b1",
+        "document": "Bosch Sensortec BST-BMP585-DS003-02 Rev. 1.2, Fig. 22 and Table 26 p. 45, Figs. 28\u201330 pp. 63\u201365, Tables 27\u201328 pp. 66\u201367. C18184976.",
+        "page": 63,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_pressure_lga_8_bosch_sensortec_bmp585/working.yaml",
+        "rule": "C18184976 and Fig. 28 show the top index. Table 27 illustrates XX and KTE on the underside despite lid wording. Table 28 associates KTE with an engineering sample. No confirmed production text. Depict only dot and covered underside patch."
+      },
+      "appearance_status": "C18184976 and Fig. 28 show the top index. Table 27 illustrates XX and KTE on the underside despite lid wording. Table 28 associates KTE with an engineering sample. No confirmed production text. Depict only dot and covered underside patch."
+    },
+    "appearance_status": "Section 9.1 outline with stainless stepped cap, recessed pressure gel and dark substrate. Seal and gel profile illustrative. Check Bosch integration guidance for enclosure design.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "coating",
+      "pin_indicator",
+      "gel",
+      "mask"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "246a3c44b0e57e009903c3e86a52b0e4c5e9fe2f2df6034f863fac8f21011552",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "190434e3e96b3c93207c79533954b7123703f4de8d787784ffaebd1ca2ad703d",
+  "model": {
+    "relative_path": "kicad_agents/display_model_bmp585.py",
+    "sha256": "b9d3b5cbc0667e4b996b45d8acc0f6b1979d818e76f03d1aadd21670ddfb4a2b",
+    "actual_bounds_mm": [
+      3.25,
+      3.25,
+      1.86
+    ],
+    "source_face_colours": {
+      "substrate": 1,
+      "termination": 8,
+      "mask": 1,
+      "pin_indicator": 1,
+      "coating": 1,
+      "gel": 1
+    },
+    "triangle_count": 69805,
+    "source_header": "\"\"\"Bosch BMP585 Figs. 28\u201330. Top view with SCX at upper left.\"\"\"\nPART = \"electronic_ic_sensor_pressure_lga_8_bosch_sensortec_bmp585\"\nPACKAGE = \"bmp585\"\nBOUNDS = [3.25, 3.25, 1.86]\nPAGE = 63\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.018, .024, .022], .46),\n    \"termination\": (\"metal\", [.82, .59, .23], .32),\n    \"coating\": (\"metal\", [.72, .70, .66], .24),\n    \"pin_indicator\": (\"metal\", [.84, .64, .26], .32),\n    \"gel\": (\"plastic\", [.19, .20, .18], .15),\n    \"mask\": (\"plastic\", [.10, .12, .08], .54),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    yield \"substrate\", box(0, 0, .02, 3.25, 3.25, .32).edges(\"|Z\").fillet(.025).val()\n    for sign in (-1, 1):\n        for y in (-1.1, 0, 1.1):\n            yield \"termination\", box(sign*1.225, y, 0, .55, .8, .02).val()\n        yield \"termination\", box(0, sign*1.225, 0, .80, .55, .02).val()\n    mask = box(0, 0, .01, 1.07, 1.06, .01)\n    yield \"mask\", mask.edges(\"|Z and <X and >Y\").chamfer(.22).val()\n    dot = cq.Workplane(\"XY\", origin=(-1.32, 1.32, .34)).circle(.1375).extrude(.006)\n    yield \"pin_indicator\", dot.val()\n    rim = (cq.Workplane(\"XZ\").polyline([(1.10, .34), (1.525, .34), (1.525, .68),\n            (1.325, .68), (1.325, 1.48), (1.525, 1.48), (1.525, 1.86), (1.10, 1.86)])\n            .close().revolve(360, (0, 0), (0, 1)).edges(\"%Circle\").fillet(.035))\n    yield \"coating\", rim.val()\n    cavity = cq.Workplane(\"XY\", origin=(0, 0, 2.98)).sphere(1.75)\n    gel = cq.Workplane(\"XY\", origin=(0, 0, .34)).circle(1.10).extrude(1.65).cut(cavity)\n    yield \"gel\", gel.val()\n",
+    "generator_sha256": "b9d3b5cbc0667e4b996b45d8acc0f6b1979d818e76f03d1aadd21670ddfb4a2b",
+    "adapter_sha256": "2f1e54f33a8cb92332b5663bc27aae6313f165b872e0b07cb205c0617b61503e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "3110ebeb52eecfe87afb24517a84078614a29329f48ca1e7903227e7e19472b1"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.83,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.018,
+            0.024,
+            0.022
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      },
+      "gel": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.19,
+            0.2,
+            0.18
+          ]
+        },
+        "alpha": 0.15,
+        "int_ior": 1.52
+      },
+      "mask": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.1,
+            0.12,
+            0.08
+          ]
+        },
+        "alpha": 0.54,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 3.25,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "substrate",
+      "termination",
+      "mask",
+      "pin_indicator",
+      "coating",
+      "gel"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "1528d86e0e4b9ddd4b79dc3747efd3c47892d71b9f9736f7bf0957f1759f3c62",
+      "bytes": 268893
+    },
+    "preview.webp": {
+      "sha256": "cd370782e24a2b6fba5271390a9438490e7ac64bf2aeb94f90494020b8d8fc57",
+      "bytes": 7402
+    }
+  }
+}

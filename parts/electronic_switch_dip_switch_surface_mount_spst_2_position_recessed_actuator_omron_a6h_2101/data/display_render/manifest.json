@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_dip_switch_surface_mount_spst_2_position_recessed_actuator_omron_a6h_2101",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "a6h_2101",
+    "represented_manufacturer": "Omron",
+    "represented_mpn": "A6H-2101",
+    "model": {
+      "relative_path": "kicad_agents/display_model_a6h_2101.py",
+      "sha256": "420761fc2822d9afc02c839ea1d0cebf5a8fb4bddb1da3a4851b3c56f2c53f4c",
+      "source_url": "https://components.omron.com/us-en/sites/components.omron.com.us/files/datasheet_pdf/A117-E1.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        6.7,
+        3.77,
+        1.55
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "slider",
+        "legends",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_dip_switch_surface_mount_spst_2_position_recessed_actuator_omron_a6h_2101/datsheet.pdf",
+        "sha256": "5ee9774560990ac4b8a1c175a7faf2bd8d4440573a5cd833b155dfa09575e2d5",
+        "document": "Omron A117-E1 A6H p1 tube order, p2 rating, dimensions, recommended lands and pole pairs. DigiKey 1811590 photo and Battery Babysitter guide in queue/601_1100/evidence/789.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_switch_dip_switch_surface_mount_spst_2_position_recessed_actuator_omron_a6h_2101/working.yaml",
+        "rule": "ON and position numbers 1 and 2 modelled separately as pale lettering per p1 and DigiKey A6H-2101 photo. Omit small variable characters."
+      },
+      "appearance_status": "ON and position numbers 1 and 2 modelled separately as pale lettering per p1 and DigiKey A6H-2101 photo. Omit small variable characters."
+    },
+    "appearance_status": "P2 flat package and photo. KiCad A6H-2101 STEP agrees on plan dimensions. Drawing model includes gull wings, two recesses and printed legends. Slide travel, aperture shape, lead width and bends approximate.",
+    "disable_bump_for": [
+      "ceramic",
+      "slider",
+      "legends",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "409f62adbe00a70abbca0f9a7f9bd4241ec84fcf10841a5d3e298e10118dc7b3",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "01b6588efab1ed7ea8a14c9b744b3b1dbe96ccb514f2ff337f825daea7deea5f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_a6h_2101.py",
+    "sha256": "420761fc2822d9afc02c839ea1d0cebf5a8fb4bddb1da3a4851b3c56f2c53f4c",
+    "actual_bounds_mm": [
+      6.7,
+      3.77,
+      1.5499999999999998
+    ],
+    "source_face_colours": {
+      "slider": 2,
+      "legends": 4,
+      "termination": 4,
+      "ceramic": 1
+    },
+    "triangle_count": 40768,
+    "source_header": "\"\"\"Omron A6H-2101, p.2. Printed ON runs down the right in board axes.\"\"\"\nPART = \"electronic_switch_dip_switch_surface_mount_spst_2_position_recessed_actuator_omron_a6h_2101\"\nPACKAGE = \"a6h_2101\"\nPAGE = 2\nBOUNDS = [6.70, 3.77, 1.55]\nMATERIALS = {\"ceramic\": (\"plastic\", [.022, .023, .022], .46),\n             \"slider\": (\"plastic\", [.83, .83, .70], .46),\n             \"legends\": (\"plastic\", [.73, .76, .79], .47),\n             \"termination\": (\"metal\", [.81, .58, .21], .32)}\n\n\ndef solids():\n    import cadquery as cq\n\n    case = (cq.Workplane(\"XY\", origin=(0, 0, .1)).rect(4.18, 3.56)\n            .workplane(offset=.45).rect(4.5, 3.77)\n            .workplane(offset=.81).rect(4.50, 3.77).loft(ruled=True))\n    lid = cq.Workplane(\"XY\", origin=(0, 0, 1.45)).box(4.47, 3.74, .19)\n    case = case.union(lid.edges().fillet(.035))\n    for y, pair in ((.635, \"1O\"), (-.635, \"2N\")):\n        slot = cq.Workplane(\"XY\", origin=(0, y, 1.38)).box(2.12, .77, .94)\n        case = case.cut(slot.edges(\"|Z\").fillet(.06))\n        slider = cq.Workplane(\"XY\", origin=(-.44, y, 1.21)).box(.80, .69, .57)\n        yield \"slider\", slider.edges().fillet(.04).val()\n        for s, glyph in zip((-1, 1), pair):\n            label = cq.Workplane(\"XY\").text(glyph, .78, .005, font=\"Arial\", combine=False)\n            cy = y if s < 0 else y * .57\n            yield \"legends\", label.val().rotate((0, 0, 0), (0, 0, 1), -90).translate((s*1.66, cy, 1.545))\n            profile = [(2.18, .68), (2.63, .68), (2.85, .14), (3.35, .14),\n                       (3.35, 0), (2.75, 0), (2.53, .54), (2.18, .54)]\n            leg = (cq.Workplane(\"XZ\", origin=(0, y+.30, 0))\n                   .polyline([(s*x, z) for x, z in profile]).close().extrude(.60))\n            yield \"termination\", leg.edges(\"|Y\").fillet(.048).val()\n    yield \"ceramic\", case.val()\n",
+    "generator_sha256": "420761fc2822d9afc02c839ea1d0cebf5a8fb4bddb1da3a4851b3c56f2c53f4c",
+    "adapter_sha256": "c3e27b105b632472593ea11d6e205b1b456bedab9be08a0808743331cfca161a"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "5ee9774560990ac4b8a1c175a7faf2bd8d4440573a5cd833b155dfa09575e2d5"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.81,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "slider": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.83,
+            0.83,
+            0.7
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      },
+      "legends": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.73,
+            0.76,
+            0.79
+          ]
+        },
+        "alpha": 0.47,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 6.7,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "slider",
+      "legends",
+      "termination",
+      "ceramic"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "01973cd7b67af8cb4426e98d9696e035669cb461015e269e7b99c57d7112fd64",
+      "bytes": 207491
+    },
+    "preview.webp": {
+      "sha256": "9a1af27ba67ff6d6b3983cc0bacdf7a7dfcf900bea30caaf82dda0ac1663222f",
+      "bytes": 6346
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_infrared_receiver_smd_4_everlight_irm_h638t_tr2",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "everlight_irm_h6xxt",
+    "represented_manufacturer": "Everlight",
+    "represented_mpn": "IRM-H638T/TR2",
+    "model": {
+      "relative_path": "kicad_agents/display_model_everlight_irm_h638t_tr2.py",
+      "sha256": "23fd9b035324212d1787497c7c1fccdd5fa97f4e0872733d57ecfdadd3e0f1b3",
+      "source_url": "https://www.everlighteurope.com/custom/files/datasheets/DMO-0000008.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.0,
+        5.0,
+        4.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_infrared_receiver_smd_4_everlight_irm_h638t_tr2/datsheet.pdf",
+        "sha256": "6ba15dc59077b2a3357495e5cbfe9b68378a275ae1750e02e77f9d6f2663d22e",
+        "document": "Everlight DMO-0000008 rev 3 pp. 1\u20133, 6\u20137. Exact order on p. 2, package and solder pads on p. 6. LCSC C91447 front and overhead images under queue/601_1100/evidence/618/.",
+        "page": 6,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_infrared_receiver_smd_4_everlight_irm_h638t_tr2/working.yaml",
+        "rule": "C91447 images show differing four-character legends on the flat strip below the lens. No invariant order marking established. Omit changing codes."
+      },
+      "appearance_status": "C91447 images show differing four-character legends on the flat strip below the lens. No invariant order marking established. Omit changing codes."
+    },
+    "appearance_status": "Dark glossy IR-filter epoxy, offset lens and formed leads per p. 6 and C91447 photos. Dome curvature, mould draft and lead radii illustrative. Installed KiCad lacks the referenced STEP.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7f5bfca5b2f18902642fd3652604f9fa20e7dfd519e1df7caf2527119a6b31d1",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "3a66d307391ab06f7a9f10dfc94f68afad338ca288f830d93a8c38b7e92e5f90",
+  "model": {
+    "relative_path": "kicad_agents/display_model_everlight_irm_h638t_tr2.py",
+    "sha256": "23fd9b035324212d1787497c7c1fccdd5fa97f4e0872733d57ecfdadd3e0f1b3",
+    "actual_bounds_mm": [
+      7.0,
+      5.0,
+      4.0
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "ceramic": 1,
+      "termination": 4
+    },
+    "triangle_count": 10655,
+    "source_header": "\"\"\"Everlight DMO-0000008 rev 3 page 6 in KiCad footprint orientation.\"\"\"\nPART = \"electronic_ic_sensor_infrared_receiver_smd_4_everlight_irm_h638t_tr2\"\nPACKAGE = \"everlight_irm_h6xxt\"\nBOUNDS = [7.0, 5.0, 4.0]\nPAGE = 6\nMATERIALS = {\"coating\": (\"plastic\", [.010, .008, .017], .26),\n             \"ceramic\": (\"plastic\", [.013, .010, .024], .135),\n             \"termination\": (\"metal\", [.70, .69, .65], .27)}\n\n\ndef solids():\n    import cadquery as cq\n    body = (cq.Workplane(\"XY\", origin=(0, 0, .06)).rect(3.82, 4.82)\n            .workplane(offset=.70).rect(4., 5.)\n            .workplane(offset=1.74).rect(3.73, 4.82).loft(ruled=True))\n    yield \"coating\", body.val()\n    dome = cq.Solid.makeSphere(1.50, angleDegrees1=0, angleDegrees2=90)\n    stretch = cq.Matrix([[3.4/3, 0, 0, 0], [0, 1, 0, .88], [0, 0, 1, 2.50]])\n    yield \"ceramic\", dome.transformGeometry(stretch)\n    for side in (-1, 1):\n        profile = [(side*x, z) for x, z in [\n            (1.88, .60), (2.42, .60), (2.55, .16), (2.71, 0), (3.50, 0),\n            (3.50, .20), (2.81, .20), (2.72, .29), (2.60, .71),\n            (2.49, .80), (1.88, .80)]]\n        for y in (-1.27, 1.27):\n            yield \"termination\", (cq.Workplane(\"XZ\", origin=(0, y+.25, 0))\n                                  .polyline(profile).close().extrude(.50)\n                                  .edges(\"|Y\").fillet(.055).val())\n",
+    "generator_sha256": "23fd9b035324212d1787497c7c1fccdd5fa97f4e0872733d57ecfdadd3e0f1b3",
+    "adapter_sha256": "406a65a0446857f60995351c117388eeb195945e0b66cb88067bdd4264be2f0d"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6ba15dc59077b2a3357495e5cbfe9b68378a275ae1750e02e77f9d6f2663d22e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.69,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 7.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "ceramic",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "83c1559486642d10e3196d6eff4da0d5cecee4defe98801635a803e87e3b07b6",
+      "bytes": 222866
+    },
+    "preview.webp": {
+      "sha256": "e2b7c5dbecabdcd6483d55e75cf7290aecf5a397bd48b5ae9091200c0a6b253f",
+      "bytes": 4888
+    }
+  }
+}

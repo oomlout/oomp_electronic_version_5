@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_sensor_gas_metal_oxide_surface_mount_sgx_sensortech_mics_5524",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "sensor",
+    "package": "sgx_mics_5524",
+    "represented_manufacturer": "SGX Sensortech",
+    "represented_mpn": "MiCS-5524",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sgx_mics_5524.py",
+      "sha256": "2549dedca76413dc9c9f1b81a21237b6342c72317631508f43aae0008894eaac",
+      "source_url": "https://sgxsensortech.com/content/uploads/2014/07/1084_Datasheet-MiCS-5524-rev-8.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.0,
+        5.0,
+        1.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "gold",
+        "cap",
+        "cavity"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_sensor_gas_metal_oxide_surface_mount_sgx_sensortech_mics_5524/datsheet.pdf",
+        "sha256": "6550a8597b4c580accd7f57ee1c222929dc4a390a6dfe6fe1755e3a562ee9f6b",
+        "document": "SGX Sensortech MiCS-5524 1084 Rev 8 pp. 2\u20135. Adafruit 3199-04 photo.jpg in queue/301_600/evidence/561/.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_sensor_gas_metal_oxide_surface_mount_sgx_sensortech_mics_5524/working.yaml",
+        "rule": "Photo 3199-04 and SGX show a plain perforated cap, six rows of three vents when vertical. White dot on PCB is not package ink."
+      },
+      "appearance_status": "Photo 3199-04 and SGX show a plain perforated cap, six rows of three vents when vertical. White dot on PCB is not package ink."
+    },
+    "appearance_status": "1084 p. 4. Vent spacing, lid finish, castellations and dark interior illustrative. Optional underside dot omitted.",
+    "disable_bump_for": [
+      "ceramic",
+      "gold",
+      "cap",
+      "cavity"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "c0b4c56f8db3f9ea6a7ce381a937702bed903aa9d7ee68da946f6450df873b28",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "71dad63d9a71b4440f35cdd67e5f0caa38b60b9b28b8ec6158567371751f2ebc",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sgx_mics_5524.py",
+    "sha256": "2549dedca76413dc9c9f1b81a21237b6342c72317631508f43aae0008894eaac",
+    "actual_bounds_mm": [
+      7.000000000000009,
+      5.000000000000009,
+      1.5
+    ],
+    "source_face_colours": {
+      "gold": 10,
+      "ceramic": 1,
+      "cavity": 1,
+      "cap": 1
+    },
+    "triangle_count": 168260,
+    "source_header": "\"\"\"MiCS-5524, SGX 1084 Rev 8 p. 4, oriented as Adafruit's unrotated part.\"\"\"\nPART = \"electronic_sensor_gas_metal_oxide_surface_mount_sgx_sensortech_mics_5524\"\nPACKAGE = \"sgx_mics_5524\"\nPAGE = 4\nBOUNDS = [7., 5., 1.5]\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.095, .088, .107], .53),\n    \"gold\": (\"metal\", [.81, .51, .18], .29),\n    \"cap\": (\"metal\", [.72, .73, .75], .40),\n    \"cavity\": (\"plastic\", [.009, .011, .014], .70),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def plate(w, h, z, t, r):\n        return (cq.Workplane(\"XY\", origin=(0, 0, z)).rect(w, h).extrude(t)\n                .edges(\"|Z\").fillet(r))\n\n    base = plate(7., 5., .025, 1.315, .15)\n    for angle in (0, 180):\n        for count, depth, direction in ((1.25, 2.5, angle), (1.27, 3.5, angle + 90)):\n            for x in ((-count, 0, count) if depth == 2.5 else (-count, count)):\n                land = cq.Workplane(\"XY\").center(x, depth - .5).rect(.6, 1.).extrude(.025)\n                edge = cq.Workplane(\"XY\").center(x, depth - .10).rect(.6, .2).extrude(1.34)\n                drill = cq.Workplane(\"XY\").center(x, depth).circle(.15).extrude(1.35)\n                metal = land.union(edge).cut(drill).rotate((0, 0, 0), (0, 0, 1), direction)\n                base = base.cut(edge.rotate((0, 0, 0), (0, 0, 1), direction))\n                yield \"gold\", metal.val()\n    for y in (-2.5, 2.5):\n        for x in (-2.54, 2.54):\n            base = base.cut(cq.Workplane(\"XY\").center(x, y).circle(.15).extrude(1.36))\n    yield \"ceramic\", base.val()\n    yield \"cavity\", plate(6.6, 4.6, 1.34, .03, .46).val()\n    vents = [(x, y) for x in (-2.6, -1.56, -.52, .52, 1.56, 2.6) for y in (-.85, 0, .85)]\n    lid = plate(6.88, 4.88, 1.37, .13, .52)\n    yield \"cap\", lid.faces(\">Z\").workplane().pushPoints(vents).hole(.5).edges(\">Z\").fillet(.024).val()\n",
+    "generator_sha256": "2549dedca76413dc9c9f1b81a21237b6342c72317631508f43aae0008894eaac",
+    "adapter_sha256": "3dc321b416fe2e789874f78e99d40a5eb118afd128765c3b574ab526549b86c4"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6550a8597b4c580accd7f57ee1c222929dc4a390a6dfe6fe1755e3a562ee9f6b"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.89,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "gold": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.81,
+            0.51,
+            0.18
+          ]
+        },
+        "roughness": 0.29,
+        "metallic": 1.0
+      },
+      "cap": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.72,
+            0.73,
+            0.75
+          ]
+        },
+        "roughness": 0.4,
+        "metallic": 1.0
+      },
+      "cavity": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.009,
+            0.011,
+            0.014
+          ]
+        },
+        "alpha": 0.7,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 7.000000000000009,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "gold",
+      "ceramic",
+      "cavity",
+      "cap"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "812af9f6986e6a8bb520db3e3fdfffaf3b27e8f7a9cd7fe485728d4eea2de7e4",
+      "bytes": 219989
+    },
+    "preview.webp": {
+      "sha256": "bcf6be95e5e84308fe3c013555042e76cc98aaf39f94ee57f62622b6c83dc3cc",
+      "bytes": 7424
+    }
+  }
+}

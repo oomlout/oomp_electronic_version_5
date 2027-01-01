@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_cr75_surface_mount_68_micro_henry_sumida_cr75np_680kc",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "sumida_cr75np_680kc",
+    "represented_manufacturer": "Sumida",
+    "represented_mpn": "CR75NP-680KC",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sumida_cr75np_680kc.py",
+      "sha256": "79c97d540d02c378d35ddecba6568f31e512d7272d9499589526e0e4d98ae236",
+      "source_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/977/CR75_Series.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7.8,
+        7.0,
+        5.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "lens"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "680K",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_cr75_surface_mount_68_micro_henry_sumida_cr75np_680kc/datsheet.pdf",
+        "sha256": "8ea4e2996dbedd7c03d16ee809919cfb47c377033aefceb711e64918a1ef203e",
+        "document": "Sumida CR75 pp. 1\u20133 via DigiKey. Page 2 stamp and electrical data, p. 3 C carrier tape. The SparkFun 1 A variant does not establish this order.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_inductor_cr75_surface_mount_68_micro_henry_sumida_cr75np_680kc/working.yaml",
+        "rule": "Stamp 680K per p. 2. Ink, offset and orientation illustrative. DigiKey series image shows winding construction only."
+      },
+      "appearance_status": "Stamp 680K per p. 2. Ink, offset and orientation illustrative. DigiKey series image shows winding construction only.",
+      "maximum_width_mm": 4.3,
+      "maximum_height_mm": 1.4,
+      "physical_aspect": true
+    },
+    "appearance_status": "Nominal outline, open wound drum. Winding turns, notches, ferrite thicknesses and terminal folds illustrative. KiCad STEP absent locally.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "lens"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "56abbdbb32e5bb1e427202dafd6aaff31b2ddcc1e0d9080b5fe4a97e5590e13c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "27e3bd4e4a9edc411179d07d02ab49da3711c536cb4ba02dc275e1be1a76b014",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sumida_cr75np_680kc.py",
+    "sha256": "79c97d540d02c378d35ddecba6568f31e512d7272d9499589526e0e4d98ae236",
+    "actual_bounds_mm": [
+      7.800000000000001,
+      7.0,
+      5.000000000000001
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "ceramic": 3,
+      "lens": 12,
+      "termination": 2
+    },
+    "triangle_count": 402272,
+    "source_header": "\"\"\"Sumida CR75 pp. 1\u20132, terminal axis along X for KiCad.\"\"\"\nPART = \"electronic_inductor_cr75_surface_mount_68_micro_henry_sumida_cr75np_680kc\"\nPACKAGE = \"sumida_cr75np_680kc\"\nBOUNDS = [7.8, 7., 5.]\nPAGE = 2\nMARKING = dict(policy=\"verified_literal\", text=\"680K\", maximum_width_mm=4.3,\n               maximum_height_mm=1.4, physical_aspect=True)\nINK = (\"plastic\", [.73, .72, .65], .46)\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.021, .021, .024], .38),\n    \"coating\": (\"plastic\", [.037, .035, .034], .53),\n    \"termination\": (\"metal\", [.72, .72, .68], .27),\n    \"lens\": (\"metal\", [.54, .17, .052], .27),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def flange(z):\n        disc = cq.Workplane(\"XY\", origin=(0, 0, z)).circle(3.58).extrude(.62)\n        disc = disc.intersect(box(0, 0, z, 7.3, 6.68, .62))\n        for s in (-1, 1):\n            disc = disc.cut(cq.Workplane(\"XY\", origin=(s*3.49, 0, z)).circle(.49).extrude(.62))\n        return disc.edges(\"|Z\").fillet(.08).edges(\">Z\").fillet(.05)\n\n    yield \"coating\", flange(4.38).val()\n    yield \"ceramic\", flange(1.12).val()\n    yield \"ceramic\", cq.Workplane(\"XY\", origin=(0, 0, 1.74)).circle(2.21).extrude(2.64).val()\n    # Visible winding courses only. Turn count is illustrative.\n    yield \"lens\", cq.Workplane(\"XY\", origin=(0, 0, 1.74)).circle(2.61).circle(2.21).extrude(2.64).val()\n    for i in range(11):\n        yield \"lens\", cq.Solid.makeTorus(2.725, .115, (0, 0, 1.86+i*.24))\n    yield \"ceramic\", box(0, 0, .2, 7.42, 7., .92).edges(\"|Z\").fillet(.32).val()\n    for sign in (-1, 1):\n        base = box(3.025*sign, 0, 0, 1.75, 4.70, .20)\n        edge = box(3.805*sign, 0, .20, .19, 4.70, .84)\n        yield \"termination\", base.union(edge).edges(\"|Z\").fillet(.04).val()\n",
+    "generator_sha256": "79c97d540d02c378d35ddecba6568f31e512d7272d9499589526e0e4d98ae236",
+    "adapter_sha256": "88e2c20903d6c1cb46a4d95cb347a9f394d57fdf38b60a82411f86e7cf456cd0"
+  },
+  "marking": {
+    "text": "680K",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "8ea4e2996dbedd7c03d16ee809919cfb47c377033aefceb711e64918a1ef203e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.21,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.037,
+              0.035,
+              0.034
+            ]
+          },
+          "alpha": 0.53,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.73,
+              0.72,
+              0.65
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        }
+      },
+      "lens": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.54,
+            0.17,
+            0.052
+          ]
+        },
+        "roughness": 0.27,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 7.800000000000001,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "ceramic",
+      "lens",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c9b7741cff3362f3cebb61747ddd1af1487e623b2073bf45c351bb15cb97dd99",
+      "bytes": 352381
+    },
+    "preview.webp": {
+      "sha256": "f880eeb82cfde45fb2184351a78093c446e8a796994fec4f8b1a76a6b4b5a907",
+      "bytes": 10782
+    }
+  }
+}

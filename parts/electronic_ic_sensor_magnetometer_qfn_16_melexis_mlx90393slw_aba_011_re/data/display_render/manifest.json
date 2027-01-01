@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_magnetometer_qfn_16_melexis_mlx90393slw_aba_011_re",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "mlx90393slw_aba_011_re",
+    "represented_manufacturer": "Melexis",
+    "represented_mpn": "MLX90393SLW-ABA-011-RE",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mlx90393slw_aba_011_re.py",
+      "sha256": "9af0a34bfe8922e6402d18d1c2032f7f39aed61530f63c41194d4f74a2153c5f",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588893334676901888-C2649492.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3,
+        3,
+        0.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "393A",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_magnetometer_qfn_16_melexis_mlx90393slw_aba_011_re/datsheet.pdf",
+        "sha256": "d39d8a2ad197f7a92fc23e740e9212aa23f73b03acaab8051a3c3c904b8b9d31",
+        "document": "Melexis 3901090393 Rev 007. Ordering p. 5, pin table p. 8, dimensions and marking pp. 37\u201338. JLCPCB C2649492.",
+        "page": 38,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_magnetometer_qfn_16_melexis_mlx90393slw_aba_011_re/working.yaml",
+        "rule": "Fig. 27 and C2649492 photo 3 show 393A, denoting the part and sampled die revision. Omit both lot and date lines. Verify other die revisions."
+      },
+      "appearance_status": "Fig. 27 and C2649492 photo 3 show 393A, denoting the part and sampled die revision. Omit both lot and date lines. Verify other die revisions.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.07,
+      "maximum_height_mm": 0.31,
+      "rotation_degrees": 270,
+      "offset_x_mm": 0.4
+    },
+    "appearance_status": "Nominal QFN dimensions and index, simplified EP corner and feet. Not for field alignment.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "18a1acb734d0a64df33360b141cf96988b8e81f2d472dc3124cfd2d7c34ae592",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "4bfda48b279d38b64def70119f7ac140df9604ce898c129e0cdf4bb927799525",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mlx90393slw_aba_011_re.py",
+    "sha256": "9af0a34bfe8922e6402d18d1c2032f7f39aed61530f63c41194d4f74a2153c5f",
+    "actual_bounds_mm": [
+      3.0,
+      3.0,
+      0.9
+    ],
+    "source_face_colours": {
+      "termination": 17,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 26092,
+    "source_header": "\"\"\"Melexis QFN-16 figure 26. Pin one upper left.\"\"\"\nPART = \"electronic_ic_sensor_magnetometer_qfn_16_melexis_mlx90393slw_aba_011_re\"\nPACKAGE = \"mlx90393slw_aba_011_re\"\nBOUNDS = [3, 3, 0.9]\nPAGE = 38\nMARKING = dict(policy=\"verified_literal\", text=\"393A\", physical_aspect=True,\n               maximum_width_mm=1.07, maximum_height_mm=.31, rotation_degrees=270, offset_x_mm=.40)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    size, _, height = BOUNDS\n    side, pitch, width, length = 4, 0.5, 0.24, 0.4\n    body = box(0, 0, .02, size, size, height-.02).edges(\"|Z\").fillet(.043).edges(\">Z\").fillet(.035)\n    for i in range(side):\n        u = (i - (side-1)/2)*pitch\n        for sign in (-1, 1):\n            v = sign*(size-length)/2\n            for x, y, w, d in ((v, u, length, width), (u, v, width, length)):\n                land = box(x, y, 0, w, d, .15).edges(\"|Z\").fillet(.017)\n                body = body.cut(land)\n                yield \"termination\", land.val()\n    yield \"termination\", box(0, 0, 0, 1.675, 1.675, .02).edges(\"|Z\").fillet(.03).val()\n    dot = cq.Workplane(\"XY\", origin=(-size*.37, size*.37, height-.01)).circle(size*.034).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "9af0a34bfe8922e6402d18d1c2032f7f39aed61530f63c41194d4f74a2153c5f",
+    "adapter_sha256": "c6f0b49742da8227bbd228b1103a7b3781f6e5a3692b97092c27f27256816846"
+  },
+  "marking": {
+    "text": "393A",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d39d8a2ad197f7a92fc23e740e9212aa23f73b03acaab8051a3c3c904b8b9d31"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.2,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 3.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c3cce2900f473aa131c27dd17b5f4bc04baae1e9081ba72116c501dd5730f3dc",
+      "bytes": 171092
+    },
+    "preview.webp": {
+      "sha256": "1bc14daf026eec47d7b2226ca1478586b1cebaad68484d537f07c14bf881ae0d",
+      "bytes": 5142
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_led_2020_rgb_ws2812b_worldsemi_ws2812b_2020_v6",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "led",
+    "package": "ws2812b_2020_v6",
+    "represented_manufacturer": "Worldsemi",
+    "represented_mpn": "WS2812B-2020-V6",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ws2812b_2020_v6.py",
+      "sha256": "568ab1e0694cc2ab2d9b5af47283f26fb3675aa6c5593185ee736de6e1240249",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8788162877201104896-C52917434.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.0,
+        2.0,
+        0.84
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "termination",
+        "coating",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_led_2020_rgb_ws2812b_worldsemi_ws2812b_2020_v6/datsheet.pdf",
+        "sha256": "f40ae448755a808d090d780ac7a71b265d1541f22347a15bdb7d2c68da88da49",
+        "document": "Worldsemi WS2812B-2020-V6, 10 pages. Supply p. 1, mechanical drawing, lands and pin table p. 2, electrical p. 3, 24-bit data and application figures following.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_led_2020_rgb_ws2812b_worldsemi_ws2812b_2020_v6/working.yaml",
+        "rule": "No fixed printed text shown. Model the back stripe and rectangular controller die. The G R B, DI, DO and supply labels in the drawing are annotations. JLCPCB C52917434 front sample shows a pale body and dark die."
+      },
+      "appearance_status": "No fixed printed text shown. Model the back stripe and rectangular controller die. The G R B, DI, DO and supply labels in the drawing are annotations. JLCPCB C52917434 front sample shows a pale body and dark die."
+    },
+    "appearance_status": "KiCad references a missing 2020 STEP. Drawing-based unlit display with castellations, polarity stripe and die positions. Lens, metal finish and chip shapes illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "6da72fed253ad2c7c24c825b1af8bcdeee4e01f629c836443cb059dfead0b537",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b01de1f8b0f603c735511c70a823ceb5385f4de080d331bffc7597cec5247b41",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ws2812b_2020_v6.py",
+    "sha256": "568ab1e0694cc2ab2d9b5af47283f26fb3675aa6c5593185ee736de6e1240249",
+    "actual_bounds_mm": [
+      2.0,
+      2.0,
+      0.8400000000000001
+    ],
+    "source_face_colours": {
+      "termination": 7,
+      "ceramic": 1,
+      "pin_indicator": 2,
+      "coating": 1
+    },
+    "triangle_count": 3612,
+    "source_header": "\"\"\"Worldsemi WS2812B-2020-V6 p. 2, rotated 180\u00b0 into KiCad's top view.\"\"\"\nPART = \"electronic_led_2020_rgb_ws2812b_worldsemi_ws2812b_2020_v6\"\nPACKAGE = \"ws2812b_2020_v6\"\nBOUNDS = [2., 2., .84]\nPAGE = 2\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.78, .76, .68], .31),\n    \"termination\": (\"metal\", [.67, .68, .69], .24),\n    \"coating\": (\"lens\", [.94, .96, .98], .05),\n    \"pin_indicator\": (\"plastic\", [.046, .043, .044], .23),\n}\n\n\ndef solids():\n    import cadquery as cq\n    # The PCB drawing locates the underside polarity stripe toward GND and DO.\n    # Side castellations, optical encapsulation and die topography are illustrative.\n    def box(x, y, z, dx, dy, dz):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(dx, dy, dz, centered=(True, True, False))\n\n    body = box(0, 0, .024, 2., 2., .256)\n    for side in (-1, 1):\n        for y in (-.55, .55):\n            bore = cq.Workplane(\"XY\", origin=(side, y, -.01)).circle(.20).extrude(.32)\n            lip = cq.Workplane(\"XY\", origin=(side, y, .023)).circle(.226).extrude(.257)\n            body = body.cut(lip)\n            metal = lip.intersect(box(0, 0, .02, 2., 2., .27))\n            for z in (0, .28):\n                metal = metal.union(box(side * .765, y, z, .47, .70, .024))\n            yield \"termination\", metal.cut(bore).val()\n    yield \"ceramic\", body.val()\n    yield \"pin_indicator\", box(-.185, 0, .011, .30, 2., .013).val()\n    yield \"pin_indicator\", box(0, -.33, .28, .68, .34, .046).val()\n    for x in (-.255, 0, .255):\n        yield \"termination\", box(x, .265, .28, .136, .18, .041).val()\n    yield \"coating\", box(0, 0, .326, 1., 1.97, .514).edges(\">Z\").fillet(.035).val()\n",
+    "generator_sha256": "568ab1e0694cc2ab2d9b5af47283f26fb3675aa6c5593185ee736de6e1240249",
+    "adapter_sha256": "186160f16d03d9e1df0f1e205d437a28171b593c7885b3cef89593f249cc5fe5"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "f40ae448755a808d090d780ac7a71b265d1541f22347a15bdb7d2c68da88da49"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.84,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.67,
+            0.68,
+            0.69
+          ]
+        },
+        "roughness": 0.24,
+        "metallic": 1.0
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.78,
+            0.76,
+            0.68
+          ]
+        },
+        "alpha": 0.31,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.046,
+            0.043,
+            0.044
+          ]
+        },
+        "alpha": 0.23,
+        "int_ior": 1.52
+      },
+      "coating": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.94,
+            0.96,
+            0.98
+          ]
+        },
+        "roughness": 0.05,
+        "eta": 1.5,
+        "spec_trans": 0.96
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "pin_indicator",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c52eb1a183d48bfb7c94505f2a66574fcb2565947cec8315127f8c974fb4889c",
+      "bytes": 271831
+    },
+    "preview.webp": {
+      "sha256": "ce0914f2122c4703fa4ef5822cbc78a0648aada0c5b32660361a54641d0cce69",
+      "bytes": 7046
+    }
+  }
+}

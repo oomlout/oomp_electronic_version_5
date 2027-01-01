@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_electronics_china_r0902n_dd1_b10k_gp",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "potentiometer",
+    "package": "r0902n_dd1",
+    "represented_manufacturer": "Electronics China",
+    "represented_mpn": "R0902N-DD1-B10K-GP",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ecc_r0902n_dd1.py",
+      "sha256": "f3d60eb329763bced969f37de2e03134a2da09a27c1c69a972d5498b6d35b4ff",
+      "source_url": "https://cdn.sparkfun.com/assets/b/3/2/7/f/01_ECC-_R0901N_R0902N-Rotary_Potentiometers-2022-S.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        9.8,
+        12.75,
+        33.8
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "carrier",
+        "coating",
+        "termination",
+        "shaft"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_electronics_china_r0902n_dd1_b10k_gp/datsheet.pdf",
+        "sha256": "cb29059fa7802bc77e123e33a45e214bb4c5a80cbae98b26cff889918941b126",
+        "document": "SparkFun COM-09288 Features & Specs names exact ECC model. 2022 R0901N/R0902N p2 and p4 cover mechanical options. Earlier Panasonic EVUE/EVUF link does not identify this order.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_electronics_china_r0902n_dd1_b10k_gp/working.yaml",
+        "rule": "No text visible on COM-09288 top and side. Leave blank. Family underside photos p1 show markings for other resistance values only."
+      },
+      "appearance_status": "No text visible on COM-09288 top and side. Leave blank. Family underside photos p1 show markings for other resistance values only."
+    },
+    "appearance_status": "ECC 2022 p2 bottom option and p4 dimensions, SparkFun photo. Blue case and black D shaft. Flat angle, snap spring profiles, bends and rivets approximate.",
+    "disable_bump_for": [
+      "carrier",
+      "coating",
+      "termination",
+      "shaft"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "10cf1c9cd3459f3efae38853c2e2775dae8e030718881c1a8c3444582492a7d9",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "381c85e29c7d20ed9247b8b387dec6474cee71571fac06d982672cb153609f77",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ecc_r0902n_dd1.py",
+    "sha256": "f3d60eb329763bced969f37de2e03134a2da09a27c1c69a972d5498b6d35b4ff",
+    "actual_bounds_mm": [
+      9.8,
+      12.75,
+      33.8
+    ],
+    "source_face_colours": {
+      "carrier": 10,
+      "coating": 8,
+      "termination": 6,
+      "shaft": 2
+    },
+    "triangle_count": 58354,
+    "source_header": "\"\"\"ECC R0902N vertical D1, p2 and p4. Board at Z=3.8, terminals forward.\"\"\"\nPART = \"electronic_potentiometer_rotary_9_mm_10000_ohm_linear_vertical_electronics_china_r0902n_dd1_b10k_gp\"\nPACKAGE = \"r0902n_dd1\"\nPAGE = 4\nBOUNDS = [9.8, 12.75, 33.8]\nMATERIALS = {\n    \"carrier\": (\"plastic\", [.019, .087, .235], .36),\n    \"coating\": (\"metal\", [.65, .64, .60], .29),\n    \"termination\": (\"metal\", [.74, .73, .7], .34),\n    \"shaft\": (\"plastic\", [.018, .018, .023], .38),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w, d, h, centered=(True,True,False))\n\n    def disk(x, y, z, r, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).circle(r).extrude(h)\n\n    base = box(0, 0, 5.48, 9.24, 11, 4.82).edges(\"|Z\").fillet(1.58)\n    yield \"carrier\", base.cut(box(0,-5.24,8.15,3.8,2,2.5)).val()\n    yield \"carrier\", box(0,-5.45,5.57,7,.96,1.92).val()\n    cover = box(0, 0, 10.3, 9.8, 10.72, .3).edges(\"|Z\").fillet(1.85)\n    yield \"coating\", cover.edges(\">Z\").fillet(.13).val()\n    yield \"coating\", disk(0,0,10.6,3.52,1.42).edges(\">Z\").fillet(.18).val()\n    for s in (-1,1):\n        for y in (-3.95,3.95):\n            yield \"carrier\", disk(3.06*s,y,10.6,.75,.54).edges(\">Z\").fillet(.23).val()\n            yield \"carrier\", disk(3.06*s,y,4.86,.66,.62).val()\n        yield \"coating\", box(4.76*s,0,5.16,.28,7.02,5.2).val()\n        yield \"coating\", box(4.76*s,0,3.8,.28,6,1.36).val()\n        spring = [(4.62,3.8),(4.62,2.61),(3.85,1.91),(3.85,1.32),(4.48,0), (4.64,0),\n                  (4.74,.12),(4.13,1.4),(4.13,1.8),(4.9,2.48),(4.9,3.8)]\n        tab = cq.Workplane(\"XZ\",origin=(0,1,0)).polyline([(s*x,z) for x,z in spring])\n        yield \"coating\", tab.close().extrude(2.).edges(\"|Y\").fillet(.07).val()\n    for x in (-2.5,0.,2.5):\n        bend = (cq.Workplane(\"YZ\",origin=(x-.66,0,0)).moveTo(-5.93,7.39)\n                .lineTo(-6.55,7.39).radiusArc((-7.25,6.69),-.70).lineTo(-7.25,4.22)\n                .lineTo(-6.75,4.22).lineTo(-6.75,6.69).radiusArc((-6.55,6.89),.2)\n                .lineTo(-5.93,6.89).close().extrude(1.32))\n        yield \"termination\", bend.val()\n        yield \"termination\", box(x,-7,.7,.62,.50,3.52).edges(\"<Z\").chamfer(.11).val()\n    yield \"shaft\", disk(0, 0, 12.02, 3.18, 1.58).val()\n    stem = disk(0, 0, 13.6, 3, 20.2).edges(\">Z\").chamfer(.36)\n    cut = box(0, -3, 21.8, 8, 3, 13).rotate((0, 0, 0), (0, 0, 1), -40)\n    yield \"shaft\", stem.cut(cut).val()\n",
+    "generator_sha256": "f3d60eb329763bced969f37de2e03134a2da09a27c1c69a972d5498b6d35b4ff",
+    "adapter_sha256": "dad4e325bf9876a0744327b47012a8cf430a071cb87475d24da1f4b34639415a"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "cb29059fa7802bc77e123e33a45e214bb4c5a80cbae98b26cff889918941b126"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.48,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "carrier": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.019,
+            0.087,
+            0.235
+          ]
+        },
+        "alpha": 0.36,
+        "int_ior": 1.52
+      },
+      "shaft": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.018,
+            0.018,
+            0.023
+          ]
+        },
+        "alpha": 0.38,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 33.8,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "carrier",
+      "coating",
+      "termination",
+      "shaft"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b2b284eaf6455aa2623de1b707c0dc08dc276492803fe80a3d757a9cd5bfd8d5",
+      "bytes": 156740
+    },
+    "preview.webp": {
+      "sha256": "676b656820a5f28eb675c1fa03e9d452016595b1c288424d118b4ae781ee4b86",
+      "bytes": 4346
+    }
+  }
+}

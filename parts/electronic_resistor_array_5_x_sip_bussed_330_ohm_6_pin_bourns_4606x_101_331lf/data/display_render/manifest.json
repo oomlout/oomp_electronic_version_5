@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_resistor_array_5_x_sip_bussed_330_ohm_6_pin_bourns_4606x_101_331lf",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "resistor_array",
+    "package": "bourns_4606x_101_331lf",
+    "represented_manufacturer": "Bourns",
+    "represented_mpn": "4606X-101-331LF",
+    "model": {
+      "relative_path": "kicad_agents/display_model_bourns_4606x_101_331lf.py",
+      "sha256": "4b8f098f9f302979111d95f859c5a5540205cbc17777e6d5964b021e129fa081",
+      "source_url": "https://bourns.com/docs/Product-Datasheets/4600x.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        15.18,
+        2.49,
+        8.38
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "legend"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_resistor_array_5_x_sip_bussed_330_ohm_6_pin_bourns_4606x_101_331lf/datsheet.pdf",
+        "sha256": "36da6e1ae18f53a75e9fac254962133de9195b7f188ba9930ccd0970629348bb",
+        "document": "Bourns 4600X rev. 10/1/20 pp. 1\u20132, 101 circuit. DigiKey 1088983. Queue title counts elements as pins. Both source placements have six terminals.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_resistor_array_5_x_sip_bussed_330_ohm_6_pin_bourns_4606x_101_331lf/working.yaml",
+        "rule": "Typical fixed side code 6X-1-331 per p. 1 marking table and p. 2 value table. Render side text and pin dot in geometry. Exclude variable date. DigiKey image is a different value (184), colour and scallop reference only."
+      },
+      "appearance_status": "Typical fixed side code 6X-1-331 per p. 1 marking table and p. 2 value table. Render side text and pin dot in geometry. Exclude variable date. DigiKey image is a different value (184), colour and scallop reference only."
+    },
+    "appearance_status": "Yellow conformal coating and flat silver terminals. Approximate scallops and shoulders, 1.24 end offsets, maximum seated height.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "legend"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d42ea0d31b802235d8980d522b816a69eb9d93ac202c33a847c2e3d612ccb89e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "34a8662f5963f21ad3d6aa8276bb5448042e9fc0a7490edad1cf6e031c33dd3f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_bourns_4606x_101_331lf.py",
+    "sha256": "4b8f098f9f302979111d95f859c5a5540205cbc17777e6d5964b021e129fa081",
+    "actual_bounds_mm": [
+      15.18,
+      2.49,
+      8.38
+    ],
+    "source_face_colours": {
+      "termination": 6,
+      "coating": 1,
+      "legend": 2
+    },
+    "triangle_count": 20676,
+    "source_header": "\"\"\"Bourns 4606X bussed network, page 1 typical side legend.\"\"\"\nPART = \"electronic_resistor_array_5_x_sip_bussed_330_ohm_6_pin_bourns_4606x_101_331lf\"\nPACKAGE = \"bourns_4606x_101_331lf\"\nBOUNDS = [15.18, 2.49, 8.38]\nPAGE = 1\nMATERIALS = {\"coating\": (\"plastic\", [.91, .49, .038], .30),\n             \"termination\": (\"metal\", [.65, .64, .60], .29),\n             \"legend\": (\"plastic\", [.048, .022, .008], .48)}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = cq.Workplane(\"XY\").box(15.18, 2.48, 3.94).edges().fillet(.48).translate((0, 0, 6.41))\n    for i in range(6):\n        x = (i - 2.5) * 2.54\n        pin = cq.Workplane(\"XY\").box(.5, .254, 3.55).translate((x, 0, 1.775))\n        neck = cq.Workplane(\"XY\").box(.91, .254, 1.41).translate((x, 0, 4.005))\n        yield \"termination\", pin.union(neck).val()\n        if i < 5:\n            gap = cq.Workplane(\"XZ\", origin=(x + 1.27, 2, 3.55)).circle(1.24).extrude(4)\n            body = body.cut(gap)\n    yield \"coating\", body.val()\n    face = cq.Workplane(\"XZ\", origin=(0, -1.235, 0))\n    yield \"legend\", face.center(-6.35, 5.60).circle(.28).extrude(.015).val()\n    word = face.center(-1.08, 6.91).text(\"6X-1-331\", 1.7, .015, font=\"Arial\", combine=False)\n    yield \"legend\", word.val()\n",
+    "generator_sha256": "4b8f098f9f302979111d95f859c5a5540205cbc17777e6d5964b021e129fa081",
+    "adapter_sha256": "9d5eb1138f3bd65d8344dc2153f6808694fa7718e9c6ef72e71f861f2c926f58"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "36da6e1ae18f53a75e9fac254962133de9195b7f188ba9930ccd0970629348bb"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.73,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "legend": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.048,
+            0.022,
+            0.008
+          ]
+        },
+        "alpha": 0.48,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 15.18,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "legend"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "4be74cf0d93cf29227fe2189998f62f7294d12c30eab4d60e7e0e8193b8e5016",
+      "bytes": 168600
+    },
+    "preview.webp": {
+      "sha256": "292b4228e7b0955106b9c7657c1dd066488b4435cdb48c6e08c969649cfedb4f",
+      "bytes": 6256
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_potentiometer_slide_60_mm_10000_ohm_adafruit_4219",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "potentiometer",
+    "package": "adafruit_4219",
+    "represented_manufacturer": "Adafruit",
+    "represented_mpn": "4219",
+    "model": {
+      "relative_path": "kicad_agents/display_model_adafruit_4219.py",
+      "sha256": "cf8323aed0ad047739db54cc67f84cb806daedae28e1a77050a890703bdb5052",
+      "source_url": "https://cdn-shop.adafruit.com/product-files/4219/4219_C11375.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        75,
+        9.5,
+        26.2
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "track",
+        "coating",
+        "termination",
+        "pointer"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_potentiometer_slide_60_mm_10000_ohm_adafruit_4219/datsheet.pdf",
+        "sha256": "2063074729a5119788509e9210a29cd540dc2a80bad04570042d9e2933de1b72",
+        "document": "Adafruit SKU 4219. C11375 supplier drawing p.1, series ratings p.2 and taper p.4. OEM unspecified. Product page confirms 10 k\u03a9 linear, 9.5 outer width and included cap. Compare NeoSlider 5295.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_potentiometer_slide_60_mm_10000_ohm_adafruit_4219/working.yaml",
+        "rule": "Black knob with white pointer, no legible fixed marking in 4219 photos. 5295 appears stamped on side but text unclear. Omit lettering."
+      },
+      "appearance_status": "Black knob with white pointer, no legible fixed marking in 4219 photos. 5295 appears stamped on side but text unclear. Omit lettering."
+    },
+    "appearance_status": "Model includes supplied cap at mid-travel. Approximate seating, felt, tab forming and leads from drawing and four listing views. Bourns geometry does not establish the cap or tab orientation.",
+    "disable_bump_for": [
+      "track",
+      "coating",
+      "termination",
+      "pointer"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "ee14184690ecb9549f11c4aa6dff537489a2a744b6f46fd3a673d97069c3d044",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "06bad773bd9ddeddc3064beeb2b27ddcdc520900601ed68f542c6877fb376d66",
+  "model": {
+    "relative_path": "kicad_agents/display_model_adafruit_4219.py",
+    "sha256": "cf8323aed0ad047739db54cc67f84cb806daedae28e1a77050a890703bdb5052",
+    "actual_bounds_mm": [
+      75.0,
+      9.5,
+      26.200000000000006
+    ],
+    "source_face_colours": {
+      "track": 1,
+      "termination": 9,
+      "coating": 2,
+      "pointer": 1
+    },
+    "triangle_count": 13826,
+    "source_header": "\"\"\"Display geometry in mm. See the definition for measured and estimated details.\"\"\"\nPART = \"electronic_potentiometer_slide_60_mm_10000_ohm_adafruit_4219\"\nPACKAGE = \"adafruit_4219\"\nBOUNDS = [75, 9.5, 26.2]\nPAGE = 1\nMATERIALS = {\n    'track': ('plastic', [0.31, 0.086, 0.026], 0.47),\n    'coating': ('plastic', [0.018, 0.019, 0.024], 0.39),\n    'termination': ('metal', [0.7, 0.69, 0.66], 0.31),\n    'pointer': ('plastic', [0.92, 0.91, 0.9], 0.39),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    def disc(x, y, z, r, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).circle(r).extrude(h)\n\n    yield 'track', box(0,0,3.4,74.8,8.6,1.28).val()\n    shell = box(0,0,4.68,75,9.5,5.1).edges('>Z').fillet(.54)\n    for s in (-1,1):\n        shell = shell.cut(disc(35.5*s,0,6,1,4))\n        for x,y in ((31.4,-4.25),(32.6,4.25)):\n            yield 'termination', box(s*x,y,.36,1.22,.4,4.88).edges('|Y and <Z').fillet(.54).val()\n    yield 'termination', shell.cut(box(0,0,7,65,3,4)).val()\n    yield 'coating', box(0,0,9.55,68.4,8.3,.35).cut(box(0,0,9.4,64,.31,1)).val()\n    for x,y in ((-36.75,-1.75),(-36.75,1.75),(36.75,-1.75)):\n        yield 'termination', box(x,y,0,.4,.82,3.5).edges('<Z').chamfer(.11).val()\n    yield 'termination', box(0,0,8,4,1.15,8.9).val()\n    section = [(-5.6,16.9),(5.6,16.9),(4.3,23.8),(0,26.1),(-4.3,23.8)]\n    yield 'coating', cq.Workplane('XZ',origin=(0,3.5,0)).polyline(section).close().extrude(7).edges().fillet(.42).val()\n    yield 'pointer', box(0,0,16.94,.86,7.15,9.26).edges('|Y and >Z').fillet(.4).val()\n",
+    "generator_sha256": "cf8323aed0ad047739db54cc67f84cb806daedae28e1a77050a890703bdb5052",
+    "adapter_sha256": "4166d009a31548678455c9297c9957ef6713dcba221709dcbe3bbaba35bc456a"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "2063074729a5119788509e9210a29cd540dc2a80bad04570042d9e2933de1b72"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.55,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "track": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.31,
+            0.086,
+            0.026
+          ]
+        },
+        "alpha": 0.47,
+        "int_ior": 1.52
+      },
+      "pointer": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.92,
+            0.91,
+            0.9
+          ]
+        },
+        "alpha": 0.39,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 75.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "track",
+      "termination",
+      "coating",
+      "pointer"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "eaea0601c8e0a9371b1b0924e567faaac8b6b2e2cf583308ccb120af3071effa",
+      "bytes": 172644
+    },
+    "preview.webp": {
+      "sha256": "0d5e5e245bc337ef1d50ce6d35c169abc8d24ffe9dfd5fe84662b251f2a19f05",
+      "bytes": 5686
+    }
+  }
+}

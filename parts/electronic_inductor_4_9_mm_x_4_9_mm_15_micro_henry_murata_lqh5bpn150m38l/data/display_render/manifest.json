@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_inductor_4_9_mm_x_4_9_mm_15_micro_henry_murata_lqh5bpn150m38l",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "inductor",
+    "package": "lqh5bpn150m38l",
+    "represented_manufacturer": "Murata",
+    "represented_mpn": "LQH5BPN150M38L",
+    "model": {
+      "relative_path": "kicad_agents/display_model_murata_lqh5bpn150m38l.py",
+      "sha256": "229ca7f2aa822a1bf86e95fa11ce9a7019864386102b87f72d1cad48adc901f9",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/453974e3e043b99e940c4490c56405a5.pdf?productCode=C711157",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.9,
+        4.9,
+        4.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "core",
+        "coating",
+        "termination",
+        "winding"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_inductor_4_9_mm_x_4_9_mm_15_micro_henry_murata_lqh5bpn150m38l/datsheet.pdf",
+        "sha256": "f78f2d42d971630f25083fcfe4d776e2764165d713a5844934282e65326f60c8",
+        "document": "Murata JELF243A_0122K-01 pp. 1\u20132 LQH5BPN150M38L ratings and limits, outline and no marking. Page 6 recommended reflow pattern. C711157 top and underside photos.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_inductor_4_9_mm_x_4_9_mm_15_micro_henry_murata_lqh5bpn150m38l/working.yaml",
+        "rule": "No marking per Murata section 6 p. 2. Both C711157 views agree. Leave the top clean."
+      },
+      "appearance_status": "No marking per Murata section 6 p. 2. Both C711157 views agree. Leave the top clean."
+    },
+    "appearance_status": "Stepped grey ferrite flanges, dark brown waist, silver terminations and small exposed winding ends. Display at height limit. Curvature and coating profiles illustrative.",
+    "disable_bump_for": [
+      "core",
+      "coating",
+      "termination",
+      "winding"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "d1be27425e9606a939a32f0063fa5faf107e9ded61bbbacfd72f9f5bb878fd6c",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "52c7f2103be16ef482c661c9c2e8edcdf3ba0b1fff0c51ea30c61102fa4c8239",
+  "model": {
+    "relative_path": "kicad_agents/display_model_murata_lqh5bpn150m38l.py",
+    "sha256": "229ca7f2aa822a1bf86e95fa11ce9a7019864386102b87f72d1cad48adc901f9",
+    "actual_bounds_mm": [
+      4.9,
+      4.9,
+      3.9999999999999982
+    ],
+    "source_face_colours": {
+      "core": 2,
+      "coating": 1,
+      "termination": 2,
+      "winding": 2
+    },
+    "triangle_count": 85520,
+    "source_header": "\"\"\"LQH5BPN150M38L display model. Murata JELF243A_0122K-01 page 2.\"\"\"\nPART = \"electronic_inductor_4_9_mm_x_4_9_mm_15_micro_henry_murata_lqh5bpn150m38l\"\nPACKAGE = \"lqh5bpn150m38l\"\nPAGE = 2\nBOUNDS = [4.9, 4.9, 4.]\nMATERIALS = {\n    \"core\": (\"plastic\", [.135, .132, .15], .51),\n    \"coating\": (\"plastic\", [.067, .024, .018], .34),\n    \"termination\": (\"metal\", [.79, .75, .68], .29),\n    \"winding\": (\"metal\", [.71, .31, .125], .36),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    outline = [(-2.45, -2.), (-1.63, -2.), (-1.31, -2.45), (1.31, -2.45),\n               (1.63, -2.), (2.45, -2.), (2.45, 2.), (1.63, 2.), (1.31, 2.45),\n               (-1.31, 2.45), (-1.63, 2.), (-2.45, 2.)]\n    for z in (.09, 3.34):\n        flange = cq.Workplane(\"XY\", origin=(0, 0, z)).polyline(outline).close().extrude(.66)\n        yield \"core\", flange.edges(\"|Z\").fillet(.14).edges(\"not |Z\").fillet(.055).val()\n    waist = (cq.Workplane(\"XZ\").moveTo(0, .74).lineTo(2.35, .74)\n             .threePointArc((2.09, 2.04), (2.35, 3.35)).lineTo(0, 3.35).close().revolve())\n    yield \"coating\", waist.val()\n    for side in (-1, 1):\n        pad = cq.Workplane(\"XY\", origin=(side*1.70, 0, .05)).box(1.5, 3.96, .1)\n        yield \"termination\", pad.edges(\"|Z\").fillet(.14).val()\n        end = cq.Workplane(\"XY\", origin=(1.97*side, -2.*side, .06)).circle(.095).extrude(.65)\n        yield \"winding\", end.val()\n",
+    "generator_sha256": "229ca7f2aa822a1bf86e95fa11ce9a7019864386102b87f72d1cad48adc901f9",
+    "adapter_sha256": "38923bacb4c40861f028ae1807ae6bb2244fcc937c4829611cb66d0d56848490"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "f78f2d42d971630f25083fcfe4d776e2764165d713a5844934282e65326f60c8"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.93,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "core": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.135,
+            0.132,
+            0.15
+          ]
+        },
+        "alpha": 0.51,
+        "int_ior": 1.52
+      },
+      "winding": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.71,
+            0.31,
+            0.125
+          ]
+        },
+        "roughness": 0.36,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 4.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "core",
+      "coating",
+      "termination",
+      "winding"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "4ba3e3f5187da92483717bbc0ecfbacb7318cf7f2615f44392c1470cb83be681",
+      "bytes": 195124
+    },
+    "preview.webp": {
+      "sha256": "dc7b91675ac4fc8932dbaf0beef52b5643187b7336d28441879a0a67a72fa0e8",
+      "bytes": 5194
+    }
+  }
+}

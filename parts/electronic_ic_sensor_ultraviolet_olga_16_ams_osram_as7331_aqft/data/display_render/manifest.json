@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_ultraviolet_olga_16_ams_osram_as7331_aqft",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "as7331_aqft",
+    "represented_manufacturer": "ams OSRAM",
+    "represented_mpn": "AS7331-AQFT",
+    "model": {
+      "relative_path": "kicad_agents/display_model_as7331_aqft.py",
+      "sha256": "01987a26b9e2e651a8bdc6cd0a3da76c5ff51167f850522e2059ea498751045d",
+      "source_url": "https://cdn-learn.adafruit.com/assets/assets/000/142/836/original/AS7331_DS001047_4-00.pdf?1772724111",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2.6,
+        3.65,
+        1.09
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "substrate",
+        "termination",
+        "coating",
+        "pin_indicator",
+        "cavity",
+        "sensor",
+        "filter"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_ultraviolet_olga_16_ams_osram_as7331_aqft/datsheet.pdf",
+        "sha256": "60c13168a4012c1642277b8d8f9557e6f835c3b9efbfd7cc086be25c5a4c670a",
+        "document": "ams OSRAM AS7331 DS001047 v4-00. AS7331-AQFT order PDF p. 7, pins pp. 8\u20139, operation p. 11, Fig. 59 outline PDF p. 65.",
+        "page": 65,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_ultraviolet_olga_16_ams_osram_as7331_aqft/working.yaml",
+        "rule": "Order table calls the device AS7331. Figure 59 labels the five visible characters as trace code. Adafruit https://cdn-shop.adafruit.com/970x728/6476-04.jpg shows index and faint trace only. Do not substitute AS7331 or copy the trace."
+      },
+      "appearance_status": "Order table calls the device AS7331. Figure 59 labels the five visible characters as trace code. Adafruit https://cdn-shop.adafruit.com/970x728/6476-04.jpg shows index and faint trace only. Do not substitute AS7331 or copy the trace."
+    },
+    "appearance_status": "Metallic lid, green carrier and three optical regions per Fig. 59 and breakout photo. Filter colours, cavity depth and index finish illustrative.",
+    "disable_bump_for": [
+      "substrate",
+      "termination",
+      "coating",
+      "pin_indicator",
+      "cavity",
+      "sensor",
+      "filter"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "0761dcb0f5ae020b41ee7324753af22628f386f8bcca6e7f43511fcce1c437e9",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "678b4ac24e2b13c5a69bfdd5ffef3ce5e4c290ee6dff521347efada68cd74c16",
+  "model": {
+    "relative_path": "kicad_agents/display_model_as7331_aqft.py",
+    "sha256": "01987a26b9e2e651a8bdc6cd0a3da76c5ff51167f850522e2059ea498751045d",
+    "actual_bounds_mm": [
+      2.6,
+      3.65,
+      1.09
+    ],
+    "source_face_colours": {
+      "termination": 16,
+      "substrate": 1,
+      "coating": 1,
+      "pin_indicator": 1,
+      "cavity": 1,
+      "sensor": 2,
+      "filter": 1
+    },
+    "triangle_count": 2652,
+    "source_header": "\"\"\"AS7331 Fig. 59. Index at the upper left. No trace characters.\"\"\"\nPART = \"electronic_ic_sensor_ultraviolet_olga_16_ams_osram_as7331_aqft\"\nPACKAGE = \"as7331_aqft\"\nBOUNDS = [2.6, 3.65, 1.09]\nPAGE = 65\nMATERIALS = {\n    \"substrate\": (\"plastic\", [.022, .21, .042], .46),\n    \"termination\": (\"metal\", [.78, .66, .38], .34),\n    \"coating\": (\"metal\", [.43, .41, .39], .48),\n    \"pin_indicator\": (\"metal\", [.18, .17, .16], .57),\n    \"cavity\": (\"plastic\", [.009, .009, .012], .32),\n    \"sensor\": (\"metal\", [.051, .123, .17], .21),\n    \"filter\": (\"metal\", [.104, .057, .139], .24),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    for u in (-.75, -.25, .25, .75):\n        for sign in (-1, 1):\n            yield \"termination\", box(u, sign*1.575, 0, .30, .30, .04).val()\n            yield \"termination\", box(sign*1.05, u, 0, .30, .30, .04).val()\n    yield \"substrate\", box(0, 0, .04, 2.6, 3.65, .17).val()\n    lid = box(0, 0, .21, 2.6, 3.65, .88).edges(\">Z\").fillet(.035)\n    aperture = box(0, 0, .91, .95, .95, .21).edges(\"|Z\").fillet(.12)\n    index = cq.Workplane(\"XY\", origin=(-1, 1.53, 1.08)).circle(.10).extrude(.01)\n    yield \"coating\", lid.cut(aperture).cut(index).val()\n    yield \"pin_indicator\", index.val()\n    yield \"cavity\", box(0, 0, .91, .95, .95, .013).edges(\"|Z\").fillet(.12).val()\n    for x in (-.175, .175):\n        yield \"sensor\", box(x, .175, .923, .33, .33, .006).val()\n    yield \"filter\", box(0, -.175, .923, .68, .33, .006).val()\n",
+    "generator_sha256": "01987a26b9e2e651a8bdc6cd0a3da76c5ff51167f850522e2059ea498751045d",
+    "adapter_sha256": "bccace3cbbb21522179701e8e5421237c4bba0653ca1bced30461a9f4729e970"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "60c13168a4012c1642277b8d8f9557e6f835c3b9efbfd7cc086be25c5a4c670a"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.53,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "substrate": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.022,
+            0.21,
+            0.042
+          ]
+        },
+        "alpha": 0.46,
+        "int_ior": 1.52
+      },
+      "cavity": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.009,
+            0.009,
+            0.012
+          ]
+        },
+        "alpha": 0.32,
+        "int_ior": 1.52
+      },
+      "sensor": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.051,
+            0.123,
+            0.17
+          ]
+        },
+        "roughness": 0.21,
+        "metallic": 1.0
+      },
+      "filter": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.104,
+            0.057,
+            0.139
+          ]
+        },
+        "roughness": 0.24,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 3.65,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "substrate",
+      "coating",
+      "pin_indicator",
+      "cavity",
+      "sensor",
+      "filter"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "def23c1395929cb9363958fbf7d2c057420ccf77de32c48924db5bf881bf6d0a",
+      "bytes": 195003
+    },
+    "preview.webp": {
+      "sha256": "de3bccaa730d1e6ff9ae2f75d086411097c6bcd050fdf1f4ac8f7210e334cb0c",
+      "bytes": 6766
+    }
+  }
+}

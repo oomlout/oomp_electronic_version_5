@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_magnetometer_lga_12_stmicroelectronics_lis2mdltr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "lis2mdltr",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "LIS2MDLTR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_lis2mdltr.py",
+      "sha256": "eafb57b2922535d34477e6c88480e32c9b6ad39c95a4bbbf9a000606e32b5a5d",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588886895829405696-C919695.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        2,
+        2,
+        0.7
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "ceramic",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_magnetometer_lga_12_stmicroelectronics_lis2mdltr/datsheet.pdf",
+        "sha256": "94aa2fe7636788330c1c0774d9bdb67d62cd854baa0cb2310fc7d181ee858211",
+        "document": "ST DocID030621 Rev. 5. Pins p. 8, mechanical Fig. 9 p. 37.",
+        "page": 37,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_magnetometer_lga_12_stmicroelectronics_lis2mdltr/working.yaml",
+        "rule": "Drawing shows circular index. No defensible fixed legend in the saved sheet, so leave text unresolved."
+      },
+      "appearance_status": "Drawing shows circular index. No defensible fixed legend in the saved sheet, so leave text unresolved."
+    },
+    "appearance_status": "ST mechanical view with nominal terminals, representative substrate and top finish.",
+    "disable_bump_for": [
+      "coating",
+      "ceramic",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "738789be778be4a6d5d2d5338769de6edfd2ee1829722e8c23a7bc480fc02a7d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "116c3698ab3917c04dca52dba468c01005607679f52d38b6e51f39407841d09a",
+  "model": {
+    "relative_path": "kicad_agents/display_model_lis2mdltr.py",
+    "sha256": "eafb57b2922535d34477e6c88480e32c9b6ad39c95a4bbbf9a000606e32b5a5d",
+    "actual_bounds_mm": [
+      2.0,
+      2.0,
+      0.7
+    ],
+    "source_face_colours": {
+      "termination": 12,
+      "ceramic": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 4532,
+    "source_header": "\"\"\"ST LIS2MDLTR. Top view, pin one at upper left.\"\"\"\nPART = \"electronic_ic_sensor_magnetometer_lga_12_stmicroelectronics_lis2mdltr\"\nPACKAGE = \"lis2mdltr\"\nBOUNDS = [2, 2, 0.7]\nPAGE = 37\nMATERIALS = {\n    \"coating\": (\"plastic\", [.017, .019, .023], .47),\n    \"ceramic\": (\"plastic\", [.033, .032, .039], .42),\n    \"termination\": (\"metal\", [.74, .63, .45], .34),\n    \"pin_indicator\": (\"plastic\", [.43, .42, .38], .44),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    w, d, h = BOUNDS\n    for sign in (-1, 1):\n        for i in range(4):\n            y = (i - 1.5)*0.5\n            yield \"termination\", box(sign*0.7625, y, 0, 0.275, 0.25, .015).val()\n        for i in range(2):\n            x = (i - 0.5)*0.5\n            yield \"termination\", box(x, sign*0.7625, 0, 0.25, 0.275, .015).val()\n    yield \"ceramic\", box(0, 0, .015, w, d, .185).edges(\"|Z\").fillet(.023).val()\n    body = box(0, 0, .20, w, d, h-.2).edges(\"|Z\").fillet(.023).edges(\">Z\").fillet(.025)\n    dot = cq.Workplane(\"XY\", origin=(-w*.366, d*.37, h-.01)).circle(.09).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "eafb57b2922535d34477e6c88480e32c9b6ad39c95a4bbbf9a000606e32b5a5d",
+    "adapter_sha256": "db4f6428ba4c4e98a68bc98d912784b9e540c8062143527322e1c20c83ed4d91"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "94aa2fe7636788330c1c0774d9bdb67d62cd854baa0cb2310fc7d181ee858211"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.5,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 2.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "b0e4dadb76cccf4a1fa2c6b58e22e05b3e94126f48d1b05e774c129a9ea8e481",
+      "bytes": 154642
+    },
+    "preview.webp": {
+      "sha256": "cb68e4bc2d12c954173ae57b5f36e092d575ea0dbf874c2b008967a4b0a555a8",
+      "bytes": 4148
+    }
+  }
+}

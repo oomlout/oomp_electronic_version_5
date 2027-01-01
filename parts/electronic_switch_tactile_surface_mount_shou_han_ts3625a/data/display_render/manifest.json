@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_tactile_surface_mount_shou_han_ts3625a",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "shou_han_ts3625a",
+    "represented_manufacturer": "SHOU HAN",
+    "represented_mpn": "TS3625A",
+    "model": {
+      "relative_path": "kicad_agents/display_model_shou_han_ts3625a.py",
+      "sha256": "79dd2d78c94f96e738440b8b0f36ac177bb9d33344d7c24a95e8c67f805814aa",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/df49305df5afbda5be106c7aff3c94d1.pdf?productCode=C398053",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        8.0,
+        3.7,
+        2.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "button",
+        "termination",
+        "cover"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_tactile_surface_mount_shou_han_ts3625a/datsheet.pdf",
+        "sha256": "b2387d8c30f84f84cda6c3c8d4f66a0e78c41d5879d0a65f11febbe3404b5d2e",
+        "document": "SHOU HAN TS3625A via LCSC C398053. Drawing p. 1 and specifications pp. 3\u20134. Both faces in queue/601_1100/evidence/760/. Original PDF reports a missing xref object 343 in MuPDF. All four pages inspected visually.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_switch_tactile_surface_mount_shou_han_ts3625a/working.yaml",
+        "rule": "Plain white button and unlettered lid per p. 1 and front photo. Mould marks visible beneath sample, permanence unknown. Omit those."
+      },
+      "appearance_status": "Plain white button and unlettered lid per p. 1 and front photo. Mould marks visible beneath sample, permanence unknown. Omit those."
+    },
+    "appearance_status": "Black LCP base, white PPA plunger, stepped stainless cover, plated brass gull wings. Bends and underside relief approximate.",
+    "disable_bump_for": [
+      "coating",
+      "button",
+      "termination",
+      "cover"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "78fe5a1197932bfc8d836f90241b4d82fd7c6f62862836e99a5c7f489e124823",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "96a49ddb070836a8597138f98a2f2a4a226b55766bbac0ca461201532a03121f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_shou_han_ts3625a.py",
+    "sha256": "79dd2d78c94f96e738440b8b0f36ac177bb9d33344d7c24a95e8c67f805814aa",
+    "actual_bounds_mm": [
+      8.0,
+      3.7,
+      2.5
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "cover": 5,
+      "termination": 2,
+      "button": 1
+    },
+    "triangle_count": 16490,
+    "source_header": "\"\"\"SHOU HAN TS3625A external envelope and two formed contacts, page 1.\"\"\"\nPART = \"electronic_switch_tactile_surface_mount_shou_han_ts3625a\"\nPACKAGE = \"shou_han_ts3625a\"\nPAGE = 1\nBOUNDS = [8., 3.7, 2.5]\nMATERIALS = {\n    \"coating\": (\"plastic\", [.025, .023, .027], .44),\n    \"button\": (\"plastic\", [.80, .76, .60], .40),\n    \"termination\": (\"metal\", [.71, .70, .66], .27),\n    \"cover\": (\"metal\", [.54, .53, .51], .33),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def slab(w, d, z, h, r):\n        return (cq.Workplane(\"XY\", origin=(0, 0, z)).box(w, d, h, centered=(True, True, False))\n                .edges(\"|Z\").fillet(r))\n\n    case = slab(6.05, 3.70, 0, 1.22, .13)\n    case = case.cut(slab(1.38, 4, -.1, .46, .14))\n    yield \"coating\", case.val()\n    cap = slab(5.98, 3.66, 1.22, .10, .12)\n    collar = (cq.Workplane(\"XY\", origin=(0, 0, 1.32)).rect(4.50, 2.70)\n              .workplane(offset=.48).rect(3.96, 2.12).loft().edges(\">Z\").fillet(.09))\n    cap = cap.union(collar).cut(slab(2.82, 1.47, 1.17, .82, .11))\n    for s in (-1, 1):\n        for t in (-1, 1):\n            notch = slab(.65, .46, 1.15, .26, .18).translate((s*2.99, t*.70, 0))\n            cap = cap.cut(notch)\n            yield \"cover\", slab(.10, .66, .52, .74, .04).translate((s*2.975, t*1.39, 0)).val()\n        path = [(2.9, .32), (3.23, .32), (3.46, 0), (4, 0),\n                (4, .2), (3.56, .2), (3.33, .52), (2.9, .52)]\n        leg = cq.Workplane(\"XZ\", origin=(0, .3, 0)).polyline([(s*x, z) for x, z in path])\n        yield \"termination\", leg.close().extrude(.6).val()\n    yield \"cover\", cap.val()\n    yield \"button\", slab(2.65, 1.3, 1.22, 1.28, .10).edges(\">Z\").fillet(.06).val()\n",
+    "generator_sha256": "79dd2d78c94f96e738440b8b0f36ac177bb9d33344d7c24a95e8c67f805814aa",
+    "adapter_sha256": "8178e1dc1190539c37ff06b02b193e32c67c334d326cf125e360f087a6c4bc99"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b2387d8c30f84f84cda6c3c8d4f66a0e78c41d5879d0a65f11febbe3404b5d2e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.8,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "button": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.8,
+            0.76,
+            0.6
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.52
+      },
+      "cover": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.54,
+            0.53,
+            0.51
+          ]
+        },
+        "roughness": 0.33,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 8.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "cover",
+      "termination",
+      "button"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f4e028518cacf6a7972eb5f9ced06ad315f8648c7b99695c21060d03334d4eb8",
+      "bytes": 173242
+    },
+    "preview.webp": {
+      "sha256": "277117c05a72ebab49a5c379c5894248171ba6fd3c879e7895bd7dac5a1ce36c",
+      "bytes": 5030
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_sensor_humidity_temperature_lcc_8_sensirion_sht15",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "sensirion_sht15",
+    "represented_manufacturer": "Sensirion",
+    "represented_mpn": "SHT15",
+    "model": {
+      "relative_path": "kicad_agents/display_model_sensirion_sht15.py",
+      "sha256": "42152927481208e77af101fde724efc9225611a6d5556fbea8d9187538f3c6a3",
+      "source_url": "https://cdn.sparkfun.com/datasheets/Sensors/Pressure/Sensirion_Humidity_SHT1x_Datasheet_V5.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.93,
+        7.47,
+        2.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "pcb",
+        "cap",
+        "vent",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "15",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_lcc_8_sensirion_sht15/datsheet.pdf",
+        "sha256": "30d35d70b0c227fb9cb0dc03380c1f285f2fbccef2414f58e0622563bc14cfc2",
+        "document": "Sensirion SHT1x v5 Dec 2011. Package Fig. 1, grade p. 2, land pattern Fig. 7, pin table p. 5, traceability p. 9. SparkFun SEN-13683 U1 photograph confirms 15. Obsolete per DigiKey.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_ic_sensor_humidity_temperature_lcc_8_sensirion_sht15/working.yaml",
+        "rule": "Exact SEN-13683 photo shows 15 on lower epoxy. Omit variable three-character trace code above, see section 6.2. Fig. 1 uses SHT11 only as example."
+      },
+      "appearance_status": "Exact SEN-13683 photo shows 15 on lower epoxy. Omit variable three-character trace code above, see section 6.2. Fig. 1 uses SHT11 only as example.",
+      "maximum_width_mm": 1.29,
+      "maximum_height_mm": 0.98,
+      "physical_aspect": true,
+      "offset_y_mm": -1.34
+    },
+    "appearance_status": "Fig. 1, Fig. 6 and SparkFun photo. Aperture, castellations, exposed FR4 and rounded glob top. Edge plating thickness, fillets, colour and glob shape illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "pcb",
+      "cap",
+      "vent",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "9b8c917574a30650d1502b1cf27fec8c0a01ee697a43535f233203524f6f86ff",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "51e9ee19412684301d19917bb3586c3784aed98644257121b48c2f1dc2e0a83f",
+  "model": {
+    "relative_path": "kicad_agents/display_model_sensirion_sht15.py",
+    "sha256": "42152927481208e77af101fde724efc9225611a6d5556fbea8d9187538f3c6a3",
+    "actual_bounds_mm": [
+      4.93,
+      7.47,
+      2.5
+    ],
+    "source_face_colours": {
+      "termination": 8,
+      "pcb": 1,
+      "vent": 1,
+      "coating": 1,
+      "cap": 1
+    },
+    "triangle_count": 29708,
+    "source_header": "\"\"\"SHT15, v5 Fig. 1. Four SMD positions per side below two extra NC notches.\"\"\"\nPART = \"electronic_ic_sensor_humidity_temperature_lcc_8_sensirion_sht15\"\nPACKAGE = \"sensirion_sht15\"\nPAGE = 1\nBOUNDS = [4.93, 7.47, 2.50]\nMARKING = dict(policy=\"verified_literal\", text=\"15\", maximum_width_mm=1.29,\n               maximum_height_mm=.98, physical_aspect=True, offset_y_mm=-1.34)\nINK = (\"plastic\", [.78, .74, .66], .48)\nMATERIALS = {\"coating\": (\"plastic\", [.022, .020, .022], .51),\n             \"pcb\": (\"plastic\", [.225, .145, .071], .47),\n             \"cap\": (\"plastic\", [.028, .03, .038], .33),\n             \"vent\": (\"plastic\", [.004, .003, .004], .62),\n             \"termination\": (\"metal\", [.94, .59, .21], .26)}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    pcb = box(0, 0, .025, 4.93, 7.47, .75)\n    for sign in (-1, 1):\n        x = sign*2.465\n        for n in range(5):\n            y = 3.175 - n*1.27\n            notch = cq.Workplane(\"XY\", origin=(x, y, -.01)).circle(.268).extrude(.83)\n            if n == 0:\n                pcb = pcb.cut(notch)\n                continue\n            edge = box(x-sign*.535, y, 0, 1.07, .8, .025)\n            edge = edge.union(box(x-sign*.29, y, .775, .58, .8, .025))\n            ring = cq.Workplane(\"XY\", origin=(x, y, 0)).circle(.30).extrude(.8)\n            ring = ring.intersect(box(x-sign*.2, y, 0, .4, .8, .8))\n            pcb = pcb.cut(ring)\n            yield \"termination\", edge.union(ring).cut(notch).val()\n    yield \"pcb\", pcb.val()\n    cap = box(0, .70, .775, 3.3, 4.17, 1.725).edges(\"|Z\").fillet(.14).edges(\">Z\").fillet(.12)\n    opening = box(0, 1.89, .78, 2., .6, 1.84).edges(\"|Z\").fillet(.12)\n    yield \"vent\", box(0, 1.89, .78, 2., .6, .11).edges(\"|Z\").fillet(.12).val()\n    resin = cq.Workplane(\"XY\", origin=(0, -1.32, .775)).circle(1.57).extrude(1.59)\n    resin = resin.edges(\">Z\").fillet(.76)\n    yield \"coating\", resin.val()\n    yield \"cap\", cap.cut(opening).cut(resin).val()\n",
+    "generator_sha256": "42152927481208e77af101fde724efc9225611a6d5556fbea8d9187538f3c6a3",
+    "adapter_sha256": "ce12268ca9ab293f34ccbf2de8f251a0b490b8f1d87147bce3e876abfc8cbfa8"
+  },
+  "marking": {
+    "text": "15",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "30d35d70b0c227fb9cb0dc03380c1f285f2fbccef2414f58e0622563bc14cfc2"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.64,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.022,
+              0.02,
+              0.022
+            ]
+          },
+          "alpha": 0.51,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.78,
+              0.74,
+              0.66
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      },
+      "pcb": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.225,
+            0.145,
+            0.071
+          ]
+        },
+        "alpha": 0.47,
+        "int_ior": 1.52
+      },
+      "cap": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.028,
+            0.03,
+            0.038
+          ]
+        },
+        "alpha": 0.33,
+        "int_ior": 1.52
+      },
+      "vent": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.004,
+            0.003,
+            0.004
+          ]
+        },
+        "alpha": 0.62,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 7.47,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "pcb",
+      "vent",
+      "coating",
+      "cap"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "426bd7e019aad485ceba546a05d04d731ea84b1f98bc8cb1cbfd826fb247fe71",
+      "bytes": 253282
+    },
+    "preview.webp": {
+      "sha256": "b74432b0801f22f2031c5220282e35232dd83e7b80bdb4a2bed6cfa6bb2c8c56",
+      "bytes": 7526
+    }
+  }
+}

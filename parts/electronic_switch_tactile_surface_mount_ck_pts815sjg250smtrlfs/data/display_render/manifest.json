@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_switch_tactile_surface_mount_ck_pts815sjg250smtrlfs",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "switch",
+    "package": "ck_pts815sjg250",
+    "represented_manufacturer": "C&K",
+    "represented_mpn": "PTS815SJG250SMTRLFS",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ck_pts815sjg250.py",
+      "sha256": "cf6f21da10341600c5ef77e4a9f151446df454bf67ca812594d58c4df2d0c0b5",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/b2c60d6a6e528bf6c57265b551e2d8bc.pdf?productCode=C411883",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4.6,
+        3.2,
+        2.5
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "lid"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_switch_tactile_surface_mount_ck_pts815sjg250smtrlfs/datsheet.pdf",
+        "sha256": "3e777e97af6af6d1bbdd0c3463a2c8d77d3a599cf928cba8c8781f48239bbe9e",
+        "document": "C&K PTS 815 series 1 Feb 2019 via LCSC C411883. Page 1 order, colour and force. Page 2 top view, circuit and lands. Both faces saved in queue/601_1100/evidence/638/.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_switch_tactile_surface_mount_ck_pts815sjg250smtrlfs/working.yaml",
+        "rule": "No fixed legend seen on either face of C411883 or on the manufacturer drawing. Show an unlettered dark button."
+      },
+      "appearance_status": "No fixed legend seen on either face of C411883 or on the manufacturer drawing. Show an unlettered dark button."
+    },
+    "appearance_status": "Drawing p. 2, metal lid, cream posts, black oblong button and wrapped J leads per LCSC views. Lid, underside relief, post contours and bends illustrative.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "lid"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "5903e861e68d9265ce324e3e5a6def3cbd70f06c40e58c2dcfbfb410d2ab1d5d",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "e21616f818c88f210844a2f0736f249d69bbaa25ef1e8eb9405cba4637b2261e",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ck_pts815sjg250.py",
+    "sha256": "cf6f21da10341600c5ef77e4a9f151446df454bf67ca812594d58c4df2d0c0b5",
+    "actual_bounds_mm": [
+      4.6,
+      3.2,
+      2.5
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "ceramic": 5,
+      "termination": 4,
+      "lid": 1
+    },
+    "triangle_count": 52672,
+    "source_header": "\"\"\"C&K PTS 815 SJG. Top view, common row 1 at +Y. Dimensions in mm.\"\"\"\nPART = \"electronic_switch_tactile_surface_mount_ck_pts815sjg250smtrlfs\"\nPACKAGE = \"ck_pts815sjg250\"\nPAGE = 2\nBOUNDS = [4.6, 3.2, 2.5]\nMATERIALS = {\n    \"ceramic\": (\"plastic\", [.74, .63, .46], .45),\n    \"coating\": (\"plastic\", [.028, .027, .035], .42),\n    \"termination\": (\"metal\", [.70, .69, .65], .28),\n    \"lid\": (\"metal\", [.45, .46, .48], .36),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def slab(w, d, z, h, radius):\n        return (cq.Workplane(\"XY\", origin=(0, 0, z)).box(w, d, h, centered=(True, True, False))\n                .edges(\"|Z\").fillet(radius))\n\n    body = slab(4.2, 3.2, .13, 1.42, .14)\n    cover = slab(4.16, 3.16, 1.55, .14, .14)\n    cover = cover.cut(slab(3.24, 2.46, 1.51, .24, 1.22))\n    button = slab(3., 2.2, 1.55, .95, 1.09).edges(\">Z\").fillet(.065)\n    yield \"coating\", button.val()\n    for sx in (-1, 1):\n        for sy in (-1, 1):\n            # Staked plastic retaining pads in the four corners of the lid.\n            pos = (sx*1.67, sy*1.19, 0)\n            cover = cover.cut(slab(.88, .88, 1.51, .24, .4).translate(pos))\n            post = slab(.82, .82, 1.55, .40, .37).edges(\">Z\").fillet(.055)\n            yield \"ceramic\", post.translate(pos).val()\n            profile = [(sx*x, z) for x, z in [(1.56, 0), (2.21, 0), (2.30, .09),\n                       (2.30, .58), (2.1, .58), (2.1, .13), (1.56, .13)]]\n            leg = (cq.Workplane(\"XZ\", origin=(0, sy*1.075+.275, 0))\n                   .polyline(profile).close().extrude(.55).edges(\"|Y\").fillet(.035))\n            yield \"termination\", leg.val()\n    for x, r in ((-1.25, .16), (0, .36), (1.25, .16)):\n        body = body.cut(cq.Workplane(\"XY\").center(x, 0).circle(r).extrude(.25))\n    yield \"ceramic\", body.val()\n    yield \"lid\", cover.val()\n",
+    "generator_sha256": "cf6f21da10341600c5ef77e4a9f151446df454bf67ca812594d58c4df2d0c0b5",
+    "adapter_sha256": "e8653f5fe0458df160d4b5a206e89817abf71a6272d5451d8b7fff9ae7a29c2e"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "3e777e97af6af6d1bbdd0c3463a2c8d77d3a599cf928cba8c8781f48239bbe9e"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.81,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "lid": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.45,
+            0.46,
+            0.48
+          ]
+        },
+        "roughness": 0.36,
+        "metallic": 1.0
+      }
+    },
+    "normalized_unit_mm": 4.6,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "ceramic",
+      "termination",
+      "lid"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "c8133de6f55dc73a14978efd86e9d8edcdc97e25ad442c18f2836ccf1a032546",
+      "bytes": 213788
+    },
+    "preview.webp": {
+      "sha256": "96b4dded5b640fbe144229b21cc16377c54e0c38c3596753da645901dd142eb0",
+      "bytes": 5970
+    }
+  }
+}
