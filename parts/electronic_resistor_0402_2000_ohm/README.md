@@ -7,7 +7,6 @@ Find this part by its short code **`3MW75R`** or the three words **frog lab exch
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2000 Ohm 0402 studio render](data/display_render/render.png) |

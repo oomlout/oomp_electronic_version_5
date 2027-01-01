@@ -7,7 +7,6 @@ Find this part by its short code **`4KUFCW`** or the three words **inspire succe
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 270000 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 270000 Ohm 0201 studio render](data/display_render/render.png) |

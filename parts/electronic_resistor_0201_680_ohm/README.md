@@ -7,7 +7,6 @@ Find this part by its short code **`25LECJ`** or the three words **damp uncover 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 680 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 680 Ohm 0201 studio render](data/display_render/render.png) |

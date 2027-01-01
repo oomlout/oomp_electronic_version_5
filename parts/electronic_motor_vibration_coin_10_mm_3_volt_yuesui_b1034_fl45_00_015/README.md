@@ -61,7 +61,9 @@ Find this part by its short code **`52ZITS`** or the three words **liquid click 
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 

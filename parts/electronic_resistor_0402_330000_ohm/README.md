@@ -7,7 +7,6 @@ Find this part by its short code **`6LZYHY`** or the three words **practice kid 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 330000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 330000 Ohm 0402 studio render](data/display_render/render.png) |

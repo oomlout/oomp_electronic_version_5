@@ -7,7 +7,6 @@ Find this part by its short code **`8BTIRJ`** or the three words **step muscle s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1.8e+06 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1.8e+06 Ohm 0402 studio render](data/display_render/render.png) |

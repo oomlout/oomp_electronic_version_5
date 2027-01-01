@@ -7,7 +7,6 @@ Find this part by its short code **`3ZGF3C`** or the three words **great alone t
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 20000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 20000 Ohm 0402 studio render](data/display_render/render.png) |

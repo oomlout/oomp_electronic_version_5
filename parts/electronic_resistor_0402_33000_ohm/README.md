@@ -7,7 +7,6 @@ Find this part by its short code **`8WDN3V`** or the three words **tomato positi
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 33000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 33000 Ohm 0402 studio render](data/display_render/render.png) |

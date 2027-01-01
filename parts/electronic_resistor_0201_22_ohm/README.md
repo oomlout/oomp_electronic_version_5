@@ -7,7 +7,6 @@ Find this part by its short code **`4RH0SW`** or the three words **key number be
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 22 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 22 Ohm 0201 studio render](data/display_render/render.png) |

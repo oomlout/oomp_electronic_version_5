@@ -7,7 +7,6 @@ Find this part by its short code **`16XULM`** or the three words **burden moment
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1500 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1500 Ohm 0402 studio render](data/display_render/render.png) |

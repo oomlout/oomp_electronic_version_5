@@ -7,7 +7,6 @@ Find this part by its short code **`9PB8EH`** or the three words **weather ill s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 180000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 180000 Ohm 0402 studio render](data/display_render/render.png) |

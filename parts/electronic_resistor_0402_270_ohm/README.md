@@ -7,7 +7,6 @@ Find this part by its short code **`76RAXM`** or the three words **return remind
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 270 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 270 Ohm 0402 studio render](data/display_render/render.png) |

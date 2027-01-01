@@ -7,7 +7,6 @@ Find this part by its short code **`7DY9SM`** or the three words **run puppy any
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 100000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 100000 Ohm 0402 studio render](data/display_render/render.png) |

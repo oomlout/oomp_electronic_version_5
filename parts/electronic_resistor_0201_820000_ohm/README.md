@@ -7,7 +7,6 @@ Find this part by its short code **`KS38FR`** or the three words **attract fluid
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 820000 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 820000 Ohm 0201 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`4KCCHP`** or the three words **insane winter
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 22000 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 22000 Ohm 0402 studio render](data/display_render/render.png) |

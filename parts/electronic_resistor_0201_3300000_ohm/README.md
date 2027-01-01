@@ -7,7 +7,6 @@ Find this part by its short code **`VX14YG`** or the three words **birth sick be
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3.3e+06 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3.3e+06 Ohm 0201 studio render](data/display_render/render.png) |

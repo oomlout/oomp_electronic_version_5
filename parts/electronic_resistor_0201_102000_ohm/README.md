@@ -7,7 +7,6 @@ Find this part by its short code **`16YE0N`** or the three words **burden pill b
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 102000 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 102000 Ohm 0201 studio render](data/display_render/render.png) |

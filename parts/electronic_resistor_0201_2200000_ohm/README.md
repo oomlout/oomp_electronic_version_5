@@ -7,7 +7,6 @@ Find this part by its short code **`313TYZ`** or the three words **ethics gown l
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2.2e+06 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2.2e+06 Ohm 0201 studio render](data/display_render/render.png) |

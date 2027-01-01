@@ -7,7 +7,6 @@ Find this part by its short code **`8L6ICE`** or the three words **swing ticket 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 5.6e+06 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 5.6e+06 Ohm 0201 studio render](data/display_render/render.png) |

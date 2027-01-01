@@ -7,7 +7,6 @@ Find this part by its short code **`7O25HF`** or the three words **setup dish ev
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 56 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 56 Ohm 0201 studio render](data/display_render/render.png) |

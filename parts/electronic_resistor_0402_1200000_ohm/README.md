@@ -7,7 +7,6 @@ Find this part by its short code **`2U2KYI`** or the three words **emerge fee ri
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1.2e+06 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1.2e+06 Ohm 0402 studio render](data/display_render/render.png) |

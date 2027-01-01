@@ -7,7 +7,6 @@ Find this part by its short code **`4S2KAD`** or the three words **kidney zone m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2000 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2000 Ohm 0201 studio render](data/display_render/render.png) |

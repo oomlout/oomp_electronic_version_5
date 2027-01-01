@@ -7,7 +7,6 @@ Find this part by its short code **`R4ZDDZ`** or the three words **battle more h
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3.9e+06 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3.9e+06 Ohm 0402 studio render](data/display_render/render.png) |

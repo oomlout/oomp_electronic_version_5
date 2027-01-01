@@ -7,7 +7,6 @@ Find this part by its short code **`7LMU7C`** or the three words **security humb
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 7.5e+06 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 7.5e+06 Ohm 0201 studio render](data/display_render/render.png) |

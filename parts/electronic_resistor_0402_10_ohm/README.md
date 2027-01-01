@@ -7,7 +7,6 @@ Find this part by its short code **`3W8LNJ`** or the three words **glow reform s
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 10 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 10 Ohm 0402 studio render](data/display_render/render.png) |

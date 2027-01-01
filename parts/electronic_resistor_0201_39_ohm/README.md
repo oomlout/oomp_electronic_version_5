@@ -7,7 +7,6 @@ Find this part by its short code **`3MHJZF`** or the three words **friend cliff 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 39 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 39 Ohm 0201 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`8AHQTY`** or the three words **stand actor d
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 133000 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 133000 Ohm 0201 studio render](data/display_render/render.png) |

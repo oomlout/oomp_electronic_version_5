@@ -7,7 +7,6 @@ Find this part by its short code **`9M1FYY`** or the three words **wagon solar m
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 20000 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 20000 Ohm 0201 studio render](data/display_render/render.png) |

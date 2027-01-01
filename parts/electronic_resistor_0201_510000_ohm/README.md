@@ -7,7 +7,6 @@ Find this part by its short code **`6D57EV`** or the three words **permit art re
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 510000 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 510000 Ohm 0201 studio render](data/display_render/render.png) |

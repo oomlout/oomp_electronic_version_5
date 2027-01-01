@@ -7,7 +7,6 @@ Find this part by its short code **`4XQZ5C`** or the three words **leader final 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1e+07 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1e+07 Ohm 0402 studio render](data/display_render/render.png) |

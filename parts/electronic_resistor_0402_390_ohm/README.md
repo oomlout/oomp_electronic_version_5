@@ -7,7 +7,6 @@ Find this part by its short code **`64K9PG`** or the three words **other coconut
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 390 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 390 Ohm 0402 studio render](data/display_render/render.png) |

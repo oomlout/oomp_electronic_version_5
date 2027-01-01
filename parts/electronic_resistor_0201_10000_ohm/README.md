@@ -7,7 +7,6 @@ Find this part by its short code **`2THI1X`** or the three words **else yard gre
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 10000 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 10000 Ohm 0201 studio render](data/display_render/render.png) |

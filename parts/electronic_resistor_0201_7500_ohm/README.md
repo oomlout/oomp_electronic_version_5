@@ -7,7 +7,6 @@ Find this part by its short code **`2YI98N`** or the three words **envelope numb
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 7500 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 7500 Ohm 0201 studio render](data/display_render/render.png) |

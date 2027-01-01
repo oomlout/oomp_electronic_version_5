@@ -7,7 +7,6 @@ Find this part by its short code **`4GQRMZ`** or the three words **include lab p
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 120 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 120 Ohm 0402 studio render](data/display_render/render.png) |

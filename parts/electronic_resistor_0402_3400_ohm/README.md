@@ -7,7 +7,6 @@ Find this part by its short code **`8K833L`** or the three words **swarm hunt ta
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3400 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3400 Ohm 0402 studio render](data/display_render/render.png) |

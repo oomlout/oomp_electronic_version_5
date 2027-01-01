@@ -7,7 +7,6 @@ Find this part by its short code **`2ZIDZN`** or the three words **erode exchang
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 15000 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 15000 Ohm 0201 studio render](data/display_render/render.png) |

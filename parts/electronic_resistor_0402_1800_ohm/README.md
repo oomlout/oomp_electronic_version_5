@@ -7,7 +7,6 @@ Find this part by its short code **`42PX0N`** or the three words **half oval aro
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1800 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1800 Ohm 0402 studio render](data/display_render/render.png) |

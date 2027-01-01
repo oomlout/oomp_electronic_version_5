@@ -7,7 +7,6 @@ Find this part by its short code **`6MLPWU`** or the three words **prefer two af
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 18 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 18 Ohm 0402 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`6DTPFA`** or the three words **phone unfair 
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3900 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3900 Ohm 0402 studio render](data/display_render/render.png) |

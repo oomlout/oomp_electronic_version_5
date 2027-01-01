@@ -7,7 +7,6 @@ Find this part by its short code **`2YK5DG`** or the three words **envelope toma
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 200 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 200 Ohm 0402 studio render](data/display_render/render.png) |

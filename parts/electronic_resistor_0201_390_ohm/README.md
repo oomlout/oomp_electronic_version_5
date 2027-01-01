@@ -7,7 +7,6 @@ Find this part by its short code **`9IX8YI`** or the three words **vintage atten
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 390 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 390 Ohm 0201 studio render](data/display_render/render.png) |

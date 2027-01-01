@@ -7,7 +7,6 @@ Find this part by its short code **`5PT9CI`** or the three words **myth climb an
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3.3e+06 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3.3e+06 Ohm 0402 studio render](data/display_render/render.png) |

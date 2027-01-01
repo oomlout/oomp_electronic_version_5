@@ -7,7 +7,6 @@ Find this part by its short code **`2E7ICN`** or the three words **diary wire ad
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 3900 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 3900 Ohm 0201 studio render](data/display_render/render.png) |

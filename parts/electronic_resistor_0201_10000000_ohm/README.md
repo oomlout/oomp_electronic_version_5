@@ -7,7 +7,6 @@ Find this part by its short code **`96N35L`** or the three words **twin brand fo
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 1e+07 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 1e+07 Ohm 0201 studio render](data/display_render/render.png) |

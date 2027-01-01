@@ -7,7 +7,6 @@ Find this part by its short code **`1V0G0W`** or the three words **cook pool dec
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 12 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 12 Ohm 0201 studio render](data/display_render/render.png) |

@@ -7,7 +7,6 @@ Find this part by its short code **`4F1K6W`** or the three words **illness snake
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2.2e+06 Ohm 0402 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2.2e+06 Ohm 0402 studio render](data/display_render/render.png) |

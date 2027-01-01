@@ -7,7 +7,6 @@ Find this part by its short code **`4Y6FCE`** or the three words **learn sign ad
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 2.7e+06 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 2.7e+06 Ohm 0201 studio render](data/display_render/render.png) |

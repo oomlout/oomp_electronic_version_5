@@ -7,7 +7,6 @@ Find this part by its short code **`2XL9CN`** or the three words **enroll galler
 
 
 
-
 | Millimetre mat | Studio close-up |
 | :---: | :---: |
 | ![Resistor 270 Ohm 0201 on the millimetre mat](data/display_render/mat.png) | ![Resistor 270 Ohm 0201 studio render](data/display_render/render.png) |
