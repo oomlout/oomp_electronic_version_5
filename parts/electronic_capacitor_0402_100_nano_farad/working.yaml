@@ -183,6 +183,45 @@ oomlout_ai_roboclick_1:
   description: Render the reviewed package on the millimetre mat.
   file_test: ''
   retries_until_complete: 0
+oomlout_ai_roboclick_10:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_11:
+  actions:
+  - command: run_python
+    description: Inventory published files for the web manifest and the part README
+      file table.
+    file_output: web.yaml
+    file_python: kicad_agents/web_manifest_action.py
+    manifest_config: config_web_manifest.yaml
+    timeout: '600'
+  always_run_on_regeneration: true
+  description: Regenerate the deterministic web.yaml after every other part action.
+  file_test: ''
+  retries_until_complete: 0
 oomlout_ai_roboclick_2:
   actions:
   - command: run_python
@@ -196,6 +235,15 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    file_output: data/display_render/pinout.png
+    file_python: kicad_agents/pinout_render_action.py
+    timeout: '2400'
+  description: Render the marked package with pin names and a scale reference.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: file_copy
     delete_before_copy: true
     exit_on_missing: true
@@ -204,7 +252,7 @@ oomlout_ai_roboclick_3:
   description: Copy part-specific source files into the working data directory.
   file_test: data/datasheet.pdf
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -276,25 +324,11 @@ oomlout_ai_roboclick_4:
     maximum_dimension: 300
     regenerate_pngs: false
     resample: lanczos
-  - allow_upscale: false
-    command: image_resize
-    file_destination: data/working_svg_dimensioned_300.png
-    file_source: data/working_svg_dimensioned.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
-  - allow_upscale: false
-    command: image_resize
-    file_destination: data/working_svg_dimensioned_titles_300.png
-    file_source: data/working_svg_dimensioned_titles.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
   description: Build component diagrams and proportional 300-pixel README previews
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Render this part's KiCad symbol and footprints to SVG and PNG, and
@@ -308,7 +342,27 @@ oomlout_ai_roboclick_5:
     sheet.
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_8:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_9:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -456,6 +510,15 @@ oomlout_ai_roboclick_6:
         retries_until_complete: 0
       oomlout_ai_roboclick_3:
         actions:
+        - command: run_python
+          file_output: data/display_render/pinout.png
+          file_python: kicad_agents/pinout_render_action.py
+          timeout: '2400'
+        description: Render the marked package with pin names and a scale reference.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
         - command: file_copy
           delete_before_copy: true
           exit_on_missing: true
@@ -464,7 +527,7 @@ oomlout_ai_roboclick_6:
         description: Copy part-specific source files into the working data directory.
         file_test: data/datasheet.pdf
         retries_until_complete: 0
-      oomlout_ai_roboclick_4:
+      oomlout_ai_roboclick_5:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -537,25 +600,11 @@ oomlout_ai_roboclick_6:
           maximum_dimension: 300
           regenerate_pngs: false
           resample: lanczos
-        - allow_upscale: false
-          command: image_resize
-          file_destination: data/working_svg_dimensioned_300.png
-          file_source: data/working_svg_dimensioned.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
-        - allow_upscale: false
-          command: image_resize
-          file_destination: data/working_svg_dimensioned_titles_300.png
-          file_source: data/working_svg_dimensioned_titles.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
         description: Build component diagrams and proportional 300-pixel README previews
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
-      oomlout_ai_roboclick_5:
+      oomlout_ai_roboclick_6:
         actions:
         - command: run_python
           description: Render this part's KiCad symbol and footprints to SVG and PNG,
@@ -567,6 +616,26 @@ oomlout_ai_roboclick_6:
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_7:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_8:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       package_name_manufacturer: 0402 (1005 metric), 0.55 mm max thickness
@@ -625,14 +694,9 @@ oomlout_ai_roboclick_6:
           preview: data/working_svg_square_schematic_300.png
           svg: data/working_svg_square_schematic.svg
           title: Square schematic
-        - png: data/working_svg_dimensioned.png
-          preview: data/working_svg_dimensioned_300.png
-          svg: data/working_svg_dimensioned.svg
-          title: Dimensions
-        - png: data/working_svg_dimensioned_titles.png
-          preview: data/working_svg_dimensioned_titles_300.png
-          svg: data/working_svg_dimensioned_titles.svg
-          title: Dimensions with labels
+        dimension_gap: CL05B104KO5NNNC conflicting height. Check nominal 0.50 vs upper
+          limit
+        dimension_route: withheld
         file_previews:
         - preview: data/working_svg_square_pins_300.png
           title: Pinout drawing
@@ -652,10 +716,6 @@ oomlout_ai_roboclick_6:
           title: Square summary
         - preview: data/working_svg_square_schematic_300.png
           title: Square schematic
-        - preview: data/working_svg_dimensioned_300.png
-          title: Dimensions
-        - preview: data/working_svg_dimensioned_titles_300.png
-          title: Dimensions with labels
         has_datasheet: true
         identifiers:
         - title: Manufacturer part number
@@ -694,14 +754,12 @@ oomlout_ai_roboclick_6:
           value: Capacitor
         - title: Package / style
           value: '0402'
-        - title: Nominal size
-          value: 1.0 × 0.5 mm
         - title: Documented pins
           value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_nano_farad
         summary: Capacitor 100 nF 0402 is an OOMP electronic capacitor definition.
-          It uses the 0402 package or form factor. Its nominal drawing size is 1.0
-          × 0.5 mm. The definition includes 2 documented pins.
+          It uses the 0402 package or form factor. The definition includes 2 documented
+          pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -902,49 +960,16 @@ oomlout_ai_roboclick_6:
       url_chat: ''
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
-  file_test: ''
-  retries_until_complete: 0
-oomlout_ai_roboclick_7:
-  actions:
-  - command: run_python
-    description: Read current component details and prepare drawer labels; remove
-      stale label PDFs
-    file_output: data/label_drawer.yaml
-    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
-    timeout: '120'
-  - command: text_jinja_template
-    convert_to_pdf: false
-    convert_to_png: false
-    description: Drawer label 3x2
-    dict_data_yaml_files:
-      label_drawer: data/label_drawer.yaml
-    file_output: label_drawer_3x2.svg
-    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
-  - command: text_jinja_template
-    convert_to_pdf: false
-    convert_to_png: false
-    description: Drawer label 1_5x1
-    dict_data_yaml_files:
-      label_drawer: data/label_drawer.yaml
-    file_output: label_drawer_1_5x1.svg
-    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
-  always_run_on_regeneration: true
-  file_test: ''
-oomlout_ai_roboclick_8:
-  actions:
-  - command: run_python
-    description: Inventory published files for the web manifest and the part README
-      file table.
-    file_output: web.yaml
-    file_python: kicad_agents/web_manifest_action.py
-    manifest_config: config_web_manifest.yaml
-    timeout: '600'
-  always_run_on_regeneration: true
-  description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
 oomp_key: oomp_electronic_capacitor_0402_100_nano_farad
@@ -1004,14 +1029,8 @@ part_page:
     preview: data/working_svg_square_schematic_300.png
     svg: data/working_svg_square_schematic.svg
     title: Square schematic
-  - png: data/working_svg_dimensioned.png
-    preview: data/working_svg_dimensioned_300.png
-    svg: data/working_svg_dimensioned.svg
-    title: Dimensions
-  - png: data/working_svg_dimensioned_titles.png
-    preview: data/working_svg_dimensioned_titles_300.png
-    svg: data/working_svg_dimensioned_titles.svg
-    title: Dimensions with labels
+  dimension_gap: CL05B104KO5NNNC conflicting height. Check nominal 0.50 vs upper limit
+  dimension_route: withheld
   file_previews:
   - preview: data/working_svg_square_pins_300.png
     title: Pinout drawing
@@ -1031,10 +1050,6 @@ part_page:
     title: Square summary
   - preview: data/working_svg_square_schematic_300.png
     title: Square schematic
-  - preview: data/working_svg_dimensioned_300.png
-    title: Dimensions
-  - preview: data/working_svg_dimensioned_titles_300.png
-    title: Dimensions with labels
   has_datasheet: true
   identifiers:
   - title: Manufacturer part number
@@ -1073,14 +1088,11 @@ part_page:
     value: Capacitor
   - title: Package / style
     value: '0402'
-  - title: Nominal size
-    value: 1.0 × 0.5 mm
   - title: Documented pins
     value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_nano_farad
   summary: Capacitor 100 nF 0402 is an OOMP electronic capacitor definition. It uses
-    the 0402 package or form factor. Its nominal drawing size is 1.0 × 0.5 mm. The
-    definition includes 2 documented pins.
+    the 0402 package or form factor. The definition includes 2 documented pins.
   taxonomy:
   - level: 1
     value: electronic
