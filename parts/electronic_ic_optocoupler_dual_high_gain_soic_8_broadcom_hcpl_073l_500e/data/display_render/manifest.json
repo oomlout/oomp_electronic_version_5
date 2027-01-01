@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "hcpl_073l_so8",
+    "represented_manufacturer": "Broadcom",
+    "represented_mpn": "HCPL-073L-500E",
+    "model": {
+      "relative_path": "kicad_agents/display_model_hcpl_073l.py",
+      "sha256": "1afb43fe9d30e71de85fba144ed16c2fbb292f1028728d35f0c879bcadb95fc3",
+      "source_url": "https://www.mouser.com/datasheet/2/678/av02-1054en-1828007.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5.994,
+        5.08,
+        3.378
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e/datsheet.pdf",
+        "sha256": "99c17c760d84e9d4b53187cd1edf055cf2073f89bbac8b451853f500d35d0861",
+        "document": "Broadcom product page and Avago AV02-1054EN April 2008 via Mouser. Ordering p. 2, dual schematic p. 3, SO-8 p. 4, ratings pp. 7-8.",
+        "page": 4,
+        "source_record": "config/zcode_part_details/electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e/working.yaml",
+        "rule": "P. 4 SO-8 calls for last three digits and date. Exact treatment of L suffix unclear. Dimple only pending photograph. Exclude option V, date and diagram placeholders."
+      },
+      "appearance_status": "P. 4 SO-8 calls for last three digits and date. Exact treatment of L suffix unclear. Dimple only pending photograph. Exclude option V, date and diagram placeholders."
+    },
+    "appearance_status": "Tall SO-8 p. 4. Custom mould taper, chamfer, recess and gull wings. Colour and bend radii approximate. Missing legend is provisional.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "00b5f7e5c4efcc0e291ddbdc886c937af49b1f025fee226e975d106c8f1d1b2e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "30d6a604e1ffa938d2ab2a970d374f7b50553f026857ab49e0a09897453df039",
+  "model": {
+    "relative_path": "kicad_agents/display_model_hcpl_073l.py",
+    "sha256": "1afb43fe9d30e71de85fba144ed16c2fbb292f1028728d35f0c879bcadb95fc3",
+    "actual_bounds_mm": [
+      5.994,
+      5.08,
+      3.378
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 8
+    },
+    "triangle_count": 19042,
+    "source_header": "\"\"\"Avago AV02-1054EN p. 4. Tall, narrow SO-8. Pin one at negative X, positive Y.\"\"\"\nPART = \"electronic_ic_optocoupler_dual_high_gain_soic_8_broadcom_hcpl_073l_500e\"\nPACKAGE = \"hcpl_073l_so8\"\nPAGE = 4\nBOUNDS = [5.994, 5.080, 3.378]\nMATERIALS = {\"coating\": (\"plastic\", [.018, .017, .019], .40),\n             \"termination\": (\"metal\", [.71, .69, .64], .30)}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = (cq.Workplane(\"XY\", origin=(0, 0, .203)).rect(3.60, 4.75)\n            .workplane(offset=1.32).rect(3.937, 5.08)\n            .workplane(offset=.228).rect(3.937, 5.08)\n            .workplane(offset=1.627).rect(3.53, 4.68).loft(ruled=True))\n    bevel = (cq.Workplane(\"XZ\", origin=(0, 3, 0))\n             .polyline([(-2, 2.711), (-2, 3.5), (-1.211, 3.5)]).close().extrude(6))\n    dimple = cq.Workplane(\"XY\", origin=(-.92, 1.52, 3.26)).circle(.46).extrude(.2)\n    yield \"coating\", body.cut(bevel).cut(dimple).edges('%Circle').fillet(.025).val()\n    profile = [(1.92, 1.752), (2.39, 1.752), (2.65, .228), (2.997, .228),\n               (2.997, 0), (2.46, 0), (2.20, 1.524), (1.92, 1.524)]\n    for y in (1.905, .635, -.635, -1.905):\n        for side in (-1, 1):\n            outline = [(side*x, z) for x, z in profile]\n            foot = cq.Workplane(\"XZ\", origin=(0, y+.203, 0)).polyline(outline).close().extrude(.406)\n            yield \"termination\", foot.edges(\"|Y\").fillet(.085).val()\n",
+    "generator_sha256": "1afb43fe9d30e71de85fba144ed16c2fbb292f1028728d35f0c879bcadb95fc3",
+    "adapter_sha256": "7fab4e9bd4fcd508f0b91343671d6b5f0bc057ef41e9464b7ec836975953ab54"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "99c17c760d84e9d4b53187cd1edf055cf2073f89bbac8b451853f500d35d0861"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.55,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 5.994,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "7b438834c629f0f45c4ca891927a073a2d9a48f9983a0a1652bff162e17ac3f5",
+      "bytes": 214989
+    },
+    "preview.webp": {
+      "sha256": "8f0d95469b150467bbd14b568ab393fad676a69cca0b2c44a7af2ebb1f0b3cf3",
+      "bytes": 5578
+    }
+  }
+}

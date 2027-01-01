@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_microcontroller_arm_cortex_m4f_qfn_48_ep_nordic_semiconductor_nrf52832_qfaa_r",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "nrf52832_qfaa_r",
+    "represented_manufacturer": "Nordic Semiconductor",
+    "represented_mpn": "NRF52832-QFAA-R",
+    "model": {
+      "relative_path": "kicad_agents/display_model_nrf52832_qfaa_r.py",
+      "sha256": "a1a4a9964d499b825a6aea647965ede48af12cd0193e61820814a668b612b04d",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/1aa6d7c89b6eb7e9c334420a8d103737.pdf?productCode=C77540",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        6.0,
+        6.0,
+        0.85
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "N52832\nQFAA",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_microcontroller_arm_cortex_m4f_qfn_48_ep_nordic_semiconductor_nrf52832_qfaa_r/datsheet.pdf",
+        "sha256": "d58d2aaba50f64a7c9da46c62a1898c12f27a8ee1ce2ac4d6f8751b86a2051f2",
+        "document": "Nordic nRF52832 PS v1.4 pp. 1, 13\u201315, 23, 540, 542\u2013545. SparkFun 13990 specifies 512 kB flash and 64 kB RAM, confirming AA. LCSC C77540 for reel choice.",
+        "page": 542,
+        "source_record": "config/zcode_part_details/electronic_ic_microcontroller_arm_cortex_m4f_qfn_48_ep_nordic_semiconductor_nrf52832_qfaa_r/working.yaml",
+        "rule": "N52832 above QFAA with dot upper left per C77540 and figs. 165, 168. Omit hardware and production suffix, year, week and lot."
+      },
+      "appearance_status": "N52832 above QFAA with dot upper left per C77540 and figs. 165, 168. Omit hardware and production suffix, year, week and lot.",
+      "physical_aspect": true,
+      "maximum_width_mm": 3.65,
+      "maximum_height_mm": 1.51,
+      "offset_y_mm": 0.48
+    },
+    "appearance_status": "Nordic fig. 163 nominal envelope. KiCad footprint specifies a STEP missing locally. Simplified flat EP and contacts, index and corner radii illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "af4954d9e23cbcf4b83deaf979a4944f72e50011287a1f02f931fed0cca2a699",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "576d61d924c408fdf142cae17b09dd24aea972fdbb17799d285ab7e2b09c2162",
+  "model": {
+    "relative_path": "kicad_agents/display_model_nrf52832_qfaa_r.py",
+    "sha256": "a1a4a9964d499b825a6aea647965ede48af12cd0193e61820814a668b612b04d",
+    "actual_bounds_mm": [
+      6.0,
+      6.0,
+      0.85
+    ],
+    "source_face_colours": {
+      "termination": 49,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 59756,
+    "source_header": "\"\"\"Nordic nRF52832 v1.4, Fig. 163. DEC1 upper left.\"\"\"\nPART = \"electronic_ic_microcontroller_arm_cortex_m4f_qfn_48_ep_nordic_semiconductor_nrf52832_qfaa_r\"\nPACKAGE = \"nrf52832_qfaa_r\"\nBOUNDS = [6., 6., .85]\nPAGE = 542\nMARKING = dict(policy=\"verified_literal\", text=\"N52832\\nQFAA\", physical_aspect=True,\n               maximum_width_mm=3.65, maximum_height_mm=1.51, offset_y_mm=.48)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    size, _, height = BOUNDS\n    side, pitch, width, length = 12, .4, .20, .40\n    body = box(0, 0, .02, size, size, height-.02).edges(\"|Z\").fillet(.043).edges(\">Z\").fillet(.035)\n    for i in range(side):\n        u = (i - (side-1)/2)*pitch\n        for sign in (-1, 1):\n            v = sign*(size-length)/2\n            for x, y, w, d in ((v, u, length, width), (u, v, width, length)):\n                land = box(x, y, 0, w, d, .15).edges(\"|Z\").fillet(.017)\n                body = body.cut(land)\n                yield \"termination\", land.val()\n    yield \"termination\", box(0, 0, 0, 4.6, 4.6, .02).edges(\"|Z\").fillet(.03).val()\n    dot = cq.Workplane(\"XY\", origin=(-size*.37, size*.37, height-.01)).circle(size*.034).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "a1a4a9964d499b825a6aea647965ede48af12cd0193e61820814a668b612b04d",
+    "adapter_sha256": "421518914b8f2afe8350ef27a9c01783ba5d75f4213c5144347128e9aba73ea7"
+  },
+  "marking": {
+    "text": "N52832\nQFAA",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "d58d2aaba50f64a7c9da46c62a1898c12f27a8ee1ce2ac4d6f8751b86a2051f2"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.82,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 6.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "39049281c5fecd970bf9cdb719c012277f14b5276fb78e6100e1ba18007e7643",
+      "bytes": 183430
+    },
+    "preview.webp": {
+      "sha256": "c3c793f7910db794ddf60ef13a41ac9d96c1100b744af1caf33374708565c502",
+      "bytes": 6200
+    }
+  }
+}

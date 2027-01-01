@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_interface_usb_host_peripheral_tqfp_32_maxim_max3421eehj_plus",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "max3421eehj_plus",
+    "represented_manufacturer": "Maxim Integrated",
+    "represented_mpn": "MAX3421EEHJ+",
+    "model": {
+      "relative_path": "kicad_agents/display_model_max3421eehj_plus.py",
+      "sha256": "e7bbdf5012646cbe957073f53c08cbf3f3f3318581d3bcdda8f7349a459f12e4",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586175130833989632-C45862.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        7,
+        7,
+        1.1
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "illustrative_literal",
+      "text": "3421E",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_interface_usb_host_peripheral_tqfp_32_maxim_max3421eehj_plus/datsheet.pdf",
+        "sha256": "436111bce010e99d2e772828a89d042a40c8ab043a7daae5c898b4961878a003",
+        "document": "Maxim 19-3953 Rev 4. TQFP order p. 1, pin functions pp. 5\u20136, H32+1 package references p. 27. Adafruit 5858-13 photograph.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_ic_interface_usb_host_peripheral_tqfp_32_maxim_max3421eehj_plus/working.yaml",
+        "rule": "https://cdn-shop.adafruit.com/970x728/5858-13.jpg shows Maxim branding and 3421E. Use family digits and E only. Omit trace, finish and logo. Orientation inferred from XI/XO by crystal. Page 1 lists no TQFP code."
+      },
+      "appearance_status": "https://cdn-shop.adafruit.com/970x728/5858-13.jpg shows Maxim branding and 3421E. Use family digits and E only. Omit trace, finish and logo. Orientation inferred from XI/XO by crystal. Page 1 lists no TQFP code.",
+      "maximum_width_mm": 2.85,
+      "maximum_height_mm": 0.66,
+      "rotation_degrees": 270,
+      "offset_x_mm": 0.4,
+      "physical_aspect": true
+    },
+    "appearance_status": "Illustrative 32-lead TQFP from KiCad pattern and body size. Exact lead bends, mould details and standoff pending outline 21-0110.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "604076f31abb5ca0bfb8e67cd908e14ac7400a2426d4053175719e20fc8f49bd",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "943c4cac6fb6d82e19c6d50e6706779f070e85a6d533198457b3581101e45ec1",
+  "model": {
+    "relative_path": "kicad_agents/display_model_max3421eehj_plus.py",
+    "sha256": "e7bbdf5012646cbe957073f53c08cbf3f3f3318581d3bcdda8f7349a459f12e4",
+    "actual_bounds_mm": [
+      7.0,
+      7.0,
+      1.1
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "termination": 32
+    },
+    "triangle_count": 32325,
+    "source_header": "\"\"\"MAX3421E H32+1 display envelope. Approximate gull-wing bends.\"\"\"\nPART = \"electronic_ic_interface_usb_host_peripheral_tqfp_32_maxim_max3421eehj_plus\"\nPACKAGE = \"max3421eehj_plus\"\nBOUNDS = [7, 7, 1.1]\nPAGE = 1\nMARKING = dict(policy=\"illustrative_literal\", text=\"3421E\", maximum_width_mm=2.85,\n               maximum_height_mm=.66, rotation_degrees=270, offset_x_mm=.40, physical_aspect=True)\nINK = (\"plastic\", [.32, .32, .30], .48)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.018, .018, .021], .46),\n    \"termination\": (\"metal\", [.71, .70, .68], .33),\n}\n\n\ndef solids():\n    import cadquery as cq\n    body = cq.Workplane(\"XY\", origin=(0, 0, .60)).box(5, 5, 1).edges().chamfer(.1)\n    dimple = cq.Workplane(\"XY\", origin=(-1.82, 1.82, 1.40)).sphere(.40)\n    yield \"coating\", body.cut(dimple).val()\n    profile = [(2.5, .51), (2.70, .51), (2.87, .07), (2.95, 0), (3.50, 0),\n               (3.50, .12), (2.99, .12), (2.81, .57), (2.74, .63), (2.5, .63)]\n    for angle in range(0, 360, 90):\n        for i in range(8):\n            y = (i-3.5)*.50\n            leg = cq.Workplane(\"XZ\", origin=(0, y+.11, 0)).polyline(profile).close().extrude(.22)\n            yield \"termination\", leg.edges(\"|Y\").fillet(.022).rotate((0, 0, 0), (0, 0, 1), angle).val()\n",
+    "generator_sha256": "e7bbdf5012646cbe957073f53c08cbf3f3f3318581d3bcdda8f7349a459f12e4",
+    "adapter_sha256": "d26558f976025d9a2bba6fdd13ae3339e0e8dfa174236394e7c094d0cd106b9c"
+  },
+  "marking": {
+    "text": "3421E",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "436111bce010e99d2e772828a89d042a40c8ab043a7daae5c898b4961878a003"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.74,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.018,
+              0.018,
+              0.021
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.32,
+              0.32,
+              0.3
+            ]
+          },
+          "alpha": 0.48,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 7.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "59add6b5791e4fd67f9c5ad40fb699383604943a4e3bfc382eb55d11b9709eae",
+      "bytes": 229090
+    },
+    "preview.webp": {
+      "sha256": "a6f5915761a1ba9ce95138c03e486596f49d378f91cabc2f7fd71faa21ecb645",
+      "bytes": 6548
+    }
+  }
+}

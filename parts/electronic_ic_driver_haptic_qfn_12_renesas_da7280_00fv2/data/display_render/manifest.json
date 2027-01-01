@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_driver_haptic_qfn_12_renesas_da7280_00fv2",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "renesas_da7280",
+    "represented_manufacturer": "Renesas",
+    "represented_mpn": "DA7280-00FV2",
+    "model": {
+      "relative_path": "kicad_agents/display_model_renesas_da7280.py",
+      "sha256": "08bd2bed509c8caafa7d9c8ebe0fb70f8cb425c96903c09b63b48666231061a1",
+      "source_url": "https://cdn.sparkfun.com/assets/3/1/6/9/b/DA7280_haptic_driver_datasheet_COM-29759.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        3.0,
+        0.78
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_driver_haptic_qfn_12_renesas_da7280_00fv2/datsheet.pdf",
+        "sha256": "65f3e363dbc59ef08e46355c08ededa920384441e22d1e807f3f3f81fe3bbdb8",
+        "document": "Renesas DA7280 Rev 3.2, 2 March 2022, pp. 10\u201312, 77\u201380. Table 77 QFN 6000 per reel. Packing unspecified by SparkFun. Exclude WLCSP.",
+        "page": 77,
+        "source_record": "config/zcode_part_details/electronic_ic_driver_haptic_qfn_12_renesas_da7280_00fv2/working.yaml",
+        "rule": "Pin 1 dot from figure 40. No verified fixed alphanumeric code."
+      },
+      "appearance_status": "Pin 1 dot from figure 40. No verified fixed alphanumeric code."
+    },
+    "appearance_status": "Figure 40 nominal envelope, schematic contact plating, dot and mould fillet. No equivalent installed QFN with correct pitch and no EP.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "4efc9afa87b8e9581b98d838a59014486d8c5bd3e366489dc84ba1a747f36158",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "3b8f79525c6548a5ffff28748eb60af5195b5ab777495b7934cd10a2150f9499",
+  "model": {
+    "relative_path": "kicad_agents/display_model_renesas_da7280.py",
+    "sha256": "08bd2bed509c8caafa7d9c8ebe0fb70f8cb425c96903c09b63b48666231061a1",
+    "actual_bounds_mm": [
+      3.0,
+      3.0000000000000004,
+      0.7806000000000001
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "pin_indicator": 1,
+      "termination": 12
+    },
+    "triangle_count": 1000,
+    "source_header": "\"\"\"DA7280 Rev 3.2 figure 40. QFN with isolated perimeter contacts, no EP.\"\"\"\nPART = \"electronic_ic_driver_haptic_qfn_12_renesas_da7280_00fv2\"\nPACKAGE = \"renesas_da7280\"\nBOUNDS = [3., 3., .78]\nPAGE = 77\nMATERIALS = {\n    \"coating\": (\"plastic\", [.021, .021, .023], .47),\n    \"termination\": (\"metal\", [.70, .69, .67], .34),\n    \"pin_indicator\": (\"plastic\", [.38, .38, .37], .52),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    cap = cq.Workplane(\"XY\", origin=(0, 0, .057)).box(3, 3, .723, centered=(True, True, False))\n    yield \"coating\", cap.edges(\">Z\").fillet(.036).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\", origin=(-1.25, 1.25, .78)).circle(.075).extrude(.0006).val()\n    for angle in range(0, 360, 90):\n        for y in (-.65, 0, .65):\n            lead = cq.Workplane(\"XY\", origin=(-1.25, y, 0)).box(.5, .30, .057, centered=(True, True, False))\n            yield \"termination\", lead.rotate((0, 0, 0), (0, 0, 1), angle).val()\n",
+    "generator_sha256": "08bd2bed509c8caafa7d9c8ebe0fb70f8cb425c96903c09b63b48666231061a1",
+    "adapter_sha256": "e4d54eab1e27f844f8f34fd56a7560f9e6c635621b16aea21d5d22170e136535"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "65f3e363dbc59ef08e46355c08ededa920384441e22d1e807f3f3f81fe3bbdb8"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 4.54,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 3.0000000000000004,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "0cbb400d274bea41878e8972a8d2de9bf3cc1ba0a906112f989423691d9d5d29",
+      "bytes": 145291
+    },
+    "preview.webp": {
+      "sha256": "b15c6171ef0bc7631c9766ffe81b3cac190c7073e003cfbedf08ad4f82a50311",
+      "bytes": 4080
+    }
+  }
+}

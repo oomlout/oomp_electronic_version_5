@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_microcontroller_8_bit_pic_qfn_16_microchip_technology_pic16f1455_i_ml",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "pic16f1455_i_ml",
+    "represented_manufacturer": "Microchip Technology",
+    "represented_mpn": "PIC16F1455-I/ML",
+    "model": {
+      "relative_path": "kicad_agents/display_model_pic16f1455_i_ml.py",
+      "sha256": "fa11a6b2beaa9b1dd1b4844807759a8fa2c2e1bd26da30a13209aed27f07ba60",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883829180272640-C144343.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        4,
+        4,
+        0.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "PIC16\nF1455\nI/ML",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_microcontroller_8_bit_pic_qfn_16_microchip_technology_pic16f1455_i_ml/datsheet.pdf",
+        "sha256": "80d2ec515edbd0e7b830dabedebd4156157c7d0c3e62a10c2553cce7e6b063e6",
+        "document": "Microchip DS40001639B, Fig. 2 p. 3, Table 2 p. 6, marking p. 377 and C04-127B p. 385. C144343 view 3.",
+        "page": 377,
+        "source_record": "config/zcode_part_details/electronic_ic_microcontroller_8_bit_pic_qfn_16_microchip_technology_pic16f1455_i_ml/working.yaml",
+        "rule": "C144343 shows PIC16 over F1455 over I/ML, industrial variant of the p. 377 E/ML example. Omit compliance symbol, date and trace lines."
+      },
+      "appearance_status": "C144343 shows PIC16 over F1455 over I/ML, industrial variant of the p. 377 E/ML example. Omit compliance symbol, date and trace lines.",
+      "physical_aspect": true,
+      "maximum_width_mm": 2.17,
+      "maximum_height_mm": 1.96,
+      "offset_x_mm": -0.13,
+      "offset_y_mm": 0.3
+    },
+    "appearance_status": "C04-127B nominal QFN. Contact fillets and indicator simplified.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "f60f02293d626682656a8c11d41afde480e1537da7992e6c8fd0f2bf2a78dc8b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "d4d682dc2f1a0ba13ca8d227b314d25fd719ca16f1ef51a4d4adb15f86f85aa6",
+  "model": {
+    "relative_path": "kicad_agents/display_model_pic16f1455_i_ml.py",
+    "sha256": "fa11a6b2beaa9b1dd1b4844807759a8fa2c2e1bd26da30a13209aed27f07ba60",
+    "actual_bounds_mm": [
+      4.0,
+      4.0,
+      0.9
+    ],
+    "source_face_colours": {
+      "termination": 17,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 26092,
+    "source_header": "\"\"\"Microchip C04-127B, 16-lead ML. Pin one upper left.\"\"\"\nPART = \"electronic_ic_microcontroller_8_bit_pic_qfn_16_microchip_technology_pic16f1455_i_ml\"\nPACKAGE = \"pic16f1455_i_ml\"\nBOUNDS = [4, 4, 0.9]\nPAGE = 377\nMARKING = dict(policy=\"verified_literal\", text=\"PIC16\\nF1455\\nI/ML\", physical_aspect=True,\n               maximum_width_mm=2.17, maximum_height_mm=1.96, offset_x_mm=-.13, offset_y_mm=.30)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    size, _, height = BOUNDS\n    side, pitch, width, length = 4, 0.65, 0.3, 0.4\n    body = box(0, 0, .02, size, size, height-.02).edges(\"|Z\").fillet(.043).edges(\">Z\").fillet(.035)\n    for i in range(side):\n        u = (i - (side-1)/2)*pitch\n        for sign in (-1, 1):\n            v = sign*(size-length)/2\n            for x, y, w, d in ((v, u, length, width), (u, v, width, length)):\n                land = box(x, y, 0, w, d, .20).edges(\"|Z\").fillet(.017)\n                body = body.cut(land)\n                yield \"termination\", land.val()\n    yield \"termination\", box(0, 0, 0, 2.65, 2.65, .02).edges(\"|Z\").fillet(.03).val()\n    dot = cq.Workplane(\"XY\", origin=(-size*.37, size*.37, height-.01)).circle(size*.034).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "fa11a6b2beaa9b1dd1b4844807759a8fa2c2e1bd26da30a13209aed27f07ba60",
+    "adapter_sha256": "3d95c20f9a7f1634b78df58ac88805810cd42a6ecab0e51fdcd9a3c1ba04c292"
+  },
+  "marking": {
+    "text": "PIC16\nF1455\nI/ML",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "80d2ec515edbd0e7b830dabedebd4156157c7d0c3e62a10c2553cce7e6b063e6"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.14,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 4.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "fd919cf758353d8f6940d277f05407ec534bc9b60d104fa1fd39b511f51b4d4b",
+      "bytes": 207837
+    },
+    "preview.webp": {
+      "sha256": "9921f470fbe43001f14391f1f079af96bdc80aea8a8d8a03b76175dcb6665ffd",
+      "bytes": 7394
+    }
+  }
+}

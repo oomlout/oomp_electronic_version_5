@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_memory_serial_flash_128_megabit_wson_8_macronix_mx25l12833fzni_10g",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "macronix_mx25l12833fzn",
+    "represented_manufacturer": "Macronix",
+    "represented_mpn": "MX25L12833FZNI-10G",
+    "model": {
+      "relative_path": "kicad_agents/display_model_macronix_mx25l12833fzn.py",
+      "sha256": "c68f478d1a40a6f136a8e53fbc4aa5876b8c1709d4ec0a8844752b85ea4634c8",
+      "source_url": "https://www.mxic.com.tw/Lists/Datasheet/Attachments/9273/MX25L12833F,%203V,%20128Mb,%20v1.1.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        6.0,
+        5.0,
+        0.75
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "index",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "unmarked_illustration",
+      "text": "",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_memory_serial_flash_128_megabit_wson_8_macronix_mx25l12833fzni_10g/datsheet.pdf",
+        "sha256": "e73c756b94a2ebb89047c9d2ceb2ece0ed10195100ae176041c0e84565501ac1",
+        "document": "Macronix PM2517 Rev 1.1 pp. 4, 6, 84\u201385, 88. ZN identifies 6 \u00d7 5 mm WSON. The unnumbered metal pad under the device is represented by local pad 9.",
+        "page": 88,
+        "source_record": "config/zcode_part_details/electronic_ic_memory_serial_flash_128_megabit_wson_8_macronix_mx25l12833fzni_10g/working.yaml",
+        "rule": "Laser index per p. 88 only. Distributor underside image is representative. Top legend and variable production markings unresolved."
+      },
+      "appearance_status": "Laser index per p. 88 only. Distributor underside image is representative. Top legend and variable production markings unresolved."
+    },
+    "appearance_status": "Custom display from p. 88 at midpoint height. Index size, edge radii, plating finish and chamfer illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "index",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "754d9b040075a34f6e84d281b945c2201171606bdef830971779b66f2049cf08",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "373567820455027437aa825b763d73826607cff52eaec164ccaebc363cf2a4c8",
+  "model": {
+    "relative_path": "kicad_agents/display_model_macronix_mx25l12833fzn.py",
+    "sha256": "c68f478d1a40a6f136a8e53fbc4aa5876b8c1709d4ec0a8844752b85ea4634c8",
+    "actual_bounds_mm": [
+      6.0,
+      5.0,
+      0.75
+    ],
+    "source_face_colours": {
+      "termination": 9,
+      "index": 1,
+      "coating": 1
+    },
+    "triangle_count": 5864,
+    "source_header": "\"\"\"Macronix PM2517 p. 88. Display model with illustrative index and edge detail.\"\"\"\nPART = \"electronic_ic_memory_serial_flash_128_megabit_wson_8_macronix_mx25l12833fzni_10g\"\nPACKAGE = \"macronix_mx25l12833fzn\"\nPAGE = 88\nBOUNDS = [6., 5., .75]\nMATERIALS = {\"coating\": (\"plastic\", [.022, .023, .024], .52),\n             \"index\": (\"plastic\", [.21, .21, .20], .61),\n             \"termination\": (\"metal\", [.68, .65, .61], .32)}\n\n\ndef solids():\n    import cadquery as cq\n\n    plane = cq.Workplane(\"XY\")\n    body = plane.box(6., 5., .73).translate((0, 0, .385)).edges(\"|Z\").fillet(.055)\n    for x in (-2.70, 2.70):\n        for y in (-1.905, -.635, .635, 1.905):\n            lead = (plane.box(.60, .40, .20).edges(\"|Z and \" + (\">X\" if x < 0 else \"<X\"))\n                    .fillet(.198).translate((x, y, .10)))\n            body = body.cut(lead)\n            yield \"termination\", lead.val()\n    ep = plane.polyline([(-1.70, 1.68), (-1.38, 2.), (1.70, 2.), (1.70, -2.), (-1.70, -2.)]).close()\n    yield \"termination\", ep.extrude(.02).val()\n    dot = plane.center(-2.35, 1.4).circle(.125).extrude(.005).translate((0, 0, .745))\n    yield \"index\", dot.val()\n    yield \"coating\", body.cut(dot).val()\n",
+    "generator_sha256": "c68f478d1a40a6f136a8e53fbc4aa5876b8c1709d4ec0a8844752b85ea4634c8",
+    "adapter_sha256": "bef0a4ca53c106af84d7719c0b5c7a519fa88b5b96fba97ce30883f73a55e9cc"
+  },
+  "marking": {
+    "text": "",
+    "font": {
+      "file": null,
+      "sha256": null,
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "e73c756b94a2ebb89047c9d2ceb2ece0ed10195100ae176041c0e84565501ac1"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.08,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.016,
+              0.019,
+              0.024
+            ]
+          },
+          "alpha": 0.3,
+          "int_ior": 1.48
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      },
+      "index": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.21,
+            0.21,
+            0.2
+          ]
+        },
+        "alpha": 0.61,
+        "int_ior": 1.52
+      }
+    },
+    "normalized_unit_mm": 6.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "index",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "be2b520a0e2f13f01014020b47a5df08dd29683ad237f4599d1ddeec2554a2dd",
+      "bytes": 129347
+    },
+    "preview.webp": {
+      "sha256": "eb245249070bca708d0be4981b1725d22cc4fddbd9f81824d9874022f47b617a",
+      "bytes": 3656
+    }
+  }
+}

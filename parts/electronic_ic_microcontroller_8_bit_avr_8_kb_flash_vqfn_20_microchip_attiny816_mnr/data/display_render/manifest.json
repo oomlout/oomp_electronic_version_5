@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_microcontroller_8_bit_avr_8_kb_flash_vqfn_20_microchip_attiny816_mnr",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "microchip_reb",
+    "represented_manufacturer": "Microchip",
+    "represented_mpn": "ATtiny816-MNR",
+    "model": {
+      "relative_path": "kicad_agents/display_model_microchip_attiny816.py",
+      "sha256": "bda4f3e4dca692dc369a43bde5165a4f26f08ac024b3effe90c73bd4070f6dc0",
+      "source_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATtiny417-814-816-817-DataSheet-DS40002288A.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        3.0,
+        0.85
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "AT816",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_microcontroller_8_bit_avr_8_kb_flash_vqfn_20_microchip_attiny816_mnr/datsheet.pdf",
+        "sha256": "c2392fe1c4c9666ad0541f054aa49f18994ca36cc1f13bed81d036b2eaa7f8af",
+        "document": "Microchip DS40002288A pp. 17, 560, 569\u2013571. Exact LCSC C2052778 marking and underside photos at queue/601_1100/evidence/619/.",
+        "page": 569,
+        "source_record": "config/zcode_part_details/electronic_ic_microcontroller_8_bit_avr_8_kb_flash_vqfn_20_microchip_attiny816_mnr/working.yaml",
+        "rule": "AT816 on line 1 with index dot to its left per C2052778 front. Omit other grade and trace rows. Index position may vary per p. 570."
+      },
+      "appearance_status": "AT816 on line 1 with index dot to its left per C2052778 front. Omit other grade and trace rows. Index position may vary per p. 570.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.56,
+      "maximum_height_mm": 0.38,
+      "offset_y_mm": 0.83,
+      "offset_x_mm": 0.06
+    },
+    "appearance_status": "C04-21380A, photo of sawn underside. Drawing model uses nominal dimensions and clipped centre pad. Corner terminals, mould radius and marking contrast illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "ca5f231f7abd9138619416b01f1373eb73528ab12c56ac3312bfdb537f2031f7",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "36d0233bc53b3282ef17b86cd5763fd564075ef29386efdd07bf6a7ef7353c65",
+  "model": {
+    "relative_path": "kicad_agents/display_model_microchip_attiny816.py",
+    "sha256": "bda4f3e4dca692dc369a43bde5165a4f26f08ac024b3effe90c73bd4070f6dc0",
+    "actual_bounds_mm": [
+      3.0,
+      3.0000000000000004,
+      0.85
+    ],
+    "source_face_colours": {
+      "pin_indicator": 1,
+      "termination": 21,
+      "coating": 1
+    },
+    "triangle_count": 2000,
+    "source_header": "\"\"\"Microchip C04-21380A, top index at -X,+Y.\"\"\"\nPART = \"electronic_ic_microcontroller_8_bit_avr_8_kb_flash_vqfn_20_microchip_attiny816_mnr\"\nPACKAGE = \"microchip_reb\"\nBOUNDS = [3., 3., .85]\nPAGE = 569\nMARKING = dict(policy=\"verified_literal\", text=\"AT816\", physical_aspect=True,\n               maximum_width_mm=1.56, maximum_height_mm=.38, offset_y_mm=.83, offset_x_mm=.06)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.025, .025, .031], .46),\n    \"termination\": (\"metal\", [.70, .69, .67], .33),\n    \"pin_indicator\": (\"plastic\", [.35, .34, .32], .49),\n}\n\n\ndef solids():\n    import cadquery as cq\n    cap = (cq.Workplane(\"XY\", origin=(0, 0, .035))\n           .box(3, 3, .815, centered=(True, True, False)).edges(\">Z\").fillet(.03))\n    dot = cq.Workplane(\"XY\", origin=(-.98, .86, .84)).circle(.105).extrude(.01)\n    yield \"pin_indicator\", dot.val()\n    cap = cap.cut(dot)\n    yield \"termination\", (cq.Workplane(\"XY\").polyline([\n        (-.85, .50), (-.50, .85), (.85, .85), (.85, -.85), (-.85, -.85)])\n        .close().extrude(.035).val())\n    for angle in (0, 90, 180, 270):\n        for row in range(-2, 3):\n            lead = cq.Workplane(\"XY\", origin=(-1.3, row*.4, 0)).box(\n                .4, .2, .203, centered=(True, True, False))\n            if abs(row) == 2:\n                lead = lead.edges(\"|Z and >X and \" + (\">Y\" if row > 0 else \"<Y\")).chamfer(.09)\n            lead = lead.rotate((0, 0, 0), (0, 0, 1), angle)\n            cap = cap.cut(lead)\n            yield \"termination\", lead.val()\n    yield \"coating\", cap.val()\n",
+    "generator_sha256": "bda4f3e4dca692dc369a43bde5165a4f26f08ac024b3effe90c73bd4070f6dc0",
+    "adapter_sha256": "df163578d6ac921c434929fb3131f589aae94f36f3cb524e800cea7d6688481f"
+  },
+  "marking": {
+    "text": "AT816",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "c2392fe1c4c9666ad0541f054aa49f18994ca36cc1f13bed81d036b2eaa7f8af"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.04,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.025,
+              0.025,
+              0.031
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.65,
+              0.64,
+              0.59
+            ]
+          },
+          "alpha": 0.38,
+          "int_ior": 1.45
+        }
+      }
+    },
+    "normalized_unit_mm": 3.0000000000000004,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "pin_indicator",
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "773b92a1eea77dae86302fe938ad8f37d7cb35c3fe5195d2f77ab5bbbd7d5d5a",
+      "bytes": 176874
+    },
+    "preview.webp": {
+      "sha256": "3d96575a23503050b92b0e8851668939cc5af43a9f3f398fa5d1938baf442afd",
+      "bytes": 5640
+    }
+  }
+}

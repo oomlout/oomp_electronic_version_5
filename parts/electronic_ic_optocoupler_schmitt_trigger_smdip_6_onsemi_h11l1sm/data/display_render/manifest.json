@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_optocoupler_schmitt_trigger_smdip_6_onsemi_h11l1sm",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "smdip_6_646by",
+    "represented_manufacturer": "onsemi",
+    "represented_mpn": "H11L1SM",
+    "model": {
+      "relative_path": "kicad_agents/display_model_h11l1sm.py",
+      "sha256": "b652359a9a48ada76c80f04f0d4985d69122947f316f373efef1fcec7db5268f",
+      "source_url": "https://www.onsemi.com/pdf/datasheet/h11l3m-d.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        9.17,
+        8.51,
+        4.0
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "H11L1",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_optocoupler_schmitt_trigger_smdip_6_onsemi_h11l1sm/datsheet.pdf",
+        "sha256": "526d8bbe92a9a4b3545271a184cc2febebfd8fef9cb99a24bf66d9225a43407d",
+        "document": "onsemi H11L3M/D pp. 1, 3, 5 and 7. H11L1SM SMT tube of 50, distinct from SR2M reel, option V, H11L1M DIP and other thresholds H11L2/3.",
+        "page": 1,
+        "source_record": "config/zcode_part_details/electronic_ic_optocoupler_schmitt_trigger_smdip_6_onsemi_h11l1sm/working.yaml",
+        "rule": "P. 1 fixed H11L1. Exclude logo, optional V, date and assembly data."
+      },
+      "appearance_status": "P. 1 fixed H11L1. Exclude logo, optional V, date and assembly data.",
+      "rotation_degrees": 270,
+      "maximum_width_mm": 2.55,
+      "maximum_height_mm": 0.64,
+      "offset_x_mm": -0.4,
+      "offset_y_mm": -2.38,
+      "physical_aspect": true
+    },
+    "appearance_status": "Nominal 9.17 span and representative standoff 0.60 and lead bends. KiCad W9.53 STEP has shorter body.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "ef64bd65a05034ac09bfac3223d680a63e01ddb4291f4609ddc9864fec79273b",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "97adac227b68bf795c1c3b22f26a5d6f8094439908cd2b28137e2f8d2c1568bb",
+  "model": {
+    "relative_path": "kicad_agents/display_model_h11l1sm.py",
+    "sha256": "b652359a9a48ada76c80f04f0d4985d69122947f316f373efef1fcec7db5268f",
+    "actual_bounds_mm": [
+      9.17,
+      8.51,
+      4.000000000000001
+    ],
+    "source_face_colours": {
+      "coating": 1,
+      "pin_indicator": 1,
+      "termination": 6
+    },
+    "triangle_count": 3680,
+    "source_header": "\"\"\"onsemi H11L1SM. Case 646BY nominal package and representative lead bends.\"\"\"\nPART = \"electronic_ic_optocoupler_schmitt_trigger_smdip_6_onsemi_h11l1sm\"\nPACKAGE = \"smdip_6_646by\"\nBOUNDS = [9.17, 8.51, 4.]\nPAGE = 1\nMARKING = dict(policy=\"verified_literal\", text=\"H11L1\", rotation_degrees=270,\n               maximum_width_mm=2.55, maximum_height_mm=.64,\n               offset_x_mm=-.4, offset_y_mm=-2.38, physical_aspect=True)\nINK = (\"plastic\", [.57, .56, .54], .45)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.021, .020, .023], .47),\n    \"termination\": (\"metal\", [.73, .71, .67], .32),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n    body = cq.Workplane(\"XY\", origin=(0, 0, .6)).rect(6.35, 8.51).extrude(3.4)\n    body = body.edges(\"|Z\").fillet(.18).edges(\">Z or <Z\").chamfer(.12)\n    dot = cq.Workplane(\"XY\", origin=(-2., 3., 3.98)).circle(.36).extrude(.02)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n    section = [(3.175, 2.5), (3.95, 2.5), (4.2, .25), (4.585, .25),\n               (4.585, 0), (3.98, 0), (3.73, 2.25), (3.175, 2.25)]\n    for side in (-1, 1):\n        for y in (-2.54, 0., 2.54):\n            leg = cq.Workplane(\"XZ\", origin=(0, y + .23, 0)).polyline(\n                [(side * x, z) for x, z in section]).close().extrude(.46)\n            shoulder = cq.Workplane(\"XY\", origin=(side * 3.45, y, 2.25)).rect(.55, .92).extrude(.25)\n            yield \"termination\", leg.union(shoulder).val()\n",
+    "generator_sha256": "b652359a9a48ada76c80f04f0d4985d69122947f316f373efef1fcec7db5268f",
+    "adapter_sha256": "e1b0bf7f851091f69c4168247f35a4b14fa17d5b0d71e8afaab231a49173166a"
+  },
+  "marking": {
+    "text": "H11L1",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "526d8bbe92a9a4b3545271a184cc2febebfd8fef9cb99a24bf66d9225a43407d"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.57,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.021,
+              0.02,
+              0.023
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.57,
+              0.56,
+              0.54
+            ]
+          },
+          "alpha": 0.45,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 9.17,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "coating",
+      "pin_indicator",
+      "termination"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "f1d5221ef1282911c9cc44d3e5494b3050d280fdbeda7c6bab06a897521dc7aa",
+      "bytes": 197583
+    },
+    "preview.webp": {
+      "sha256": "22a62685a0a3d2c76751299d0a70c45cd2dd44c9708cd5e815100138dfa3cc2e",
+      "bytes": 5164
+    }
+  }
+}

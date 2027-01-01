@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_power_management_battery_charger_ic_dfn_10_microchip_mcp73833t_ami_mf",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "mcp73833t_ami_mf",
+    "represented_manufacturer": "Microchip",
+    "represented_mpn": "MCP73833T-AMI/MF",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mcp73833t_ami_mf.py",
+      "sha256": "9721af2ac8d9d51feffbbde323a5175ebbe830d87442b5dc206420b9f2cbae2e",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588883609881358336-C340160.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        3.0,
+        0.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "AAAA",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_power_management_battery_charger_ic_dfn_10_microchip_mcp73833t_ami_mf/datsheet.pdf",
+        "sha256": "6b4bfb0f376ed24432eded9462c7d080ed2a16ffded6db8c2788f20a0561d825",
+        "document": "Microchip DS22005B. Specifications pp. 1\u20134, pin functions p. 11, fixed legend p. 23, C04-063B p. 24, AMI selection p. 29. T denotes tape and reel.",
+        "page": 23,
+        "source_record": "config/zcode_part_details/electronic_ic_power_management_battery_charger_ic_dfn_10_microchip_mcp73833t_ami_mf/working.yaml",
+        "rule": "AAAA first line on p. 23, also visible in the C340160 photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821379302386012160-C340160/C340160-%E7%99%BD.jpg. Omit YYWW and NNN. Character size and dot illustrative."
+      },
+      "appearance_status": "AAAA first line on p. 23, also visible in the C340160 photo https://rs.jlcpcb.com/smt-static/inner/image/component/8821379302386012160-C340160/C340160-%E7%99%BD.jpg. Omit YYWW and NNN. Character size and dot illustrative.",
+      "maximum_width_mm": 1.45,
+      "maximum_height_mm": 0.36,
+      "rotation_degrees": 270,
+      "offset_x_mm": 0.59
+    },
+    "appearance_status": "Nominal MF drawing, p. 24. Use the exact exposed pad dimensions. KiCad STEP variants with different centre pads are unsuitable.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "1681152329a3fff0ee552ed6abed49790da456c7666ef25121e5314d2e587823",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "b491e5141ad1fe794a4a9154390e57c48d103cfdc4a514d22dd9bc8b3925d56b",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mcp73833t_ami_mf.py",
+    "sha256": "9721af2ac8d9d51feffbbde323a5175ebbe830d87442b5dc206420b9f2cbae2e",
+    "actual_bounds_mm": [
+      3.0,
+      3.0,
+      0.9
+    ],
+    "source_face_colours": {
+      "termination": 11,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 19532,
+    "source_header": "\"\"\"Microchip DS22005B pp. 23\u201324, MF 10-lead DFN. Top view, pin one upper left.\"\"\"\nPART = \"electronic_ic_power_management_battery_charger_ic_dfn_10_microchip_mcp73833t_ami_mf\"\nPACKAGE = \"mcp73833t_ami_mf\"\nBOUNDS = [3., 3., .90]\nPAGE = 23\nMARKING = dict(policy=\"verified_literal\", text=\"AAAA\", maximum_width_mm=1.45,\n               maximum_height_mm=.36, rotation_degrees=270, offset_x_mm=.59)\nINK = (\"plastic\", [.45, .42, .36], .49)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.022, .021, .023], .46),\n    \"termination\": (\"metal\", [.73, .72, .67], .32),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    # Rotate the datasheet view clockwise for the KiCad footprint orientation.\n    body = box(0, 0, .02, 3., 3., .88).edges(\"|Z\").fillet(.04).edges(\">Z\").fillet(.035)\n    for sign in (-1, 1):\n        for i in range(-2, 3):\n            contact = box(1.30*sign, i*.50, 0, .40, .25, .18).edges(\"|Z\").fillet(.017)\n            body = body.cut(contact)\n            yield \"termination\", contact.val()\n    yield \"termination\", box(0, 0, 0, 1.58, 2.35, .02).edges(\"|Z\").fillet(.035).val()\n    dot = cq.Workplane(\"XY\", origin=(-.99, 1.15, .889)).circle(.11).extrude(.011)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "9721af2ac8d9d51feffbbde323a5175ebbe830d87442b5dc206420b9f2cbae2e",
+    "adapter_sha256": "5b89effe2ae6c1fa9532c63639d2fe453c1b65d2c282670b538383de4b0bd0b2"
+  },
+  "marking": {
+    "text": "AAAA",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "6b4bfb0f376ed24432eded9462c7d080ed2a16ffded6db8c2788f20a0561d825"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.56,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.022,
+              0.021,
+              0.023
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.42,
+              0.36
+            ]
+          },
+          "alpha": 0.49,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 3.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "104be518f61e19896611b127f8f8922cbd18a9e6d62492982dbbc96297fb5484",
+      "bytes": 164709
+    },
+    "preview.webp": {
+      "sha256": "ab065b34083efe0a6ed5b7dc67ebed7ba16d15a877108cc709b2c237ee69526b",
+      "bytes": 5058
+    }
+  }
+}

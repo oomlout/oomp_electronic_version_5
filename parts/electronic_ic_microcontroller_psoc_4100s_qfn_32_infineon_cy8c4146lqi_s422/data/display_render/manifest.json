@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_microcontroller_psoc_4100s_qfn_32_infineon_cy8c4146lqi_s422",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "psoc_cy8c4146lqi_s422",
+    "represented_manufacturer": "Infineon",
+    "represented_mpn": "CY8C4146LQI-S422",
+    "model": {
+      "relative_path": "kicad_agents/display_model_psoc_cy8c4146lqi_s422.py",
+      "sha256": "bfc0ffc105206d83ca7bee929267ded3fe5cb816e4d78791684d75a5bed99c06",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590221126929309696-C2948688.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        5,
+        5,
+        0.55
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "CY8C414\n6LQI-S42\n2",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_microcontroller_psoc_4100s_qfn_32_infineon_cy8c4146lqi_s422/datsheet.pdf",
+        "sha256": "ae7fb4654cf72ccf335ddb9acfb19bace0fcdba83d9c038e0b48a90df7e79061",
+        "document": "Infineon 002-00122 Rev. *P 2023-01-23, pin list pp. 15\u201316, power modes section 4, ordering table p. 47, drawing 001-42168 figure 10 p. 52.",
+        "page": 52,
+        "source_record": "config/zcode_part_details/electronic_ic_microcontroller_psoc_4100s_qfn_32_infineon_cy8c4146lqi_s422/working.yaml",
+        "rule": "CY8C414 / 6LQI-S42 / 2 on three lines at https://rs.jlcpcb.com/smt-static/inner/image/component/8822586601860505600-C2948688-white.jpg. Keep just the last digit of the order on line 3. Omit date, location, trace and logo. Alignment illustrative."
+      },
+      "appearance_status": "CY8C414 / 6LQI-S42 / 2 on three lines at https://rs.jlcpcb.com/smt-static/inner/image/component/8822586601860505600-C2948688-white.jpg. Keep just the last digit of the order on line 3. Omit date, location, trace and logo. Alignment illustrative.",
+      "physical_aspect": true,
+      "maximum_width_mm": 3.45,
+      "maximum_height_mm": 2.22
+    },
+    "appearance_status": "Figure 10 thin QFN, custom height rather than the thicker generic VQFN model. Index dot and plating illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "eab2651f22fee11409054d8449e7ba6e907cf9ea8aaa44dd1b49b715be484d98",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "cdf361be23e1ede32f78976cfc6b3bcc847c39a7c9fe177baeab5f1bd2944610",
+  "model": {
+    "relative_path": "kicad_agents/display_model_psoc_cy8c4146lqi_s422.py",
+    "sha256": "bfc0ffc105206d83ca7bee929267ded3fe5cb816e4d78791684d75a5bed99c06",
+    "actual_bounds_mm": [
+      5.0,
+      5.0,
+      0.55
+    ],
+    "source_face_colours": {
+      "termination": 33,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 42924,
+    "source_header": "\"\"\"Infineon 002-00122 Rev. *P, figure 10. Pin one upper left.\"\"\"\nPART = \"electronic_ic_microcontroller_psoc_4100s_qfn_32_infineon_cy8c4146lqi_s422\"\nPACKAGE = \"psoc_cy8c4146lqi_s422\"\nBOUNDS = [5, 5, 0.55]\nPAGE = 52\nMARKING = dict(policy=\"verified_literal\", text=\"CY8C414\\n6LQI-S42\\n2\", physical_aspect=True,\n               maximum_width_mm=3.45, maximum_height_mm=2.22)\nINK = (\"plastic\", [.45, .43, .39], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x, y, z)).box(w, d, h, centered=(True, True, False))\n\n    size, _, height = BOUNDS\n    side, pitch, width, length = 8, 0.5, 0.25, 0.4\n    body = box(0, 0, .02, size, size, height-.02).edges(\"|Z\").fillet(.043).edges(\">Z\").fillet(.035)\n    for i in range(side):\n        u = (i - (side-1)/2)*pitch\n        for sign in (-1, 1):\n            v = sign*(size-length)/2\n            for x, y, w, d in ((v, u, length, width), (u, v, width, length)):\n                land = box(x, y, 0, w, d, .15).edges(\"|Z\").fillet(.017)\n                body = body.cut(land)\n                yield \"termination\", land.val()\n    yield \"termination\", box(0, 0, 0, 3.5, 3.5, .02).edges(\"|Z\").fillet(.03).val()\n    dot = cq.Workplane(\"XY\", origin=(-size*.37, size*.37, height-.01)).circle(size*.034).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "bfc0ffc105206d83ca7bee929267ded3fe5cb816e4d78791684d75a5bed99c06",
+    "adapter_sha256": "8113452d93f627c9f73e938e3eb452c5366a46482eae2d8abef34f19e24c9c57"
+  },
+  "marking": {
+    "text": "CY8C414\n6LQI-S42\n2",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "ae7fb4654cf72ccf335ddb9acfb19bace0fcdba83d9c038e0b48a90df7e79061"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.72,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.45,
+              0.43,
+              0.39
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "afdfd510788ff38f296803d2f22dd072e4c18f61ac906c7dec63de6e37ea285a",
+      "bytes": 198356
+    },
+    "preview.webp": {
+      "sha256": "aad6e8440f029ef560e4aa96c9f029d646e2ac5c57516a512933cd2b73a06409",
+      "bytes": 7064
+    }
+  }
+}

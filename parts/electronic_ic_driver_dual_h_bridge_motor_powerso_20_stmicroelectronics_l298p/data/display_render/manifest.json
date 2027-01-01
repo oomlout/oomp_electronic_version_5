@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_driver_dual_h_bridge_motor_powerso_20_stmicroelectronics_l298p",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "powerso20_slug_down",
+    "represented_manufacturer": "STMicroelectronics",
+    "represented_mpn": "L298P",
+    "model": {
+      "relative_path": "kicad_agents/display_model_l298p.py",
+      "sha256": "fe1f2eb0d9820e58d56da6052ab3b250f07bab71bfedb471e269fba62b4ed39b",
+      "source_url": "https://cdn.sparkfun.com/assets/7/1/d/6/c/Full-Bridge_Motor_Driver_Dual_-_L298N.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        14.2,
+        15.9,
+        3.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "ST\nL298P",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_driver_dual_h_bridge_motor_powerso_20_stmicroelectronics_l298p/datsheet.pdf",
+        "sha256": "b499461614cbbec95227bc79e1da4bf21f0e0121d9f7f931b462cbe66fced4b3",
+        "document": "ST L298 January 2000 pp. 1\u20133, 12. L298P per ordering table and SparkFun DEV-14129 component photo, not through-hole L298N despite PDF filename.",
+        "page": 12,
+        "source_record": "config/zcode_part_details/electronic_ic_driver_dual_h_bridge_motor_powerso_20_stmicroelectronics_l298p/working.yaml",
+        "rule": "DEV-14129 photo shows ST above L298P toward far side from pin 1 row. Read clockwise with pin 1 upper left. Plain lettering only, no trace codes."
+      },
+      "appearance_status": "DEV-14129 photo shows ST above L298P toward far side from pin 1 row. Read clockwise with pin 1 upper left. Plain lettering only, no trace codes.",
+      "physical_aspect": true,
+      "rotation_degrees": 270,
+      "maximum_width_mm": 4.4,
+      "maximum_height_mm": 2.85,
+      "offset_x_mm": 2.45
+    },
+    "appearance_status": "Custom PowerSO20 drawing with end reliefs, mould marks and bent leads. Estimated bend profile and notch depth. 36-pin slug-up STEP unsuitable.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "a4b2bbac94ec44ba56c4403cf1e0af545efc50ae061c1d076e7d6ca3ca3f026e",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "7042bea366dd422811558a11c6de26a270150504b0e834ffc49289e9f57c9ba7",
+  "model": {
+    "relative_path": "kicad_agents/display_model_l298p.py",
+    "sha256": "fe1f2eb0d9820e58d56da6052ab3b250f07bab71bfedb471e269fba62b4ed39b",
+    "actual_bounds_mm": [
+      14.2,
+      15.9,
+      3.5999999999999996
+    ],
+    "source_face_colours": {
+      "termination": 21,
+      "coating": 1
+    },
+    "triangle_count": 61286,
+    "source_header": "\"\"\"ST PowerSO20 MO-166 with exposed slug, nominal span and maximum height.\"\"\"\nPART = \"electronic_ic_driver_dual_h_bridge_motor_powerso_20_stmicroelectronics_l298p\"\nPACKAGE = \"powerso20_slug_down\"\nBOUNDS = [14.2, 15.9, 3.6]\nPAGE = 12\nMARKING = dict(policy=\"verified_literal\", text=\"ST\\nL298P\", physical_aspect=True,\n               rotation_degrees=270, maximum_width_mm=4.4, maximum_height_mm=2.85,\n               offset_x_mm=2.45)\nINK = (\"plastic\", [.48, .43, .34], .55)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.023, .021, .024], .52),\n    \"termination\": (\"metal\", [.67, .64, .61], .28),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    # Chamfer on the index corner. The central copper spreads into the end tabs.\n    outline = [(-5.5, 6.85), (-4.4, 7.95), (5.5, 7.95), (5.5, -7.95), (-5.5, -7.95)]\n    body = cq.Workplane(\"XY\", origin=(0, 0, .24)).polyline(outline).close().extrude(3.36)\n    slug = cq.Workplane(\"XY\", origin=(0, 0, .47)).box(6, 9.6, .84)\n    for sign in (-1, 1):\n        notch = cq.Workplane(\"XY\", origin=(0, sign*7.76, 2)).box(2.86, 2.74, 4)\n        body = body.cut(notch)\n        tab = cq.Workplane(\"XY\", origin=(0, sign*6.24, .47)).box(2.65, 3.22, .84)\n        slug = slug.union(tab)\n        recess = cq.Workplane(\"XY\", origin=(0, sign*5, 3.48)).circle(.66).extrude(.3)\n        body = body.cut(recess)\n    yield \"termination\", slug.val()\n    yield \"coating\", body.edges(\"|Z\").fillet(.12).edges(\">Z\").fillet(.075).cut(slug).val()\n    profile = [(5.5, 1.36), (6.15, 1.36), (6.46, .26), (7.1, .26),\n               (7.1, 0), (6.26, 0), (5.95, 1.1), (5.5, 1.1)]\n    for side in (-1, 1):\n        for index in range(10):\n            y = (4.5-index)*1.27\n            strip = cq.Workplane(\"XZ\", origin=(0, y+.235, 0))\n            lead = strip.polyline([(side*x, z) for x, z in profile]).close().extrude(.47)\n            yield \"termination\", lead.edges(\"|Y\").fillet(.045).val()\n",
+    "generator_sha256": "fe1f2eb0d9820e58d56da6052ab3b250f07bab71bfedb471e269fba62b4ed39b",
+    "adapter_sha256": "9ac93b8c8499d1e08464f7e4da01ee2ce28d1c413f90372597bce5ef0ef99aaa"
+  },
+  "marking": {
+    "text": "ST\nL298P",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "b499461614cbbec95227bc79e1da4bf21f0e0121d9f7f931b462cbe66fced4b3"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.32,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.023,
+              0.021,
+              0.024
+            ]
+          },
+          "alpha": 0.52,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.48,
+              0.43,
+              0.34
+            ]
+          },
+          "alpha": 0.55,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 15.9,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "e6fa70ea0bd0844d51ba250e4a3ca60e1408f8117b3e0133fbcc6b6d34500328",
+      "bytes": 217700
+    },
+    "preview.webp": {
+      "sha256": "fb6493a131717ed520076ce957d64f39cca5caa3f40bb1f1b1740601d693f486",
+      "bytes": 6188
+    }
+  }
+}

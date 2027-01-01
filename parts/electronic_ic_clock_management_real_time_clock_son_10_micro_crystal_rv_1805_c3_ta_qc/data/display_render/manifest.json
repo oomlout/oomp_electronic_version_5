@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_clock_management_real_time_clock_son_10_micro_crystal_rv_1805_c3_ta_qc",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "micro_crystal_c3",
+    "represented_manufacturer": "Micro Crystal",
+    "represented_mpn": "RV-1805-C3 TA QC",
+    "model": {
+      "relative_path": "kicad_agents/display_model_rv1805c3.py",
+      "sha256": "715e1b8b4497b859b759322787694159a91d223601aaa089cc7c303f9d89b153",
+      "source_url": "https://www.microcrystal.com/fileadmin/Media/Products/RTC/Datasheet/RV-1805-C3.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.7,
+        2.5,
+        0.9
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "ceramic",
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "1805",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_clock_management_real_time_clock_son_10_micro_crystal_rv_1805_c3_ta_qc/datsheet.pdf",
+        "sha256": "12de9f14809204c1ea1ba8cf93172be10af9e4723854a12c56aba24917d1c47f",
+        "document": "Micro Crystal v6.4 May 2025 pp. 1\u20132. DISCONTINUED PRODUCT. Standard TA QC ordering specification. Factory-assigned numeric reel ID unknown. SparkFun BOB-14558 is the board, not the loose device.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_ic_clock_management_real_time_clock_son_10_micro_crystal_rv_1805_c3_ta_qc/working.yaml",
+        "rule": "P. 2 production diagram 1805 lower right, dot lower left. Exclude date code. P. 1 artwork shows full family name. Board photo too small to read."
+      },
+      "appearance_status": "P. 2 production diagram 1805 lower right, dot lower left. Exclude date code. P. 1 artwork shows full family name. Board photo too small to read.",
+      "maximum_width_mm": 1.34,
+      "maximum_height_mm": 0.42,
+      "offset_x_mm": 0.63,
+      "offset_y_mm": -0.39,
+      "physical_aspect": true
+    },
+    "appearance_status": "P. 1 ceramic and metal lid. Edge wrap, radius and tone estimated. KiCad STEP absent locally.",
+    "disable_bump_for": [
+      "ceramic",
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "90c88b4ff5bb7f5046a5df319f592e85b947fa8400a2b7c6d7626907690cd1ef",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "2853d333bc6f389d29571a428a447d202b33a76dd07e8fb1c4276bb1c7e2dd36",
+  "model": {
+    "relative_path": "kicad_agents/display_model_rv1805c3.py",
+    "sha256": "715e1b8b4497b859b759322787694159a91d223601aaa089cc7c303f9d89b153",
+    "actual_bounds_mm": [
+      3.7,
+      2.5,
+      0.9
+    ],
+    "source_face_colours": {
+      "termination": 10,
+      "ceramic": 1,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 10360,
+    "source_header": "\"\"\"Micro Crystal C3 per RV-1805-C3 v6.4 pp. 1\u20132, index at lower left.\"\"\"\nfrom kicad_agents.display_model_rv3028c7 import MATERIALS, INK\n\nPART = \"electronic_ic_clock_management_real_time_clock_son_10_micro_crystal_rv_1805_c3_ta_qc\"\nPACKAGE = \"micro_crystal_c3\"\nBOUNDS = [3.7, 2.5, .9]\nPAGE = 2\nMARKING = dict(policy=\"verified_literal\", text=\"1805\", maximum_width_mm=1.34,\n               maximum_height_mm=.42, offset_x_mm=.63, offset_y_mm=-.39, physical_aspect=True)\n\n\ndef solids():\n    import cadquery as cq\n\n    def box(x, y, z, w, d, h):\n        return cq.Workplane(\"XY\", origin=(x,y,z)).box(w,d,h,centered=(True,True,False))\n\n    core = box(0,0,.02,3.7,2.5,.68).edges(\"|Z\").fillet(.045)\n    for y in (-1,1):\n        for i in range(-2,3):\n            pad = box(.8*i,y*.975,0,.3,.55,.02)\n            if (i,y) == (-2,-1):\n                pad = pad.edges(\"|Z and >X and >Y\").chamfer(.086)\n            edge = box(.8*i,y*1.24,.02,.3,.02,.68)\n            core = core.cut(edge)\n            yield \"termination\", pad.union(edge).val()\n    yield \"ceramic\", core.val()\n    lid = box(0,0,.7,3.58,2.36,.198).edges(\"|Z\").fillet(.106)\n    yield \"coating\", lid.edges(\">Z\").fillet(.026).val()\n    yield \"pin_indicator\", cq.Workplane(\"XY\",origin=(-1.17,-.54,.898)).circle(.15).extrude(.002).val()\n",
+    "generator_sha256": "715e1b8b4497b859b759322787694159a91d223601aaa089cc7c303f9d89b153",
+    "adapter_sha256": "8b1fd708c8c4bb8368c3bc683472a11ee5273c34e2355975e612dc6c9bf4f921"
+  },
+  "marking": {
+    "text": "1805",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "12de9f14809204c1ea1ba8cf93172be10af9e4723854a12c56aba24917d1c47f"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.0,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "principled",
+          "base_color": {
+            "type": "rgb",
+            "value": [
+              0.79,
+              0.574,
+              0.254
+            ]
+          },
+          "roughness": 0.32,
+          "metallic": 1.0
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.054,
+              0.049,
+              0.042
+            ]
+          },
+          "alpha": 0.54,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 3.7,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "ceramic",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "2543553718b7cb0e3a1cd32046cff14124f8923fa379b31c4fd8eb1dc8e84ae8",
+      "bytes": 212367
+    },
+    "preview.webp": {
+      "sha256": "4326419cca7dd27460395074c82c521064ad047065f270dd79537963b2d6adb5",
+      "bytes": 7748
+    }
+  }
+}

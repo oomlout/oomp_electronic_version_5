@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_interface_i2c_address_translator_dfn_10_analog_devices_ltc4316idd_pbf",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "ltc4316idd",
+    "represented_manufacturer": "Analog Devices",
+    "represented_mpn": "LTC4316IDD#PBF",
+    "model": {
+      "relative_path": "kicad_agents/display_model_ltc4316idd.py",
+      "sha256": "1b1c7213fdc0994751ed3c9e4c53073703aa39de3c2a0e22952e5c0fe649d46f",
+      "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/4316fa.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3.0,
+        3.0,
+        0.75
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "LGSW",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_interface_i2c_address_translator_dfn_10_analog_devices_ltc4316idd_pbf/datsheet.pdf",
+        "sha256": "fdda8e30a52ebd49d18a4451ce2a55ff0e4c22d9f9429c527706d2132a0702bc",
+        "document": "Linear Technology / Analog Devices LTC4316 4316fa pp. 1\u20132, 5 and 13.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_ic_interface_i2c_address_translator_dfn_10_analog_devices_ltc4316idd_pbf/working.yaml",
+        "rule": "LGSW per p. 2 for both DD grades. Grade on shipping label only. Omit variable codes."
+      },
+      "appearance_status": "LGSW per p. 2 for both DD grades. Grade on shipping label only. Omit variable codes.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.66,
+      "maximum_height_mm": 0.46,
+      "offset_y_mm": 0.35
+    },
+    "appearance_status": "Drawing-based DD with chamfered ground paddle and rounded lead ends. Top dot, finish, type and alignment illustrative.",
+    "disable_bump_for": [
+      "coating",
+      "termination"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "45b9f6d8cf20a5285f6eeddcb543de90adfe02853c9327d9b6631447beead3da",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "9050ee0aa5d6ae08e08185bc0d76e0e35d936e8ff798dc0e1fb96698607606ab",
+  "model": {
+    "relative_path": "kicad_agents/display_model_ltc4316idd.py",
+    "sha256": "1b1c7213fdc0994751ed3c9e4c53073703aa39de3c2a0e22952e5c0fe649d46f",
+    "actual_bounds_mm": [
+      3.0,
+      3.0,
+      0.75
+    ],
+    "source_face_colours": {
+      "termination": 11,
+      "coating": 1
+    },
+    "triangle_count": 6288,
+    "source_header": "\"\"\"Linear Technology 05-08-1699 Rev C. Top view with pin 1 upper left.\"\"\"\nPART = \"electronic_ic_interface_i2c_address_translator_dfn_10_analog_devices_ltc4316idd_pbf\"\nPACKAGE = \"ltc4316idd\"\nPAGE = 2\nBOUNDS = [3., 3., .75]\nMARKING = dict(policy=\"verified_literal\", text=\"LGSW\", physical_aspect=True,\n               maximum_width_mm=1.66, maximum_height_mm=.46, offset_y_mm=.35)\nINK = (\"plastic\", [.145, .134, .116], .50)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.018, .016, .019], .49),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    body = cq.Workplane(\"XY\", origin=(0, 0, .025)).rect(3, 3).extrude(.725).edges(\">Z\").fillet(.027)\n    dot = cq.Workplane(\"XY\", origin=(-1.06, 1.06, .71)).circle(.14).extrude(.06)\n    body = body.cut(dot)\n    slug = (cq.Workplane(\"XY\").polyline([(-.825, -1.19), (.825, -1.19), (.825, 1.19),\n                                         (-.475, 1.19), (-.825, .84)]).close().extrude(.20))\n    body = body.cut(slug)\n    yield \"termination\", slug.val()\n    for sign in (-1, 1):\n        for pin in range(-2, 3):\n            foot = cq.Workplane(\"XY\").center(1.30 * sign, pin * .5).rect(.4, .25).extrude(.2)\n            foot = foot.edges(\"|Z\").edges(\"<X\" if sign > 0 else \">X\").fillet(.124)\n            body = body.cut(foot)\n            yield \"termination\", foot.val()\n    yield \"coating\", body.val()\n",
+    "generator_sha256": "1b1c7213fdc0994751ed3c9e4c53073703aa39de3c2a0e22952e5c0fe649d46f",
+    "adapter_sha256": "553f7b53e0d9ac6b947a5229f514c6b06aad847cd06f9a553994d8f5bcf1cc0f"
+  },
+  "marking": {
+    "text": "LGSW",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "fdda8e30a52ebd49d18a4451ce2a55ff0e4c22d9f9429c527706d2132a0702bc"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 3.93,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.018,
+              0.016,
+              0.019
+            ]
+          },
+          "alpha": 0.49,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.145,
+              0.134,
+              0.116
+            ]
+          },
+          "alpha": 0.5,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 3.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "39642cf58acb823b6e8eae6280330062303d3e540538bf616ff4b2ccca9b065c",
+      "bytes": 166735
+    },
+    "preview.webp": {
+      "sha256": "a2e585703a1addd59821b63498ed3b9c503c9cfdb3a2fa88338a20b4b336f60b",
+      "bytes": 4926
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "part_id": "electronic_ic_power_management_buck_module_qfn_20_monolithic_power_systems_mpm3610gqv_z",
+  "purpose": "display_only",
+  "recipe": {
+    "schema_version": 1,
+    "family": "ic",
+    "package": "mpm3610gqv_z",
+    "represented_manufacturer": "Monolithic Power Systems",
+    "represented_mpn": "MPM3610GQV-Z",
+    "model": {
+      "relative_path": "kicad_agents/display_model_mpm3610gqv_z.py",
+      "sha256": "b6e399336e3702baab61cefb26992ac273d71374eb31bd6fcd197724bd0bb2e5",
+      "source_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589834955842367488-C5183856.pdf",
+      "copyright": "OOMP drawing-based display illustration",
+      "license": "Project source, display only",
+      "expected_bounds_mm": [
+        3,
+        5,
+        1.6
+      ],
+      "dimension_tolerance_mm": 0.001,
+      "required_roles": [
+        "coating",
+        "termination",
+        "pin_indicator"
+      ],
+      "studio_bridge_sha256": "8f78d8d09f7a1e43c5f2196c5133091a8cbd43267b143d708030a54be6315fba"
+    },
+    "marking": {
+      "policy": "verified_literal",
+      "text": "MP\n3610\nM",
+      "font_file": "arialbd.ttf",
+      "evidence": {
+        "file": "config/zcode_part_details/electronic_ic_power_management_buck_module_qfn_20_monolithic_power_systems_mpm3610gqv_z/datsheet.pdf",
+        "sha256": "77339454d2a7a1d14fca1109b18fe57e8d445dc8f7b7554c5f44d2a56e51edf7",
+        "document": "MPS MPM3610 Rev. 1.01. Mark and pins p. 2, limits p. 3, pin functions p. 11 and assembly drawing p. 23.",
+        "page": 2,
+        "source_record": "config/zcode_part_details/electronic_ic_power_management_buck_module_qfn_20_monolithic_power_systems_mpm3610gqv_z/working.yaml",
+        "rule": "Page 2. MP prefix, 3610 and trailing M only. Leave space for year, week and lot. Underline omitted. Dot per p. 23."
+      },
+      "appearance_status": "Page 2. MP prefix, 3610 and trailing M only. Leave space for year, week and lot. Underline omitted. Dot per p. 23.",
+      "physical_aspect": true,
+      "maximum_width_mm": 1.75,
+      "maximum_height_mm": 0.46,
+      "text_regions_mm": [
+        [
+          "MP",
+          -0.43,
+          1.12,
+          0.87,
+          0.4
+        ],
+        [
+          "3610",
+          0,
+          0.45,
+          1.75,
+          0.4
+        ],
+        [
+          "M",
+          0.65,
+          -0.9,
+          0.44,
+          0.41
+        ]
+      ]
+    },
+    "appearance_status": "Nominal p. 23 outline with joined SW and OUT terminals. Centre NC contacts shown only on module. Simplified index and finger details.",
+    "disable_bump_for": [
+      "coating",
+      "termination",
+      "pin_indicator"
+    ],
+    "output": {
+      "pixels": 1400,
+      "samples": 256,
+      "thumbnail_pixels": 480
+    }
+  },
+  "input_fingerprint": "7e66b85b45ba1f65c49677493956d11ff1a4817826c873162aaefe4a15b4ba49",
+  "runtime": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "recipe_sha256": "ba39480e3a4da85e2f6ee7945fb4624893460f2340689dc9162d0b8684fc80f9",
+  "model": {
+    "relative_path": "kicad_agents/display_model_mpm3610gqv_z.py",
+    "sha256": "b6e399336e3702baab61cefb26992ac273d71374eb31bd6fcd197724bd0bb2e5",
+    "actual_bounds_mm": [
+      3.0,
+      5.0,
+      1.6
+    ],
+    "source_face_colours": {
+      "termination": 16,
+      "coating": 1,
+      "pin_indicator": 1
+    },
+    "triangle_count": 9312,
+    "source_header": "\"\"\"MPS MPM3610 Rev. 1.01 pp. 2 and 23. Integrated buck module.\"\"\"\nPART = \"electronic_ic_power_management_buck_module_qfn_20_monolithic_power_systems_mpm3610gqv_z\"\nPACKAGE = \"mpm3610gqv_z\"\nBOUNDS = [3, 5, 1.6]\nPAGE = 2\nMARKING = dict(policy=\"verified_literal\", text=\"MP\\n3610\\nM\", physical_aspect=True,\n               maximum_width_mm=1.75, maximum_height_mm=.46,\n               text_regions_mm=[[\"MP\",-.43,1.12,.87,.4],[\"3610\",0,.45,1.75,.4],\n                                [\"M\",.65,-.9,.44,.41]])\nINK = (\"plastic\", [.55, .52, .48], .47)\nMATERIALS = {\n    \"coating\": (\"plastic\", [.019, .018, .022], .46),\n    \"termination\": (\"metal\", [.74, .72, .68], .31),\n    \"pin_indicator\": INK,\n}\n\n\ndef solids():\n    import cadquery as cq\n\n    def land(x, y, w, d):\n        return cq.Workplane(\"XY\", origin=(x, y, 0)).box(w, d, .2, centered=(True, True, False))\n\n    body = cq.Workplane(\"XY\", origin=(0, 0, .025)).box(3, 5, 1.575, centered=(True, True, False))\n    body = body.edges(\"|Z\").fillet(.04).edges(\">Z\").fillet(.03)\n    pads = []\n    for sign in (-1, 1):\n        for x, length in ((.25, .8), (.75, .4), (1.25, .4)):\n            pads.append(land(sign*x, 2.5-length/2, .25, length))\n        for y, length in ((1.55, .45), (.9, .8), (.25, .8)):\n            pads.append(land(sign*(1.5-length/2), y, length, .25))\n        pad = land(sign*1., -1.25, .6, 1.95)\n        for y in (-.4, -1.25, -2.10):\n            pad = pad.union(land(sign*1.35, y, .30, .25))\n        pads.extend([pad, land(.25*sign, .575, .25, .40)])\n    for p in pads:\n        body = body.cut(p)\n        yield \"termination\", p.val()\n    dot = cq.Workplane(\"XY\", origin=(-.96, 1.91, 1.59)).circle(.16).extrude(.01)\n    yield \"coating\", body.cut(dot).val()\n    yield \"pin_indicator\", dot.val()\n",
+    "generator_sha256": "b6e399336e3702baab61cefb26992ac273d71374eb31bd6fcd197724bd0bb2e5",
+    "adapter_sha256": "395dcf48ee345449da446c0b1d4633ec96a234d9b37d1d887b929fbcb0e77abc"
+  },
+  "marking": {
+    "text": "MP\n3610\nM",
+    "font": {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "bitmap_size": [
+        1024,
+        512
+      ]
+    },
+    "evidence_sha256": "77339454d2a7a1d14fca1109b18fe57e8d445dc8f7b7554c5f44d2a56e51edf7"
+  },
+  "studio": {
+    "schema_version": 1,
+    "reference": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/screw_model_render.py",
+    "renderer": "Mitsuba 3 path tracer",
+    "note": "Electronics adaptation of the screw product studio: three softboxes, orthographic framing, neutral floor and filmic highlights. Does not claim identical Blender AgX colour management.",
+    "camera_direction": [
+      1.3,
+      -2.4,
+      2.4
+    ],
+    "framing_margin": 0.16,
+    "world_radiance": [
+      0.24,
+      0.26,
+      0.29
+    ],
+    "floor_reflectance": [
+      0.72,
+      0.73,
+      0.75
+    ],
+    "exposure": 1.25,
+    "denoise_strength": 3.0,
+    "seed": 7991,
+    "lights": [
+      {
+        "name": "key",
+        "position": [
+          -1.4,
+          -1.8,
+          2.5
+        ],
+        "half_size": [
+          1.0,
+          0.7
+        ],
+        "radiance": [
+          4.0,
+          3.85,
+          3.6
+        ]
+      },
+      {
+        "name": "fill",
+        "position": [
+          2.0,
+          -0.5,
+          1.5
+        ],
+        "half_size": [
+          0.6,
+          0.9
+        ],
+        "radiance": [
+          1.8,
+          2.0,
+          2.3
+        ]
+      },
+      {
+        "name": "rim",
+        "position": [
+          0.3,
+          1.8,
+          2.0
+        ],
+        "half_size": [
+          0.9,
+          0.3
+        ],
+        "radiance": [
+          4.5,
+          4.7,
+          5.0
+        ]
+      }
+    ]
+  },
+  "render": {
+    "variant": "cuda_ad_rgb",
+    "seconds": 2.59,
+    "samples": 256,
+    "pixels": 1400,
+    "materials": {
+      "termination": {
+        "type": "principled",
+        "base_color": {
+          "type": "rgb",
+          "value": [
+            0.61,
+            0.65,
+            0.7
+          ]
+        },
+        "metallic": 1.0,
+        "roughness": 0.24,
+        "anisotropic": 0.22
+      },
+      "ceramic": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.53,
+            0.5,
+            0.43
+          ]
+        },
+        "alpha": 0.3,
+        "int_ior": 1.52
+      },
+      "pin_indicator": {
+        "type": "roughplastic",
+        "diffuse_reflectance": {
+          "type": "rgb",
+          "value": [
+            0.48,
+            0.47,
+            0.44
+          ]
+        },
+        "alpha": 0.4,
+        "int_ior": 1.48
+      },
+      "coating": {
+        "type": "blendbsdf",
+        "weight": {
+          "type": "bitmap",
+          "filename": "marking.png",
+          "raw": true,
+          "wrap_mode": "clamp"
+        },
+        "body": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.019,
+              0.018,
+              0.022
+            ]
+          },
+          "alpha": 0.46,
+          "int_ior": 1.52
+        },
+        "ink": {
+          "type": "roughplastic",
+          "diffuse_reflectance": {
+            "type": "rgb",
+            "value": [
+              0.55,
+              0.52,
+              0.48
+            ]
+          },
+          "alpha": 0.47,
+          "int_ior": 1.52
+        }
+      }
+    },
+    "normalized_unit_mm": 5.0,
+    "tone_mapping": "ACES fitted curve then sRGB; not Blender AgX",
+    "nonfinite_pixels_repaired": 0,
+    "bump_disabled_roles": [
+      "termination",
+      "coating",
+      "pin_indicator"
+    ],
+    "denoising": {
+      "method": "OpenCV non-local means",
+      "strength": 3.0
+    }
+  },
+  "renderer_source_sha256": "5dccf8cdd166f63722bd3f9f443643659bc7d400f6192e0e7be374a7be914b73",
+  "artifacts": {
+    "render.png": {
+      "sha256": "4c84a7a339ccbc44fb8a04ec045c13c1a106d15e724629c16aae2add7eb2f9fc",
+      "bytes": 194432
+    },
+    "preview.webp": {
+      "sha256": "9980cee8b4618101546b21f37b0851faf121035995d8b2267385010967827f6d",
+      "bytes": 6282
+    }
+  }
+}
