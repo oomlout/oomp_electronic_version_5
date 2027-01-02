@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/logic/hex_buffer_level_shifter/soic_16/nexperia/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`8SJ0E`** or the three words **throw rigid salad**.
+Find this part by its short code **`8SJ0EC`** or the three words **throw rigid salad**.
 
 
 
@@ -32,7 +32,7 @@ Find this part by its short code **`8SJ0E`** or the three words **throw rigid sa
 | OOMP ID | `electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653` |
 | Type | IC |
 | Package / style | soic 16 |
-| Length &#x00D7; width | 9.9 &#x00D7; 3.9 mm |
+| Outline | 9.80&#x2013;10.00 &#x00D7; 5.80&#x2013;6.20 mm |
 | Documented pins | 16 |
 
 
@@ -56,7 +56,9 @@ Find this part by its short code **`8SJ0E`** or the three words **throw rigid sa
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -162,6 +164,9 @@ Nexperia 74HC4050 Rev. 6, 12 March 2023. Package ordering table p. 1 and pinout 
 | --- | :---: | --- |
 | **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -212,6 +217,7 @@ Nexperia 74HC4050 Rev. 6, 12 March 2023. Package ordering table p. 1 and pinout 
 | **Scene** | — | [BLEND](data/intake_render/scene.blend) |
 | **Soic-16 3.9x9.9mm p1.27mm** | — | [STEP](data/kicad_models/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

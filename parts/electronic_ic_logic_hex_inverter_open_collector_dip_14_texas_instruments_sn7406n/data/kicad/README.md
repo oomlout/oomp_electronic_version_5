@@ -8,6 +8,6 @@
 
 All three assets are available.
 
-Silkscreen code: `506SR`. Source provenance: [manifest](manifest.yaml).
+Silkscreen code: `506SRQ`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).
