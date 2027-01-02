@@ -30,7 +30,7 @@ Find this part by its short code **`6ILNJC`** or the three words **poem can shal
 | OOMP ID | `electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g` |
 | Type | Diode |
 | Package / style | sod 123fl |
-| Length &#x00D7; width | 2.7 &#x00D7; 1.65 mm |
+| Outline | 2.7 &#x00D7; 1.65 mm |
 | Documented pins | 2 |
 
 
@@ -54,7 +54,9 @@ Find this part by its short code **`6ILNJC`** or the three words **poem can shal
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -141,6 +143,7 @@ onsemi MBR120VLSFT1/D Rev. 5, June 2025. PDF p. 1 identifies the exact order cod
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **Hand-solder footprint guide** | — | [MD](data/kicad/hand_solder/README.md) |
@@ -156,6 +159,7 @@ onsemi MBR120VLSFT1/D Rev. 5, June 2025. PDF p. 1 identifies the exact order cod
 | **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

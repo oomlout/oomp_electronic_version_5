@@ -144,6 +144,16 @@ oomlout_ai_roboclick_3:
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -235,6 +245,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: 1N5817RLG
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -262,15 +282,15 @@ oomlout_ai_roboclick_4:
           value: Diode
         - title: Package / style
           value: do 41
-        - title: Length × width
-          value: 10.96 × 2.4 mm
+        - title: Outline
+          value: 5.20 MAX × Ø2.70 MAX mm
         - title: Documented pins
           value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_do_41_onsemi_1n5817rlg
         summary: onsemi 1N5817RLG 20 V 1 A axial Schottky barrier rectifier, DO-41
           is an OOMP electronic diode definition. It uses the do 41 package or form
-          factor. Its listed length and width are 10.96 × 2.4 mm. The definition includes
-          2 documented pins.
+          factor. The drawing shows an outline of 5.20 MAX × Ø2.70 MAX mm. The definition
+          includes 2 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -321,12 +341,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -352,7 +373,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -393,15 +414,15 @@ part_page:
     value: Diode
   - title: Package / style
     value: do 41
-  - title: Length × width
-    value: 10.96 × 2.4 mm
+  - title: Outline
+    value: 5.20 MAX × Ø2.70 MAX mm
   - title: Documented pins
     value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_do_41_onsemi_1n5817rlg
   summary: onsemi 1N5817RLG 20 V 1 A axial Schottky barrier rectifier, DO-41 is an
-    OOMP electronic diode definition. It uses the do 41 package or form factor. Its
-    listed length and width are 10.96 × 2.4 mm. The definition includes 2 documented
-    pins.
+    OOMP electronic diode definition. It uses the do 41 package or form factor. The
+    drawing shows an outline of 5.20 MAX × Ø2.70 MAX mm. The definition includes 2
+    documented pins.
   taxonomy:
   - level: 1
     value: electronic
