@@ -98,9 +98,9 @@ md5_10_upper: 79186CC796
 md5_5: '79186'
 md5_5_upper: '79186'
 md5_6: 79186c
-md5_6_alpha: 4q3jg
+md5_6_alpha: 4q3jgr
 md5_6_alpha_legacy: 4q3jg
-md5_6_alpha_upper: 4Q3JG
+md5_6_alpha_upper: 4Q3JGR
 md5_6_upper: 79186C
 name: Electronic Ic Interface Usb To I2C Uart Qfn 16 Ep Microchip Mcp2221A I Ml
 name_no_class: Electronic Ic Interface Usb To I2C Uart Qfn 16 Ep Microchip Mcp2221A
@@ -151,6 +151,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -249,6 +259,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: MCP2221A-I/ML
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -321,14 +341,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: qfn 16 ep
-        - title: Length × width
+        - title: Outline
           value: 4.0 × 4.0 mm
         - title: Documented pins
           value: 17
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_usb_to_i2c_uart_qfn_16_ep_microchip_mcp2221a_i_ml
         summary: Microchip MCP2221A-I/ML USB to I2C and UART bridge with GPIO QFN-16
           is an OOMP electronic ic definition. It uses the qfn 16 ep package or form
-          factor. Its listed length and width are 4.0 × 4.0 mm. The definition includes
+          factor. The drawing shows an outline of 4.0 × 4.0 mm. The definition includes
           17 documented pins.
         taxonomy:
         - level: 1
@@ -442,12 +462,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -473,7 +494,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -559,14 +580,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: qfn 16 ep
-  - title: Length × width
+  - title: Outline
     value: 4.0 × 4.0 mm
   - title: Documented pins
     value: 17
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_usb_to_i2c_uart_qfn_16_ep_microchip_mcp2221a_i_ml
   summary: Microchip MCP2221A-I/ML USB to I2C and UART bridge with GPIO QFN-16 is
     an OOMP electronic ic definition. It uses the qfn 16 ep package or form factor.
-    Its listed length and width are 4.0 × 4.0 mm. The definition includes 17 documented
+    The drawing shows an outline of 4.0 × 4.0 mm. The definition includes 17 documented
     pins.
   taxonomy:
   - level: 1
