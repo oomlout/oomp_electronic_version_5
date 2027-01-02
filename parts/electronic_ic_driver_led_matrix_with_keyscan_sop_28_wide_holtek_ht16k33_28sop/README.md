@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/driver/led_matrix_with_keyscan/sop_28_wide/holtek/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`27XON`** or the three words **decline drama universe**.
+Find this part by its short code **`27XONM`** or the three words **decline drama universe**.
 
 
 
@@ -30,7 +30,7 @@ Find this part by its short code **`27XON`** or the three words **decline drama 
 | OOMP ID | `electronic_ic_driver_led_matrix_with_keyscan_sop_28_wide_holtek_ht16k33_28sop` |
 | Type | IC |
 | Package / style | sop 28 wide |
-| Length &#x00D7; width | 17.905 &#x00D7; 7.5 mm |
+| Outline | 17.905 &#x00D7; 7.5 mm |
 | Documented pins | 28 |
 
 
@@ -54,7 +54,9 @@ Find this part by its short code **`27XON`** or the three words **decline drama 
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -170,6 +172,8 @@ Holtek HT16K33 Rev. 1.10 via Adafruit, 28 SOP-A pin assignment PDF p. 6, 300 mil
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -195,6 +199,7 @@ Holtek HT16K33 Rev. 1.10 via Adafruit, 28 SOP-A pin assignment PDF p. 6, 300 mil
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Soic-28w 7.5x17.9mm p1.27mm** | — | [STEP](data/kicad_models/Package_SO.3dshapes/SOIC-28W_7.5x17.9mm_P1.27mm.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
