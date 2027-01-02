@@ -7,6 +7,6 @@
 
 - Official hand_solder footprint unavailable: not selected
 
-Silkscreen code: `PGF4`. Source provenance: [manifest](manifest.yaml).
+Silkscreen code: `PGF4FJ`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

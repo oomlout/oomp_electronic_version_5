@@ -102,9 +102,9 @@ md5_10_upper: 81C7DFF08A
 md5_5: 81c7d
 md5_5_upper: 81C7D
 md5_6: 81c7df
-md5_6_alpha: 52aqn
+md5_6_alpha: 52aqnt
 md5_6_alpha_legacy: 52aqn
-md5_6_alpha_upper: 52AQN
+md5_6_alpha_upper: 52AQNT
 md5_6_upper: 81C7DF
 name: Electronic Ic Sensor Time Of Flight Olga 12 Stmicroelectronics Vl53L1Cxv0Fy
   1
@@ -159,6 +159,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -263,6 +273,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C190004
       part_number_manufacturer: VL53L1CXV0FY/1
       part_page:
@@ -324,14 +344,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: olga 12
-        - title: Length × width
+        - title: Outline
           value: 4.9 × 2.5 mm
         - title: Documented pins
           value: 12
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l1cxv0fy_1
         summary: STMicroelectronics VL53L1CXV0FY/1 long-distance time-of-flight sensor,
           optical LGA-12 is an OOMP electronic ic definition. It uses the olga 12
-          package or form factor. Its listed length and width are 4.9 × 2.5 mm. The
+          package or form factor. The drawing shows an outline of 4.9 × 2.5 mm. The
           definition includes 12 documented pins.
         taxonomy:
         - level: 1
@@ -425,12 +445,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -456,7 +477,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -531,14 +552,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: olga 12
-  - title: Length × width
+  - title: Outline
     value: 4.9 × 2.5 mm
   - title: Documented pins
     value: 12
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_time_of_flight_olga_12_stmicroelectronics_vl53l1cxv0fy_1
   summary: STMicroelectronics VL53L1CXV0FY/1 long-distance time-of-flight sensor,
     optical LGA-12 is an OOMP electronic ic definition. It uses the olga 12 package
-    or form factor. Its listed length and width are 4.9 × 2.5 mm. The definition includes
+    or form factor. The drawing shows an outline of 4.9 × 2.5 mm. The definition includes
     12 documented pins.
   taxonomy:
   - level: 1

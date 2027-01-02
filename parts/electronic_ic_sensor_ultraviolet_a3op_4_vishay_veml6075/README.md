@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/sensor/ultraviolet/a3op_4/vishay/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`9OY19`** or the three words **wear foil insect**.
+Find this part by its short code **`9OY19D`** or the three words **wear foil insect**.
 
 
 
@@ -29,7 +29,7 @@ Find this part by its short code **`9OY19`** or the three words **wear foil inse
 | OOMP ID | `electronic_ic_sensor_ultraviolet_a3op_4_vishay_veml6075` |
 | Type | IC |
 | Package / style | a3op 4 |
-| Length &#x00D7; width | 2 &#x00D7; 1.25 mm |
+| Outline | 2 &#x00D7; 1.25 mm |
 | Documented pins | 4 |
 
 
@@ -141,6 +141,7 @@ Vishay 84304 Rev. 1.2 pp. 1&#x2013;2 ordering, ratings and pins. P. 8 Fig. 8 dim
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
@@ -152,6 +153,7 @@ Vishay 84304 Rev. 1.2 pp. 1&#x2013;2 ordering, ratings and pins. P. 8 Fig. 8 dim
 | **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

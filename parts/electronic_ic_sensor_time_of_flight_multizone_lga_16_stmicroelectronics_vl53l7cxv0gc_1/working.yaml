@@ -106,9 +106,9 @@ md5_10_upper: 971ED80688
 md5_5: 971ed
 md5_5_upper: 971ED
 md5_6: 971ed8
-md5_6_alpha: 5w9ug
+md5_6_alpha: 5w9ugy
 md5_6_alpha_legacy: 5w9ug
-md5_6_alpha_upper: 5W9UG
+md5_6_alpha_upper: 5W9UGY
 md5_6_upper: 971ED8
 name: Electronic Ic Sensor Time Of Flight Multizone Lga 16 Stmicroelectronics Vl53L7Cxv0Gc
   1
@@ -163,6 +163,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -272,6 +282,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C5270520
       part_number_manufacturer: VL53L7CXV0GC/1
       part_page:
@@ -348,14 +368,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: lga 16
-        - title: Length × width
+        - title: Outline
           value: 6.4 × 3.03 mm
         - title: Documented pins
           value: 17
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l7cxv0gc_1
         summary: STMicroelectronics VL53L7CXV0GC/1 90° multizone time-of-flight sensor
           optical LGA-16 with liner is an OOMP electronic ic definition. It uses the
-          lga 16 package or form factor. Its listed length and width are 6.4 × 3.03
+          lga 16 package or form factor. The drawing shows an outline of 6.4 × 3.03
           mm. The definition includes 17 documented pins.
         taxonomy:
         - level: 1
@@ -469,12 +489,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -500,7 +521,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -590,14 +611,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: lga 16
-  - title: Length × width
+  - title: Outline
     value: 6.4 × 3.03 mm
   - title: Documented pins
     value: 17
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_time_of_flight_multizone_lga_16_stmicroelectronics_vl53l7cxv0gc_1
   summary: STMicroelectronics VL53L7CXV0GC/1 90° multizone time-of-flight sensor optical
     LGA-16 with liner is an OOMP electronic ic definition. It uses the lga 16 package
-    or form factor. Its listed length and width are 6.4 × 3.03 mm. The definition
+    or form factor. The drawing shows an outline of 6.4 × 3.03 mm. The definition
     includes 17 documented pins.
   taxonomy:
   - level: 1
