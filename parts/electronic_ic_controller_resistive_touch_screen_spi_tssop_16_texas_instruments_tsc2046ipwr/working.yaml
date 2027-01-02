@@ -94,9 +94,9 @@ md5_10_upper: 0402169150
 md5_5: '04021'
 md5_5_upper: '04021'
 md5_6: '040216'
-md5_6_alpha: 5mom
+md5_6_alpha: 5momcs
 md5_6_alpha_legacy: 5mom
-md5_6_alpha_upper: 5MOM
+md5_6_alpha_upper: 5MOMCS
 md5_6_upper: '040216'
 name: Electronic Ic Controller Resistive Touch Screen Spi Tssop 16 Texas Instruments
   Tsc2046Ipwr
@@ -151,6 +151,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -246,6 +256,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: TSC2046IPWR
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -315,15 +335,15 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: tssop 16
-        - title: Length × width
-          value: 5.0 × 4.4 mm
+        - title: Outline
+          value: 4.90–5.10 × 6.20–6.60 mm
         - title: Documented pins
           value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_controller_resistive_touch_screen_spi_tssop_16_texas_instruments_tsc2046ipwr
         summary: Texas Instruments TSC2046IPWR SPI four-wire resistive touchscreen
           controller TSSOP-16 is an OOMP electronic ic definition. It uses the tssop
-          16 package or form factor. Its listed length and width are 5.0 × 4.4 mm.
-          The definition includes 16 documented pins.
+          16 package or form factor. The drawing shows an outline of 4.90–5.10 × 6.20–6.60
+          mm. The definition includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -432,12 +452,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -463,7 +484,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -546,15 +567,15 @@ part_page:
     value: Ic
   - title: Package / style
     value: tssop 16
-  - title: Length × width
-    value: 5.0 × 4.4 mm
+  - title: Outline
+    value: 4.90–5.10 × 6.20–6.60 mm
   - title: Documented pins
     value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_controller_resistive_touch_screen_spi_tssop_16_texas_instruments_tsc2046ipwr
   summary: Texas Instruments TSC2046IPWR SPI four-wire resistive touchscreen controller
     TSSOP-16 is an OOMP electronic ic definition. It uses the tssop 16 package or
-    form factor. Its listed length and width are 5.0 × 4.4 mm. The definition includes
-    16 documented pins.
+    form factor. The drawing shows an outline of 4.90–5.10 × 6.20–6.60 mm. The definition
+    includes 16 documented pins.
   taxonomy:
   - level: 1
     value: electronic

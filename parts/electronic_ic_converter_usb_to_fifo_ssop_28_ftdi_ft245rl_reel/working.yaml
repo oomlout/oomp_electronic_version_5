@@ -94,9 +94,9 @@ md5_10_upper: 850D2F4C0E
 md5_5: 850d2
 md5_5_upper: 850D2
 md5_6: 850d2f
-md5_6_alpha: 56w4v
+md5_6_alpha: 56w4vz
 md5_6_alpha_legacy: 56w4v
-md5_6_alpha_upper: 56W4V
+md5_6_alpha_upper: 56W4VZ
 md5_6_upper: 850D2F
 name: Electronic Ic Converter Usb To Fifo Ssop 28 Ftdi Ft245Rl Reel
 name_no_class: Electronic Ic Converter Usb To Fifo Ssop 28 Ftdi Ft245Rl Reel
@@ -141,6 +141,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -230,6 +240,16 @@ oomlout_ai_roboclick_4:
           regenerate_pngs: false
           timeout: '600'
         description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       part_number_jlcpcb: C12633
@@ -341,14 +361,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: ssop 28
-        - title: Length × width
+        - title: Outline
           value: 7.8 × 10.2 mm
         - title: Documented pins
           value: 28
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_fifo_ssop_28_ftdi_ft245rl_reel
         summary: FTDI FT245RL-REEL USB to 8-bit FIFO bridge, SSOP-28 is an OOMP electronic
-          ic definition. It uses the ssop 28 package or form factor. Its listed length
-          and width are 7.8 × 10.2 mm. The definition includes 28 documented pins.
+          ic definition. It uses the ssop 28 package or form factor. The drawing shows
+          an outline of 7.8 × 10.2 mm. The definition includes 28 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -505,12 +525,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -536,7 +557,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -659,14 +680,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: ssop 28
-  - title: Length × width
+  - title: Outline
     value: 7.8 × 10.2 mm
   - title: Documented pins
     value: 28
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_converter_usb_to_fifo_ssop_28_ftdi_ft245rl_reel
   summary: FTDI FT245RL-REEL USB to 8-bit FIFO bridge, SSOP-28 is an OOMP electronic
-    ic definition. It uses the ssop 28 package or form factor. Its listed length and
-    width are 7.8 × 10.2 mm. The definition includes 28 documented pins.
+    ic definition. It uses the ssop 28 package or form factor. The drawing shows an
+    outline of 7.8 × 10.2 mm. The definition includes 28 documented pins.
   taxonomy:
   - level: 1
     value: electronic

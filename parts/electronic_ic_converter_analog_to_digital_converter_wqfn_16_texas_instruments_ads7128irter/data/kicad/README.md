@@ -9,6 +9,6 @@
 
 Solder exposed pad 17 to ground. Use a 0.125 mm stencil with one 1.55 mm square aperture on the 1.68 mm pad. Review board thermal design. Fill, plug or tent optional vias under paste. Connect DECAP to GND through 1 µF. ALERT defaults to open drain and needs a pull-up in that mode. Push-pull is selectable. Verify the address resistor to GND or DECAP.
 
-Silkscreen code: `3RBEW`. Source provenance: [manifest](manifest.yaml).
+Silkscreen code: `3RBEWG`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

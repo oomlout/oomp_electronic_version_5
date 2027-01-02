@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/driver/dual_h_bridge_motor/wson_12_2x3_mm/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`6E7ZX`** or the three words **physical copper envelope**.
+Find this part by its short code **`6E7ZXR`** or the three words **physical copper envelope**.
 
 
 
@@ -33,7 +33,7 @@ Find this part by its short code **`6E7ZX`** or the three words **physical coppe
 | OOMP ID | `electronic_ic_driver_dual_h_bridge_motor_wson_12_2x3_mm_texas_instruments_drv8835dssr` |
 | Type | IC |
 | Package / style | wson 12 2x3 mm |
-| Length &#x00D7; width | 3 &#x00D7; 2 mm |
+| Outline | 3 &#x00D7; 2 mm |
 | Documented pins | 13 |
 
 
@@ -56,7 +56,9 @@ Find this part by its short code **`6E7ZX`** or the three words **physical coppe
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -153,6 +155,7 @@ TI ZHCS380D pp. 1 and 3 supplies and terminal assignments, p. 12 DSSR, pp. 16&#x
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
@@ -164,6 +167,7 @@ TI ZHCS380D pp. 1 and 3 supplies and terminal assignments, p. 12 DSSR, pp. 16&#x
 | **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
