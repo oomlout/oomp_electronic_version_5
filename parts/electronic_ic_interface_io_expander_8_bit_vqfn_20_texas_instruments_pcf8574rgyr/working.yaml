@@ -97,9 +97,9 @@ md5_10_upper: 3B61492AE9
 md5_5: 3b614
 md5_5_upper: 3B614
 md5_6: 3b6149
-md5_6_alpha: 2beq1
+md5_6_alpha: 2beq1s
 md5_6_alpha_legacy: 2beq1
-md5_6_alpha_upper: 2BEQ1
+md5_6_alpha_upper: 2BEQ1S
 md5_6_upper: 3B6149
 name: Electronic Ic Interface Io Expander 8 Bit Vqfn 20 Texas Instruments Pcf8574Rgyr
 name_no_class: Electronic Ic Interface Io Expander 8 Bit Vqfn 20 Texas Instruments
@@ -147,6 +147,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -243,6 +253,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: PCF8574RGYR
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -327,14 +347,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: vqfn 20
-        - title: Length × width
+        - title: Outline
           value: 3.5 × 4.5 mm
         - title: Documented pins
           value: 21
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_io_expander_8_bit_vqfn_20_texas_instruments_pcf8574rgyr
         summary: Texas Instruments PCF8574RGYR 8-bit I2C I/O expander VQFN-20 is an
           OOMP electronic ic definition. It uses the vqfn 20 package or form factor.
-          Its listed length and width are 3.5 × 4.5 mm. The definition includes 21
+          The drawing shows an outline of 3.5 × 4.5 mm. The definition includes 21
           documented pins.
         taxonomy:
         - level: 1
@@ -464,12 +484,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -495,7 +516,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -593,14 +614,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: vqfn 20
-  - title: Length × width
+  - title: Outline
     value: 3.5 × 4.5 mm
   - title: Documented pins
     value: 21
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_interface_io_expander_8_bit_vqfn_20_texas_instruments_pcf8574rgyr
   summary: Texas Instruments PCF8574RGYR 8-bit I2C I/O expander VQFN-20 is an OOMP
-    electronic ic definition. It uses the vqfn 20 package or form factor. Its listed
-    length and width are 3.5 × 4.5 mm. The definition includes 21 documented pins.
+    electronic ic definition. It uses the vqfn 20 package or form factor. The drawing
+    shows an outline of 3.5 × 4.5 mm. The definition includes 21 documented pins.
   taxonomy:
   - level: 1
     value: electronic

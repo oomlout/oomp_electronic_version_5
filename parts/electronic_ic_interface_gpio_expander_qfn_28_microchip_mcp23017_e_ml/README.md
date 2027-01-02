@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/interface/gpio_expander/qfn_28/microchip/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`3458W`** or the three words **exist region cost**.
+Find this part by its short code **`3458WZ`** or the three words **exist region cost**.
 
 
 
@@ -33,7 +33,7 @@ Find this part by its short code **`3458W`** or the three words **exist region c
 | OOMP ID | `electronic_ic_interface_gpio_expander_qfn_28_microchip_mcp23017_e_ml` |
 | Type | IC |
 | Package / style | qfn 28 |
-| Length &#x00D7; width | 6 &#x00D7; 6 mm |
+| Outline | 6 &#x00D7; 6 mm |
 | Documented pins | 29 |
 
 
@@ -57,7 +57,9 @@ Find this part by its short code **`3458W`** or the three words **exist region c
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -170,6 +172,8 @@ Microchip DS20001952D pp. 1, 11, 26&#x2013;29 and 38. QFN ML. See Table 2-1 outp
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -195,6 +199,7 @@ Microchip DS20001952D pp. 1, 11, 26&#x2013;29 and 38. QFN ML. See Table 2-1 outp
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Qfn-28-1ep 6x6mm p0.65mm ep4.25x4.25mm** | — | [STEP](data/kicad_models/Package_DFN_QFN.3dshapes/QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
