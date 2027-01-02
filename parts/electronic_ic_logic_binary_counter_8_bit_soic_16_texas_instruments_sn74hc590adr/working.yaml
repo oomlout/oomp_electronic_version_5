@@ -94,9 +94,9 @@ md5_10_upper: 3C4D44F2D5
 md5_5: 3c4d4
 md5_5_upper: 3C4D4
 md5_6: 3c4d44
-md5_6_alpha: 2cpc4
+md5_6_alpha: 2cpc4x
 md5_6_alpha_legacy: 2cpc4
-md5_6_alpha_upper: 2CPC4
+md5_6_alpha_upper: 2CPC4X
 md5_6_upper: 3C4D44
 name: Electronic Ic Logic Binary Counter 8 Bit Soic 16 Texas Instruments Sn74Hc590Adr
 name_no_class: Electronic Ic Logic Binary Counter 8 Bit Soic 16 Texas Instruments
@@ -146,6 +146,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -241,6 +251,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C2652997
       part_number_manufacturer: SN74HC590ADR
       part_page:
@@ -314,14 +334,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: soic 16
-        - title: Length × width
+        - title: Outline
           value: 6 × 9.9 mm
         - title: Documented pins
           value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_binary_counter_8_bit_soic_16_texas_instruments_sn74hc590adr
         summary: Texas Instruments SN74HC590ADR 8-bit binary counter with registered
           tri-state outputs, SOIC-16 is an OOMP electronic ic definition. It uses
-          the soic 16 package or form factor. Its listed length and width are 6 ×
+          the soic 16 package or form factor. The drawing shows an outline of 6 ×
           9.9 mm. The definition includes 16 documented pins.
         taxonomy:
         - level: 1
@@ -431,12 +451,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -462,7 +483,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -549,14 +570,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: soic 16
-  - title: Length × width
+  - title: Outline
     value: 6 × 9.9 mm
   - title: Documented pins
     value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_binary_counter_8_bit_soic_16_texas_instruments_sn74hc590adr
   summary: Texas Instruments SN74HC590ADR 8-bit binary counter with registered tri-state
     outputs, SOIC-16 is an OOMP electronic ic definition. It uses the soic 16 package
-    or form factor. Its listed length and width are 6 × 9.9 mm. The definition includes
+    or form factor. The drawing shows an outline of 6 × 9.9 mm. The definition includes
     16 documented pins.
   taxonomy:
   - level: 1

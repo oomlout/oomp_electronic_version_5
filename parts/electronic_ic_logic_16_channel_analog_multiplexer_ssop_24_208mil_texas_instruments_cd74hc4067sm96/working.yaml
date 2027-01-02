@@ -98,9 +98,9 @@ md5_10_upper: 9627954DCF
 md5_5: '96279'
 md5_5_upper: '96279'
 md5_6: '962795'
-md5_6_alpha: 5ux05
+md5_6_alpha: 5ux05t
 md5_6_alpha_legacy: 5ux05
-md5_6_alpha_upper: 5UX05
+md5_6_alpha_upper: 5UX05T
 md5_6_upper: '962795'
 name: Electronic Ic Logic 16 Channel Analog Multiplexer Ssop 24 208Mil Texas Instruments
   Cd74Hc4067Sm96
@@ -155,6 +155,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -254,6 +264,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C98457
       part_number_manufacturer: CD74HC4067SM96
       part_page:
@@ -351,14 +371,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: ssop 24 208mil
-        - title: Length × width
+        - title: Outline
           value: 8.2 × 5.3 mm
         - title: Documented pins
           value: 24
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_channel_analog_multiplexer_ssop_24_208mil_texas_instruments_cd74hc4067sm96
         summary: Texas Instruments CD74HC4067SM96 16-channel analog multiplexer and
           demultiplexer, SSOP-24 is an OOMP electronic ic definition. It uses the
-          ssop 24 208mil package or form factor. Its listed length and width are 8.2
+          ssop 24 208mil package or form factor. The drawing shows an outline of 8.2
           × 5.3 mm. The definition includes 24 documented pins.
         taxonomy:
         - level: 1
@@ -500,12 +520,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -531,7 +552,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -642,14 +663,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: ssop 24 208mil
-  - title: Length × width
+  - title: Outline
     value: 8.2 × 5.3 mm
   - title: Documented pins
     value: 24
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_16_channel_analog_multiplexer_ssop_24_208mil_texas_instruments_cd74hc4067sm96
   summary: Texas Instruments CD74HC4067SM96 16-channel analog multiplexer and demultiplexer,
     SSOP-24 is an OOMP electronic ic definition. It uses the ssop 24 208mil package
-    or form factor. Its listed length and width are 8.2 × 5.3 mm. The definition includes
+    or form factor. The drawing shows an outline of 8.2 × 5.3 mm. The definition includes
     24 documented pins.
   taxonomy:
   - level: 1
