@@ -93,9 +93,9 @@ md5_10_upper: 7A1AE19A68
 md5_5: 7a1ae
 md5_5_upper: 7A1AE
 md5_6: 7a1ae1
-md5_6_alpha: 4rild
+md5_6_alpha: 4rildz
 md5_6_alpha_legacy: 4rild
-md5_6_alpha_upper: 4RILD
+md5_6_alpha_upper: 4RILDZ
 md5_6_upper: 7A1AE1
 name: Electronic Ic Amplifier Microphone Preamplifier Sc 70 5 Maxim Integrated Max4466Exk
   T
@@ -146,6 +146,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -237,6 +247,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: MAX4466EXK+T
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -273,14 +293,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: sc 70 5
-        - title: Length × width
+        - title: Outline
           value: 2.1 × 2.0 mm
         - title: Documented pins
           value: 5
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_microphone_preamplifier_sc_70_5_maxim_integrated_max4466exk_t
         summary: Maxim Integrated MAX4466EXK+T microphone preamplifier, SC-70-5 is
           an OOMP electronic ic definition. It uses the sc 70 5 package or form factor.
-          Its listed length and width are 2.1 × 2.0 mm. The definition includes 5
+          The drawing shows an outline of 2.1 × 2.0 mm. The definition includes 5
           documented pins.
         taxonomy:
         - level: 1
@@ -346,12 +366,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -377,7 +398,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -427,14 +448,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: sc 70 5
-  - title: Length × width
+  - title: Outline
     value: 2.1 × 2.0 mm
   - title: Documented pins
     value: 5
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_microphone_preamplifier_sc_70_5_maxim_integrated_max4466exk_t
   summary: Maxim Integrated MAX4466EXK+T microphone preamplifier, SC-70-5 is an OOMP
-    electronic ic definition. It uses the sc 70 5 package or form factor. Its listed
-    length and width are 2.1 × 2.0 mm. The definition includes 5 documented pins.
+    electronic ic definition. It uses the sc 70 5 package or form factor. The drawing
+    shows an outline of 2.1 × 2.0 mm. The definition includes 5 documented pins.
   taxonomy:
   - level: 1
     value: electronic
