@@ -33,7 +33,7 @@ Find this part by its short code **`3BU5II`** or the three words **fetch lobster
 | OOMP ID | `electronic_switch_toggle_spdt_through_hole_right_angle_on_on_toptek_mts_102_c3` |
 | Type | Switch |
 | Package / style | toggle |
-| Length &#x00D7; width | 13.2 &#x00D7; 27.75 mm |
+| Outline | 13.2 &#x00D7; 27.75 mm |
 | Documented pins | 5 |
 
 
@@ -165,6 +165,9 @@ Toptek Toggle Switch pp. 2-3. MTS ordering key and AC ratings p. 2. Exact MTS-10
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -192,6 +195,7 @@ Toptek Toggle Switch pp. 2-3. MTS ordering key and AC ratings p. 2. Exact MTS-10
 | **Front PCB placement** | <img src="data/drawings/placement_300.png" alt="Front PCB placement" width="160"> | [SVG](data/drawings/placement.svg) · [PNG](data/drawings/placement.png) · [Preview](data/drawings/placement_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

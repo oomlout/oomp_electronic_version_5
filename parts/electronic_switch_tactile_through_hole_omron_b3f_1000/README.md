@@ -34,7 +34,7 @@ Provisional illustration from the selected KiCad model. The text is a scene labe
 | OOMP ID | `electronic_switch_tactile_through_hole_omron_b3f_1000` |
 | Type | Switch |
 | Package / style | tactile |
-| Length &#x00D7; width | 6.0 &#x00D7; 6.0 mm |
+| Outline | 6.0 &#x00D7; 6.0 mm |
 | Documented pins | 2 |
 
 
@@ -143,6 +143,9 @@ Omron B3F datasheet pages 1&#x2013;4: silver contacts, ivory flat plunger, 0.98 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -179,6 +182,7 @@ Omron B3F datasheet pages 1&#x2013;4: silver contacts, ivory flat plunger, 0.98 
 | **Scene** | — | [BLEND](data/intake_render/scene.blend) |
 | **Sw th tactile omron b3f-100x** | — | [STEP](data/kicad_models/Button_Switch_THT.3dshapes/SW_TH_Tactile_Omron_B3F-100x.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
