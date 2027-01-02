@@ -89,9 +89,9 @@ md5_10_upper: D37C37E175
 md5_5: d37c3
 md5_5_upper: D37C3
 md5_6: d37c37
-md5_6_alpha: 892d3
+md5_6_alpha: 892d3j
 md5_6_alpha_legacy: 892d3
-md5_6_alpha_upper: 892D3
+md5_6_alpha_upper: 892D3J
 md5_6_upper: D37C37
 name: Electronic Ic Logic Quad Bus Transceiver Level Shifter Tssop 16 Texas Instruments
   Sn74Avc4T774Pw
@@ -142,6 +142,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -230,6 +240,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C1549700
       part_number_manufacturer: SN74AVC4T774PW
       part_page:
@@ -303,15 +323,15 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: tssop 16
-        - title: Length × width
-          value: 5 × 4.4 mm
+        - title: Outline
+          value: 4.90–5.10 × 6.20–6.60 mm
         - title: Documented pins
           value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw
         summary: Texas Instruments SN74AVC4T774PW four-channel level translator is
           an OOMP electronic ic definition. It uses the tssop 16 package or form factor.
-          Its listed length and width are 5 × 4.4 mm. The definition includes 16 documented
-          pins.
+          The drawing shows an outline of 4.90–5.10 × 6.20–6.60 mm. The definition
+          includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -421,12 +441,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -452,7 +473,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -539,14 +560,15 @@ part_page:
     value: Ic
   - title: Package / style
     value: tssop 16
-  - title: Length × width
-    value: 5 × 4.4 mm
+  - title: Outline
+    value: 4.90–5.10 × 6.20–6.60 mm
   - title: Documented pins
     value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw
   summary: Texas Instruments SN74AVC4T774PW four-channel level translator is an OOMP
-    electronic ic definition. It uses the tssop 16 package or form factor. Its listed
-    length and width are 5 × 4.4 mm. The definition includes 16 documented pins.
+    electronic ic definition. It uses the tssop 16 package or form factor. The drawing
+    shows an outline of 4.90–5.10 × 6.20–6.60 mm. The definition includes 16 documented
+    pins.
   taxonomy:
   - level: 1
     value: electronic
