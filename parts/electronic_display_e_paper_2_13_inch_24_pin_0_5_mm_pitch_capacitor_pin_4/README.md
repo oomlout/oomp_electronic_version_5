@@ -32,7 +32,7 @@ Find this part by its short code **`9WA9IL`** or the three words **world chicken
 | OOMP ID | `electronic_display_e_paper_2_13_inch_24_pin_0_5_mm_pitch_capacitor_pin_4` |
 | Type | Display |
 | Package / style | e paper |
-| Length &#x00D7; width | 59.2 &#x00D7; 29.2 mm |
+| Outline | 59.2 &#x00D7; 29.2 mm |
 
 
 
@@ -45,7 +45,9 @@ Find this part by its short code **`9WA9IL`** or the three words **world chicken
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -110,6 +112,7 @@ Generic interface for layout review only. No manufacturer order verified. Keep B
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
@@ -119,6 +122,7 @@ Generic interface for layout review only. No manufacturer order verified. Keep B
 | **Drawing sources and limitations** | — | [JSON](data/drawings/manifest.json) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
