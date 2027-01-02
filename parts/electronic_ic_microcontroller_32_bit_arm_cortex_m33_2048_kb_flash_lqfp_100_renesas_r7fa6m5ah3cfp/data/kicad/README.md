@@ -7,6 +7,6 @@
 
 - Official hand_solder footprint unavailable: not selected
 
-Silkscreen code: `3N2Z9`. Source provenance: [manifest](manifest.yaml).
+Silkscreen code: `3N2Z9P`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

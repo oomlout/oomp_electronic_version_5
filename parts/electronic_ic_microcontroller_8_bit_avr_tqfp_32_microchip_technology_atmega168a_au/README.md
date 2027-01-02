@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/microcontroller/8_bit_avr/tqfp_32/microchip_technology/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`4GGGA`** or the three words **impulse surge rifle**.
+Find this part by its short code **`4GGGAN`** or the three words **impulse surge rifle**.
 
 
 
@@ -30,7 +30,7 @@ Find this part by its short code **`4GGGA`** or the three words **impulse surge 
 | OOMP ID | `electronic_ic_microcontroller_8_bit_avr_tqfp_32_microchip_technology_atmega168a_au` |
 | Type | IC |
 | Package / style | tqfp 32 |
-| Length &#x00D7; width | 7 &#x00D7; 7 mm |
+| Outline | 7 &#x00D7; 7 mm |
 | Documented pins | 32 |
 
 
@@ -55,7 +55,9 @@ Find this part by its short code **`4GGGA`** or the three words **impulse surge 
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -175,6 +177,9 @@ Microchip DS40002061B p. 12 pinout, section 38 ATmega168A orders, p. 636 32A dra
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -203,6 +208,7 @@ Microchip DS40002061B p. 12 pinout, section 38 ATmega168A orders, p. 636 32A dra
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Tqfp-32 7x7mm p0.8mm** | — | [STEP](data/kicad_models/Package_QFP.3dshapes/TQFP-32_7x7mm_P0.8mm.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

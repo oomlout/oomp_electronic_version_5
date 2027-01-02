@@ -97,9 +97,9 @@ md5_10_upper: 302212D970
 md5_5: '30221'
 md5_5_upper: '30221'
 md5_6: '302212'
-md5_6_alpha: 1vlzm
+md5_6_alpha: 1vlzms
 md5_6_alpha_legacy: 1vlzm
-md5_6_alpha_upper: 1VLZM
+md5_6_alpha_upper: 1VLZMS
 md5_6_upper: '302212'
 name: Electronic Ic Memory I2C Eeprom 512 Kbit Soic 8 Onsemi Cat24C512Wi Gt3
 name_no_class: Electronic Ic Memory I2C Eeprom 512 Kbit Soic 8 Onsemi Cat24C512Wi
@@ -146,6 +146,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -242,6 +252,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: CAT24C512WI-GT3
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -287,14 +307,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: soic 8
-        - title: Length × width
+        - title: Outline
           value: 6.0 × 4.9 mm
         - title: Documented pins
           value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_i2c_eeprom_512_kbit_soic_8_onsemi_cat24c512wi_gt3
         summary: onsemi CAT24C512WI-GT3 512 Kbit I2C serial EEPROM, 150 mil SOIC-8
           is an OOMP electronic ic definition. It uses the soic 8 package or form
-          factor. Its listed length and width are 6.0 × 4.9 mm. The definition includes
+          factor. The drawing shows an outline of 6.0 × 4.9 mm. The definition includes
           8 documented pins.
         taxonomy:
         - level: 1
@@ -372,12 +392,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -403,7 +424,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -462,14 +483,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: soic 8
-  - title: Length × width
+  - title: Outline
     value: 6.0 × 4.9 mm
   - title: Documented pins
     value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_memory_i2c_eeprom_512_kbit_soic_8_onsemi_cat24c512wi_gt3
   summary: onsemi CAT24C512WI-GT3 512 Kbit I2C serial EEPROM, 150 mil SOIC-8 is an
-    OOMP electronic ic definition. It uses the soic 8 package or form factor. Its
-    listed length and width are 6.0 × 4.9 mm. The definition includes 8 documented
+    OOMP electronic ic definition. It uses the soic 8 package or form factor. The
+    drawing shows an outline of 6.0 × 4.9 mm. The definition includes 8 documented
     pins.
   taxonomy:
   - level: 1

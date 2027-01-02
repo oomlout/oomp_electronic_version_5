@@ -96,9 +96,9 @@ md5_10_upper: D8DC339AC3
 md5_5: d8dc3
 md5_5_upper: D8DC3
 md5_6: d8dc33
-md5_6_alpha: 8gm5v
+md5_6_alpha: 8gm5vl
 md5_6_alpha_legacy: 8gm5v
-md5_6_alpha_upper: 8GM5V
+md5_6_alpha_upper: 8GM5VL
 md5_6_upper: D8DC33
 name: Electronic Ic Microcontroller 32 Bit Arm Cortex M0 Plus 16 Kb Flash Qfn 24 Microchip
   Atsamd10D14A Mut
@@ -150,6 +150,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -244,6 +254,16 @@ oomlout_ai_roboclick_4:
           regenerate_pngs: false
           timeout: '600'
         description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       part_number_manufacturer: ATSAMD10D14A-MUT
@@ -342,14 +362,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: qfn 24
-        - title: Length × width
+        - title: Outline
           value: 4.0 × 4.0 mm
         - title: Documented pins
           value: 25
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_32_bit_arm_cortex_m0_plus_16_kb_flash_qfn_24_microchip_atsamd10d14a_mut
         summary: Microchip ATSAMD10D14A-MUT SAM D10 Arm Cortex-M0+ 16 KB flash QFN-24
           is an OOMP electronic ic definition. It uses the qfn 24 package or form
-          factor. Its listed length and width are 4.0 × 4.0 mm. The definition includes
+          factor. The drawing shows an outline of 4.0 × 4.0 mm. The definition includes
           25 documented pins.
         taxonomy:
         - level: 1
@@ -495,12 +515,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -526,7 +547,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -636,14 +657,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: qfn 24
-  - title: Length × width
+  - title: Outline
     value: 4.0 × 4.0 mm
   - title: Documented pins
     value: 25
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_32_bit_arm_cortex_m0_plus_16_kb_flash_qfn_24_microchip_atsamd10d14a_mut
   summary: Microchip ATSAMD10D14A-MUT SAM D10 Arm Cortex-M0+ 16 KB flash QFN-24 is
-    an OOMP electronic ic definition. It uses the qfn 24 package or form factor. Its
-    listed length and width are 4.0 × 4.0 mm. The definition includes 25 documented
+    an OOMP electronic ic definition. It uses the qfn 24 package or form factor. The
+    drawing shows an outline of 4.0 × 4.0 mm. The definition includes 25 documented
     pins.
   taxonomy:
   - level: 1

@@ -97,9 +97,9 @@ md5_10_upper: C09E08DBB6
 md5_5: c09e0
 md5_5_upper: C09E0
 md5_6: c09e08
-md5_6_alpha: 7ik94
+md5_6_alpha: 7ik94v
 md5_6_alpha_legacy: 7ik94
-md5_6_alpha_upper: 7IK94
+md5_6_alpha_upper: 7IK94V
 md5_6_upper: C09E08
 name: Electronic Ic Microcontroller 8 Bit Avr Tqfp 32 7 Mm X 7 Mm Microchip At90Usb162
   16Au
@@ -150,6 +150,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -245,6 +255,16 @@ oomlout_ai_roboclick_4:
           regenerate_pngs: false
           timeout: '600'
         description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       part_number_jlcpcb: C618722
@@ -368,14 +388,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: tqfp 32 7 mm x 7 mm
-        - title: Length × width
+        - title: Outline
           value: 7.0 × 7.0 mm
         - title: Documented pins
           value: 32
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_at90usb162_16au
         summary: Microchip AT90USB162-16AU USB AVR microcontroller TQFP-32 is an OOMP
           electronic ic definition. It uses the tqfp 32 7 mm x 7 mm package or form
-          factor. Its listed length and width are 7.0 × 7.0 mm. The definition includes
+          factor. The drawing shows an outline of 7.0 × 7.0 mm. The definition includes
           32 documented pins.
         taxonomy:
         - level: 1
@@ -549,12 +569,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -580,7 +601,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -715,14 +736,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: tqfp 32 7 mm x 7 mm
-  - title: Length × width
+  - title: Outline
     value: 7.0 × 7.0 mm
   - title: Documented pins
     value: 32
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_at90usb162_16au
   summary: Microchip AT90USB162-16AU USB AVR microcontroller TQFP-32 is an OOMP electronic
-    ic definition. It uses the tqfp 32 7 mm x 7 mm package or form factor. Its listed
-    length and width are 7.0 × 7.0 mm. The definition includes 32 documented pins.
+    ic definition. It uses the tqfp 32 7 mm x 7 mm package or form factor. The drawing
+    shows an outline of 7.0 × 7.0 mm. The definition includes 32 documented pins.
   taxonomy:
   - level: 1
     value: electronic
