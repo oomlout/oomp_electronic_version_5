@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/clock_management/real_time_clock/soic_16_wide/maxim_integrated/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`2PC0K`** or the three words **earn flavor advice**.
+Find this part by its short code **`2PC0KZ`** or the three words **earn flavor advice**.
 
 
 
@@ -33,7 +33,7 @@ Find this part by its short code **`2PC0K`** or the three words **earn flavor ad
 | OOMP ID | `electronic_ic_clock_management_real_time_clock_soic_16_wide_maxim_integrated_ds3231sn_t_r` |
 | Type | IC |
 | Package / style | soic 16 wide |
-| Length &#x00D7; width | 10.3 &#x00D7; 7.5 mm |
+| Outline | 10.3 &#x00D7; 7.5 mm |
 | Documented pins | 16 |
 
 
@@ -57,7 +57,9 @@ Find this part by its short code **`2PC0K`** or the three words **earn flavor ad
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -163,6 +165,9 @@ Maxim DS3231 p. 1 SN# ordering, p. 9 pin descriptions, p. 18 package reference.
 | --- | :---: | --- |
 | **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -194,6 +199,7 @@ Maxim DS3231 p. 1 SN# ordering, p. 9 pin descriptions, p. 18 package reference.
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Soic-16w 7.5x10.3mm p1.27mm** | — | [STEP](data/kicad_models/Package_SO.3dshapes/SOIC-16W_7.5x10.3mm_P1.27mm.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

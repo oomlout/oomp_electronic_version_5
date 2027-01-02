@@ -106,9 +106,9 @@ md5_10_upper: A984782D65
 md5_5: a9847
 md5_5_upper: A9847
 md5_6: a98478
-md5_6_alpha: 6m454
+md5_6_alpha: 6m454m
 md5_6_alpha_legacy: 6m454
-md5_6_alpha_upper: 6M454
+md5_6_alpha_upper: 6M454M
 md5_6_upper: A98478
 name: Electronic Ic Clock Management Real Time Clock Calendar Dfn 10 Ep Nxp Pcf85063Atl
   1 118
@@ -161,6 +161,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -270,6 +280,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C404360
       part_number_manufacturer: PCF85063ATL/1,118
       part_page:
@@ -328,14 +348,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: dfn 10 ep
-        - title: Length × width
+        - title: Outline
           value: 2.6 × 2.6 mm
         - title: Documented pins
           value: 11
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_clock_management_real_time_clock_calendar_dfn_10_ep_nxp_pcf85063atl_1_118
         summary: NXP PCF85063ATL/1,118 I²C real-time clock and calendar with alarm,
           DFN2626-10 is an OOMP electronic ic definition. It uses the dfn 10 ep package
-          or form factor. Its listed length and width are 2.6 × 2.6 mm. The definition
+          or form factor. The drawing shows an outline of 2.6 × 2.6 mm. The definition
           includes 11 documented pins.
         taxonomy:
         - level: 1
@@ -425,12 +445,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -456,7 +477,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -528,14 +549,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: dfn 10 ep
-  - title: Length × width
+  - title: Outline
     value: 2.6 × 2.6 mm
   - title: Documented pins
     value: 11
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_clock_management_real_time_clock_calendar_dfn_10_ep_nxp_pcf85063atl_1_118
   summary: NXP PCF85063ATL/1,118 I²C real-time clock and calendar with alarm, DFN2626-10
     is an OOMP electronic ic definition. It uses the dfn 10 ep package or form factor.
-    Its listed length and width are 2.6 × 2.6 mm. The definition includes 11 documented
+    The drawing shows an outline of 2.6 × 2.6 mm. The definition includes 11 documented
     pins.
   taxonomy:
   - level: 1

@@ -8,6 +8,6 @@
 - Official symbol master unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
 
-Silkscreen code: `6G89P`. Source provenance: [manifest](manifest.yaml).
+Silkscreen code: `6G89PT`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

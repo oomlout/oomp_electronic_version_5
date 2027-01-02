@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/audio/stereo_codec/qfn_32/cirrus_logic/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`8F42Z`** or the three words **style fashion super**.
+Find this part by its short code **`8F42ZI`** or the three words **style fashion super**.
 
 
 
@@ -30,7 +30,7 @@ Find this part by its short code **`8F42Z`** or the three words **style fashion 
 | OOMP ID | `electronic_ic_audio_stereo_codec_qfn_32_cirrus_logic_wm8960cgefl_v` |
 | Type | IC |
 | Package / style | qfn 32 |
-| Length &#x00D7; width | 5 &#x00D7; 5 mm |
+| Outline | 5 &#x00D7; 5 mm |
 | Documented pins | 33 |
 
 
@@ -54,7 +54,9 @@ Find this part by its short code **`8F42Z`** or the three words **style fashion 
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -171,6 +173,8 @@ Wolfson WM8960 production data Rev. 4.1 pp. 3&#x2013;4 order and pins, p. 89 DM1
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -196,6 +200,7 @@ Wolfson WM8960 production data Rev. 4.1 pp. 3&#x2013;4 order and pins, p. 89 DM1
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Qfn-32-1ep 5x5mm p0.5mm ep3.45x3.45mm** | — | [STEP](data/kicad_models/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
