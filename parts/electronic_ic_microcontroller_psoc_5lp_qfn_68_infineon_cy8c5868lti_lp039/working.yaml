@@ -101,9 +101,9 @@ md5_10_upper: EAF8B414F3
 md5_5: eaf8b
 md5_5_upper: EAF8B
 md5_6: eaf8b4
-md5_6_alpha: 9620k
+md5_6_alpha: 9620ks
 md5_6_alpha_legacy: 9620k
-md5_6_alpha_upper: 9620K
+md5_6_alpha_upper: 9620KS
 md5_6_upper: EAF8B4
 name: Electronic Ic Microcontroller Psoc 5Lp Qfn 68 Infineon Cy8C5868Lti Lp039
 name_no_class: Electronic Ic Microcontroller Psoc 5Lp Qfn 68 Infineon Cy8C5868Lti
@@ -150,6 +150,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -251,6 +261,16 @@ oomlout_ai_roboclick_4:
           regenerate_pngs: false
           timeout: '600'
         description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       part_number_jlcpcb: C2959267
@@ -485,14 +505,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: qfn 68
-        - title: Length × width
+        - title: Outline
           value: 8.0 × 8.0 mm
         - title: Documented pins
           value: 69
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_psoc_5lp_qfn_68_infineon_cy8c5868lti_lp039
         summary: Infineon Cypress PSoC 5LP CY8C5868LTI-LP039, 67 MHz Cortex-M3, QFN-68
           is an OOMP electronic ic definition. It uses the qfn 68 package or form
-          factor. Its listed length and width are 8.0 × 8.0 mm. The definition includes
+          factor. The drawing shows an outline of 8.0 × 8.0 mm. The definition includes
           69 documented pins.
         taxonomy:
         - level: 1
@@ -814,12 +834,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -845,7 +866,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -1091,14 +1112,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: qfn 68
-  - title: Length × width
+  - title: Outline
     value: 8.0 × 8.0 mm
   - title: Documented pins
     value: 69
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_psoc_5lp_qfn_68_infineon_cy8c5868lti_lp039
   summary: Infineon Cypress PSoC 5LP CY8C5868LTI-LP039, 67 MHz Cortex-M3, QFN-68 is
-    an OOMP electronic ic definition. It uses the qfn 68 package or form factor. Its
-    listed length and width are 8.0 × 8.0 mm. The definition includes 69 documented
+    an OOMP electronic ic definition. It uses the qfn 68 package or form factor. The
+    drawing shows an outline of 8.0 × 8.0 mm. The definition includes 69 documented
     pins.
   taxonomy:
   - level: 1

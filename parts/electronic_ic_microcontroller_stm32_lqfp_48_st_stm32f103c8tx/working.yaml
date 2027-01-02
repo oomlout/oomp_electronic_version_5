@@ -73,9 +73,9 @@ md5_10_upper: 3739B1EC4C
 md5_5: 3739b
 md5_5_upper: 3739B
 md5_6: 3739b1
-md5_6_alpha: 25kmp
+md5_6_alpha: 25kmpn
 md5_6_alpha_legacy: 25kmp
-md5_6_alpha_upper: 25KMP
+md5_6_alpha_upper: 25KMPN
 md5_6_upper: 3739B1
 name: Electronic Ic Microcontroller Stm32 Lqfp 48 St Stm32F103C8Tx
 name_no_class: Electronic Ic Microcontroller Stm32 Lqfp 48 St Stm32F103C8Tx
@@ -169,20 +169,6 @@ oomlout_ai_roboclick_2:
     maximum_dimension: 300
     regenerate_pngs: false
     resample: lanczos
-  - allow_upscale: false
-    command: image_resize
-    file_destination: data/working_svg_dimensioned_300.png
-    file_source: data/working_svg_dimensioned.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
-  - allow_upscale: false
-    command: image_resize
-    file_destination: data/working_svg_dimensioned_titles_300.png
-    file_source: data/working_svg_dimensioned_titles.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
   description: Build component diagrams and proportional 300-pixel README previews
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
@@ -202,6 +188,26 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_6:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -321,20 +327,6 @@ oomlout_ai_roboclick_4:
           maximum_dimension: 300
           regenerate_pngs: false
           resample: lanczos
-        - allow_upscale: false
-          command: image_resize
-          file_destination: data/working_svg_dimensioned_300.png
-          file_source: data/working_svg_dimensioned.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
-        - allow_upscale: false
-          command: image_resize
-          file_destination: data/working_svg_dimensioned_titles_300.png
-          file_source: data/working_svg_dimensioned_titles.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
         description: Build component diagrams and proportional 300-pixel README previews
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
@@ -351,6 +343,26 @@ oomlout_ai_roboclick_4:
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_5:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       package_drawing:
@@ -688,14 +700,15 @@ oomlout_ai_roboclick_4:
           preview: data/working_svg_square_schematic_300.png
           svg: data/working_svg_square_schematic.svg
           title: Square schematic
-        - png: data/working_svg_dimensioned.png
-          preview: data/working_svg_dimensioned_300.png
-          svg: data/working_svg_dimensioned.svg
-          title: Dimensions
-        - png: data/working_svg_dimensioned_titles.png
-          preview: data/working_svg_dimensioned_titles_300.png
-          svg: data/working_svg_dimensioned_titles.svg
-          title: Dimensions with labels
+        - png: data/drawings/dimensions.png
+          preview: data/drawings/dimensions_300.png
+          svg: data/drawings/dimensions.svg
+          title: Envelope dimensions
+        - png: data/drawings/a4.png
+          preview: data/drawings/a4_300.png
+          svg: data/drawings/a4.svg
+          title: A4 engineering sheet
+        dimension_route: catalogue_reference
         file_previews:
         - preview: data/working_svg_square_pins_300.png
           title: Pinout drawing
@@ -715,10 +728,10 @@ oomlout_ai_roboclick_4:
           title: Square summary
         - preview: data/working_svg_square_schematic_300.png
           title: Square schematic
-        - preview: data/working_svg_dimensioned_300.png
-          title: Dimensions
-        - preview: data/working_svg_dimensioned_titles_300.png
-          title: Dimensions with labels
+        - preview: data/drawings/dimensions_300.png
+          title: Envelope dimensions
+        - preview: data/drawings/a4_300.png
+          title: A4 engineering sheet
         has_datasheet: false
         identifiers: []
         main_image:
@@ -880,14 +893,12 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: lqfp 48
-        - title: Nominal size
-          value: 9.7 × 9.7 mm
         - title: Documented pins
           value: 48
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx
         summary: IC Microcontroller STM32 LQFP_48 is an OOMP electronic ic definition.
-          It uses the lqfp 48 package or form factor. Its nominal drawing size is
-          9.7 × 9.7 mm. The definition includes 48 documented pins.
+          It uses the lqfp 48 package or form factor. The definition includes 48 documented
+          pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -1272,13 +1283,19 @@ oomlout_ai_roboclick_4:
       url_chat: ''
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -1304,7 +1321,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -1653,14 +1670,15 @@ part_page:
     preview: data/working_svg_square_schematic_300.png
     svg: data/working_svg_square_schematic.svg
     title: Square schematic
-  - png: data/working_svg_dimensioned.png
-    preview: data/working_svg_dimensioned_300.png
-    svg: data/working_svg_dimensioned.svg
-    title: Dimensions
-  - png: data/working_svg_dimensioned_titles.png
-    preview: data/working_svg_dimensioned_titles_300.png
-    svg: data/working_svg_dimensioned_titles.svg
-    title: Dimensions with labels
+  - png: data/drawings/dimensions.png
+    preview: data/drawings/dimensions_300.png
+    svg: data/drawings/dimensions.svg
+    title: Envelope dimensions
+  - png: data/drawings/a4.png
+    preview: data/drawings/a4_300.png
+    svg: data/drawings/a4.svg
+    title: A4 engineering sheet
+  dimension_route: catalogue_reference
   file_previews:
   - preview: data/working_svg_square_pins_300.png
     title: Pinout drawing
@@ -1680,10 +1698,10 @@ part_page:
     title: Square summary
   - preview: data/working_svg_square_schematic_300.png
     title: Square schematic
-  - preview: data/working_svg_dimensioned_300.png
-    title: Dimensions
-  - preview: data/working_svg_dimensioned_titles_300.png
-    title: Dimensions with labels
+  - preview: data/drawings/dimensions_300.png
+    title: Envelope dimensions
+  - preview: data/drawings/a4_300.png
+    title: A4 engineering sheet
   has_datasheet: false
   identifiers: []
   main_image:
@@ -1845,14 +1863,12 @@ part_page:
     value: Ic
   - title: Package / style
     value: lqfp 48
-  - title: Nominal size
-    value: 9.7 × 9.7 mm
   - title: Documented pins
     value: 48
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx
   summary: IC Microcontroller STM32 LQFP_48 is an OOMP electronic ic definition. It
-    uses the lqfp 48 package or form factor. Its nominal drawing size is 9.7 × 9.7
-    mm. The definition includes 48 documented pins.
+    uses the lqfp 48 package or form factor. The definition includes 48 documented
+    pins.
   taxonomy:
   - level: 1
     value: electronic

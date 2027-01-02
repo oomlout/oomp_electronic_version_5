@@ -91,9 +91,9 @@ md5_10_upper: C34B95893A
 md5_5: c34b9
 md5_5_upper: C34B9
 md5_6: c34b95
-md5_6_alpha: 7mbo5
+md5_6_alpha: 7mbo5z
 md5_6_alpha_legacy: 7mbo5
-md5_6_alpha_upper: 7MBO5
+md5_6_alpha_upper: 7MBO5Z
 md5_6_upper: C34B95
 name: Electronic Ic Microcontroller Arm Cortex M0 Qfn 40 Cypress Cy8C4245Lqi 483
 name_no_class: Electronic Ic Microcontroller Arm Cortex M0 Qfn 40 Cypress Cy8C4245Lqi
@@ -143,6 +143,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -229,6 +239,16 @@ oomlout_ai_roboclick_4:
           regenerate_pngs: false
           timeout: '600'
         description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       part_number_jlcpcb: C1337505
@@ -379,14 +399,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: qfn 40
-        - title: Length × width
+        - title: Outline
           value: 6 × 6 mm
         - title: Documented pins
           value: 41
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_arm_cortex_m0_qfn_40_cypress_cy8c4245lqi_483
         summary: Cypress CY8C4245LQI-483 PSoC 4200 MCU is an OOMP electronic ic definition.
-          It uses the qfn 40 package or form factor. Its listed length and width are
-          6 × 6 mm. The definition includes 41 documented pins.
+          It uses the qfn 40 package or form factor. The drawing shows an outline
+          of 6 × 6 mm. The definition includes 41 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -596,12 +616,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -627,7 +648,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -789,13 +810,13 @@ part_page:
     value: Ic
   - title: Package / style
     value: qfn 40
-  - title: Length × width
+  - title: Outline
     value: 6 × 6 mm
   - title: Documented pins
     value: 41
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_arm_cortex_m0_qfn_40_cypress_cy8c4245lqi_483
   summary: Cypress CY8C4245LQI-483 PSoC 4200 MCU is an OOMP electronic ic definition.
-    It uses the qfn 40 package or form factor. Its listed length and width are 6 ×
+    It uses the qfn 40 package or form factor. The drawing shows an outline of 6 ×
     6 mm. The definition includes 41 documented pins.
   taxonomy:
   - level: 1
