@@ -1,10 +1,11 @@
 # Electronic / LED / 3528
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 2 parts in total.
 
 ## Categories
 
+- [RGB](rgb/README.md)
 - [Red](red/README.md)
 
 

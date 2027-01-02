@@ -1,7 +1,7 @@
 # Electronic / IC / Logic / Octal Bus Transceiver Tri State / Tssop 20
 
 [Up one level](../README.md)
-This category contains 7 parts in total.
+This category contains 8 parts in total.
 
 ## Categories
 

@@ -1,13 +1,14 @@
 # Electronic / LED
 
 [Up one level](../README.md)
-This category contains 171 parts in total.
+This category contains 200 parts in total.
 
 ## Categories
 
 - [0201](0201/README.md)
 - [0402](0402/README.md)
 - [0603](0603/README.md)
+- [0606](0606/README.md)
 - [0805](0805/README.md)
 - [10 Mm](10_mm/README.md)
 - [1010](1010/README.md)
@@ -16,12 +17,23 @@ This category contains 171 parts in total.
 - [1206 Bottom](1206_bottom/README.md)
 - [1515](1515/README.md)
 - [2020](2020/README.md)
+- [2121](2121/README.md)
 - [3 Mm](3_mm/README.md)
+- [3014](3014/README.md)
+- [3020](3020/README.md)
+- [3215 Side View](3215_side_view/README.md)
 - [3528](3528/README.md)
 - [3535](3535/README.md)
 - [4020 Side View](4020_side_view/README.md)
 - [5 Mm](5_mm/README.md)
 - [5050](5050/README.md)
+- [Chipled Lens](chipled_lens/README.md)
+- [High Power](high_power/README.md)
+- [Midled](midled/README.md)
+- [Plcc 2](plcc_2/README.md)
+- [Plcc 4](plcc_4/README.md)
+- [Plcc 6](plcc_6/README.md)
+- [Side Looking](side_looking/README.md)
 
 ## Parts
 

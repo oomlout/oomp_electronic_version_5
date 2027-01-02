@@ -1,11 +1,14 @@
 # Electronic / Inductor / 0402
 
 [Up one level](../README.md)
-This category contains 9 parts in total.
+This category contains 12 parts in total.
 
 
 ## Parts
 
+- [Inductor HCI1005LF-33NJ 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_33_nano_henry) — `electronic_inductor_0402_33_nano_henry`
+- [Inductor LQG15HS2N0S02D 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_2_nano_henry) — `electronic_inductor_0402_2_nano_henry`
+- [Inductor LQG15HS5N6S02D 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_5_6_nano_henry) — `electronic_inductor_0402_5_6_nano_henry`
 - [Inductor MLG1005S2N2ST000 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_2_2_nano_henry) — `electronic_inductor_0402_2_2_nano_henry`
 - [Inductor MLG1005S68NJT000 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_68_nano_henry) — `electronic_inductor_0402_68_nano_henry`
 - [Inductor SDCL1005C2N7STDF 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0402_2_7_nano_henry) — `electronic_inductor_0402_2_7_nano_henry`

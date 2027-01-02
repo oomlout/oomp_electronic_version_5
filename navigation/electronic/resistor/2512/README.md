@@ -1,8 +1,11 @@
 # Electronic / Resistor / 2512
 
 [Up one level](../README.md)
-This category contains 6 parts in total.
+This category contains 7 parts in total.
 
+## Categories
+
+- [0 015 Ohm](0_015_ohm/README.md)
 
 ## Parts
 

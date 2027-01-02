@@ -1,7 +1,7 @@
 # Electronic / Resistor / 1206
 
 [Up one level](../README.md)
-This category contains 128 parts in total.
+This category contains 132 parts in total.
 
 ## Categories
 
@@ -19,11 +19,15 @@ This category contains 128 parts in total.
 ## Parts
 
 - [Resistor 0 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_0_ohm) — `electronic_resistor_1206_0_ohm`
+- [Resistor 0.01 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_0_01_ohm) — `electronic_resistor_1206_0_01_ohm`
 - [Resistor 0.05 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_0_05_ohm) — `electronic_resistor_1206_0_05_ohm`
 - [Resistor 0.1 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_0_1_ohm) — `electronic_resistor_1206_0_1_ohm`
+- [Resistor 0.2 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_0_2_ohm) — `electronic_resistor_1206_0_2_ohm`
+- [Resistor 0.5 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_0_5_ohm) — `electronic_resistor_1206_0_5_ohm`
 - [Resistor 1 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_1_ohm) — `electronic_resistor_1206_1_ohm`
 - [Resistor 1.2e+06 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_1200000_ohm) — `electronic_resistor_1206_1200000_ohm`
 - [Resistor 1.5e+06 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_1500000_ohm) — `electronic_resistor_1206_1500000_ohm`
+- [Resistor 1.74 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_1_74_ohm) — `electronic_resistor_1206_1_74_ohm`
 - [Resistor 1.8e+06 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_1800000_ohm) — `electronic_resistor_1206_1800000_ohm`
 - [Resistor 10 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_10_ohm) — `electronic_resistor_1206_10_ohm`
 - [Resistor 100 Ohm 1206](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_1206_100_ohm) — `electronic_resistor_1206_100_ohm`

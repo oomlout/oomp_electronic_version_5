@@ -1,11 +1,13 @@
 # Electronic / IC / Power Management / Linear Voltage Regulator Adjustable / Sot 23 5
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 3 parts in total.
 
 ## Categories
 
+- [Diodes Incorporated](diodes_incorporated/README.md)
 - [Maxlinear](maxlinear/README.md)
+- [Microchip](microchip/README.md)
 
 
 ---

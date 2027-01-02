@@ -1,7 +1,7 @@
 # Electronic / Resistor / 0402
 
 [Up one level](../README.md)
-This category contains 127 parts in total.
+This category contains 137 parts in total.
 
 ## Categories
 
@@ -13,6 +13,7 @@ This category contains 127 parts in total.
 ## Parts
 
 - [Resistor 0 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_0_ohm) — `electronic_resistor_0402_0_ohm`
+- [Resistor 0.27 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_0_27_ohm) — `electronic_resistor_0402_0_27_ohm`
 - [Resistor 1.2e+06 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1200000_ohm) — `electronic_resistor_0402_1200000_ohm`
 - [Resistor 1.5e+06 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1500000_ohm) — `electronic_resistor_0402_1500000_ohm`
 - [Resistor 1.8e+06 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1800000_ohm) — `electronic_resistor_0402_1800000_ohm`
@@ -28,6 +29,8 @@ This category contains 127 parts in total.
 - [Resistor 1200 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1200_ohm) — `electronic_resistor_0402_1200_ohm`
 - [Resistor 12000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_12000_ohm) — `electronic_resistor_0402_12000_ohm`
 - [Resistor 120000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_120000_ohm) — `electronic_resistor_0402_120000_ohm`
+- [Resistor 12100 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_12100_ohm) — `electronic_resistor_0402_12100_ohm`
+- [Resistor 12400 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_12400_ohm) — `electronic_resistor_0402_12400_ohm`
 - [Resistor 1300 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1300_ohm) — `electronic_resistor_0402_1300_ohm`
 - [Resistor 13000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_13000_ohm) — `electronic_resistor_0402_13000_ohm`
 - [Resistor 133000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_133000_ohm) — `electronic_resistor_0402_133000_ohm`
@@ -43,6 +46,7 @@ This category contains 127 parts in total.
 - [Resistor 1800 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1800_ohm) — `electronic_resistor_0402_1800_ohm`
 - [Resistor 18000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_18000_ohm) — `electronic_resistor_0402_18000_ohm`
 - [Resistor 180000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_180000_ohm) — `electronic_resistor_0402_180000_ohm`
+- [Resistor 18700 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_18700_ohm) — `electronic_resistor_0402_18700_ohm`
 - [Resistor 1e+06 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1000000_ohm) — `electronic_resistor_0402_1000000_ohm`
 - [Resistor 1e+07 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_10000000_ohm) — `electronic_resistor_0402_10000000_ohm`
 - [Resistor 2.2e+06 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_2200000_ohm) — `electronic_resistor_0402_2200000_ohm`
@@ -83,7 +87,9 @@ This category contains 127 parts in total.
 - [Resistor 3900 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_3900_ohm) — `electronic_resistor_0402_3900_ohm`
 - [Resistor 39000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_39000_ohm) — `electronic_resistor_0402_39000_ohm`
 - [Resistor 390000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_390000_ohm) — `electronic_resistor_0402_390000_ohm`
+- [Resistor 4.7 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_4_7_ohm) — `electronic_resistor_0402_4_7_ohm`
 - [Resistor 4.7e+06 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_4700000_ohm) — `electronic_resistor_0402_4700000_ohm`
+- [Resistor 4020 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_4020_ohm) — `electronic_resistor_0402_4020_ohm`
 - [Resistor 41200 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_41200_ohm) — `electronic_resistor_0402_41200_ohm`
 - [Resistor 442000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_442000_ohm) — `electronic_resistor_0402_442000_ohm`
 - [Resistor 453000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_453000_ohm) — `electronic_resistor_0402_453000_ohm`
@@ -108,9 +114,12 @@ This category contains 127 parts in total.
 - [Resistor 56000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_56000_ohm) — `electronic_resistor_0402_56000_ohm`
 - [Resistor 560000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_560000_ohm) — `electronic_resistor_0402_560000_ohm`
 - [Resistor 6.8e+06 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_6800000_ohm) — `electronic_resistor_0402_6800000_ohm`
+- [Resistor 600 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_600_ohm) — `electronic_resistor_0402_600_ohm`
+- [Resistor 6000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_6000_ohm) — `electronic_resistor_0402_6000_ohm`
 - [Resistor 62 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_62_ohm) — `electronic_resistor_0402_62_ohm`
 - [Resistor 620 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_620_ohm) — `electronic_resistor_0402_620_ohm`
 - [Resistor 62000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_62000_ohm) — `electronic_resistor_0402_62000_ohm`
+- [Resistor 6490 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_6490_ohm) — `electronic_resistor_0402_6490_ohm`
 - [Resistor 68 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_68_ohm) — `electronic_resistor_0402_68_ohm`
 - [Resistor 680 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_680_ohm) — `electronic_resistor_0402_680_ohm`
 - [Resistor 6800 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_6800_ohm) — `electronic_resistor_0402_6800_ohm`
@@ -127,6 +136,7 @@ This category contains 127 parts in total.
 - [Resistor 8.2 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_8_2_ohm) — `electronic_resistor_0402_8_2_ohm`
 - [Resistor 8.2e+06 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_8200000_ohm) — `electronic_resistor_0402_8200000_ohm`
 - [Resistor 82 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_82_ohm) — `electronic_resistor_0402_82_ohm`
+- [Resistor 82.5 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_82_5_ohm) — `electronic_resistor_0402_82_5_ohm`
 - [Resistor 820 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_820_ohm) — `electronic_resistor_0402_820_ohm`
 - [Resistor 8200 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_8200_ohm) — `electronic_resistor_0402_8200_ohm`
 - [Resistor 82000 Ohm 0402](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_82000_ohm) — `electronic_resistor_0402_82000_ohm`

@@ -1,7 +1,7 @@
 # Electronic / LED / 5050
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 4 parts in total.
 
 ## Categories
 

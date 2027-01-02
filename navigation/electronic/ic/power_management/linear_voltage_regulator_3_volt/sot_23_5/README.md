@@ -1,10 +1,11 @@
 # Electronic / IC / Power Management / Linear Voltage Regulator 3 Volt / Sot 23 5
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 2 parts in total.
 
 ## Categories
 
+- [Microchip](microchip/README.md)
 - [Texas Instruments](texas_instruments/README.md)
 
 

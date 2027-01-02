@@ -1,7 +1,7 @@
 # Electronic / Inductor / 0603
 
 [Up one level](../README.md)
-This category contains 13 parts in total.
+This category contains 16 parts in total.
 
 ## Categories
 
@@ -20,6 +20,9 @@ This category contains 13 parts in total.
 - [Inductor SDCL1608CR12JTDF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0603_120_nano_henry) — `electronic_inductor_0603_120_nano_henry`
 - [Inductor SDCL1608CR27JTDF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0603_270_nano_henry) — `electronic_inductor_0603_270_nano_henry`
 - [Inductor SDFL1608Q4R7KTF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0603_4_7_micro_henry) — `electronic_inductor_0603_4_7_micro_henry`
+- [Inductor SDFL1608T270KTF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0603_27_micro_henry) — `electronic_inductor_0603_27_micro_henry`
+- [Inductor SDWL1608C2N2JSTF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0603_2_2_nano_henry) — `electronic_inductor_0603_2_2_nano_henry`
+- [Inductor SDWL1608C3N9JSTF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0603_3_9_nano_henry) — `electronic_inductor_0603_3_9_nano_henry`
 
 ---
 

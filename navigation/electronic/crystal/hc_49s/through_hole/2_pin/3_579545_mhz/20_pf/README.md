@@ -6,7 +6,7 @@ This category contains 1 parts in total.
 
 ## Parts
 
-- [Crystal 3.57954 MHz 20 pF HC_49S 2-pin](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_hc_49s_through_hole_2_pin_3_579545_mhz_20_pf_160_ohm_esr) — `electronic_crystal_hc_49s_through_hole_2_pin_3_579545_mhz_20_pf_160_ohm_esr`
+- [Crystal 3.579545 MHz 20 pF HC_49S 2-pin](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_crystal_hc_49s_through_hole_2_pin_3_579545_mhz_20_pf_160_ohm_esr) — `electronic_crystal_hc_49s_through_hole_2_pin_3_579545_mhz_20_pf_160_ohm_esr`
 
 ---
 

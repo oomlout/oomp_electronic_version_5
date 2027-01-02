@@ -1,7 +1,7 @@
 # Electronic / IC / Logic / Dual 4 Channel Analog Multiplexer Demultiplexer
 
 [Up one level](../README.md)
-This category contains 4 parts in total.
+This category contains 5 parts in total.
 
 ## Categories
 

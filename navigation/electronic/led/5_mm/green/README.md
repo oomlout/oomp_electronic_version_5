@@ -1,8 +1,12 @@
 # Electronic / LED / 5 Mm / Green
 
 [Up one level](../README.md)
-This category contains 3 parts in total.
+This category contains 5 parts in total.
 
+## Categories
+
+- [Right Angle](right_angle/README.md)
+- [Right Angle Diffused](right_angle_diffused/README.md)
 
 ## Parts
 

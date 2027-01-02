@@ -1,10 +1,11 @@
 # Electronic / IC / Power Management / Boost Converter
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 3 parts in total.
 
 ## Categories
 
+- [Msop 8](msop_8/README.md)
 - [Sot 23 5](sot_23_5/README.md)
 
 

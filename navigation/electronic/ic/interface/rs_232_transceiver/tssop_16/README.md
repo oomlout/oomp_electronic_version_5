@@ -1,10 +1,11 @@
 # Electronic / IC / Interface / Rs 232 Transceiver / Tssop 16
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 2 parts in total.
 
 ## Categories
 
+- [Maxim](maxim/README.md)
 - [Maxlinear](maxlinear/README.md)
 
 

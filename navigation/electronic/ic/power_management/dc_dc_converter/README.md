@@ -1,11 +1,12 @@
 # Electronic / IC / Power Management / Dc Dc Converter
 
 [Up one level](../README.md)
-This category contains 2 parts in total.
+This category contains 3 parts in total.
 
 ## Categories
 
 - [Dip 8](dip_8/README.md)
+- [Soic 8](soic_8/README.md)
 
 
 ---

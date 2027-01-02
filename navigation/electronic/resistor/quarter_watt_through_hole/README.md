@@ -1,8 +1,12 @@
 # Electronic / Resistor / Quarter Watt Through Hole
 
 [Up one level](../README.md)
-This category contains 93 parts in total.
+This category contains 95 parts in total.
 
+## Categories
+
+- [2000000 Ohm](2000000_ohm/README.md)
+- [36 Ohm](36_ohm/README.md)
 
 ## Parts
 

@@ -1,0 +1,13 @@
+# Electronic / IC / Sensor / Spectral / Olga 8
+
+[Up one level](../README.md)
+This category contains 1 parts in total.
+
+## Categories
+
+- [Ams](ams/README.md)
+
+
+---
+
+Generated from the populated OOMP taxonomy by Roboclick and Jinja.

@@ -1,8 +1,12 @@
 # Electronic / Crystal / 3215 / Surface Mount / 2 Pin / 32 768 Khz
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 3 parts in total.
 
+## Categories
+
+- [6 Pf](6_pf/README.md)
+- [7 Pf](7_pf/README.md)
 
 ## Parts
 
