@@ -100,9 +100,9 @@ md5_10_upper: 6D2F016BF1
 md5_5: 6d2f0
 md5_5_upper: 6D2F0
 md5_6: 6d2f01
-md5_6_alpha: 49d6p
+md5_6_alpha: 49d6pp
 md5_6_alpha_legacy: 49d6p
-md5_6_alpha_upper: 49D6P
+md5_6_alpha_upper: 49D6PP
 md5_6_upper: 6D2F01
 name: Electronic Ic Power Management Linear Voltage Regulator 5 Volt To 220 3 Texas
   Instruments Lm7805Ct Nopb
@@ -154,6 +154,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -252,6 +262,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C50931
       part_number_manufacturer: LM7805CT/NOPB
       part_page:
@@ -286,14 +306,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: to 220 3
-        - title: Length × width
+        - title: Outline
           value: 28.7 × 10.16 mm
         - title: Documented pins
           value: 3
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm7805ct_nopb
         summary: Texas Instruments LM7805CT/NOPB fixed 5 V linear regulator, TO-220-3
           is an OOMP electronic ic definition. It uses the to 220 3 package or form
-          factor. Its listed length and width are 28.7 × 10.16 mm. The definition
+          factor. The drawing shows an outline of 28.7 × 10.16 mm. The definition
           includes 3 documented pins.
         taxonomy:
         - level: 1
@@ -351,12 +371,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -382,7 +403,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -430,14 +451,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: to 220 3
-  - title: Length × width
+  - title: Outline
     value: 28.7 × 10.16 mm
   - title: Documented pins
     value: 3
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_linear_voltage_regulator_5_volt_to_220_3_texas_instruments_lm7805ct_nopb
   summary: Texas Instruments LM7805CT/NOPB fixed 5 V linear regulator, TO-220-3 is
     an OOMP electronic ic definition. It uses the to 220 3 package or form factor.
-    Its listed length and width are 28.7 × 10.16 mm. The definition includes 3 documented
+    The drawing shows an outline of 28.7 × 10.16 mm. The definition includes 3 documented
     pins.
   taxonomy:
   - level: 1
