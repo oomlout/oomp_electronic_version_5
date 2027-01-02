@@ -45,7 +45,7 @@ Mesh extent and triangle counts for the reference model.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Reference only. No active catalogue selection. Retained to reproduce the original geometry for comparison. The geometry preview uses neutral studio materials for comparison. It does not establish the production finish.
 

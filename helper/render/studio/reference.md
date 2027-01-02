@@ -48,7 +48,7 @@ Studio settings with the validated direction, or None if invalid.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Camera selection runs in working.py. Scene lighting, materials, meshing and image finishing live in scene.py. See markings.py for the value codes and textures.py for lettering and colour bands. The helper test checks camera selection. The saved image is a preview.
 

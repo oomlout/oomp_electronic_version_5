@@ -45,7 +45,7 @@ Material triangle counts and raw geometry bounds in millimetres.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 The active shape is in geometry.py. Inspect it with the intake CAD Python. The recipe pins the historical file kicad_agents/display_model_usb_c_shou_han.py. Both sources must match the reviewed hash. The geometry preview uses neutral studio materials for comparison. It does not establish the production finish.
 

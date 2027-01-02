@@ -1,7 +1,7 @@
 # Electronic / Capacitor / 0603
 
 [Up one level](../README.md)
-This category contains 130 parts in total.
+This category contains 132 parts in total.
 
 ## Categories
 
@@ -57,6 +57,7 @@ This category contains 130 parts in total.
 - [Capacitor 150 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_150_pico_farad) — `electronic_capacitor_0603_150_pico_farad`
 - [Capacitor 16 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_16_pico_farad) — `electronic_capacitor_0603_16_pico_farad`
 - [Capacitor 18 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_18_pico_farad) — `electronic_capacitor_0603_18_pico_farad`
+- [Capacitor 180 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_180_nano_farad) — `electronic_capacitor_0603_180_nano_farad`
 - [Capacitor 180 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_180_pico_farad) — `electronic_capacitor_0603_180_pico_farad`
 - [Capacitor 2 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_2_nano_farad) — `electronic_capacitor_0603_2_nano_farad`
 - [Capacitor 2 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_2_pico_farad) — `electronic_capacitor_0603_2_pico_farad`
@@ -131,6 +132,7 @@ This category contains 130 parts in total.
 - [Capacitor 82 nF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_82_nano_farad) — `electronic_capacitor_0603_82_nano_farad`
 - [Capacitor 82 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_82_pico_farad) — `electronic_capacitor_0603_82_pico_farad`
 - [Capacitor 820 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_820_pico_farad) — `electronic_capacitor_0603_820_pico_farad`
+- [Capacitor 9 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_9_pico_farad) — `electronic_capacitor_0603_9_pico_farad`
 - [Capacitor 91 pF 0603](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_91_pico_farad) — `electronic_capacitor_0603_91_pico_farad`
 
 ---

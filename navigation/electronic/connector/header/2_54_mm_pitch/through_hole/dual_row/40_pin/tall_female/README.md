@@ -1,0 +1,13 @@
+# Electronic / Connector / Header / 2 54 Mm Pitch / Through Hole / Dual Row / 40 Pin / Tall Female
+
+[Up one level](../README.md)
+This category contains 1 parts in total.
+
+## Categories
+
+- [4UCON](4ucon/README.md)
+
+
+---
+
+Generated from the populated OOMP taxonomy by Roboclick and Jinja.

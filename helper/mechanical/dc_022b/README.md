@@ -44,7 +44,7 @@ No arguments.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Compare nominal shaft diameter 8 mm and 6.8 mm across flats. Check fit and tolerances before machining.
 

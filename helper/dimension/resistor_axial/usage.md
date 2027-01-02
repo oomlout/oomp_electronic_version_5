@@ -1,4 +1,4 @@
-# dimension/resistor_axial · 93 matches
+# dimension/resistor_axial · 95 matches
 
 - [electronic_resistor_quarter_watt_through_hole_0_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_0_ohm/)
 - [electronic_resistor_quarter_watt_through_hole_10000000_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_10000000_ohm/)
@@ -29,6 +29,7 @@
 - [electronic_resistor_quarter_watt_through_hole_1800_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_1800_ohm/)
 - [electronic_resistor_quarter_watt_through_hole_180_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_180_ohm/)
 - [electronic_resistor_quarter_watt_through_hole_18_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_18_ohm/)
+- [electronic_resistor_quarter_watt_through_hole_2000000_ohm_yageo_cfr_25jb_52_2m](../../../parts/electronic_resistor_quarter_watt_through_hole_2000000_ohm_yageo_cfr_25jb_52_2m/)
 - [electronic_resistor_quarter_watt_through_hole_200000_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_200000_ohm/)
 - [electronic_resistor_quarter_watt_through_hole_20000_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_20000_ohm/)
 - [electronic_resistor_quarter_watt_through_hole_2000_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_2000_ohm/)
@@ -53,6 +54,7 @@
 - [electronic_resistor_quarter_watt_through_hole_3300_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_3300_ohm/)
 - [electronic_resistor_quarter_watt_through_hole_330_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_330_ohm/)
 - [electronic_resistor_quarter_watt_through_hole_33_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_33_ohm/)
+- [electronic_resistor_quarter_watt_through_hole_36_ohm_yageo_cfr_25jb_52_36r](../../../parts/electronic_resistor_quarter_watt_through_hole_36_ohm_yageo_cfr_25jb_52_36r/)
 - [electronic_resistor_quarter_watt_through_hole_3900000_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_3900000_ohm/)
 - [electronic_resistor_quarter_watt_through_hole_390000_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_390000_ohm/)
 - [electronic_resistor_quarter_watt_through_hole_39000_ohm](../../../parts/electronic_resistor_quarter_watt_through_hole_39000_ohm/)

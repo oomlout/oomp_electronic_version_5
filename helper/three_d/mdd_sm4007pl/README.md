@@ -45,7 +45,7 @@ Material triangle counts and raw geometry bounds in millimetres.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 The active shape is in geometry.py. Inspect it with the intake CAD Python. The recipe pins the historical file kicad_agents/display_model_mdd_sm4007pl.py. Both sources must match the reviewed hash. The saved preview illustrates the example.
 

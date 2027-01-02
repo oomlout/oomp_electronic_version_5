@@ -53,7 +53,7 @@ Width, height and SVG primitives appended to the drawing.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Compare the original outline primitives with test_working.py. The preview shows the dimensioned view with shared annotations.
 

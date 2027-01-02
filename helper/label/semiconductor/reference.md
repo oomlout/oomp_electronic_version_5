@@ -20,7 +20,8 @@ python action_helper.py docs label/semiconductor
 
 ```yaml
 part:
-  bip_39_3_word_space: reduce enact robust
+  bip_39_4_word_space: reduce enact robust ready
+  md5_6_alpha_upper: 70W1AJ
   id: electronic_ic_amplifier_dual_jfet_input_operational_amplifier_dip_8_texas_instruments_lf353p
   name_short: IC LF353P DIP 8
   part_number_jlcpcb: C5207
@@ -53,9 +54,9 @@ Text fields for the two existing drawer sizes.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
-Compare the primary line, ratings and three-word code with the part record. Arial Narrow Bold is required. Check the six hexadecimal MD5 characters beside the BIP39 phrase on both sizes. The preview shows the 3x2 label.
+Compare the primary line and ratings with the part record. Use Arial Narrow Bold. Check the four BIP39 words and six uppercase MD5 Alpha characters on both sizes. Report incomplete or conflicting fields. Earlier previews may still show the old identifiers.
 
 ## Local dependencies
 

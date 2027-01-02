@@ -1,7 +1,7 @@
 # Electronic / Connector / Header / 1 27 Mm Pitch
 
 [Up one level](../README.md)
-This category contains 3 parts in total.
+This category contains 6 parts in total.
 
 ## Categories
 

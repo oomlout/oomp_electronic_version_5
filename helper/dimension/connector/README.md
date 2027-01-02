@@ -84,7 +84,7 @@ Width, height and SVG primitives appended to the drawing.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 USB A and C have dedicated geometry. Other styles retain their existing schematic representations. The through-hole header has its own helper.
 

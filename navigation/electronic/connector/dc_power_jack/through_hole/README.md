@@ -1,7 +1,7 @@
 # Electronic / Connector / Dc Power Jack / Through Hole
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 5 parts in total.
 
 ## Categories
 

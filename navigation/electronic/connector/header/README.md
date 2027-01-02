@@ -1,7 +1,7 @@
 # Electronic / Connector / Header
 
 [Up one level](../README.md)
-This category contains 155 parts in total.
+This category contains 184 parts in total.
 
 ## Categories
 

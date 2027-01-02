@@ -1,4 +1,4 @@
-# dimension/resistor_array · 38 matches
+# dimension/resistor_array · 39 matches
 
 - [electronic_resistor_array_4_x_0402_convex_0_ohm_8_pin](../../../parts/electronic_resistor_array_4_x_0402_convex_0_ohm_8_pin/)
 - [electronic_resistor_array_4_x_0402_convex_1000000_ohm_8_pin](../../../parts/electronic_resistor_array_4_x_0402_convex_1000000_ohm_8_pin/)
@@ -38,3 +38,4 @@
 - [electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin](../../../parts/electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin/)
 - [electronic_resistor_array_4_x_0603_convex_510_ohm_8_pin](../../../parts/electronic_resistor_array_4_x_0603_convex_510_ohm_8_pin/)
 - [electronic_resistor_array_4_x_0603_convex_6800_ohm_8_pin](../../../parts/electronic_resistor_array_4_x_0603_convex_6800_ohm_8_pin/)
+- [electronic_resistor_array_5_x_sip_bussed_330_ohm_6_pin_bourns_4606x_101_331lf](../../../parts/electronic_resistor_array_5_x_sip_bussed_330_ohm_6_pin_bourns_4606x_101_331lf/)

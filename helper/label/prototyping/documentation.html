@@ -21,7 +21,7 @@ header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{
 </style>
 <main><nav><a class="brand" href="../../documentation.html">OOMP Electronics / Helpers</a>
 <a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
-<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>label</small><h1>Prototyping drawer label</h1><p>Format identity and ratings for prototyping.</p><p>Avoid when a family has its own more specific label rule.</p>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Changed">Changed</span><small>label</small><h1>Prototyping drawer label</h1><p>Format identity and ratings for prototyping.</p><p>Avoid when a family has its own more specific label rule.</p>
 <strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/label/prototyping/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/label/common.py"><code>helper/label/common.py</code></a><a class="location" href="../../../helper/label/layout.py"><code>helper/label/layout.py</code></a><a class="location" href="../../../source_file/template_jinja/label_drawer/1_5x1.svg.j2"><code>source_file/template_jinja/label_drawer/1_5x1.svg.j2</code></a><a class="location" href="../../../source_file/template_jinja/label_drawer/3x2.svg.j2"><code>source_file/template_jinja/label_drawer/3x2.svg.j2</code></a><a class="location" href="../../../working_drawer_labels.py"><code>working_drawer_labels.py</code></a></details></header>
 <nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
 <a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># label/prototyping
@@ -46,7 +46,8 @@ python action_helper.py docs label/prototyping
 
 ```yaml
 part:
-  bip_39_3_word_space: road dial alien
+  bip_39_4_word_space: road dial alien monitor
+  md5_6_alpha_upper: 7AJDSN
   id: electronic_prototyping_breadboard_170_point_white_color
   name_short: Prototyping 170 Point White Color BREADBOARD
   taxonomy_1: electronic
@@ -72,9 +73,9 @@ Text fields for the two existing drawer sizes.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
-Compare the primary line, ratings and three-word code with the part record. Arial Narrow Bold is required. Check the six hexadecimal MD5 characters beside the BIP39 phrase on both sizes. The preview shows the 3x2 label.
+Compare the primary line and ratings with the part record. Use Arial Narrow Bold. Check the four BIP39 words and six uppercase MD5 Alpha characters on both sizes. Report incomplete or conflicting fields. Earlier previews may still show the old identifiers.
 
 ## Local dependencies
 
@@ -87,7 +88,7 @@ Compare the primary line, ratings and three-word code with the part record. Aria
 <section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Prototyping drawer label" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>Text fields for the two existing drawer sizes.</p>
 <pre>python action_helper.py example label/prototyping
 python action_helper.py test label/prototyping</pre></section>
-<section><h2>Parameters</h2><ul><li>part (mapping, required) Populated part with taxonomy, identity and electrical data.</li></ul><h2>Verification</h2><p>Compare the primary line, ratings and three-word code with the part record. Arial Narrow Bold is required. Check the six hexadecimal MD5 characters beside the BIP39 phrase on both sizes. The preview shows the 3x2 label.</p></section>
+<section><h2>Parameters</h2><ul><li>part (mapping, required) Populated part with taxonomy, identity and electrical data.</li></ul><h2>Verification</h2><p>Compare the primary line and ratings with the part record. Use Arial Narrow Bold. Check the four BIP39 words and six uppercase MD5 Alpha characters on both sizes. Report incomplete or conflicting fields. Earlier previews may still show the old identifiers.</p></section>
 <section id="usage"><h2>Used by</h2><details><summary>5 matches</summary><ul><li><a href="../../../parts/electronic_prototyping_breadboard_170_point_white_color/">electronic_prototyping_breadboard_170_point_white_color</a></li><li><a href="../../../parts/electronic_prototyping_breadboard_400_point_transparent_color/">electronic_prototyping_breadboard_400_point_transparent_color</a></li><li><a href="../../../parts/electronic_prototyping_breadboard_400_point_white_color/">electronic_prototyping_breadboard_400_point_white_color</a></li><li><a href="../../../parts/electronic_prototyping_breadboard_800_point_transparent_color/">electronic_prototyping_breadboard_800_point_transparent_color</a></li><li><a href="../../../parts/electronic_prototyping_breadboard_800_point_white_color/">electronic_prototyping_breadboard_800_point_white_color</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
 const buttons = document.querySelectorAll('[data-mode]');
 let mode = "Helpers";

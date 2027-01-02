@@ -1,7 +1,7 @@
 # Electronic / Capacitor / 7343 Avx D
 
 [Up one level](../README.md)
-This category contains 9 parts in total.
+This category contains 10 parts in total.
 
 ## Categories
 

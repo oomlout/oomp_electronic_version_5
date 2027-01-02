@@ -1,8 +1,11 @@
 # Electronic / Connector / USB-C / Surface Mount / 12 Pin
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 2 parts in total.
 
+## Categories
+
+- [Right Angle Plug](right_angle_plug/README.md)
 
 ## Parts
 

@@ -86,7 +86,7 @@ Width, height and SVG primitives appended to the drawing.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Only draw the YC164 layout with the original manufacturer, part number, package and evidence checks. Other networks use the IC outline.
 

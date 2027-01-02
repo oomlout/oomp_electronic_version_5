@@ -1,11 +1,12 @@
 # Electronic / Connector / Header / 2 Mm Pitch / Through Hole
 
 [Up one level](../README.md)
-This category contains 6 parts in total.
+This category contains 8 parts in total.
 
 ## Categories
 
 - [40 Pin](40_pin/README.md)
+- [Dual Row](dual_row/README.md)
 - [Dual Row 80 Pin](dual_row_80_pin/README.md)
 
 ## Parts

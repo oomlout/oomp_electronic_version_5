@@ -1,7 +1,7 @@
 # Electronic / Connector / JST Gh
 
 [Up one level](../README.md)
-This category contains 15 parts in total.
+This category contains 16 parts in total.
 
 ## Categories
 

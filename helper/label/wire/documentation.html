@@ -21,7 +21,7 @@ header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{
 </style>
 <main><nav><a class="brand" href="../../documentation.html">OOMP Electronics / Helpers</a>
 <a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
-<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>label</small><h1>Wire drawer label</h1><p>Format identity and ratings for wire.</p><p>Avoid when a family has its own more specific label rule.</p>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Changed">Changed</span><small>label</small><h1>Wire drawer label</h1><p>Format identity and ratings for wire.</p><p>Avoid when a family has its own more specific label rule.</p>
 <strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/label/wire/working.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/label/common.py"><code>helper/label/common.py</code></a><a class="location" href="../../../helper/label/layout.py"><code>helper/label/layout.py</code></a><a class="location" href="../../../source_file/template_jinja/label_drawer/1_5x1.svg.j2"><code>source_file/template_jinja/label_drawer/1_5x1.svg.j2</code></a><a class="location" href="../../../source_file/template_jinja/label_drawer/3x2.svg.j2"><code>source_file/template_jinja/label_drawer/3x2.svg.j2</code></a><a class="location" href="../../../working_drawer_labels.py"><code>working_drawer_labels.py</code></a></details></header>
 <nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
 <a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># label/wire
@@ -46,7 +46,8 @@ python action_helper.py docs label/wire
 
 ```yaml
 part:
-  bip_39_3_word_space: primary drip atom
+  bip_39_4_word_space: primary drip atom ladder
+  md5_6_alpha_upper: 6NPT0A
   id: electronic_wire_prototyping_jumper_aligator_clip_to_aligator_clip_300_mm_length_bundle_of_7
   name_short: Wire Jumper Aligator Clip To Aligator Clip 300 Mm Length Bundle Of 7
     PROTOTYPING
@@ -76,9 +77,9 @@ Text fields for the two existing drawer sizes.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
-Compare the primary line, ratings and three-word code with the part record. Arial Narrow Bold is required. Check the six hexadecimal MD5 characters beside the BIP39 phrase on both sizes. The preview shows the 3x2 label.
+Compare the primary line and ratings with the part record. Use Arial Narrow Bold. Check the four BIP39 words and six uppercase MD5 Alpha characters on both sizes. Report incomplete or conflicting fields. Earlier previews may still show the old identifiers.
 
 ## Local dependencies
 
@@ -91,7 +92,7 @@ Compare the primary line, ratings and three-word code with the part record. Aria
 <section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Wire drawer label" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a></div><p>Text fields for the two existing drawer sizes.</p>
 <pre>python action_helper.py example label/wire
 python action_helper.py test label/wire</pre></section>
-<section><h2>Parameters</h2><ul><li>part (mapping, required) Populated part with taxonomy, identity and electrical data.</li></ul><h2>Verification</h2><p>Compare the primary line, ratings and three-word code with the part record. Arial Narrow Bold is required. Check the six hexadecimal MD5 characters beside the BIP39 phrase on both sizes. The preview shows the 3x2 label.</p></section>
+<section><h2>Parameters</h2><ul><li>part (mapping, required) Populated part with taxonomy, identity and electrical data.</li></ul><h2>Verification</h2><p>Compare the primary line and ratings with the part record. Use Arial Narrow Bold. Check the four BIP39 words and six uppercase MD5 Alpha characters on both sizes. Report incomplete or conflicting fields. Earlier previews may still show the old identifiers.</p></section>
 <section id="usage"><h2>Used by</h2><details><summary>3 matches</summary><ul><li><a href="../../../parts/electronic_wire_prototyping_jumper_aligator_clip_to_aligator_clip_300_mm_length_bundle_of_7/">electronic_wire_prototyping_jumper_aligator_clip_to_aligator_clip_300_mm_length_bundle_of_7</a></li><li><a href="../../../parts/electronic_wire_prototyping_jumper_breadboard_plug_to_breadboard_plug_mixed_length_bundle_rainbow_75_pieces/">electronic_wire_prototyping_jumper_breadboard_plug_to_breadboard_plug_mixed_length_bundle_rainbow_75_pieces</a></li><li><a href="../../../parts/electronic_wire_prototyping_jumper_dupont_plug_to_dupont_socket_150_mm_length_ribbon_cable_rainbow_40/">electronic_wire_prototyping_jumper_dupont_plug_to_dupont_socket_150_mm_length_ribbon_cable_rainbow_40</a></li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
 const buttons = document.querySelectorAll('[data-mode]');
 let mode = "Helpers";

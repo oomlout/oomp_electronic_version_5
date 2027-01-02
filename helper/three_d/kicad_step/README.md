@@ -49,7 +49,7 @@ Material triangle counts and raw geometry bounds in millimetres.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Requires CadQuery in the intake environment. For STEP set OOMP_KICAD_3DMODEL_DIR if needed. Preview from the saved render. Matching source types indicate candidates. Only the examples have been checked here.
 

@@ -1,8 +1,11 @@
 # Electronic / Connector / Terminal Block / 3 81 Mm Pitch / Right Angle
 
 [Up one level](../README.md)
-This category contains 1 parts in total.
+This category contains 2 parts in total.
 
+## Categories
+
+- [20 Pin](20_pin/README.md)
 
 ## Parts
 

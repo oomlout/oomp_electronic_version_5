@@ -1,4 +1,4 @@
-# dimension/package · 399 matches
+# dimension/package · 400 matches
 
 - [electronic_capacitor_0603_2200_pico_farad](../../../parts/electronic_capacitor_0603_2200_pico_farad/)
 - [electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b](../../../parts/electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b/)
@@ -358,6 +358,7 @@
 - [electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx](../../../parts/electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx/)
 - [electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8](../../../parts/electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8/)
 - [electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot](../../../parts/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot/)
+- [electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr](../../../parts/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr/)
 - [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3](../../../parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3/)
 - [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_4_st_ld1117_3_3](../../../parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_4_st_ld1117_3_3/)
 - [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt](../../../parts/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt/)

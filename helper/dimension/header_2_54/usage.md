@@ -1,4 +1,4 @@
-# dimension/header_2_54 · 134 matches
+# dimension/header_2_54 · 140 matches
 
 - [electronic_connector_header_2_54_mm_pitch_through_hole_10_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_11_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin/)
@@ -41,7 +41,11 @@
 - [electronic_connector_header_2_54_mm_pitch_through_hole_8_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_9_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin/)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin_socket_harwin_m20_7830646](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin_socket_harwin_m20_7830646/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin/)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin_shrouded_hanxia_hx_jn2_54_2x8p_zz_h8_9](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin_shrouded_hanxia_hx_jn2_54_2x8p_zz_h8_9/)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_32_pin_female_hong_cheng_hc_pm254_8_5h_2x16pz](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_32_pin_female_hong_cheng_hc_pm254_8_5h_2x16pz/)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_40_pin_tall_female_4ucon_12313](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_40_pin_tall_female_4ucon_12313/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_80_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_80_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_dual_row_80_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_dual_row_80_pin/)
@@ -127,10 +131,12 @@
 - [electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_9_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_9_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_triple_row_9_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_triple_row_9_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin/)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin_male_samtec_tsw_104_07_g_t](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_12_pin_male_samtec_tsw_104_07_g_t/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_15_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_15_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_18_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_18_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_21_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_21_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_24_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_24_pin/)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_24_pin_socket_samtec_ssw_108_01_g_t](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_24_pin_socket_samtec_ssw_108_01_g_t/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_63_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_63_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_6_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_6_pin/)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_9_pin](../../../parts/electronic_connector_header_2_54_mm_pitch_through_hole_triple_row_9_pin/)

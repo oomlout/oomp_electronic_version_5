@@ -1,0 +1,13 @@
+# Electronic / Connector / Header / 2 Mm Pitch / Through Hole / Dual Row / 2 Pin
+
+[Up one level](../README.md)
+This category contains 1 parts in total.
+
+## Categories
+
+- [Male](male/README.md)
+
+
+---
+
+Generated from the populated OOMP taxonomy by Roboclick and Jinja.

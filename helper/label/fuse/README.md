@@ -26,7 +26,8 @@ python action_helper.py docs label/fuse
 
 ```yaml
 part:
-  bip_39_3_word_space: ozone door kidney
+  bip_39_4_word_space: ozone door kidney coil
+  md5_6_alpha_upper: 66OMLE
   id: electronic_fuse_0402_resettable
   name_short: Fuse SMD0402-004-12 0402
   part_number_lcsc: C48951238
@@ -62,9 +63,9 @@ Text fields for the two existing drawer sizes.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
-Compare the primary line, ratings and three-word code with the part record. Arial Narrow Bold is required. Check the six hexadecimal MD5 characters beside the BIP39 phrase on both sizes. The preview shows the 3x2 label.
+Compare the primary line and ratings with the part record. Use Arial Narrow Bold. Check the four BIP39 words and six uppercase MD5 Alpha characters on both sizes. Report incomplete or conflicting fields. Earlier previews may still show the old identifiers.
 
 ## Local dependencies
 

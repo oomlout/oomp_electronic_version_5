@@ -1,11 +1,13 @@
 # Electronic / Connector / Header / 2 54 Mm Pitch / Through Hole
 
 [Up one level](../README.md)
-This category contains 55 parts in total.
+This category contains 61 parts in total.
 
 ## Categories
 
 - [3 Pin](3_pin/README.md)
+- [Dual Row](dual_row/README.md)
+- [Triple Row](triple_row/README.md)
 
 ## Parts
 

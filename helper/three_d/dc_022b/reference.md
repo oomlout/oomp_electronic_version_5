@@ -38,7 +38,7 @@ No arguments.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Requires CadQuery in OOMP_INTAKE_CAD_PYTHON or the intake environment. Thread grooves and spring details are illustrative. Preview from the existing display render.
 

@@ -60,7 +60,7 @@ Width, height and SVG primitives appended to the drawing.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 This rounded rectangle is a symbolic placeholder. It gives no mechanical dimensions. Supply a reviewed package drawing or add a family helper for physical detail.
 
