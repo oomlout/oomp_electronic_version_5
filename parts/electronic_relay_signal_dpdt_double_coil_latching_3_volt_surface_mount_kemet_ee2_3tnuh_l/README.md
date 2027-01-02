@@ -33,7 +33,7 @@ Find this part by its short code **`5U9CWW`** or the three words **noble lecture
 | OOMP ID | `electronic_relay_signal_dpdt_double_coil_latching_3_volt_surface_mount_kemet_ee2_3tnuh_l` |
 | Type | Relay |
 | Package / style | signal |
-| Length &#x00D7; width | 7.5 &#x00D7; 15.0 mm |
+| Outline | 7.5 &#x00D7; 15.0 mm |
 | Documented pins | 10 |
 
 
@@ -153,6 +153,9 @@ YAGEO Group KEMET R7002_EC2_EE2 2026-07-15 pp. 1&#x2013;4, 6, 8&#x2013;9, 11 and
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -181,6 +184,7 @@ YAGEO Group KEMET R7002_EC2_EE2 2026-07-15 pp. 1&#x2013;4, 6, 8&#x2013;9, 11 and
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Relay dpdt kemet ee2 nuh doublecoil** | — | [STEP](data/kicad_models/Relay_SMD.3dshapes/Relay_DPDT_Kemet_EE2_NUH_DoubleCoil.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

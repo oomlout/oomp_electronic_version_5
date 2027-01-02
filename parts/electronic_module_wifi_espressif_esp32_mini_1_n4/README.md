@@ -30,7 +30,7 @@ Find this part by its short code **`2MG0WW`** or the three words **drip topic ac
 | OOMP ID | `electronic_module_wifi_espressif_esp32_mini_1_n4` |
 | Type | Module |
 | Package / style | wifi |
-| Length &#x00D7; width | 19 &#x00D7; 13.2 mm |
+| Outline | 19 &#x00D7; 13.2 mm |
 | Documented pins | 55 |
 
 
@@ -197,6 +197,7 @@ Espressif ESP32-MINI-1 and 1U Chinese edition v1.4. Table 1 N4 option, pp. 9&#x2
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
@@ -208,6 +209,7 @@ Espressif ESP32-MINI-1 and 1U Chinese edition v1.4. Table 1 N4 option, pp. 9&#x2
 | **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

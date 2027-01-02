@@ -33,7 +33,7 @@ Find this part by its short code **`9RRQ7A`** or the three words **whip ill toni
 | OOMP ID | `electronic_relay_power_spdt_non_latching_3_volt_through_hole_omron_g5le_1_dc3` |
 | Type | Relay |
 | Package / style | power |
-| Length &#x00D7; width | 22.5 &#x00D7; 16.5 mm |
+| Outline | 22.5 &#x00D7; 16.5 mm |
 | Documented pins | 5 |
 
 
@@ -149,6 +149,9 @@ Omron G5LE family pp. 1&#x2013;2, standard SPDT outline and contacts. This PDF l
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -177,6 +180,7 @@ Omron G5LE family pp. 1&#x2013;2, standard SPDT outline and contacts. This PDF l
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Relay spdt omron-g5le-1** | — | [STEP](data/kicad_models/Relay_THT.3dshapes/Relay_SPDT_Omron-G5LE-1.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
