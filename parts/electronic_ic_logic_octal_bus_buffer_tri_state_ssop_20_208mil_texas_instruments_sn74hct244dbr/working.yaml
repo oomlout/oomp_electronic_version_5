@@ -145,9 +145,9 @@ md5_10_upper: 6899891D9A
 md5_5: '68998'
 md5_5_upper: '68998'
 md5_6: '689989'
-md5_6_alpha: 42xe1
+md5_6_alpha: 42xe1p
 md5_6_alpha_legacy: 42xe1
-md5_6_alpha_upper: 42XE1
+md5_6_alpha_upper: 42XE1P
 md5_6_upper: '689989'
 name: Electronic Ic Logic Octal Bus Buffer Tri State Ssop 20 208Mil Texas Instruments
   Sn74Hct244Dbr
@@ -257,20 +257,6 @@ oomlout_ai_roboclick_3:
     maximum_dimension: 300
     regenerate_pngs: false
     resample: lanczos
-  - allow_upscale: false
-    command: image_resize
-    file_destination: data/working_svg_dimensioned_300.png
-    file_source: data/working_svg_dimensioned.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
-  - allow_upscale: false
-    command: image_resize
-    file_destination: data/working_svg_dimensioned_titles_300.png
-    file_source: data/working_svg_dimensioned_titles.png
-    maximum_dimension: 300
-    regenerate_pngs: false
-    resample: lanczos
   description: Build component diagrams and proportional 300-pixel README previews
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
@@ -290,6 +276,26 @@ oomlout_ai_roboclick_4:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    file_output: data/drawings/manifest.json
+    file_python: kicad_agents/engineering_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Publish supported component drawings and record evidence gaps.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_7:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -493,20 +499,6 @@ oomlout_ai_roboclick_5:
           maximum_dimension: 300
           regenerate_pngs: false
           resample: lanczos
-        - allow_upscale: false
-          command: image_resize
-          file_destination: data/working_svg_dimensioned_300.png
-          file_source: data/working_svg_dimensioned.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
-        - allow_upscale: false
-          command: image_resize
-          file_destination: data/working_svg_dimensioned_titles_300.png
-          file_source: data/working_svg_dimensioned_titles.png
-          maximum_dimension: 300
-          regenerate_pngs: false
-          resample: lanczos
         description: Build component diagrams and proportional 300-pixel README previews
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
@@ -523,6 +515,26 @@ oomlout_ai_roboclick_5:
           timeout: '600'
         description: Render KiCad symbol and footprint SVG and PNG views with a review
           contact sheet.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_5:
+        actions:
+        - command: run_python
+          file_output: data/drawings/manifest.json
+          file_python: kicad_agents/engineering_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_6:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       oomp_datasheet_common_with: electronic_ic_logic_octal_bus_buffer_tri_state_soic_20_208mil_texas_instruments_sn74hct244nsr
@@ -573,14 +585,15 @@ oomlout_ai_roboclick_5:
           preview: data/working_svg_square_schematic_300.png
           svg: data/working_svg_square_schematic.svg
           title: Square schematic
-        - png: data/working_svg_dimensioned.png
-          preview: data/working_svg_dimensioned_300.png
-          svg: data/working_svg_dimensioned.svg
-          title: Dimensions
-        - png: data/working_svg_dimensioned_titles.png
-          preview: data/working_svg_dimensioned_titles_300.png
-          svg: data/working_svg_dimensioned_titles.svg
-          title: Dimensions with labels
+        - png: data/drawings/dimensions.png
+          preview: data/drawings/dimensions_300.png
+          svg: data/drawings/dimensions.svg
+          title: Envelope dimensions
+        - png: data/drawings/a4.png
+          preview: data/drawings/a4_300.png
+          svg: data/drawings/a4.svg
+          title: A4 engineering sheet
+        dimension_route: catalogue_reference
         file_previews:
         - preview: data/working_svg_square_pins_300.png
           title: Pinout drawing
@@ -600,10 +613,10 @@ oomlout_ai_roboclick_5:
           title: Square summary
         - preview: data/working_svg_square_schematic_300.png
           title: Square schematic
-        - preview: data/working_svg_dimensioned_300.png
-          title: Dimensions
-        - preview: data/working_svg_dimensioned_titles_300.png
-          title: Dimensions with labels
+        - preview: data/drawings/dimensions_300.png
+          title: Envelope dimensions
+        - preview: data/drawings/a4_300.png
+          title: A4 engineering sheet
         has_datasheet: true
         identifiers:
         - title: Manufacturer part number
@@ -690,14 +703,12 @@ oomlout_ai_roboclick_5:
           value: Ic
         - title: Package / style
           value: ssop 20 208mil
-        - title: Nominal size
-          value: 7.2 × 5.3 mm
         - title: Documented pins
           value: 20
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_buffer_tri_state_ssop_20_208mil_texas_instruments_sn74hct244dbr
         summary: IC SN74HCT244DBR SSOP 20 208MIL is an OOMP electronic ic definition.
-          It uses the ssop 20 208mil package or form factor. Its nominal drawing size
-          is 7.2 × 5.3 mm. The definition includes 20 documented pins.
+          It uses the ssop 20 208mil package or form factor. The definition includes
+          20 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -978,13 +989,19 @@ oomlout_ai_roboclick_5:
       url_chat: ''
     dict_data_files: {}
     dict_data_files_exists:
+      drawing_contact_file: data/drawings/contact_sheet.png
+      engineering_sheet_file: data/drawings/a4.pdf
+      intake_render_file: data/intake_render/render.png
       mat_render_file: data/display_render/mat.png
+      pad_map_file: data/drawings/pad_map.svg
+      pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_8:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -1010,7 +1027,7 @@ oomlout_ai_roboclick_6:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_7:
+oomlout_ai_roboclick_9:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -1072,14 +1089,15 @@ part_page:
     preview: data/working_svg_square_schematic_300.png
     svg: data/working_svg_square_schematic.svg
     title: Square schematic
-  - png: data/working_svg_dimensioned.png
-    preview: data/working_svg_dimensioned_300.png
-    svg: data/working_svg_dimensioned.svg
-    title: Dimensions
-  - png: data/working_svg_dimensioned_titles.png
-    preview: data/working_svg_dimensioned_titles_300.png
-    svg: data/working_svg_dimensioned_titles.svg
-    title: Dimensions with labels
+  - png: data/drawings/dimensions.png
+    preview: data/drawings/dimensions_300.png
+    svg: data/drawings/dimensions.svg
+    title: Envelope dimensions
+  - png: data/drawings/a4.png
+    preview: data/drawings/a4_300.png
+    svg: data/drawings/a4.svg
+    title: A4 engineering sheet
+  dimension_route: catalogue_reference
   file_previews:
   - preview: data/working_svg_square_pins_300.png
     title: Pinout drawing
@@ -1099,10 +1117,10 @@ part_page:
     title: Square summary
   - preview: data/working_svg_square_schematic_300.png
     title: Square schematic
-  - preview: data/working_svg_dimensioned_300.png
-    title: Dimensions
-  - preview: data/working_svg_dimensioned_titles_300.png
-    title: Dimensions with labels
+  - preview: data/drawings/dimensions_300.png
+    title: Envelope dimensions
+  - preview: data/drawings/a4_300.png
+    title: A4 engineering sheet
   has_datasheet: true
   identifiers:
   - title: Manufacturer part number
@@ -1189,14 +1207,12 @@ part_page:
     value: Ic
   - title: Package / style
     value: ssop 20 208mil
-  - title: Nominal size
-    value: 7.2 × 5.3 mm
   - title: Documented pins
     value: 20
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_logic_octal_bus_buffer_tri_state_ssop_20_208mil_texas_instruments_sn74hct244dbr
   summary: IC SN74HCT244DBR SSOP 20 208MIL is an OOMP electronic ic definition. It
-    uses the ssop 20 208mil package or form factor. Its nominal drawing size is 7.2
-    × 5.3 mm. The definition includes 20 documented pins.
+    uses the ssop 20 208mil package or form factor. The definition includes 20 documented
+    pins.
   taxonomy:
   - level: 1
     value: electronic
