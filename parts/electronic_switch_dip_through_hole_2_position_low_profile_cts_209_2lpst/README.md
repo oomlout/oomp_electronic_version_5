@@ -33,7 +33,7 @@ Find this part by its short code **`1AX5AO`** or the three words **cannon denial
 | OOMP ID | `electronic_switch_dip_through_hole_2_position_low_profile_cts_209_2lpst` |
 | Type | Switch |
 | Package / style | dip |
-| Length &#x00D7; width | 6.55 &#x00D7; 6.7 mm |
+| Outline | 6.55 &#x00D7; 6.7 mm |
 | Documented pins | 4 |
 
 
@@ -148,6 +148,9 @@ CTS Series 209/210 Rev E pp. 1&#x2013;3. 209 gold, 2 positions, LP flush, S bott
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -176,6 +179,7 @@ CTS Series 209/210 Rev E pp. 1&#x2013;3. 209 gold, 2 positions, LP flush, S bott
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Sw dip spstx02 slide 6.7x6.64mm w7.62mm p2.54mm lowprofile** | — | [STEP](data/kicad_models/Button_Switch_THT.3dshapes/SW_DIP_SPSTx02_Slide_6.7x6.64mm_W7.62mm_P2.54mm_LowProfile.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

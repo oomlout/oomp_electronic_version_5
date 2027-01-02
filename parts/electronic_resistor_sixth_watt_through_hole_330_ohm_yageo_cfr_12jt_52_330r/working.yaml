@@ -157,6 +157,16 @@ oomlout_ai_roboclick_3:
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -259,6 +269,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C1370734
       part_number_manufacturer: CFR-12JT-52-330R
       part_page:
@@ -290,15 +310,15 @@ oomlout_ai_roboclick_4:
           value: Resistor
         - title: Package / style
           value: sixth watt through hole
-        - title: Length × width
-          value: 5.53 × 1.9 mm
+        - title: Outline
+          value: 59.40 REF × Ø1.90 mm
         - title: Documented pins
           value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_sixth_watt_through_hole_330_ohm_yageo_cfr_12jt_52_330r
         summary: Yageo CFR-12JT-52-330R 330 Ω ±5% ⅙ W axial carbon film resistor is
           an OOMP electronic resistor definition. It uses the sixth watt through hole
-          package or form factor. Its listed length and width are 5.53 × 1.9 mm. The
-          definition includes 2 documented pins.
+          package or form factor. The drawing shows an outline of 59.40 REF × Ø1.90
+          mm. The definition includes 2 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -349,12 +369,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -380,7 +401,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -425,15 +446,15 @@ part_page:
     value: Resistor
   - title: Package / style
     value: sixth watt through hole
-  - title: Length × width
-    value: 5.53 × 1.9 mm
+  - title: Outline
+    value: 59.40 REF × Ø1.90 mm
   - title: Documented pins
     value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_sixth_watt_through_hole_330_ohm_yageo_cfr_12jt_52_330r
   summary: Yageo CFR-12JT-52-330R 330 Ω ±5% ⅙ W axial carbon film resistor is an OOMP
     electronic resistor definition. It uses the sixth watt through hole package or
-    form factor. Its listed length and width are 5.53 × 1.9 mm. The definition includes
-    2 documented pins.
+    form factor. The drawing shows an outline of 59.40 REF × Ø1.90 mm. The definition
+    includes 2 documented pins.
   taxonomy:
   - level: 1
     value: electronic

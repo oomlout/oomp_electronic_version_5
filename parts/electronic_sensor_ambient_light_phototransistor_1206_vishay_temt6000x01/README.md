@@ -31,7 +31,7 @@ Find this part by its short code **`8R9IBU`** or the three words **there mandate
 | OOMP ID | `electronic_sensor_ambient_light_phototransistor_1206_vishay_temt6000x01` |
 | Type | Sensor |
 | Package / style | ambient light |
-| Length &#x00D7; width | 4 &#x00D7; 2 mm |
+| Outline | 4 &#x00D7; 2 mm |
 | Documented pins | 2 |
 
 
@@ -140,6 +140,7 @@ Vishay 81579 Rev. 1.9 pp. 1 and 4. Ambient light phototransistor, drawing 6.541-
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
@@ -151,6 +152,7 @@ Vishay 81579 Rev. 1.9 pp. 1 and 4. Ambient light phototransistor, drawing 6.541-
 | **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
