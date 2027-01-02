@@ -1,7 +1,7 @@
 # Electronic / Transistor / Sot 23 / Mosfet / P Channel
 
 [Up one level](../README.md)
-This category contains 10 parts in total.
+This category contains 15 parts in total.
 
 ## Categories
 

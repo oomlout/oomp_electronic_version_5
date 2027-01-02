@@ -1,7 +1,7 @@
 # Electronic / Transistor / To 92
 
 [Up one level](../README.md)
-This category contains 9 parts in total.
+This category contains 11 parts in total.
 
 ## Categories
 

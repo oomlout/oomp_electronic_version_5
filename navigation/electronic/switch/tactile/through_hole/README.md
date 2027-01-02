@@ -1,11 +1,16 @@
 # Electronic / Switch / Tactile / Through Hole
 
 [Up one level](../README.md)
-This category contains 2 parts in total.
+This category contains 7 parts in total.
 
 ## Categories
 
+- [12 Mm](12_mm/README.md)
+- [8 Mm](8_mm/README.md)
+- [Ck](ck/README.md)
 - [Omron](omron/README.md)
+- [Right Angle](right_angle/README.md)
+- [Wurth Elektronik](wurth_elektronik/README.md)
 
 ## Parts
 

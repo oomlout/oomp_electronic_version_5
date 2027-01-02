@@ -1,7 +1,7 @@
 # Electronic / Transistor / To 252 / Mosfet
 
 [Up one level](../README.md)
-This category contains 17 parts in total.
+This category contains 18 parts in total.
 
 ## Categories
 
