@@ -33,7 +33,7 @@ Find this part by its short code **`FRJCGO`** or the three words **arctic sing b
 | OOMP ID | `electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_60_volt_onsemi_rfp30n06le` |
 | Type | Transistor |
 | Package / style | to 220 |
-| Length &#x00D7; width | 10.0 &#x00D7; 28.78 mm |
+| Outline | 10.0 &#x00D7; 28.78 mm |
 | Documented pins | 3 |
 
 
@@ -150,6 +150,9 @@ Fairchild Semiconductor RFP30N06LE Rev. B1, January 2004, pp. 1&#x2013;2. TO-220
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -178,6 +181,7 @@ Fairchild Semiconductor RFP30N06LE Rev. B1, January 2004, pp. 1&#x2013;2. TO-220
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **To-220-3 vertical** | — | [STEP](data/kicad_models/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
