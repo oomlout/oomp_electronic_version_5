@@ -93,9 +93,9 @@ md5_10_upper: C37F87CC9D
 md5_5: c37f8
 md5_5_upper: C37F8
 md5_6: c37f87
-md5_6_alpha: 7mlxj
+md5_6_alpha: 7mlxjq
 md5_6_alpha_legacy: 7mlxj
-md5_6_alpha_upper: 7MLXJ
+md5_6_alpha_upper: 7MLXJQ
 md5_6_upper: C37F87
 name: Electronic Ic Power Monitor Integrated Shunt Tssop 16 Texas Instruments Ina260Aipwr
 name_no_class: Electronic Ic Power Monitor Integrated Shunt Tssop 16 Texas Instruments
@@ -148,6 +148,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -243,6 +253,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C2155885
       part_number_manufacturer: INA260AIPWR
       part_page:
@@ -316,15 +336,15 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: tssop 16
-        - title: Length × width
-          value: 6.4 × 5 mm
+        - title: Outline
+          value: 4.90–5.10 × 6.20–6.60 mm
         - title: Documented pins
           value: 16
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_monitor_integrated_shunt_tssop_16_texas_instruments_ina260aipwr
         summary: Texas Instruments INA260AIPWR digital power monitor with 2 mΩ shunt,
           TSSOP-16 is an OOMP electronic ic definition. It uses the tssop 16 package
-          or form factor. Its listed length and width are 6.4 × 5 mm. The definition
-          includes 16 documented pins.
+          or form factor. The drawing shows an outline of 4.90–5.10 × 6.20–6.60 mm.
+          The definition includes 16 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -433,12 +453,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -464,7 +485,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -551,15 +572,15 @@ part_page:
     value: Ic
   - title: Package / style
     value: tssop 16
-  - title: Length × width
-    value: 6.4 × 5 mm
+  - title: Outline
+    value: 4.90–5.10 × 6.20–6.60 mm
   - title: Documented pins
     value: 16
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_monitor_integrated_shunt_tssop_16_texas_instruments_ina260aipwr
   summary: Texas Instruments INA260AIPWR digital power monitor with 2 mΩ shunt, TSSOP-16
     is an OOMP electronic ic definition. It uses the tssop 16 package or form factor.
-    Its listed length and width are 6.4 × 5 mm. The definition includes 16 documented
-    pins.
+    The drawing shows an outline of 4.90–5.10 × 6.20–6.60 mm. The definition includes
+    16 documented pins.
   taxonomy:
   - level: 1
     value: electronic

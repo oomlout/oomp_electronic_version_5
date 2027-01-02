@@ -108,9 +108,9 @@ md5_10_upper: DD08ABFE8F
 md5_5: dd08a
 md5_5_upper: DD08A
 md5_6: dd08ab
-md5_6_alpha: 8mh7v
+md5_6_alpha: 8mh7vf
 md5_6_alpha_legacy: 8mh7v
-md5_6_alpha_upper: 8MH7V
+md5_6_alpha_upper: 8MH7VF
 md5_6_upper: DD08AB
 name: Electronic Ic Rf Power Divider 0805 Ttm Technologies Pd0922J5050S2Hf
 name_no_class: Electronic Ic Rf Power Divider 0805 Ttm Technologies Pd0922J5050S2Hf
@@ -159,6 +159,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -267,6 +277,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: PD0922J5050S2HF
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -306,14 +326,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: 0805
-        - title: Length × width
+        - title: Outline
           value: 2.04 × 1.29 mm
         - title: Documented pins
           value: 6
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_rf_power_divider_0805_ttm_technologies_pd0922j5050s2hf
         summary: TTM Xinger PD0922J5050S2HF 50 Ω Wilkinson RF power divider, 950–2150
           MHz, 0805 is an OOMP electronic ic definition. It uses the 0805 package
-          or form factor. Its listed length and width are 2.04 × 1.29 mm. The definition
+          or form factor. The drawing shows an outline of 2.04 × 1.29 mm. The definition
           includes 6 documented pins.
         taxonomy:
         - level: 1
@@ -383,12 +403,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -414,7 +435,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -467,14 +488,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: 0805
-  - title: Length × width
+  - title: Outline
     value: 2.04 × 1.29 mm
   - title: Documented pins
     value: 6
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_rf_power_divider_0805_ttm_technologies_pd0922j5050s2hf
   summary: TTM Xinger PD0922J5050S2HF 50 Ω Wilkinson RF power divider, 950–2150 MHz,
     0805 is an OOMP electronic ic definition. It uses the 0805 package or form factor.
-    Its listed length and width are 2.04 × 1.29 mm. The definition includes 6 documented
+    The drawing shows an outline of 2.04 × 1.29 mm. The definition includes 6 documented
     pins.
   taxonomy:
   - level: 1
