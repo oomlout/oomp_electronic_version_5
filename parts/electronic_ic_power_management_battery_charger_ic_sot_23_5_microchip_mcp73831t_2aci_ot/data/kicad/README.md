@@ -8,6 +8,6 @@
 
 All three assets are available.
 
-Silkscreen code: `8AVC1`. Source provenance: [manifest](manifest.yaml).
+Silkscreen code: `8AVC1T`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

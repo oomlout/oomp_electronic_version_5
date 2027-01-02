@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/battery_fuel_gauge/vson_12_ep/texas_instruments/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`4QF4F`** or the three words **junk observe spare**.
+Find this part by its short code **`4QF4FR`** or the three words **junk observe spare**.
 
 
 
@@ -33,7 +33,7 @@ Find this part by its short code **`4QF4F`** or the three words **junk observe s
 | OOMP ID | `electronic_ic_power_management_battery_fuel_gauge_vson_12_ep_texas_instruments_bq27441drzr_g1a` |
 | Type | IC |
 | Package / style | vson 12 ep |
-| Length &#x00D7; width | 4.0 &#x00D7; 2.5 mm |
+| Outline | 4.0 &#x00D7; 2.5 mm |
 | Documented pins | 13 |
 
 
@@ -59,7 +59,9 @@ Find this part by its short code **`4QF4F`** or the three words **junk observe s
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -155,6 +157,11 @@ TI SLUSBH1C pp. 3&#x2013;5, 21, 25&#x2013;27. 10-Nov-2025 order table. DRZR larg
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -170,6 +177,8 @@ TI SLUSBH1C pp. 3&#x2013;5, 21, 25&#x2013;27. 10-Nov-2025 order table. DRZR larg
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_ic_power_management_battery_fuel_gauge_vson_12_ep_texas_instruments_bq27441drzr_g1a.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
 | **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
@@ -183,6 +192,7 @@ TI SLUSBH1C pp. 3&#x2013;5, 21, 25&#x2013;27. 10-Nov-2025 order table. DRZR larg
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Texas s-pdso-n12** | — | [STEP](data/kicad_models/Package_SON.3dshapes/Texas_S-PDSO-N12.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

@@ -89,9 +89,9 @@ md5_10_upper: 762279DC15
 md5_5: '76227'
 md5_5_upper: '76227'
 md5_6: '762279'
-md5_6_alpha: 4lxtl
+md5_6_alpha: 4lxtlo
 md5_6_alpha_legacy: 4lxtl
-md5_6_alpha_upper: 4LXTL
+md5_6_alpha_upper: 4LXTLO
 md5_6_upper: '762279'
 name: Electronic Ic Power Management Adjustable Shunt Reference Sot 23 3 Texas Instruments
   Tlvh431Aqdbzr
@@ -143,6 +143,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -231,6 +241,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C109228
       part_number_manufacturer: TLVH431AQDBZR
       part_page:
@@ -265,15 +285,12 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: sot 23 3
-        - title: Length × width
-          value: 2.5 × 3 mm
         - title: Documented pins
           value: 3
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_adjustable_shunt_reference_sot_23_3_texas_instruments_tlvh431aqdbzr
         summary: Texas Instruments TLVH431AQDBZR adjustable shunt reference, SOT-23
           is an OOMP electronic ic definition. It uses the sot 23 3 package or form
-          factor. Its listed length and width are 2.5 × 3 mm. The definition includes
-          3 documented pins.
+          factor. The definition includes 3 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -330,12 +347,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -361,7 +379,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -409,14 +427,12 @@ part_page:
     value: Ic
   - title: Package / style
     value: sot 23 3
-  - title: Length × width
-    value: 2.5 × 3 mm
   - title: Documented pins
     value: 3
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_power_management_adjustable_shunt_reference_sot_23_3_texas_instruments_tlvh431aqdbzr
   summary: Texas Instruments TLVH431AQDBZR adjustable shunt reference, SOT-23 is an
-    OOMP electronic ic definition. It uses the sot 23 3 package or form factor. Its
-    listed length and width are 2.5 × 3 mm. The definition includes 3 documented pins.
+    OOMP electronic ic definition. It uses the sot 23 3 package or form factor. The
+    definition includes 3 documented pins.
   taxonomy:
   - level: 1
     value: electronic

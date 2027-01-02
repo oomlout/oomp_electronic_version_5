@@ -109,9 +109,9 @@ md5_10_upper: 01FC7C90BC
 md5_5: 01fc7
 md5_5_upper: 01FC7
 md5_6: 01fc7c
-md5_6_alpha: 2sfw
+md5_6_alpha: 2sfwlh
 md5_6_alpha_legacy: 2sfw
-md5_6_alpha_upper: 2SFW
+md5_6_alpha_upper: 2SFWLH
 md5_6_upper: 01FC7C
 name: Electronic Ic Optocoupler Logic Output Optocoupler Smdip 8 Lite On 6N137S Ta1
   L
@@ -163,6 +163,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -271,6 +281,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C92651
       part_number_manufacturer: 6N137S-TA1-L
       part_page:
@@ -320,14 +340,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: smdip 8
-        - title: Length × width
+        - title: Outline
           value: 10.16 × 9.68 mm
         - title: Documented pins
           value: 8
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_logic_output_optocoupler_smdip_8_lite_on_6n137s_ta1_l
         summary: Lite-On 6N137S-TA1-L dual-supply logic-output optocoupler, SMDIP-8
           is an OOMP electronic ic definition. It uses the smdip 8 package or form
-          factor. Its listed length and width are 10.16 × 9.68 mm. The definition
+          factor. The drawing shows an outline of 10.16 × 9.68 mm. The definition
           includes 8 documented pins.
         taxonomy:
         - level: 1
@@ -405,12 +425,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -436,7 +457,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -499,14 +520,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: smdip 8
-  - title: Length × width
+  - title: Outline
     value: 10.16 × 9.68 mm
   - title: Documented pins
     value: 8
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_logic_output_optocoupler_smdip_8_lite_on_6n137s_ta1_l
   summary: Lite-On 6N137S-TA1-L dual-supply logic-output optocoupler, SMDIP-8 is an
-    OOMP electronic ic definition. It uses the smdip 8 package or form factor. Its
-    listed length and width are 10.16 × 9.68 mm. The definition includes 8 documented
+    OOMP electronic ic definition. It uses the smdip 8 package or form factor. The
+    drawing shows an outline of 10.16 × 9.68 mm. The definition includes 8 documented
     pins.
   taxonomy:
   - level: 1

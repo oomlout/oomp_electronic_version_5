@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/power_management/boost_converter/msop_8/diodes_incorporated/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`4PO5N`** or the three words **juice february tomato**.
+Find this part by its short code **`4PO5NI`** or the three words **juice february tomato**.
 
 
 
@@ -31,7 +31,7 @@ Find this part by its short code **`4PO5N`** or the three words **juice february
 | OOMP ID | `electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj` |
 | Type | IC |
 | Package / style | msop 8 |
-| Length &#x00D7; width | 3 &#x00D7; 3 mm |
+| Outline | 3 &#x00D7; 3 mm |
 | Documented pins | 8 |
 
 
@@ -55,7 +55,9 @@ Find this part by its short code **`4PO5N`** or the three words **juice february
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -148,6 +150,8 @@ DS37285 pp. 1&#x2013;2 and 8&#x2013;9. SCADJ is the eight-lead configuration.
 | --- | :---: | --- |
 | **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
 | **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -176,6 +180,7 @@ DS37285 pp. 1&#x2013;2 and 8&#x2013;9. SCADJ is the eight-lead configuration.
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Msop-8 3x3mm p0.65mm** | — | [STEP](data/kicad_models/Package_SO.3dshapes/MSOP-8_3x3mm_P0.65mm.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

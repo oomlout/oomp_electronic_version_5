@@ -8,6 +8,6 @@
 - symbol: project footprint/symbol fallback disabled by populate; exact master verification is pending.
 - Official symbol master unavailable: not selected
 
-Silkscreen code: `83J53`. Source provenance: [manifest](manifest.yaml).
+Silkscreen code: `83J53F`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

@@ -96,9 +96,9 @@ md5_10_upper: 311B8034FD
 md5_5: 311b8
 md5_5_upper: 311B8
 md5_6: 311b80
-md5_6_alpha: 1wz9c
+md5_6_alpha: 1wz9cr
 md5_6_alpha_legacy: 1wz9c
-md5_6_alpha_upper: 1WZ9C
+md5_6_alpha_upper: 1WZ9CR
 md5_6_upper: 311B80
 name: Electronic Ic Optocoupler Schmitt Trigger Smdip 6 Onsemi H11L1Sm
 name_no_class: Electronic Ic Optocoupler Schmitt Trigger Smdip 6 Onsemi H11L1Sm
@@ -143,6 +143,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -234,6 +244,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: H11L1SM
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -273,14 +293,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: smdip 6
-        - title: Length × width
+        - title: Outline
           value: 9.17 × 8.51 mm
         - title: Documented pins
           value: 6
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_schmitt_trigger_smdip_6_onsemi_h11l1sm
         summary: onsemi H11L1SM Schmitt trigger optocoupler SMDIP-6 is an OOMP electronic
-          ic definition. It uses the smdip 6 package or form factor. Its listed length
-          and width are 9.17 × 8.51 mm. The definition includes 6 documented pins.
+          ic definition. It uses the smdip 6 package or form factor. The drawing shows
+          an outline of 9.17 × 8.51 mm. The definition includes 6 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -349,12 +369,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -380,7 +401,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -433,14 +454,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: smdip 6
-  - title: Length × width
+  - title: Outline
     value: 9.17 × 8.51 mm
   - title: Documented pins
     value: 6
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_optocoupler_schmitt_trigger_smdip_6_onsemi_h11l1sm
   summary: onsemi H11L1SM Schmitt trigger optocoupler SMDIP-6 is an OOMP electronic
-    ic definition. It uses the smdip 6 package or form factor. Its listed length and
-    width are 9.17 × 8.51 mm. The definition includes 6 documented pins.
+    ic definition. It uses the smdip 6 package or form factor. The drawing shows an
+    outline of 9.17 × 8.51 mm. The definition includes 6 documented pins.
   taxonomy:
   - level: 1
     value: electronic
