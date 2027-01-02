@@ -31,7 +31,7 @@ Find this part by its short code **`9LSISF`** or the three words **wage gown cul
 | OOMP ID | `electronic_module_cellular_u_blox_sara_r510m8s_00b` |
 | Type | Module |
 | Package / style | cellular |
-| Length &#x00D7; width | 26 &#x00D7; 16 mm |
+| Outline | 26 &#x00D7; 16 mm |
 | Documented pins | 96 |
 
 
@@ -238,6 +238,8 @@ UBX-19016638 R20 retrieved via 01B listing. Use 00B top view and footnotes pp. 2
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -263,6 +265,7 @@ UBX-19016638 R20 retrieved via 01B listing. Use 00B top view and footnotes pp. 2
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Ublox sara lga-96** | — | [STEP](data/kicad_models/RF_GSM.3dshapes/ublox_SARA_LGA-96.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

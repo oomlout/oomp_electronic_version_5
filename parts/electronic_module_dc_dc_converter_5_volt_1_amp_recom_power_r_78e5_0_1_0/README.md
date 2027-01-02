@@ -33,7 +33,7 @@ Find this part by its short code **`6C43KQ`** or the three words **pen come carp
 | OOMP ID | `electronic_module_dc_dc_converter_5_volt_1_amp_recom_power_r_78e5_0_1_0` |
 | Type | Module |
 | Package / style | dc dc converter |
-| Length &#x00D7; width | 11.6 &#x00D7; 8.5 mm |
+| Outline | 11.6 &#x00D7; 8.5 mm |
 | Documented pins | 3 |
 
 
@@ -145,6 +145,11 @@ RECOM R-78E-1.0 Rev. 8/2021, R-78E5.0-1.0 selection guide p. 1 and mechanical dr
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Measuring-mat render** | <img src="data/display_render/mat_preview.webp" alt="Measuring-mat render" width="160"> | [PNG](data/display_render/mat.png) · [Preview](data/display_render/mat_preview.webp) |
+| **Studio render** | <img src="data/display_render/preview.webp" alt="Studio render" width="160"> | [PNG](data/display_render/render.png) · [Preview](data/display_render/preview.webp) |
+| **Pinout drawing**<br>Pin layout or front pad numbers. | <img src="data/working_svg_square_pins_300.png" alt="Pinout drawing" width="160"> | [SVG](data/working_svg_square_pins.svg) · [PNG](data/working_svg_square_pins.png) · [Preview](data/working_svg_square_pins_300.png) |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
+| **Square schematic**<br>Compact electrical symbol. | <img src="data/working_svg_square_schematic_300.png" alt="Square schematic" width="160"> | [SVG](data/working_svg_square_schematic.svg) · [PNG](data/working_svg_square_schematic.png) · [Preview](data/working_svg_square_schematic_300.png) |
 | **KiCad asset licence** | — | [MD](data/kicad/LICENSE.md) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad symbol and footprint overview** | <img src="data/kicad/contact_sheet.png" alt="KiCad symbol and footprint overview" width="160"> | [PNG](data/kicad/contact_sheet.png) |
@@ -160,6 +165,8 @@ RECOM R-78E-1.0 Rev. 8/2021, R-78E5.0-1.0 selection guide p. 1 and mechanical dr
 | **Machine-solder footprint** | — | [KICAD_MOD](data/kicad/machine_solder/electronic_module_dc_dc_converter_5_volt_1_amp_recom_power_r_78e5_0_1_0.kicad_mod) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Render inputs** | — | [JSON](data/kicad/render_inputs.json) |
+| **Studio render sources and recipe** | — | [JSON](data/display_render/manifest.json) |
+| **Measuring-mat render settings** | — | [JSON](data/display_render/mat_manifest.json) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
 | **A4 engineering sheet** | <img src="data/drawings/a4_300.png" alt="A4 engineering sheet" width="160"> | [SVG](data/drawings/a4.svg) · [PDF](data/drawings/a4.pdf) · [PNG](data/drawings/a4.png) · [Preview](data/drawings/a4_300.png) |
 | **Engineering drawing contact sheet** | <img src="data/drawings/contact_sheet.png" alt="Engineering drawing contact sheet" width="160"> | [PNG](data/drawings/contact_sheet.png) |
@@ -173,6 +180,7 @@ RECOM R-78E-1.0 Rev. 8/2021, R-78E5.0-1.0 selection guide p. 1 and mechanical dr
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Converter dcdc recom r-78e-0.5 tht** | — | [STEP](data/kicad_models/Converter_DCDC.3dshapes/Converter_DCDC_RECOM_R-78E-0.5_THT.step) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |
