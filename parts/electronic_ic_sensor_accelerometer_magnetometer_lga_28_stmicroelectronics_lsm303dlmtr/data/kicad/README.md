@@ -7,6 +7,6 @@
 
 - Official hand_solder footprint unavailable: not selected
 
-Silkscreen code: `167KX`. Source provenance: [manifest](manifest.yaml).
+Silkscreen code: `167KXY`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

@@ -104,9 +104,9 @@ md5_10_upper: 3C323CD492
 md5_5: 3c323
 md5_5_upper: 3C323
 md5_6: 3c323c
-md5_6_alpha: 2cjzw
+md5_6_alpha: 2cjzwq
 md5_6_alpha_legacy: 2cjzw
-md5_6_alpha_upper: 2CJZW
+md5_6_alpha_upper: 2CJZWQ
 md5_6_upper: 3C323C
 name: Electronic Ic Sensor Infrared Receiver Heimdall 4 Vishay Tsop75338Wtr
 name_no_class: Electronic Ic Sensor Infrared Receiver Heimdall 4 Vishay Tsop75338Wtr
@@ -152,6 +152,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -254,6 +264,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_manufacturer: TSOP75338WTR
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -287,14 +307,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: heimdall 4
-        - title: Length × width
+        - title: Outline
           value: 6.6 × 2.35 mm
         - title: Documented pins
           value: 4
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr
         summary: Vishay TSOP75338WTR 38 kHz AGC3 side-view infrared remote receiver
           is an OOMP electronic ic definition. It uses the heimdall 4 package or form
-          factor. Its listed length and width are 6.6 × 2.35 mm. The definition includes
+          factor. The drawing shows an outline of 6.6 × 2.35 mm. The definition includes
           4 documented pins.
         taxonomy:
         - level: 1
@@ -356,12 +376,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -387,7 +408,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -434,14 +455,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: heimdall 4
-  - title: Length × width
+  - title: Outline
     value: 6.6 × 2.35 mm
   - title: Documented pins
     value: 4
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_infrared_receiver_heimdall_4_vishay_tsop75338wtr
   summary: Vishay TSOP75338WTR 38 kHz AGC3 side-view infrared remote receiver is an
     OOMP electronic ic definition. It uses the heimdall 4 package or form factor.
-    Its listed length and width are 6.6 × 2.35 mm. The definition includes 4 documented
+    The drawing shows an outline of 6.6 × 2.35 mm. The definition includes 4 documented
     pins.
   taxonomy:
   - level: 1

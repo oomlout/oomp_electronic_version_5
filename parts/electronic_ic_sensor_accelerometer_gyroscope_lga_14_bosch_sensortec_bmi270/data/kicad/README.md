@@ -8,6 +8,6 @@
 - Official symbol master unavailable: not selected
 - Official hand_solder footprint unavailable: not selected
 
-Silkscreen code: `7CXSF`. Source provenance: [manifest](manifest.yaml).
+Silkscreen code: `7CXSFT`. Source provenance: [manifest](manifest.yaml).
 
 Derived from the [official KiCad libraries](https://www.kicad.org/libraries/license/).

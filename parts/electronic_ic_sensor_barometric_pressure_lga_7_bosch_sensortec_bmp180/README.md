@@ -2,7 +2,7 @@
 
 [Catalogue](../../navigation/README.md) · [Browse this category](../../navigation/electronic/ic/sensor/barometric_pressure/lga_7/bosch_sensortec/README.md) · [At a glance](#at-a-glance) · [Pins](#pins) · [Datasheet](#datasheet) · [Files](#files)
 
-Find this part by its short code **`KMH1`** or the three words **attitude involve legend**.
+Find this part by its short code **`KMH1AG`** or the three words **attitude involve legend**.
 
 
 
@@ -31,7 +31,7 @@ Find this part by its short code **`KMH1`** or the three words **attitude involv
 | OOMP ID | `electronic_ic_sensor_barometric_pressure_lga_7_bosch_sensortec_bmp180` |
 | Type | IC |
 | Package / style | lga 7 |
-| Length &#x00D7; width | 3.8 &#x00D7; 3.6 mm |
+| Outline | 3.8 &#x00D7; 3.6 mm |
 | Documented pins | 7 |
 
 
@@ -55,7 +55,9 @@ Find this part by its short code **`KMH1`** or the three words **attitude involv
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · [All views](data/drawings/contact_sheet.png) · [Pin schedule](data/drawings/pins.svg) · [Coverage and limitations](data/drawings/manifest.json)
 
+
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+
 
 
 
@@ -144,6 +146,7 @@ Bosch Sensortec BST-BMP180-DS000-09 pp. 2 and 23&#x2013;25. Standard I&#x00B2;C 
 
 | Image type | Image | Link |
 | --- | :---: | --- |
+| **Square dimensions**<br>Compact package measurements in mm. | <img src="data/working_svg_square_dimensions_300.png" alt="Square dimensions" width="160"> | [SVG](data/working_svg_square_dimensions.svg) · [PNG](data/working_svg_square_dimensions.png) · [Preview](data/working_svg_square_dimensions_300.png) |
 | **KiCad library guide** | — | [MD](data/kicad/README.md) |
 | **KiCad availability and source masters** | — | [JSON](data/kicad/manifest.json) · [YAML](data/kicad/manifest.yaml) |
 | **Manufacturer or supplier datasheet** | — | [PDF](data/datasheet.pdf) |
@@ -155,6 +158,7 @@ Bosch Sensortec BST-BMP180-DS000-09 pp. 2 and 23&#x2013;25. Standard I&#x00B2;C 
 | **Logical pin schedule** | <img src="data/drawings/pins_300.png" alt="Logical pin schedule" width="160"> | [SVG](data/drawings/pins.svg) · [PNG](data/drawings/pins.png) · [Preview](data/drawings/pins_300.png) |
 | **Intake assets** | — | [YAML](data/intake_assets.yaml) |
 | **Drawer label data** | — | [YAML](data/label_drawer.yaml) |
+| **Square drawing sources and limitations** | — | [JSON](data/square_manifest.json) |
 | **Small drawer label** | <img src="label_drawer_1_5x1.svg" alt="Small drawer label" width="160"> | [SVG](label_drawer_1_5x1.svg) |
 | **Large drawer label** | <img src="label_drawer_3x2.svg" alt="Large drawer label" width="160"> | [SVG](label_drawer_3x2.svg) |
 | **Web catalogue file index** | — | [YAML](web.yaml) |

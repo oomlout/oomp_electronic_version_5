@@ -96,9 +96,9 @@ md5_10_upper: 082E0250D4
 md5_5: 082e0
 md5_5_upper: 082E0
 md5_6: 082e02
-md5_6_alpha: bhmq
+md5_6_alpha: bhmqel
 md5_6_alpha_legacy: bhmq
-md5_6_alpha_upper: BHMQ
+md5_6_alpha_upper: BHMQEL
 md5_6_upper: 082E02
 name: Electronic Ic Sensor Accelerometer Lfcsp 32 Ep Analog Devices Adxl313Wacpz Rl7
 name_no_class: Electronic Ic Sensor Accelerometer Lfcsp 32 Ep Analog Devices Adxl313Wacpz
@@ -149,6 +149,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -246,6 +256,16 @@ oomlout_ai_roboclick_4:
           regenerate_pngs: false
           timeout: '600'
         description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       part_number_manufacturer: ADXL313WACPZ-RL7
@@ -368,14 +388,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: lfcsp 32 ep
-        - title: Length × width
+        - title: Outline
           value: 5.0 × 5.0 mm
         - title: Documented pins
           value: 33
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_accelerometer_lfcsp_32_ep_analog_devices_adxl313wacpz_rl7
         summary: Analog Devices ADXL313WACPZ-RL7 automotive 3-axis accelerometer,
           LFCSP-32 is an OOMP electronic ic definition. It uses the lfcsp 32 ep package
-          or form factor. Its listed length and width are 5.0 × 5.0 mm. The definition
+          or form factor. The drawing shows an outline of 5.0 × 5.0 mm. The definition
           includes 33 documented pins.
         taxonomy:
         - level: 1
@@ -553,12 +573,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -584,7 +605,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -718,14 +739,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: lfcsp 32 ep
-  - title: Length × width
+  - title: Outline
     value: 5.0 × 5.0 mm
   - title: Documented pins
     value: 33
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_accelerometer_lfcsp_32_ep_analog_devices_adxl313wacpz_rl7
   summary: Analog Devices ADXL313WACPZ-RL7 automotive 3-axis accelerometer, LFCSP-32
     is an OOMP electronic ic definition. It uses the lfcsp 32 ep package or form factor.
-    Its listed length and width are 5.0 × 5.0 mm. The definition includes 33 documented
+    The drawing shows an outline of 5.0 × 5.0 mm. The definition includes 33 documented
     pins.
   taxonomy:
   - level: 1

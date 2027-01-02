@@ -95,9 +95,9 @@ md5_10_upper: 3C59753CBE
 md5_5: 3c597
 md5_5_upper: 3C597
 md5_6: 3c5975
-md5_6_alpha: 2crqt
+md5_6_alpha: 2crqth
 md5_6_alpha_legacy: 2crqt
-md5_6_alpha_upper: 2CRQT
+md5_6_alpha_upper: 2CRQTH
 md5_6_upper: 3C5975
 name: Electronic Ic Sensor Humidity Temperature Dfn 4 Sensirion Sht41 Ad1B R2
 name_no_class: Electronic Ic Sensor Humidity Temperature Dfn 4 Sensirion Sht41 Ad1B
@@ -146,6 +146,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -242,6 +252,16 @@ oomlout_ai_roboclick_4:
         description: Publish supported component drawings and record evidence gaps.
         file_test: ''
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
+        file_test: ''
+        retries_until_complete: 0
       part_number_jlcpcb: C7461861
       part_number_manufacturer: SHT41-AD1B-R2
       part_page:
@@ -279,14 +299,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: dfn 4
-        - title: Length × width
+        - title: Outline
           value: 1.5 × 1.5 mm
         - title: Documented pins
           value: 4
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_humidity_temperature_dfn_4_sensirion_sht41_ad1b_r2
         summary: Sensirion SHT41-AD1B-R2 digital relative humidity and temperature
           sensor is an OOMP electronic ic definition. It uses the dfn 4 package or
-          form factor. Its listed length and width are 1.5 × 1.5 mm. The definition
+          form factor. The drawing shows an outline of 1.5 × 1.5 mm. The definition
           includes 4 documented pins.
         taxonomy:
         - level: 1
@@ -348,12 +368,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -379,7 +400,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -430,14 +451,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: dfn 4
-  - title: Length × width
+  - title: Outline
     value: 1.5 × 1.5 mm
   - title: Documented pins
     value: 4
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_humidity_temperature_dfn_4_sensirion_sht41_ad1b_r2
   summary: Sensirion SHT41-AD1B-R2 digital relative humidity and temperature sensor
     is an OOMP electronic ic definition. It uses the dfn 4 package or form factor.
-    Its listed length and width are 1.5 × 1.5 mm. The definition includes 4 documented
+    The drawing shows an outline of 1.5 × 1.5 mm. The definition includes 4 documented
     pins.
   taxonomy:
   - level: 1

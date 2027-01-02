@@ -89,9 +89,9 @@ md5_10_upper: 143613DEAA
 md5_5: '14361'
 md5_5_upper: '14361'
 md5_6: '143613'
-md5_6_alpha: se1f
+md5_6_alpha: se1fgv
 md5_6_alpha_legacy: se1f
-md5_6_alpha_upper: SE1F
+md5_6_alpha_upper: SE1FGV
 md5_6_upper: '143613'
 name: Electronic Ic Sensor Imu 9 Axis Qfn 24 Invensense Mpu 9150
 name_no_class: Electronic Ic Sensor Imu 9 Axis Qfn 24 Invensense Mpu 9150
@@ -136,6 +136,16 @@ oomlout_ai_roboclick_3:
   file_test: ''
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    file_output: data/square_manifest.json
+    file_python: kicad_agents/square_action.py
+    regenerate_pngs: false
+    timeout: '600'
+  description: Refresh square pin, dimension and schematic drawings.
+  file_test: ''
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -220,6 +230,16 @@ oomlout_ai_roboclick_4:
           regenerate_pngs: false
           timeout: '600'
         description: Publish supported component drawings and record evidence gaps.
+        file_test: ''
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          file_output: data/square_manifest.json
+          file_python: kicad_agents/square_action.py
+          regenerate_pngs: false
+          timeout: '600'
+        description: Refresh square pin, dimension and schematic drawings.
         file_test: ''
         retries_until_complete: 0
       part_number_manufacturer: MPU-9150
@@ -315,14 +335,14 @@ oomlout_ai_roboclick_4:
           value: Ic
         - title: Package / style
           value: qfn 24
-        - title: Length × width
+        - title: Outline
           value: 4 × 4 mm
         - title: Documented pins
           value: 24
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_imu_9_axis_qfn_24_invensense_mpu_9150
         summary: InvenSense MPU-9150 9-axis motion sensor, I²C, QFN-24 is an OOMP
-          electronic ic definition. It uses the qfn 24 package or form factor. Its
-          listed length and width are 4 × 4 mm. The definition includes 24 documented
+          electronic ic definition. It uses the qfn 24 package or form factor. The
+          drawing shows an outline of 4 × 4 mm. The definition includes 24 documented
           pins.
         taxonomy:
         - level: 1
@@ -464,12 +484,13 @@ oomlout_ai_roboclick_4:
       mat_render_file: data/display_render/mat.png
       pad_map_file: data/drawings/pad_map.svg
       pin_schedule_file: data/drawings/pins.svg
+      pinout_render_file: data/display_render/pinout.png
     file_output: README.md
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\oomp_category\template_jinja_markdown\working.md.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Read current component details and prepare drawer labels; remove
@@ -495,7 +516,7 @@ oomlout_ai_roboclick_5:
     file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
   always_run_on_regeneration: true
   file_test: ''
-oomlout_ai_roboclick_6:
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Inventory published files for the web manifest and the part README
@@ -602,14 +623,14 @@ part_page:
     value: Ic
   - title: Package / style
     value: qfn 24
-  - title: Length × width
+  - title: Outline
     value: 4 × 4 mm
   - title: Documented pins
     value: 24
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_sensor_imu_9_axis_qfn_24_invensense_mpu_9150
   summary: InvenSense MPU-9150 9-axis motion sensor, I²C, QFN-24 is an OOMP electronic
-    ic definition. It uses the qfn 24 package or form factor. Its listed length and
-    width are 4 × 4 mm. The definition includes 24 documented pins.
+    ic definition. It uses the qfn 24 package or form factor. The drawing shows an
+    outline of 4 × 4 mm. The definition includes 24 documented pins.
   taxonomy:
   - level: 1
     value: electronic
