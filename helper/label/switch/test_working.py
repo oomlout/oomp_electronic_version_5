@@ -20,6 +20,6 @@ class TestHelper(unittest.TestCase):
                     "HAD-08HWAG-R",
                     "LCSC C4682",
                 ],
-                "bip39": "mad chronic rocket",
+                "bip39": "mad chronic rocket snow",
             },
         )

@@ -11,7 +11,8 @@ import working_oomp_metadata
 import working_drawer_labels
 from shared_datasheets import reviewed_sheet
 from component_taxonomy import package_token, validate_ic_taxonomy
-from helper.dimension.reviewed import reviewed_dimensions
+from helper.dimension import classic
+from helper.dimension.reviewed import reviewed_dimensions, summary_size
 
 
 DATA_DIRECTORY = "data"
@@ -150,6 +151,13 @@ def add_part_page_details(part):
         {"title": "Dimensions", "svg": f"{DATA_DIRECTORY}/working_svg_dimensioned.svg", "png": f"{DATA_DIRECTORY}/working_svg_dimensioned.png"},
         {"title": "Dimensions with labels", "svg": f"{DATA_DIRECTORY}/working_svg_dimensioned_titles.svg", "png": f"{DATA_DIRECTORY}/working_svg_dimensioned_titles.png"},
     ]
+    dimension_route, dimension_gap = classic.select(part) if classic.applies(part) else ("", "")
+    if dimension_route:
+        diagrams = [d for d in diagrams if "/working_svg_dimensioned" not in d["svg"]]
+        if dimension_route != classic.HELD:
+            for key, title in (("dimensions", "Envelope dimensions"), ("a4", "A4 engineering sheet")):
+                stem = f"{DATA_DIRECTORY}/drawings/{key}"
+                diagrams.append({"title": title, "svg": stem+".svg", "png": stem+".png"})
     is_connector = part.get("taxonomy_2", "") == "connector"
     if is_connector:
         connector_view_diagrams = [
@@ -187,13 +195,7 @@ def add_part_page_details(part):
     package_name = package_token(part).replace("_", " ")
     if part.get("taxonomy_2", "") == "diode":
         package_name = str(part.get("taxonomy_4", "")).replace("_", " ")
-    dimensions = part.get("dimensions_mm", {})
-    dimension_text = ""
-    if isinstance(dimensions, dict):
-        length = dimensions.get("length", "")
-        width = dimensions.get("width", "")
-        if length != "" and width != "":
-            dimension_text = f"{length} × {width} mm"
+    dimension_text = summary_size(part)
 
     taxonomy_family = str(part.get("taxonomy_1", "electronic")).replace("_", " ")
     summary_sentences = [
@@ -202,10 +204,7 @@ def add_part_page_details(part):
     if package_name != "":
         summary_sentences.append(f"It uses the {package_name} package or form factor.")
     if dimension_text != "":
-        if part.get("zcode_part_source"):
-            summary_sentences.append(f"Its listed length and width are {dimension_text}.")
-        else:
-            summary_sentences.append(f"Its nominal drawing size is {dimension_text}.")
+        summary_sentences.append(f"The drawing shows an outline of {dimension_text}.")
     if len(pins) > 0:
         summary_sentences.append(f"The definition includes {len(pins)} documented {'pin' if len(pins) == 1 else 'pins'}.")
 
@@ -216,8 +215,7 @@ def add_part_page_details(part):
     if package_name != "":
         quick_facts.append({"title": "Package / style", "value": package_name})
     if dimension_text != "":
-        size_label = "Length × width" if part.get("zcode_part_source") else "Nominal size"
-        quick_facts.append({"title": size_label, "value": dimension_text})
+        quick_facts.append({"title": "Outline", "value": dimension_text})
     if len(pins) > 0:
         quick_facts.append({"title": "Documented pins", "value": len(pins)})
 
@@ -275,6 +273,10 @@ def add_part_page_details(part):
         "datasheet_path": f"{DATA_DIRECTORY}/datasheet.pdf",
     }
     page = part["part_page"]
+    if dimension_route:
+        page["dimension_route"] = dimension_route
+        if dimension_gap:
+            page["dimension_gap"] = dimension_gap
     if part.get("zcode_part_source"):
         if not part.get("diagram_evidence"):
             page.update(main_image={}, diagrams=[], file_previews=[])
@@ -451,6 +453,8 @@ def add_part_build_actions(part, count):
     for diagram in diagrams:
         png_filename = diagram.get("png", "")
         preview_filename = diagram.get("preview", "")
+        if png_filename.startswith(f"{DATA_DIRECTORY}/drawings/"):
+            continue  # The later engineering action owns these thumbnails.
         if png_filename != "" and preview_filename != "" and preview_filename not in used_destinations:
             component_actions.append(
                 {
@@ -465,7 +469,7 @@ def add_part_build_actions(part, count):
             )
             used_destinations.append(preview_filename)
 
-    if len(component_actions) > 0:
+    if component_actions and (part.get("svg_details") or not classic.enabled(part)):
         count += 1
         part[f"oomlout_ai_roboclick_{count}"] = {
             "actions": component_actions,
@@ -504,9 +508,8 @@ def add_part_build_actions(part, count):
 
 
 def add_engineering_action(part, count):
-    """Build reference views for sourced definitions after their CAD is published."""
-    # Classic drawings stay in place. Only reviewed older records get both.
-    if not part.get("zcode_part_source") and not reviewed_dimensions(part):
+    """Refresh drawing outputs independently of the classic pinout thumbnail."""
+    if not classic.enabled(part) and not part.get("zcode_part_source") and not reviewed_dimensions(part):
         return count
     count += 1
     part[f"oomlout_ai_roboclick_{count}"] = {
@@ -516,6 +519,23 @@ def add_engineering_action(part, count):
                      "regenerate_pngs": as_boolean(part.get("regenerate_pngs", False)),
                      "timeout": "600"}],
         "description": "Publish supported component drawings and record evidence gaps.",
+        "file_test": "", "retries_until_complete": 0,
+    }
+    return count
+
+
+def add_square_action(part, count):
+    """Recheck all three squares even when the legacy pin preview exists."""
+    if part.get("taxonomy_1") != "electronic":
+        return count
+    count += 1
+    part[f"oomlout_ai_roboclick_{count}"] = {
+        "actions": [{"command": "run_python",
+                     "file_python": "kicad_agents/square_action.py",
+                     "file_output": "data/square_manifest.json",
+                     "regenerate_pngs": as_boolean(part.get("regenerate_pngs", False)),
+                     "timeout": "600"}],
+        "description": "Refresh square pin, dimension and schematic drawings.",
         "file_test": "", "retries_until_complete": 0,
     }
     return count
@@ -719,6 +739,7 @@ def create_generic(**kwargs):
         if not is_project_part and not is_navigation_part:
             count = add_part_build_actions(part, count)
             count = add_engineering_action(part, count)
+            count = add_square_action(part, count)
             templates = []
             templates.append(
                 {
@@ -736,7 +757,7 @@ def create_generic(**kwargs):
                             "engineering_sheet_file": "data/drawings/a4.pdf",
                             "pad_map_file": "data/drawings/pad_map.svg",
                             "pin_schedule_file": "data/drawings/pins.svg"}
-                           if part.get("zcode_part_source") or reviewed_dimensions(part) else {}),
+                           if classic.enabled(part) or part.get("zcode_part_source") or reviewed_dimensions(part) else {}),
                     },
                 }
             )

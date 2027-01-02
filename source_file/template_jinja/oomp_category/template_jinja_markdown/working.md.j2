@@ -118,7 +118,12 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 {% endif %}
 
 {% endif %}
-{% if p.drawing_contact_file | default('') %}
+{% if p.part_page.dimension_gap | default('') %}
+## Engineering drawings
+
+Package dimensions withheld. {{ p.part_page.dimension_gap }}. [Drawing record](data/drawings/manifest.json)
+
+{% elif p.drawing_contact_file | default('') %}
 ## Engineering drawings
 
 {% if p.engineering_sheet_file | default('') %}
@@ -126,7 +131,11 @@ Display model based on the supplier drawing, with nominal outer dimensions and s
 
 [A4 PDF](data/drawings/a4.pdf) · [Envelope dimensions](data/drawings/dimensions.svg) · {% endif %}[All views](data/drawings/contact_sheet.png){% if p.pin_schedule_file | default('') %} · [Pin schedule](data/drawings/pins.svg){% endif %}{% if p.pad_map_file | default('') %} · [Front pad map](data/drawings/pad_map.svg) · [Pad coordinates](data/drawings/pads.csv){% endif %} · [Coverage and limitations](data/drawings/manifest.json)
 
+{% if p.part_page.dimension_route | default('') == 'catalogue_reference' %}
+**Catalogue reference only.** The envelope shows nominal measurements. Check the supplier drawing for tolerances, leads and mounting details before fabrication.
+{% else %}
 The package and PCB views use independent orientations. Check the supplier drawing and assembly notes before fabrication.
+{% endif %}
 
 {% endif %}
 {% if p.mechanical_drawing is defined %}
@@ -171,7 +180,7 @@ The package and PCB views use independent orientations. Check the supplier drawi
 {% endfor %}
 {% endif %}
 
-{% if p.dimensions_mm is defined and p.dimensions_mm %}
+{% if p.dimensions_mm is defined and p.dimensions_mm and p.part_page.dimension_route | default('') != 'withheld' %}
 ## {{ 'General dimensions' if p.zcode_part_source is defined else 'Nominal dimensions' }}
 
 | Measurement | Value |

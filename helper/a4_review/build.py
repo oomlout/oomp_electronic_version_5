@@ -36,7 +36,7 @@ def label_page(parts):
         cy = 88.5 + 67*i
         sheet.text(12, cy-6, ("Panel mount DC socket", "0603 chip resistor")[i], 4.6, bold=True)
         sheet.text(12, cy+2, data["bip39"], 3.85, mono=True)
-        sheet.text(12, cy+10, data["md5_6"], 4.4, mono=True, bold=True)
+        sheet.text(12, cy+10, data["md5_6_alpha_upper"], 4.4, mono=True, bold=True)
         for size, x, w, h in (("3x2", 114.4, 76.2, 50.8), ("1_5x1", 230, 38.1, 25.4)):
             y = cy-h/2
             svg = render(data, size)

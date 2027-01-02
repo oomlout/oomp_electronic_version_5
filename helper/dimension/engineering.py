@@ -5,7 +5,9 @@ import re
 
 from helper.dimension.a4 import Sheet, DETAIL, fit_scale, ratio
 from helper.dimension import can_envelope
-from helper.label.layout import bip39, md5_6
+from helper.label.layout import drawing_identity
+from helper.dimension import profiles
+from helper.dimension.profiles import paper
 
 
 def compact(value, limit):
@@ -24,7 +26,7 @@ def number(value):
 
 
 def measures(part):
-    if part.get("diagram_geometry_unverified"):
+    if part.get("diagram_geometry_unverified") or profiles.is_default(part):
         return {}
     dims = part.get("dimensions_mm")
     return {k: v for k, v in dims.items() if number(v)} if isinstance(dims, dict) else {}
@@ -58,7 +60,8 @@ def heading(s, part, title, width, height):
     s.rule(6, 12, width-6, 12)
     s.rule(6, height-12, width-6, height-12)
     s.text(6, height-5, f"OOMP  /  {family}", 3.15, mono=True, bold=True)
-    s.text(width-6, height-5, f"{bip39(part)}   /   {md5_6(part)}", 3.2, mono=True, anchor="end")
+    phrase, code = drawing_identity(part)
+    s.text(width-6, height-5, f"{phrase}   /   {code}", 3.2, mono=True, anchor="end")
 
 
 def identification(part):
@@ -146,8 +149,23 @@ def _note(part, d):
     return part.get("drawing_note")
 
 
-def dimensions(part, land=None):
-    s, d = Sheet(), measures(part)
+def dimensions(part, land=None, profile=None):
+    s, d = Sheet(mechanical=bool(profile)), measures(part)
+    if profile:
+        heading(s, part, profile.title + "   /   mm", 212, 144)
+        scale = paper.draw(s, profile, 65, 75, 88, 76)
+        s.rule(125, 17, 125, 117)
+        s.caption(131, 24, "Measurements")
+        s.text(206, 24, scale, 3.4, anchor="end", mono=True)
+        paper.table(s, profile, 131, 35, 75)
+        s.caption(131, 85, "Reference")
+        import textwrap
+        for index, line in enumerate(textwrap.wrap(profile.reference, width=36)[:3]):
+            s.text(131, 93+index*5, line, 3.2, mono=True)
+        note = profile.note or "Check manufacturer limits before fabrication."
+        for index, line in enumerate(textwrap.wrap(note, width=37)):
+            s.text(131, 111+index*5, line, 3.15)
+        return view(s, 212, 144, part["id"])
     heading(s, part, "Component envelope   /   mm", 212, 144)
     scale = _envelope(s, part, d, 62, 78, 91, 83)
     s.caption(132, 23, "Measurements")
@@ -195,13 +213,14 @@ def pin_table(part):
     return view(s, 216, height, part["id"])
 
 
-def engineering_sheet(part, land, pin_warning=False):
-    s, d = Sheet(), measures(part)
+def engineering_sheet(part, land, pin_warning=False, profile=None):
+    s, d = Sheet(mechanical=bool(profile)), measures(part)
     family, order, maker = identity(part)
     s.rule(166, 6, 166, 170)
-    s.caption(11, 15, "01   Component envelope")
-    scale = _envelope(s, part, d, 82, 93, 121, 119)
-    s.text(11, 164, "Reference dimensions   /   length horizontal", 3.45)
+    s.caption(11, 15, "01   " + (profile.title if profile else "Component envelope"))
+    scale = (paper.draw(s, profile, 82, 90, 116, 104) if profile else
+             _envelope(s, part, d, 82, 93, 121, 119))
+    s.text(11, 164, profile.reference if profile else "Reference dimensions   /   length horizontal", 3.45)
     s.text(160, 164, scale, 3.6, mono=True, bold=True, anchor="end")
     if land:
         s.caption(171, 15, "02   PCB   /   front")
@@ -212,16 +231,23 @@ def engineering_sheet(part, land, pin_warning=False):
         s.text(171, 109, caption + "    /    +X right    /    +Y down", 3.35)
         s.rule(166, 114, 291, 114)
         s.caption(171, 122, "03   Additional dimensions" if len(d) > 3 else "03   Dimensions")
-        _dimensions_table(s, d, 171, 131, 115)
+        if profile:
+            paper.table(s, profile, 171, 131, 115)
+        else:
+            _dimensions_table(s, d, 171, 131, 115)
     else:
         s.caption(171, 16, "02   Dimensions")
-        _dimensions_table(s, d, 171, 28, 115)
+        if profile:
+            paper.table(s, profile, 171, 28, 115)
+        else:
+            _dimensions_table(s, d, 171, 28, 115)
         s.text(171, 81, "PCB view omitted. See drawing record for details.", 3.45)
+    phrase, code = drawing_identity(part)
     return s.finish(
         brand="OOMP Electronics", title=compact(order, 24),
         subtitle=compact(f"{family}    /    {maker}" if maker else family, 46),
-        scale=scale, code=md5_6(part), phrase=bip39(part),
-        notes=[_note(part, d) or ("Includes estimates. Check part notes for limits." if any("estimat" in k for k in d)
+        scale=scale, code=code, phrase=phrase,
+        notes=[(profile.note if profile else _note(part, d)) or ("Includes estimates. Check part notes for limits." if any("estimat" in k for k in d)
                else "Reference only. See part notes for estimates and limits."),
                "Check the supplier drawing before fabrication.",
                "PCB and envelope views have independent orientations." if land else

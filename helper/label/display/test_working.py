@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "LCD",
                 "primary": "XL-1608UYC-06",
                 "details": ["character | BACKLIGHT YELLOW", "LCSC C965802"],
-                "bip39": "undo grab harbor",
+                "bip39": "undo grab harbor control",
             },
         )

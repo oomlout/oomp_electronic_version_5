@@ -10,6 +10,7 @@ from helper.dimension.land_pattern import LandPattern
 from kicad_agents import engineering_action as action
 from kicad_agents.drawing_audit import audit
 import working_oomp
+from oomp import alpha_identifiers
 
 
 LAND = """(footprint "example" (layer "F.Cu")
@@ -22,7 +23,8 @@ LAND = """(footprint "example" (layer "F.Cu")
 
 @pytest.fixture
 def part():
-    return dict(id="electronic_example", taxonomy_2="connector", zcode_part_source="source/working.yaml",
+    return dict(id="electronic_example", **alpha_identifiers("electronic_example"),
+                taxonomy_2="connector", zcode_part_source="source/working.yaml",
                 dimensions_mm={"length": 6, "width": 4, "height": 2},
                 pins={"pin_1": {"name": "S & D", "number": "1"}})
 
@@ -102,6 +104,56 @@ def test_off_board_and_geometry_hold(part):
     assert "a4" in views and "Off-board" in gaps["placement"]
     views, gaps, _ = action.prepare(dict(part, diagram_geometry_unverified=True))
     assert set(views) == {"identification", "pins"} and "hold" in gaps["dimensions"]
+
+
+def test_can_plan_uses_base_and_terminal_limit(part):
+    d = dict(diameter=6.3, height=5.8, base_length=6.6, base_width=6.6,
+             terminal_span_max=7.8, terminal_gap=1.8, lead_width=0.65)
+    part.update(taxonomy_2="capacitor", dimensions_mm=d)
+    views, gaps, _ = action.prepare(part)
+    for name in ("dimensions", "a4"):
+        svg = views[name]
+        ET.fromstring(svg)
+        for label in ("Ø6.30", "6.60", "7.80 MAX", "5.80", "Terminal gap"):
+            assert label in svg
+    assert "length" not in d and "dimensions" not in gaps
+    assert "a4" not in action.prepare(dict(part, diagram_geometry_unverified=True))[0]
+    d["terminal_span_max"] = 4
+    assert "a4" not in action.prepare(part)[0]
+
+
+def test_body_limits_preserve_maximum_seated_height(part):
+    d = dict(minimum_length=8.84, maximum_length=9.91, minimum_width=6.10,
+             maximum_width=7.87, maximum_seated_height=4.572, row_spacing=7.62)
+    part["dimensions_mm"] = d
+    for name in ("dimensions", "a4"):
+        svg = action.prepare(part)[0][name]
+        assert all(v in svg for v in ("9.91 MAX", "7.87 MAX", "8.84", "6.10", "4.572 MAX"))
+        assert "Dashed outline" in svg
+    assert "height" not in d
+    d["minimum_width"] = 8
+    assert "a4" not in action.prepare(part)[0]
+
+
+def test_classic_sheet_requires_reviewed_identity(tmp_path, monkeypatch):
+    key = "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12"
+    part = dict(name=key, **alpha_identifiers(key), part_number_manufacturer="TYPE-C-31-M-12",
+                dimensions_mm={"length": 500, "width": 300})
+    assert working_oomp.add_engineering_action(part.copy(), 0) == 1
+    directory = tmp_path / "parts" / key
+    directory.mkdir(parents=True)
+    record = directory / "working.yaml"
+    record.write_text(yaml.safe_dump(part))
+    svgs = {}
+    monkeypatch.setattr(action, "_export", lambda folder, views, cells, title: svgs.update(views))
+    manifest = action.build(directory)
+    assert "3.26" in svgs["a4"] and "500.00" not in svgs["a4"]
+    assert "placement" in manifest["gaps"] and "dimension_source" in manifest
+    part["part_number_manufacturer"] = "different"
+    assert working_oomp.add_engineering_action(part, 0) == 0
+    record.write_text(yaml.safe_dump(part))
+    with pytest.raises(ValueError, match="legacy"):
+        action.build(directory)
 
 
 def test_publishing_cache_repair_and_retirement(tmp_path, monkeypatch, part):

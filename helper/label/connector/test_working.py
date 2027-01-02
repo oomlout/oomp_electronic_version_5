@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "HEADER",
                 "primary": "10 pin",
                 "details": ["2.54 mm pitch | THT", "2.54-1*10P针", "LCSC C57369"],
-                "bip39": "run detail scare",
+                "bip39": "run detail scare style",
             },
         )

@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "PROTOTYPING",
                 "primary": "300 mm length",
                 "details": ["alligator clip | to alligator clip", "bundle of 7"],
-                "bip39": "primary drip atom",
+                "bip39": "primary drip atom ladder",
             },
         )

@@ -107,15 +107,17 @@ def test_prepare_writes_only_selected_component(tmp_path, monkeypatch):
 
 def test_dimensioned_views_never_use_pcb_header_geometry(monkeypatch):
     import working_svg as drawing
+    from helper.dimension import views
     def forbidden(*args, **kwargs):
         raise AssertionError('Cable item dispatched to PCB header dimension drawing')
-    monkeypatch.setattr(drawing, '_add_header_dimensions', forbidden)
-    monkeypatch.setattr(drawing, '_use_style_oomp', lambda *a, **k: None)
-    monkeypatch.setattr(drawing, '_add_diagram_bounds', lambda *a, **k: None)
-    monkeypatch.setattr(drawing, '_add_component_outline', lambda *a, **k: (20, 10))
-    monkeypatch.setattr(drawing, '_add_component_dimensions', lambda *a, **k: None)
+    # Patch the helpers the views call, not their old working_svg re-exports.
+    monkeypatch.setattr(views.svg, '_add_header_dimensions', forbidden)
+    monkeypatch.setattr(views.primitives, '_use_style_oomp', lambda *a, **k: None)
+    monkeypatch.setattr(views.primitives, '_add_diagram_bounds', lambda *a, **k: None)
+    monkeypatch.setattr(views.svg, '_add_component_outline', lambda *a, **k: (20, 10))
+    monkeypatch.setattr(views.annotations, '_add_component_dimensions', lambda *a, **k: None)
     notes = []
-    monkeypatch.setattr(drawing, '_add_text', lambda part, text, *a, **k: notes.append(text))
+    monkeypatch.setattr(views.texts, '_add_text', lambda part, text, *a, **k: notes.append(text))
     for row in PARTS:
         part = populated(row)
         drawing.get_oomp_component_dimensioned(part)

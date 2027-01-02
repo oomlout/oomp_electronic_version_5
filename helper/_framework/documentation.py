@@ -289,7 +289,12 @@ def generate_documentation(
             )
 
         md += f"\n## {group}\n\n{listing('')}\n"
-        save(folder / group / "README.md", f"# {group}\n\n{listing('../')}\n")
+        guide = ""
+        if (folder / group / "profiles" / "README.md").is_file():
+            guide = "[Measured drawing profiles, examples and review commands](profiles/README.md)\n\n"
+        if (folder / group / "squares" / "README.md").is_file():
+            guide += "[Website squares and preview checks](squares/README.md)\n\n"
+        save(folder / group / "README.md", f"# {group}\n\n{guide}{listing('../')}\n")
     save(folder / "documentation.md", md)
     save(folder / "README.md", md)
     save(

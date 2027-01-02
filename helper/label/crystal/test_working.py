@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "2016",
                 "primary": "26 MHz",
                 "details": ["20 pF", "4 pin | SMD", "NX3225GD"],
-                "bip39": "prepare stuff project",
+                "bip39": "prepare stuff project clap",
             },
         )

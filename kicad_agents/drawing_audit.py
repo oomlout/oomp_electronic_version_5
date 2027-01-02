@@ -38,6 +38,8 @@ def inspect_part(directory, sourced):
                 issues.append(f"Missing drawing output {name}")
 
     def view(name, classic=None):
+        if name == "dimensions" and manifest.get("dimension_route") == "withheld":
+            return "missing"
         if (name in manifest.get("views", []) and
                 all((drawing / f"{name}.{ext}").is_file() for ext in ("svg", "png"))):
             return "present"
@@ -59,7 +61,8 @@ def inspect_part(directory, sourced):
                cad=status, identification=view("identification", "part_id"),
                pins=view("pins", "square_pins"), placement=view("placement", "assembly"),
                pad_map=view("pad_map", "assembly_pins"), dimensions=view("dimensions", "dimensioned"),
-               a4=present(drawing / "a4.pdf"),
+               a4="missing" if manifest.get("dimension_route") == "withheld" else present(drawing / "a4.pdf"),
+               dimension_route=manifest.get("dimension_route", ""),
                schematic=present(cad / "kicad_symbol_unit_1.png", data / "working_svg_schematic.svg"),
                contact_sheet=present(drawing / "contact_sheet.png", data / "working_svg_contact_sheet.png"),
                studio=render("render"), mat=render("mat"),
@@ -84,7 +87,8 @@ def audit(root=ROOT):
     summary = {"parts": len(rows), "unbuilt": sum(not r["built"] for r in rows),
                "drawing_review": sum(bool(r["issues"]) for r in rows),
                "missing": {key: sum(r[key] == "missing" for r in rows)
-                           for key in (rows[0] if rows else {}) if key not in ("id", "source", "built", "issues")}}
+                           for key in (rows[0] if rows else {})
+                           if key not in ("id", "source", "built", "issues", "dimension_route")}}
     folder = root / "report"
     folder.mkdir(exist_ok=True)
     stream = StringIO()

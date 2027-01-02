@@ -1,0 +1,247 @@
+# PDF pages throughout. L, W, T and the end termination WB/BW are in mm.
+# Full-order matches only. Check actual size and any special/low-profile
+# code before extending these lists. No marks inferred from the order.
+#
+# Fenghua General Type, p.4 order key, p.5 sizes. The dielectric, nominal
+# capacitance and voltage tables on pp.6–7,9–13 select the thickness row.
+# Only listed rows are included, e.g. 0.8 pF and 9.1 pF have no row on p.6.
+# F is absent from this edition. Its X5R code is X, X7R is B.
+- manufacturer: &fh ['FH (Guangdong Fenghua Advanced Tech)', Fenghua]
+  family: capacitor
+  case: '0402'
+  order: '0402(?:CG(?:(?:0R5|1R[0258]|2R[027]|3R[039]|4R7|5R6|6R8|8R2)C|(?:100|120|150|180|220|270|330|390|470|560|680|820|101)J)|B(?:331|471|561|681|102|222|332|472|562|682|103|223)K)500NT'
+  source: &fh_pdf parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf pp.4–7,9–13 General Type MLCC
+  reference: Fenghua General pp.5,6,9 · CA
+  measurements:
+    length: {min: 0.95, nom: 1.00, max: 1.05}
+    width: &ca {min: 0.45, nom: 0.50, max: 0.55}
+    height: *ca
+    end_length: {min: 0.20, nom: 0.25, max: 0.30}
+  notes: 50 V C0G and X7R. CA tolerance only.
+
+- manufacturer: *fh
+  family: capacitor
+  case: '0603'
+  order: '0603(?:(?:CG(?:(?:0R5|1R[0258]|2R[02]|3R[39]|4R7|5R6|6R8|8R2)C|(?:120|390|560|680|820|101|121|151|391|102)J)|B(?:331|471|561|681|821|152|182|222|272|392|472|562|682|822|103|123|153|333|393|563|823)K)500|B(?:224|334)K250)NT'
+  source: *fh_pdf
+  reference: Fenghua General pp.5,6,10 · DA
+  measurements:
+    length: {min: 1.50, nom: 1.60, max: 1.70}
+    width: &da {min: 0.70, nom: 0.80, max: 0.90}
+    height: *da
+    end_length: {min: 0.15, nom: 0.35, max: 0.55}
+  notes: C0G or X7R. 220 and 330 nF at 25 V only.
+
+- manufacturer: *fh
+  family: capacitor
+  case: '0805'
+  order: '0805(?:CG(?:(?:0R5|1R[0258]|2R[27]|3R[39]|4R7|5R6|6R8|8R2)C|(?:120|180|270|390|560|680|121|151|221|331|391|471|561|681|821)J)|B(?:331|471|561|681|821|122|152|182|222|272|332|392|472|682|822|153|183|333|473|563|683|334)K)500NT'
+  source: *fh_pdf
+  reference: Fenghua General pp.5,7,11 · EA
+  measurements:
+    length: {min: 1.80, nom: 2.00, max: 2.20}
+    width: {min: 1.05, nom: 1.25, max: 1.45}
+    height: &ea {min: 0.60, nom: 0.80, max: 1.00}
+    end_length: {min: 0.30, nom: 0.50, max: 0.70}
+  notes: 50 V C0G and X7R. EA only, excludes EB.
+
+- manufacturer: *fh
+  family: capacitor
+  case: '1206'
+  order: '1206(?:CG(?:(?:0R5|1R[058]|2R[27]|3R[39])C|(?:100|120|150|180|220|270|330|390|470|560|680|101|151|221|271|331|471|681|102)J)|B(?:331|471|561|681|102|152|222|272|332|392|472|562|682|103|223|333|473|563|683|224|334)K)500NT'
+  source: *fh_pdf
+  reference: Fenghua General pp.5,7,12 · FA
+  measurements: &fa
+    length: &fh32 {min: 2.90, nom: 3.20, max: 3.50}
+    width: &fh16 {min: 1.30, nom: 1.60, max: 1.90}
+    height: *ea
+    end_length: &fh06 {min: 0.30, nom: 0.60, max: 0.90}
+  notes: 50 V C0G and X7R. FA only.
+
+- manufacturer: *fh
+  family: capacitor
+  case: '1206'
+  order: '1206B(?:474|684)K500NT'
+  source: *fh_pdf
+  reference: Fenghua General pp.5,12 · FB
+  measurements:
+    <<: *fa
+    height: {min: 1.00, nom: 1.25, max: 1.50}
+  notes: 470 and 680 nF X7R at 50 V only.
+
+- manufacturer: *fh
+  family: capacitor
+  case: '1206'
+  order: '1206B475K500NT'
+  source: *fh_pdf
+  reference: Fenghua General pp.5,12 · FC
+  measurements:
+    <<: *fa
+    height: *fh16
+  notes: 4.7 µF X7R at 50 V.
+
+- manufacturer: *fh
+  family: capacitor
+  case: '1210'
+  order: '1210B225K500NT'
+  source: *fh_pdf
+  reference: Fenghua General pp.5,13 · GB
+  measurements:
+    length: *fh32
+    width: {min: 2.20, nom: 2.50, max: 2.80}
+    height: *fh16
+    end_length: *fh06
+  notes: 2.2 µF X7R at 50 V.
+
+# Samsung November 2015, pp.4–5 order key, p.6 standard 6.3–50 V
+# dimensions, p.36 medium voltage. Restrict the normal product rules to
+# NNN construction. CL05B104KO5NNNC height is 0.55 in the source vs
+# 0.50 ±0.05 in the series, so it needs review as a potential max.
+# CL21 thickness code A (0.65 on p.5) is absent from the standard table.
+- manufacturer: &sem Samsung Electro-Mechanics
+  family: capacitor
+  case: '0402'
+  order: 'CL05(?:B103KB|C100JB|B182KB|B224KO)5NNNC'
+  source: &sem_pdf parts_source/electronic_capacitor_0402_100_nano_farad/datasheet.pdf November 2015 pp.4–6 and 36
+  reference: Samsung CL05 pp.4–6 · 5
+  measurements:
+    length: {min: 0.95, nom: 1.00, max: 1.05}
+    width: *ca
+    height: *ca
+    end_length: &bw05 {min: 0.15, nom: 0.25, max: 0.35}
+  notes: Standard size, normal termination and tolerance.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '0402'
+  order: 'CL05A106MQ5NUNC'
+  source: parts_source/electronic_capacitor_0402_10_micro_farad/datasheet.pdf p.1 sections A and B
+  reference: Samsung CL05A106MQ5NUNC p.1
+  measurements:
+    length: {min: 0.80, nom: 1.00, max: 1.20}
+    width: &u05 {min: 0.30, nom: 0.50, max: 0.70}
+    height: *u05
+    end_length: *bw05
+  notes: U size-control code. Use the exact reference sheet.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '0603'
+  order: 'CL10(?:B104K[AB]|F104ZB|C(?:100|120|150|180|200|220|270|330|470|101|271|331)JB|A106(?:KP|MQ)|B(?:102|103|223|333|332|473|472)KB|A105KB|B(?:224|474)KA|F224ZB|B221KB|A225K[OP]|A475K[PO])8NNNC'
+  source: *sem_pdf
+  reference: Samsung CL10 pp.4–6 · 8
+  measurements: &cl10
+    length: {min: 1.50, nom: 1.60, max: 1.70}
+    width: *da
+    height: *da
+    end_length: {min: 0.10, nom: 0.30, max: 0.50}
+  notes: Thickness code 8 and standard size tolerance only.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '0603'
+  order: 'CL10A105KO8NNNC'
+  source: parts_source/electronic_capacitor_0603_1_micro_farad_16_volt/datasheet.pdf p.1 sections A and B
+  reference: Samsung CL10A105KO8NNNC p.1
+  measurements: *cl10
+  notes: Exact 16 V X5R reference sheet.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '0805'
+  order: 'CL21(?:B104K|B102K|C102J|B473K)BCNNNC'
+  source: *sem_pdf
+  reference: Samsung CL21 pp.4–6 · C
+  measurements: &cl21
+    length: {min: 1.90, nom: 2.00, max: 2.10}
+    width: {min: 1.15, nom: 1.25, max: 1.35}
+    height: {min: 0.75, nom: 0.85, max: 0.95}
+    end_length: &bw21 {min: 0.20, nom: 0.50, max: 0.70}
+  notes: C thickness. Normal product, excludes low profile.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '0805'
+  order: 'CL21(?:B104KC|B105KB|F105Z[AB]|B224K[AB]|A225KO|B474KB|C222JB|A475KO)FNNNE'
+  source: *sem_pdf
+  reference: Samsung CL21 pp.4–6,36 · F
+  measurements:
+    <<: *cl21
+    height: {min: 1.15, nom: 1.25, max: 1.35}
+  notes: F thickness. Use p.36 for the 100 V order.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '0805'
+  order: 'CL21(?:A106KO|A226M[AQ]|A225KB|A475KA)QNNNE'
+  source: *sem_pdf
+  reference: Samsung CL21 pp.4–6 · Q
+  measurements:
+    length: {min: 1.85, nom: 2.00, max: 2.15}
+    width: &cl21q {min: 1.10, nom: 1.25, max: 1.40}
+    height: *cl21q
+    end_length: *bw21
+  notes: Q thickness. Same nominal as F with wider limits.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '0805'
+  order: 'CL21(?:A106KA|A476MQ)YNNNE'
+  source: *sem_pdf
+  reference: Samsung CL21 pp.4–6 · Y
+  measurements:
+    length: {min: 1.80, nom: 2.00, max: 2.20}
+    width: &cl21y {min: 1.05, nom: 1.25, max: 1.45}
+    height: *cl21y
+    end_length: *bw21
+  notes: Y thickness. Wider tolerance than F or Q.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '1206'
+  order: 'CL31B104KBCNNNC'
+  source: *sem_pdf
+  reference: Samsung CL31 pp.4–6 · C
+  measurements: &cl31
+    length: {min: 3.05, nom: 3.20, max: 3.35}
+    width: {min: 1.45, nom: 1.60, max: 1.75}
+    height: {min: 0.70, nom: 0.85, max: 1.00}
+    end_length: &bw31 {min: 0.20, nom: 0.50, max: 0.80}
+  notes: Normal C thickness. Excludes the L construction.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '1206'
+  order: 'CL31B104KCFNNNE'
+  source: *sem_pdf
+  reference: Samsung CL31 pp.4–5,36 · F
+  measurements:
+    <<: *cl31
+    height: {min: 1.10, nom: 1.25, max: 1.40}
+  notes: Medium-voltage 100 V variant.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '1206'
+  order: 'CL31(?:A107MQ|A106K[BO]|B105KB|A226K[AP]|B225KB|A476MP|B475KA|A475KO)HNNNE'
+  source: *sem_pdf
+  reference: Samsung CL31 pp.4–6 · H
+  measurements:
+    length: {min: 3.00, nom: 3.20, max: 3.40}
+    width: &cl31h {min: 1.40, nom: 1.60, max: 1.80}
+    height: *cl31h
+    end_length: *bw31
+  notes: H thickness. Normal product only.
+
+- manufacturer: *sem
+  family: capacitor
+  case: '1210'
+  order: 'CL32A226KOJNNNE'
+  source: *sem_pdf
+  reference: Samsung CL32 pp.4–6 · J
+  measurements:
+    length: {min: 2.90, nom: 3.20, max: 3.50}
+    width: &j32 {min: 2.30, nom: 2.50, max: 2.70}
+    height: *j32
+    end_length: {min: 0.30, nom: 0.60, max: 0.90}
+  notes: J thickness. V has different size limits.

@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "DIP 8",
                 "primary": "LF353P",
                 "details": ["dual jfet input op amp", "LCSC C5207"],
-                "bip39": "reduce enact robust",
+                "bip39": "reduce enact robust ready",
             },
         )

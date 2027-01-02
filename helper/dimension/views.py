@@ -260,20 +260,17 @@ def get_oomp_component_part_id(thing, **kwargs):
 
 def get_oomp_component_md5_6_alpha(thing, **kwargs):
 
+    code = texts._get_md5_alpha(thing)
     primitives._use_style_oomp(thing, **kwargs)
     if svg._is_254_mm_through_hole_header(thing):
         label_y = svg._add_254_header_identity_base(thing)
-        code = thing.get("md5_6_alpha_upper", str(thing.get("md5_6_alpha", "")).upper())
         texts._add_text(thing, code, "label.code", [0, label_y, 0], color="#000000")
         return
     primitives._add_diagram_bounds(thing, 34, 20)
     svg._add_component_outline(thing, width=30, height=16)
     texts._add_text(
         thing,
-        thing.get(
-            "md5_6_alpha_upper",
-            str(thing.get("md5_6_alpha", "")).upper(),
-        ),
+        code,
         "label.code",
         [0, 0, 0],
         color=texts._get_component_text_color(thing),
@@ -282,10 +279,11 @@ def get_oomp_component_md5_6_alpha(thing, **kwargs):
 
 def get_oomp_component_bip_39_3_word(thing, **kwargs):
 
+    words = texts._get_bip_39_words(thing)
     primitives._use_style_oomp(thing, **kwargs)
     if svg._is_254_mm_through_hole_header(thing):
-        label_y = svg._add_254_header_identity_base(thing, line_count=3)
-        for index, word in enumerate(texts._get_bip_39_words(thing)):
+        label_y = svg._add_254_header_identity_base(thing, line_count=len(words))
+        for index, word in enumerate(words):
             texts._add_text(
                 thing,
                 word,
@@ -297,14 +295,12 @@ def get_oomp_component_bip_39_3_word(thing, **kwargs):
     primitives._add_diagram_bounds(thing, 38, 24)
     svg._add_component_outline(thing, width=34, height=20)
 
-    words = texts._get_bip_39_words(thing)
-    word_y_positions = [5, 0, -5]
-    for index in range(3):
+    for index, word in enumerate(words):
         texts._add_text(
             thing,
-            words[index],
+            word,
             "label.word",
-            [0, word_y_positions[index], 0],
+            [0, 6 - index * 4, 0],
             color=texts._get_component_text_color(thing),
         )
 

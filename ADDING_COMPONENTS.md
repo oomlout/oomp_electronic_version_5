@@ -10,6 +10,12 @@ For a read-only check of all ranked queues, run `python -B -X utf8 -m kicad_agen
 
 For **new components**, follow the [single-file part intake guide](config/zcode_part_details/README.md).
 Each new part owns one YAML definition and may include its source PDF in the same folder.
+
+### Before adding or revising a drawing
+
+Follow the [measured profile guide](helper/dimension/profiles/README.md) and [engineering drawing checks](kicad_agents/ENGINEERING_DRAWINGS.md). Verify the manufacturer, complete order suffix, construction, mounting direction, pin count, source revision and page. Preserve limits and distinguish mould, terminal span and seating plane from PCB and display data. Keep missing measurements absent and respect `diagram_geometry_unverified`. Supply a negative fixture for a nearby unsupported variant and inspect both views on an isolated proof before publication.
+
+On drawings and labels use exactly four BIP39 words from `bip_39_4_word_space` or `bip_39_4_word_array` and six uppercase MD5 Alpha characters from `md5_6_alpha_upper`. Use `helper.label.layout.drawing_identity`. Report missing or conflicting identity fields. Never shorten phrases, pad codes or substitute a hexadecimal prefix.
 The Python family examples below describe existing catalogue definitions.
 
 For an existing family-defined part, edit its population data and run `python action_generate.py --filter <oomp-id>`.

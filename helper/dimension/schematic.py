@@ -606,12 +606,13 @@ def get_oomp_component_schematic_part_id(thing, **kwargs):
 
 def get_oomp_component_schematic_md5_6_alpha(thing, **kwargs):
 
+    code = texts._get_md5_alpha(thing)
     primitives._use_style_oomp(thing, **kwargs)
     bottom_y = _add_schematic_page(thing, extra_bottom=8.0, max_height=None)
     _draw_schematic_symbol(thing, show_labels=False, max_height=None, color_bands=False)
     texts._add_text(
         thing,
-        thing.get("md5_6_alpha_upper", str(thing.get("md5_6_alpha", "")).upper()),
+        code,
         "label.code",
         [0, bottom_y - 4.6, 0],
     )
@@ -619,13 +620,15 @@ def get_oomp_component_schematic_md5_6_alpha(thing, **kwargs):
 
 def get_oomp_component_schematic_bip_39_3_word(thing, **kwargs):
 
-    primitives._use_style_oomp(thing, **kwargs)
-    bottom_y = _add_schematic_page(thing, extra_bottom=14.0, max_height=None)
-    _draw_schematic_symbol(thing, show_labels=False, max_height=None, color_bands=False)
     words = texts._get_bip_39_words(thing)
+    primitives._use_style_oomp(thing, **kwargs)
     pin_records = _schematic_pin_records(thing)
     one_line, rows, box_height = _schematic_layout(thing, pin_records, max_height=None)
-    if str(thing.get("taxonomy_2", "")) == "connector" and one_line and rows >= 4:
+    inside = str(thing.get("taxonomy_2", "")) == "connector" and one_line and rows >= 4
+    # The page grows symmetrically above and below the symbol.
+    bottom_y = _add_schematic_page(thing, extra_bottom=14.0 if inside else 26.0, max_height=None)
+    _draw_schematic_symbol(thing, show_labels=False, max_height=None, color_bands=False)
+    if inside:
         # Dense connector cards have enough body height for their identity
         # words.  Keeping them inside the symbol prevents the BIP text from
         # being mistaken for a clipped footer below the square.
@@ -635,14 +638,14 @@ def get_oomp_component_schematic_bip_39_3_word(thing, **kwargs):
                 thing,
                 word,
                 "label.word",
-                [0, body_bottom + 2.4 + (2 - index) * 2.5, 0],
+                [0, body_bottom + 2.4 + (3 - index) * 2.5, 0],
                 size=1.8,
             )
         return
-    for index in range(3):
+    for index, word in enumerate(words):
         texts._add_text(
             thing,
-            words[index],
+            word,
             "label.word",
             [0, bottom_y - 4.6 - index * 3.4, 0],
         )

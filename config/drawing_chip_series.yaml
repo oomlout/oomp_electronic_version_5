@@ -1,0 +1,107 @@
+# Mechanical limits in mm, grouped by manufacturer, complete order and case.
+# Narrow exceptions are disjoint from the family expressions. Quoted markings
+# retain leading zeroes. Only exact orders here may supply a marking.
+- manufacturer: &uni ['UNI-ROYAL(Uniroyal Elec)', 'UNI-ROYAL']
+  order: '0603WAF1002T5E'
+  family: resistor
+  case: '0603'
+  source: &uniohm_source parts_source/electronic_resistor_0402_0_ohm/datasheet.pdf pp. 2-4, V.3 (2019), 0603 in section 5
+  reference: UNI-ROYAL V.3 pp. 3-4
+  measurements: &wa
+    length: {min: 1.50, nom: 1.60, max: 1.70}
+    width: {min: 0.70, nom: 0.80, max: 0.90}
+    height: {min: 0.35, nom: 0.45, max: 0.55}
+    top_end: {min: 0.10, nom: 0.30, max: 0.50}
+    bottom_end: {min: 0.10, nom: 0.30, max: 0.50}
+  marking: '01C'
+  notes: E96 code 01 (100) and multiplier C (100).
+
+- manufacturer: *uni
+  order: '0603WAF0000T5E'
+  family: resistor
+  case: '0603'
+  source: parts_source/electronic_resistor_0603_0_ohm/datasheet.pdf pp. 2-4, V.9 (2025), sections 4.2 and 5
+  reference: UNI-ROYAL V.9 pp. 3-4
+  measurements: *wa
+  marking: '0'
+  notes: Section 4.2 gives the usual jumper mark.
+
+- manufacturer: *uni
+  order: '0603WAF(?!1002)(?:[1-9][0-9]{2}[0-4JK]|1005)T5E'
+  family: resistor
+  case: '0603'
+  source: *uniohm_source
+  reference: UNI-ROYAL V.3 p. 4
+  measurements: *wa
+  notes: Standard 1/10 W, 1% series. No marking inference.
+
+- manufacturer: YAGEO
+  order: 'RC0603FR-07(?:[1-9](?:[RK][0-9]{0,2}|[0-9][RK][0-9]?|[0-9]{2}[RK]|M[0-9]{0,2})|10M)L'
+  family: resistor
+  case: '0603'
+  source: config/zcode_part_details/electronic_resistor_0603_105_ohm/datsheet.pdf pp. 2, 4-5, RC_L V.12 (2022), Fig. 9 and Table 1
+  reference: YAGEO RC_L V.12 p. 4
+  measurements:
+    length: {min: 1.50, nom: 1.60, max: 1.70}
+    width: {min: 0.70, nom: 0.80, max: 0.90}
+    height: {min: 0.35, nom: 0.45, max: 0.55}
+    top_end: {min: 0.10, nom: 0.25, max: 0.40}
+    bottom_end: {min: 0.10, nom: 0.25, max: 0.40}
+  notes: Standard power, 1% paper reel, 1 ohm to 10 Mohm.
+
+- manufacturer: RALEC
+  order: RTT03R012FTP
+  family: resistor
+  case: '0603'
+  source: config/zcode_part_details/electronic_resistor_0603_0_012_ohm/datsheet.pdf pp. 3, 5, IE-SP-007 (2015), section 4.2. Marking from parts_source/electronic_resistor_0402_82_ohm/datasheet.pdf p. 13 (2009), section 9.2.2.2.
+  reference: RALEC IE-SP-007 (2015) p. 5, 4.2
+  measurements:
+    length: {min: 1.50, nom: 1.60, max: 1.70}
+    width: {min: 0.70, nom: 0.80, max: 0.90}
+    height: {min: 0.35, nom: 0.45, max: 0.55}
+    top_end: {min: 0.10, nom: 0.25, max: 0.40}
+    bottom_end: {min: 0.20, nom: 0.35, max: 0.50}
+  marking: '012'
+  notes: Sub-ohm row 4.2 supersedes the handoff.
+
+- manufacturer: YAGEO
+  order: PE0603FRF070R05L
+  family: resistor
+  case: '0603'
+  source: config/zcode_part_details/electronic_resistor_0603_0_05_ohm/datsheet.pdf pp. 2-5, PE_L V.13 (2024), Figs. 3 and 9, Table 1
+  reference: YAGEO PE_L V.13 pp. 3-5
+  measurements:
+    length: {min: 1.40, nom: 1.60, max: 1.80}
+    width: {min: 0.51, nom: 0.76, max: 1.01}
+    height: {min: 0.10, nom: 0.35, max: 0.60}
+    bottom_end: {min: 0.13, nom: 0.38, max: 0.63}
+  marking: '50'
+  overbar: true
+  notes: 5 to 50 mΩ inclusive. Only underside I1 dimensioned.
+
+- manufacturer: Vishay Dale Thin Film
+  order: M55342E12B6E00RWS
+  family: resistor
+  case: '0603'
+  source: config/zcode_part_details/electronic_resistor_0603_6000_ohm/datsheet.pdf pp. 2 and 4, Vishay 60018 (15 Sep 2026), case /12 B, note 2
+  reference: Vishay 60018 pp. 2, 4 · case /12 B
+  measurements:
+    length: {min: 1.4732, nom: 1.6256, max: 1.778}
+    width: {min: 0.6858, nom: 0.8128, max: 0.9398}
+    height: {min: 0.254, max: 0.8382}
+    top_end: {min: 0.1778, nom: 0.3048, max: 0.4318}
+    bottom_end: {min: 0.254, nom: 0.381, max: 0.508}
+  notes: 0.064 ±0.006 × 0.032 ±0.005 in. T 0.010–0.033 in.
+
+- manufacturer: YAGEO
+  order: CC0603KRX7R9BB104
+  family: capacitor
+  case: '0603'
+  source: parts_source/electronic_capacitor_0603_100_nano_farad/datasheet.pdf pp. 2-3 and 5, X7R V.26 (2024), Tables 1 and 3, 100 nF at 50 V, DA
+  reference: YAGEO X7R V.26 pp. 3, 5 · DA
+  measurements:
+    length: {min: 1.50, nom: 1.60, max: 1.70}
+    width: {min: 0.70, nom: 0.80, max: 0.90}
+    height: {min: 0.70, nom: 0.80, max: 0.90}
+    end_length: {min: 0.20, max: 0.60}
+  notes: NiSn ends L2/L3. L4 clear gap 0.40 mm minimum.

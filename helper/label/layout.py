@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 from functools import lru_cache
-import hashlib
 import os
 from pathlib import Path
 import re
@@ -159,32 +158,61 @@ def words():
     return (ROOT / TEMPLATES / "bip_39_wordlist.txt").read_text().split()
 
 
-def md5_6(part):
-    """Keep the first six hexadecimal digits, including any leading zeroes."""
-    digest = part.get("md5")
-    prefix = part.get("md5_6") or part.get("md5_6_upper")
-    if not digest and not prefix:
-        identity = identifier(part)
-        if not identity:
-            raise ValueError("A label needs a part ID or an MD5 identifier")
-        digest = hashlib.md5(identity.encode(), usedforsecurity=False).hexdigest()
-    code = str(prefix or digest[:6]).upper()
-    if not re.fullmatch(r"[0-9A-F]{6}", code) or (digest and digest[:6].upper() != code):
-        raise ValueError("Invalid or conflicting six-digit MD5 identifier")
-    return code
-
-
 def bip39(part):
-    existing = part.get("bip_39_3_word_space") or " ".join(
-        part.get("bip_39_3_word_array", [])
-    )
-    if existing:
-        if len(existing.split()) != 3:
-            raise ValueError("BIP39 identifier must contain three words")
-        return " ".join(existing.split())
-    digest = part.get("md5") or hashlib.md5(identifier(part).encode()).hexdigest()
-    bits = f"{int(digest,16):0128b}"
-    return " ".join(words()[int(bits[i : i + 11], 2)] for i in (0, 11, 22))
+    """Validate both stored forms. Never infer a missing fourth word."""
+    text = part.get("bip_39_4_word_space")
+    items = part.get("bip_39_4_word_array")
+    if text is not None and not isinstance(text, str):
+        raise ValueError("Invalid BIP39 phrase")
+    if items is not None and not isinstance(items, list):
+        raise ValueError("Invalid BIP39 word array")
+    if text is not None and items is not None and text.split() != items:
+        raise ValueError("Conflicting BIP39 phrase and word array")
+    phrase = text.split() if text is not None else items
+    if not phrase or len(phrase) != 4 or any(word not in words() for word in phrase):
+        raise ValueError("Expected four stored BIP39 words")
+    return " ".join(phrase)
+
+
+def drawing_identity(part):
+    """Return the validated four-word phrase and printable six-character Alpha."""
+    phrase = bip39(part)
+    code = part.get("md5_6_alpha_upper")
+    if not isinstance(code, str) or not re.fullmatch("[0-9A-Z]{1,6}", code):
+        raise ValueError("Missing or invalid md5_6_alpha_upper")
+    if part.get("md5_6_alpha", code.lower()) != code.lower():
+        raise ValueError("Conflicting MD5 Alpha fields")
+    digest = part.get("md5")
+    if digest is not None:
+        from oomp_labels import alpha_codes, digest_for
+
+        if not isinstance(digest, str):
+            raise ValueError("Invalid MD5 digest")
+        if part.get("id") and digest != digest_for(part["id"]):
+            raise ValueError("Stored MD5 belongs to a different part ID")
+        legacy, printable = alpha_codes(digest)
+        if part.get("md5_6_alpha_legacy", legacy) != legacy:
+            raise ValueError("Conflicting MD5 Alpha legacy alias")
+        entropy = int(digest, 16)
+        expected = " ".join(words()[(entropy >> n) & 2047] for n in (117, 106, 95, 84))
+        if phrase != expected:
+            raise ValueError("BIP39 conflicts with the stored digest")
+        if (part.get("taxonomy_2") == "ic" and code == legacy.upper()
+                and part.get("md5_6_alpha") == legacy
+                and digest == digest_for(part.get("id"))):
+            # Older IC refreshes overwrote both printable fields with the lookup
+            # alias. Read the full canonical code without modifying that record.
+            code = printable.upper()
+        if code != printable.upper():
+            raise ValueError("MD5 Alpha conflicts with the stored digest")
+    if len(code) != 6 or re.fullmatch("[0-9A-F]{6}", code):
+        raise ValueError("Expected six uppercase MD5 Alpha characters")
+    return phrase, code
+
+
+def md5_6(part):
+    """Printable MD5 Alpha for existing drawing clients."""
+    return drawing_identity(part)[1]
 
 
 def content(part):
@@ -249,7 +277,9 @@ def layout(part):
                 )
             )
     type_size = fit(c["type"], 2.55, 21.5)
-    code = md5_6(part)
+    phrase, code = drawing_identity(part)
+    if c["bip39"] != phrase:
+        raise ValueError("Label changed the BIP39 phrase")
     code_size = 2.85
     phrase_width = 34.5 - width(code, code_size) - 1.5
     return dict(
@@ -259,7 +289,7 @@ def layout(part):
         omitted_details=omitted,
         type_size=type_size,
         package_size=fit(c["package"], 2.1, 34.5 - width(c["type"], type_size) - 1.2),
-        md5_6=code,
+        md5_6_alpha_upper=code,
         md5_size=code_size,
         bip39_size=fit(c["bip39"], 2.85, phrase_width),
         full_details="; ".join(c["details"]),
@@ -274,6 +304,8 @@ def template(path):
 
 
 def render(context, size, root=ROOT):
+    drawing_identity({"bip_39_4_word_space": context.get("bip39"),
+                      "md5_6_alpha_upper": context.get("md5_6_alpha_upper")})
     svg = template(str(Path(root) / TEMPLATES / f"{size}.svg.j2")).render(
         p={"label_drawer": context}
     )

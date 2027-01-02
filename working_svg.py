@@ -1,5 +1,6 @@
 """CLI and backwards-compatible exports for the component drawing helpers."""
 
+import json
 import os
 import yaml
 from helper.dimension.sheets import get_base
@@ -202,6 +203,31 @@ def get_parts(kwargs, oomp_mode):
 
         working_oomp_populate_svg.add_svg_details(loaded_part)
 
+        # New recipes publish these two slots after CAD. Keep the full list on
+        # disk for contact-sheet order, but never let the old SVG pass overwrite them.
+        from helper.dimension import classic
+        reserved = set(classic.VIEWS) if classic.enabled(loaded_part) else set()
+        # After the first square publish, avoid overwriting its cached vectors
+        # on every global SVG pass. Keep legacy-only slots for older recipes.
+        manifest_path = os.path.join(folder_path, "data", "square_manifest.json")
+        if os.path.isfile(manifest_path):
+            with open(manifest_path, encoding="utf-8") as manifest:
+                record = json.load(manifest)
+            if record.get("id") == folder:
+                for key in ("pins", "schematic"):
+                    stem = "working_svg_square_" + key
+                    if key in record["views"] and all(os.path.isfile(os.path.join(
+                            folder_path, "data", stem + ext)) for ext in (".svg", ".png")):
+                        reserved.add("square_" + key)
+        if reserved:
+            entries = loaded_part.get("svg_details") or []
+            if isinstance(entries, dict):
+                entries = [entries]
+            loaded_part["svg_details"] = [
+                entry for entry in entries if entry.get("filename_extra") not in reserved
+            ]
+            if not loaded_part["svg_details"]:
+                continue
         svg_details_raw = loaded_part.get("svg_details")
         # Accept either a single dict or a list of dicts.
         if isinstance(svg_details_raw, list):

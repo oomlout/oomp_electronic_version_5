@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "0603",
                 "primary": "10 uH",
                 "details": ["AHW1608FE100KTF", "LCSC C6808014"],
-                "bip39": "voice rapid clap",
+                "bip39": "voice rapid clap donor",
             },
         )

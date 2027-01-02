@@ -4,7 +4,6 @@ from html import escape
 from math import hypot, isfinite, sqrt
 from pathlib import Path
 import xml.etree.ElementTree as ET
-import re
 
 BLACK = "#000"
 INK = "#000"
@@ -39,8 +38,10 @@ def tangent_inset(radius):
 
 
 class Sheet:
-    def __init__(self):
+    def __init__(self, *, mechanical=False):
         self.elements = []
+        self.extension, self.dimension, self.gap = ((.13, .18, 1.) if mechanical
+                                                     else (GUIDE, GUIDE, GAP))
 
     def text(self, x, y, value, size=3.5, *, anchor="start", bold=False,
              mono=False, angle=0, colour=BLACK):
@@ -115,17 +116,25 @@ class Sheet:
             return (v, u) if vertical else (u, v)
 
         for at, start in ((a, edge), (b, edge if other is None else other)):
-            if abs(offset-start) < GAP + 1:
+            if abs(offset-start) < self.gap + 1:
                 raise ValueError("Move the dimension farther from the part")
             sign = 1 if offset > start else -1
-            self.line(*xy(at, start+sign*GAP), *xy(at, offset+sign*OVERRUN),
-                      GUIDE, INK, role="extension")
+            self.line(*xy(at, start+sign*self.gap), *xy(at, offset+sign*OVERRUN),
+                      self.extension, INK, role="extension")
         short = b-a < 9
         pad = 4 if short else 0
-        self.line(*xy(a-pad, offset), *xy(b+pad, offset), GUIDE, INK, role="dimension")
+        self.line(*xy(a-pad, offset), *xy(b+pad, offset), self.dimension, INK, role="dimension")
         self.arrow(*xy(a, offset), *xy(1 if short else -1, 0))
         self.arrow(*xy(b, offset), *xy(-1 if short else 1, 0))
-        self.text(*xy((a+b)/2, offset-1.55), label, 3.85, mono=True,
+        label_offset = offset-1.55
+        if b-a < len(str(label))*2.4+2:
+            # Keep text clear of both projecting extension lines on short spans.
+            label_offset = offset + (5.6 if offset > edge else -3.1)
+            if not vertical and self.extension == .13:
+                # Interrupt outer extension lines behind a long inner tolerance.
+                length = 2.25*len(str(label))+1.6
+                self.rect((a+b-length)/2, label_offset-3.55, length, 4.25, 0, "#fff")
+        self.text(*xy((a+b)/2, label_offset), label, 3.85, mono=True,
                   anchor="middle", angle=-90 if vertical else 0, colour=INK)
 
     def horizontal(self, left, right, edge, y, label, other=None):
@@ -136,8 +145,10 @@ class Sheet:
 
     def finish(self, *, brand, title, subtitle, scale, code, phrase, notes):
         """Draw the information block below the usable rectangle (6,6) to (291,170)."""
-        if not re.fullmatch("[0-9a-fA-F]{6}", code) or len(phrase.split()) not in (3, 4):
-            raise ValueError("Include a six-digit MD5 prefix and the part's BIP39 phrase")
+        from helper.label.layout import drawing_identity
+
+        phrase, code = drawing_identity({"bip_39_4_word_space": phrase,
+                                         "md5_6_alpha_upper": code})
         if len(notes) > 4 or any(len(note) > 66 for note in notes):
             raise ValueError("Put extended notes in the accompanying guide")
         self.rule(6, 170, 291, 170)
@@ -154,8 +165,8 @@ class Sheet:
         self.text(121, 182.4, title, 5.75, bold=True)
         self.text(121, 187.7, subtitle, 3.25)
         for x, y, field, value, size in (
-            (121, 195, "BIP39", phrase, 3.55),
-            (197, 195, "MD5-6", code.upper(), 4.55),
+            (121, 195, "BIP39", phrase, min(3.55, 68 / (0.62 * len(phrase)))),
+            (197, 195, "MD5 ALPHA", code, 4.55),
             (232, 176, "SCALE", scale, 4.35),
             (262, 176, "UNITS", "mm", 4.35),
             (232, 195, "FORMAT", "A4", 3.8),

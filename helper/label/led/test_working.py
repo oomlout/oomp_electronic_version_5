@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "3528",
                 "primary": "RED",
                 "details": ["clear | Vf 2.2V", "145mcd~300mcd", "3528R", "LCSC C2305"],
-                "bip39": "daring whip guess",
+                "bip39": "daring whip guess order",
             },
         )

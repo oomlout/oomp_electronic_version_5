@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "0402",
                 "primary": "SMD0402-004-12",
                 "details": ["RESETTABLE", "LCSC C48951238"],
-                "bip39": "ozone door kidney",
+                "bip39": "ozone door kidney coil",
             },
         )

@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "THT",
                 "primary": "12 V coil",
                 "details": ["SPDT", "HF32F/012-ZS3", "LCSC C3633"],
-                "bip39": "cart theory season",
+                "bip39": "cart theory season frame",
             },
         )

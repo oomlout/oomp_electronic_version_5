@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "BREADBOARD",
                 "primary": "170 point",
                 "details": ["BREADBOARD", "white color"],
-                "bip39": "road dial alien",
+                "bip39": "road dial alien monitor",
             },
         )

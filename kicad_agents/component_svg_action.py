@@ -13,7 +13,6 @@ sys.path.insert(0, repository_root_text)
 
 from kicad_agents.contact_sheet import build_contact_sheet, is_outdated as sheet_is_outdated
 from kicad_agents.run_error_report import log_run_error
-import working_svg
 
 
 def _as_boolean(value):
@@ -23,6 +22,8 @@ def _as_boolean(value):
 
 
 def build_component_diagrams(details):
+    import working_svg
+
     part_directory = Path(details.get("directory", "")).resolve()
     part_id = str(details.get("part_id", "")).strip()
     if part_id == "":
@@ -79,19 +80,29 @@ def diagram_contact_sheet_cells(part_directory, working_yaml):
     return cells
 
 
-def build_diagram_contact_sheet(part_directory, part_id, working_yaml_path):
+def build_diagram_contact_sheet(part_directory, part_id, working_yaml_path, *,
+                                working_yaml=None, force=False, hide_dimensions=None):
     """Compose all of the part's OOMP diagrams into one review image."""
     import yaml
 
-    working_yaml = {}
-    if working_yaml_path.is_file():
+    if working_yaml is None and working_yaml_path.is_file():
         working_yaml = yaml.safe_load(working_yaml_path.read_text(encoding="utf-8")) or {}
     destination = part_directory / "data" / "working_svg_contact_sheet.png"
     cells = diagram_contact_sheet_cells(part_directory, working_yaml)
+    route = (working_yaml or {}).get("part_page", {}).get("dimension_route")
+    if hide_dimensions is None:
+        hide_dimensions = route == "withheld"
+    if hide_dimensions:
+        cells = [(label, path) for label, path in cells
+                 if path.stem not in ("working_svg_dimensioned", "working_svg_dimensioned_titles",
+                                      "working_svg_square_dimensions")]
+    elif route:
+        titles = {"dimensioned": "Envelope dimensions", "dimensioned titles": "A4 engineering sheet"}
+        cells = [(titles.get(label, label), path) for label, path in cells]
     if not cells:
         print(f"no diagram PNGs found for {part_id}; skipping contact sheet")
         return
-    if sheet_is_outdated(destination, [png_path for _, png_path in cells]):
+    if force or sheet_is_outdated(destination, [png_path for _, png_path in cells]):
         build_contact_sheet(
             part_id,
             cells,
@@ -100,6 +111,7 @@ def build_diagram_contact_sheet(part_directory, part_id, working_yaml_path):
         )
     if not destination.is_file():
         raise RuntimeError(f"Contact sheet was not created: {destination}.")
+    return destination
 
 
 def main():

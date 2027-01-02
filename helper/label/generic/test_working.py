@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "COIN CELL",
                 "primary": "ML414H",
                 "details": ["6.8 mm"],
-                "bip39": "mention better solve",
+                "bip39": "mention better solve health",
             },
         )

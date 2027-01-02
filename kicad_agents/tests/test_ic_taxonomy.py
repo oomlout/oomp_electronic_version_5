@@ -77,6 +77,7 @@ def test_drawer_label_field_selection_without_font_rendering(monkeypatch):
                 taxonomy_1='electronic', taxonomy_2='ic', taxonomy_3='amplifier',
                 taxonomy_4='operational_dual', taxonomy_5='soic_8',
                 part_number_manufacturer='EXAMPLE')
+    refresh_ic_identity(part)
     content = labels.content(part)
     assert 'SOIC 8' in str(content)
     assert 'operational dual' in str(content).lower()
@@ -95,6 +96,8 @@ def test_population_recomputes_codes_from_canonical_id():
     assert part['id'] == row['new']
     assert 'identity_seed' not in part
     assert part['md5'] == hashlib.md5(row['new'].encode()).hexdigest()
+    assert len(part['md5_6_alpha_upper']) == 6
+    assert part['md5_6_alpha'].startswith(part['md5_6_alpha_legacy'])
     assert oomp.parts_md5_6[part['md5_6']] == row['new']
     assert oomp.parts[row['new']]['md5'] == part['md5']
     part['identity_seed'] = row['old']

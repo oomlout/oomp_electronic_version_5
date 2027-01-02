@@ -297,6 +297,24 @@ def build_web_manifest(details: dict) -> dict:
     if working.get("datasheet_warning"):
         # Retain rejected evidence on disk without advertising it as a usable PDF.
         config.setdefault("inventory", {}).setdefault("exclude", []).append("data/datasheet.pdf")
+    route = (working.get("part_page") or {}).get("dimension_route")
+    if route == "withheld":
+        config.setdefault("inventory", {}).setdefault("exclude", []).extend([
+            "data/working_svg_dimensioned*", "data/working_svg_square_dimensions*",
+            "data/drawings/a4.*", "data/drawings/a4_300.png",
+            "data/drawings/dimensions.*", "data/drawings/dimensions_300.png"])
+    square_file = part_directory / "data/square_manifest.json"
+    squares = {}
+    if square_file.is_file():
+        record = json.loads(square_file.read_bytes())
+        if record.get("id") != part_directory.name:
+            raise ValueError("Square manifest belongs to another part")
+        for view in ("pins", "dimensions", "schematic"):
+            stem = "data/working_svg_square_" + view
+            if view not in record["views"] or (view == "dimensions" and route == "withheld"):
+                config.setdefault("inventory", {}).setdefault("exclude", []).append(stem + "*")
+                continue
+            squares[view] = dict(svg=stem+".svg", png=stem+".png", preview=stem+"_300.png")
     files, stats = _inventory(part_directory, output_filename, config)
     if any(item['path'] == 'data/intake_render/mat_preview.webp' for item in files):
         if not __package__:
@@ -369,8 +387,15 @@ def build_web_manifest(details: dict) -> dict:
         },
         "metadata": _metadata_from_working(working, config),
     }
+    if squares:
+        paths = {item["path"] for item in files}
+        manifest["square_views"] = {k: v for k, v in squares.items() if paths.issuperset(v.values())}
     if working.get("package_warning"):
         manifest["summary"] = "Package review required. " + working["package_warning"]
+    if route:
+        manifest["highlights"]["dimension_route"] = route
+        if route == "withheld":
+            manifest["highlights"]["dimensions_mm"] = {}
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     temporary_path = output_path.with_name(output_path.name + ".tmp")
@@ -378,6 +403,10 @@ def build_web_manifest(details: dict) -> dict:
     temporary_path.replace(output_path)
     if part_kind == "component":
         published_paths = [item["path"] for item in files] + [output_filename]
+        if route:
+            # Keep compatibility downloads in the inventory, but show each
+            # engineering view just once in the part README.
+            published_paths = [p for p in published_paths if not p.startswith("data/working_svg_dimensioned")]
         fill_file_table(part_directory / "README.md", published_paths)
     print(f"wrote website manifest for {part_id}: {output_path} ({len(files)} files)")
     return manifest

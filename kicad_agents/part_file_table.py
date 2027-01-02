@@ -13,7 +13,8 @@ IMAGE_FORMATS = (".svg", ".png", ".webp", ".jpg", ".jpeg", ".gif")
 
 # Keep related views together and give the short catalogue identifiers context.
 DIAGRAMS = {
-    "square_pins": ("Pinout drawing", "Pin names and positions on the part."),
+    "square_pins": ("Pinout drawing", "Pin layout or front pad numbers."),
+    "square_dimensions": ("Square dimensions", "Compact package measurements in mm."),
     "assembly": ("Assembly", "Component placement drawing."),
     "assembly_pins": ("Assembly pinout", "Placement drawing with the pins marked."),
     "top": ("Top view", "Package seen from above."),
@@ -23,7 +24,7 @@ DIAGRAMS = {
     "dimensioned": ("Dimensions", "Package outline with dimension arrows."),
     "dimensioned_titles": ("Dimensions with labels", "Labelled package measurements."),
     "square": ("Square summary", "Component identification card."),
-    "square_schematic": ("Square schematic", "Schematic symbol on an identification card."),
+    "square_schematic": ("Square schematic", "Compact electrical symbol."),
     "part_id": ("Part ID", "Drawing labelled with the OOMP catalogue ID."),
     "md5_6_alpha": ("MD5 alpha", "Drawing labelled with the short OOMP code."),
     "bip_39_3_word": ("BIP 39 words", "Drawing labelled with the three-word identifier."),
@@ -36,6 +37,7 @@ DIAGRAMS = {
 }
 
 TITLES = {
+    "data/square_manifest": "Square drawing sources and limitations",
     "data/drawings/a4": "A4 engineering sheet",
     "data/drawings/dimensions": "Package envelope dimensions",
     "data/drawings/identification": "Part identification",

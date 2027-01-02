@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "0603",
                 "primary": "100 nF",
                 "details": ["50 V | X7R | +/-10%", "CC0603KRX7R9BB104", "LCSC C14663"],
-                "bip39": "mind uncle impulse",
+                "bip39": "mind uncle impulse harsh",
             },
         )

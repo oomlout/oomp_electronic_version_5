@@ -78,17 +78,16 @@ def _add_text(thing, text, style, pos, size=None, **kwargs):
 
 
 def _get_bip_39_words(thing):
-    words = thing.get("bip_39_3_word_array", [])
-    if not isinstance(words, list) or len(words) == 0:
-        words = str(thing.get("bip_39_3_word_space", "")).split()
+    # Keep the historical file/view names so incoming links survive.
+    from helper.label.layout import drawing_identity
 
-    words_three = []
-    for index in range(3):
-        if index < len(words):
-            words_three.append(str(words[index]))
-        else:
-            words_three.append("")
-    return words_three
+    return drawing_identity(thing)[0].split()
+
+
+def _get_md5_alpha(thing):
+    from helper.label.layout import drawing_identity
+
+    return drawing_identity(thing)[1]
 
 
 def _get_pin_labels(thing):
@@ -483,10 +482,9 @@ def _add_square_name(thing):
 
 
 def _add_square_codes(thing):
-    md5_6_alpha_upper = thing.get("md5_6_alpha_upper", "")
-    if md5_6_alpha_upper == "":
-        md5_6_alpha_upper = str(thing.get("md5_6_alpha", "")).upper()
-    words = _get_bip_39_words(thing)
-    bip_39_3_word = " ".join(words)
-    _add_text(thing, md5_6_alpha_upper, "label.summary_code", [0, -14, 0])
-    _add_text(thing, bip_39_3_word, "label.summary_words", [0, -21, 0])
+    from helper.label.layout import drawing_identity
+
+    phrase, code = drawing_identity(thing)
+    _add_text(thing, code, "label.summary_code", [0, -14, 0])
+    _add_text(thing, phrase, "label.summary_words", [0, -21, 0],
+              size=min(2.8, 54 / (0.62 * len(phrase))))

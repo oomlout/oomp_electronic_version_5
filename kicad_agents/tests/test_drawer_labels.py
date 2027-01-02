@@ -13,7 +13,8 @@ import working_drawer_labels as labels
 
 def sample(kind='resistor'):
     return {'taxonomy_1':'electronic','taxonomy_2':kind,'taxonomy_3':'0805','taxonomy_4':'10000_ohm',
-            'bip_39_3_word_space':'cart vault uniform','electrical':{'resistance':'10 kOhm','tolerance':'+/-1%','power':'1/8 W'}}
+            'bip_39_4_word_space':'obvious soft minimum domain','md5_6_alpha_upper':'5YJ0QX',
+            'electrical':{'resistance':'10 kOhm','tolerance':'+/-1%','power':'1/8 W'}}
 
 
 def test_type_specific_priorities():
@@ -78,10 +79,12 @@ def test_native_pipeline_and_selective_cleanup(tmp_path):
         svg=ET.parse(directory/f'label_drawer_{size}.svg').getroot()
         assert svg.find(".//*[@id='primary-1']").text=='22 kOhm'
         assert '<=5% at 25 deg C' in svg.find(".//*[@id='detail-1']").text
+        assert svg.find(".//*[@id='bip39']").text=='obvious soft minimum domain'
+        assert svg.find(".//*[@id='md5-6']").text=='5YJ0QX'
     assert not (directory/'label_drawer_3x2.pdf').exists()
     assert (directory/'datasheet.pdf').read_bytes()==b'keep'
     assert (directory/'other.png').read_bytes()==b'keep'
-    assert labels.load(directory/labels.CONTEXT)['bip39']=='cart vault uniform'
+    assert labels.load(directory/labels.CONTEXT)['bip39']=='obvious soft minimum domain'
 
 
 def test_entire_generated_catalogue_fit_and_physical_sizes():
@@ -91,7 +94,10 @@ def test_entire_generated_catalogue_fit_and_physical_sizes():
         for size,(w,h,scale) in labels.FORMATS.items():
             svg=ET.parse(small.parent/f'label_drawer_{size}.svg').getroot()
             assert (svg.get('width'),svg.get('height'),svg.get('viewBox'))==(f'{w}mm',f'{h}mm',f'0 0 {w} {h}')
-            assert len(svg.find(".//*[@id='bip39']").text.split())==3
+            # Existing historical output remains until the next user-run generation.
+            code=svg.find(".//*[@id='md5-6']")
+            legacy=code is None or all(c in '0123456789ABCDEF' for c in code.text)
+            assert len(svg.find(".//*[@id='bip39']").text.split())==(3 if legacy else 4)
             boxes=[]
             for n in svg.iter():
                 if n.get('fill'):assert n.get('fill') in ('#000000','#ffffff')

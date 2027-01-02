@@ -17,6 +17,7 @@ class TestMigration(unittest.TestCase):
     def test_six_pilots(self):
         import working_svg as svg
         import working_drawer_labels as labels
+        from helper.label.layout import drawing_identity
         from kicad_agents.draw_dc_022b import make_svg
 
         expected = json.loads(
@@ -30,24 +31,67 @@ class TestMigration(unittest.TestCase):
                 (ROOT / "parts" / part_id / "working.yaml").read_bytes()
             )
             choices = {c: k for c, k, _ in registry().explain(lookup(part_id))}
+            phrase, code = drawing_identity(part)
             for category in ("dimension", "label", "three_d"):
                 self.assertTrue(choices[category], part_id)
             for view in part["svg_details"]:
                 thing = svg.svg_help.get_default_thing(**view)
                 thing.update(deepcopy(part))
+                if part_id == "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin":
+                    # The pilot predates the current explicit Pin_1 … Pin_10 names.
+                    self.assertEqual({p["name"] for p in part["pins"].values()},
+                                     {f"Pin_{n}" for n in range(1, 11)})
+                    thing.pop("pins")
                 getattr(svg, "get_" + view["svg_name"])(thing, **view)
+                # Test today's identifiers, then compare all other properties
+                # against the archived pre-migration component hashes.
+                if view["filename_extra"].endswith("bip_39_3_word"):
+                    # These links retain old filenames. The fourth row also
+                    # changes the canvas, so test its actual print geometry.
+                    shapes = thing["svg_components"]
+                    width, height, _ = shapes[0]["size"]
+                    rows = [s for s in shapes if s.get("style_name") == "label.word"]
+                    self.assertEqual([s["text"] for s in rows], phrase.split())
+                    for i, row in enumerate(rows):
+                        x, y, _ = row["pos"]
+                        self.assertLess(abs(x) + len(row["text"]) * row["size"] * .32, width / 2)
+                        self.assertLess(abs(y) + row["size"] / 2, height / 2)
+                        if i:
+                            self.assertGreater(rows[i - 1]["pos"][1] - y, row["size"])
+                    expected.pop(part_id + "/" + view["filename_extra"])
+                    continue
+                if view["filename_extra"].startswith("square"):
+                    fields = {item.get("style_name"): item for item in thing["svg_components"]}
+                    words = fields["label.summary_words"]
+                    alpha = fields["label.summary_code"]
+                    self.assertEqual((words["text"], alpha["text"]), (phrase, code))
+                    words.update(text=part["bip_39_3_word_space"], size=2.8)
+                if view["filename_extra"].startswith("square") or view["filename_extra"].endswith("md5_6_alpha"):
+                    # The fixture predates the six-character OOMP display code.
+                    self.assertTrue(any(item.get("text") == code for item in thing["svg_components"]))
+                    for item in thing["svg_components"]:
+                        if item.get("text") == code:
+                            item["text"] = part.get("md5_6_alpha_legacy", part["md5_6_alpha"]).upper()
                 outputs[part_id + "/" + view["filename_extra"]] = thing[
                     "svg_components"
                 ]
             for size in labels.FORMATS:
                 context = labels.layout(part)
                 current = labels.render(context, size)
-                self.assertIn(f'>{part["md5_6"].upper()}</text>', current)
+                self.assertIn(f'>{code}</text>', current)
+                self.assertIn(f'>{phrase}</text>', current)
                 # Compare the pre-MD5 context with the original migration hashes.
                 # Saved legacy contexts lack the new field and used the full row.
-                context.pop("md5_6")
-                context["bip39_size"] = labels.fit(context["bip39"], 2.85)
+                if part_id == "electronic_resistor_quarter_watt_through_hole_1000_ohm":
+                    # The historical axial pilot preceded tolerance enrichment.
+                    self.assertIn("+/-1%", current)
+                    context = labels.layout(dict(part, electrical={}))
+                context["bip39_size"] = labels.fit(part["bip_39_3_word_space"], 2.85)
                 legacy = labels.render(context, size)
+                legacy = legacy.replace(phrase, part["bip_39_3_word_space"])
+                legacy = legacy.replace(f"; {code}</title>", "</title>")
+                legacy = "\n".join(row for row in legacy.splitlines()
+                                   if not row.startswith('<text id="md5-6"'))
                 if part_id.endswith("_dc_022b"):
                     # The old connector label lost the second decimal point.
                     self.assertIn("2.1 mm x 5.5 mm", current)

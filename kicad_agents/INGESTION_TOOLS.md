@@ -65,6 +65,8 @@ With a sibling `datsheet.pdf` or `datasheet.pdf` the [marking rules](marking_rul
 
 Run `python -B -X utf8 -m kicad_agents.ranked_status --drawings` for a read-only review across all ranked orders. Add `--show drawing_input_review --limit 20` to list flagged IDs and ranks. Envelope, mounting, pin and selection groups overlap. Review missing details against the intended views. Some parts intentionally have partial CAD. This checks data inputs only. Follow [engineering drawings](ENGINEERING_DRAWINGS.md) for inspection after generation.
 
+For measured drawings use the [profile rules and proof instructions](../helper/dimension/profiles/README.md). Start with `python -B -X utf8 tools/review_dimension_samples.py --check 01a 01b 01c 01d 01e 02a`. Inspect the documented limits, mounting side and evidence exclusions for each new order. Verify four BIP39 words and six uppercase MD5 Alpha characters on all drawing and label proofs. The review tools write only beneath `tmp/ranked_work/review`.
+
 ## Submit and record
 
 ```powershell

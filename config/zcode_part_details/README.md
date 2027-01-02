@@ -84,6 +84,8 @@ Use the [completed MCP73831T-2ACI/OT definition](electronic_ic_power_management_
 
 Make All builds [engineering drawings](../../kicad_agents/ENGINEERING_DRAWINGS.md) independently for every intake family. Record physical `dimensions_mm.length` and `width` when available, plus `height` if known. Explain body versus overall measurements, estimates, limits and the drawing page in `drawing_handoff`. Keep unknowns absent. PCB pad dimensions cannot establish the size of the part.
 
+Check the [measured profiles](../../helper/dimension/profiles/README.md) for manufacturer, package, complete order and exception rules. Do not fill missing measurements with defaults or convert limits into nominal sizes. Keep top and underside termination lengths independent. Inspect the four-word BIP39 phrase and six-character uppercase MD5 Alpha code on the drawing and both label sizes. Investigate conflicting values at the source before regeneration.
+
 ## 4. Add and check
 
 ZCode's Bash terminal on Windows accepts this exact command shape. Put the complete YAML between the two lines. Keep the closing delimiter alone on its line. The Python script reads standard input.

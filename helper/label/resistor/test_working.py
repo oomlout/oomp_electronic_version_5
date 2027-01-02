@@ -15,6 +15,6 @@ class TestHelper(unittest.TestCase):
                 "package": "0603",
                 "primary": "1 kOhm",
                 "details": ["0603WAF1001T5E", "LCSC C21190"],
-                "bip39": "accuse later wise",
+                "bip39": "accuse later wise drift",
             },
         )

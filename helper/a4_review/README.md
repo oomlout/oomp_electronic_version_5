@@ -7,7 +7,9 @@
 | [1 · Guide](samples/a4_guide.svg) | The `project_base` starter plate at 4:1 demonstrates line weights, gaps and a print check. This local example uses that project's four-word phrase. |
 | [2 · DC-022B](samples/dc_022b.svg) | [socket.py](socket.py) adapts the [existing barrel jack drawing](../mechanical/dc_022b/working.py) to paper. The 5:1 views follow Switch Electronics 210011 page 1. The listing supplies the round hole and 4 mm panel limit. The double-D is a nominal shaft envelope. The 17.8 × Ø10.0 drawing and 18.2 × Ø10.2 listing disagree. |
 | [3 · 0603 resistor](samples/resistor_0603.svg) | [resistor.py](resistor.py) uses the UNI-ROYAL V.3 data for 0603WAF1001T5E, pages 3–4. The 100:1 views show the dimensions and indicative marking. Check each new supplier separately. |
-| [4 · Labels](samples/drawer_labels.svg) | [build.py](build.py) uses the current [drawer-label layout](../label/layout.py) and both real templates at 1:1. Each label carries three BIP39 words and the first six uppercase hexadecimal MD5 characters, preserving leading zeroes. |
+| [4 · Labels](samples/drawer_labels.svg) | [build.py](build.py) uses the current [drawer-label layout](../label/layout.py) and both real templates at 1:1. |
+
+The checked-in samples predate the identity change. New title blocks and both label sizes show four BIP39 words and six uppercase MD5 Alpha characters. Validate with `drawing_identity(part)`. Missing identifiers or conflicting stored values require review. For an older IC record with the exact historical lookup alias in both Alpha fields, the framework supplies the canonical printable code after verifying the full stored digest against the IC ID. Keep that lookup alias in `md5_6_alpha_legacy` on new records.
 
 ## Regenerate only the review
 
